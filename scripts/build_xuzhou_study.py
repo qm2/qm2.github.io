@@ -10,6 +10,7 @@ def render(study, photo, references):
 
     s = '<section class="wrap xz-section xz-prose xz-sri-lanka" id="' + e(study.get('comparison_id', 'sri-lanka-comparisons')) + '"><h2>' + e(study.get('comparison_title', '放在斯里兰卡造像传统中看')) + '</h2>'
     s += '<p>' + e(study['comparison_intro']) + '</p>'
+    s += refs(study.get('comparison_intro_references', []))
     s += '<table class="xz-study-table"><caption>' + e(study.get('table_caption', '五件铜坐佛的比较')) + '</caption><thead><tr><th scope="col">作品与收藏</th><th scope="col">年代、材料与高度</th><th scope="col">一起看什么</th></tr></thead><tbody>'
     for row in study['comparisons']:
         r = references[row['reference']]

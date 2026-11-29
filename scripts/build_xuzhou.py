@@ -61,6 +61,8 @@ def build():
   intro_parts=w.get('intro',[])
   if isinstance(intro_parts,str):intro_parts=[intro_parts]
   personal_intro=''.join('<p class="xz-prose">'+e(t)+'</p>' for t in intro_parts)
+  if w.get('intro_references'):
+   personal_intro+='<p class="source">'+' · '.join('<a href="'+e(w['references'][k]['url'])+'">'+e(w['references'][k].get('short_title',w['references'][k]['title']))+' ↗</a>' for k in w['intro_references'])+'</p>'
   epigraph=''
   if w.get('epigraph'):
    q=w['epigraph'];epigraph='<blockquote class="xz-work-epigraph"><p>“'+e(q['text'])+'”</p><footer>——<a href="'+e(q['url'])+'" title="'+e(q['location'])+'">'+e(q['source'])+'</a></footer></blockquote>'

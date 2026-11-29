@@ -1992,6 +1992,12 @@
           ]
         },
         {
+          "text": "发纹还把目光引向一组带有遗址线索的同类作品。Cat.5记述，三尊尺寸、整体风格相近的铜佛据传发现于巴基斯坦北部佛教遗址Sahri Bahlol：两尊为螺发，一尊则采用与本件相近的同心环状发纹。作者由此提出，当地可能存在铸造作坊，并推测虚舟像或有相近来源。这里的线索来自一组作品的比较，而非本件已有出土记录。",
+          "references": [
+            "catalogue-2026"
+          ]
+        },
+        {
           "heading": "底座上的比丘、父母与老师",
           "photo": "1010",
           "text": "佛像下方的高座并不只是托住双足的建筑形体。正面留有点凿的婆罗米字母铭文，文字穿过磨损的表面，讲述了一次供养。Harry Falk在2018年重新讨论这段铭文；依据他的释读，其大意可整理为：",
@@ -2015,6 +2021,19 @@
           "references": [
             "vows"
           ]
+        },
+        {
+          "heading": "看背面：铸造留下的另一层记录",
+          "text": "正面的衣褶把目光引向双足与方座；图录则提醒我们，人物和底座原是分别铸造，再以足下的榫连接。看似连成一体的立像，包含了铸成、接合与整理的过程。",
+          "references": [
+            "catalogue-2026"
+          ]
+        },
+        {
+          "text": "Cat.5作者指出，本件背面有较大的铸造缺陷和大量修补，并将它们理解为接近制作时期的修补；西藏保存的一尊同类铜佛也有相似问题。背面因而值得细看：它保存的不只是衣服的延续，还有工匠处理铸造缺陷的痕迹。这是图录的观察与判断；现有斜侧自拍没有清楚呈现背部，修补的具体边界仍需借助更完整的背面影像观看。",
+          "references": [
+            "catalogue-2026"
+          ]
         }
       ],
       "short": "方座上的供养铭文，把一位比丘、他的父母与师长留在同一尊佛像前。",
@@ -2025,7 +2044,7 @@
         "x24"
       ],
       "accession": null,
-      "dimensions": "高28厘米，含底座（据2018年邦瀚斯图录）",
+      "dimensions": "28.2 × 9 × 7.4厘米（2026年收藏图录Cat.5）；2018年邦瀚斯记高28厘米，含座",
       "confidence": "现场照片与邦瀚斯2018年Lot 1原图核对为同件；铭文依Falk2018年重释；旧传迦毕试来源未有考古记录",
       "label_original": {
         "region": "Ancient Gandhara, Pakistan or Afghanistan",
@@ -2046,7 +2065,7 @@
       ],
       "visit_date": null,
       "intro": [
-        "这尊立佛在学术文献中常以“Kreitman Buddha”出现，与Neil Kreitman收藏及研究相联系。它也是2018年香港邦瀚斯第1号拍品。站在休斯顿展柜前，先看到的是层层垂下的衣褶；把目光移向高底座，才会发现，这里还留着一位供养比丘的名字。"
+        "本件在Harry Falk等人的研究中被简称为“Kreitman Buddha”，这一名称与其收藏史有关。它也是2018年香港邦瀚斯第1号拍品。站在休斯顿展柜前，先看到的是层层垂下的衣褶；把目光移向高底座，才会发现，这里还留着一位供养比丘的名字。"
       ],
       "photo_layout": "aligned",
       "natural_captions": true,
@@ -2062,13 +2081,13 @@
           "title": "Harry Falk，“A standing bronze Buddha in Gupta style from the north-western Himalaya”，ARIRIAB XXI，2018年，17—26页；本件见19—21页",
           "short_title": "Falk，2018，19—21页",
           "url": "https://www.academia.edu/36275776/A_standing_bronze_Buddha_in_Gupta_style_from_the_north_western_Himalaya",
-          "note": "已核读公开全文，特别是19页的Kreitman Buddha重释、20页的父母称谓与吉尔吉特写本对读、21页的年代和风格讨论。论文主要对象为另一尊较大的伦敦私人收藏立佛，本页不采用其成分检测、热释光和收藏资料。"
+          "note": "已核读公开全文，特别是19页的Kreitman Buddha重释、20页的父母称谓与吉尔吉特写本对读、21页的年代和风格讨论。论文主要对象为另一尊较大的伦敦私人收藏立佛，本页不采用其成分检测、热释光和收藏资料。 作者使用“Kreitman Buddha”作为与收藏史有关的简称，而非统一的正式藏品名称。"
         },
         "klimburg": {
           "title": "Deborah Klimburg-Salter，“Cultural Mobility, a Case Study: the Crowned Buddha of the Kabul Shāh”，载Coins, Art and Chronology II，2010年；本件见44页",
           "short_title": "Klimburg-Salter，2010，44页",
           "url": "https://www.academia.edu/30022581/2010_Cultural_Mobility_a_Case_Study_the_Crowned_Buddha_of_the_Kabul_Sha_h",
-          "note": "已核读公开正文中关于Kreitman Buddha的段落。作者用reportedly描述迦毕试来源，本文保留其旧传性质。"
+          "note": "已核读公开正文第44页，以“The Kreitman Buddha”称呼本件，指向The Silk Route and the Diamond Path（1982）的图版2。作者用reportedly描述迦毕试来源，本文保留其旧传性质；论文讨论的其他加冠佛像资料不移用至本件。"
         },
         "met-standing": {
           "title": "The Metropolitan Museum of Art：Standing Buddha，2003.593.2",
@@ -2117,9 +2136,28 @@
           "short_title": "另读：造像与发愿",
           "url": "../../images-and-vows/",
           "note": "从供养人、父母与师长的关系并读不同地区的造像题记。"
+        },
+        "catalogue-2026": {
+          "title": "Approaching the Buddha: Transmission and Transformation，2026年，Cat.5",
+          "short_title": "收藏图录，Cat.5",
+          "url": "https://yalebooks.yale.edu/book/9780300286427/approaching-the-buddha/",
+          "note": "尺寸、同类作品与铸造观察据读者提供的Cat.5图录页内容整理；书目与出版信息核对出版社页面。脚注4—7的原书尚未逐一核读，不据此猜填条目页码或作者。网站编号仍为x17。"
+        },
+        "behrendt-2022": {
+          "title": "Kurt A. Behrendt，“Gandhāran Imagery as Remembered by Buddhist Communities across Asia”，2022年",
+          "short_title": "Behrendt，2022",
+          "url": "https://www.academia.edu/79823341/Gandha_ran_Imagery_as_Remembered_by_Buddhist_Communities_across_Asia",
+          "note": "已核读公开正文，重点为北魏弥勒的形式比较，以及犍陀罗、斯瓦特铜像在西藏宗教收藏中的供奉和保存。用作同类造像的历史背景，不移作虚舟本件的旅行记录。"
+        },
+        "met-maitreya": {
+          "title": "The Metropolitan Museum of Art：Buddha Maitreya (Mile)，26.123，北魏太和十年（486）",
+          "short_title": "Met 26.123：486年弥勒",
+          "url": "https://www.metmuseum.org/art/collection/search/42733",
+          "note": "官方记录确认486年、鎏金青铜并留彩绘痕迹、高140.3厘米。Cat.5脚注5引Leidy与Strahan的Wisdom Embodied（2010），cat.4，作为同心环状发纹与衣褶的东亚比较；该书条目编号据Cat.5转引。"
         }
       },
       "bibliography": [
+        "catalogue-2026",
         "bonhams",
         "falk",
         "klimburg",
@@ -2129,7 +2167,9 @@
         "norton",
         "sothebys",
         "christies",
-        "catalogue-mirror"
+        "catalogue-mirror",
+        "behrendt-2022",
+        "met-maitreya"
       ],
       "photo_captions": {
         "1010": "方座正面的点凿铭文、孔洞与左下划痕 · Merton摄；释义依据Falk论文",
@@ -2143,7 +2183,7 @@
         "photo_note": "",
         "paragraphs": [
           {
-            "text": "把邦瀚斯的拍卖照与现场照并看，右前臂断口、左手拈衣的姿态、胸腹U形褶线，以及底座正面小孔和左下划痕逐一吻合。图录记高28厘米，含底座。由这些具体细节，眼前的虚舟像可以接回那件长期以Kreitman Buddha之名参与学术讨论的作品。",
+            "text": "把邦瀚斯的拍卖照与现场照并看，右前臂断口、左手拈衣的姿态、胸腹U形褶线，以及底座正面小孔和左下划痕逐一吻合。拍卖图录记高28厘米，含底座。由这些具体细节，眼前的虚舟像可以接回拍卖记录，以及Falk、Klimburg-Salter讨论的那尊立佛。",
             "sources": [
               "bonhams"
             ]
@@ -2222,7 +2262,11 @@
         "notes": [
           "2018年原始拍品页未显示成交金额，本页只记可核实的估价。1979年买家及拍卖后进入虚舟收藏的具体交接，公开资料仍缺。"
         ]
-      }
+      },
+      "intro_references": [
+        "falk",
+        "klimburg"
+      ]
     },
     {
       "id": "x18",

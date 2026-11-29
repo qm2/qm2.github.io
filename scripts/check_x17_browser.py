@@ -39,6 +39,12 @@ with sync_playwright() as p:
   assert 'Falk' in page.locator('.xz-note-quote + p').inner_text()
   assert page.locator('a[href="../../images-and-vows/"]').count()==1
   assert page.locator('.xz-study-table tbody tr').count()==4
+  assert '28.2 × 9 × 7.4' in page.locator('.xz-facts').inner_text()
+  assert '名称与其收藏史有关' in page.locator('.xz-work-heading').inner_text()
+  assert page.locator('.xz-work-heading .source a').count()==2
+  assert 'Cat.5' in page.locator('#gandhara-comparisons > .source').inner_text()
+  assert 'Met 26.123' in page.locator('#portable-buddha').inner_text()
+  assert page.locator('#study-notes details').count()==4
   if width<650:
    table_width=page.locator('.xz-study-table').bounding_box()['width']
    assert page.locator('.xz-study-table caption').bounding_box()['width']>=table_width-2
