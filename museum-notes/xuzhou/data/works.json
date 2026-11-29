@@ -1992,7 +1992,13 @@
           ]
         },
         {
-          "text": "发纹还把目光引向一组带有遗址线索的同类作品。Cat.5记述，三尊尺寸、整体风格相近的铜佛据传发现于巴基斯坦北部佛教遗址Sahri Bahlol：两尊为螺发，一尊则采用与本件相近的同心环状发纹。作者由此提出，当地可能存在铸造作坊，并推测虚舟像或有相近来源。这里的线索来自一组作品的比较，而非本件已有出土记录。",
+          "text": "本件的年代判断还得到铭文字形与拼写习惯的支持。von Schroeder曾将它定为公元450—550年；Falk重新比较铭文和造型后，倾向将它放在早先“5—7世纪”断代范围的较早一端，为“约6世纪”的判断提供了具体依据。",
+          "references": [
+            "falk-dating"
+          ]
+        },
+        {
+          "text": "发纹还把目光引向一组带有遗址线索的同类作品。Cat.5记述，三尊尺寸、整体风格相近的铜佛据传发现于巴基斯坦北部佛教遗址Sahri Bahlol：两尊为螺发，一尊则采用与本件相近的同心环状发纹。作者由此提出，当地可能存在铸造作坊，并推测虚舟像或有相近来源。",
           "references": [
             "catalogue-2026"
           ]
@@ -2030,7 +2036,7 @@
           ]
         },
         {
-          "text": "Cat.5作者指出，本件背面有较大的铸造缺陷和大量修补，并将它们理解为接近制作时期的修补；西藏保存的一尊同类铜佛也有相似问题。背面因而值得细看：它保存的不只是衣服的延续，还有工匠处理铸造缺陷的痕迹。这是图录的观察与判断；现有斜侧自拍没有清楚呈现背部，修补的具体边界仍需借助更完整的背面影像观看。",
+          "text": "Cat.5作者指出，本件背面有较大的铸造缺陷和大量修补，并将它们理解为接近制作时期的修补；西藏保存的一尊同类铜佛也有相似问题。背面因而值得细看：它保存的不只是衣服的延续，还有工匠处理铸造缺陷的痕迹。这些修补尚需结合更完整的背面照片细看。",
           "references": [
             "catalogue-2026"
           ]
@@ -2075,55 +2081,55 @@
           "title": "Bonhams Hong Kong，Images of Devotion，2018年10月2日，Lot 1：An Inscribed Brass Alloy Figure of Standing Buddha",
           "short_title": "邦瀚斯2018年 Lot 1",
           "url": "https://www.bonhams.com/auction/24777/lot/1/an-inscribed-brass-alloy-figure-of-standing-buddha-ancient-region-of-gandhara-circa-6th-century/",
-          "note": "已直接核读原始拍品页中的尺寸、材料、来源、出版与展览记录，并与现场照片核对正面及斜侧拍卖图。估价为1,500万—2,000万港元；公开页未显示成交金额。"
+          "note": "记载尺寸、材料、收藏来源、出版与展览经历。估价1,500万—2,000万港元；公开页未显示成交金额。"
         },
         "falk": {
-          "title": "Harry Falk，“A standing bronze Buddha in Gupta style from the north-western Himalaya”，ARIRIAB XXI，2018年，17—26页；本件见19—21页",
+          "title": "Harry Falk，“A standing bronze Buddha in Gupta style from the north-western Himalaya”，ARIRIAB XXI，2018年，17—26页；本件见19—22页",
           "short_title": "Falk，2018，19—21页",
           "url": "https://www.academia.edu/36275776/A_standing_bronze_Buddha_in_Gupta_style_from_the_north_western_Himalaya",
-          "note": "已核读公开全文，特别是19页的Kreitman Buddha重释、20页的父母称谓与吉尔吉特写本对读、21页的年代和风格讨论。论文主要对象为另一尊较大的伦敦私人收藏立佛，本页不采用其成分检测、热释光和收藏资料。 作者使用“Kreitman Buddha”作为与收藏史有关的简称，而非统一的正式藏品名称。"
+          "note": "第19页重释本件供养铭文，第20页讨论父母称谓与吉尔吉特写本，第20—22页比较字形、拼写和造型并讨论年代。"
         },
         "klimburg": {
           "title": "Deborah Klimburg-Salter，“Cultural Mobility, a Case Study: the Crowned Buddha of the Kabul Shāh”，载Coins, Art and Chronology II，2010年；本件见44页",
           "short_title": "Klimburg-Salter，2010，44页",
           "url": "https://www.academia.edu/30022581/2010_Cultural_Mobility_a_Case_Study_the_Crowned_Buddha_of_the_Kabul_Sha_h",
-          "note": "已核读公开正文第44页，以“The Kreitman Buddha”称呼本件，指向The Silk Route and the Diamond Path（1982）的图版2。作者用reportedly描述迦毕试来源，本文保留其旧传性质；论文讨论的其他加冠佛像资料不移用至本件。"
+          "note": "第44页称本件为“The Kreitman Buddha”，指向The Silk Route and the Diamond Path（1982）图版2；迦毕试来源以reportedly表述，属于旧传。"
         },
         "met-standing": {
           "title": "The Metropolitan Museum of Art：Standing Buddha，2003.593.2",
           "short_title": "Met 2003.593.2",
           "url": "https://www.metmuseum.org/art/collection/search/72382",
-          "note": "已核对6世纪晚期、黄铜、高33厘米及新田宗一（Muneichi Nitta）2003年赠藏；馆方讨论发纹与可携带金属像的传播作用。图像为Public Domain。"
+          "note": "6世纪晚期，黄铜，高33厘米；Muneichi Nitta于2003年赠藏。馆方讨论发纹及便携金属像的传播作用。图像为Public Domain。"
         },
         "met-halo": {
           "title": "The Metropolitan Museum of Art：Buddha with Radiate Halo and Mandorla，48.66a,b",
           "short_title": "Met 48.66a,b",
           "url": "https://www.metmuseum.org/art/collection/search/39164",
-          "note": "已核对6世纪、黄铜、高29.2厘米及头光、身光的比较说明。图像为Public Domain。"
+          "note": "6世纪，黄铜，高29.2厘米；提供头光与身光的形式比较。图像为Public Domain。"
         },
         "met-combined": {
           "title": "The Metropolitan Museum of Art：Standing Buddha with Radiate Combined Halo，1981.188a,b",
           "short_title": "Met 1981.188a,b",
           "url": "https://www.metmuseum.org/art/collection/search/39165",
-          "note": "已核对约6世纪晚期、黄铜、高33.7厘米；馆方将其作为犍陀罗与北印度笈多造型结合的例子。"
+          "note": "约6世纪晚期，黄铜，高33.7厘米。馆方将其作为犍陀罗与北印度笈多造型结合的例子。"
         },
         "norton": {
           "title": "Norton Simon Museum：Buddha Shakyamuni，M.2010.1.205.S",
           "short_title": "Norton Simon M.2010.1.205.S",
           "url": "https://www.nortonsimon.org/art/detail/M.2010.1.205.S",
-          "note": "已核对5—6世纪、黄铜、高39.7厘米。馆方页面列Pal 2003年卷一第55页、no.23；未据此声称通读该书。"
+          "note": "5—6世纪，黄铜，高39.7厘米；馆方书目列Pal（2003），卷一，第55页、no.23。"
         },
         "sothebys": {
           "title": "Sotheby’s，China / 5000 Years，2025年：A copper alloy figure of Buddha, Ancient Region of Gandhara",
           "short_title": "苏富比2025年比较条目",
           "url": "https://www.sothebys.com/en/buy/auction/2025/china-5000-years-l25215/a-copper-alloy-figure-of-buddha-ancient-region-of",
-          "note": "已核读原页Catalogue note。其“可能不到两打”为拍卖行对所述犍陀罗释迦牟尼铜像群的估计，并非整个西北南亚铜像的存世统计。"
+          "note": "比较条目对犍陀罗释迦牟尼铜像群提出“可能不到两打”的估计。"
         },
         "christies": {
           "title": "Christie’s：A bronze figure of the seated Buddha，Lot 5416579",
           "short_title": "佳士得：Neil Kreitman比较例",
           "url": "https://www.christies.com/lot/lot-5416579",
-          "note": "已核读专文提及Neil Kreitman及新田旧藏立佛的比较；该条目对象是另一尊坐佛，其来源、材料判断及其他细节不移用至本件。"
+          "note": "另一尊坐佛的拍品专文，以Neil Kreitman和新田旧藏立佛作比较。"
         },
         "catalogue-mirror": {
           "title": "Bonhams，Images of Devotion，2018年图录镜像：印刷页10（网页第12页）",
@@ -2141,19 +2147,25 @@
           "title": "Approaching the Buddha: Transmission and Transformation，2026年，Cat.5",
           "short_title": "收藏图录，Cat.5",
           "url": "https://yalebooks.yale.edu/book/9780300286427/approaching-the-buddha/",
-          "note": "尺寸、同类作品与铸造观察据读者提供的Cat.5图录页内容整理；书目与出版信息核对出版社页面。脚注4—7的原书尚未逐一核读，不据此猜填条目页码或作者。网站编号仍为x17。"
+          "note": "尺寸、同类作品与铸造观察据读者提供的Cat.5图录页内容整理；相关原书图版位置见“资料说明”中的转引书目。"
         },
         "behrendt-2022": {
           "title": "Kurt A. Behrendt，“Gandhāran Imagery as Remembered by Buddhist Communities across Asia”，2022年",
           "short_title": "Behrendt，2022",
           "url": "https://www.academia.edu/79823341/Gandha_ran_Imagery_as_Remembered_by_Buddhist_Communities_across_Asia",
-          "note": "已核读公开正文，重点为北魏弥勒的形式比较，以及犍陀罗、斯瓦特铜像在西藏宗教收藏中的供奉和保存。用作同类造像的历史背景，不移作虚舟本件的旅行记录。"
+          "note": "讨论北魏弥勒的形式比较，以及犍陀罗、斯瓦特铜像在西藏宗教收藏中的供奉和保存。"
         },
         "met-maitreya": {
           "title": "The Metropolitan Museum of Art：Buddha Maitreya (Mile)，26.123，北魏太和十年（486）",
           "short_title": "Met 26.123：486年弥勒",
           "url": "https://www.metmuseum.org/art/collection/search/42733",
-          "note": "官方记录确认486年、鎏金青铜并留彩绘痕迹、高140.3厘米。Cat.5脚注5引Leidy与Strahan的Wisdom Embodied（2010），cat.4，作为同心环状发纹与衣褶的东亚比较；该书条目编号据Cat.5转引。"
+          "note": "北魏太和十年（486），鎏金青铜并留彩绘痕迹，高140.3厘米；发纹与衣褶的东亚比较例。"
+        },
+        "falk-dating": {
+          "title": "Harry Falk，“A standing bronze Buddha in Gupta style from the north-western Himalaya”，ARIRIAB XXI，2018年，17—26页；本件见19—22页",
+          "short_title": "Falk，2018，20—22页",
+          "url": "https://www.academia.edu/36275776/A_standing_bronze_Buddha_in_Gupta_style_from_the_north_western_Himalaya",
+          "note": "本件的字形、拼写和造型比较，以及较早断代的理由。"
         }
       },
       "bibliography": [
@@ -2174,7 +2186,7 @@
       "photo_captions": {
         "1010": "方座正面的点凿铭文、孔洞与左下划痕 · Merton摄；释义依据Falk论文",
         "1011": "面容、规则发纹与胸前U形衣褶；左手仍拈着衣缘 · Merton摄",
-        "1012": "斜侧全貌：前伸的手臂、垂落的袈裟与高方座 · Merton摄"
+        "1012": "斜侧现场照片：留意肩后向背面伸出的榫，以及垂落的袈裟、双足与高方座 · Merton摄"
       },
       "history": {
         "id": "kreitman-history",
