@@ -13,7 +13,9 @@ def build():
  d=json.loads((BASE/'data/works.json').read_text());photos=json.loads((BASE/'data/photos.json').read_text());works=d['works'];byid={w['id']:w for w in works}
  photos.update(json.loads((BASE/'data/revisits.json').read_text())['photos'])
  comparisons=json.loads((BASE/'data/x02-comparisons.json').read_text());photos.update(comparisons['photos'])
- study=json.loads((BASE/'data/x07-study.json').read_text());photos.update(study['photos'])
+ studies={}
+ for path in sorted((BASE/'data').glob('x*-study.json')):
+  study=json.loads(path.read_text());studies[study['work_id']]=study;photos.update(study['photos'])
  guide=json.loads((BASE/'data/map-guide.json').read_text());photos.update(guide['photos'])
  def photo(n,caption,prefix='',eager=False,card=False):
   p=photos[n];src=asset_url(prefix+'images/',p['original']);variants=p['variants'];v=variants[0 if card else -1]
@@ -51,6 +53,7 @@ def build():
  (BASE/'map').mkdir(exist_ok=True)
  (BASE/'map/index.html').write_text(shell(guide['title'],map_page(guide,byid,photo),True))
  for w in works:
+  study=studies.get(w['id'])
   out=BASE/w['id'];out.mkdir(exist_ok=True);prefix='../';owned=w['collection']=='mfah-neighbor'
   def aligned_figure(n,caption,classes='',eager=False):
    ratio=photos[n]['width']/photos[n]['height']

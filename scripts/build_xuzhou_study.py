@@ -1,4 +1,4 @@
-"""Render x07's sourced comparisons without adding to the personal inventory."""
+"""Render sourced work comparisons without adding to the personal inventory."""
 from html import escape as e
 
 
@@ -8,9 +8,9 @@ def render(study, photo, references):
             f'<a href="{e(references[k]["url"])}">{e(references[k]["short_title"])} ↗</a>'
             for k in keys) + '</p>' if keys else ''
 
-    s = '<section class="wrap xz-section xz-prose xz-sri-lanka" id="sri-lanka-comparisons"><h2>放在斯里兰卡造像传统中看</h2>'
+    s = '<section class="wrap xz-section xz-prose xz-sri-lanka" id="' + e(study.get('comparison_id', 'sri-lanka-comparisons')) + '"><h2>' + e(study.get('comparison_title', '放在斯里兰卡造像传统中看')) + '</h2>'
     s += '<p>' + e(study['comparison_intro']) + '</p>'
-    s += '<table class="xz-study-table"><caption>五件铜坐佛的比较</caption><thead><tr><th scope="col">作品与收藏</th><th scope="col">年代、材料与高度</th><th scope="col">一起看什么</th></tr></thead><tbody>'
+    s += '<table class="xz-study-table"><caption>' + e(study.get('table_caption', '五件铜坐佛的比较')) + '</caption><thead><tr><th scope="col">作品与收藏</th><th scope="col">年代、材料与高度</th><th scope="col">一起看什么</th></tr></thead><tbody>'
     for row in study['comparisons']:
         r = references[row['reference']]
         s += f'<tr><th scope="row"><a href="{e(r["url"])}">{e(row["title"])} ↗</a><span>{e(row["collection"])}</span></th><td data-label="年代、材料与高度">{e(row["facts"])}</td><td data-label="一起看什么">{e(row["looking"])}</td></tr>'
@@ -18,7 +18,10 @@ def render(study, photo, references):
     for item in study['comparison_images']:
         p = study['photos'][item['photo']]
         s += f'<figure id="{item["photo"]}" style="--figure-ratio:{p["width"]/p["height"]:.8f}">' + photo(item['photo'], item['caption'], '../') + '<figcaption>' + e(item['caption']) + '</figcaption></figure>'
-    s += '</div><h3>更早的石雕坐姿</h3><p>' + e(study['stone']['text']) + '</p>' + refs([study['stone']['reference']]) + '</section>'
+    s += '</div>'
+    if study.get('stone'):
+        s += '<h3>更早的石雕坐姿</h3><p>' + e(study['stone']['text']) + '</p>' + refs([study['stone']['reference']])
+    s += '</section>'
     for section in study['sections']:
         s += f'<section class="wrap xz-section xz-prose" id="{e(section["id"])}"><h2>{e(section["title"])}</h2>'
         for p in section['paragraphs']:

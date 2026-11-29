@@ -1,0 +1,161 @@
+{
+  "work_id": "x17",
+  "photos": {
+    "met-2003-593-2": {
+      "original": "https://images.mertonmuseum.com/museum-notes/xuzhou/x17-comparisons/originals/met-2003-593-2.jpg",
+      "width": 1600,
+      "height": 2000,
+      "sha256": "59cb7f2049f20f139e7ccec7f2561392bb94e53e89dec90450b5862f66614ff3",
+      "variants": [
+        {
+          "file": "https://images.mertonmuseum.com/museum-notes/xuzhou/x17-comparisons/previews/met-2003-593-2-480.webp",
+          "width": 480,
+          "height": 600
+        },
+        {
+          "file": "https://images.mertonmuseum.com/museum-notes/xuzhou/x17-comparisons/previews/met-2003-593-2-960.webp",
+          "width": 960,
+          "height": 1200
+        }
+      ],
+      "photography": "The Metropolitan Museum of Art; not Merton photography",
+      "license": "Public Domain",
+      "source_url": "https://www.metmuseum.org/art/collection/search/72382",
+      "license_evidence": "https://collectionapi.metmuseum.org/public/collection/v1/objects/72382",
+      "download_url": "https://images.metmuseum.org/CRDImages/as/original/DT5648.jpg",
+      "checked": "2026-11-28"
+    },
+    "met-48-66ab": {
+      "original": "https://images.mertonmuseum.com/museum-notes/xuzhou/x17-comparisons/originals/met-48-66ab.jpg",
+      "width": 2000,
+      "height": 2000,
+      "sha256": "20aae3e533c275b911e673a5b7059dd0871766df3ffaa184411bf4da3bfe4685",
+      "variants": [
+        {
+          "file": "https://images.mertonmuseum.com/museum-notes/xuzhou/x17-comparisons/previews/met-48-66ab-480.webp",
+          "width": 480,
+          "height": 480
+        },
+        {
+          "file": "https://images.mertonmuseum.com/museum-notes/xuzhou/x17-comparisons/previews/met-48-66ab-960.webp",
+          "width": 960,
+          "height": 960
+        }
+      ],
+      "photography": "The Metropolitan Museum of Art; not Merton photography",
+      "license": "Public Domain",
+      "source_url": "https://www.metmuseum.org/art/collection/search/39164",
+      "license_evidence": "https://collectionapi.metmuseum.org/public/collection/v1/objects/39164",
+      "download_url": "https://images.metmuseum.org/CRDImages/as/original/DP138051.jpg",
+      "checked": "2026-11-28"
+    }
+  },
+  "comparison_id": "gandhara-comparisons",
+  "comparison_title": "放在约6世纪的铜佛之间看",
+  "table_caption": "四件立佛的观看线索",
+  "comparison_intro": "这尊像的分量，不只在于同类金属像留下得少。具名的供养铭文、人物连同高底座的保存，以及持续数十年的出版和借展记录，使它既能进入造型比较，也能进入人与信仰的历史。下面几件作品尺度相近，适合沿着衣褶、发纹和光背逐一观看。",
+  "comparisons": [
+    {
+      "title": "Standing Buddha（佛立像）",
+      "collection": "Met · 2003.593.2 · 新田旧藏",
+      "facts": "6世纪晚期；黄铜；高33厘米。",
+      "looking": "规则发纹、通肩袈裟与长U形褶线，与虚舟像形成直接比较；再看胸腹衣褶怎样改变方向。",
+      "reference": "met-standing"
+    },
+    {
+      "title": "Buddha with Radiate Halo and Mandorla（具头光与身光的佛像）",
+      "collection": "Met · 48.66a,b",
+      "facts": "6世纪；黄铜；高29.2厘米。",
+      "looking": "尺度与本件接近，头光和身光共同包围身体。光背的轮廓改变了立像与周围空间的关系。",
+      "reference": "met-halo"
+    },
+    {
+      "title": "Standing Buddha with Radiate Combined Halo（具连合光背的佛立像）",
+      "collection": "Met · 1981.188a,b",
+      "facts": "约6世纪晚期；黄铜；高33.7厘米。",
+      "looking": "比较连合光背、较贴身的衣服及身体轮廓；馆方将其视为犍陀罗与笈多造型相结合的例子。",
+      "reference": "met-combined"
+    },
+    {
+      "title": "Buddha Shakyamuni（释迦牟尼佛）",
+      "collection": "Norton Simon · M.2010.1.205.S",
+      "facts": "5—6世纪；黄铜；高39.7厘米。",
+      "looking": "稍大的体量提供另一尺度参照；馆方将这类便携像联系到寺院供养、个人礼拜与朝圣。",
+      "reference": "norton"
+    }
+  ],
+  "comparison_images": [
+    {
+      "photo": "met-2003-593-2",
+      "caption": "佛立像 · Met，2003.593.2 · 高33厘米。比较规则发纹与胸腹之间转折的衣褶。图像：The Metropolitan Museum of Art，Public Domain。",
+      "reference": "met-standing"
+    },
+    {
+      "photo": "met-48-66ab",
+      "caption": "具头光与身光的佛像 · Met，48.66a,b · 高29.2厘米。完整光背提供另一种观看立像的方式。图像：The Metropolitan Museum of Art，Public Domain。",
+      "reference": "met-halo"
+    }
+  ],
+  "sections": [
+    {
+      "id": "portable-buddha",
+      "title": "可以携带的形象，延续中的传统",
+      "paragraphs": [
+        {
+          "text": "金属造像把石雕中厚重的袈裟、立佛的姿态与面貌，带入一种更便于移动的体量。Met把这类像视为犍陀罗造型向其他地区传播的重要载体。对于观看者，几件相近的铜佛也像是一组相互照亮的例子：同样是拈衣，手指可以有不同的伸展；同样是垂褶，胸前的弧线又可以收拢或铺开。",
+          "references": [
+            "met-standing",
+            "met-halo"
+          ]
+        },
+        {
+          "text": "虚舟像尤其值得从衣服看到底座。衣纹留下工匠处理金属表面的能力，铭文则留下供养者对亲人与师长的感念。把这两部分一起读，它便从一种艺术风格的例证，重新成为一次具体供养的见证。",
+          "references": []
+        }
+      ]
+    }
+  ],
+  "notes": [
+    {
+      "title": "铭文读法与文字范围",
+      "paragraphs": [
+        "正文中文为依据Falk释读整理的意译。Yaśonandin指供养比丘，并非由旧译中的by推得的铸像工匠；śākyabhikṣu在这里指佛教比丘，与藏传佛教萨迦派无关。现场展签和拍卖旧译保留于各自原始记录中。",
+        "Falk第19页转述1992年记录：铭文延续至相邻的底座右侧，部分在修整后难以辨读。本页不补写未读出的姓名、寺院、纪年或愿文。关于父母养育之恩的佛教文献及吉尔吉特《药师经》等写本题记，均按Falk的讨论介绍，未声称独立核读这些写本。",
+        "Falk论文以另一尊较大的伦敦立佛为主要对象。文中金属成分、热释光检测及Eilenberg相关收藏史，不是虚舟本件的技术记录。"
+      ],
+      "references": [
+        "falk",
+        "bonhams"
+      ]
+    },
+    {
+      "title": "“少见”的范围与比较的用途",
+      "paragraphs": [
+        "苏富比2025年一件犍陀罗铜佛的条目估计，所述犍陀罗释迦牟尼铜像“可能不到两打”。这是拍卖行对特定作品群的估计，不能作为包括斯瓦特、吉尔吉特和克什米尔造像在内的全球存世统计。",
+        "表中两件Met作品保留光背，比较用于观察造型组合，不据此复原虚舟像原有光背的形式。两张馆方照片采用Public Domain资源，与本站自拍分别署名，不计入亲见作品图录。"
+      ],
+      "references": [
+        "sothebys",
+        "met-halo",
+        "met-combined"
+      ]
+    },
+    {
+      "title": "早期著录与后续查阅入口",
+      "paragraphs": [
+        "以下位置据2018年邦瀚斯图录的Published／Referenced栏整理，原书正文尚未逐一核读：",
+        "Le Roy Davidson、Nick Douglas，The Enlightened Ones in Sacred Buddhist Art，1980年，第16—19页、图版6。",
+        "Ulrich von Schroeder，Indo-Tibetan Bronzes，1981年，第64页、图版5。",
+        "Deborah Klimburg-Salter，The Silk Route and the Diamond Path，1982年，第131页、图版2。",
+        "Elizabeth Errington、Joe Cribb编，Crossroads of Asia，1992年，第209号，第215—217页。Falk参考书目把此条列为Neil Kreitman所写“Buddha on inscribed base”。",
+        "Chandra Reedy，Himalayan Bronzes: Technology, Style, and Choices，1997年，第82页、图版3。",
+        "Pratapaditya Pal，Asian Art at the Norton Simon Museum，第1卷，2003年，第55页。邦瀚斯将其列入引用文献，区别于前述本件专门著录。"
+      ],
+      "references": [
+        "bonhams",
+        "falk",
+        "norton"
+      ]
+    }
+  ]
+}

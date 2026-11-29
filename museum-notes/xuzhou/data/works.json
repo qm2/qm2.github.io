@@ -1949,7 +1949,7 @@
       "region_label": "犍陀罗，今巴基斯坦或阿富汗",
       "date_label": "约6世纪",
       "date_display": "约6世纪",
-      "material_label": "铜合金",
+      "material_label": "铜合金（拍卖图录记黄铜合金）",
       "collection": "xuzhou",
       "main_photo": "1009",
       "label_photo": "1013",
@@ -1973,26 +1973,51 @@
         },
         "independent_full_resolution_label_review": true,
         "visual_review": "all-main-photos-compared; high-risk-details-opened-at-original-resolution",
-        "external_object_record": null
+        "external_object_record": "https://www.bonhams.com/auction/24777/lot/1/an-inscribed-brass-alloy-figure-of-standing-buddha-ancient-region-of-gandhara-circa-6th-century/"
       },
       "research_questions": [
-        "1010底座文字不够清楚，不能编造铭文释读"
+        "底座侧面残文、原供奉地点、1979年以前与2018年以后完整递藏链仍待补充。"
       ],
       "notes": [
         {
-          "text": "衣纹在胸前形成宽大的U形，往下逐渐拉长，覆盖到双腿前。右臂残缺，左手仍牵着衣缘；双足分开站在方台上。比起同地区的灰泥坐佛，这件金属立像的轮廓更紧凑，衣纹也更像沿身体垂下的线。",
-          "kind": "visual-observation",
-          "sources": []
+          "heading": "厚衣之下，身体仍然清楚",
+          "text": "衣纹在胸前形成宽大的U形，往下逐渐拉长，覆盖到双腿前。隆起的褶线之间留有较深的阴影，使袈裟显得有重量；衣服下面，胸部、膝部与分开的双足仍然清楚。右前臂已经残缺，左手还拈着衣缘，手指与布料之间留出小小的空隙。比起同地区的灰泥坐佛，这件金属立像的轮廓更紧凑，垂下的衣褶也更像一道道牵引目光的线。",
+          "references": []
         },
         {
-          "text": "展签将其定为古代犍陀罗约6世纪作品，并提及底座上尚未完全释读的奉献铭文。铭文把一尊独立陈列的佛像重新连到造像者、供养者及其祈愿；现有资料仍不足以补出完整原文和全部人名。",
-          "kind": "label-interpretation",
-          "sources": [
-            "label"
+          "text": "把近照放大，弧形眉线、低垂眼睑和小巧的嘴，比起厚重的袈裟更显凝练；发纹则按规则一层层排列，在额前围出弯曲的边界。MFAH展签把这几种处理放在一起看：衣服承接犍陀罗石雕传统，理想化的面貌联系北印度笈多艺术，发纹又与克什米尔造像相通。Met同类铜佛的说明也联系到斯瓦特。这些交汇，让约6世纪的立佛有了自己的面貌。",
+          "references": [
+            "met-halo",
+            "met-combined"
+          ]
+        },
+        {
+          "heading": "底座上的比丘、父母与老师",
+          "photo": "1010",
+          "text": "佛像下方的高座并不只是托住双足的建筑形体。正面留有点凿的婆罗米字母铭文，文字穿过磨损的表面，讲述了一次供养。Harry Falk在2018年重新讨论这段铭文；依据他的释读，其大意可整理为：",
+          "quote": {
+            "lang": "zh-Hans",
+            "text": "此佛像为佛教比丘Yaśonandin之敬施，与其父母——行至难之事者——以及师长共同供养。",
+            "credit": "依据Falk（2018，第19页）释读整理的中文意译；铭文侧面残缺，此处不作为完整原文。"
+          },
+          "references": [
+            "falk"
+          ]
+        },
+        {
+          "text": "Yaśonandin在这里是供养比丘，śākyabhikṣu说明他的佛教僧人身份。Falk把“行至难之事者”读作对父母的称呼，并联系佛教文献中哺乳、抚养孩子、引导孩子认识世界的辛劳。他还在吉尔吉特写本《药师经》等题记中找到相近表达。",
+          "references": [
+            "falk"
+          ]
+        },
+        {
+          "text": "这样读来，刻在像座上的便不只是一串人名。一位已经出家的僧人，在敬施佛像时仍把父母和教导自己的师长一同带入供养。他所感谢的，不只有宗教上的指引，也包括让自己长大、得以认识世界的照料。再回看本站北朝造像题记中那些为父母、师长发愿的人，便有了一个可以并读的问题：人们怎样借一尊像，安放自己的感念。",
+          "references": [
+            "vows"
           ]
         }
       ],
-      "short": "从通肩衣褶，看到独立的方形座。",
+      "short": "方座上的供养铭文，把一位比丘、他的父母与师长留在同一尊佛像前。",
       "record_note": null,
       "related": [
         "x05",
@@ -2000,8 +2025,8 @@
         "x24"
       ],
       "accession": null,
-      "dimensions": null,
-      "confidence": "现场展签及照片对应已核；独立图录条目未取得",
+      "dimensions": "高28厘米，含底座（据2018年邦瀚斯图录）",
+      "confidence": "现场照片与邦瀚斯2018年Lot 1原图核对为同件；铭文依Falk2018年重释；旧传迦毕试来源未有考古记录",
       "label_original": {
         "region": "Ancient Gandhara, Pakistan or Afghanistan",
         "date": "c. 6th century",
@@ -2019,7 +2044,185 @@
           "reviewed": "2026-10-25"
         }
       ],
-      "visit_date": null
+      "visit_date": null,
+      "intro": [
+        "这尊立佛在学术文献中常以“Kreitman Buddha”出现，与Neil Kreitman收藏及研究相联系。它也是2018年香港邦瀚斯第1号拍品。站在休斯顿展柜前，先看到的是层层垂下的衣褶；把目光移向高底座，才会发现，这里还留着一位供养比丘的名字。"
+      ],
+      "photo_layout": "aligned",
+      "natural_captions": true,
+      "study": "x17",
+      "references": {
+        "bonhams": {
+          "title": "Bonhams Hong Kong，Images of Devotion，2018年10月2日，Lot 1：An Inscribed Brass Alloy Figure of Standing Buddha",
+          "short_title": "邦瀚斯2018年 Lot 1",
+          "url": "https://www.bonhams.com/auction/24777/lot/1/an-inscribed-brass-alloy-figure-of-standing-buddha-ancient-region-of-gandhara-circa-6th-century/",
+          "note": "已直接核读原始拍品页中的尺寸、材料、来源、出版与展览记录，并与现场照片核对正面及斜侧拍卖图。估价为1,500万—2,000万港元；公开页未显示成交金额。"
+        },
+        "falk": {
+          "title": "Harry Falk，“A standing bronze Buddha in Gupta style from the north-western Himalaya”，ARIRIAB XXI，2018年，17—26页；本件见19—21页",
+          "short_title": "Falk，2018，19—21页",
+          "url": "https://www.academia.edu/36275776/A_standing_bronze_Buddha_in_Gupta_style_from_the_north_western_Himalaya",
+          "note": "已核读公开全文，特别是19页的Kreitman Buddha重释、20页的父母称谓与吉尔吉特写本对读、21页的年代和风格讨论。论文主要对象为另一尊较大的伦敦私人收藏立佛，本页不采用其成分检测、热释光和收藏资料。"
+        },
+        "klimburg": {
+          "title": "Deborah Klimburg-Salter，“Cultural Mobility, a Case Study: the Crowned Buddha of the Kabul Shāh”，载Coins, Art and Chronology II，2010年；本件见44页",
+          "short_title": "Klimburg-Salter，2010，44页",
+          "url": "https://www.academia.edu/30022581/2010_Cultural_Mobility_a_Case_Study_the_Crowned_Buddha_of_the_Kabul_Sha_h",
+          "note": "已核读公开正文中关于Kreitman Buddha的段落。作者用reportedly描述迦毕试来源，本文保留其旧传性质。"
+        },
+        "met-standing": {
+          "title": "The Metropolitan Museum of Art：Standing Buddha，2003.593.2",
+          "short_title": "Met 2003.593.2",
+          "url": "https://www.metmuseum.org/art/collection/search/72382",
+          "note": "已核对6世纪晚期、黄铜、高33厘米及新田宗一（Muneichi Nitta）2003年赠藏；馆方讨论发纹与可携带金属像的传播作用。图像为Public Domain。"
+        },
+        "met-halo": {
+          "title": "The Metropolitan Museum of Art：Buddha with Radiate Halo and Mandorla，48.66a,b",
+          "short_title": "Met 48.66a,b",
+          "url": "https://www.metmuseum.org/art/collection/search/39164",
+          "note": "已核对6世纪、黄铜、高29.2厘米及头光、身光的比较说明。图像为Public Domain。"
+        },
+        "met-combined": {
+          "title": "The Metropolitan Museum of Art：Standing Buddha with Radiate Combined Halo，1981.188a,b",
+          "short_title": "Met 1981.188a,b",
+          "url": "https://www.metmuseum.org/art/collection/search/39165",
+          "note": "已核对约6世纪晚期、黄铜、高33.7厘米；馆方将其作为犍陀罗与北印度笈多造型结合的例子。"
+        },
+        "norton": {
+          "title": "Norton Simon Museum：Buddha Shakyamuni，M.2010.1.205.S",
+          "short_title": "Norton Simon M.2010.1.205.S",
+          "url": "https://www.nortonsimon.org/art/detail/M.2010.1.205.S",
+          "note": "已核对5—6世纪、黄铜、高39.7厘米。馆方页面列Pal 2003年卷一第55页、no.23；未据此声称通读该书。"
+        },
+        "sothebys": {
+          "title": "Sotheby’s，China / 5000 Years，2025年：A copper alloy figure of Buddha, Ancient Region of Gandhara",
+          "short_title": "苏富比2025年比较条目",
+          "url": "https://www.sothebys.com/en/buy/auction/2025/china-5000-years-l25215/a-copper-alloy-figure-of-buddha-ancient-region-of",
+          "note": "已核读原页Catalogue note。其“可能不到两打”为拍卖行对所述犍陀罗释迦牟尼铜像群的估计，并非整个西北南亚铜像的存世统计。"
+        },
+        "christies": {
+          "title": "Christie’s：A bronze figure of the seated Buddha，Lot 5416579",
+          "short_title": "佳士得：Neil Kreitman比较例",
+          "url": "https://www.christies.com/lot/lot-5416579",
+          "note": "已核读专文提及Neil Kreitman及新田旧藏立佛的比较；该条目对象是另一尊坐佛，其来源、材料判断及其他细节不移用至本件。"
+        },
+        "catalogue-mirror": {
+          "title": "Bonhams，Images of Devotion，2018年图录镜像：印刷页10（网页第12页）",
+          "short_title": "2018年图录镜像",
+          "url": "https://online.flipbuilder.com/mpdm/krgp/files/basic-html/page12.html",
+          "note": "作为原拍品记录的补充查阅入口。"
+        },
+        "vows": {
+          "title": "本站《造像与发愿：南北朝的佛教信仰》",
+          "short_title": "另读：造像与发愿",
+          "url": "../../images-and-vows/",
+          "note": "从供养人、父母与师长的关系并读不同地区的造像题记。"
+        }
+      },
+      "bibliography": [
+        "bonhams",
+        "falk",
+        "klimburg",
+        "met-standing",
+        "met-halo",
+        "met-combined",
+        "norton",
+        "sothebys",
+        "christies",
+        "catalogue-mirror"
+      ],
+      "photo_captions": {
+        "1010": "方座正面的点凿铭文、孔洞与左下划痕 · Merton摄；释义依据Falk论文",
+        "1011": "面容、规则发纹与胸前U形衣褶；左手仍拈着衣缘 · Merton摄",
+        "1012": "斜侧全貌：前伸的手臂、垂落的袈裟与高方座 · Merton摄"
+      },
+      "history": {
+        "id": "kreitman-history",
+        "title": "从旧照片到今日展柜",
+        "photos": [],
+        "photo_note": "",
+        "paragraphs": [
+          {
+            "text": "把邦瀚斯的拍卖照与现场照并看，右前臂断口、左手拈衣的姿态、胸腹U形褶线，以及底座正面小孔和左下划痕逐一吻合。图录记高28厘米，含底座。由这些具体细节，眼前的虚舟像可以接回那件长期以Kreitman Buddha之名参与学术讨论的作品。",
+            "sources": [
+              "bonhams"
+            ]
+          },
+          {
+            "text": "它的近现代记录里，既有收藏来源，也有书籍出版和博物馆借展。洛杉矶、纽约、华盛顿、剑桥和牛津，是人们曾经看到、研究这尊像的地方；展览让它进入公共视野，也让像座上的文字一次次被重新阅读。",
+            "sources": [
+              "bonhams"
+            ]
+          },
+          {
+            "text": "更早的来处则留在一条旧传中：Klimburg-Salter于2010年提到它据传来自古代迦毕试（Kapiśa）。这条记述提供了继续追查的方向，暂作为旧传来源保留。",
+            "sources": [
+              "klimburg"
+            ]
+          }
+        ],
+        "timeline_title": "收藏、出版与借展记录",
+        "timeline": [
+          {
+            "date": "1979年｜来源记录",
+            "text": "图录记在美国从私人收藏购入，并另列“Private American Trust”（美国私人信托）。",
+            "status": "拍卖来源栏未注明当年买家姓名。",
+            "sources": [
+              "bonhams"
+            ]
+          },
+          {
+            "date": "1980年｜出版",
+            "text": "收入Le Roy Davidson与Nick Douglas编写的The Enlightened Ones in Sacred Buddhist Art，洛杉矶Kreitman Gallery出版，第16—19页、图版6。",
+            "status": "据2018年拍卖图录所列著录。",
+            "sources": [
+              "bonhams"
+            ]
+          },
+          {
+            "date": "1982—1983年｜巡回展览",
+            "text": "参加The Silk Route and the Diamond Path：1982年11月7日至1983年1月2日在UCLA；2月6日至4月3日在纽约亚洲协会；4月28日至6月30日在华盛顿史密森尼国家自然历史博物馆。",
+            "status": "展出记录。",
+            "sources": [
+              "bonhams"
+            ]
+          },
+          {
+            "date": "1992年｜剑桥借展",
+            "text": "10月6日至12月13日，参加菲茨威廉博物馆Crossroads of Asia展览；同名图录第209号讨论本件。",
+            "status": "展出与出版记录。",
+            "sources": [
+              "bonhams"
+            ]
+          },
+          {
+            "date": "1999—2004年｜牛津借展",
+            "text": "借展并陈列于阿什莫林博物馆。",
+            "status": "借展记录。",
+            "sources": [
+              "bonhams"
+            ]
+          },
+          {
+            "date": "2018年10月2日｜香港拍卖",
+            "text": "邦瀚斯Images of Devotion，第1号，题作An Inscribed Brass Alloy Figure of Standing Buddha，约6世纪。估价1,500万—2,000万港元。",
+            "status": "公开拍品记录。",
+            "sources": [
+              "bonhams"
+            ]
+          },
+          {
+            "date": "如今｜休斯顿所见",
+            "text": "虚舟收藏，借展于休斯顿美术馆；本站照片摄于这里。",
+            "status": "据现场展签。",
+            "sources": []
+          }
+        ],
+        "notes_title": "更早的来处与递藏空白",
+        "notes": [
+          "2018年原始拍品页未显示成交金额，本页只记可核实的估价。1979年买家及拍卖后进入虚舟收藏的具体交接，公开资料仍缺。"
+        ]
+      }
     },
     {
       "id": "x18",
