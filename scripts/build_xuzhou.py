@@ -5,11 +5,13 @@ import json,re
 from build_paintings import frame
 from build_xuzhou_map import entry as map_entry, render as map_page
 from museum_assets import asset_url
+from build_xuzhou_comparisons import render as illustrated_comparisons
 ROOT=Path(__file__).resolve().parents[1]
 BASE=ROOT/'museum-notes/xuzhou'
 def build():
  d=json.loads((BASE/'data/works.json').read_text());photos=json.loads((BASE/'data/photos.json').read_text());works=d['works'];byid={w['id']:w for w in works}
  photos.update(json.loads((BASE/'data/revisits.json').read_text())['photos'])
+ comparisons=json.loads((BASE/'data/x02-comparisons.json').read_text());photos.update(comparisons['photos'])
  guide=json.loads((BASE/'data/map-guide.json').read_text());photos.update(guide['photos'])
  def photo(n,caption,prefix='',eager=False,card=False):
   p=photos[n];src=asset_url(prefix+'images/',p['original']);variants=p['variants'];v=variants[0 if card else -1]
@@ -57,7 +59,7 @@ def build():
   epigraph=''
   if w.get('epigraph'):
    q=w['epigraph'];epigraph='<blockquote class="xz-work-epigraph"><p>“'+e(q['text'])+'”</p><footer>——<a href="'+e(q['url'])+'" title="'+e(q['location'])+'">'+e(q['source'])+'</a></footer></blockquote>'
-  b=f'<nav class="breadcrumbs wrap" aria-label="当前位置"><a href="../../">博物馆札记</a><span>/</span><a href="../">虚舟收藏</a><span>/</span><span>{"邻展作品" if owned else e(w["region_label"])}</span></nav><section class="wrap xz-work-heading"><p class="eyebrow">{"MFAH COLLECTION / NEIGHBORING WORK" if owned else "THE XUZHOU COLLECTION"}</p><h1>{e(w["title"])}</h1><p class="xz-original" lang="en">{e(w["original_title"])}</p><p class="subtitle">{e(w["short"])}</p>{epigraph}{personal_intro}</section><section class="wrap xz-work"><figure>{photo(w["main_photo"],w["title"]+" · Merton摄",prefix,True)}<figcaption>{e(w["title"])} · 休斯顿美术馆所见 · 点击放大</figcaption></figure><div class="xz-facts"><dl>'
+  b=f'<nav class="breadcrumbs wrap" aria-label="当前位置"><a href="../../">博物馆札记</a><span>/</span><a href="../">虚舟收藏</a><span>/</span><span>{"邻展作品" if owned else e(w["region_label"])}</span></nav><section class="wrap xz-work-heading"><p class="eyebrow">{"MFAH COLLECTION / NEIGHBORING WORK" if owned else "THE XUZHOU COLLECTION"}</p><h1>{e(w["title"])}</h1><p class="xz-original" lang="en">{e(w.get("catalogue_title",w["original_title"]))}</p><p class="subtitle">{e(w["short"])}</p>{epigraph}{personal_intro}</section><section class="wrap xz-work"><figure>{photo(w["main_photo"],w["title"]+" · Merton摄",prefix,True)}<figcaption>{e(w["title"])} · 休斯顿美术馆所见 · 点击放大</figcaption></figure><div class="xz-facts"><dl>'
   facts=[('地区',w['region_label']),('年代',w['date_display']),('材料',w['material_label']),('收藏','休斯顿美术馆' if owned else '虚舟收藏（私人收藏）'),('观看地点','休斯顿美术馆（MFAH）')]
   if w.get('dimensions'):facts.append(('尺寸',w['dimensions']))
   if w['accession']:facts.append(('馆藏号',w['accession']))
@@ -118,6 +120,9 @@ def build():
     if w.get('photo_layout')=='aligned':b+=aligned_figure(n,cap,'slide').replace('<figure ',f'<figure id="photo-{n}" ',1)
     else:b+=f'<figure class="slide" id="photo-{n}">{photo(n,cap,prefix)}<figcaption>{e(cap)}</figcaption></figure>'
    b+='</div><div class="gallery-thumbs" aria-label="选择照片" hidden></div></section>'
+  if w.get('illustrated_comparisons'):
+   assert w['id']==comparisons['work_id']
+   b+=illustrated_comparisons(comparisons,photo)
   b+='<section class="wrap xz-prose xz-section" id="label"><details><summary>现场展签与原始记录</summary><figure>'+photo(w['label_photo'],w['title']+' · 现场展签',prefix)+'<figcaption>休斯顿美术馆现场展签 · Merton摄</figcaption></figure><dl class="xz-label-record">'+''.join('<div><dt>'+k+'</dt><dd lang="en">'+e(v)+'</dd></div>' for k,v in [('题名',w['original_title']),('地区',w['label_original']['region']),('年代',w['label_original']['date']),('材料',w['label_original']['material'])])+'</dl></details></section>'
   if w.get('comparisons'):
    b+='<section class="wrap xz-prose xz-section" id="comparisons"><h2>放在一起看</h2>'
@@ -140,6 +145,7 @@ def build():
    b='<div class="xz-photo-aligned">'+b+'</div>'
    page=shell(w['title'],b,True).replace('</head>','<link rel="stylesheet" href="../x28.css"></head>')
   else:page=shell(w['title'],b,True)
+  if w.get('illustrated_comparisons'):page=page.replace('</head>','<link rel="stylesheet" href="../x02.css"></head>')
   (out/'index.html').write_text(page)
  # Main index is regenerated before this idempotent insertion.
  home=ROOT/'museum-notes/index.html';s=re.sub(r'<!-- xuzhou-entry -->.*?<!-- /xuzhou-entry -->','',home.read_text(),flags=re.S)

@@ -306,10 +306,10 @@
       "title": "佛陀降魔浮雕",
       "title_status": "reviewed-label-based",
       "original_title": "Relief Panel of Buddha Triumphing over Mara",
-      "region_label": "孟加拉",
+      "region_label": "印度东部或孟加拉国",
       "date_label": "约6—7世纪；展签称笈多时期",
-      "date_display": "约6—7世纪；展签称笈多时期",
-      "material_label": "陶",
+      "date_display": "约6—7世纪",
+      "material_label": "陶塑（terracotta）",
       "collection": "xuzhou",
       "main_photo": "962",
       "label_photo": "965",
@@ -332,22 +332,64 @@
         },
         "independent_full_resolution_label_review": true,
         "visual_review": "all-main-photos-compared; high-risk-details-opened-at-original-resolution",
-        "external_object_record": null
+        "external_object_record": null,
+        "catalogue_review": {
+          "publication": "Approaching the Buddha: Transmission and Transformation",
+          "year": 2026,
+          "entry": 1,
+          "page": 40,
+          "signed": "JC",
+          "reviewed": "2026-11-28"
+        }
       },
       "research_questions": [
-        "不是砂岩；朝代与年代照录并查证，不擅自重定年"
+        "图录所记孟加拉国发现线索的具体遗址与发现经过尚待补充。"
       ],
       "notes": [
         {
-          "text": "中央佛陀的身体几乎完全正对观者，圆形头光和盘坐的双腿稳住画面。周围人物却不断侧身、挥臂、俯仰，枝叶与肢体挤在狭窄边缘。侧面的照片更能看出佛身突出于底板的厚度；这是一件陶塑浮雕。",
-          "kind": "visual-observation",
-          "sources": []
+          "heading": "静坐的中心，翻腾的边缘",
+          "text": "站在这块陶塑前，最先看见的是佛陀的脸。低垂的双眼、圆整的头光与交叠的双腿，在中央围出一个稳定的形体。衣缘从左肩斜斜落下，胸腹的起伏显得柔和。再往外看，身体却忽然扭动起来：有人举臂，有人俯身，树枝从上方穿过，怪异的面孔挤在两侧。佛陀的安静，并非周围没有事情发生，而是在所有动作的包围之中仍然保持端坐。"
         },
         {
-          "text": "馆方将周围人物解释为魔罗及其军队、女儿，题材是佛陀成道前战胜魔罗的诱惑与威胁。右手垂向地面的触地印，关联请大地见证修行功德的故事。泰国和西藏的触地印坐像省去了这一圈叙事人物，单靠手势保留故事的关键。",
-          "kind": "label-interpretation",
-          "sources": [
-            "label"
+          "text": "这些人物各有自己的角色。按现场展签与图录的辨认，持弓的魔罗站在佛陀自身的右侧，也就是观者左侧；他以人的形貌出现，与周围形体怪异的魔军不同。魔罗先用暴力与恐惧威胁，又让女儿以欲望诱惑。雕塑把不同的干扰聚拢到同一个时刻，迫使目光在中央与边缘之间往返。那些张开的手臂与倾斜的头部越是激烈，佛陀低垂的眼神便越清楚。",
+          "references": [
+            "catalogue"
+          ]
+        },
+        {
+          "heading": "座下的小人物，为何如此重要",
+          "text": "故事发生在觉悟之前。魔罗质疑悉达多有什么资格坐在菩提树下、获得觉悟；悉达多于是请大地见证自己历世的慈悲、布施与修行功德。浮雕上，佛陀左手安放膝间，右臂向下垂落。右手末端已经残损，但整体姿态仍提示触地的动作。它把争执从眼前的武力，引向漫长生命中累积的善行。",
+          "references": [
+            "catalogue"
+          ]
+        },
+        {
+          "text": "再把目光移到佛座下方：那里有一具小小的残躯，背向我们，头部已经失去。图录将它辨认为从地中涌出的 Prithvi，大地女神。知道这个名字之后，底部便不再只是支撑主尊的空隙；那位容易略过的小人物，正是应答佛陀呼唤的见证者。上方的不动与下方的出现，构成了这场降魔的转折。",
+          "references": [
+            "catalogue"
+          ]
+        },
+        {
+          "heading": "从正面绕到侧面",
+          "text": "近看佛陀面部，眉弓、眼睑与唇线都清楚地从光中浮出；胸前只用少量衣缘线条，便让衣服贴着身体延伸。侧面照片则显出另一重关系：头部、胸腹和盘起的腿突出于背板，周围的小人物被压在较窄的边缘。深浅不一的塑形，让阴影也参与了构图。陶土在这里既能承受圆润厚实的身体，也能容纳拥挤而细小的动作。"
+        },
+        {
+          "text": "2026年图录把这种理想化的身体与鹿野苑、马图拉等中心的笈多古典造型传统相联系。柔和的体积、清楚的轮廓与安定的比例，共同服务于佛陀专注的状态。作品约属6—7世纪；这里谈的笈多传统，是延续到后来的造型语言。它也帮助我们理解，为什么不同地域、不同信仰的陶塑，仍可能在身体的处理上彼此呼应。",
+          "references": [
+            "catalogue"
+          ]
+        },
+        {
+          "heading": "河流、砖墙与陶土",
+          "text": "这块浮雕高近九十厘米，厚近十八厘米。如此体量，也把观看引向它原本可能置身的建筑世界。图录介绍，印度早期砖造宗教建筑常以陶塑或灰泥板块装饰壁龛；它们让墙面拥有神祇、人物和故事。恒河与布拉马普特拉河的冲积环境提供了丰富的黏土，烧砖与陶塑因此成为理解孟加拉地区建筑和雕塑的重要线索。",
+          "references": [
+            "catalogue"
+          ]
+        },
+        {
+          "text": "据图录记载，本件据称发现于孟加拉国。今天它离开建筑背景，在展柜里单独呈现，我们仍能从正面与侧面读出它为观看安排的层次：先遇见佛陀，再辨认喧动的人群，最后发现座下的大地女神。陶土保存下来的不只是一个获胜的瞬间，也是一种关于力量的解释——威吓没有使他离座，过去的善行成为此刻的回答。",
+          "references": [
+            "catalogue"
           ]
         }
       ],
@@ -359,8 +401,8 @@
         "x21"
       ],
       "accession": null,
-      "dimensions": null,
-      "confidence": "现场展签及照片对应已核；独立图录条目未取得",
+      "dimensions": "高88.4 × 宽52.7 × 厚17.8厘米（据图录）",
+      "confidence": "现场照片、展签及2026年收藏图录Cat. 1，第40页已核对",
       "label_original": {
         "region": "Bengal",
         "date": "Gupta period, c. 6th–7th century",
@@ -376,9 +418,61 @@
           "kind": "photographed-museum-label",
           "photo": "965",
           "reviewed": "2026-10-25"
+        },
+        {
+          "id": "catalogue",
+          "kind": "user-provided-catalogue-page",
+          "catalogue_number": 1,
+          "page": 40,
+          "reviewed": "2026-11-28"
         }
       ],
-      "visit_date": null
+      "visit_date": null,
+      "catalogue_title": "Buddha Maravijaya, Triumphing over Mara",
+      "natural_captions": true,
+      "photo_layout": "aligned",
+      "illustrated_comparisons": true,
+      "photo_captions": {
+        "963": "面容、胸腹与交叠的双腿：中央的安定，与两侧魔军的动作相对 · 原拍近景 · Merton摄",
+        "964": "斜侧面：佛身突出背板，座下背向观者的失首小像为图录所辨的大地女神 · Merton摄"
+      },
+      "reading_notes": [
+        {
+          "title": "年代、地域与图录记录",
+          "paragraphs": [
+            "本页题名英文、地域、年代与尺寸采用2026年图录Cat. 1，第40页；条目末署名JC。原现场展签写Bengal、Gupta period, c. 6th–7th century，原文与照片保留在下方。",
+            "图录所述孟加拉国发现地尚未附具体遗址和发现日期。图录用于比较的陶塑包括金贝尔四臂象头神，以及亚洲协会藏、可能表现罗摩与罗什曼那的两个人物；大都会的克里希纳陶塑是本站另加的观看对照。"
+          ],
+          "references": [
+            "catalogue"
+          ]
+        }
+      ],
+      "references": {
+        "catalogue": {
+          "url": "https://yalebooks.yale.edu/book/9780300286427/approaching-the-buddha/",
+          "title": "JC，Cat. 1，“Buddha Maravijaya, Triumphing over Mara”，载 Approaching the Buddha: Transmission and Transformation，2026，第40页。",
+          "short_title": "图录 Cat. 1，p.40",
+          "note": "休斯顿美术馆出版，耶鲁大学出版社发行；本页据读者提供的图录条目整理。书页仅用于研究。链接为出版社书目。"
+        },
+        "kimbell": {
+          "url": "https://kimbellart.org/collection/ap-198111",
+          "title": "金贝尔艺术博物馆：Four-Armed Ganesha，AP 1981.11",
+          "short_title": "金贝尔藏品记录",
+          "note": "作品身份、年代、尺寸、图像说明与收藏来源；并核对作者现场展签照片。"
+        },
+        "met": {
+          "url": "https://www.metmuseum.org/art/collection/search/38511",
+          "title": "大都会艺术博物馆：Krishna Killing the Horse Demon Keshi，1991.300",
+          "short_title": "Met藏品记录",
+          "note": "作品身份、年代、尺寸及购藏记录。现场展签题名为Krishna Battling the Horse Demon, Keshi；下方动物的解释保留展签中的“可能”。"
+        }
+      },
+      "bibliography": [
+        "catalogue",
+        "kimbell",
+        "met"
+      ]
     },
     {
       "id": "x03",

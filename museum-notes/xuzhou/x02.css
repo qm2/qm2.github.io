@@ -1,0 +1,21 @@
+/* Only loaded by the terracotta reading. Full frames and attached captions. */
+.xz-terracotta-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:3rem;margin-top:2.2rem}
+.xz-terracotta-grid article{min-width:0;line-height:1.9;scroll-margin-top:2rem}
+.xz-terracotta-grid h3{font-size:1.4rem;margin:.4rem 0}
+.xz-terracotta-grid .xz-original{min-height:3.5em}
+.xz-terracotta-media{min-height:440px;display:flex;align-items:center;justify-content:center}
+.xz-terracotta .xz-terracotta-media figure{width:min(100%,calc(360px * var(--comparison-ratio)));margin:0 auto}
+.xz-terracotta figure .photo-open{display:block;padding:0}
+.xz-terracotta figure .image-box{width:100%;max-width:none;margin:0;aspect-ratio:auto;height:auto}
+.xz-terracotta figure img{display:block;width:100%;height:auto;object-fit:contain}
+.xz-terracotta figcaption{position:static;background:transparent;margin:.5rem 0 0;padding:0;font-size:.83rem;line-height:1.7;color:var(--muted);text-align:left}
+.xz-terracotta details{border-top:1px solid var(--line,#d9d0c4);margin:1.2rem 0;padding:1rem 0}
+.xz-terracotta summary{cursor:pointer}
+.xz-terracotta details figure{width:min(100%,350px);margin:1.2rem auto}
+.xz-terracotta .source{font-size:.83rem}
+.xz-terracotta table{width:100%;border-collapse:collapse;table-layout:fixed;margin-top:2.5rem;font-size:.92rem;line-height:1.8}
+.xz-terracotta caption{text-align:left;font-size:1.12rem;margin-bottom:.8rem}
+.xz-terracotta th,.xz-terracotta td{border-bottom:1px solid var(--line,#d9d0c4);padding:.8rem .5rem;text-align:left;vertical-align:top;overflow-wrap:anywhere}
+.xz-terracotta th:nth-child(2),.xz-terracotta td:nth-child(2){width:22%}
+.xz-terracotta th:nth-child(3),.xz-terracotta td:nth-child(3){width:43%}
+@media(max-width:700px){.xz-terracotta-grid{grid-template-columns:1fr;gap:2.4rem}.xz-terracotta-grid .xz-original{min-height:0}.xz-terracotta-media{min-height:0;margin:1.3rem 0}.xz-terracotta .xz-terracotta-media figure{width:min(100%,calc(65vh * var(--comparison-ratio)))}.xz-terracotta table{font-size:.85rem}}

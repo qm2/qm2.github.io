@@ -155,3 +155,11 @@
 生成器增加远程图片路径、独立重访记录、可选的带说明比较链接和折叠书目；旧记录输出保持兼容。x22复用既有按照片实际宽度对齐图注的样式，首页与地图中本件缩略图随主图更新。原27件详情页不变。运行 `python3 scripts/build_xuzhou.py` 与 `python3 scripts/check_xuzhou.py`。独立生成器会经公共frame导入重建中国书画首页，并重插总首页入口；单件更新应检查并保留两处已有专题导航，避免将生成副作用发布。
 
 验证结果：原115张照片与230张衍生图的既有检查、重访映射及资料链接检查通过。Chromium实际检查1440、768、390和320px：主图与两张正文近照的图片／图注左缘及宽度误差小于1px，间距8px；三张图库逐张切换、展开全部、收起、七处图片灯箱与展签、原图加载、键盘关闭、比较链接与x15往返均通过，无横向溢出或脚本错误。桌面主图、手机冠饰与比较栏截图已目视复核。仅x22作品记录改变；此前328个十王相关文件的工作区快照哈希保持不变。
+
+### x02 陶塑细读与其他馆的观看对照（2026-11-28）
+
+- 主记录仍在 `data/works.json`：图录 Cat. 1、p.40 更新地区、尺寸和英文展示题名；`original_title` 与 `label_original` 保留旧展签。条目署名暂用 JC。
+- 两件外馆对照独立存于 `data/x02-comparisons.json`，不纳入虚舟28件作品与专题地图；稳定锚点为 `#kimbell-ganesha` 和 `#met-krishna-keshi`。
+- 四张自拍的原件、480/960px未裁切WebP由 R2 `museum-notes/xuzhou/comparisons/` 提供，原件SHA-256、上传前文件名和实际尺寸保存在对照数据中。拍摄日期为空。图录书页仅留本地研究包，未上传或加入仓库。
+- 新组件 `scripts/build_xuzhou_comparisons.py`，样式 `x02.css` 仅在该页加载；沿用现有照片查看器与图库。原有962—965照片字节、路径及细节锚点不变。
+- 构建：`python3 scripts/build_museum.py`；检查：`python3 scripts/check_xuzhou.py`、`python3 scripts/check_xiangtangshan.py`、`python3 scripts/check_x02_browser.py [预览站点地址]`。浏览器检查1440、768、390px、图库切换/展开全部、照片与展签放大、键盘和无JS阅读；截图输出 `/tmp/x02-review/`。

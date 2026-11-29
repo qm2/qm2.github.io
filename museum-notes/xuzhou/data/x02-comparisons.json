@@ -1,0 +1,162 @@
+{
+  "work_id": "x02",
+  "title": "陶土中的神与佛：三次观看",
+  "intro": "在金贝尔与纽约大都会，我还看过两件较早的印度陶塑。一件正是虚舟图录举出的比较作品，另一件来自自己的观看记忆。它们让陶土塑造身体、组织故事的不同办法变得更清楚。",
+  "photos": {
+    "kimbell-ganesha-object": {
+      "original": "https://images.mertonmuseum.com/museum-notes/xuzhou/comparisons/originals/kimbell-ganesha-object.jpeg",
+      "width": 1536,
+      "height": 1152,
+      "sha256": "ef7eb9c834bbf26f5ef5b061132fb07fd7939dc92db7cc4b0d19b3b7d8c57ded",
+      "photographer": "Merton",
+      "visit_date": null,
+      "variants": [
+        {
+          "file": "https://images.mertonmuseum.com/museum-notes/xuzhou/comparisons/kimbell-ganesha-object-480.webp",
+          "width": 480,
+          "height": 360
+        },
+        {
+          "file": "https://images.mertonmuseum.com/museum-notes/xuzhou/comparisons/kimbell-ganesha-object-960.webp",
+          "width": 960,
+          "height": 720
+        }
+      ],
+      "original_filename": "1EF62A02-FC7A-4E5F-80E8-8E6A1D99DE2D.jpeg"
+    },
+    "kimbell-ganesha-label": {
+      "original": "https://images.mertonmuseum.com/museum-notes/xuzhou/comparisons/originals/kimbell-ganesha-label.jpeg",
+      "width": 1152,
+      "height": 1536,
+      "sha256": "70aa99c63586a1999f4812da8f0194429ca79e481297c23aeef04d5c8766e536",
+      "photographer": "Merton",
+      "visit_date": null,
+      "variants": [
+        {
+          "file": "https://images.mertonmuseum.com/museum-notes/xuzhou/comparisons/kimbell-ganesha-label-480.webp",
+          "width": 480,
+          "height": 640
+        },
+        {
+          "file": "https://images.mertonmuseum.com/museum-notes/xuzhou/comparisons/kimbell-ganesha-label-960.webp",
+          "width": 960,
+          "height": 1280
+        }
+      ],
+      "original_filename": "2469367A-A3E5-4FC7-88AD-1A12F5CF8945.jpeg"
+    },
+    "met-krishna-keshi-object": {
+      "original": "https://images.mertonmuseum.com/museum-notes/xuzhou/comparisons/originals/met-krishna-keshi-object.jpeg",
+      "width": 1152,
+      "height": 1536,
+      "sha256": "61965ce4cf949cfb7f2e53a4278c72b9eb5b5bb213942113c6cf58b6e64d4bec",
+      "photographer": "Merton",
+      "visit_date": null,
+      "variants": [
+        {
+          "file": "https://images.mertonmuseum.com/museum-notes/xuzhou/comparisons/met-krishna-keshi-object-480.webp",
+          "width": 480,
+          "height": 640
+        },
+        {
+          "file": "https://images.mertonmuseum.com/museum-notes/xuzhou/comparisons/met-krishna-keshi-object-960.webp",
+          "width": 960,
+          "height": 1280
+        }
+      ],
+      "original_filename": "39B9B31E-1230-443F-9560-003DF906E127.jpeg"
+    },
+    "met-krishna-keshi-label": {
+      "original": "https://images.mertonmuseum.com/museum-notes/xuzhou/comparisons/originals/met-krishna-keshi-label.jpeg",
+      "width": 1152,
+      "height": 1536,
+      "sha256": "2c5d8058a39994081005b70e4fc510038998fc480b9a46776bb646aff3d781f9",
+      "photographer": "Merton",
+      "visit_date": null,
+      "variants": [
+        {
+          "file": "https://images.mertonmuseum.com/museum-notes/xuzhou/comparisons/met-krishna-keshi-label-480.webp",
+          "width": 480,
+          "height": 640
+        },
+        {
+          "file": "https://images.mertonmuseum.com/museum-notes/xuzhou/comparisons/met-krishna-keshi-label-960.webp",
+          "width": 960,
+          "height": 1280
+        }
+      ],
+      "original_filename": "F1B0B12B-6DE7-4E26-9E94-B769DDD99104.jpeg"
+    }
+  },
+  "items": [
+    {
+      "id": "kimbell-ganesha",
+      "title": "四臂象头神",
+      "english_title": "Four-Armed Ganesha",
+      "museum": "金贝尔艺术博物馆",
+      "city": "沃思堡",
+      "date": "5—6世纪",
+      "region": "印度北方邦，笈多时期",
+      "medium": "陶塑浮雕",
+      "dimensions": "49.1 × 67.9 × 20.6厘米",
+      "accession": "AP 1981.11",
+      "photo": "kimbell-ganesha-object",
+      "label": "kimbell-ganesha-label",
+      "caption": "四臂象头神：圆腹、展开的手臂与胸前的蛇 · 金贝尔艺术博物馆 · Merton摄",
+      "source": "https://kimbellart.org/collection/ap-198111",
+      "paragraphs": [
+        "图录直接举出金贝尔这件象头神，与虚舟陶塑相比较。它的力量先从身体里显出来：鼓起的圆腹压住画面中心，粗壮的四臂向两边展开，大耳与弯曲的象鼻又把视线带回面部。虚舟佛陀用端坐建立稳定，这件则以饱满、向外伸展的体积占据空间。",
+        "象头神是湿婆与帕尔瓦蒂之子，受到移除障碍、带来福祉的祈求。胸前的蛇也联系着湿婆的形象；手中持物已有残损。贴近看这些圆转的肢体，容易理解陶土怎样把神圣的力量塑成一种可感的重量。"
+      ],
+      "collection_note": "1981年由金贝尔艺术基金会购藏；馆方公开来源列此前经手者为伦敦 Colnaghi Oriental。",
+      "label_title": "Four-Armed Ganesha",
+      "record_type": "external_viewing_comparison",
+      "part_of_xuzhou_collection": false,
+      "viewed_at": "金贝尔艺术博物馆",
+      "visit_date": null
+    },
+    {
+      "id": "met-krishna-keshi",
+      "title": "克里希纳与马魔凯施搏斗",
+      "english_title": "Krishna Killing the Horse Demon Keshi",
+      "museum": "纽约大都会艺术博物馆",
+      "city": "纽约",
+      "date": "5世纪",
+      "region": "印度北方邦，笈多时期",
+      "medium": "陶塑",
+      "dimensions": "53.3 × 40.6 × 10.8厘米",
+      "accession": "1991.300",
+      "photo": "met-krishna-keshi-object",
+      "label": "met-krishna-keshi-label",
+      "caption": "克里希纳与马魔凯施搏斗：上方搏斗，下方横卧着一匹小马 · 纽约大都会艺术博物馆 · Merton摄",
+      "source": "https://www.metmuseum.org/art/collection/search/38511",
+      "paragraphs": [
+        "我把在大都会看过的这件也放进对照。克里希纳是毗湿奴的化身，这里正在制服化作马形的凯施。抬起的腿、扭转的腰与伸入马口的手臂，把力量连成一条斜线；马魔圆睁的眼和张开的嘴，又将搏斗的紧张集中到两张相向的脸之间。",
+        "下方横卧的小马，按现场展签的解释，可能表现已经死去的凯施。一块陶板便容纳了交战与结局。再回看虚舟浮雕，外围人物同样翻腾，主尊却始终端坐：一种以身体的行动呈现胜利，另一种让胜利显现在不动之中。"
+      ],
+      "collection_note": "1991年购藏，购藏资金来自 Florence 与 Herbert Irving 的捐赠（Purchase, Florence and Herbert Irving Gift, 1991）。",
+      "label_title": "Krishna Battling the Horse Demon, Keshi",
+      "record_type": "external_viewing_comparison",
+      "part_of_xuzhou_collection": false,
+      "viewed_at": "纽约大都会艺术博物馆",
+      "visit_date": null
+    }
+  ],
+  "table": [
+    [
+      "佛陀降魔",
+      "约6—7世纪",
+      "正面的稳定，与外围人物的翻腾"
+    ],
+    [
+      "四臂象头神",
+      "5—6世纪",
+      "圆腹与展开的肢体，饱满的高浮雕"
+    ],
+    [
+      "克里希纳与马魔凯施搏斗",
+      "5世纪",
+      "人兽交错的斜向动作，同板并置前后情节"
+    ]
+  ]
+}
