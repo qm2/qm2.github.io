@@ -1,0 +1,180 @@
+{
+  "work_id": "x07",
+  "photos": {
+    "met-2009-60": {
+      "original": "https://images.mertonmuseum.com/museum-notes/xuzhou/x07-comparisons/originals/met-2009-60.jpg",
+      "width": 2912,
+      "height": 3880,
+      "sha256": "5013c47cfff43923a644e04e694009cee4a683655ae5963446749c219a582c66",
+      "variants": [
+        {
+          "file": "https://images.mertonmuseum.com/museum-notes/xuzhou/x07-comparisons/previews/met-2009-60-480.webp",
+          "width": 480,
+          "height": 640
+        },
+        {
+          "file": "https://images.mertonmuseum.com/museum-notes/xuzhou/x07-comparisons/previews/met-2009-60-960.webp",
+          "width": 960,
+          "height": 1279
+        }
+      ],
+      "photography": "museum open-access reference image; not Merton photography",
+      "source_url": "https://www.metmuseum.org/art/collection/search/74832",
+      "download_url": "https://images.metmuseum.org/CRDImages/as/original/DP210601.jpg",
+      "license": "Public Domain",
+      "license_evidence": "https://collectionapi.metmuseum.org/public/collection/v1/objects/74832",
+      "checked": "2026-11-28"
+    },
+    "cleveland-1958-333": {
+      "original": "https://images.mertonmuseum.com/museum-notes/xuzhou/x07-comparisons/originals/cleveland-1958-333.jpg",
+      "width": 3400,
+      "height": 3209,
+      "sha256": "54870e219654200b0d7cf6e509fc7fd9f7d2e1668d8c38be02777e860a1c8f15",
+      "variants": [
+        {
+          "file": "https://images.mertonmuseum.com/museum-notes/xuzhou/x07-comparisons/previews/cleveland-1958-333-480.webp",
+          "width": 480,
+          "height": 453
+        },
+        {
+          "file": "https://images.mertonmuseum.com/museum-notes/xuzhou/x07-comparisons/previews/cleveland-1958-333-960.webp",
+          "width": 960,
+          "height": 906
+        }
+      ],
+      "photography": "museum open-access reference image; not Merton photography",
+      "source_url": "https://www.clevelandart.org/art/1958.333",
+      "download_url": "https://openaccess-cdn.clevelandart.org/1958.333/1958.333_print.jpg",
+      "license": "CC0",
+      "license_evidence": "https://openaccess-api.clevelandart.org/api/artworks/?accession_number=1958.333",
+      "checked": "2026-11-28"
+    }
+  },
+  "comparison_intro": "这尊像高40厘米，比下面此次核对的五件铜坐佛更有体量。约8—9世纪的年代、嵌水晶的眼睛，以及正背两面精细的衣纹，使它成为观察斯里兰卡早期铜佛的重要例子。把几件作品放在一起，既能看见相近的宽肩、薄衣与坐姿，也能辨出不同的手势、衣缘和铸造处理。",
+  "comparisons": [
+    {
+      "title": "Veheragala坐佛",
+      "collection": "科伦坡国家博物馆",
+      "facts": "9世纪；高33.5厘米；鎏金铜，实心铸造，嵌水晶眼。",
+      "looking": "年代、禅定姿态、披衣和嵌眼最适合与本件相照。东京国立博物馆是2008年的借展机构。",
+      "reference": "tnm"
+    },
+    {
+      "title": "Buddha Expounding the Dharma（说法佛）",
+      "collection": "Met · 2009.60",
+      "facts": "8世纪末；高26.7厘米；铜合金。",
+      "looking": "看面貌、胸肩与贴身薄衣，眼窝也曾有嵌饰。右手举起说法，与虚舟像的禅定印不同。",
+      "reference": "met"
+    },
+    {
+      "title": "Buddha Shakyamuni（释迦牟尼佛）",
+      "collection": "LACMA · M.76.54",
+      "facts": "7—8世纪；高27.94厘米；黄铜（？），馆方作Brass (?)。",
+      "looking": "衣服主要靠少量衣缘交代，处理更简约。馆方认为头顶较大的火焰饰是后加的。",
+      "reference": "lacma"
+    },
+    {
+      "title": "Sakyamuni Buddha（释迦牟尼佛）",
+      "collection": "Cleveland · 1958.333",
+      "facts": "7—8世纪；高8.3厘米；青铜。",
+      "looking": "小型佛像同样以展开的双膝支撑上身。可以比较面部、身体比例，以及较少的衣纹。",
+      "reference": "cleveland"
+    },
+    {
+      "title": "Kronos旧藏禅定佛",
+      "collection": "旧藏与展览记录见Carlton Rochell",
+      "facts": "约7世纪；高8.9厘米；铜合金。",
+      "looking": "经Spink，1980年代初进入Kronos收藏；曾在Met的1984—1985年《The Flame and the Lotus》展览展出，并用于图录封面，属于借展作品。",
+      "reference": "kronos"
+    }
+  ],
+  "comparison_images": [
+    {
+      "photo": "met-2009-60",
+      "caption": "说法佛 · Met，2009.60 · 高26.7厘米。右手说法，左手留在膝间；薄衣随身体起伏。图像：The Metropolitan Museum of Art，Public Domain。",
+      "reference": "met"
+    },
+    {
+      "photo": "cleveland-1958-333",
+      "caption": "释迦牟尼佛 · Cleveland，1958.333 · 高8.3厘米。双手作禅定姿态，膝部展开，衣缘简省。图像：Cleveland Museum of Art，CC0。",
+      "reference": "cleveland"
+    }
+  ],
+  "stone": {
+    "text": "再往前看，Norton Simon的5—6世纪白云石禅定佛（P.1999.10.3，高47厘米）用更简练的形体表现安坐的身体。它让人看见较早的石雕传统，也提醒我们：相近的姿态，可以在不同材料里获得很不一样的重量与表面。",
+    "reference": "norton"
+  },
+  "sections": [
+    {
+      "id": "crystal-eyes",
+      "title": "水晶眼与开眼仪式",
+      "paragraphs": [
+        {
+          "text": "眼睛不仅改变一尊像的面貌，也关系到信众怎样面对它。Richard Gombrich在1966年发表的斯里兰卡田野研究中，记下了一次1965年的开眼仪式：吉时定在清晨6:04，工匠背向佛像，借助镜子为眼睛落笔，避免直接迎向新绘出的目光。绘眼是制作接近完成的一刻，也把工匠、仪式与礼拜者的期待连在一起。",
+          "references": [
+            "gombrich",
+            "gombrich-full"
+          ]
+        },
+        {
+          "text": "这是近现代仪式的记录。回到眼前这尊古代铜佛，水晶的明亮让我们更容易理解，为什么眼睛会受到如此郑重的对待：它使一个已经塑成的面容，有了可以与人相接的视线。",
+          "references": []
+        }
+      ]
+    },
+    {
+      "id": "collecting-comparison",
+      "title": "另一尊小佛的收藏旅程",
+      "paragraphs": [
+        {
+          "text": "早期斯里兰卡铜佛也进入了彼此相连的收藏网络。佳士得记录的一尊8—9世纪禅定佛只有13.7厘米高：1964年前为J. R. Belmont收藏，后来经安思远，至迟在1977年前进入Christian Humann的泛亚洲收藏。它于2007年9月21日在纽约佳士得以第105号拍卖，随后进入新泽西私人收藏，2014年3月19日又以第1095号释出。",
+          "references": [
+            "christies"
+          ]
+        },
+        {
+          "text": "拍卖档案还将它联系到Pal的《The Sensuous Immortals》（1978年，第154页、图91a）。从旧藏、展览出版到再次拍卖，这件小佛留下了一条可以追溯的近现代经历。虚舟像的早期来路，目前还没有这样连贯的记录；两件作品在这里相遇，是收藏史的比较。",
+          "references": [
+            "christies"
+          ]
+        }
+      ]
+    }
+  ],
+  "notes": [
+    {
+      "title": "本件记录与查阅范围",
+      "paragraphs": [
+        "作品资料采用读者提供的2026年收藏图录Cat. 8：约8—9世纪，铜合金、嵌水晶，40 × 35.6 × 18.4厘米；现场展签记8世纪，材料作Bronze with inlaid crystal，原文保留在上方展签中。",
+        "图录脚注11引Dr. Anna Bennett于2017年12月12日为本件所作的保护修复报告，公开全文尚未找到。这是报告日期，并非购藏日期；她与2016年论文作者K. A. Anusha Kasthuri是不同研究者。更早的旧藏、拍卖及出土记录仍待补充。图录关于战乱中埋藏佛像的叙述作为历史背景保留，未据此补写本件发现经过。"
+      ],
+      "references": [
+        "catalogue"
+      ]
+    },
+    {
+      "title": "铜佛怎样铸成：比较研究能告诉我们什么",
+      "paragraphs": [
+        "Kasthuri的2016年研究考察30件斯里兰卡铜合金像：Met的25件及斯里兰卡考古部门的5件。失蜡法以蜡模形成造型，包覆铸型、排出蜡后浇入金属；空心像还需内芯留出腹腔。研究指出，同一时期既有实心铸造，也有空心铸造，体量不能单独决定铸法。",
+        "这项研究不包含虚舟本件。比较表中的Veheragala坐佛依东京借展档案记为实心，Met的2009.60则列在论文的空心铸像讨论中。本件内部结构及嵌眼状况，仍需专门技术报告来回答。"
+      ],
+      "references": [
+        "kasthuri",
+        "tnm"
+      ]
+    },
+    {
+      "title": "旧著录、成交记录与比较图",
+      "paragraphs": [
+        "1992年von Schroeder著作的页码均为Cat. 8转引的比较资料，不代表虚舟像已在该书发表；本次核对了出版信息，未通读两部von Schroeder专著。",
+        "佳士得2014年Lot 1095页面所载成交金额为100,000美元，属于前述13.7厘米的比较作品。该拍品所引Pal书页未直接核读。",
+        "本页两张外馆比较图分别来自Met的Public Domain与Cleveland的CC0开放资源，均保留完整画面，可点击查看高清；其余比较作品通过来源链接观看。它们不计入本站亲见作品与自拍数量。"
+      ],
+      "references": [
+        "schroeder1992",
+        "schroeder1990",
+        "christies"
+      ]
+    }
+  ]
+}

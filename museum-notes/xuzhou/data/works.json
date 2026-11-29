@@ -799,9 +799,9 @@
       "title_status": "reviewed-label-based",
       "original_title": "Buddha in Seated Meditation",
       "region_label": "斯里兰卡",
-      "date_label": "阿努拉德普勒时期，8世纪",
-      "date_display": "阿努拉德普勒时期，8世纪",
-      "material_label": "青铜、嵌水晶",
+      "date_label": "约8—9世纪",
+      "date_display": "阿努拉德普勒时期，约8—9世纪",
+      "material_label": "铜合金，嵌水晶",
       "collection": "xuzhou",
       "main_photo": "980",
       "label_photo": "983",
@@ -827,23 +827,32 @@
         "external_object_record": null
       },
       "research_questions": [
-        "保留inlaid crystal的材料区别"
+        "本件2017年Anna Bennett保护报告全文及更早递藏、出土记录。"
       ],
       "notes": [
         {
-          "text": "正面最先显出的，是宽肩与收束的腰，以及平稳铺开的双腿。薄衣几乎贴住身体，左肩下方的细褶一层层落向腹部。转到背面，衣纹仍沿肩胛向下排列；侧面又能看清胸部与背部的曲线。",
-          "kind": "visual-observation",
-          "sources": []
+          "heading": "身体怎样安坐下来",
+          "text": "先看肩，再看腰和双膝：宽阔的肩部向下收束，到了盘起的双腿，又重新展开。胸口略向前挺，背部轻轻内收；展签把这样的胸背关系联系到深而稳定的呼吸。身体因此有了支撑，也留着舒展的余地。右腿叠在左腿上，正面主要看见右脚脚底，这是图录所称的vīrāsana坐姿。双手叠置在膝间，掌心朝上作禅定印，手与腿一起把目光带回身体中央。",
+          "references": [
+            "catalogue"
+          ]
         },
         {
-          "text": "馆方记录眼部嵌有水晶。与金属身体不同的材料，把光引到眼睛所在的位置；照片里低垂的双眼，因此值得单独放大看。展签将作品定为斯里兰卡阿努拉德普勒时期、8世纪，并把展开的胸部和略内收的背部，与禅定时的呼吸姿态联系起来。",
-          "kind": "label-interpretation",
-          "sources": [
-            "label"
+          "heading": "薄衣从前胸绕到背后",
+          "text": "衣服很薄，胸腹与双腿的体量清楚地透出来，却没有省略衣纹。细密的褶线从左肩经过胸腹，在裸露的右胸下接成一道道弧线。左肩折叠衣片的末端，在腹部上方微微翻卷；从侧面看，衣片有了离开身体的厚度。绕到背后，垂下的衣片与横过背部的褶线仍然细致，肩胛的起伏也被保留下来。这尊像的背面值得单独停留，不只是正面的延续。",
+          "references": [
+            "catalogue"
+          ]
+        },
+        {
+          "heading": "眼睛里的一点光",
+          "text": "低垂的双眼嵌着水晶。现场照片里，金属表面铺开较柔和的亮面，眼部却聚起更集中的光；眼睑压低了视线，嵌石又让这道视线没有完全隐去。与胸前连续的衣纹相比，眼睛只占很小一处，却能使人在面前停得更久。",
+          "references": [
+            "catalogue"
           ]
         }
       ],
-      "short": "水晶眼、贴身薄衣与背面的衣纹。",
+      "short": "宽肩与薄衣托住安静的坐姿，水晶眼在金属面容中接住光。",
       "record_note": null,
       "related": [
         "x05",
@@ -851,8 +860,8 @@
         "x23"
       ],
       "accession": null,
-      "dimensions": null,
-      "confidence": "现场展签及照片对应已核；独立图录条目未取得",
+      "dimensions": "40 × 35.6 × 18.4厘米（据收藏图录）",
+      "confidence": "现场展签及照片已核；Cat. 8基本信息及脚注据读者提供的研究摘录整理",
       "label_original": {
         "region": "Sri Lanka",
         "date": "Anuradhapura period, 8th century",
@@ -870,7 +879,111 @@
           "reviewed": "2026-10-25"
         }
       ],
-      "visit_date": null
+      "visit_date": null,
+      "catalogue_title": "Buddha in Meditation",
+      "catalogue_number": "Cat. 8",
+      "photo_layout": "aligned",
+      "natural_captions": true,
+      "study": "x07",
+      "references": {
+        "catalogue": {
+          "title": "Approaching the Buddha: Transmission and Transformation，MFAH出版、Yale University Press发行，2026年，Cat. 8，Buddha in Meditation",
+          "short_title": "收藏图录 Cat. 8",
+          "url": "https://yalebooks.yale.edu/book/9780300286427/approaching-the-buddha/",
+          "note": "本件的尺寸、约8—9世纪断代及图录脚注依据读者提供的研究摘录整理；出版社页面用于核对书目信息。未取得条目原页，不补填页码或作者。网站编号仍为x07。"
+        },
+        "tnm": {
+          "title": "东京国立博物馆：The Cultural Heritage of Sri Lanka，2008年借展档案",
+          "short_title": "东京2008年展览档案",
+          "url": "https://www.tnm.jp/modules/r_free_page/index.php?id=625&lang=en",
+          "note": "直接核对科伦坡国家博物馆坐佛的年代、实心铸造、嵌水晶眼及33.5厘米高度。档案将地点拼作Veragala Sirisangabo Vihara, Allavava。"
+        },
+        "met": {
+          "title": "The Metropolitan Museum of Art：Buddha Expounding the Dharma，2009.60",
+          "short_title": "Met 2009.60",
+          "url": "https://www.metmuseum.org/art/collection/search/74832",
+          "note": "直接核对馆藏记录；眼部原有嵌饰，馆方提出宝石或水晶的可能。图像为馆方开放资源（Public Domain）。"
+        },
+        "lacma": {
+          "title": "LACMA：Buddha Shakyamuni，M.76.54",
+          "short_title": "LACMA M.76.54",
+          "url": "https://collections.lacma.org/object/6581",
+          "note": "直接核对馆方的Brass (?)、尺寸及头顶火焰后加的说明。"
+        },
+        "cleveland": {
+          "title": "Cleveland Museum of Art：Sakyamuni Buddha，1958.333",
+          "short_title": "Cleveland 1958.333",
+          "url": "https://www.clevelandart.org/art/1958.333",
+          "note": "官网材料为bronze，本文作青铜；图像依馆方CC0开放授权使用。"
+        },
+        "kronos": {
+          "title": "Carlton Rochell：Buddha，Kronos旧藏禅定佛",
+          "short_title": "Kronos旧藏公开记录",
+          "url": "https://www.carltonrochell.com/artworks-items/buddha",
+          "note": "直接阅读艺术商公开记录中的尺寸、来源、1984—1985年Met展出及图录封面信息；未核读1984年图录全文。"
+        },
+        "norton": {
+          "title": "Norton Simon Museum：Buddha，P.1999.10.3",
+          "short_title": "Norton Simon P.1999.10.3",
+          "url": "https://www.nortonsimon.org/art/detail/P.1999.10.3/",
+          "note": "直接核对5—6世纪、白云石及47厘米高度。"
+        },
+        "christies": {
+          "title": "Christie’s：A bronze figure of Buddha，纽约，2014年3月19日，Lot 1095",
+          "short_title": "佳士得2014年 Lot 1095",
+          "url": "https://www.christies.com/en/lot/lot-5776100",
+          "note": "直接核对拍品尺寸、来源、Pal著录及官方页面内的成交数据（USD 100,000）。1978年书中第154页、图91a为拍卖档案所引，并非本站直接核读的原书。"
+        },
+        "gombrich": {
+          "title": "Richard Gombrich，“The Consecration of a Buddhist Image”，The Journal of Asian Studies 26(1)，1966年，23—36页",
+          "short_title": "Gombrich，1966，25、28、36页",
+          "url": "https://www.cambridge.org/core/journals/journal-of-asian-studies/article/abs/consecration-of-a-buddhist-image/ED0FEE38DACC3F52B6BEEA2666115DFE",
+          "note": "出版社页面提供摘要及书目信息；另核读下列作者研究档案中的论文全文，特别是绘眼、仪式告示与现场观察。"
+        },
+        "gombrich-full": {
+          "title": "Gombrich论文全文｜Oxford Centre for Buddhist Studies档案",
+          "short_title": "Gombrich论文全文",
+          "url": "https://ocbs.org/wp-content/uploads/2017/04/1966-The-Consecration-of-a-Buddhist-Image-The-Journal-of-Asian-Studies-vol-XXVI-No.-1-pp.-23-36.pdf",
+          "note": "第28页记1965年6月30日仪式的吉时为清晨6:04；第25、36页讨论及记录借镜绘眼。"
+        },
+        "kasthuri": {
+          "title": "K. A. Anusha Kasthuri，“Preliminary Investigation of Sri Lankan Copper-alloy Statues”，STAR: Science & Technology of Archaeological Research 2(2)，2016年，159—176页，DOI:10.1080/20548923.2016.1209055",
+          "short_title": "Kasthuri，2016",
+          "url": "https://www.academia.edu/35964373/Preliminary_Investigation_of_Sri_Lankan_Copper_alloy_Statues",
+          "note": "核对公开全文中的研究范围、铸造讨论与表格：30件造像，包括Met的25件和斯里兰卡考古部门的5件；未包含虚舟本件。"
+        },
+        "schroeder1992": {
+          "title": "Ulrich von Schroeder，The Golden Age of Sculpture in Sri Lanka，1992年",
+          "short_title": "von Schroeder，1992",
+          "url": "https://visualdharma-publications.com/books/golden-age-of-sculpture-in-sri-lanka/",
+          "note": "核对出版信息，未通读原书。Cat. 8转引第33页的坐姿、第44—45页的莲座与衣纹、第46—49页的阿努拉德普勒考古博物馆三尊铜佛、第52—53页的水晶眼与面貌比较；此处为图录转引，不表示本件已在1992年出版。"
+        },
+        "schroeder1990": {
+          "title": "Ulrich von Schroeder，Buddhist Sculptures of Sri Lanka，1990年",
+          "short_title": "von Schroeder，1990",
+          "url": "https://visualdharma-publications.com/books/buddhist-sculptures-of-sri-lanka/",
+          "note": "延伸阅读；本次未核读全书。"
+        }
+      },
+      "bibliography": [
+        "catalogue",
+        "tnm",
+        "met",
+        "lacma",
+        "cleveland",
+        "kronos",
+        "norton",
+        "christies",
+        "gombrich",
+        "gombrich-full",
+        "kasthuri",
+        "schroeder1992",
+        "schroeder1990"
+      ],
+      "photo_captions": {
+        "981": "侧面：前挺的胸部、内收的背部与左肩折下的衣片 · Merton摄",
+        "982": "背面：肩背起伏、垂落的衣片与连续衣褶 · Merton摄"
+      }
     },
     {
       "id": "x08",

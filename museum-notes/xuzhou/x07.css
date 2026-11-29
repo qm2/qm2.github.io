@@ -1,0 +1,26 @@
+/* x07 only: readable comparisons and complete, credited museum photographs. */
+.xz-sri-lanka{max-width:1000px}
+.xz-study-table{width:100%;border-collapse:collapse;margin:1.8rem 0;font-size:.94rem;line-height:1.85;text-align:left;table-layout:fixed}
+.xz-study-table caption{text-align:left;font-size:1.05rem;margin-bottom:.8rem}
+.xz-study-table th,.xz-study-table td{padding:1rem .85rem;vertical-align:top;border-bottom:1px solid var(--line,#d9d2c6);overflow-wrap:anywhere}
+.xz-study-table thead th{font-weight:500;font-size:.85rem;color:var(--muted)}
+.xz-study-table th:first-child{width:29%}
+.xz-study-table th:nth-child(2){width:28%}
+.xz-study-table tbody th{font-weight:400}
+.xz-study-table th span{display:block;font-size:.85rem;color:var(--muted);margin-top:.4rem}
+.xz-study-images{display:grid;grid-template-columns:1fr 1fr;gap:2rem;margin:1.5rem 0 2.5rem;align-items:start}
+.xz-study-images figure{width:min(100%,calc(340px * var(--figure-ratio)));margin:0 auto}
+.xz-study-images .photo-open,.xz-study-images .image-box{display:block;width:100%;max-width:none;padding:0;margin:0}
+.xz-study-images img{width:100%;height:auto;object-fit:contain;display:block}
+.xz-study-images figcaption{position:static;margin:.5rem 0 0;padding:0;background:transparent;line-height:1.7;font-size:.85rem;color:var(--muted)}
+@media(max-width:650px){
+ .xz-study-table,.xz-study-table tbody,.xz-study-table tr,.xz-study-table td,.xz-study-table tbody th{display:block;width:100%;box-sizing:border-box}
+ .xz-study-table caption{display:block;width:100%;box-sizing:border-box}
+ .xz-study-table tbody th:first-child{width:100%}
+ .xz-study-table thead{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+ .xz-study-table tr{padding:1.1rem 0;border-top:1px solid var(--line,#d9d2c6)}
+ .xz-study-table tbody th,.xz-study-table td{padding:.3rem 0;border:0}
+ .xz-study-table td:before{content:attr(data-label);display:block;color:var(--muted);font-size:.8rem;margin-top:.25rem}
+ .xz-study-images{grid-template-columns:1fr;gap:2rem}
+ .xz-study-images figure{max-width:340px}
+}

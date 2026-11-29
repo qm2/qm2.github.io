@@ -163,3 +163,13 @@
 - 四张自拍的原件、480/960px未裁切WebP由 R2 `museum-notes/xuzhou/comparisons/` 提供，原件SHA-256、上传前文件名和实际尺寸保存在对照数据中。拍摄日期为空。图录书页仅留本地研究包，未上传或加入仓库。
 - 新组件 `scripts/build_xuzhou_comparisons.py`，样式 `x02.css` 仅在该页加载；沿用现有照片查看器与图库。原有962—965照片字节、路径及细节锚点不变。
 - 构建：`python3 scripts/build_museum.py`；检查：`python3 scripts/check_xuzhou.py`、`python3 scripts/check_xiangtangshan.py`、`python3 scripts/check_x02_browser.py [预览站点地址]`。浏览器检查1440、768、390px、图库切换/展开全部、照片与展签放大、键盘和无JS阅读；截图输出 `/tmp/x02-review/`。
+
+### x07 斯里兰卡禅定佛：造型、嵌眼与比较研究（2026-11-28）
+
+- `data/works.json`仅改x07：展示题名采用Buddha in Meditation，约8—9世纪，铜合金、嵌水晶，40 × 35.6 × 18.4厘米。Cat.8信息及脚注据读者研究摘录；未取得条目原页，不填写作者、页码。旧展签题名、8世纪与Bronze with inlaid crystal原文不变。原980—983照片、衍生图与锚点全部保留。
+- `data/x07-study.json`维护五件铜佛比较、一个早期白云石佛对照、开眼仪式、比较作品的收藏史及折叠资料；`build_xuzhou_study.py`和仅x07加载的`x07.css`负责呈现，不增加亲见藏品或改变虚舟28件数量。首页及地图中的x07摘要随权威数据更新。
+- 核读TNM2008借展记录、Met2009.60、LACMAM.76.54、Cleveland1958.333、NortonSimonP.1999.10.3、CarltonRochell的Kronos旧藏记录和Christie’s5776100。后者内嵌官方数据确认2014年3月19日及USD100,000；仅作为另一件13.7厘米像的记录。Pal1978页码为拍卖档案转引，未直接核读原书。
+- Gombrich1966论文实际全文来自OCBS研究档案；核对第25、28、36页，尤其1965年6月30日仪式告示的清晨6:04及借镜绘眼。Kasthuri2016公开全文核对研究范围、铸造讨论和表格。vonSchroeder两书核对出版信息，1992年页码为用户提供的Cat.8转引；AnnaBennett2017年12月12日报告全文未取得。保护报告与早期递藏仍待查。
+- 两张外馆图片分别核对Met API的Public Domain和Cleveland API的CC0；原件不修改，直接生成480/960px未裁切WebP。六个资源上传至R2 `museum-notes/xuzhou/x07-comparisons/`，逐个公开下载校验SHA-256。本地原件及上传清单位于`/home/qingxi/museum/x07-comparison-assets/`；来源、授权、原件哈希和尺寸记入study数据，不混入个人照片清单。没有上传书页或论文PDF。
+- 验证：完整`build_museum.py`、`check_xuzhou.py`、`check_xiangtangshan.py`（978页站内链接）、`git diff --check`通过。`check_x07_browser.py`在1440/768/390px检查主图、侧面、背面、两幅比较图和展签，图库切换/展开全部、高清缩放、Escape、键盘折叠、图片比例、图注对齐及锚点均通过；无横向溢出或JS异常，无JS仍可阅读。截图在`/tmp/x07-review/`并已目视复核。
+- 外链核对日期2026-11-28：各来源内容已通过浏览检索、公开全文或API核读；批量HTTP复查时Met返回429、NortonSimon及Academia返回403，其余为200。保留稳定对象/论文地址，不把自动访问限制误改为临时下载链接。

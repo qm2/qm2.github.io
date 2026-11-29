@@ -6,12 +6,14 @@ from build_paintings import frame
 from build_xuzhou_map import entry as map_entry, render as map_page
 from museum_assets import asset_url
 from build_xuzhou_comparisons import render as illustrated_comparisons
+from build_xuzhou_study import render as sri_lanka_study, notes as study_notes
 ROOT=Path(__file__).resolve().parents[1]
 BASE=ROOT/'museum-notes/xuzhou'
 def build():
  d=json.loads((BASE/'data/works.json').read_text());photos=json.loads((BASE/'data/photos.json').read_text());works=d['works'];byid={w['id']:w for w in works}
  photos.update(json.loads((BASE/'data/revisits.json').read_text())['photos'])
  comparisons=json.loads((BASE/'data/x02-comparisons.json').read_text());photos.update(comparisons['photos'])
+ study=json.loads((BASE/'data/x07-study.json').read_text());photos.update(study['photos'])
  guide=json.loads((BASE/'data/map-guide.json').read_text());photos.update(guide['photos'])
  def photo(n,caption,prefix='',eager=False,card=False):
   p=photos[n];src=asset_url(prefix+'images/',p['original']);variants=p['variants'];v=variants[0 if card else -1]
@@ -123,6 +125,9 @@ def build():
   if w.get('illustrated_comparisons'):
    assert w['id']==comparisons['work_id']
    b+=illustrated_comparisons(comparisons,photo)
+  if w.get('study'):
+   assert w['id']==study['work_id']
+   b+=sri_lanka_study(study,photo,w['references'])
   b+='<section class="wrap xz-prose xz-section" id="label"><details><summary>现场展签与原始记录</summary><figure>'+photo(w['label_photo'],w['title']+' · 现场展签',prefix)+'<figcaption>休斯顿美术馆现场展签 · Merton摄</figcaption></figure><dl class="xz-label-record">'+''.join('<div><dt>'+k+'</dt><dd lang="en">'+e(v)+'</dd></div>' for k,v in [('题名',w['original_title']),('地区',w['label_original']['region']),('年代',w['label_original']['date']),('材料',w['label_original']['material'])])+'</dl></details></section>'
   if w.get('comparisons'):
    b+='<section class="wrap xz-prose xz-section" id="comparisons"><h2>放在一起看</h2>'
@@ -132,6 +137,7 @@ def build():
    b+='</section>'
   elif w['related']:b+='<section class="wrap xz-prose xz-section"><h2>放在一起看</h2><p class="xz-related">'+links(w['related'],'../')+'</p></section>'
   if w.get('bibliography'):
+   if w.get('study'):b+=study_notes(study,w['references'])
    b+='<section class="wrap xz-prose xz-section" id="references"><details class="xz-record"><summary>资料与来源</summary><ol>'
    for key in w['bibliography']:
     r=w['references'][key];b+='<li><a href="'+e(r['url'])+'">'+e(r['title'])+' ↗</a><p class="xz-meta">'+e(r.get('note',''))+'</p></li>'
@@ -146,6 +152,7 @@ def build():
    page=shell(w['title'],b,True).replace('</head>','<link rel="stylesheet" href="../x28.css"></head>')
   else:page=shell(w['title'],b,True)
   if w.get('illustrated_comparisons'):page=page.replace('</head>','<link rel="stylesheet" href="../x02.css"></head>')
+  if w.get('study'):page=page.replace('</head>','<link rel="stylesheet" href="../x07.css"></head>')
   (out/'index.html').write_text(page)
  # Main index is regenerated before this idempotent insertion.
  home=ROOT/'museum-notes/index.html';s=re.sub(r'<!-- xuzhou-entry -->.*?<!-- /xuzhou-entry -->','',home.read_text(),flags=re.S)
