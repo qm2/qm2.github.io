@@ -49,7 +49,7 @@ topic=next(t for t in metadata['topics'] if t['id']=='water-moon-guanyin')
 assert topic['ids']==g['core_ids']+g['extended_ids']
 assert topic['core_ids']==g['core_ids']
 assert all(by_id[w]['photo'] in (BASE/('index.html' if w in main.works else 'extended/index.html')).read_text() for w in main.works+ext.works)
-print('PASS: 8 main / 5 extension; canonical photos, museum map, provenance edges, local images, links, anchors and metadata.')
+print('PASS: 9 main / 4 extension; canonical photos, museum map, provenance edges, local images, links, anchors and metadata.')
 
 assert 'object-199' not in main.works+ext.works
 assert by_id['object-194480']['museum']=='bma'
@@ -61,3 +61,13 @@ assert all(p['original_url'].startswith('https://images.mertonmuseum.com/') for 
 assert sum(p['role']=='main' for p in photos)==1
 assert sum(p['role']=='archived_alternate' for p in photos)==1
 print('PASS: BMA / Walters distinct, six photos accounted for, Guimet old anchors preserved.')
+
+assert len(main.works)==9 and len(ext.works)==4
+assert main.works[-1]=='object-243'
+assert 'object-243' in ext.ids and 'object-243' not in ext.works
+assert '../#object-243' in ext.links
+assert by_id['object-243']['url']=='https://collections.penn.museum/collections/object/179391'
+assert by_id['object-243']['date']=='金或元'
+assert [len(d['records']) for d in g['dealers']]==[3,3,1]
+assert not any('www.penn.museum/collections/object/179391' in href for page in parsed.values() for href in page.links)
+print('PASS: Penn main/legacy route, canonical URL, uncertain date and 3/3/1 dealer groups.')

@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-22",
+  "updated": "2026-12-06",
   "core_ids": [
     215,
     213,
@@ -8,17 +8,16 @@
     235,
     247,
     251,
-    255
+    255,
+    243
   ],
   "extended_ids": [
-    243,
     "nelson-35-5",
     241,
     194480,
     224
   ],
   "extension_notes": {
-    "243": "仍是木雕，但更宽厚的体量与向前垂落的衣纹，适合另放一页慢慢比较。年代沿用馆方的金或元。",
     "241": "从木雕转向脱芯干漆：姿态依然舒展，纤细的手指与下垂的衣缘却由另一种结构支撑。",
     "224": "木芯、泥层与金漆叠在一起；表层材料的检测年代与原像年代需要分别理解。",
     "194480": "明代的金属水月观音：从低垂的面容，看到搭膝的右臂与撑座的左手。",
@@ -93,6 +92,14 @@
         "region": "north-america",
         "label_dx": -10,
         "label_dy": 30
+      },
+      {
+        "museum_id": "penn",
+        "longitude": -75.19,
+        "latitude": 39.949,
+        "region": "north-america",
+        "label_dx": -68,
+        "label_dy": 24
       }
     ]
   },
@@ -116,7 +123,7 @@
           "work": 243,
           "date": "1924年",
           "role": "博物馆购自卢芹斋",
-          "text": "宾大的入藏说明直接写明1924年购自C. T. Loo；它是交易关系的记录，未提供原供奉寺院。",
+          "text": "1924年，宾大博物馆从卢芹斋购入这尊大型木雕。同年馆刊介绍其构造，翌年又见于喜龙仁的雕塑图录；它很早便进入美国博物馆收藏和研究的视野。",
           "source": "https://collections.penn.museum/collections/object/179391",
           "source_title": "宾大藏品记录 · Credit Line"
         },
@@ -134,7 +141,7 @@
       "id": "yamanaka",
       "name": "山中商会",
       "english": "Yamanaka & Co.",
-      "intro": "普林斯顿与克利夫兰两尊都留下了山中商会的记录，但入馆的路径不同，记录中的日期也各有含义。",
+      "intro": "同一个商号，留下三种不同的联系：普林斯顿像的早期经手记录、克利夫兰像的库存拍卖，以及檀香山像1927年的直接售藏与越洋运输。",
       "records": [
         {
           "work": 247,
@@ -147,11 +154,35 @@
         {
           "work": 226,
           "date": "1944年库存拍卖；1984年入馆",
-          "role": "库存拍卖；后经藏家及另一商人入馆",
-          "text": "克利夫兰记录将它列入1944年5月纽约山中商会库存拍卖（Lot 782）。后来经过私人收藏，1984年再经拍卖与J. E. Eskenazi售入馆。更早的1943年前后记录，馆方保留了问号。",
+          "role": "山中库存拍卖；后来经伦敦Eskenazi售入馆",
+          "text": "馆方列出约1943年以前（存疑）的山中商会记录，以及1944年5月纽约库存拍卖Lot 782。历经私人收藏后，作品在1984年6月27日摩纳哥拍卖（Lot 104）售予J. E. Eskenazi Ltd.，同年9月24日进入克利夫兰美术馆。",
           "source": "https://www.clevelandart.org/art/1984.70",
           "source_title": "克利夫兰 · Provenance",
           "data_source": "https://openaccess-api.clevelandart.org/api/artworks/?accession_number=1984.70"
+        },
+        {
+          "work": 235,
+          "date": "1927年",
+          "role": "直接向博物馆推荐、运送并售藏",
+          "text": "山中商会先将观音运往檀香山供馆方审看，木箱经纽约、旧金山跨越太平洋。开箱后的损伤调查与修复，见这尊像札记中的1927年故事。",
+          "source": "https://honolulumuseum.org/cms_files/File/2020_HoMAMAG_SPRING.pdf#page=15",
+          "source_title": "HoMA春季馆刊，2020，页29"
+        }
+      ]
+    },
+    {
+      "id": "houo",
+      "name": "霍明志",
+      "english": "Paul Houo-Ming-Tse",
+      "intro": "一张刊于北京的老照片，把今天阿姆斯特丹展厅中的观音接回1930年的著录。",
+      "records": [
+        {
+          "work": 195,
+          "date": "1930年著录；1939年协会购藏",
+          "role": "早期收藏、著录；后经Edgar Worch与Otto H. Kahn流转",
+          "text": "《达古斋古证录》第299页保存了这尊像的早期面貌。馆方记录随后列出Edgar Worch、Otto H. Kahn及其遗孀；1939年亚洲艺术之友协会购入。老照片与表面修复的比较，仍集中在本像札记中。",
+          "source": "https://bulletin.rijksmuseum.nl/article/view/19993",
+          "source_title": "Lorne等，2002，页380—383、图16"
         }
       ]
     }
@@ -163,5 +194,138 @@
       "title": "吉美观音菩萨坐像",
       "reason": "水月定名尚未确认，移至石雕单元继续观看。"
     }
-  ]
+  ],
+  "main_aliases": [
+    243
+  ],
+  "work_notes": {
+    "243": [
+      {
+        "title": "宽厚的身体，也可以自在",
+        "paragraphs": [
+          "先看搭在膝上的左臂：上臂几乎横向展开，手腕却松松垂下。另一只手停在腹前，向下的裙褶把目光带到伸出的右足。宽厚的胸腹、抬高的膝和沉实的下裙，让这尊像不同于主线中较为修长的观音；自在并不只是一种纤细轻盈的身体，也可以显得敦实、安稳。"
+        ]
+      },
+      {
+        "title": "一整块木材与层层重饰",
+        "paragraphs": [
+          "1924年馆刊记其高约七英尺（约2.13米），主体由一整块木材雕成，双手在腕部另接；背后有一处大而深的凹槽，作者认为用于容纳圣物。木胎外覆灰泥底层，再施彩绘与金箔。眼前衣纹既有雕刻的起伏，也有覆盖在木头上的表层，观看它，需要同时留意身体与表面。"
+        ],
+        "sources": [
+          {
+            "url": "https://www.penn.museum/sites/journal/1278/",
+            "title": "1924年馆刊，页268、图版IX"
+          }
+        ]
+      },
+      {
+        "title": "在费城，从1924年开始",
+        "paragraphs": [
+          "宾大于1924年从卢芹斋购入此像，馆刊随即刊出照片和构造说明。翌年，喜龙仁（Osvald Sirén）的《中国雕塑》又将它收入图版586。高髻、横展的左臂、腹前垂手和下裙的弧线，在那张旧照里已经清楚可见。它不仅以体量引人停留，也是一尊在1920年代便进入欧美收藏与系统研究的大型自在坐观音。"
+        ],
+        "sources": [
+          {
+            "url": "https://collections.penn.museum/collections/object/179391",
+            "title": "宾大藏品记录 · 入藏与早期书目"
+          }
+        ]
+      },
+      {
+        "title": "同一尊像，几种年代判断",
+        "paragraphs": [
+          "1924年作者提到，同类木雕曾被归入十二世纪、南宋，但没有对本件作出确定判断。1941年，Horace H. F. Jayne将它放在元代或稍早，并注意到表层灰泥经过多次叠加、重饰。他称它为当时所知同类像中最大的一尊；这句话保留的是1941年的认识。",
+          "今天，宾大数据库仍标“金或元（不确定）”。把它放回这组木雕，正好可以看见宋金元之间并不整齐划一的面貌：相近的坐法，容纳了不同的体量、面相和衣纹。"
+        ],
+        "sources": [
+          {
+            "url": "https://www.penn.museum/sites/bulletin/2390/",
+            "title": "Jayne，1941，附录II，页58"
+          }
+        ]
+      },
+      {
+        "title": "与大英博物馆的一尊并看",
+        "paragraphs": [
+          "大英博物馆1920,0615.1高1.70米，馆方发布的记录归于宋／金。两像都以高髻、低垂的眼睛和胸前简洁的项饰收束面容，下裙形成向下的弧形衣褶；但大英像抬右膝、垂左腿，宾大像则抬左膝、垂右腿。试着先看膝与手的对应，再看胸腹宽度：相近的姿态，在更大的宾大像上显得格外厚实。两者现存彩绘也各自经历了变化。"
+        ],
+        "sources": [
+          {
+            "url": "https://www.britishmuseum.org/collection/object/A_1920-0615-1",
+            "title": "大英博物馆 · 比较作品（非本辑亲见图录）"
+          },
+          {
+            "url": "https://artsandculture.google.com/asset/wooden-figure-of-avalokiteshvara/bAHrmkSgXbuHqQ?hl=en",
+            "title": "大英馆方发布的图像与说明"
+          }
+        ]
+      },
+      {
+        "title": "文献与断代线索",
+        "paragraphs": [
+          "Osvald Sirén，Chinese Sculpture from the Fifth to the Fourteenth Century，1925，正文第158页、图版586。图版已与现场照对照；第158页正文尚待直接核读。",
+          "2004年苏富比Lot 32说明把宾大与大英的造像并置，援引喜龙仁关于地域风格的讨论。这是一条后来的比较线索，尚未找到足以将宾大像明确改定为北宋早期的原始论证。"
+        ],
+        "folded": true,
+        "sources": [
+          {
+            "url": "https://archive.org/details/chinesesculpture19252sire/page/n364/mode/1up",
+            "title": "1925年图版586 · 杜克大学数字本"
+          },
+          {
+            "url": "https://www.sothebys.com/en/auctions/ecatalogue/2004/the-arts-of-buddha-n08057/lot.32.html",
+            "title": "2004年苏富比Lot 32 · 比较说明"
+          }
+        ]
+      },
+      {
+        "title": "现场展牌",
+        "paragraphs": [
+          "展牌题名为Guanyin (Left)，材质为木胎覆灰泥底层、彩绘与贴金；年代列为金（1115—1234）或元（1271—1368），编号简写C408。馆方线上记录使用C408A。本页采用“金或元”，与现场展牌一致。"
+        ],
+        "folded": true
+      }
+    ],
+    "235": [
+      {
+        "title": "1927年，一尊观音跨越太平洋",
+        "paragraphs": [
+          "1927年8月，山中商会向馆长Catharine Cox推荐这尊观音，并愿意将它运来供馆方审看。入秋，一只约500磅重的木箱从纽约出发，经旧金山抵达檀香山。箱内的观音姿态从容，开箱的人却发现鼻部新裂，右臂衣纹也有几块断落。10月27日，馆方发出紧急电报，向山中商会报告损伤。",
+          "后续调查将原因指向运输途中的环境变化，而非装箱或开箱失当。博物馆最终仍在Cooke Trust支持下购入并修复了它。同年12月，Cox写信称赞这尊像在展厅中已经显出的精神感染力。今天再看那只放松垂下的手，很难从它的平静想到抵达时的波折。"
+        ],
+        "folded": true,
+        "sources": [
+          {
+            "url": "https://honolulumuseum.org/cms_files/File/2020_HoMAMAG_SPRING.pdf#page=15",
+            "title": "Remaining Calm under Pressure，HoMA，2020年春，页29"
+          }
+        ]
+      },
+      {
+        "title": "一张早期展厅照片",
+        "paragraphs": [
+          "同页另刊约1928年观音在第19展厅的照片，摄影者为Ray Jerome Baker。可循馆刊链接对照当时的陈列。"
+        ],
+        "sources": [
+          {
+            "url": "https://honolulumuseum.org/cms_files/File/2020_HoMAMAG_SPRING.pdf#page=15",
+            "title": "馆刊中的早期展厅影像"
+          }
+        ]
+      }
+    ],
+    "226": [
+      {
+        "title": "从库存拍卖到Eskenazi",
+        "paragraphs": [
+          "山中商会的名字出现在它较早的经营记录里；1944年5月24—27日纽约库存拍卖中，它列为Lot 782。后来作品进入Cassel van Doorn及Florence J. Gould的私人收藏。1984年6月27日，Gould遗产在摩纳哥拍卖，这尊像以Lot 104售予J. E. Eskenazi Ltd.，再于9月24日进入克利夫兰美术馆。山中的库存与Eskenazi的转售，隔着四十年的收藏经历。"
+        ],
+        "sources": [
+          {
+            "url": "https://www.clevelandart.org/art/1984.70",
+            "title": "克利夫兰美术馆 · Provenance"
+          }
+        ]
+      }
+    ]
+  }
 }

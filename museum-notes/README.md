@@ -33,7 +33,7 @@ Online records checked for the additional provenance and conservation notes:
 - Princeton y1950-66: https://artmuseum.princeton.edu/art/collections/objects/23888 — Yamanaka & Co. by 1923, Mathias Komor, museum 1950; probable Ming surface decoration.
 - Walters 25.9: https://art.thewalters.org/object/25.9/ — Yamanaka & Co., Henry Walters 1920, bequest 1931; twelve wood pieces, five lacquer layers.
 - Walters 25.256: https://art.thewalters.org/object/25.256/ — bulked lacquer, not simply wood.
-- Penn C408A: https://www.penn.museum/collections/object/179391 — purchased from C. T. Loo in 1924; label abbreviates accession C408.
+- Penn C408A: https://collections.penn.museum/collections/object/179391 — purchased from C. T. Loo in 1924; label abbreviates accession C408.
 - Seattle 35.17: https://art.seattleartmuseum.org/objects/11035/watermoon-guanyin — online 10th–late 13th century differs from photographed label's 12th–13th century; both noted.
 - Cernuschi M.C. 6274: https://www.parismuseescollections.paris.fr/fr/musee-cernuschi/oeuvres/guanyin-assise — bronze, 16th–17th century; label 206 specifically states Don Loo Ching-Tsai, 1921.
 
