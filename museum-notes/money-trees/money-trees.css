@@ -4,3 +4,6 @@
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 /* Keep each caption aligned with its photograph; viewer sizing stays shared. */
 .mt-photo .image-box,.mt-index-card .image-box{max-width:none}.mt-photo>a{display:block}
+/* Portland: two full views first, followed by a closer look. */
+.mt-portland-pair{max-width:1080px;margin:0 auto 38px}.mt-pair-images{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:28px;align-items:start}.mt-pair-images .mt-photo{max-width:none}.mt-pair-caption{font-size:14px;line-height:1.9;margin:18px 0 0;color:var(--muted)}.mt-portland-detail{margin-top:32px}
+@media(max-width:650px){.mt-pair-images{grid-template-columns:1fr;gap:22px}.mt-portland-pair{margin-bottom:28px}.mt-pair-caption{font-size:13px}.mt-portland-detail{margin-top:0}}

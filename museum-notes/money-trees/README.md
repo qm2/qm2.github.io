@@ -41,3 +41,12 @@ Reviewed on 2026-12-05: all four personal labels; SAMA's indexed official object
 - Pictures preserve gallery reflections; small figures remain available for close viewing without speculative facial identifications.
 
 For a future addition, create one work record with its own stable ID, add original/preview metadata to `photos.json`, append the photo IDs to that record, and regenerate. Counts, index, comparison choices and museum list follow these records. The two regional map extents are intentionally limited to this initial four-museum selection; extend the map region configuration when adding a museum outside these views.
+
+## Opening and Portland refinement
+
+The opening now uses Merton's supplied Sichuan background. New supporting sources are in `data/research.json` and appear adjacent to the relevant paragraphs and in the final source panel.
+
+- Xuan Chen, *Eastern Han (AD 25–220) Tombs in Sichuan* (Oxford DPhil, 2014), chapter 3, printed p.169 (PDF p.177), note 449: two rows of two stone coffins at Baozishan, Xinjin, with a money tree between. This passage was read directly; the cited *Chengdu wenwu* 1993.2 report was not separately consulted. No number of deceased or origin for these four museum trees is inferred. Research PDF remains outside the repository.
+- He Zhiguo's ECNU page is a 2021 lecture synopsis, not a full research paper. It supports regional distribution and middle/late Eastern Han popularity.
+- PSU Chemistry's Bronze Money Tree project describes elemental mapping of one branch, a different-alloy thin tenon and lead/tin solder. No specific point in Merton's photographs is marked as the analyzed repair.
+- Portland now opens with profile then oblique original photographs in equal desktop columns / adjacent mobile rows. The crown close-up follows, with the museum's five Buddha-like figures described across the whole trunk rather than counted in that one photo. Photograph identities, original URLs, zoom viewer, comparison and map are preserved.

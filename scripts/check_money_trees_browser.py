@@ -14,16 +14,35 @@ with sync_playwright() as p:
   assert not page.evaluate('document.documentElement.scrollWidth>innerWidth+1')
   for id in ('san-antonio','portland','princeton','tokyo'):
    section=page.locator('#'+id);section.scroll_into_view_if_needed()
-   fig=section.locator('.mt-work-grid > figure');img=fig.locator('img');img.evaluate('(i)=>i.decode()');ir=img.bounding_box();cr=fig.locator('figcaption').bounding_box()
+   pid={'san-antonio':'san-antonio-whole','portland':'portland-whole-profile','princeton':'princeton-whole','tokyo':'tokyo-whole'}[id]
+   fig=section.locator('#photo-'+pid);img=fig.locator('img');img.evaluate('(i)=>i.decode()');ir=img.bounding_box();cr=fig.locator('figcaption').bounding_box()
    assert abs(ir['x']-cr['x'])<2 and 0<=cr['y']-ir['y']-ir['height']<18
    assert img.evaluate('(i)=>Math.abs(i.clientWidth/i.clientHeight-i.naturalWidth/i.naturalHeight)<.01')
    fig.locator('.photo-open').click();page.locator('.zoom-viewport img').evaluate('(i)=>i.decode()');assert page.locator('#painting-lightbox').is_visible()
    page.locator('#zoom-toggle').click();assert page.locator('#zoom-toggle').get_attribute('aria-pressed')=='true';page.keyboard.press('Escape')
    detail=section.locator('details');detail.locator('summary').focus();page.keyboard.press('Enter');assert detail.get_attribute('open') is not None
    detail.locator('img').evaluate('(i)=>i.decode()');detail.locator('.photo-open').click();page.locator('.zoom-viewport img').evaluate('(i)=>i.decode()');page.locator('#zoom-close').click();detail.locator('summary').click()
-  page.locator('#portland .mt-extra').scroll_into_view_if_needed();page.screenshot(path=str(out/f'details-{width}.png'))
-  for fig in page.locator('#portland .mt-extra .mt-photo').all():
-   fig.locator('img').evaluate('(i)=>i.decode()');fig.locator('a').click();assert page.locator('#painting-lightbox').is_visible();page.keyboard.press('Escape')
+  page.goto(url+'#portland')
+  pair=page.locator('.mt-pair-images')
+  assert page.locator('#portland > header + .mt-portland-pair').count()==1
+  figs=pair.locator('figure');assert figs.count()==2
+  assert [f.get_attribute('id') for f in figs.all()]==['photo-portland-whole-profile','photo-portland-whole-oblique']
+  for img in pair.locator('img').all():img.evaluate('(i)=>i.decode()')
+  first,second=[f.bounding_box() for f in figs.all()]
+  assert abs(first['width']-second['width'])<2
+  if width>650:assert abs(first['y']-second['y'])<2 and second['x']>first['x']+first['width']
+  else:assert abs(first['x']-second['x'])<2 and 15<=second['y']-first['y']-first['height']<=28
+  for pid in ('portland-whole-profile','portland-whole-oblique','portland-crown-detail'):
+   fig=page.locator('#photo-'+pid);img=fig.locator('img');img.evaluate('(i)=>i.decode()')
+   assert img.evaluate('(i)=>Math.abs(i.clientWidth/i.clientHeight-i.naturalWidth/i.naturalHeight)<.01')
+   original=fig.locator('a').get_attribute('href');fig.locator('a').click()
+   page.locator('.zoom-viewport img').evaluate('(i)=>i.decode()')
+   assert page.locator('.zoom-viewport img').get_attribute('src')==original
+   assert page.locator('#zoom-original').get_attribute('href')==original
+   page.locator('#zoom-toggle').click();assert page.locator('#zoom-toggle').get_attribute('aria-pressed')=='true'
+   page.keyboard.press('Escape')
+  page.evaluate('document.activeElement.blur()');page.locator('#portland').evaluate('(e)=>e.scrollIntoView({block:"start"})');page.screenshot(path=str(out/f'portland-opening-{width}.png'))
+  page.locator('#portland').screenshot(path=str(out/f'portland-full-{width}.png'))
   for id in ('san-antonio','portland','princeton','tokyo'):
    page.locator('#compare-left').select_option(id);assert id in page.locator('#compare-pictures figcaption a').first.get_attribute('href')
   page.locator('#compare-left').select_option('princeton');page.locator('#compare-right').select_option('tokyo')

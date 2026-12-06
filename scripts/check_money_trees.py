@@ -25,6 +25,9 @@ for href in a.href:
  if href.startswith('#') and len(href)>1:assert href[1:] in a.ids,href
 assert h.count('class="mt-work"')==4
 assert all('id="label-'+x['id']+'"' in h for x in w)
-assert '1997-32' in h and '另一件作品' in h
+assert '左为同柜陶马，右为摇钱树。' in h
+assert '我是四川人。' in h and '四位逝者' not in h
+assert '树冠饰片' in h and '铅锡焊料' in h
+assert all(r['url'].replace('&','&amp;') in h for r in json.loads((P/'data/research.json').read_text()).values())
 assert (R/'museum-notes/index.html').read_text().count('<!-- money-trees-entry -->')==1
 print('PASS: four works, ten unique original photographs, four labels; dimensions, source mapping, empty visit dates, anchors and homepage entrance.')
