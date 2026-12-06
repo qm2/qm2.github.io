@@ -26,7 +26,7 @@ for href in a.href:
 assert h.count('class="mt-work"')==4
 assert all('id="label-'+x['id']+'"' in h for x in w)
 assert '左为同柜陶马，右为摇钱树。' in h
-assert '我是四川人。' in h and '四位逝者' not in h
+assert '作为四川人，我对这些汉代摇钱树总多一分亲近。' in h and '四位逝者' not in h
 assert '树冠饰片' in h and '铅锡焊料' in h
 assert all(r['url'].replace('&','&amp;') in h for r in json.loads((P/'data/research.json').read_text()).values())
 assert (R/'museum-notes/index.html').read_text().count('<!-- money-trees-entry -->')==1
