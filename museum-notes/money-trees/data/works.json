@@ -1,0 +1,139 @@
+[
+  {
+    "id": "san-antonio",
+    "museum": "圣安东尼奥美术馆",
+    "museum_en": "San Antonio Museum of Art",
+    "city": "圣安东尼奥，美国",
+    "coordinates": [
+      -98.482,
+      29.438
+    ],
+    "title": "飞凤与仰首的兽座",
+    "date": "汉代，约公元前206年—公元220年",
+    "region": "四川",
+    "material": "青铜、绿釉陶",
+    "accession": "2007.12",
+    "main": "san-antonio-whole",
+    "label": "san-antonio-label",
+    "extras": [],
+    "source": "https://sanantonio.emuseum.com/objects/8240/money-tree",
+    "paragraphs": [
+      "先看最上方：一只鸟把双翼伸得很开，翼端上扬，和下方逐层铺开的铜枝形成呼应。目光沿细长的树干落下，最后停在仰起头的陶兽上。铜枝像向四周展开的薄网，兽座却有厚实的胸腹和向前伸出的脚；一轻一重，让整棵树既向上生长，又稳稳落地。",
+      "馆方将底座辨作麒麟一类的神兽，并在铜枝中辨出钱纹、仙人、成对的马与西王母形象。那些密集的小圆孔不只是装饰：钱币的形状与神仙、灵兽一起，构成对丰足和长生的愿望。它从四川的墓葬艺术传统中走来，今天隔着展柜，仍可以循着鸟、枝、兽座，一层层看出不同的节奏。"
+    ],
+    "caption": "飞凤、分层铜枝与仰首兽座。保留整件轮廓及现场展柜。",
+    "notes": "现场展签与馆方记录均采用汉代的宽断代。作品由 Rubin-Ladd Foundation 的 Ester R. Portnow 亚洲艺术收藏于2007年捐赠；馆方还记录了2005年的借展。",
+    "memory": "从展开的双翼，看到承重的兽座。",
+    "name": "摇钱树",
+    "name_en": "Money Tree",
+    "visit_date": null,
+    "photo_ids": [
+      "san-antonio-whole",
+      "san-antonio-label"
+    ]
+  },
+  {
+    "id": "portland",
+    "museum": "波特兰艺术博物馆",
+    "museum_en": "Portland Art Museum",
+    "city": "波特兰，美国",
+    "coordinates": [
+      -122.683,
+      45.516
+    ],
+    "title": "绕一步，铜枝就变了样",
+    "date": "东汉，公元2世纪",
+    "region": "四川或邻近地区",
+    "material": "青铜树；绿铅釉陶座，釉面钙化",
+    "accession": "2004.114.9",
+    "main": "portland-whole-profile",
+    "label": "portland-label",
+    "extras": [
+      "portland-whole-oblique",
+      "portland-crown-detail"
+    ],
+    "source": "https://portlandartmuseum.org/the-poster-project/money-tree-yao-qian-shu/",
+    "paragraphs": [
+      "从这个角度看，枝片两两向外弯起，像一组有层次的曲线；树冠却几乎缩成一条薄边。换到斜侧，宽大的镂空饰片忽然展开，圆孔、鸟兽和小人物挤在同一个平面里。两张照片放在一起，最能说明这件作品需要绕着看：它不是一幅竖起来的剪影。",
+      "馆方把顶端神鸟联系到东方海上的扶桑树传说：太阳鸟在那里栖息，为新的一天带来光。树上还有以五铢钱形状为基础的钱纹、龙凤，以及馆方称为“似佛”的树干小像。不同吉祥形象在这里汇集，将丰足、光明与长寿的愿望留给死者的来世。"
+    ],
+    "caption": "侧向整株：弧形枝片与陶座完整入镜，树冠在这个角度接近薄边。",
+    "notes": "现场展签编号为2004.114.9a–u，馆方教学页写作2004.114.9A–C，均对应同一件摇钱树。馆方说明本件包含复原构件，并介绍了Tami Lasseter Clare团队的科学研究；这里不据照片划定新旧部分。作品属于Arlene与Harold Schnitzer早期中国艺术收藏。",
+    "memory": "同一片铜枝，侧看是线，斜看成为镂空的世界。",
+    "name": "摇钱树",
+    "name_en": "Money Tree",
+    "visit_date": null,
+    "photo_ids": [
+      "portland-whole-profile",
+      "portland-whole-oblique",
+      "portland-crown-detail",
+      "portland-label"
+    ]
+  },
+  {
+    "id": "princeton",
+    "museum": "普林斯顿大学艺术博物馆",
+    "museum_en": "Princeton University Art Museum",
+    "city": "普林斯顿，美国",
+    "coordinates": [
+      -74.658,
+      40.347
+    ],
+    "title": "羊背上的仙境",
+    "date": "东汉，公元25—220年",
+    "region": "中国；馆方未列具体制作地点",
+    "material": "青铜、陶座",
+    "accession": "1999-79",
+    "main": "princeton-whole",
+    "label": "princeton-label",
+    "extras": [],
+    "source": "https://artmuseum.princeton.edu/art/collections/objects/35908",
+    "paragraphs": [
+      "合照里，左侧陶马的头很容易先吸引目光。摇钱树则立在右侧，下面是一只抬头的陶羊，上面几层铜枝从中轴向两边伸展。最高一层横枝的上沿排着小人物，钱纹垂在下方；空隙很多，画面却并不空，人与兽的轮廓总在枝条之间接续。",
+      "普林斯顿馆方把上层枝条间的坐像辨作西王母，周围有仙人和神异动物，并将动物、猎者与高耸树形联系到昆仑仙境。西王母在这里与长寿相连，羊形底座又带出“羊”与“祥”的吉意。钱纹照应来世的供给，仙境则让这份愿望超出了日常衣食。"
+    ],
+    "caption": "右侧为摇钱树1999-79，左侧陶马为另一件作品1997-32；保留原始陈列合照。",
+    "notes": "馆方记载高约135厘米，1999年经纽约Ariadne Galleries购入，使用Fowler McCormick基金。合用展签的下半部属于摇钱树，上半部属于陶马。",
+    "memory": "树下看羊，树上寻找西王母与随从。",
+    "name": "摇钱树",
+    "name_en": "Money Tree",
+    "visit_date": null,
+    "photo_ids": [
+      "princeton-whole",
+      "princeton-label"
+    ]
+  },
+  {
+    "id": "tokyo",
+    "museum": "东京国立博物馆",
+    "museum_en": "Tokyo National Museum",
+    "city": "东京，日本",
+    "coordinates": [
+      139.776,
+      35.719
+    ],
+    "title": "从衔珠凤凰，到骑羊仙人",
+    "date": "东汉，公元1—2世纪",
+    "region": "四川或邻近地区出土，具体地点未详",
+    "material": "青铜、绿釉陶",
+    "accession": "TJ-5707",
+    "main": "tokyo-whole",
+    "label": "tokyo-label",
+    "extras": [],
+    "source": "https://www.tnm.jp/modules/r_exhibition/index.php?controller=item&id=6155",
+    "paragraphs": [
+      "这棵树的枝条很舒展：最上层的卷曲纹样朝两端飞扬，下层的钱纹与细枝交织，中间仍留出足够的空处，让每一层都能分开看。顶端的鸟比树干更醒目。按现场展签的解释，那是一只衔珠凤凰，枝上还有龙凤和仙人。",
+      "底座值得多停一会儿。绿色釉面把人物、羊身和底部浮雕连成一个整体，树干仿佛从骑者背后升起。和普林斯顿的羊座并看，这里多了仙人乘坐的动作；支撑铜树的陶座，也成为一幅通往另一世界的图景。"
+    ],
+    "caption": "整株与绿釉陶座：展签将顶端辨作衔珠凤凰，底座辨作骑羊仙人。",
+    "notes": "馆方历史展览清单列出TJ-5707的年代与出土区域。此处图像解释依据随拍的中日英韩文展签。",
+    "memory": "同样是羊座，多一个骑者，便多了一层行旅的想象。",
+    "name": "摇钱树",
+    "name_en": "Money Tree",
+    "visit_date": null,
+    "photo_ids": [
+      "tokyo-whole",
+      "tokyo-label"
+    ]
+  }
+]

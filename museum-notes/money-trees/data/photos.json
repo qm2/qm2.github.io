@@ -1,0 +1,282 @@
+{
+  "san-antonio-whole": {
+    "id": "san-antonio-whole",
+    "source_filename": "c65e59b7d012d64adefe1cdf5b6cdecf.webp",
+    "archive_path": "san-antonio/whole.webp",
+    "width": 1280,
+    "height": 1707,
+    "original_url": "https://images.mertonmuseum.com/museum-notes/money-trees/originals/san-antonio/whole.webp",
+    "sha256": "033d39df1155f52a1d8f108a6b674f4bafb5cecebf387ca6871022c4a847bae9",
+    "caption": "全景 · 飞凤顶与兽座",
+    "role": "whole",
+    "variants": [
+      {
+        "width": 400,
+        "height": 533,
+        "url": "https://images.mertonmuseum.com/museum-notes/money-trees/images/san-antonio-whole-400.webp"
+      },
+      {
+        "width": 800,
+        "height": 1067,
+        "url": "https://images.mertonmuseum.com/museum-notes/money-trees/images/san-antonio-whole-800.webp"
+      },
+      {
+        "width": 1280,
+        "height": 1707,
+        "url": "https://images.mertonmuseum.com/museum-notes/money-trees/images/san-antonio-whole-1280.webp"
+      }
+    ]
+  },
+  "san-antonio-label": {
+    "id": "san-antonio-label",
+    "source_filename": "9ba3e99b25cf348e5d8e474df6797e79.webp",
+    "archive_path": "san-antonio/label.webp",
+    "width": 1707,
+    "height": 1280,
+    "original_url": "https://images.mertonmuseum.com/museum-notes/money-trees/originals/san-antonio/label.webp",
+    "sha256": "9abeae820bb661ae220983cd4ec37c068f60b2ebf4269679c90928b5f93444fe",
+    "caption": "展签 · 器物信息与解说",
+    "role": "label",
+    "variants": [
+      {
+        "width": 400,
+        "height": 300,
+        "url": "https://images.mertonmuseum.com/museum-notes/money-trees/images/san-antonio-label-400.webp"
+      },
+      {
+        "width": 800,
+        "height": 600,
+        "url": "https://images.mertonmuseum.com/museum-notes/money-trees/images/san-antonio-label-800.webp"
+      },
+      {
+        "width": 1280,
+        "height": 960,
+        "url": "https://images.mertonmuseum.com/museum-notes/money-trees/images/san-antonio-label-1280.webp"
+      }
+    ]
+  },
+  "portland-whole-profile": {
+    "id": "portland-whole-profile",
+    "source_filename": "9fb419e546038925b197542ccd0ff08d.webp",
+    "archive_path": "portland/whole-profile.webp",
+    "width": 1280,
+    "height": 1707,
+    "original_url": "https://images.mertonmuseum.com/museum-notes/money-trees/originals/portland/whole-profile.webp",
+    "sha256": "68f9d29f3b8e997690de8ab7e279f3aae07401830d81871b8eea94425f08a051",
+    "caption": "全景 · 枝片轮廓",
+    "role": "whole",
+    "variants": [
+      {
+        "width": 400,
+        "height": 533,
+        "url": "https://images.mertonmuseum.com/museum-notes/money-trees/images/portland-whole-profile-400.webp"
+      },
+      {
+        "width": 800,
+        "height": 1067,
+        "url": "https://images.mertonmuseum.com/museum-notes/money-trees/images/portland-whole-profile-800.webp"
+      },
+      {
+        "width": 1280,
+        "height": 1707,
+        "url": "https://images.mertonmuseum.com/museum-notes/money-trees/images/portland-whole-profile-1280.webp"
+      }
+    ]
+  },
+  "portland-whole-oblique": {
+    "id": "portland-whole-oblique",
+    "source_filename": "ab0b211d341f1a8ee8c629f1ce6657ca.webp",
+    "archive_path": "portland/whole-oblique.webp",
+    "width": 1280,
+    "height": 1707,
+    "original_url": "https://images.mertonmuseum.com/museum-notes/money-trees/originals/portland/whole-oblique.webp",
+    "sha256": "5a8bed8fca6fecae80dd25a33bd9899496595cc310a048d5371838a70219e29d",
+    "caption": "斜视全景 · 树冠展开",
+    "role": "whole",
+    "variants": [
+      {
+        "width": 400,
+        "height": 533,
+        "url": "https://images.mertonmuseum.com/museum-notes/money-trees/images/portland-whole-oblique-400.webp"
+      },
+      {
+        "width": 800,
+        "height": 1067,
+        "url": "https://images.mertonmuseum.com/museum-notes/money-trees/images/portland-whole-oblique-800.webp"
+      },
+      {
+        "width": 1280,
+        "height": 1707,
+        "url": "https://images.mertonmuseum.com/museum-notes/money-trees/images/portland-whole-oblique-1280.webp"
+      }
+    ]
+  },
+  "portland-crown-detail": {
+    "id": "portland-crown-detail",
+    "source_filename": "2bc7bfce1ff56cbeec808c7fd71a7c49.webp",
+    "archive_path": "portland/crown-detail.webp",
+    "width": 1280,
+    "height": 1707,
+    "original_url": "https://images.mertonmuseum.com/museum-notes/money-trees/originals/portland/crown-detail.webp",
+    "sha256": "d7f28c80975965d9be862a732cc7a47b4479d804cc61996b834ed773d0a706ca",
+    "caption": "局部 · 树冠与树干人物",
+    "role": "detail",
+    "variants": [
+      {
+        "width": 400,
+        "height": 533,
+        "url": "https://images.mertonmuseum.com/museum-notes/money-trees/images/portland-crown-detail-400.webp"
+      },
+      {
+        "width": 800,
+        "height": 1067,
+        "url": "https://images.mertonmuseum.com/museum-notes/money-trees/images/portland-crown-detail-800.webp"
+      },
+      {
+        "width": 1280,
+        "height": 1707,
+        "url": "https://images.mertonmuseum.com/museum-notes/money-trees/images/portland-crown-detail-1280.webp"
+      }
+    ]
+  },
+  "portland-label": {
+    "id": "portland-label",
+    "source_filename": "71dbc44d2f1843f544f1d065fc7204e2.webp",
+    "archive_path": "portland/label.webp",
+    "width": 1280,
+    "height": 1707,
+    "original_url": "https://images.mertonmuseum.com/museum-notes/money-trees/originals/portland/label.webp",
+    "sha256": "6ed92428376c15e4dddef79f3c7402efced54adaefcb9be185c766a2cc7f633a",
+    "caption": "展签 · 年代、材质与编号",
+    "role": "label",
+    "variants": [
+      {
+        "width": 400,
+        "height": 533,
+        "url": "https://images.mertonmuseum.com/museum-notes/money-trees/images/portland-label-400.webp"
+      },
+      {
+        "width": 800,
+        "height": 1067,
+        "url": "https://images.mertonmuseum.com/museum-notes/money-trees/images/portland-label-800.webp"
+      },
+      {
+        "width": 1280,
+        "height": 1707,
+        "url": "https://images.mertonmuseum.com/museum-notes/money-trees/images/portland-label-1280.webp"
+      }
+    ]
+  },
+  "princeton-whole": {
+    "id": "princeton-whole",
+    "source_filename": "7bd66c4952e8b40b58b8d89103b3baf2.webp",
+    "archive_path": "princeton/whole.webp",
+    "width": 1280,
+    "height": 1707,
+    "original_url": "https://images.mertonmuseum.com/museum-notes/money-trees/originals/princeton/whole.webp",
+    "sha256": "38f46818ba0f8a0938a5e538517ec6fca02b6b2792573df46e855f95801d0f7a",
+    "caption": "全景 · 羊座与同柜陶马",
+    "role": "whole",
+    "variants": [
+      {
+        "width": 400,
+        "height": 533,
+        "url": "https://images.mertonmuseum.com/museum-notes/money-trees/images/princeton-whole-400.webp"
+      },
+      {
+        "width": 800,
+        "height": 1067,
+        "url": "https://images.mertonmuseum.com/museum-notes/money-trees/images/princeton-whole-800.webp"
+      },
+      {
+        "width": 1280,
+        "height": 1707,
+        "url": "https://images.mertonmuseum.com/museum-notes/money-trees/images/princeton-whole-1280.webp"
+      }
+    ]
+  },
+  "princeton-label": {
+    "id": "princeton-label",
+    "source_filename": "e36e5e735585e79060761c62ef311b0d.webp",
+    "archive_path": "princeton/label.webp",
+    "width": 1280,
+    "height": 1707,
+    "original_url": "https://images.mertonmuseum.com/museum-notes/money-trees/originals/princeton/label.webp",
+    "sha256": "2390d6edb29fcbc6e6e73ae3951bcf71ae4007e62f38a848774209432e3ecc94",
+    "caption": "展签 · 下半部为摇钱树",
+    "role": "label",
+    "variants": [
+      {
+        "width": 400,
+        "height": 533,
+        "url": "https://images.mertonmuseum.com/museum-notes/money-trees/images/princeton-label-400.webp"
+      },
+      {
+        "width": 800,
+        "height": 1067,
+        "url": "https://images.mertonmuseum.com/museum-notes/money-trees/images/princeton-label-800.webp"
+      },
+      {
+        "width": 1280,
+        "height": 1707,
+        "url": "https://images.mertonmuseum.com/museum-notes/money-trees/images/princeton-label-1280.webp"
+      }
+    ]
+  },
+  "tokyo-whole": {
+    "id": "tokyo-whole",
+    "source_filename": "b43698d8a76e70ab99e757185bdd6940.webp",
+    "archive_path": "tokyo/whole.webp",
+    "width": 1280,
+    "height": 1707,
+    "original_url": "https://images.mertonmuseum.com/museum-notes/money-trees/originals/tokyo/whole.webp",
+    "sha256": "067e945bc79a70dba20b44149f5d9d1a2f9f12c3119d909f942bac357701706f",
+    "caption": "全景 · 凤凰衔珠与仙人骑羊座",
+    "role": "whole",
+    "variants": [
+      {
+        "width": 400,
+        "height": 533,
+        "url": "https://images.mertonmuseum.com/museum-notes/money-trees/images/tokyo-whole-400.webp"
+      },
+      {
+        "width": 800,
+        "height": 1067,
+        "url": "https://images.mertonmuseum.com/museum-notes/money-trees/images/tokyo-whole-800.webp"
+      },
+      {
+        "width": 1280,
+        "height": 1707,
+        "url": "https://images.mertonmuseum.com/museum-notes/money-trees/images/tokyo-whole-1280.webp"
+      }
+    ]
+  },
+  "tokyo-label": {
+    "id": "tokyo-label",
+    "source_filename": "68eec937b9796ed351dec07c22bd7207.webp",
+    "archive_path": "tokyo/label.webp",
+    "width": 1706,
+    "height": 1280,
+    "original_url": "https://images.mertonmuseum.com/museum-notes/money-trees/originals/tokyo/label.webp",
+    "sha256": "a5b76b4a0c8fedd11f25fdf49b36edff3372afd9305a42204f9441363175b829",
+    "caption": "展签 · 中日英韩文",
+    "role": "label",
+    "variants": [
+      {
+        "width": 400,
+        "height": 300,
+        "url": "https://images.mertonmuseum.com/museum-notes/money-trees/images/tokyo-label-400.webp"
+      },
+      {
+        "width": 800,
+        "height": 600,
+        "url": "https://images.mertonmuseum.com/museum-notes/money-trees/images/tokyo-label-800.webp"
+      },
+      {
+        "width": 1280,
+        "height": 960,
+        "url": "https://images.mertonmuseum.com/museum-notes/money-trees/images/tokyo-label-1280.webp"
+      }
+    ]
+  }
+}

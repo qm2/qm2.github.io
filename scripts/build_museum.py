@@ -179,3 +179,6 @@ build_chola_bronzes()
 
 from build_khmer_art import build as build_khmer_art
 build_khmer_art()
+
+from build_money_trees import build as build_money_trees
+build_money_trees()
