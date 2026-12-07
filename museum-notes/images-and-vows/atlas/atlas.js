@@ -26,7 +26,8 @@
  new ResizeObserver(syncTimelineNavigation).observe(timeline);
  position.addEventListener('input',()=>{timeline.scrollLeft=Number(position.value)/1000*(timeline.scrollWidth-timeline.clientWidth);syncTimelineNavigation();});
  for(const [id,direction] of [['timeline-prev',-1],['timeline-next',1]])$('#'+id).addEventListener('click',()=>{
-  timeline.scrollBy({left:direction*timeline.clientWidth*.8,behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'instant':'smooth'});
+  // A small, consistent decade step, independent of the screen width.
+  timeline.scrollBy({left:direction*(timelineExtent?.scale||9)*10,behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'instant':'smooth'});
  });
  const controls=()=>Object.fromEntries(keys.map(k=>[k,form.elements[k].value]));
  function image(n,cls='') { const p=photos[n], v=p.variants[0];return `<img class="${cls}" src="${esc(v.file)}" width="${p.width}" height="${p.height}" alt="${esc(p.caption)}" loading="lazy" decoding="async">`; }

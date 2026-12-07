@@ -58,8 +58,9 @@ with sync_playwright() as pw:
   page.goto(url+'#timeline');overflow();page.screenshot(path=f'/tmp/vows-atlas-timeline-{width}.png')
   # Navigation stays reachable even halfway down the long timeline.
   timeline=page.locator('#timeline-scroll');slider=page.locator('#timeline-position');nav=page.locator('#timeline-nav')
+  start=timeline.evaluate('(el)=>el.scrollLeft')
   page.locator('#timeline-next').click()
-  page.wait_for_function('document.querySelector("#timeline-scroll").scrollLeft>50')
+  page.wait_for_function('(start)=>Math.abs(document.querySelector("#timeline-scroll").scrollLeft-start-90)<2',arg=start)
   slider.focus();slider.press('End')
   page.wait_for_function('Math.abs(document.querySelector("#timeline-scroll").scrollLeft-(document.querySelector("#timeline-scroll").scrollWidth-document.querySelector("#timeline-scroll").clientWidth))<2')
   expect(page.locator('#timeline-next')).to_be_disabled()
