@@ -39,6 +39,10 @@ assert {n for n,p in photos.items() if p['rotation']}=={'1832','1839'}
 pages=list(BASE.rglob('*.html'));assert len(pages)==17
 extras=[ROOT/'museum-notes/index.html',ROOT/'museum-notes/chinese-buddhist-art/index.html',ROOT/'museum-notes/xuzhou/x24/index.html']
 cache={}
+# The SAMA addition uses the author's existing image host, not museum imagery.
+atlas= json.loads((BASE/'atlas/catalogue.json').read_text())
+hosted_photos={v['file'] for p in atlas['photos'].values() if p.get('remote_asset') for v in p['variants']}
+assert all(urlsplit(u).hostname=='images.mertonmuseum.com' for u in hosted_photos)
 def tags(p):
  if p not in cache:cache[p]=Parser(p.read_text()).tags
  return cache[p]
@@ -54,7 +58,7 @@ for path in pages:
    if target.is_dir():target=target/'index.html'
    assert target.exists(),(path,a[attr])
    if v.fragment and target.suffix=='.html':assert unquote(v.fragment) in {x.get('id') for _,x in tags(target)},(path,a[attr],'anchor')
-  if tag=='img' and a.get('src'):assert not urlsplit(a['src']).scheme,'external image'
+  if tag=='img' and a.get('src'):assert not urlsplit(a['src']).scheme or a['src'] in hosted_photos,('unregistered external image',a['src'])
 for path in extras:assert 'images-and-vows/' in path.read_text(),path
 by={w['id']:w for w in works}
 assert '二區' in by['mfah-526-faxing']['inscription_data']['full_text']

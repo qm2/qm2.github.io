@@ -74,3 +74,9 @@ python3 scripts/check_images_and_vows_atlas_browser.py
 ```
 
 The atlas browser check covers desktop 1440 and phones 390/320, map/filter synchronization, browser history, chronological ranges, non-overlapping timeline cards, all photographs and labels, comparison view changes, lightbox zoom/Escape/focus, natural image proportions, aligned captions, deep reading links and no-JS reading. Local screenshots remain in `/tmp`.
+
+## Atlas reading polish (2026-12-07)
+
+Current public coverage remains 33 objects / 106 personal photographs / 14 museums / 15 independent readings. Intake counts, excluded objects and viewing-evidence fields remain in the audit/data, but no longer appear as an editorial process report on the page. Published date disagreements and scholarly caveats remain with the relevant objects. Original-photo links use view captions instead of filenames.
+
+`atlas.js` synchronizes a sticky timeline toolbar with native horizontal scrolling: previous/next viewport steps, a keyboard-operable range control and the visible year window. At narrow widths, a newly rendered timeline starts with the earliest card fully visible. The toolbar stays inside the timeline section, leaving the map, catalogue and other topics untouched. Empty results disable it; resize updates its range. `check_images_and_vows_atlas_browser.py` checks these interactions as well as the existing galleries, map, filters and history.

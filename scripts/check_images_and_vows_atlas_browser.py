@@ -56,6 +56,21 @@ with sync_playwright() as pw:
   page.locator('[name=sort]').select_option('year-desc')
   assert page.locator('.va-card:visible').first.get_attribute('data-work')==max(data['works'],key=lambda w:w['year_start'])['id']
   page.goto(url+'#timeline');overflow();page.screenshot(path=f'/tmp/vows-atlas-timeline-{width}.png')
+  # Navigation stays reachable even halfway down the long timeline.
+  timeline=page.locator('#timeline-scroll');slider=page.locator('#timeline-position');nav=page.locator('#timeline-nav')
+  page.locator('#timeline-next').click()
+  page.wait_for_function('document.querySelector("#timeline-scroll").scrollLeft>50')
+  slider.focus();slider.press('End')
+  page.wait_for_function('Math.abs(document.querySelector("#timeline-scroll").scrollLeft-(document.querySelector("#timeline-scroll").scrollWidth-document.querySelector("#timeline-scroll").clientWidth))<2')
+  expect(page.locator('#timeline-next')).to_be_disabled()
+  slider.press('Home');expect(page.locator('#timeline-prev')).to_be_disabled()
+  timeline.evaluate('(el)=>{el.scrollLeft=600;window.scrollTo({top:el.getBoundingClientRect().top+scrollY+900,behavior:"instant"})}')
+  page.wait_for_function('Number(document.querySelector("#timeline-position").value)>0')
+  box=nav.bounding_box();assert 0<=box['y']<2 and box['height']<130,box
+  page.screenshot(path=f'/tmp/vows-atlas-timeline-sticky-{width}.png')
+  page.locator('#timeline-prev').click()
+  page.wait_for_function('document.querySelector("#timeline-scroll").scrollLeft<590')
+  overflow()
   collisions=page.locator('.va-track').evaluate_all('els=>els.flatMap(el=>{const boxes=[...el.querySelectorAll(".va-time-card")].map(x=>x.getBoundingClientRect());return boxes.flatMap((a,i)=>boxes.slice(i+1).filter(b=>Math.min(a.right,b.right)-Math.max(a.left,b.left)>1&&Math.min(a.bottom,b.bottom)-Math.max(a.top,b.top)>1))}).length')
   assert collisions==0,collisions
   for id in ['na-494-yin','mfah-526-faxing']:page.locator(f'[data-compare="{id}"]').check()
@@ -93,4 +108,4 @@ with sync_playwright() as pw:
  assert not bad,bad
  browser.close()
 server.shutdown()
-print('PASS: desktop 1440 / mobile 390, 320; maps, linked filters, history, timeline non-overlap, compare views, all 103 photos, labels, natural proportions/captions, lightbox, anchors and no-JS catalogue.')
+print(f'PASS: desktop 1440 / mobile 390, 320; maps, linked filters, history, sticky timeline navigation and keyboard slider, non-overlap, compare views, all {len(data["photos"])} photos, labels, natural proportions/captions, lightbox, anchors and no-JS catalogue.')
