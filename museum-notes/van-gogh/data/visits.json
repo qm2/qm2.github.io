@@ -1,0 +1,1343 @@
+[
+  {
+    "id": "visit-vg-021",
+    "work_id": "vg-021",
+    "institution_key": "VGM",
+    "status": "inferred_from_label_and_photo_sequence",
+    "date": null,
+    "date_approx": null,
+    "exhibition": null,
+    "exhibition_start": null,
+    "exhibition_end": null,
+    "source_url": null,
+    "photo_numbers": [
+      21,
+      22
+    ]
+  },
+  {
+    "id": "visit-vg-154",
+    "work_id": "vg-154",
+    "institution_key": "Portland",
+    "status": "inferred_from_label_and_photo_sequence",
+    "date": null,
+    "date_approx": null,
+    "exhibition": null,
+    "exhibition_start": null,
+    "exhibition_end": null,
+    "source_url": null,
+    "photo_numbers": [
+      154,
+      155
+    ]
+  },
+  {
+    "id": "visit-vg-108",
+    "work_id": "vg-108",
+    "institution_key": "Soumaya",
+    "status": "inferred_from_label_and_photo_sequence",
+    "date": null,
+    "date_approx": null,
+    "exhibition": null,
+    "exhibition_start": null,
+    "exhibition_end": null,
+    "source_url": null,
+    "photo_numbers": [
+      108,
+      109
+    ]
+  },
+  {
+    "id": "visit-vg-005",
+    "work_id": "vg-005",
+    "institution_key": "MFAH",
+    "status": "user_confirmed_and_exhibition_verified",
+    "date": null,
+    "date_approx": "2023年底",
+    "exhibition": "Rembrandt to Van Gogh: Masterpieces from the Armand Hammer Collection",
+    "exhibition_start": "2023-10-15",
+    "exhibition_end": "2024-01-21",
+    "source_url": "https://www.mfah.org/art/exhibitions/rembrandt-van-gogh-masterpieces-hammer-collection",
+    "photo_numbers": [
+      5,
+      6
+    ]
+  },
+  {
+    "id": "visit-vg-019",
+    "work_id": "vg-019",
+    "institution_key": "VGM",
+    "status": "inferred_from_label_and_photo_sequence",
+    "date": null,
+    "date_approx": null,
+    "exhibition": null,
+    "exhibition_start": null,
+    "exhibition_end": null,
+    "source_url": null,
+    "photo_numbers": [
+      19,
+      20
+    ]
+  },
+  {
+    "id": "visit-vg-023",
+    "work_id": "vg-023",
+    "institution_key": "VGM",
+    "status": "inferred_from_label_and_photo_sequence",
+    "date": null,
+    "date_approx": null,
+    "exhibition": null,
+    "exhibition_start": null,
+    "exhibition_end": null,
+    "source_url": null,
+    "photo_numbers": [
+      23,
+      24
+    ]
+  },
+  {
+    "id": "visit-vg-025",
+    "work_id": "vg-025",
+    "institution_key": "VGM",
+    "status": "inferred_from_label_and_photo_sequence",
+    "date": null,
+    "date_approx": null,
+    "exhibition": null,
+    "exhibition_start": null,
+    "exhibition_end": null,
+    "source_url": null,
+    "photo_numbers": [
+      25,
+      26
+    ]
+  },
+  {
+    "id": "visit-vg-027",
+    "work_id": "vg-027",
+    "institution_key": "VGM",
+    "status": "inferred_from_label_and_photo_sequence",
+    "date": null,
+    "date_approx": null,
+    "exhibition": null,
+    "exhibition_start": null,
+    "exhibition_end": null,
+    "source_url": null,
+    "photo_numbers": [
+      27
+    ]
+  },
+  {
+    "id": "visit-vg-065",
+    "work_id": "vg-065",
+    "institution_key": "VGM",
+    "status": "inferred_from_label_and_photo_sequence",
+    "date": null,
+    "date_approx": null,
+    "exhibition": null,
+    "exhibition_start": null,
+    "exhibition_end": null,
+    "source_url": null,
+    "photo_numbers": [
+      65,
+      66
+    ]
+  },
+  {
+    "id": "visit-vg-106",
+    "work_id": "vg-106",
+    "institution_key": "Soumaya",
+    "status": "inferred_from_label_and_photo_sequence",
+    "date": null,
+    "date_approx": null,
+    "exhibition": null,
+    "exhibition_start": null,
+    "exhibition_end": null,
+    "source_url": null,
+    "photo_numbers": [
+      106,
+      107
+    ]
+  },
+  {
+    "id": "visit-vg-015",
+    "work_id": "vg-015",
+    "institution_key": "VGM",
+    "status": "inferred_from_label_and_photo_sequence",
+    "date": null,
+    "date_approx": null,
+    "exhibition": null,
+    "exhibition_start": null,
+    "exhibition_end": null,
+    "source_url": null,
+    "photo_numbers": [
+      15,
+      16
+    ]
+  },
+  {
+    "id": "visit-vg-158",
+    "work_id": "vg-158",
+    "institution_key": "Carnegie",
+    "status": "inferred_from_label_and_photo_sequence",
+    "date": null,
+    "date_approx": null,
+    "exhibition": null,
+    "exhibition_start": null,
+    "exhibition_end": null,
+    "source_url": null,
+    "photo_numbers": [
+      158,
+      159
+    ]
+  },
+  {
+    "id": "visit-vg-013",
+    "work_id": "vg-013",
+    "institution_key": "VGM",
+    "status": "inferred_from_label_and_photo_sequence",
+    "date": null,
+    "date_approx": null,
+    "exhibition": null,
+    "exhibition_start": null,
+    "exhibition_end": null,
+    "source_url": null,
+    "photo_numbers": [
+      13,
+      14
+    ]
+  },
+  {
+    "id": "visit-vg-017",
+    "work_id": "vg-017",
+    "institution_key": "VGM",
+    "status": "inferred_from_label_and_photo_sequence",
+    "date": null,
+    "date_approx": null,
+    "exhibition": null,
+    "exhibition_start": null,
+    "exhibition_end": null,
+    "source_url": null,
+    "photo_numbers": [
+      17,
+      18
+    ]
+  },
+  {
+    "id": "visit-vg-028",
+    "work_id": "vg-028",
+    "institution_key": "VGM",
+    "status": "inferred_from_label_and_photo_sequence",
+    "date": null,
+    "date_approx": null,
+    "exhibition": null,
+    "exhibition_start": null,
+    "exhibition_end": null,
+    "source_url": null,
+    "photo_numbers": [
+      28,
+      29
+    ]
+  },
+  {
+    "id": "visit-vg-030",
+    "work_id": "vg-030",
+    "institution_key": "VGM",
+    "status": "inferred_from_label_and_photo_sequence",
+    "date": null,
+    "date_approx": null,
+    "exhibition": null,
+    "exhibition_start": null,
+    "exhibition_end": null,
+    "source_url": null,
+    "photo_numbers": [
+      30,
+      31
+    ]
+  },
+  {
+    "id": "visit-vg-032",
+    "work_id": "vg-032",
+    "institution_key": "VGM",
+    "status": "inferred_from_label_and_photo_sequence",
+    "date": null,
+    "date_approx": null,
+    "exhibition": null,
+    "exhibition_start": null,
+    "exhibition_end": null,
+    "source_url": null,
+    "photo_numbers": [
+      32,
+      33
+    ]
+  },
+  {
+    "id": "visit-vg-034",
+    "work_id": "vg-034",
+    "institution_key": "VGM",
+    "status": "inferred_from_label_and_photo_sequence",
+    "date": null,
+    "date_approx": null,
+    "exhibition": null,
+    "exhibition_start": null,
+    "exhibition_end": null,
+    "source_url": null,
+    "photo_numbers": [
+      34,
+      35
+    ]
+  },
+  {
+    "id": "visit-vg-036",
+    "work_id": "vg-036",
+    "institution_key": "VGM",
+    "status": "inferred_from_label_and_photo_sequence",
+    "date": null,
+    "date_approx": null,
+    "exhibition": null,
+    "exhibition_start": null,
+    "exhibition_end": null,
+    "source_url": null,
+    "photo_numbers": [
+      36,
+      37
+    ]
+  },
+  {
+    "id": "visit-vg-038",
+    "work_id": "vg-038",
+    "institution_key": "VGM",
+    "status": "inferred_from_label_and_photo_sequence",
+    "date": null,
+    "date_approx": null,
+    "exhibition": null,
+    "exhibition_start": null,
+    "exhibition_end": null,
+    "source_url": null,
+    "photo_numbers": [
+      38,
+      39
+    ]
+  },
+  {
+    "id": "visit-vg-040",
+    "work_id": "vg-040",
+    "institution_key": "VGM",
+    "status": "inferred_from_label_and_photo_sequence",
+    "date": null,
+    "date_approx": null,
+    "exhibition": null,
+    "exhibition_start": null,
+    "exhibition_end": null,
+    "source_url": null,
+    "photo_numbers": [
+      40,
+      41
+    ]
+  },
+  {
+    "id": "visit-vg-059",
+    "work_id": "vg-059",
+    "institution_key": "VGM",
+    "status": "inferred_from_label_and_photo_sequence",
+    "date": null,
+    "date_approx": null,
+    "exhibition": null,
+    "exhibition_start": null,
+    "exhibition_end": null,
+    "source_url": null,
+    "photo_numbers": [
+      59,
+      60
+    ]
+  },
+  {
+    "id": "visit-vg-063",
+    "work_id": "vg-063",
+    "institution_key": "VGM",
+    "status": "inferred_from_label_and_photo_sequence",
+    "date": null,
+    "date_approx": null,
+    "exhibition": null,
+    "exhibition_start": null,
+    "exhibition_end": null,
+    "source_url": null,
+    "photo_numbers": [
+      63,
+      64
+    ]
+  },
+  {
+    "id": "visit-vg-071",
+    "work_id": "vg-071",
+    "institution_key": "VGM",
+    "status": "inferred_from_label_and_photo_sequence",
+    "date": null,
+    "date_approx": null,
+    "exhibition": null,
+    "exhibition_start": null,
+    "exhibition_end": null,
+    "source_url": null,
+    "photo_numbers": [
+      71,
+      72
+    ]
+  },
+  {
+    "id": "visit-vg-104",
+    "work_id": "vg-104",
+    "institution_key": "Kunstmuseum",
+    "status": "inferred_from_label_and_photo_sequence",
+    "date": null,
+    "date_approx": null,
+    "exhibition": null,
+    "exhibition_start": null,
+    "exhibition_end": null,
+    "source_url": null,
+    "photo_numbers": [
+      104,
+      105
+    ]
+  },
+  {
+    "id": "visit-vg-120",
+    "work_id": "vg-120",
+    "institution_key": "Met",
+    "status": "inferred_from_label_and_photo_sequence",
+    "date": null,
+    "date_approx": null,
+    "exhibition": null,
+    "exhibition_start": null,
+    "exhibition_end": null,
+    "source_url": null,
+    "photo_numbers": [
+      120,
+      121
+    ]
+  },
+  {
+    "id": "visit-vg-124",
+    "work_id": "vg-124",
+    "institution_key": "Met",
+    "status": "inferred_from_label_and_photo_sequence",
+    "date": null,
+    "date_approx": null,
+    "exhibition": null,
+    "exhibition_start": null,
+    "exhibition_end": null,
+    "source_url": null,
+    "photo_numbers": [
+      124,
+      125
+    ]
+  },
+  {
+    "id": "visit-vg-136",
+    "work_id": "vg-136",
+    "institution_key": "Nelson",
+    "status": "inferred_from_label_and_photo_sequence",
+    "date": null,
+    "date_approx": null,
+    "exhibition": null,
+    "exhibition_start": null,
+    "exhibition_end": null,
+    "source_url": null,
+    "photo_numbers": [
+      136,
+      137
+    ]
+  },
+  {
+    "id": "visit-vg-163",
+    "work_id": "vg-163",
+    "institution_key": "BMA",
+    "status": "inferred_from_label_and_photo_sequence",
+    "date": null,
+    "date_approx": null,
+    "exhibition": null,
+    "exhibition_start": null,
+    "exhibition_end": null,
+    "source_url": null,
+    "photo_numbers": [
+      163,
+      164
+    ]
+  },
+  {
+    "id": "visit-vg-007",
+    "work_id": "vg-007",
+    "institution_key": "MFAH",
+    "status": "user_confirmed_and_exhibition_verified",
+    "date": null,
+    "date_approx": "2023年底",
+    "exhibition": "Rembrandt to Van Gogh: Masterpieces from the Armand Hammer Collection",
+    "exhibition_start": "2023-10-15",
+    "exhibition_end": "2024-01-21",
+    "source_url": "https://www.mfah.org/art/exhibitions/rembrandt-van-gogh-masterpieces-hammer-collection",
+    "photo_numbers": [
+      7,
+      8
+    ]
+  },
+  {
+    "id": "visit-vg-042",
+    "work_id": "vg-042",
+    "institution_key": "VGM",
+    "status": "inferred_from_label_and_photo_sequence",
+    "date": null,
+    "date_approx": null,
+    "exhibition": null,
+    "exhibition_start": null,
+    "exhibition_end": null,
+    "source_url": null,
+    "photo_numbers": [
+      42,
+      43
+    ]
+  },
+  {
+    "id": "visit-vg-044",
+    "work_id": "vg-044",
+    "institution_key": "VGM",
+    "status": "inferred_from_label_and_photo_sequence",
+    "date": null,
+    "date_approx": null,
+    "exhibition": null,
+    "exhibition_start": null,
+    "exhibition_end": null,
+    "source_url": null,
+    "photo_numbers": [
+      44,
+      46
+    ]
+  },
+  {
+    "id": "visit-vg-045",
+    "work_id": "vg-045",
+    "institution_key": "VGM",
+    "status": "inferred_from_label_and_photo_sequence",
+    "date": null,
+    "date_approx": null,
+    "exhibition": null,
+    "exhibition_start": null,
+    "exhibition_end": null,
+    "source_url": null,
+    "photo_numbers": [
+      45,
+      46
+    ]
+  },
+  {
+    "id": "visit-vg-047",
+    "work_id": "vg-047",
+    "institution_key": "VGM",
+    "status": "inferred_from_label_and_photo_sequence",
+    "date": null,
+    "date_approx": null,
+    "exhibition": null,
+    "exhibition_start": null,
+    "exhibition_end": null,
+    "source_url": null,
+    "photo_numbers": [
+      47,
+      48
+    ]
+  },
+  {
+    "id": "visit-vg-049",
+    "work_id": "vg-049",
+    "institution_key": "VGM",
+    "status": "inferred_from_label_and_photo_sequence",
+    "date": null,
+    "date_approx": null,
+    "exhibition": null,
+    "exhibition_start": null,
+    "exhibition_end": null,
+    "source_url": null,
+    "photo_numbers": [
+      49,
+      50
+    ]
+  },
+  {
+    "id": "visit-vg-051",
+    "work_id": "vg-051",
+    "institution_key": "VGM",
+    "status": "inferred_from_label_and_photo_sequence",
+    "date": null,
+    "date_approx": null,
+    "exhibition": null,
+    "exhibition_start": null,
+    "exhibition_end": null,
+    "source_url": null,
+    "photo_numbers": [
+      51,
+      52
+    ]
+  },
+  {
+    "id": "visit-vg-053",
+    "work_id": "vg-053",
+    "institution_key": "VGM",
+    "status": "inferred_from_label_and_photo_sequence",
+    "date": null,
+    "date_approx": null,
+    "exhibition": null,
+    "exhibition_start": null,
+    "exhibition_end": null,
+    "source_url": null,
+    "photo_numbers": [
+      53,
+      54
+    ]
+  },
+  {
+    "id": "visit-vg-057",
+    "work_id": "vg-057",
+    "institution_key": "VGM",
+    "status": "inferred_from_label_and_photo_sequence",
+    "date": null,
+    "date_approx": null,
+    "exhibition": null,
+    "exhibition_start": null,
+    "exhibition_end": null,
+    "source_url": null,
+    "photo_numbers": [
+      57,
+      58
+    ]
+  },
+  {
+    "id": "visit-vg-069",
+    "work_id": "vg-069",
+    "institution_key": "VGM",
+    "status": "inferred_from_label_and_photo_sequence",
+    "date": null,
+    "date_approx": null,
+    "exhibition": null,
+    "exhibition_start": null,
+    "exhibition_end": null,
+    "source_url": null,
+    "photo_numbers": [
+      69,
+      70
+    ]
+  },
+  {
+    "id": "visit-vg-099",
+    "work_id": "vg-099",
+    "institution_key": "VGM",
+    "status": "inferred_from_label_and_photo_sequence",
+    "date": null,
+    "date_approx": null,
+    "exhibition": null,
+    "exhibition_start": null,
+    "exhibition_end": null,
+    "source_url": null,
+    "photo_numbers": [
+      99,
+      100
+    ]
+  },
+  {
+    "id": "visit-vg-103",
+    "work_id": "vg-103",
+    "institution_key": "Boijmans",
+    "status": "user_confirmed",
+    "date": null,
+    "date_approx": null,
+    "exhibition": null,
+    "exhibition_start": null,
+    "exhibition_end": null,
+    "source_url": null,
+    "photo_numbers": [
+      103
+    ]
+  },
+  {
+    "id": "visit-vg-130",
+    "work_id": "vg-130",
+    "institution_key": "Met",
+    "status": "inferred_from_label_and_photo_sequence",
+    "date": null,
+    "date_approx": null,
+    "exhibition": null,
+    "exhibition_start": null,
+    "exhibition_end": null,
+    "source_url": null,
+    "photo_numbers": [
+      130,
+      131
+    ]
+  },
+  {
+    "id": "visit-vg-142",
+    "work_id": "vg-142",
+    "institution_key": "CMA",
+    "status": "inferred_from_label_and_photo_sequence",
+    "date": null,
+    "date_approx": null,
+    "exhibition": null,
+    "exhibition_start": null,
+    "exhibition_end": null,
+    "source_url": null,
+    "photo_numbers": [
+      142,
+      143
+    ]
+  },
+  {
+    "id": "visit-vg-152",
+    "work_id": "vg-152",
+    "institution_key": "NGA",
+    "status": "inferred_from_label_and_photo_sequence",
+    "date": null,
+    "date_approx": null,
+    "exhibition": null,
+    "exhibition_start": null,
+    "exhibition_end": null,
+    "source_url": null,
+    "photo_numbers": [
+      152,
+      153
+    ]
+  },
+  {
+    "id": "visit-vg-146",
+    "work_id": "vg-146",
+    "institution_key": "HoMA",
+    "status": "inferred_from_label_and_photo_sequence",
+    "date": null,
+    "date_approx": null,
+    "exhibition": null,
+    "exhibition_start": null,
+    "exhibition_end": null,
+    "source_url": null,
+    "photo_numbers": [
+      146,
+      147
+    ]
+  },
+  {
+    "id": "visit-vg-003",
+    "work_id": "vg-003",
+    "institution_key": "MFAH",
+    "status": "inferred_from_label_and_photo_sequence",
+    "date": null,
+    "date_approx": null,
+    "exhibition": null,
+    "exhibition_start": null,
+    "exhibition_end": null,
+    "source_url": null,
+    "photo_numbers": [
+      3,
+      4
+    ]
+  },
+  {
+    "id": "visit-vg-160",
+    "work_id": "vg-160",
+    "institution_key": "Buffalo",
+    "status": "user_confirmed",
+    "date": null,
+    "date_approx": null,
+    "exhibition": null,
+    "exhibition_start": null,
+    "exhibition_end": null,
+    "source_url": null,
+    "photo_numbers": [
+      160
+    ]
+  },
+  {
+    "id": "visit-vg-001",
+    "work_id": "vg-001",
+    "institution_key": "MFAH",
+    "status": "user_confirmed_and_exhibition_verified",
+    "date": null,
+    "date_approx": "2023年9月（约）",
+    "exhibition": "Impressionist and Post-Impressionist Masterpieces from the Pearlman Foundation",
+    "exhibition_start": "2023-05-21",
+    "exhibition_end": "2023-09-17",
+    "source_url": "https://www.mfah.org/art/exhibitions/impressionist-post-impressionist-masterpieces-pearlman-foundation",
+    "photo_numbers": [
+      1,
+      2
+    ]
+  },
+  {
+    "id": "visit-vg-055",
+    "work_id": "vg-055",
+    "institution_key": "VGM",
+    "status": "inferred_from_label_and_photo_sequence",
+    "date": null,
+    "date_approx": null,
+    "exhibition": null,
+    "exhibition_start": null,
+    "exhibition_end": null,
+    "source_url": null,
+    "photo_numbers": [
+      55,
+      56
+    ]
+  },
+  {
+    "id": "visit-vg-067",
+    "work_id": "vg-067",
+    "institution_key": "VGM",
+    "status": "inferred_from_label_and_photo_sequence",
+    "date": null,
+    "date_approx": null,
+    "exhibition": null,
+    "exhibition_start": null,
+    "exhibition_end": null,
+    "source_url": null,
+    "photo_numbers": [
+      67,
+      68
+    ]
+  },
+  {
+    "id": "visit-vg-097",
+    "work_id": "vg-097",
+    "institution_key": "VGM",
+    "status": "inferred_from_label_and_photo_sequence",
+    "date": null,
+    "date_approx": null,
+    "exhibition": null,
+    "exhibition_start": null,
+    "exhibition_end": null,
+    "source_url": null,
+    "photo_numbers": [
+      97,
+      98
+    ]
+  },
+  {
+    "id": "visit-vg-009",
+    "work_id": "vg-009",
+    "institution_key": "MFAH",
+    "status": "user_confirmed_and_exhibition_verified",
+    "date": null,
+    "date_approx": "2023年底",
+    "exhibition": "Rembrandt to Van Gogh: Masterpieces from the Armand Hammer Collection",
+    "exhibition_start": "2023-10-15",
+    "exhibition_end": "2024-01-21",
+    "source_url": "https://www.mfah.org/art/exhibitions/rembrandt-van-gogh-masterpieces-hammer-collection",
+    "photo_numbers": [
+      9,
+      10
+    ]
+  },
+  {
+    "id": "visit-vg-075",
+    "work_id": "vg-075",
+    "institution_key": "VGM",
+    "status": "inferred_from_label_and_photo_sequence",
+    "date": null,
+    "date_approx": null,
+    "exhibition": null,
+    "exhibition_start": null,
+    "exhibition_end": null,
+    "source_url": null,
+    "photo_numbers": [
+      75,
+      76
+    ]
+  },
+  {
+    "id": "visit-vg-077",
+    "work_id": "vg-077",
+    "institution_key": "VGM",
+    "status": "inferred_from_label_and_photo_sequence",
+    "date": null,
+    "date_approx": null,
+    "exhibition": null,
+    "exhibition_start": null,
+    "exhibition_end": null,
+    "source_url": null,
+    "photo_numbers": [
+      77,
+      78
+    ]
+  },
+  {
+    "id": "visit-vg-079",
+    "work_id": "vg-079",
+    "institution_key": "VGM",
+    "status": "inferred_from_label_and_photo_sequence",
+    "date": null,
+    "date_approx": null,
+    "exhibition": null,
+    "exhibition_start": null,
+    "exhibition_end": null,
+    "source_url": null,
+    "photo_numbers": [
+      79,
+      80
+    ]
+  },
+  {
+    "id": "visit-vg-081",
+    "work_id": "vg-081",
+    "institution_key": "VGM",
+    "status": "inferred_from_label_and_photo_sequence",
+    "date": null,
+    "date_approx": null,
+    "exhibition": null,
+    "exhibition_start": null,
+    "exhibition_end": null,
+    "source_url": null,
+    "photo_numbers": [
+      81,
+      82
+    ]
+  },
+  {
+    "id": "visit-vg-112",
+    "work_id": "vg-112",
+    "institution_key": "Orsay",
+    "status": "inferred_from_label_and_photo_sequence",
+    "date": null,
+    "date_approx": null,
+    "exhibition": null,
+    "exhibition_start": null,
+    "exhibition_end": null,
+    "source_url": null,
+    "photo_numbers": [
+      112,
+      113
+    ]
+  },
+  {
+    "id": "visit-vg-114",
+    "work_id": "vg-114",
+    "institution_key": "GNAM",
+    "status": "inferred_from_label_and_photo_sequence",
+    "date": null,
+    "date_approx": null,
+    "exhibition": null,
+    "exhibition_start": null,
+    "exhibition_end": null,
+    "source_url": null,
+    "photo_numbers": [
+      114,
+      115
+    ]
+  },
+  {
+    "id": "visit-vg-116",
+    "work_id": "vg-116",
+    "institution_key": "MoMA",
+    "status": "inferred_from_label_and_photo_sequence",
+    "date": null,
+    "date_approx": null,
+    "exhibition": null,
+    "exhibition_start": null,
+    "exhibition_end": null,
+    "source_url": null,
+    "photo_numbers": [
+      116,
+      117
+    ]
+  },
+  {
+    "id": "visit-vg-118",
+    "work_id": "vg-118",
+    "institution_key": "MoMA",
+    "status": "inferred_from_label_and_photo_sequence",
+    "date": null,
+    "date_approx": null,
+    "exhibition": null,
+    "exhibition_start": null,
+    "exhibition_end": null,
+    "source_url": null,
+    "photo_numbers": [
+      118,
+      119
+    ]
+  },
+  {
+    "id": "visit-vg-126",
+    "work_id": "vg-126",
+    "institution_key": "Met",
+    "status": "inferred_from_label_and_photo_sequence",
+    "date": null,
+    "date_approx": null,
+    "exhibition": null,
+    "exhibition_start": null,
+    "exhibition_end": null,
+    "source_url": null,
+    "photo_numbers": [
+      126,
+      127
+    ]
+  },
+  {
+    "id": "visit-vg-132",
+    "work_id": "vg-132",
+    "institution_key": "Met",
+    "status": "inferred_from_label_and_photo_sequence",
+    "date": null,
+    "date_approx": null,
+    "exhibition": null,
+    "exhibition_start": null,
+    "exhibition_end": null,
+    "source_url": null,
+    "photo_numbers": [
+      132,
+      133
+    ]
+  },
+  {
+    "id": "visit-vg-134",
+    "work_id": "vg-134",
+    "institution_key": "Nelson",
+    "status": "inferred_from_label_and_photo_sequence",
+    "date": null,
+    "date_approx": null,
+    "exhibition": null,
+    "exhibition_start": null,
+    "exhibition_end": null,
+    "source_url": null,
+    "photo_numbers": [
+      134,
+      135
+    ]
+  },
+  {
+    "id": "visit-vg-138",
+    "work_id": "vg-138",
+    "institution_key": "CMA",
+    "status": "inferred_from_label_and_photo_sequence",
+    "date": null,
+    "date_approx": null,
+    "exhibition": null,
+    "exhibition_start": null,
+    "exhibition_end": null,
+    "source_url": null,
+    "photo_numbers": [
+      138,
+      139
+    ]
+  },
+  {
+    "id": "visit-vg-140",
+    "work_id": "vg-140",
+    "institution_key": "CMA",
+    "status": "inferred_from_label_and_photo_sequence",
+    "date": null,
+    "date_approx": null,
+    "exhibition": null,
+    "exhibition_start": null,
+    "exhibition_end": null,
+    "source_url": null,
+    "photo_numbers": [
+      140,
+      141
+    ]
+  },
+  {
+    "id": "visit-vg-161",
+    "work_id": "vg-161",
+    "institution_key": "BMA",
+    "status": "inferred_from_label_and_photo_sequence",
+    "date": null,
+    "date_approx": null,
+    "exhibition": null,
+    "exhibition_start": null,
+    "exhibition_end": null,
+    "source_url": null,
+    "photo_numbers": [
+      161,
+      162
+    ]
+  },
+  {
+    "id": "visit-vg-083",
+    "work_id": "vg-083",
+    "institution_key": "VGM",
+    "status": "inferred_from_label_and_photo_sequence",
+    "date": null,
+    "date_approx": null,
+    "exhibition": null,
+    "exhibition_start": null,
+    "exhibition_end": null,
+    "source_url": null,
+    "photo_numbers": [
+      83,
+      84
+    ]
+  },
+  {
+    "id": "visit-vg-061",
+    "work_id": "vg-061",
+    "institution_key": "VGM",
+    "status": "inferred_from_label_and_photo_sequence",
+    "date": null,
+    "date_approx": null,
+    "exhibition": null,
+    "exhibition_start": null,
+    "exhibition_end": null,
+    "source_url": null,
+    "photo_numbers": [
+      61,
+      62
+    ]
+  },
+  {
+    "id": "visit-vg-073",
+    "work_id": "vg-073",
+    "institution_key": "VGM",
+    "status": "inferred_from_label_and_photo_sequence",
+    "date": null,
+    "date_approx": null,
+    "exhibition": null,
+    "exhibition_start": null,
+    "exhibition_end": null,
+    "source_url": null,
+    "photo_numbers": [
+      73,
+      74
+    ]
+  },
+  {
+    "id": "visit-vg-101",
+    "work_id": "vg-101",
+    "institution_key": "VGM",
+    "status": "inferred_from_label_and_photo_sequence",
+    "date": null,
+    "date_approx": null,
+    "exhibition": null,
+    "exhibition_start": null,
+    "exhibition_end": null,
+    "source_url": null,
+    "photo_numbers": [
+      101,
+      102
+    ]
+  },
+  {
+    "id": "visit-vg-122",
+    "work_id": "vg-122",
+    "institution_key": "Met",
+    "status": "inferred_from_label_and_photo_sequence",
+    "date": null,
+    "date_approx": null,
+    "exhibition": null,
+    "exhibition_start": null,
+    "exhibition_end": null,
+    "source_url": null,
+    "photo_numbers": [
+      122,
+      123
+    ]
+  },
+  {
+    "id": "visit-vg-128",
+    "work_id": "vg-128",
+    "institution_key": "Met",
+    "status": "inferred_from_label_and_photo_sequence",
+    "date": null,
+    "date_approx": null,
+    "exhibition": null,
+    "exhibition_start": null,
+    "exhibition_end": null,
+    "source_url": null,
+    "photo_numbers": [
+      128,
+      129
+    ]
+  },
+  {
+    "id": "visit-vg-150",
+    "work_id": "vg-150",
+    "institution_key": "NGA",
+    "status": "inferred_from_label_and_photo_sequence",
+    "date": null,
+    "date_approx": null,
+    "exhibition": null,
+    "exhibition_start": null,
+    "exhibition_end": null,
+    "source_url": null,
+    "photo_numbers": [
+      150,
+      151
+    ]
+  },
+  {
+    "id": "visit-vg-085",
+    "work_id": "vg-085",
+    "institution_key": "VGM",
+    "status": "inferred_from_label_and_photo_sequence",
+    "date": null,
+    "date_approx": null,
+    "exhibition": null,
+    "exhibition_start": null,
+    "exhibition_end": null,
+    "source_url": null,
+    "photo_numbers": [
+      85,
+      86
+    ]
+  },
+  {
+    "id": "visit-vg-087",
+    "work_id": "vg-087",
+    "institution_key": "VGM",
+    "status": "inferred_from_label_and_photo_sequence",
+    "date": null,
+    "date_approx": null,
+    "exhibition": null,
+    "exhibition_start": null,
+    "exhibition_end": null,
+    "source_url": null,
+    "photo_numbers": [
+      87,
+      88
+    ]
+  },
+  {
+    "id": "visit-vg-089",
+    "work_id": "vg-089",
+    "institution_key": "VGM",
+    "status": "inferred_from_label_and_photo_sequence",
+    "date": null,
+    "date_approx": null,
+    "exhibition": null,
+    "exhibition_start": null,
+    "exhibition_end": null,
+    "source_url": null,
+    "photo_numbers": [
+      89,
+      90
+    ]
+  },
+  {
+    "id": "visit-vg-091",
+    "work_id": "vg-091",
+    "institution_key": "VGM",
+    "status": "inferred_from_label_and_photo_sequence",
+    "date": null,
+    "date_approx": null,
+    "exhibition": null,
+    "exhibition_start": null,
+    "exhibition_end": null,
+    "source_url": null,
+    "photo_numbers": [
+      91,
+      92
+    ]
+  },
+  {
+    "id": "visit-vg-093",
+    "work_id": "vg-093",
+    "institution_key": "VGM",
+    "status": "inferred_from_label_and_photo_sequence",
+    "date": null,
+    "date_approx": null,
+    "exhibition": null,
+    "exhibition_start": null,
+    "exhibition_end": null,
+    "source_url": null,
+    "photo_numbers": [
+      93,
+      94
+    ]
+  },
+  {
+    "id": "visit-vg-095",
+    "work_id": "vg-095",
+    "institution_key": "VGM",
+    "status": "inferred_from_label_and_photo_sequence",
+    "date": null,
+    "date_approx": null,
+    "exhibition": null,
+    "exhibition_start": null,
+    "exhibition_end": null,
+    "source_url": null,
+    "photo_numbers": [
+      95,
+      96
+    ]
+  },
+  {
+    "id": "visit-vg-110",
+    "work_id": "vg-110",
+    "institution_key": "Orsay",
+    "status": "inferred_from_label_and_photo_sequence",
+    "date": null,
+    "date_approx": null,
+    "exhibition": null,
+    "exhibition_start": null,
+    "exhibition_end": null,
+    "source_url": null,
+    "photo_numbers": [
+      110,
+      111
+    ]
+  },
+  {
+    "id": "visit-vg-144",
+    "work_id": "vg-144",
+    "institution_key": "CMA",
+    "status": "inferred_from_label_and_photo_sequence",
+    "date": null,
+    "date_approx": null,
+    "exhibition": null,
+    "exhibition_start": null,
+    "exhibition_end": null,
+    "source_url": null,
+    "photo_numbers": [
+      144,
+      145
+    ]
+  },
+  {
+    "id": "visit-vg-148",
+    "work_id": "vg-148",
+    "institution_key": "NGA",
+    "status": "inferred_from_label_and_photo_sequence",
+    "date": null,
+    "date_approx": null,
+    "exhibition": null,
+    "exhibition_start": null,
+    "exhibition_end": null,
+    "source_url": null,
+    "photo_numbers": [
+      148,
+      149
+    ]
+  },
+  {
+    "id": "visit-vg-156",
+    "work_id": "vg-156",
+    "institution_key": "Carnegie",
+    "status": "inferred_from_label_and_photo_sequence",
+    "date": null,
+    "date_approx": null,
+    "exhibition": null,
+    "exhibition_start": null,
+    "exhibition_end": null,
+    "source_url": null,
+    "photo_numbers": [
+      156,
+      157
+    ]
+  },
+  {
+    "id": "visit-vg-011",
+    "work_id": "vg-011",
+    "institution_key": "DMA",
+    "status": "inferred_from_label_and_photo_sequence",
+    "date": null,
+    "date_approx": null,
+    "exhibition": null,
+    "exhibition_start": null,
+    "exhibition_end": null,
+    "source_url": null,
+    "photo_numbers": [
+      11,
+      12
+    ]
+  }
+]

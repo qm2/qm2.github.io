@@ -1,0 +1,5331 @@
+{
+  "p001": {
+    "source_number": 1,
+    "source_filename": "Image_20261207224458_3669_19.jpg",
+    "record_ids": [
+      "vg-001"
+    ],
+    "role": "artwork",
+    "kind": "personal",
+    "caption": "塔拉斯孔的驿车 · 现场照片",
+    "credit": "Merton摄",
+    "width": 1280,
+    "height": 1707,
+    "original_url": "https://images.mertonmuseum.com/museum-notes/van-gogh/originals/Image_20261207224458_3669_19.jpg",
+    "sha256": "84640b012fb6047a58ab3c2cbf2b12b78b143ba9b55807aa3b263fa2f4fdb46a",
+    "variants": [
+      {
+        "url": "https://images.mertonmuseum.com/museum-notes/van-gogh/images/p001-400.webp",
+        "width": 400,
+        "height": 533
+      },
+      {
+        "url": "https://images.mertonmuseum.com/museum-notes/van-gogh/images/p001-960.webp",
+        "width": 960,
+        "height": 1280
+      },
+      {
+        "url": "https://images.mertonmuseum.com/museum-notes/van-gogh/images/p001-1280.webp",
+        "width": 1280,
+        "height": 1707
+      }
+    ]
+  },
+  "p002": {
+    "source_number": 2,
+    "source_filename": "Image_20261207224458_3670_19.jpg",
+    "record_ids": [
+      "vg-001"
+    ],
+    "role": "label",
+    "kind": "personal",
+    "caption": "塔拉斯孔的驿车 · 现场展签",
+    "credit": "Merton摄",
+    "width": 1280,
+    "height": 1707,
+    "original_url": "https://images.mertonmuseum.com/museum-notes/van-gogh/originals/Image_20261207224458_3670_19.jpg",
+    "sha256": "fda072a22baf70e81decf80c942e0c7a6e1a082586fbcacd5e07f68b5f1946d0",
+    "variants": [
+      {
+        "url": "https://images.mertonmuseum.com/museum-notes/van-gogh/images/p002-400.webp",
+        "width": 400,
+        "height": 533
+      },
+      {
+        "url": "https://images.mertonmuseum.com/museum-notes/van-gogh/images/p002-960.webp",
+        "width": 960,
+        "height": 1280
+      },
+      {
+        "url": "https://images.mertonmuseum.com/museum-notes/van-gogh/images/p002-1280.webp",
+        "width": 1280,
+        "height": 1707
+      }
+    ]
+  },
+  "p003": {
+    "source_number": 3,
+    "source_filename": "Image_20261207224458_3671_19.jpg",
+    "record_ids": [
+      "vg-003"
+    ],
+    "role": "artwork",
+    "kind": "personal",
+    "caption": "岩石 · 现场照片",
+    "credit": "Merton摄",
+    "width": 1707,
+    "height": 1280,
+    "original_url": "https://images.mertonmuseum.com/museum-notes/van-gogh/originals/Image_20261207224458_3671_19.jpg",
+    "sha256": "5f8c984bde23459fb118c56bde2d2afb5482ca6111a1e266dda7f99f4a059fb5",
+    "variants": [
+      {
+        "url": "https://images.mertonmuseum.com/museum-notes/van-gogh/images/p003-400.webp",
+        "width": 400,
+        "height": 300
+      },
+      {
+        "url": "https://images.mertonmuseum.com/museum-notes/van-gogh/images/p003-960.webp",
+        "width": 960,
+        "height": 720
+      },
+      {
+        "url": "https://images.mertonmuseum.com/museum-notes/van-gogh/images/p003-1600.webp",
+        "width": 1600,
+        "height": 1200
+      }
+    ]
+  },
+  "p004": {
+    "source_number": 4,
+    "source_filename": "Image_20261207224458_3672_19.jpg",
+    "record_ids": [
+      "vg-003"
+    ],
+    "role": "label",
+    "kind": "personal",
+    "caption": "岩石 · 现场展签",
+    "credit": "Merton摄",
+    "width": 1280,
+    "height": 1707,
+    "original_url": "https://images.mertonmuseum.com/museum-notes/van-gogh/originals/Image_20261207224458_3672_19.jpg",
+    "sha256": "1b5869416f817f4a7d5c4f55c423fbcf570d3240b2c54c0450347d3bf1b28f7a",
+    "variants": [
+      {
+        "url": "https://images.mertonmuseum.com/museum-notes/van-gogh/images/p004-400.webp",
+        "width": 400,
+        "height": 533
+      },
+      {
+        "url": "https://images.mertonmuseum.com/museum-notes/van-gogh/images/p004-960.webp",
+        "width": 960,
+        "height": 1280
+      },
+      {
+        "url": "https://images.mertonmuseum.com/museum-notes/van-gogh/images/p004-1280.webp",
+        "width": 1280,
+        "height": 1707
+      }
+    ]
+  },
+  "p005": {
+    "source_number": 5,
+    "source_filename": "Image_20261207224458_3673_19.jpg",
+    "record_ids": [
+      "vg-005"
+    ],
+    "role": "artwork",
+    "kind": "personal",
+    "caption": "纽南牧师住宅的花园 · 现场照片",
+    "credit": "Merton摄",
+    "width": 1707,
+    "height": 1280,
+    "original_url": "https://images.mertonmuseum.com/museum-notes/van-gogh/originals/Image_20261207224458_3673_19.jpg",
+    "sha256": "f0f66940c0aa734554e0896ddd37f50318d60069cf312f263f1a53aeaec8df5d",
+    "variants": [
+      {
+        "url": "https://images.mertonmuseum.com/museum-notes/van-gogh/images/p005-400.webp",
+        "width": 400,
+        "height": 300
+      },
+      {
+        "url": "https://images.mertonmuseum.com/museum-notes/van-gogh/images/p005-960.webp",
+        "width": 960,
+        "height": 720
+      },
+      {
+        "url": "https://images.mertonmuseum.com/museum-notes/van-gogh/images/p005-1600.webp",
+        "width": 1600,
+        "height": 1200
+      }
+    ]
+  },
+  "p006": {
+    "source_number": 6,
+    "source_filename": "Image_20261207224458_3674_19.jpg",
+    "record_ids": [
+      "vg-005"
+    ],
+    "role": "label",
+    "kind": "personal",
+    "caption": "纽南牧师住宅的花园 · 现场展签",
+    "credit": "Merton摄",
+    "width": 1280,
+    "height": 1707,
+    "original_url": "https://images.mertonmuseum.com/museum-notes/van-gogh/originals/Image_20261207224458_3674_19.jpg",
+    "sha256": "fc822ee313a9ed29d410d28cf8cbbd3d18eec042b1086e4fced9215314ba0025",
+    "variants": [
+      {
+        "url": "https://images.mertonmuseum.com/museum-notes/van-gogh/images/p006-400.webp",
+        "width": 400,
+        "height": 533
+      },
+      {
+        "url": "https://images.mertonmuseum.com/museum-notes/van-gogh/images/p006-960.webp",
+        "width": 960,
+        "height": 1280
+      },
+      {
+        "url": "https://images.mertonmuseum.com/museum-notes/van-gogh/images/p006-1280.webp",
+        "width": 1280,
+        "height": 1707
+      }
+    ]
+  },
+  "p007": {
+    "source_number": 7,
+    "source_filename": "Image_20261207224458_3675_19.jpg",
+    "record_ids": [
+      "vg-007"
+    ],
+    "role": "artwork",
+    "kind": "personal",
+    "caption": "播种者 · 现场照片",
+    "credit": "Merton摄",
+    "width": 1707,
+    "height": 1280,
+    "original_url": "https://images.mertonmuseum.com/museum-notes/van-gogh/originals/Image_20261207224458_3675_19.jpg",
+    "sha256": "bb250e48f5351132580af2fa620cc9805d41142a35dd13ec921ddf9a781f8bf7",
+    "variants": [
+      {
+        "url": "https://images.mertonmuseum.com/museum-notes/van-gogh/images/p007-400.webp",
+        "width": 400,
+        "height": 300
+      },
+      {
+        "url": "https://images.mertonmuseum.com/museum-notes/van-gogh/images/p007-960.webp",
+        "width": 960,
+        "height": 720
+      },
+      {
+        "url": "https://images.mertonmuseum.com/museum-notes/van-gogh/images/p007-1600.webp",
+        "width": 1600,
+        "height": 1200
+      }
+    ]
+  },
+  "p008": {
+    "source_number": 8,
+    "source_filename": "Image_20261207224458_3676_19.jpg",
+    "record_ids": [
+      "vg-007"
+    ],
+    "role": "label",
+    "kind": "personal",
+    "caption": "播种者 · 现场展签",
+    "credit": "Merton摄",
+    "width": 1280,
+    "height": 1707,
+    "original_url": "https://images.mertonmuseum.com/museum-notes/van-gogh/originals/Image_20261207224458_3676_19.jpg",
+    "sha256": "8649eb4535c93994d089855a53669caba2fe270c71ddd94e3e77deb66e408962",
+    "variants": [
+      {
+        "url": "https://images.mertonmuseum.com/museum-notes/van-gogh/images/p008-400.webp",
+        "width": 400,
+        "height": 533
+      },
+      {
+        "url": "https://images.mertonmuseum.com/museum-notes/van-gogh/images/p008-960.webp",
+        "width": 960,
+        "height": 1280
+      },
+      {
+        "url": "https://images.mertonmuseum.com/museum-notes/van-gogh/images/p008-1280.webp",
+        "width": 1280,
+        "height": 1707
+      }
+    ]
+  },
+  "p009": {
+    "source_number": 9,
+    "source_filename": "Image_20261207224458_3677_19.jpg",
+    "record_ids": [
+      "vg-009"
+    ],
+    "role": "artwork",
+    "kind": "personal",
+    "caption": "圣雷米疗养院 · 现场照片",
+    "credit": "Merton摄",
+    "width": 1280,
+    "height": 1707,
+    "original_url": "https://images.mertonmuseum.com/museum-notes/van-gogh/originals/Image_20261207224458_3677_19.jpg",
+    "sha256": "8738b08cc262ee976c5e01c6d49d4fc48138d058e3e56f620f0a654c5dbb3a52",
+    "variants": [
+      {
+        "url": "https://images.mertonmuseum.com/museum-notes/van-gogh/images/p009-400.webp",
+        "width": 400,
+        "height": 533
+      },
+      {
+        "url": "https://images.mertonmuseum.com/museum-notes/van-gogh/images/p009-960.webp",
+        "width": 960,
+        "height": 1280
+      },
+      {
+        "url": "https://images.mertonmuseum.com/museum-notes/van-gogh/images/p009-1280.webp",
+        "width": 1280,
+        "height": 1707
+      }
+    ]
+  },
+  "p010": {
+    "source_number": 10,
+    "source_filename": "Image_20261207224458_3678_19.jpg",
+    "record_ids": [
+      "vg-009"
+    ],
+    "role": "label",
+    "kind": "personal",
+    "caption": "圣雷米疗养院 · 现场展签",
+    "credit": "Merton摄",
+    "width": 1280,
+    "height": 1707,
+    "original_url": "https://images.mertonmuseum.com/museum-notes/van-gogh/originals/Image_20261207224458_3678_19.jpg",
+    "sha256": "3cce53ba376f3319afcc92c9f47b2cbd775ba47d18970091ea6e3199b0019b10",
+    "variants": [
+      {
+        "url": "https://images.mertonmuseum.com/museum-notes/van-gogh/images/p010-400.webp",
+        "width": 400,
+        "height": 533
+      },
+      {
+        "url": "https://images.mertonmuseum.com/museum-notes/van-gogh/images/p010-960.webp",
+        "width": 960,
+        "height": 1280
+      },
+      {
+        "url": "https://images.mertonmuseum.com/museum-notes/van-gogh/images/p010-1280.webp",
+        "width": 1280,
+        "height": 1707
+      }
+    ]
+  },
+  "p011": {
+    "source_number": 11,
+    "source_filename": "Image_20261207224458_3679_19.jpg",
+    "record_ids": [
+      "vg-011"
+    ],
+    "role": "artwork",
+    "kind": "personal",
+    "caption": "麦捆 · 现场照片",
+    "credit": "Merton摄",
+    "width": 1707,
+    "height": 1280,
+    "original_url": "https://images.mertonmuseum.com/museum-notes/van-gogh/originals/Image_20261207224458_3679_19.jpg",
+    "sha256": "6ccf0c2cff17040ed0e1587f5704c08eb3e8b75c698cf5390d58d187884356e8",
+    "variants": [
+      {
+        "url": "https://images.mertonmuseum.com/museum-notes/van-gogh/images/p011-400.webp",
+        "width": 400,
+        "height": 300
+      },
+      {
+        "url": "https://images.mertonmuseum.com/museum-notes/van-gogh/images/p011-960.webp",
+        "width": 960,
+        "height": 720
+      },
+      {
+        "url": "https://images.mertonmuseum.com/museum-notes/van-gogh/images/p011-1600.webp",
+        "width": 1600,
+        "height": 1200
+      }
+    ]
+  },
+  "p012": {
+    "source_number": 12,
+    "source_filename": "Image_20261207224458_3680_19.jpg",
+    "record_ids": [
+      "vg-011"
+    ],
+    "role": "label",
+    "kind": "personal",
+    "caption": "麦捆 · 现场展签",
+    "credit": "Merton摄",
+    "width": 1280,
+    "height": 1707,
+    "original_url": "https://images.mertonmuseum.com/museum-notes/van-gogh/originals/Image_20261207224458_3680_19.jpg",
+    "sha256": "1186bf31b9ecd03d2af7cd798194c69236f25a7bc18a2f35f3c1b070ee3159ce",
+    "variants": [
+      {
+        "url": "https://images.mertonmuseum.com/museum-notes/van-gogh/images/p012-400.webp",
+        "width": 400,
+        "height": 533
+      },
+      {
+        "url": "https://images.mertonmuseum.com/museum-notes/van-gogh/images/p012-960.webp",
+        "width": 960,
+        "height": 1280
+      },
+      {
+        "url": "https://images.mertonmuseum.com/museum-notes/van-gogh/images/p012-1280.webp",
+        "width": 1280,
+        "height": 1707
+      }
+    ]
+  },
+  "p013": {
+    "source_number": 13,
+    "source_filename": "Image_20261207224458_3681_19.jpg",
+    "record_ids": [
+      "vg-013"
+    ],
+    "role": "artwork",
+    "kind": "personal",
+    "caption": "戴草帽叼烟斗的自画像 · 现场照片",
+    "credit": "Merton摄",
+    "width": 1280,
+    "height": 1707,
+    "original_url": "https://images.mertonmuseum.com/museum-notes/van-gogh/originals/Image_20261207224458_3681_19.jpg",
+    "sha256": "61402bb0518df5a39d920b607a76dd0cfd4188fc7796b1cd56e14bc8c44c1f29",
+    "variants": [
+      {
+        "url": "https://images.mertonmuseum.com/museum-notes/van-gogh/images/p013-400.webp",
+        "width": 400,
+        "height": 533
+      },
+      {
+        "url": "https://images.mertonmuseum.com/museum-notes/van-gogh/images/p013-960.webp",
+        "width": 960,
+        "height": 1280
+      },
+      {
+        "url": "https://images.mertonmuseum.com/museum-notes/van-gogh/images/p013-1280.webp",
+        "width": 1280,
+        "height": 1707
+      }
+    ]
+  },
+  "p014": {
+    "source_number": 14,
+    "source_filename": "Image_20261207224458_3682_19.jpg",
+    "record_ids": [
+      "vg-013"
+    ],
+    "role": "label",
+    "kind": "personal",
+    "caption": "戴草帽叼烟斗的自画像 · 现场展签",
+    "credit": "Merton摄",
+    "width": 1280,
+    "height": 1707,
+    "original_url": "https://images.mertonmuseum.com/museum-notes/van-gogh/originals/Image_20261207224458_3682_19.jpg",
+    "sha256": "5ea0da543ad1289cc6d4903c42ff9c9ebbce7f46d04abd39c67d27b1e767b661",
+    "variants": [
+      {
+        "url": "https://images.mertonmuseum.com/museum-notes/van-gogh/images/p014-400.webp",
+        "width": 400,
+        "height": 533
+      },
+      {
+        "url": "https://images.mertonmuseum.com/museum-notes/van-gogh/images/p014-960.webp",
+        "width": 960,
+        "height": 1280
+      },
+      {
+        "url": "https://images.mertonmuseum.com/museum-notes/van-gogh/images/p014-1280.webp",
+        "width": 1280,
+        "height": 1707
+      }
+    ]
+  },
+  "p015": {
+    "source_number": 15,
+    "source_filename": "Image_20261207224458_3683_19.jpg",
+    "record_ids": [
+      "vg-015"
+    ],
+    "role": "artwork",
+    "kind": "personal",
+    "caption": "叼烟斗的自画像 · 现场照片",
+    "credit": "Merton摄",
+    "width": 1280,
+    "height": 1707,
+    "original_url": "https://images.mertonmuseum.com/museum-notes/van-gogh/originals/Image_20261207224458_3683_19.jpg",
+    "sha256": "727218ae6aadca7a7bbdcdb82d1980c2c30a5df8a533d44074676645fa667839",
+    "variants": [
+      {
+        "url": "https://images.mertonmuseum.com/museum-notes/van-gogh/images/p015-400.webp",
+        "width": 400,
+        "height": 533
+      },
+      {
+        "url": "https://images.mertonmuseum.com/museum-notes/van-gogh/images/p015-960.webp",
+        "width": 960,
+        "height": 1280
+      },
+      {
+        "url": "https://images.mertonmuseum.com/museum-notes/van-gogh/images/p015-1280.webp",
+        "width": 1280,
+        "height": 1707
+      }
+    ]
+  },
+  "p016": {
+    "source_number": 16,
+    "source_filename": "Image_20261207224458_3684_19.jpg",
+    "record_ids": [
+      "vg-015"
+    ],
+    "role": "label",
+    "kind": "personal",
+    "caption": "叼烟斗的自画像 · 现场展签",
+    "credit": "Merton摄",
+    "width": 1280,
+    "height": 1707,
+    "original_url": "https://images.mertonmuseum.com/museum-notes/van-gogh/originals/Image_20261207224458_3684_19.jpg",
+    "sha256": "5fc916dd4390d8abbc8e93ae3331b81d7372b826c9b44947f26418f0b517f6bd",
+    "variants": [
+      {
+        "url": "https://images.mertonmuseum.com/museum-notes/van-gogh/images/p016-400.webp",
+        "width": 400,
+        "height": 533
+      },
+      {
+        "url": "https://images.mertonmuseum.com/museum-notes/van-gogh/images/p016-960.webp",
+        "width": 960,
+        "height": 1280
+      },
+      {
+        "url": "https://images.mertonmuseum.com/museum-notes/van-gogh/images/p016-1280.webp",
+        "width": 1280,
+        "height": 1707
+      }
+    ]
+  },
+  "p017": {
+    "source_number": 17,
+    "source_filename": "Image_20261207224458_3685_19.jpg",
+    "record_ids": [
+      "vg-017"
+    ],
+    "role": "artwork",
+    "kind": "personal",
+    "caption": "自画像 · 现场照片",
+    "credit": "Merton摄",
+    "width": 1280,
+    "height": 1707,
+    "original_url": "https://images.mertonmuseum.com/museum-notes/van-gogh/originals/Image_20261207224458_3685_19.jpg",
+    "sha256": "90a4c3ea95b65ddb269e311c80ce70352bc611751d37d6c3bdd93f31ba2e0b2b",
+    "variants": [
+      {
+        "url": "https://images.mertonmuseum.com/museum-notes/van-gogh/images/p017-400.webp",
+        "width": 400,
+        "height": 533
+      },
+      {
+        "url": "https://images.mertonmuseum.com/museum-notes/van-gogh/images/p017-960.webp",
+        "width": 960,
+        "height": 1280
+      },
+      {
+        "url": "https://images.mertonmuseum.com/museum-notes/van-gogh/images/p017-1280.webp",
+        "width": 1280,
+        "height": 1707
+      }
+    ]
+  },
+  "p018": {
+    "source_number": 18,
+    "source_filename": "Image_20261207224458_3686_19.jpg",
+    "record_ids": [
+      "vg-017"
+    ],
+    "role": "label",
+    "kind": "personal",
+    "caption": "自画像 · 现场展签",
+    "credit": "Merton摄",
+    "width": 1280,
+    "height": 1707,
+    "original_url": "https://images.mertonmuseum.com/museum-notes/van-gogh/originals/Image_20261207224458_3686_19.jpg",
+    "sha256": "080b00dabeef530afb984545e96a0d600ffa6cd264aa76b7ac247553dcdf45ac",
+    "variants": [
+      {
+        "url": "https://images.mertonmuseum.com/museum-notes/van-gogh/images/p018-400.webp",
+        "width": 400,
+        "height": 533
+      },
+      {
+        "url": "https://images.mertonmuseum.com/museum-notes/van-gogh/images/p018-960.webp",
+        "width": 960,
+        "height": 1280
+      },
+      {
+        "url": "https://images.mertonmuseum.com/museum-notes/van-gogh/images/p018-1280.webp",
+        "width": 1280,
+        "height": 1707
+      }
+    ]
+  },
+  "p019": {
+    "source_number": 19,
+    "source_filename": "Image_20261207224458_3687_19.jpg",
+    "record_ids": [
+      "vg-019"
+    ],
+    "role": "artwork",
+    "kind": "personal",
+    "caption": "纽南的旧教堂塔楼（农民墓地） · 现场照片",
+    "credit": "Merton摄",
+    "width": 1280,
+    "height": 1707,
+    "original_url": "https://images.mertonmuseum.com/museum-notes/van-gogh/originals/Image_20261207224458_3687_19.jpg",
+    "sha256": "a6ce670a0cce178e82b312bf821f238ce4e8eb43d715d9a29df37ebd55069b93",
+    "variants": [
+      {
+        "url": "https://images.mertonmuseum.com/museum-notes/van-gogh/images/p019-400.webp",
+        "width": 400,
+        "height": 533
+      },
+      {
+        "url": "https://images.mertonmuseum.com/museum-notes/van-gogh/images/p019-960.webp",
+        "width": 960,
+        "height": 1280
+      },
+      {
+        "url": "https://images.mertonmuseum.com/museum-notes/van-gogh/images/p019-1280.webp",
+        "width": 1280,
+        "height": 1707
+      }
+    ]
+  },
+  "p020": {
+    "source_number": 20,
+    "source_filename": "Image_20261207224458_3688_19.jpg",
+    "record_ids": [
+      "vg-019"
+    ],
+    "role": "label",
+    "kind": "personal",
+    "caption": "纽南的旧教堂塔楼（农民墓地） · 现场展签",
+    "credit": "Merton摄",
+    "width": 1280,
+    "height": 1707,
+    "original_url": "https://images.mertonmuseum.com/museum-notes/van-gogh/originals/Image_20261207224458_3688_19.jpg",
+    "sha256": "9ebbeb3f232302e2d688ad79434934afa4a905930bc9ca30455861c3fbacea11",
+    "variants": [
+      {
+        "url": "https://images.mertonmuseum.com/museum-notes/van-gogh/images/p020-400.webp",
+        "width": 400,
+        "height": 533
+      },
+      {
+        "url": "https://images.mertonmuseum.com/museum-notes/van-gogh/images/p020-960.webp",
+        "width": 960,
+        "height": 1280
+      },
+      {
+        "url": "https://images.mertonmuseum.com/museum-notes/van-gogh/images/p020-1280.webp",
+        "width": 1280,
+        "height": 1707
+      }
+    ]
+  },
+  "p021": {
+    "source_number": 21,
+    "source_filename": "Image_20261207224458_3689_19.jpg",
+    "record_ids": [
+      "vg-021"
+    ],
+    "role": "artwork",
+    "kind": "personal",
+    "caption": "秋日白杨大道 · 现场照片",
+    "credit": "Merton摄",
+    "width": 1280,
+    "height": 1707,
+    "original_url": "https://images.mertonmuseum.com/museum-notes/van-gogh/originals/Image_20261207224458_3689_19.jpg",
+    "sha256": "e859000d5173eca41eaca9034a8c960650bfcf82287aa0965759ab87e9e80c7f",
+    "variants": [
+      {
+        "url": "https://images.mertonmuseum.com/museum-notes/van-gogh/images/p021-400.webp",
+        "width": 400,
+        "height": 533
+      },
+      {
+        "url": "https://images.mertonmuseum.com/museum-notes/van-gogh/images/p021-960.webp",
+        "width": 960,
+        "height": 1280
+      },
+      {
+        "url": "https://images.mertonmuseum.com/museum-notes/van-gogh/images/p021-1280.webp",
+        "width": 1280,
+        "height": 1707
+      }
+    ]
+  },
+  "p022": {
+    "source_number": 22,
+    "source_filename": "Image_20261207224458_3690_19.jpg",
+    "record_ids": [
+      "vg-021"
+    ],
+    "role": "label",
+    "kind": "personal",
+    "caption": "秋日白杨大道 · 现场展签",
+    "credit": "Merton摄",
+    "width": 1280,
+    "height": 1707,
+    "original_url": "https://images.mertonmuseum.com/museum-notes/van-gogh/originals/Image_20261207224458_3690_19.jpg",
+    "sha256": "78f8d5ebb5103d5fc64b9d0d89e3e1a357cd45bbf0d9db8961dd3bbe4a37fed2",
+    "variants": [
+      {
+        "url": "https://images.mertonmuseum.com/museum-notes/van-gogh/images/p022-400.webp",
+        "width": 400,
+        "height": 533
+      },
+      {
+        "url": "https://images.mertonmuseum.com/museum-notes/van-gogh/images/p022-960.webp",
+        "width": 960,
+        "height": 1280
+      },
+      {
+        "url": "https://images.mertonmuseum.com/museum-notes/van-gogh/images/p022-1280.webp",
+        "width": 1280,
+        "height": 1707
+      }
+    ]
+  },
+  "p023": {
+    "source_number": 23,
+    "source_filename": "Image_20261207224458_3691_19.jpg",
+    "record_ids": [
+      "vg-023"
+    ],
+    "role": "artwork",
+    "kind": "personal",
+    "caption": "茅屋 · 现场照片",
+    "credit": "Merton摄",
+    "width": 1707,
+    "height": 1280,
+    "original_url": "https://images.mertonmuseum.com/museum-notes/van-gogh/originals/Image_20261207224458_3691_19.jpg",
+    "sha256": "c531e7950cfcf621b35c8a109e2c813ffa4b6ae34ac08d2f7c2c8ffad53fbbfb",
+    "variants": [
+      {
+        "url": "https://images.mertonmuseum.com/museum-notes/van-gogh/images/p023-400.webp",
+        "width": 400,
+        "height": 300
+      },
+      {
+        "url": "https://images.mertonmuseum.com/museum-notes/van-gogh/images/p023-960.webp",
+        "width": 960,
+        "height": 720
+      },
+      {
+        "url": "https://images.mertonmuseum.com/museum-notes/van-gogh/images/p023-1600.webp",
+        "width": 1600,
+        "height": 1200
+      }
+    ]
+  },
+  "p024": {
+    "source_number": 24,
+    "source_filename": "Image_20261207224458_3692_19.jpg",
+    "record_ids": [
+      "vg-023"
+    ],
+    "role": "label",
+    "kind": "personal",
+    "caption": "茅屋 · 现场展签",
+    "credit": "Merton摄",
+    "width": 1280,
+    "height": 1707,
+    "original_url": "https://images.mertonmuseum.com/museum-notes/van-gogh/originals/Image_20261207224458_3692_19.jpg",
+    "sha256": "69affeee460460d1f6292534fb0dcc39d4a371a850b8717aec6ab4cdf491ce1e",
+    "variants": [
+      {
+        "url": "https://images.mertonmuseum.com/museum-notes/van-gogh/images/p024-400.webp",
+        "width": 400,
+        "height": 533
+      },
+      {
+        "url": "https://images.mertonmuseum.com/museum-notes/van-gogh/images/p024-960.webp",
+        "width": 960,
+        "height": 1280
+      },
+      {
+        "url": "https://images.mertonmuseum.com/museum-notes/van-gogh/images/p024-1280.webp",
+        "width": 1280,
+        "height": 1707
+      }
+    ]
+  },
+  "p025": {
+    "source_number": 25,
+    "source_filename": "Image_20261207224458_3693_19.jpg",
+    "record_ids": [
+      "vg-025"
+    ],
+    "role": "artwork",
+    "kind": "personal",
+    "caption": "装土豆的篮子 · 现场照片",
+    "credit": "Merton摄",
+    "width": 1707,
+    "height": 1280,
+    "original_url": "https://images.mertonmuseum.com/museum-notes/van-gogh/originals/Image_20261207224458_3693_19.jpg",
+    "sha256": "bfd6d972129ab679ee9ed5086fb6608c3852d480ff3249774cd32fa2709441b0",
+    "variants": [
+      {
+        "url": "https://images.mertonmuseum.com/museum-notes/van-gogh/images/p025-400.webp",
+        "width": 400,
+        "height": 300
+      },
+      {
+        "url": "https://images.mertonmuseum.com/museum-notes/van-gogh/images/p025-960.webp",
+        "width": 960,
+        "height": 720
+      },
+      {
+        "url": "https://images.mertonmuseum.com/museum-notes/van-gogh/images/p025-1600.webp",
+        "width": 1600,
+        "height": 1200
+      }
+    ]
+  },
+  "p026": {
+    "source_number": 26,
+    "source_filename": "Image_20261207224458_3694_19.jpg",
+    "record_ids": [
+      "vg-025"
+    ],
+    "role": "label",
+    "kind": "personal",
+    "caption": "装土豆的篮子 · 现场展签",
+    "credit": "Merton摄",
+    "width": 1280,
+    "height": 1707,
+    "original_url": "https://images.mertonmuseum.com/museum-notes/van-gogh/originals/Image_20261207224458_3694_19.jpg",
+    "sha256": "6f33e827e413d4e153803424477ba12f7ed87099417e9636d88d3d16919eddb0",
+    "variants": [
+      {
+        "url": "https://images.mertonmuseum.com/museum-notes/van-gogh/images/p026-400.webp",
+        "width": 400,
+        "height": 533
+      },
+      {
+        "url": "https://images.mertonmuseum.com/museum-notes/van-gogh/images/p026-960.webp",
+        "width": 960,
+        "height": 1280
+      },
+      {
+        "url": "https://images.mertonmuseum.com/museum-notes/van-gogh/images/p026-1280.webp",
+        "width": 1280,
+        "height": 1707
+      }
+    ]
+  },
+  "p027": {
+    "source_number": 27,
+    "source_filename": "Image_20261207224458_3695_19.jpg",
+    "record_ids": [
+      "vg-027"
+    ],
+    "role": "artwork",
+    "kind": "personal",
+    "caption": "吃土豆的人 · 现场照片",
+    "credit": "Merton摄",
+    "width": 1707,
+    "height": 1280,
+    "original_url": "https://images.mertonmuseum.com/museum-notes/van-gogh/originals/Image_20261207224458_3695_19.jpg",
+    "sha256": "f0bc6badebd4285aa9a541f48d823ccfa9a18be55a8fa753e9f55ec172c53a43",
+    "variants": [
+      {
+        "url": "https://images.mertonmuseum.com/museum-notes/van-gogh/images/p027-400.webp",
+        "width": 400,
+        "height": 300
+      },
+      {
+        "url": "https://images.mertonmuseum.com/museum-notes/van-gogh/images/p027-960.webp",
+        "width": 960,
+        "height": 720
+      },
+      {
+        "url": "https://images.mertonmuseum.com/museum-notes/van-gogh/images/p027-1600.webp",
+        "width": 1600,
+        "height": 1200
+      }
+    ]
+  },
+  "p028": {
+    "source_number": 28,
+    "source_filename": "Image_20261207224458_3696_19.jpg",
+    "record_ids": [
+      "vg-028"
+    ],
+    "role": "artwork",
+    "kind": "personal",
+    "caption": "戴灰毡帽的自画像 · 现场照片",
+    "credit": "Merton摄",
+    "width": 1280,
+    "height": 1707,
+    "original_url": "https://images.mertonmuseum.com/museum-notes/van-gogh/originals/Image_20261207224458_3696_19.jpg",
+    "sha256": "f6610af18f1ebfe1c2fa2c421e6a44c580c0cac813f3c9136afb07b2e8dfc2da",
+    "variants": [
+      {
+        "url": "https://images.mertonmuseum.com/museum-notes/van-gogh/images/p028-400.webp",
+        "width": 400,
+        "height": 533
+      },
+      {
+        "url": "https://images.mertonmuseum.com/museum-notes/van-gogh/images/p028-960.webp",
+        "width": 960,
+        "height": 1280
+      },
+      {
+        "url": "https://images.mertonmuseum.com/museum-notes/van-gogh/images/p028-1280.webp",
+        "width": 1280,
+        "height": 1707
+      }
+    ]
+  },
+  "p029": {
+    "source_number": 29,
+    "source_filename": "Image_20261207224458_3697_19.jpg",
+    "record_ids": [
+      "vg-028"
+    ],
+    "role": "label",
+    "kind": "personal",
+    "caption": "戴灰毡帽的自画像 · 现场展签",
+    "credit": "Merton摄",
+    "width": 1280,
+    "height": 1707,
+    "original_url": "https://images.mertonmuseum.com/museum-notes/van-gogh/originals/Image_20261207224458_3697_19.jpg",
+    "sha256": "f29bedfdf69a170f94ebe9efc67f00bd7762d8c4cd90978575a6938e8b76cc00",
+    "variants": [
+      {
+        "url": "https://images.mertonmuseum.com/museum-notes/van-gogh/images/p029-400.webp",
+        "width": 400,
+        "height": 533
+      },
+      {
+        "url": "https://images.mertonmuseum.com/museum-notes/van-gogh/images/p029-960.webp",
+        "width": 960,
+        "height": 1280
+      },
+      {
+        "url": "https://images.mertonmuseum.com/museum-notes/van-gogh/images/p029-1280.webp",
+        "width": 1280,
+        "height": 1707
+      }
+    ]
+  },
+  "p030": {
+    "source_number": 30,
+    "source_filename": "Image_20261207224458_3698_19.jpg",
+    "record_ids": [
+      "vg-030"
+    ],
+    "role": "artwork",
+    "kind": "personal",
+    "caption": "一篮风信子球茎 · 现场照片",
+    "credit": "Merton摄",
+    "width": 1707,
+    "height": 1280,
+    "original_url": "https://images.mertonmuseum.com/museum-notes/van-gogh/originals/Image_20261207224458_3698_19.jpg",
+    "sha256": "3b2e7dd4b678e36548886029633e5feae9735349cbb75f726c814c924a784ee3",
+    "variants": [
+      {
+        "url": "https://images.mertonmuseum.com/museum-notes/van-gogh/images/p030-400.webp",
+        "width": 400,
+        "height": 300
+      },
+      {
+        "url": "https://images.mertonmuseum.com/museum-notes/van-gogh/images/p030-960.webp",
+        "width": 960,
+        "height": 720
+      },
+      {
+        "url": "https://images.mertonmuseum.com/museum-notes/van-gogh/images/p030-1600.webp",
+        "width": 1600,
+        "height": 1200
+      }
+    ]
+  },
+  "p031": {
+    "source_number": 31,
+    "source_filename": "Image_20261207224458_3699_19.jpg",
+    "record_ids": [
+      "vg-030"
+    ],
+    "role": "label",
+    "kind": "personal",
+    "caption": "一篮风信子球茎 · 现场展签",
+    "credit": "Merton摄",
+    "width": 1707,
+    "height": 1280,
+    "original_url": "https://images.mertonmuseum.com/museum-notes/van-gogh/originals/Image_20261207224458_3699_19.jpg",
+    "sha256": "f2ec27c03388e2119445eeefc35f33e43cba6866a72e9e1ed6f38f6709586a34",
+    "variants": [
+      {
+        "url": "https://images.mertonmuseum.com/museum-notes/van-gogh/images/p031-400.webp",
+        "width": 400,
+        "height": 300
+      },
+      {
+        "url": "https://images.mertonmuseum.com/museum-notes/van-gogh/images/p031-960.webp",
+        "width": 960,
+        "height": 720
+      },
+      {
+        "url": "https://images.mertonmuseum.com/museum-notes/van-gogh/images/p031-1600.webp",
+        "width": 1600,
+        "height": 1200
+      }
+    ]
+  },
+  "p032": {
+    "source_number": 32,
+    "source_filename": "Image_20261207224458_3700_19.jpg",
+    "record_ids": [
+      "vg-032"
+    ],
+    "role": "artwork",
+    "kind": "personal",
+    "caption": "盆栽韭菜 · 现场照片",
+    "credit": "Merton摄",
+    "width": 1280,
+    "height": 1707,
+    "original_url": "https://images.mertonmuseum.com/museum-notes/van-gogh/originals/Image_20261207224458_3700_19.jpg",
+    "sha256": "e8295381b511402d2cd03e1d6ec924b9a107e9612dbc63e503b6e42ff2748e1b",
+    "variants": [
+      {
+        "url": "https://images.mertonmuseum.com/museum-notes/van-gogh/images/p032-400.webp",
+        "width": 400,
+        "height": 533
+      },
+      {
+        "url": "https://images.mertonmuseum.com/museum-notes/van-gogh/images/p032-960.webp",
+        "width": 960,
+        "height": 1280
+      },
+      {
+        "url": "https://images.mertonmuseum.com/museum-notes/van-gogh/images/p032-1280.webp",
+        "width": 1280,
+        "height": 1707
+      }
+    ]
+  },
+  "p033": {
+    "source_number": 33,
+    "source_filename": "Image_20261207224458_3701_19.jpg",
+    "record_ids": [
+      "vg-032"
+    ],
+    "role": "label",
+    "kind": "personal",
+    "caption": "盆栽韭菜 · 现场展签",
+    "credit": "Merton摄",
+    "width": 1280,
+    "height": 1707,
+    "original_url": "https://images.mertonmuseum.com/museum-notes/van-gogh/originals/Image_20261207224458_3701_19.jpg",
+    "sha256": "8b6798f0733fb6021dd368d8dc9381c9ea4904be9a7e85f01edde5d2f622999b",
+    "variants": [
+      {
+        "url": "https://images.mertonmuseum.com/museum-notes/van-gogh/images/p033-400.webp",
+        "width": 400,
+        "height": 533
+      },
+      {
+        "url": "https://images.mertonmuseum.com/museum-notes/van-gogh/images/p033-960.webp",
+        "width": 960,
+        "height": 1280
+      },
+      {
+        "url": "https://images.mertonmuseum.com/museum-notes/van-gogh/images/p033-1280.webp",
+        "width": 1280,
+        "height": 1707
+      }
+    ]
+  },
+  "p034": {
+    "source_number": 34,
+    "source_filename": "Image_20261207224458_3702_19.jpg",
+    "record_ids": [
+      "vg-034"
+    ],
+    "role": "artwork",
+    "kind": "personal",
+    "caption": "花魁（仿英泉） · 现场照片",
+    "credit": "Merton摄",
+    "width": 1280,
+    "height": 1707,
+    "original_url": "https://images.mertonmuseum.com/museum-notes/van-gogh/originals/Image_20261207224458_3702_19.jpg",
+    "sha256": "7168522f9ed7a496a4f5fa58bfa5ed798e0c1e3c11000c6da5a2d74f9e4fad79",
+    "variants": [
+      {
+        "url": "https://images.mertonmuseum.com/museum-notes/van-gogh/images/p034-400.webp",
+        "width": 400,
+        "height": 533
+      },
+      {
+        "url": "https://images.mertonmuseum.com/museum-notes/van-gogh/images/p034-960.webp",
+        "width": 960,
+        "height": 1280
+      },
+      {
+        "url": "https://images.mertonmuseum.com/museum-notes/van-gogh/images/p034-1280.webp",
+        "width": 1280,
+        "height": 1707
+      }
+    ]
+  },
+  "p035": {
+    "source_number": 35,
+    "source_filename": "Image_20261207224458_3703_19.jpg",
+    "record_ids": [
+      "vg-034"
+    ],
+    "role": "label",
+    "kind": "personal",
+    "caption": "花魁（仿英泉） · 现场展签",
+    "credit": "Merton摄",
+    "width": 1280,
+    "height": 1707,
+    "original_url": "https://images.mertonmuseum.com/museum-notes/van-gogh/originals/Image_20261207224458_3703_19.jpg",
+    "sha256": "dc9c3fff072bf82b619f5e6cb091f4cd214f15fd707753e77021971f1a22893c",
+    "variants": [
+      {
+        "url": "https://images.mertonmuseum.com/museum-notes/van-gogh/images/p035-400.webp",
+        "width": 400,
+        "height": 533
+      },
+      {
+        "url": "https://images.mertonmuseum.com/museum-notes/van-gogh/images/p035-960.webp",
+        "width": 960,
+        "height": 1280
+      },
+      {
+        "url": "https://images.mertonmuseum.com/museum-notes/van-gogh/images/p035-1280.webp",
+        "width": 1280,
+        "height": 1707
+      }
+    ]
+  },
+  "p036": {
+    "source_number": 36,
+    "source_filename": "Image_20261207224458_3704_19.jpg",
+    "record_ids": [
+      "vg-036"
+    ],
+    "role": "artwork",
+    "kind": "personal",
+    "caption": "盛开的梅园（仿广重） · 现场照片",
+    "credit": "Merton摄",
+    "width": 1280,
+    "height": 1707,
+    "original_url": "https://images.mertonmuseum.com/museum-notes/van-gogh/originals/Image_20261207224458_3704_19.jpg",
+    "sha256": "d48527416edb17342e921ac22c0d0d7cff58c180172962b7864701252094c9b4",
+    "variants": [
+      {
+        "url": "https://images.mertonmuseum.com/museum-notes/van-gogh/images/p036-400.webp",
+        "width": 400,
+        "height": 533
+      },
+      {
+        "url": "https://images.mertonmuseum.com/museum-notes/van-gogh/images/p036-960.webp",
+        "width": 960,
+        "height": 1280
+      },
+      {
+        "url": "https://images.mertonmuseum.com/museum-notes/van-gogh/images/p036-1280.webp",
+        "width": 1280,
+        "height": 1707
+      }
+    ]
+  },
+  "p037": {
+    "source_number": 37,
+    "source_filename": "Image_20261207224458_3705_19.jpg",
+    "record_ids": [
+      "vg-036"
+    ],
+    "role": "label",
+    "kind": "personal",
+    "caption": "盛开的梅园（仿广重） · 现场展签",
+    "credit": "Merton摄",
+    "width": 1280,
+    "height": 1707,
+    "original_url": "https://images.mertonmuseum.com/museum-notes/van-gogh/originals/Image_20261207224458_3705_19.jpg",
+    "sha256": "8e0941ee1df8c56b812b0b430fc35a9c39d6225f8f94a0584cd93b7a8caae7a2",
+    "variants": [
+      {
+        "url": "https://images.mertonmuseum.com/museum-notes/van-gogh/images/p037-400.webp",
+        "width": 400,
+        "height": 533
+      },
+      {
+        "url": "https://images.mertonmuseum.com/museum-notes/van-gogh/images/p037-960.webp",
+        "width": 960,
+        "height": 1280
+      },
+      {
+        "url": "https://images.mertonmuseum.com/museum-notes/van-gogh/images/p037-1280.webp",
+        "width": 1280,
+        "height": 1707
+      }
+    ]
+  },
+  "p038": {
+    "source_number": 38,
+    "source_filename": "Image_20261207224458_3706_19.jpg",
+    "record_ids": [
+      "vg-038"
+    ],
+    "role": "artwork",
+    "kind": "personal",
+    "caption": "咖啡馆中的阿戈斯蒂娜·塞加托里 · 现场照片",
+    "credit": "Merton摄",
+    "width": 1280,
+    "height": 1707,
+    "original_url": "https://images.mertonmuseum.com/museum-notes/van-gogh/originals/Image_20261207224458_3706_19.jpg",
+    "sha256": "ddd13404284af7afaedb60c96e5895d2d23d37419956b9533f4ddea26bfa8fb1",
+    "variants": [
+      {
+        "url": "https://images.mertonmuseum.com/museum-notes/van-gogh/images/p038-400.webp",
+        "width": 400,
+        "height": 533
+      },
+      {
+        "url": "https://images.mertonmuseum.com/museum-notes/van-gogh/images/p038-960.webp",
+        "width": 960,
+        "height": 1280
+      },
+      {
+        "url": "https://images.mertonmuseum.com/museum-notes/van-gogh/images/p038-1280.webp",
+        "width": 1280,
+        "height": 1707
+      }
+    ]
+  },
+  "p039": {
+    "source_number": 39,
+    "source_filename": "Image_20261207224458_3707_19.jpg",
+    "record_ids": [
+      "vg-038"
+    ],
+    "role": "label",
+    "kind": "personal",
+    "caption": "咖啡馆中的阿戈斯蒂娜·塞加托里 · 现场展签",
+    "credit": "Merton摄",
+    "width": 1280,
+    "height": 1707,
+    "original_url": "https://images.mertonmuseum.com/museum-notes/van-gogh/originals/Image_20261207224458_3707_19.jpg",
+    "sha256": "9775943bd68568e05e7b393ea4a879d83112305ebee9ff21c45cf137afba98c2",
+    "variants": [
+      {
+        "url": "https://images.mertonmuseum.com/museum-notes/van-gogh/images/p039-400.webp",
+        "width": 400,
+        "height": 533
+      },
+      {
+        "url": "https://images.mertonmuseum.com/museum-notes/van-gogh/images/p039-960.webp",
+        "width": 960,
+        "height": 1280
+      },
+      {
+        "url": "https://images.mertonmuseum.com/museum-notes/van-gogh/images/p039-1280.webp",
+        "width": 1280,
+        "height": 1707
+      }
+    ]
+  },
+  "p040": {
+    "source_number": 40,
+    "source_filename": "Image_20261207224458_3708_19.jpg",
+    "record_ids": [
+      "vg-040"
+    ],
+    "role": "artwork",
+    "kind": "personal",
+    "caption": "圣皮埃尔广场的恋人们 · 现场照片",
+    "credit": "Merton摄",
+    "width": 1707,
+    "height": 1280,
+    "original_url": "https://images.mertonmuseum.com/museum-notes/van-gogh/originals/Image_20261207224458_3708_19.jpg",
+    "sha256": "190163ad88cf5e6cf576e2296d5f48f19bf9b1e7632b27586d770c434cfffbd4",
+    "variants": [
+      {
+        "url": "https://images.mertonmuseum.com/museum-notes/van-gogh/images/p040-400.webp",
+        "width": 400,
+        "height": 300
+      },
+      {
+        "url": "https://images.mertonmuseum.com/museum-notes/van-gogh/images/p040-960.webp",
+        "width": 960,
+        "height": 720
+      },
+      {
+        "url": "https://images.mertonmuseum.com/museum-notes/van-gogh/images/p040-1600.webp",
+        "width": 1600,
+        "height": 1200
+      }
+    ]
+  },
+  "p041": {
+    "source_number": 41,
+    "source_filename": "Image_20261207224458_3709_19.jpg",
+    "record_ids": [
+      "vg-040"
+    ],
+    "role": "label",
+    "kind": "personal",
+    "caption": "圣皮埃尔广场的恋人们 · 现场展签",
+    "credit": "Merton摄",
+    "width": 1280,
+    "height": 1707,
+    "original_url": "https://images.mertonmuseum.com/museum-notes/van-gogh/originals/Image_20261207224458_3709_19.jpg",
+    "sha256": "b7e9de2401b85bb236e66bfc79724c672ed0b725517ab3351e50a8425e1111f7",
+    "variants": [
+      {
+        "url": "https://images.mertonmuseum.com/museum-notes/van-gogh/images/p041-400.webp",
+        "width": 400,
+        "height": 533
+      },
+      {
+        "url": "https://images.mertonmuseum.com/museum-notes/van-gogh/images/p041-960.webp",
+        "width": 960,
+        "height": 1280
+      },
+      {
+        "url": "https://images.mertonmuseum.com/museum-notes/van-gogh/images/p041-1280.webp",
+        "width": 1280,
+        "height": 1707
+      }
+    ]
+  },
+  "p042": {
+    "source_number": 42,
+    "source_filename": "Image_20261207224458_3710_19.jpg",
+    "record_ids": [
+      "vg-042"
+    ],
+    "role": "artwork",
+    "kind": "personal",
+    "caption": "玻璃杯中的杏花枝 · 现场照片",
+    "credit": "Merton摄",
+    "width": 1280,
+    "height": 1707,
+    "original_url": "https://images.mertonmuseum.com/museum-notes/van-gogh/originals/Image_20261207224458_3710_19.jpg",
+    "sha256": "c5968b9b118c4ca86280441de8dc75adddc215fbf509503895de8346899c829d",
+    "variants": [
+      {
+        "url": "https://images.mertonmuseum.com/museum-notes/van-gogh/images/p042-400.webp",
+        "width": 400,
+        "height": 533
+      },
+      {
+        "url": "https://images.mertonmuseum.com/museum-notes/van-gogh/images/p042-960.webp",
+        "width": 960,
+        "height": 1280
+      },
+      {
+        "url": "https://images.mertonmuseum.com/museum-notes/van-gogh/images/p042-1280.webp",
+        "width": 1280,
+        "height": 1707
+      }
+    ]
+  },
+  "p043": {
+    "source_number": 43,
+    "source_filename": "Image_20261207224458_3711_19.jpg",
+    "record_ids": [
+      "vg-042"
+    ],
+    "role": "label",
+    "kind": "personal",
+    "caption": "玻璃杯中的杏花枝 · 现场展签",
+    "credit": "Merton摄",
+    "width": 1280,
+    "height": 1707,
+    "original_url": "https://images.mertonmuseum.com/museum-notes/van-gogh/originals/Image_20261207224458_3711_19.jpg",
+    "sha256": "05b5c6249d0731b2a52d4b54aea2902c69aa96ec27f73e1ef6a45bc7f4675b6e",
+    "variants": [
+      {
+        "url": "https://images.mertonmuseum.com/museum-notes/van-gogh/images/p043-400.webp",
+        "width": 400,
+        "height": 533
+      },
+      {
+        "url": "https://images.mertonmuseum.com/museum-notes/van-gogh/images/p043-960.webp",
+        "width": 960,
+        "height": 1280
+      },
+      {
+        "url": "https://images.mertonmuseum.com/museum-notes/van-gogh/images/p043-1280.webp",
+        "width": 1280,
+        "height": 1707
+      }
+    ]
+  },
+  "p044": {
+    "source_number": 44,
+    "source_filename": "Image_20261207224458_3712_19.jpg",
+    "record_ids": [
+      "vg-044"
+    ],
+    "role": "artwork",
+    "kind": "personal",
+    "caption": "粉红桃树 · 现场照片",
+    "credit": "Merton摄",
+    "width": 1280,
+    "height": 1707,
+    "original_url": "https://images.mertonmuseum.com/museum-notes/van-gogh/originals/Image_20261207224458_3712_19.jpg",
+    "sha256": "716ab2a5d9e864b438a30811f1451eabab9c51641a9bb861beebab180daf698d",
+    "variants": [
+      {
+        "url": "https://images.mertonmuseum.com/museum-notes/van-gogh/images/p044-400.webp",
+        "width": 400,
+        "height": 533
+      },
+      {
+        "url": "https://images.mertonmuseum.com/museum-notes/van-gogh/images/p044-960.webp",
+        "width": 960,
+        "height": 1280
+      },
+      {
+        "url": "https://images.mertonmuseum.com/museum-notes/van-gogh/images/p044-1280.webp",
+        "width": 1280,
+        "height": 1707
+      }
+    ]
+  },
+  "p045": {
+    "source_number": 45,
+    "source_filename": "Image_20261207224458_3713_19.jpg",
+    "record_ids": [
+      "vg-045"
+    ],
+    "role": "artwork",
+    "kind": "personal",
+    "caption": "白色果园 · 现场照片",
+    "credit": "Merton摄",
+    "width": 1707,
+    "height": 1280,
+    "original_url": "https://images.mertonmuseum.com/museum-notes/van-gogh/originals/Image_20261207224458_3713_19.jpg",
+    "sha256": "d2dabec0d2b2ac525e892a966d384e0111b06ca6cf8b5dad452622f29601d67e",
+    "variants": [
+      {
+        "url": "https://images.mertonmuseum.com/museum-notes/van-gogh/images/p045-400.webp",
+        "width": 400,
+        "height": 300
+      },
+      {
+        "url": "https://images.mertonmuseum.com/museum-notes/van-gogh/images/p045-960.webp",
+        "width": 960,
+        "height": 720
+      },
+      {
+        "url": "https://images.mertonmuseum.com/museum-notes/van-gogh/images/p045-1600.webp",
+        "width": 1600,
+        "height": 1200
+      }
+    ]
+  },
+  "p046": {
+    "source_number": 46,
+    "source_filename": "Image_20261207224458_3714_19.jpg",
+    "record_ids": [
+      "vg-044",
+      "vg-045"
+    ],
+    "role": "label",
+    "kind": "personal",
+    "caption": "粉红桃树／白色果园 · 现场展签",
+    "credit": "Merton摄",
+    "width": 1280,
+    "height": 1707,
+    "original_url": "https://images.mertonmuseum.com/museum-notes/van-gogh/originals/Image_20261207224458_3714_19.jpg",
+    "sha256": "1908aeff0cc84c66805de6203e53bd7d5fcf847a46159f37b11d530825871568",
+    "variants": [
+      {
+        "url": "https://images.mertonmuseum.com/museum-notes/van-gogh/images/p046-400.webp",
+        "width": 400,
+        "height": 533
+      },
+      {
+        "url": "https://images.mertonmuseum.com/museum-notes/van-gogh/images/p046-960.webp",
+        "width": 960,
+        "height": 1280
+      },
+      {
+        "url": "https://images.mertonmuseum.com/museum-notes/van-gogh/images/p046-1280.webp",
+        "width": 1280,
+        "height": 1707
+      }
+    ]
+  },
+  "p047": {
+    "source_number": 47,
+    "source_filename": "Image_20261207224458_3715_19.jpg",
+    "record_ids": [
+      "vg-047"
+    ],
+    "role": "artwork",
+    "kind": "personal",
+    "caption": "卧室 · 现场照片",
+    "credit": "Merton摄",
+    "width": 1707,
+    "height": 1280,
+    "original_url": "https://images.mertonmuseum.com/museum-notes/van-gogh/originals/Image_20261207224458_3715_19.jpg",
+    "sha256": "97bf7cbf247845f2460b4dfe55a9980cf0a278439f6f21d200d083fc2a690728",
+    "variants": [
+      {
+        "url": "https://images.mertonmuseum.com/museum-notes/van-gogh/images/p047-400.webp",
+        "width": 400,
+        "height": 300
+      },
+      {
+        "url": "https://images.mertonmuseum.com/museum-notes/van-gogh/images/p047-960.webp",
+        "width": 960,
+        "height": 720
+      },
+      {
+        "url": "https://images.mertonmuseum.com/museum-notes/van-gogh/images/p047-1600.webp",
+        "width": 1600,
+        "height": 1200
+      }
+    ]
+  },
+  "p048": {
+    "source_number": 48,
+    "source_filename": "Image_20261207224458_3716_19.jpg",
+    "record_ids": [
+      "vg-047"
+    ],
+    "role": "label",
+    "kind": "personal",
+    "caption": "卧室 · 现场展签",
+    "credit": "Merton摄",
+    "width": 1280,
+    "height": 1707,
+    "original_url": "https://images.mertonmuseum.com/museum-notes/van-gogh/originals/Image_20261207224458_3716_19.jpg",
+    "sha256": "4f439233fe6f6a84349c0997c692664ce8e4a1e0e7a0ef972cd1d03f218398dc",
+    "variants": [
+      {
+        "url": "https://images.mertonmuseum.com/museum-notes/van-gogh/images/p048-400.webp",
+        "width": 400,
+        "height": 533
+      },
+      {
+        "url": "https://images.mertonmuseum.com/museum-notes/van-gogh/images/p048-960.webp",
+        "width": 960,
+        "height": 1280
+      },
+      {
+        "url": "https://images.mertonmuseum.com/museum-notes/van-gogh/images/p048-1280.webp",
+        "width": 1280,
+        "height": 1707
+      }
+    ]
+  },
+  "p049": {
+    "source_number": 49,
+    "source_filename": "Image_20261207224458_3717_19.jpg",
+    "record_ids": [
+      "vg-049"
+    ],
+    "role": "artwork",
+    "kind": "personal",
+    "caption": "圣马迪拉梅尔海景 · 现场照片",
+    "credit": "Merton摄",
+    "width": 1707,
+    "height": 1280,
+    "original_url": "https://images.mertonmuseum.com/museum-notes/van-gogh/originals/Image_20261207224458_3717_19.jpg",
+    "sha256": "598879004af314f01ec80f87db08deb1f43ca9ac28dbc8aec1eaebe7d910a1ee",
+    "variants": [
+      {
+        "url": "https://images.mertonmuseum.com/museum-notes/van-gogh/images/p049-400.webp",
+        "width": 400,
+        "height": 300
+      },
+      {
+        "url": "https://images.mertonmuseum.com/museum-notes/van-gogh/images/p049-960.webp",
+        "width": 960,
+        "height": 720
+      },
+      {
+        "url": "https://images.mertonmuseum.com/museum-notes/van-gogh/images/p049-1600.webp",
+        "width": 1600,
+        "height": 1200
+      }
+    ]
+  },
+  "p050": {
+    "source_number": 50,
+    "source_filename": "Image_20261207224458_3718_19.jpg",
+    "record_ids": [
+      "vg-049"
+    ],
+    "role": "label",
+    "kind": "personal",
+    "caption": "圣马迪拉梅尔海景 · 现场展签",
+    "credit": "Merton摄",
+    "width": 1707,
+    "height": 1280,
+    "original_url": "https://images.mertonmuseum.com/museum-notes/van-gogh/originals/Image_20261207224458_3718_19.jpg",
+    "sha256": "5faafa9040ab5ad6011acc0437c8d98122a3dcfd6049af2095f42f407658cda9",
+    "variants": [
+      {
+        "url": "https://images.mertonmuseum.com/museum-notes/van-gogh/images/p050-400.webp",
+        "width": 400,
+        "height": 300
+      },
+      {
+        "url": "https://images.mertonmuseum.com/museum-notes/van-gogh/images/p050-960.webp",
+        "width": 960,
+        "height": 720
+      },
+      {
+        "url": "https://images.mertonmuseum.com/museum-notes/van-gogh/images/p050-1600.webp",
+        "width": 1600,
+        "height": 1200
+      }
+    ]
+  },
+  "p051": {
+    "source_number": 51,
+    "source_filename": "Image_20261207224458_3719_19.jpg",
+    "record_ids": [
+      "vg-051"
+    ],
+    "role": "artwork",
+    "kind": "personal",
+    "caption": "圣马迪拉梅尔海滩上的渔船 · 现场照片",
+    "credit": "Merton摄",
+    "width": 1707,
+    "height": 1280,
+    "original_url": "https://images.mertonmuseum.com/museum-notes/van-gogh/originals/Image_20261207224458_3719_19.jpg",
+    "sha256": "cb469ff562615657ef0b4ac1d67836150206c27f4af63cd7cfbe7786720a85ee",
+    "variants": [
+      {
+        "url": "https://images.mertonmuseum.com/museum-notes/van-gogh/images/p051-400.webp",
+        "width": 400,
+        "height": 300
+      },
+      {
+        "url": "https://images.mertonmuseum.com/museum-notes/van-gogh/images/p051-960.webp",
+        "width": 960,
+        "height": 720
+      },
+      {
+        "url": "https://images.mertonmuseum.com/museum-notes/van-gogh/images/p051-1600.webp",
+        "width": 1600,
+        "height": 1200
+      }
+    ]
+  },
+  "p052": {
+    "source_number": 52,
+    "source_filename": "Image_20261207224458_3720_19.jpg",
+    "record_ids": [
+      "vg-051"
+    ],
+    "role": "label",
+    "kind": "personal",
+    "caption": "圣马迪拉梅尔海滩上的渔船 · 现场展签",
+    "credit": "Merton摄",
+    "width": 1280,
+    "height": 1707,
+    "original_url": "https://images.mertonmuseum.com/museum-notes/van-gogh/originals/Image_20261207224458_3720_19.jpg",
+    "sha256": "c656fc6f542b1c33914a3e375d04e5b888d27d7fecb1bc8eeddc0f8d3efd0829",
+    "variants": [
+      {
+        "url": "https://images.mertonmuseum.com/museum-notes/van-gogh/images/p052-400.webp",
+        "width": 400,
+        "height": 533
+      },
+      {
+        "url": "https://images.mertonmuseum.com/museum-notes/van-gogh/images/p052-960.webp",
+        "width": 960,
+        "height": 1280
+      },
+      {
+        "url": "https://images.mertonmuseum.com/museum-notes/van-gogh/images/p052-1280.webp",
+        "width": 1280,
+        "height": 1707
+      }
+    ]
+  },
+  "p053": {
+    "source_number": 53,
+    "source_filename": "Image_20261207224458_3721_19.jpg",
+    "record_ids": [
+      "vg-053"
+    ],
+    "role": "artwork",
+    "kind": "personal",
+    "caption": "祖阿夫兵 · 现场照片",
+    "credit": "Merton摄",
+    "width": 1280,
+    "height": 1707,
+    "original_url": "https://images.mertonmuseum.com/museum-notes/van-gogh/originals/Image_20261207224458_3721_19.jpg",
+    "sha256": "0f4608c4ef120608558fdf73a28ad99133ef99ecce880ee1ca2b610a1ade292c",
+    "variants": [
+      {
+        "url": "https://images.mertonmuseum.com/museum-notes/van-gogh/images/p053-400.webp",
+        "width": 400,
+        "height": 533
+      },
+      {
+        "url": "https://images.mertonmuseum.com/museum-notes/van-gogh/images/p053-960.webp",
+        "width": 960,
+        "height": 1280
+      },
+      {
+        "url": "https://images.mertonmuseum.com/museum-notes/van-gogh/images/p053-1280.webp",
+        "width": 1280,
+        "height": 1707
+      }
+    ]
+  },
+  "p054": {
+    "source_number": 54,
+    "source_filename": "Image_20261207224458_3722_19.jpg",
+    "record_ids": [
+      "vg-053"
+    ],
+    "role": "label",
+    "kind": "personal",
+    "caption": "祖阿夫兵 · 现场展签",
+    "credit": "Merton摄",
+    "width": 1280,
+    "height": 1707,
+    "original_url": "https://images.mertonmuseum.com/museum-notes/van-gogh/originals/Image_20261207224458_3722_19.jpg",
+    "sha256": "4cb2474cab2e71f3cd2dccd0dddec0c6e1e94b85ad76dc60e578ff4cfca58997",
+    "variants": [
+      {
+        "url": "https://images.mertonmuseum.com/museum-notes/van-gogh/images/p054-400.webp",
+        "width": 400,
+        "height": 533
+      },
+      {
+        "url": "https://images.mertonmuseum.com/museum-notes/van-gogh/images/p054-960.webp",
+        "width": 960,
+        "height": 1280
+      },
+      {
+        "url": "https://images.mertonmuseum.com/museum-notes/van-gogh/images/p054-1280.webp",
+        "width": 1280,
+        "height": 1707
+      }
+    ]
+  },
+  "p055": {
+    "source_number": 55,
+    "source_filename": "Image_20261207224458_3723_19.jpg",
+    "record_ids": [
+      "vg-055"
+    ],
+    "role": "artwork",
+    "kind": "personal",
+    "caption": "向日葵 · 现场照片",
+    "credit": "Merton摄",
+    "width": 1280,
+    "height": 1707,
+    "original_url": "https://images.mertonmuseum.com/museum-notes/van-gogh/originals/Image_20261207224458_3723_19.jpg",
+    "sha256": "1e109b7ce4dfe2e509d7305cc4c05e19f7a4a881c4640939ff24c90589128efe",
+    "variants": [
+      {
+        "url": "https://images.mertonmuseum.com/museum-notes/van-gogh/images/p055-400.webp",
+        "width": 400,
+        "height": 533
+      },
+      {
+        "url": "https://images.mertonmuseum.com/museum-notes/van-gogh/images/p055-960.webp",
+        "width": 960,
+        "height": 1280
+      },
+      {
+        "url": "https://images.mertonmuseum.com/museum-notes/van-gogh/images/p055-1280.webp",
+        "width": 1280,
+        "height": 1707
+      }
+    ]
+  },
+  "p056": {
+    "source_number": 56,
+    "source_filename": "Image_20261207224458_3724_19.jpg",
+    "record_ids": [
+      "vg-055"
+    ],
+    "role": "label",
+    "kind": "personal",
+    "caption": "向日葵 · 现场展签",
+    "credit": "Merton摄",
+    "width": 1280,
+    "height": 1707,
+    "original_url": "https://images.mertonmuseum.com/museum-notes/van-gogh/originals/Image_20261207224458_3724_19.jpg",
+    "sha256": "bef20a11c249445b9fbe3abfadccd31b4a21d2a06c443d496fb38a0fb7109c09",
+    "variants": [
+      {
+        "url": "https://images.mertonmuseum.com/museum-notes/van-gogh/images/p056-400.webp",
+        "width": 400,
+        "height": 533
+      },
+      {
+        "url": "https://images.mertonmuseum.com/museum-notes/van-gogh/images/p056-960.webp",
+        "width": 960,
+        "height": 1280
+      },
+      {
+        "url": "https://images.mertonmuseum.com/museum-notes/van-gogh/images/p056-1280.webp",
+        "width": 1280,
+        "height": 1707
+      }
+    ]
+  },
+  "p057": {
+    "source_number": 57,
+    "source_filename": "Image_20261207224458_3725_19.jpg",
+    "record_ids": [
+      "vg-057"
+    ],
+    "role": "artwork",
+    "kind": "personal",
+    "caption": "粉红果园 · 现场照片",
+    "credit": "Merton摄",
+    "width": 1707,
+    "height": 1280,
+    "original_url": "https://images.mertonmuseum.com/museum-notes/van-gogh/originals/Image_20261207224458_3725_19.jpg",
+    "sha256": "e95694b2100f1866dbbc22f85a480b3a3487e02724985ea110e9c111cbc8d646",
+    "variants": [
+      {
+        "url": "https://images.mertonmuseum.com/museum-notes/van-gogh/images/p057-400.webp",
+        "width": 400,
+        "height": 300
+      },
+      {
+        "url": "https://images.mertonmuseum.com/museum-notes/van-gogh/images/p057-960.webp",
+        "width": 960,
+        "height": 720
+      },
+      {
+        "url": "https://images.mertonmuseum.com/museum-notes/van-gogh/images/p057-1600.webp",
+        "width": 1600,
+        "height": 1200
+      }
+    ]
+  },
+  "p058": {
+    "source_number": 58,
+    "source_filename": "Image_20261207224458_3726_19.jpg",
+    "record_ids": [
+      "vg-057"
+    ],
+    "role": "label",
+    "kind": "personal",
+    "caption": "粉红果园 · 现场展签",
+    "credit": "Merton摄",
+    "width": 1280,
+    "height": 1707,
+    "original_url": "https://images.mertonmuseum.com/museum-notes/van-gogh/originals/Image_20261207224458_3726_19.jpg",
+    "sha256": "1ba7720d2d1e62d5719c921a90e4b37e5f8ea6c6c11880e250f3999dc27ed89d",
+    "variants": [
+      {
+        "url": "https://images.mertonmuseum.com/museum-notes/van-gogh/images/p058-400.webp",
+        "width": 400,
+        "height": 533
+      },
+      {
+        "url": "https://images.mertonmuseum.com/museum-notes/van-gogh/images/p058-960.webp",
+        "width": 960,
+        "height": 1280
+      },
+      {
+        "url": "https://images.mertonmuseum.com/museum-notes/van-gogh/images/p058-1280.webp",
+        "width": 1280,
+        "height": 1707
+      }
+    ]
+  },
+  "p059": {
+    "source_number": 59,
+    "source_filename": "Image_20261207224458_3727_19.jpg",
+    "record_ids": [
+      "vg-059"
+    ],
+    "role": "artwork",
+    "kind": "personal",
+    "caption": "雨中的桥（仿广重） · 现场照片",
+    "credit": "Merton摄",
+    "width": 1280,
+    "height": 1707,
+    "original_url": "https://images.mertonmuseum.com/museum-notes/van-gogh/originals/Image_20261207224458_3727_19.jpg",
+    "sha256": "450c1a9b6bfccf19f44c33c1dff52910e028f53be0e8c4b2e46e5fa65ae87dc4",
+    "variants": [
+      {
+        "url": "https://images.mertonmuseum.com/museum-notes/van-gogh/images/p059-400.webp",
+        "width": 400,
+        "height": 533
+      },
+      {
+        "url": "https://images.mertonmuseum.com/museum-notes/van-gogh/images/p059-960.webp",
+        "width": 960,
+        "height": 1280
+      },
+      {
+        "url": "https://images.mertonmuseum.com/museum-notes/van-gogh/images/p059-1280.webp",
+        "width": 1280,
+        "height": 1707
+      }
+    ]
+  },
+  "p060": {
+    "source_number": 60,
+    "source_filename": "Image_20261207224458_3728_19.jpg",
+    "record_ids": [
+      "vg-059"
+    ],
+    "role": "label",
+    "kind": "personal",
+    "caption": "雨中的桥（仿广重） · 现场展签",
+    "credit": "Merton摄",
+    "width": 1280,
+    "height": 1707,
+    "original_url": "https://images.mertonmuseum.com/museum-notes/van-gogh/originals/Image_20261207224458_3728_19.jpg",
+    "sha256": "c73dc6fb4c0b65840cb1cc8c9a9de6cc6411afbcbd7e1b558d5d4859367902c2",
+    "variants": [
+      {
+        "url": "https://images.mertonmuseum.com/museum-notes/van-gogh/images/p060-400.webp",
+        "width": 400,
+        "height": 533
+      },
+      {
+        "url": "https://images.mertonmuseum.com/museum-notes/van-gogh/images/p060-960.webp",
+        "width": 960,
+        "height": 1280
+      },
+      {
+        "url": "https://images.mertonmuseum.com/museum-notes/van-gogh/images/p060-1280.webp",
+        "width": 1280,
+        "height": 1707
+      }
+    ]
+  },
+  "p061": {
+    "source_number": 61,
+    "source_filename": "Image_20261207224458_3729_19.jpg",
+    "record_ids": [
+      "vg-061"
+    ],
+    "role": "artwork",
+    "kind": "personal",
+    "caption": "有蝴蝶的花园 · 现场照片",
+    "credit": "Merton摄",
+    "width": 1280,
+    "height": 1707,
+    "original_url": "https://images.mertonmuseum.com/museum-notes/van-gogh/originals/Image_20261207224458_3729_19.jpg",
+    "sha256": "2a5e26461428553610af78ee67f0baa2e556436f35edc3e4bf78c8f2a7cb5b48",
+    "variants": [
+      {
+        "url": "https://images.mertonmuseum.com/museum-notes/van-gogh/images/p061-400.webp",
+        "width": 400,
+        "height": 533
+      },
+      {
+        "url": "https://images.mertonmuseum.com/museum-notes/van-gogh/images/p061-960.webp",
+        "width": 960,
+        "height": 1280
+      },
+      {
+        "url": "https://images.mertonmuseum.com/museum-notes/van-gogh/images/p061-1280.webp",
+        "width": 1280,
+        "height": 1707
+      }
+    ]
+  },
+  "p062": {
+    "source_number": 62,
+    "source_filename": "Image_20261207224458_3730_19.jpg",
+    "record_ids": [
+      "vg-061"
+    ],
+    "role": "label",
+    "kind": "personal",
+    "caption": "有蝴蝶的花园 · 现场展签",
+    "credit": "Merton摄",
+    "width": 1280,
+    "height": 1707,
+    "original_url": "https://images.mertonmuseum.com/museum-notes/van-gogh/originals/Image_20261207224458_3730_19.jpg",
+    "sha256": "26cd46c26bce09dd4157b291257d4768976057cd6973533925acf423ac93c033",
+    "variants": [
+      {
+        "url": "https://images.mertonmuseum.com/museum-notes/van-gogh/images/p062-400.webp",
+        "width": 400,
+        "height": 533
+      },
+      {
+        "url": "https://images.mertonmuseum.com/museum-notes/van-gogh/images/p062-960.webp",
+        "width": 960,
+        "height": 1280
+      },
+      {
+        "url": "https://images.mertonmuseum.com/museum-notes/van-gogh/images/p062-1280.webp",
+        "width": 1280,
+        "height": 1707
+      }
+    ]
+  },
+  "p063": {
+    "source_number": 63,
+    "source_filename": "Image_20261207224458_3731_19.jpg",
+    "record_ids": [
+      "vg-063"
+    ],
+    "role": "artwork",
+    "kind": "personal",
+    "caption": "成堆的法国小说 · 现场照片",
+    "credit": "Merton摄",
+    "width": 1707,
+    "height": 1280,
+    "original_url": "https://images.mertonmuseum.com/museum-notes/van-gogh/originals/Image_20261207224458_3731_19.jpg",
+    "sha256": "328094a40daf3aa5ffa2673fc7aca69c2bb25b08a2103f66c1c35aeedc749942",
+    "variants": [
+      {
+        "url": "https://images.mertonmuseum.com/museum-notes/van-gogh/images/p063-400.webp",
+        "width": 400,
+        "height": 300
+      },
+      {
+        "url": "https://images.mertonmuseum.com/museum-notes/van-gogh/images/p063-960.webp",
+        "width": 960,
+        "height": 720
+      },
+      {
+        "url": "https://images.mertonmuseum.com/museum-notes/van-gogh/images/p063-1600.webp",
+        "width": 1600,
+        "height": 1200
+      }
+    ]
+  },
+  "p064": {
+    "source_number": 64,
+    "source_filename": "Image_20261207224458_3732_19.jpg",
+    "record_ids": [
+      "vg-063"
+    ],
+    "role": "label",
+    "kind": "personal",
+    "caption": "成堆的法国小说 · 现场展签",
+    "credit": "Merton摄",
+    "width": 1280,
+    "height": 1707,
+    "original_url": "https://images.mertonmuseum.com/museum-notes/van-gogh/originals/Image_20261207224458_3732_19.jpg",
+    "sha256": "3fb43a9304b9032b6291254b7547c38f2427ef44d52a350204943a9360c82bf0",
+    "variants": [
+      {
+        "url": "https://images.mertonmuseum.com/museum-notes/van-gogh/images/p064-400.webp",
+        "width": 400,
+        "height": 533
+      },
+      {
+        "url": "https://images.mertonmuseum.com/museum-notes/van-gogh/images/p064-960.webp",
+        "width": 960,
+        "height": 1280
+      },
+      {
+        "url": "https://images.mertonmuseum.com/museum-notes/van-gogh/images/p064-1280.webp",
+        "width": 1280,
+        "height": 1707
+      }
+    ]
+  },
+  "p065": {
+    "source_number": 65,
+    "source_filename": "Image_20261207224458_3733_19.jpg",
+    "record_ids": [
+      "vg-065"
+    ],
+    "role": "artwork",
+    "kind": "personal",
+    "caption": "有圣经的静物 · 现场照片",
+    "credit": "Merton摄",
+    "width": 1707,
+    "height": 1280,
+    "original_url": "https://images.mertonmuseum.com/museum-notes/van-gogh/originals/Image_20261207224458_3733_19.jpg",
+    "sha256": "f5662f01bb12381b5e865303be448ff39cd1a671b789658932a854efda881f6f",
+    "variants": [
+      {
+        "url": "https://images.mertonmuseum.com/museum-notes/van-gogh/images/p065-400.webp",
+        "width": 400,
+        "height": 300
+      },
+      {
+        "url": "https://images.mertonmuseum.com/museum-notes/van-gogh/images/p065-960.webp",
+        "width": 960,
+        "height": 720
+      },
+      {
+        "url": "https://images.mertonmuseum.com/museum-notes/van-gogh/images/p065-1600.webp",
+        "width": 1600,
+        "height": 1200
+      }
+    ]
+  },
+  "p066": {
+    "source_number": 66,
+    "source_filename": "Image_20261207224458_3734_19.jpg",
+    "record_ids": [
+      "vg-065"
+    ],
+    "role": "label",
+    "kind": "personal",
+    "caption": "有圣经的静物 · 现场展签",
+    "credit": "Merton摄",
+    "width": 1280,
+    "height": 1707,
+    "original_url": "https://images.mertonmuseum.com/museum-notes/van-gogh/originals/Image_20261207224458_3734_19.jpg",
+    "sha256": "6e72d4569bf10508714dec3798b1bd2405e2a6eaebefbdc2b6d6b6a798f1d682",
+    "variants": [
+      {
+        "url": "https://images.mertonmuseum.com/museum-notes/van-gogh/images/p066-400.webp",
+        "width": 400,
+        "height": 533
+      },
+      {
+        "url": "https://images.mertonmuseum.com/museum-notes/van-gogh/images/p066-960.webp",
+        "width": 960,
+        "height": 1280
+      },
+      {
+        "url": "https://images.mertonmuseum.com/museum-notes/van-gogh/images/p066-1280.webp",
+        "width": 1280,
+        "height": 1707
+      }
+    ]
+  },
+  "p067": {
+    "source_number": 67,
+    "source_filename": "Image_20261207224458_3735_19.jpg",
+    "record_ids": [
+      "vg-067"
+    ],
+    "role": "artwork",
+    "kind": "personal",
+    "caption": "盛开的果园，阿尔勒景色 · 现场照片",
+    "credit": "Merton摄",
+    "width": 1707,
+    "height": 1280,
+    "original_url": "https://images.mertonmuseum.com/museum-notes/van-gogh/originals/Image_20261207224458_3735_19.jpg",
+    "sha256": "fc8817ceb65246ba670e98defb415b6f5b63557422c8963d1481bf703721a55e",
+    "variants": [
+      {
+        "url": "https://images.mertonmuseum.com/museum-notes/van-gogh/images/p067-400.webp",
+        "width": 400,
+        "height": 300
+      },
+      {
+        "url": "https://images.mertonmuseum.com/museum-notes/van-gogh/images/p067-960.webp",
+        "width": 960,
+        "height": 720
+      },
+      {
+        "url": "https://images.mertonmuseum.com/museum-notes/van-gogh/images/p067-1600.webp",
+        "width": 1600,
+        "height": 1200
+      }
+    ]
+  },
+  "p068": {
+    "source_number": 68,
+    "source_filename": "Image_20261207224458_3736_19.jpg",
+    "record_ids": [
+      "vg-067"
+    ],
+    "role": "label",
+    "kind": "personal",
+    "caption": "盛开的果园，阿尔勒景色 · 现场展签",
+    "credit": "Merton摄",
+    "width": 1280,
+    "height": 1707,
+    "original_url": "https://images.mertonmuseum.com/museum-notes/van-gogh/originals/Image_20261207224458_3736_19.jpg",
+    "sha256": "f0d03a798a7a244037a924ce1beb96f5a4423abb52a1ffabc6cf395a6fda63c7",
+    "variants": [
+      {
+        "url": "https://images.mertonmuseum.com/museum-notes/van-gogh/images/p068-400.webp",
+        "width": 400,
+        "height": 533
+      },
+      {
+        "url": "https://images.mertonmuseum.com/museum-notes/van-gogh/images/p068-960.webp",
+        "width": 960,
+        "height": 1280
+      },
+      {
+        "url": "https://images.mertonmuseum.com/museum-notes/van-gogh/images/p068-1280.webp",
+        "width": 1280,
+        "height": 1707
+      }
+    ]
+  },
+  "p069": {
+    "source_number": 69,
+    "source_filename": "Image_20261207224458_3737_19.jpg",
+    "record_ids": [
+      "vg-069"
+    ],
+    "role": "artwork",
+    "kind": "personal",
+    "caption": "盛开的桃树 · 现场照片",
+    "credit": "Merton摄",
+    "width": 1280,
+    "height": 1707,
+    "original_url": "https://images.mertonmuseum.com/museum-notes/van-gogh/originals/Image_20261207224458_3737_19.jpg",
+    "sha256": "398a3566bc0f26a0abc1936a7e92461d12dd26491822821d6adb54a08347580e",
+    "variants": [
+      {
+        "url": "https://images.mertonmuseum.com/museum-notes/van-gogh/images/p069-400.webp",
+        "width": 400,
+        "height": 533
+      },
+      {
+        "url": "https://images.mertonmuseum.com/museum-notes/van-gogh/images/p069-960.webp",
+        "width": 960,
+        "height": 1280
+      },
+      {
+        "url": "https://images.mertonmuseum.com/museum-notes/van-gogh/images/p069-1280.webp",
+        "width": 1280,
+        "height": 1707
+      }
+    ]
+  },
+  "p070": {
+    "source_number": 70,
+    "source_filename": "Image_20261207224458_3738_19.jpg",
+    "record_ids": [
+      "vg-069"
+    ],
+    "role": "label",
+    "kind": "personal",
+    "caption": "盛开的桃树 · 现场展签",
+    "credit": "Merton摄",
+    "width": 1280,
+    "height": 1707,
+    "original_url": "https://images.mertonmuseum.com/museum-notes/van-gogh/originals/Image_20261207224458_3738_19.jpg",
+    "sha256": "57f30019914b11e235beba81030cd936ed2ae944bfbc44903ced5b47ef53590c",
+    "variants": [
+      {
+        "url": "https://images.mertonmuseum.com/museum-notes/van-gogh/images/p070-400.webp",
+        "width": 400,
+        "height": 533
+      },
+      {
+        "url": "https://images.mertonmuseum.com/museum-notes/van-gogh/images/p070-960.webp",
+        "width": 960,
+        "height": 1280
+      },
+      {
+        "url": "https://images.mertonmuseum.com/museum-notes/van-gogh/images/p070-1280.webp",
+        "width": 1280,
+        "height": 1707
+      }
+    ]
+  },
+  "p071": {
+    "source_number": 71,
+    "source_filename": "Image_20261207224458_3739_19.jpg",
+    "record_ids": [
+      "vg-071"
+    ],
+    "role": "artwork",
+    "kind": "personal",
+    "caption": "榅桲、柠檬、梨与葡萄 · 现场照片",
+    "credit": "Merton摄",
+    "width": 1707,
+    "height": 1280,
+    "original_url": "https://images.mertonmuseum.com/museum-notes/van-gogh/originals/Image_20261207224458_3739_19.jpg",
+    "sha256": "7b6a57eb2a5b4d676c2d68a1bce8e681178a67461987a6a5eb86162e7c2a3b49",
+    "variants": [
+      {
+        "url": "https://images.mertonmuseum.com/museum-notes/van-gogh/images/p071-400.webp",
+        "width": 400,
+        "height": 300
+      },
+      {
+        "url": "https://images.mertonmuseum.com/museum-notes/van-gogh/images/p071-960.webp",
+        "width": 960,
+        "height": 720
+      },
+      {
+        "url": "https://images.mertonmuseum.com/museum-notes/van-gogh/images/p071-1600.webp",
+        "width": 1600,
+        "height": 1200
+      }
+    ]
+  },
+  "p072": {
+    "source_number": 72,
+    "source_filename": "Image_20261207224458_3740_19.jpg",
+    "record_ids": [
+      "vg-071"
+    ],
+    "role": "label",
+    "kind": "personal",
+    "caption": "榅桲、柠檬、梨与葡萄 · 现场展签",
+    "credit": "Merton摄",
+    "width": 1280,
+    "height": 1707,
+    "original_url": "https://images.mertonmuseum.com/museum-notes/van-gogh/originals/Image_20261207224458_3740_19.jpg",
+    "sha256": "9b3a68a61f4349ad9eadc03d897718b669c10e2c6c14427b0af2ba14ab13f953",
+    "variants": [
+      {
+        "url": "https://images.mertonmuseum.com/museum-notes/van-gogh/images/p072-400.webp",
+        "width": 400,
+        "height": 533
+      },
+      {
+        "url": "https://images.mertonmuseum.com/museum-notes/van-gogh/images/p072-960.webp",
+        "width": 960,
+        "height": 1280
+      },
+      {
+        "url": "https://images.mertonmuseum.com/museum-notes/van-gogh/images/p072-1280.webp",
+        "width": 1280,
+        "height": 1707
+      }
+    ]
+  },
+  "p073": {
+    "source_number": 73,
+    "source_filename": "Image_20261207224458_3741_19.jpg",
+    "record_ids": [
+      "vg-073"
+    ],
+    "role": "artwork",
+    "kind": "personal",
+    "caption": "鸢尾花 · 现场照片",
+    "credit": "Merton摄",
+    "width": 1280,
+    "height": 1707,
+    "original_url": "https://images.mertonmuseum.com/museum-notes/van-gogh/originals/Image_20261207224458_3741_19.jpg",
+    "sha256": "61fe7c51752c913503908fd20f469cd312c51c6686370baebaacc8c58a4c9727",
+    "variants": [
+      {
+        "url": "https://images.mertonmuseum.com/museum-notes/van-gogh/images/p073-400.webp",
+        "width": 400,
+        "height": 533
+      },
+      {
+        "url": "https://images.mertonmuseum.com/museum-notes/van-gogh/images/p073-960.webp",
+        "width": 960,
+        "height": 1280
+      },
+      {
+        "url": "https://images.mertonmuseum.com/museum-notes/van-gogh/images/p073-1280.webp",
+        "width": 1280,
+        "height": 1707
+      }
+    ]
+  },
+  "p074": {
+    "source_number": 74,
+    "source_filename": "Image_20261207224458_3742_19.jpg",
+    "record_ids": [
+      "vg-073"
+    ],
+    "role": "label",
+    "kind": "personal",
+    "caption": "鸢尾花 · 现场展签",
+    "credit": "Merton摄",
+    "width": 1280,
+    "height": 1707,
+    "original_url": "https://images.mertonmuseum.com/museum-notes/van-gogh/originals/Image_20261207224458_3742_19.jpg",
+    "sha256": "3ef4500c841d4f2fb5e3b54cd0c3888ceb47ed4786f0d5f10b922c09f9958158",
+    "variants": [
+      {
+        "url": "https://images.mertonmuseum.com/museum-notes/van-gogh/images/p074-400.webp",
+        "width": 400,
+        "height": 533
+      },
+      {
+        "url": "https://images.mertonmuseum.com/museum-notes/van-gogh/images/p074-960.webp",
+        "width": 960,
+        "height": 1280
+      },
+      {
+        "url": "https://images.mertonmuseum.com/museum-notes/van-gogh/images/p074-1280.webp",
+        "width": 1280,
+        "height": 1707
+      }
+    ]
+  },
+  "p075": {
+    "source_number": 75,
+    "source_filename": "Image_20261207224458_3743_19.jpg",
+    "record_ids": [
+      "vg-075"
+    ],
+    "role": "artwork",
+    "kind": "personal",
+    "caption": "圣母怜子（仿德拉克洛瓦） · 现场照片",
+    "credit": "Merton摄",
+    "width": 1280,
+    "height": 1707,
+    "original_url": "https://images.mertonmuseum.com/museum-notes/van-gogh/originals/Image_20261207224458_3743_19.jpg",
+    "sha256": "6b9f8561147718ce1414c543849190ab2e3ab71e117d7acd7919712c586d2c70",
+    "variants": [
+      {
+        "url": "https://images.mertonmuseum.com/museum-notes/van-gogh/images/p075-400.webp",
+        "width": 400,
+        "height": 533
+      },
+      {
+        "url": "https://images.mertonmuseum.com/museum-notes/van-gogh/images/p075-960.webp",
+        "width": 960,
+        "height": 1280
+      },
+      {
+        "url": "https://images.mertonmuseum.com/museum-notes/van-gogh/images/p075-1280.webp",
+        "width": 1280,
+        "height": 1707
+      }
+    ]
+  },
+  "p076": {
+    "source_number": 76,
+    "source_filename": "Image_20261207224458_3744_19.jpg",
+    "record_ids": [
+      "vg-075"
+    ],
+    "role": "label",
+    "kind": "personal",
+    "caption": "圣母怜子（仿德拉克洛瓦） · 现场展签",
+    "credit": "Merton摄",
+    "width": 1280,
+    "height": 1707,
+    "original_url": "https://images.mertonmuseum.com/museum-notes/van-gogh/originals/Image_20261207224458_3744_19.jpg",
+    "sha256": "ea78d25ede9928e88c22ca30b398473a0257aa9385d31e238bbc734755947dea",
+    "variants": [
+      {
+        "url": "https://images.mertonmuseum.com/museum-notes/van-gogh/images/p076-400.webp",
+        "width": 400,
+        "height": 533
+      },
+      {
+        "url": "https://images.mertonmuseum.com/museum-notes/van-gogh/images/p076-960.webp",
+        "width": 960,
+        "height": 1280
+      },
+      {
+        "url": "https://images.mertonmuseum.com/museum-notes/van-gogh/images/p076-1280.webp",
+        "width": 1280,
+        "height": 1707
+      }
+    ]
+  },
+  "p077": {
+    "source_number": 77,
+    "source_filename": "Image_20261207224458_3745_19.jpg",
+    "record_ids": [
+      "vg-077"
+    ],
+    "role": "artwork",
+    "kind": "personal",
+    "caption": "有收割者的麦田 · 现场照片",
+    "credit": "Merton摄",
+    "width": 1707,
+    "height": 1280,
+    "original_url": "https://images.mertonmuseum.com/museum-notes/van-gogh/originals/Image_20261207224458_3745_19.jpg",
+    "sha256": "3ca8e30a9a491c820dc887880fa630c1ee0642d61ed41833ffd15039c9a7c1e0",
+    "variants": [
+      {
+        "url": "https://images.mertonmuseum.com/museum-notes/van-gogh/images/p077-400.webp",
+        "width": 400,
+        "height": 300
+      },
+      {
+        "url": "https://images.mertonmuseum.com/museum-notes/van-gogh/images/p077-960.webp",
+        "width": 960,
+        "height": 720
+      },
+      {
+        "url": "https://images.mertonmuseum.com/museum-notes/van-gogh/images/p077-1600.webp",
+        "width": 1600,
+        "height": 1200
+      }
+    ]
+  },
+  "p078": {
+    "source_number": 78,
+    "source_filename": "Image_20261207224458_3746_19.jpg",
+    "record_ids": [
+      "vg-077"
+    ],
+    "role": "label",
+    "kind": "personal",
+    "caption": "有收割者的麦田 · 现场展签",
+    "credit": "Merton摄",
+    "width": 1280,
+    "height": 1707,
+    "original_url": "https://images.mertonmuseum.com/museum-notes/van-gogh/originals/Image_20261207224458_3746_19.jpg",
+    "sha256": "8bd04ea4735f6c8a07c6d50c16fc2b9121ad6dd4160308a8ad32922cb6c5ffde",
+    "variants": [
+      {
+        "url": "https://images.mertonmuseum.com/museum-notes/van-gogh/images/p078-400.webp",
+        "width": 400,
+        "height": 533
+      },
+      {
+        "url": "https://images.mertonmuseum.com/museum-notes/van-gogh/images/p078-960.webp",
+        "width": 960,
+        "height": 1280
+      },
+      {
+        "url": "https://images.mertonmuseum.com/museum-notes/van-gogh/images/p078-1280.webp",
+        "width": 1280,
+        "height": 1707
+      }
+    ]
+  },
+  "p079": {
+    "source_number": 79,
+    "source_filename": "Image_20261207224458_3747_19.jpg",
+    "record_ids": [
+      "vg-079"
+    ],
+    "role": "artwork",
+    "kind": "personal",
+    "caption": "收割者（仿米勒） · 现场照片",
+    "credit": "Merton摄",
+    "width": 1280,
+    "height": 1707,
+    "original_url": "https://images.mertonmuseum.com/museum-notes/van-gogh/originals/Image_20261207224458_3747_19.jpg",
+    "sha256": "4a773c2fc5aaad5f4f6c16a951ae8932cbbde279d59b37b488786528069e6298",
+    "variants": [
+      {
+        "url": "https://images.mertonmuseum.com/museum-notes/van-gogh/images/p079-400.webp",
+        "width": 400,
+        "height": 533
+      },
+      {
+        "url": "https://images.mertonmuseum.com/museum-notes/van-gogh/images/p079-960.webp",
+        "width": 960,
+        "height": 1280
+      },
+      {
+        "url": "https://images.mertonmuseum.com/museum-notes/van-gogh/images/p079-1280.webp",
+        "width": 1280,
+        "height": 1707
+      }
+    ]
+  },
+  "p080": {
+    "source_number": 80,
+    "source_filename": "Image_20261207224458_3748_19.jpg",
+    "record_ids": [
+      "vg-079"
+    ],
+    "role": "label",
+    "kind": "personal",
+    "caption": "收割者（仿米勒） · 现场展签",
+    "credit": "Merton摄",
+    "width": 1280,
+    "height": 1707,
+    "original_url": "https://images.mertonmuseum.com/museum-notes/van-gogh/originals/Image_20261207224458_3748_19.jpg",
+    "sha256": "bf27ea9d863671e9e578451660facd55e3115f2f33a44656360d15c5e8b5e7f5",
+    "variants": [
+      {
+        "url": "https://images.mertonmuseum.com/museum-notes/van-gogh/images/p080-400.webp",
+        "width": 400,
+        "height": 533
+      },
+      {
+        "url": "https://images.mertonmuseum.com/museum-notes/van-gogh/images/p080-960.webp",
+        "width": 960,
+        "height": 1280
+      },
+      {
+        "url": "https://images.mertonmuseum.com/museum-notes/van-gogh/images/p080-1280.webp",
+        "width": 1280,
+        "height": 1707
+      }
+    ]
+  },
+  "p081": {
+    "source_number": 81,
+    "source_filename": "Image_20261207224458_3749_19.jpg",
+    "record_ids": [
+      "vg-081"
+    ],
+    "role": "artwork",
+    "kind": "personal",
+    "caption": "疗养院的花园 · 现场照片",
+    "credit": "Merton摄",
+    "width": 1707,
+    "height": 1280,
+    "original_url": "https://images.mertonmuseum.com/museum-notes/van-gogh/originals/Image_20261207224458_3749_19.jpg",
+    "sha256": "2ba72bafcd96a91dd81278d0de96bce541cdfb39915bfb04ef3dd69f37874c79",
+    "variants": [
+      {
+        "url": "https://images.mertonmuseum.com/museum-notes/van-gogh/images/p081-400.webp",
+        "width": 400,
+        "height": 300
+      },
+      {
+        "url": "https://images.mertonmuseum.com/museum-notes/van-gogh/images/p081-960.webp",
+        "width": 960,
+        "height": 720
+      },
+      {
+        "url": "https://images.mertonmuseum.com/museum-notes/van-gogh/images/p081-1600.webp",
+        "width": 1600,
+        "height": 1200
+      }
+    ]
+  },
+  "p082": {
+    "source_number": 82,
+    "source_filename": "Image_20261207224458_3750_19.jpg",
+    "record_ids": [
+      "vg-081"
+    ],
+    "role": "label",
+    "kind": "personal",
+    "caption": "疗养院的花园 · 现场展签",
+    "credit": "Merton摄",
+    "width": 1280,
+    "height": 1707,
+    "original_url": "https://images.mertonmuseum.com/museum-notes/van-gogh/originals/Image_20261207224458_3750_19.jpg",
+    "sha256": "362d36d5b9dfefed0c692626d9eb09f112ea2171836c74a847848d45cdb2c72e",
+    "variants": [
+      {
+        "url": "https://images.mertonmuseum.com/museum-notes/van-gogh/images/p082-400.webp",
+        "width": 400,
+        "height": 533
+      },
+      {
+        "url": "https://images.mertonmuseum.com/museum-notes/van-gogh/images/p082-960.webp",
+        "width": 960,
+        "height": 1280
+      },
+      {
+        "url": "https://images.mertonmuseum.com/museum-notes/van-gogh/images/p082-1280.webp",
+        "width": 1280,
+        "height": 1707
+      }
+    ]
+  },
+  "p083": {
+    "source_number": 83,
+    "source_filename": "Image_20261207224458_3751_19.jpg",
+    "record_ids": [
+      "vg-083"
+    ],
+    "role": "artwork",
+    "kind": "personal",
+    "caption": "有两只兔子的田野 · 现场照片",
+    "credit": "Merton摄",
+    "width": 1707,
+    "height": 1280,
+    "original_url": "https://images.mertonmuseum.com/museum-notes/van-gogh/originals/Image_20261207224458_3751_19.jpg",
+    "sha256": "b6f6b2ec9b00e06c14396dbdced3d01ebb9843999bf90fa491c267cd8259c92a",
+    "variants": [
+      {
+        "url": "https://images.mertonmuseum.com/museum-notes/van-gogh/images/p083-400.webp",
+        "width": 400,
+        "height": 300
+      },
+      {
+        "url": "https://images.mertonmuseum.com/museum-notes/van-gogh/images/p083-960.webp",
+        "width": 960,
+        "height": 720
+      },
+      {
+        "url": "https://images.mertonmuseum.com/museum-notes/van-gogh/images/p083-1600.webp",
+        "width": 1600,
+        "height": 1200
+      }
+    ]
+  },
+  "p084": {
+    "source_number": 84,
+    "source_filename": "Image_20261207224458_3752_19.jpg",
+    "record_ids": [
+      "vg-083"
+    ],
+    "role": "context",
+    "kind": "personal",
+    "caption": "有两只兔子的田野 · 展厅说明",
+    "credit": "Merton摄",
+    "width": 1707,
+    "height": 1280,
+    "original_url": "https://images.mertonmuseum.com/museum-notes/van-gogh/originals/Image_20261207224458_3752_19.jpg",
+    "sha256": "d55fa803344290dbf993dd51cc4546a40af5574c1de59568bc69c86097105fad",
+    "variants": [
+      {
+        "url": "https://images.mertonmuseum.com/museum-notes/van-gogh/images/p084-400.webp",
+        "width": 400,
+        "height": 300
+      },
+      {
+        "url": "https://images.mertonmuseum.com/museum-notes/van-gogh/images/p084-960.webp",
+        "width": 960,
+        "height": 720
+      },
+      {
+        "url": "https://images.mertonmuseum.com/museum-notes/van-gogh/images/p084-1600.webp",
+        "width": 1600,
+        "height": 1200
+      }
+    ]
+  },
+  "p085": {
+    "source_number": 85,
+    "source_filename": "Image_20261207224458_3753_19.jpg",
+    "record_ids": [
+      "vg-085"
+    ],
+    "role": "artwork",
+    "kind": "personal",
+    "caption": "雷云下的麦田 · 现场照片",
+    "credit": "Merton摄",
+    "width": 1707,
+    "height": 1280,
+    "original_url": "https://images.mertonmuseum.com/museum-notes/van-gogh/originals/Image_20261207224458_3753_19.jpg",
+    "sha256": "2f450041d469e6ffc3470f058febd4293a0b9a6506994562e13f413ab99f595f",
+    "variants": [
+      {
+        "url": "https://images.mertonmuseum.com/museum-notes/van-gogh/images/p085-400.webp",
+        "width": 400,
+        "height": 300
+      },
+      {
+        "url": "https://images.mertonmuseum.com/museum-notes/van-gogh/images/p085-960.webp",
+        "width": 960,
+        "height": 720
+      },
+      {
+        "url": "https://images.mertonmuseum.com/museum-notes/van-gogh/images/p085-1600.webp",
+        "width": 1600,
+        "height": 1200
+      }
+    ]
+  },
+  "p086": {
+    "source_number": 86,
+    "source_filename": "Image_20261207224458_3754_19.jpg",
+    "record_ids": [
+      "vg-085"
+    ],
+    "role": "label",
+    "kind": "personal",
+    "caption": "雷云下的麦田 · 现场展签",
+    "credit": "Merton摄",
+    "width": 1280,
+    "height": 1707,
+    "original_url": "https://images.mertonmuseum.com/museum-notes/van-gogh/originals/Image_20261207224458_3754_19.jpg",
+    "sha256": "004eb2c8c98a29640647b0a49e263721a290a2bc5204d90b6b30a8ef54fcd90e",
+    "variants": [
+      {
+        "url": "https://images.mertonmuseum.com/museum-notes/van-gogh/images/p086-400.webp",
+        "width": 400,
+        "height": 533
+      },
+      {
+        "url": "https://images.mertonmuseum.com/museum-notes/van-gogh/images/p086-960.webp",
+        "width": 960,
+        "height": 1280
+      },
+      {
+        "url": "https://images.mertonmuseum.com/museum-notes/van-gogh/images/p086-1280.webp",
+        "width": 1280,
+        "height": 1707
+      }
+    ]
+  },
+  "p087": {
+    "source_number": 87,
+    "source_filename": "Image_20261207224458_3755_19.jpg",
+    "record_ids": [
+      "vg-087"
+    ],
+    "role": "artwork",
+    "kind": "personal",
+    "caption": "麦田群鸦 · 现场照片",
+    "credit": "Merton摄",
+    "width": 1702,
+    "height": 1276,
+    "original_url": "https://images.mertonmuseum.com/museum-notes/van-gogh/originals/Image_20261207224458_3755_19.jpg",
+    "sha256": "d50ba9140b1fadeb3faa5c97d2315404be4987b459158dd5df66dc89c7d62dca",
+    "variants": [
+      {
+        "url": "https://images.mertonmuseum.com/museum-notes/van-gogh/images/p087-400.webp",
+        "width": 400,
+        "height": 300
+      },
+      {
+        "url": "https://images.mertonmuseum.com/museum-notes/van-gogh/images/p087-960.webp",
+        "width": 960,
+        "height": 720
+      },
+      {
+        "url": "https://images.mertonmuseum.com/museum-notes/van-gogh/images/p087-1600.webp",
+        "width": 1600,
+        "height": 1200
+      }
+    ]
+  },
+  "p088": {
+    "source_number": 88,
+    "source_filename": "Image_20261207224458_3756_19.jpg",
+    "record_ids": [
+      "vg-087"
+    ],
+    "role": "label",
+    "kind": "personal",
+    "caption": "麦田群鸦 · 现场展签",
+    "credit": "Merton摄",
+    "width": 1280,
+    "height": 1707,
+    "original_url": "https://images.mertonmuseum.com/museum-notes/van-gogh/originals/Image_20261207224458_3756_19.jpg",
+    "sha256": "1d2e3627f4904f9fe2f3699d1eff9d3d99fc9f5933bb8993a3d375249bc002d7",
+    "variants": [
+      {
+        "url": "https://images.mertonmuseum.com/museum-notes/van-gogh/images/p088-400.webp",
+        "width": 400,
+        "height": 533
+      },
+      {
+        "url": "https://images.mertonmuseum.com/museum-notes/van-gogh/images/p088-960.webp",
+        "width": 960,
+        "height": 1280
+      },
+      {
+        "url": "https://images.mertonmuseum.com/museum-notes/van-gogh/images/p088-1280.webp",
+        "width": 1280,
+        "height": 1707
+      }
+    ]
+  },
+  "p089": {
+    "source_number": 89,
+    "source_filename": "Image_20261207224458_3757_19.jpg",
+    "record_ids": [
+      "vg-089"
+    ],
+    "role": "artwork",
+    "kind": "personal",
+    "caption": "树根 · 现场照片",
+    "credit": "Merton摄",
+    "width": 1707,
+    "height": 1280,
+    "original_url": "https://images.mertonmuseum.com/museum-notes/van-gogh/originals/Image_20261207224458_3757_19.jpg",
+    "sha256": "3b6386f467be23619eb2479d44049b1c4f75607d51265e965b6231a838dafc28",
+    "variants": [
+      {
+        "url": "https://images.mertonmuseum.com/museum-notes/van-gogh/images/p089-400.webp",
+        "width": 400,
+        "height": 300
+      },
+      {
+        "url": "https://images.mertonmuseum.com/museum-notes/van-gogh/images/p089-960.webp",
+        "width": 960,
+        "height": 720
+      },
+      {
+        "url": "https://images.mertonmuseum.com/museum-notes/van-gogh/images/p089-1600.webp",
+        "width": 1600,
+        "height": 1200
+      }
+    ]
+  },
+  "p090": {
+    "source_number": 90,
+    "source_filename": "Image_20261207224458_3758_19.jpg",
+    "record_ids": [
+      "vg-089"
+    ],
+    "role": "label",
+    "kind": "personal",
+    "caption": "树根 · 现场展签",
+    "credit": "Merton摄",
+    "width": 1280,
+    "height": 1707,
+    "original_url": "https://images.mertonmuseum.com/museum-notes/van-gogh/originals/Image_20261207224458_3758_19.jpg",
+    "sha256": "4e43c5a97f006d4d758a341e7de33115caecd2c63f8fd6d8b5a8815617330b1f",
+    "variants": [
+      {
+        "url": "https://images.mertonmuseum.com/museum-notes/van-gogh/images/p090-400.webp",
+        "width": 400,
+        "height": 533
+      },
+      {
+        "url": "https://images.mertonmuseum.com/museum-notes/van-gogh/images/p090-960.webp",
+        "width": 960,
+        "height": 1280
+      },
+      {
+        "url": "https://images.mertonmuseum.com/museum-notes/van-gogh/images/p090-1280.webp",
+        "width": 1280,
+        "height": 1707
+      }
+    ]
+  },
+  "p091": {
+    "source_number": 91,
+    "source_filename": "Image_20261207224458_3759_19.jpg",
+    "record_ids": [
+      "vg-091"
+    ],
+    "role": "artwork",
+    "kind": "personal",
+    "caption": "暮色中的风景 · 现场照片",
+    "credit": "Merton摄",
+    "width": 1707,
+    "height": 1280,
+    "original_url": "https://images.mertonmuseum.com/museum-notes/van-gogh/originals/Image_20261207224458_3759_19.jpg",
+    "sha256": "2ac905936db29cc14b85ca2d8e990fe98ca54b8d4da5eb37536fff3016a6351a",
+    "variants": [
+      {
+        "url": "https://images.mertonmuseum.com/museum-notes/van-gogh/images/p091-400.webp",
+        "width": 400,
+        "height": 300
+      },
+      {
+        "url": "https://images.mertonmuseum.com/museum-notes/van-gogh/images/p091-960.webp",
+        "width": 960,
+        "height": 720
+      },
+      {
+        "url": "https://images.mertonmuseum.com/museum-notes/van-gogh/images/p091-1600.webp",
+        "width": 1600,
+        "height": 1200
+      }
+    ]
+  },
+  "p092": {
+    "source_number": 92,
+    "source_filename": "Image_20261207224458_3760_19.jpg",
+    "record_ids": [
+      "vg-091"
+    ],
+    "role": "label",
+    "kind": "personal",
+    "caption": "暮色中的风景 · 现场展签",
+    "credit": "Merton摄",
+    "width": 1280,
+    "height": 1707,
+    "original_url": "https://images.mertonmuseum.com/museum-notes/van-gogh/originals/Image_20261207224458_3760_19.jpg",
+    "sha256": "330bfaef087ed8b6e3619ee16af35767fd1d8e8aa867bdd030700da6a967e9fe",
+    "variants": [
+      {
+        "url": "https://images.mertonmuseum.com/museum-notes/van-gogh/images/p092-400.webp",
+        "width": 400,
+        "height": 533
+      },
+      {
+        "url": "https://images.mertonmuseum.com/museum-notes/van-gogh/images/p092-960.webp",
+        "width": 960,
+        "height": 1280
+      },
+      {
+        "url": "https://images.mertonmuseum.com/museum-notes/van-gogh/images/p092-1280.webp",
+        "width": 1280,
+        "height": 1707
+      }
+    ]
+  },
+  "p093": {
+    "source_number": 93,
+    "source_filename": "Image_20261207224458_3761_19.jpg",
+    "record_ids": [
+      "vg-093"
+    ],
+    "role": "artwork",
+    "kind": "personal",
+    "caption": "奥维尔景色 · 现场照片",
+    "credit": "Merton摄",
+    "width": 1707,
+    "height": 1280,
+    "original_url": "https://images.mertonmuseum.com/museum-notes/van-gogh/originals/Image_20261207224458_3761_19.jpg",
+    "sha256": "1e21200ec418c63041681732037886e4dba4ce0c0aab4a8a7f564ab059a5b8b2",
+    "variants": [
+      {
+        "url": "https://images.mertonmuseum.com/museum-notes/van-gogh/images/p093-400.webp",
+        "width": 400,
+        "height": 300
+      },
+      {
+        "url": "https://images.mertonmuseum.com/museum-notes/van-gogh/images/p093-960.webp",
+        "width": 960,
+        "height": 720
+      },
+      {
+        "url": "https://images.mertonmuseum.com/museum-notes/van-gogh/images/p093-1600.webp",
+        "width": 1600,
+        "height": 1200
+      }
+    ]
+  },
+  "p094": {
+    "source_number": 94,
+    "source_filename": "Image_20261207224458_3762_19.jpg",
+    "record_ids": [
+      "vg-093"
+    ],
+    "role": "label",
+    "kind": "personal",
+    "caption": "奥维尔景色 · 现场展签",
+    "credit": "Merton摄",
+    "width": 1280,
+    "height": 1707,
+    "original_url": "https://images.mertonmuseum.com/museum-notes/van-gogh/originals/Image_20261207224458_3762_19.jpg",
+    "sha256": "ba2a17ce49e39d0dfb46a3d950cbe2381e5ce19f06314a365637836a4b824690",
+    "variants": [
+      {
+        "url": "https://images.mertonmuseum.com/museum-notes/van-gogh/images/p094-400.webp",
+        "width": 400,
+        "height": 533
+      },
+      {
+        "url": "https://images.mertonmuseum.com/museum-notes/van-gogh/images/p094-960.webp",
+        "width": 960,
+        "height": 1280
+      },
+      {
+        "url": "https://images.mertonmuseum.com/museum-notes/van-gogh/images/p094-1280.webp",
+        "width": 1280,
+        "height": 1707
+      }
+    ]
+  },
+  "p095": {
+    "source_number": 95,
+    "source_filename": "Image_20261207224458_3763_19.jpg",
+    "record_ids": [
+      "vg-095"
+    ],
+    "role": "artwork",
+    "kind": "personal",
+    "caption": "多比尼的花园 · 现场照片",
+    "credit": "Merton摄",
+    "width": 1280,
+    "height": 1707,
+    "original_url": "https://images.mertonmuseum.com/museum-notes/van-gogh/originals/Image_20261207224458_3763_19.jpg",
+    "sha256": "59d654c5cb6f44551cc07792da2c7ff3bfc971dc4284d57d839709cabdfe1866",
+    "variants": [
+      {
+        "url": "https://images.mertonmuseum.com/museum-notes/van-gogh/images/p095-400.webp",
+        "width": 400,
+        "height": 533
+      },
+      {
+        "url": "https://images.mertonmuseum.com/museum-notes/van-gogh/images/p095-960.webp",
+        "width": 960,
+        "height": 1280
+      },
+      {
+        "url": "https://images.mertonmuseum.com/museum-notes/van-gogh/images/p095-1280.webp",
+        "width": 1280,
+        "height": 1707
+      }
+    ]
+  },
+  "p096": {
+    "source_number": 96,
+    "source_filename": "Image_20261207224458_3764_19.jpg",
+    "record_ids": [
+      "vg-095"
+    ],
+    "role": "label",
+    "kind": "personal",
+    "caption": "多比尼的花园 · 现场展签",
+    "credit": "Merton摄",
+    "width": 1280,
+    "height": 1707,
+    "original_url": "https://images.mertonmuseum.com/museum-notes/van-gogh/originals/Image_20261207224458_3764_19.jpg",
+    "sha256": "07c06e5c9382d42ebcccbd494142f6fb6de77c1a73d03fded6bd27c3afcf4a72",
+    "variants": [
+      {
+        "url": "https://images.mertonmuseum.com/museum-notes/van-gogh/images/p096-400.webp",
+        "width": 400,
+        "height": 533
+      },
+      {
+        "url": "https://images.mertonmuseum.com/museum-notes/van-gogh/images/p096-960.webp",
+        "width": 960,
+        "height": 1280
+      },
+      {
+        "url": "https://images.mertonmuseum.com/museum-notes/van-gogh/images/p096-1280.webp",
+        "width": 1280,
+        "height": 1707
+      }
+    ]
+  },
+  "p097": {
+    "source_number": 97,
+    "source_filename": "Image_20261207224458_3765_19.jpg",
+    "record_ids": [
+      "vg-097"
+    ],
+    "role": "artwork",
+    "kind": "personal",
+    "caption": "仰躺的螃蟹 · 现场照片",
+    "credit": "Merton摄",
+    "width": 1707,
+    "height": 1280,
+    "original_url": "https://images.mertonmuseum.com/museum-notes/van-gogh/originals/Image_20261207224458_3765_19.jpg",
+    "sha256": "aeacca076b88d809fdcb038d6c4086090d1a84d6f3397d0006361c95b45163f4",
+    "variants": [
+      {
+        "url": "https://images.mertonmuseum.com/museum-notes/van-gogh/images/p097-400.webp",
+        "width": 400,
+        "height": 300
+      },
+      {
+        "url": "https://images.mertonmuseum.com/museum-notes/van-gogh/images/p097-960.webp",
+        "width": 960,
+        "height": 720
+      },
+      {
+        "url": "https://images.mertonmuseum.com/museum-notes/van-gogh/images/p097-1600.webp",
+        "width": 1600,
+        "height": 1200
+      }
+    ]
+  },
+  "p098": {
+    "source_number": 98,
+    "source_filename": "Image_20261207224458_3766_19.jpg",
+    "record_ids": [
+      "vg-097"
+    ],
+    "role": "label",
+    "kind": "personal",
+    "caption": "仰躺的螃蟹 · 现场展签",
+    "credit": "Merton摄",
+    "width": 1280,
+    "height": 1707,
+    "original_url": "https://images.mertonmuseum.com/museum-notes/van-gogh/originals/Image_20261207224458_3766_19.jpg",
+    "sha256": "4093affbb4ff7799dc12fb4d61b5964aa098c3f80bcab8689b37f8877278ffaa",
+    "variants": [
+      {
+        "url": "https://images.mertonmuseum.com/museum-notes/van-gogh/images/p098-400.webp",
+        "width": 400,
+        "height": 533
+      },
+      {
+        "url": "https://images.mertonmuseum.com/museum-notes/van-gogh/images/p098-960.webp",
+        "width": 960,
+        "height": 1280
+      },
+      {
+        "url": "https://images.mertonmuseum.com/museum-notes/van-gogh/images/p098-1280.webp",
+        "width": 1280,
+        "height": 1707
+      }
+    ]
+  },
+  "p099": {
+    "source_number": 99,
+    "source_filename": "Image_20261207232858_3767_19.jpg",
+    "record_ids": [
+      "vg-099"
+    ],
+    "role": "artwork",
+    "kind": "personal",
+    "caption": "播种者 · 现场照片",
+    "credit": "Merton摄",
+    "width": 1707,
+    "height": 1280,
+    "original_url": "https://images.mertonmuseum.com/museum-notes/van-gogh/originals/Image_20261207232858_3767_19.jpg",
+    "sha256": "85c3d5e192da625479cc5c591e43f9a76ee56415542853a2606ec3a78a7b0a77",
+    "variants": [
+      {
+        "url": "https://images.mertonmuseum.com/museum-notes/van-gogh/images/p099-400.webp",
+        "width": 400,
+        "height": 300
+      },
+      {
+        "url": "https://images.mertonmuseum.com/museum-notes/van-gogh/images/p099-960.webp",
+        "width": 960,
+        "height": 720
+      },
+      {
+        "url": "https://images.mertonmuseum.com/museum-notes/van-gogh/images/p099-1600.webp",
+        "width": 1600,
+        "height": 1200
+      }
+    ]
+  },
+  "p100": {
+    "source_number": 100,
+    "source_filename": "Image_20261207232858_3768_19.jpg",
+    "record_ids": [
+      "vg-099"
+    ],
+    "role": "label",
+    "kind": "personal",
+    "caption": "播种者 · 现场展签",
+    "credit": "Merton摄",
+    "width": 1707,
+    "height": 1280,
+    "original_url": "https://images.mertonmuseum.com/museum-notes/van-gogh/originals/Image_20261207232858_3768_19.jpg",
+    "sha256": "cea27aa87e2b7dd26efb06253fa234f36ddb34021c5fcf4f4c30536d96d71400",
+    "variants": [
+      {
+        "url": "https://images.mertonmuseum.com/museum-notes/van-gogh/images/p100-400.webp",
+        "width": 400,
+        "height": 300
+      },
+      {
+        "url": "https://images.mertonmuseum.com/museum-notes/van-gogh/images/p100-960.webp",
+        "width": 960,
+        "height": 720
+      },
+      {
+        "url": "https://images.mertonmuseum.com/museum-notes/van-gogh/images/p100-1600.webp",
+        "width": 1600,
+        "height": 1200
+      }
+    ]
+  },
+  "p101": {
+    "source_number": 101,
+    "source_filename": "Image_20261207232858_3769_19.jpg",
+    "record_ids": [
+      "vg-101"
+    ],
+    "role": "artwork",
+    "kind": "personal",
+    "caption": "盛开的杏花 · 现场照片",
+    "credit": "Merton摄",
+    "width": 1707,
+    "height": 1280,
+    "original_url": "https://images.mertonmuseum.com/museum-notes/van-gogh/originals/Image_20261207232858_3769_19.jpg",
+    "sha256": "aea81229a925828da1961d97d16fea7fbc86561a7a05ffc57dbef2d345c7f763",
+    "variants": [
+      {
+        "url": "https://images.mertonmuseum.com/museum-notes/van-gogh/images/p101-400.webp",
+        "width": 400,
+        "height": 300
+      },
+      {
+        "url": "https://images.mertonmuseum.com/museum-notes/van-gogh/images/p101-960.webp",
+        "width": 960,
+        "height": 720
+      },
+      {
+        "url": "https://images.mertonmuseum.com/museum-notes/van-gogh/images/p101-1600.webp",
+        "width": 1600,
+        "height": 1200
+      }
+    ]
+  },
+  "p102": {
+    "source_number": 102,
+    "source_filename": "Image_20261207232858_3770_19.jpg",
+    "record_ids": [
+      "vg-101"
+    ],
+    "role": "label",
+    "kind": "personal",
+    "caption": "盛开的杏花 · 现场展签",
+    "credit": "Merton摄",
+    "width": 1280,
+    "height": 1707,
+    "original_url": "https://images.mertonmuseum.com/museum-notes/van-gogh/originals/Image_20261207232858_3770_19.jpg",
+    "sha256": "2376f07ba4a204e5f22b65d5bbda84e5740183b306fc3f2ff90d0d2c9a7d22c7",
+    "variants": [
+      {
+        "url": "https://images.mertonmuseum.com/museum-notes/van-gogh/images/p102-400.webp",
+        "width": 400,
+        "height": 533
+      },
+      {
+        "url": "https://images.mertonmuseum.com/museum-notes/van-gogh/images/p102-960.webp",
+        "width": 960,
+        "height": 1280
+      },
+      {
+        "url": "https://images.mertonmuseum.com/museum-notes/van-gogh/images/p102-1280.webp",
+        "width": 1280,
+        "height": 1707
+      }
+    ]
+  },
+  "p103": {
+    "source_number": 103,
+    "source_filename": "Image_20261207232858_3771_19.jpg",
+    "record_ids": [
+      "vg-103"
+    ],
+    "role": "artwork",
+    "kind": "personal",
+    "caption": "阿尔芒·鲁兰肖像 · 现场照片",
+    "credit": "Merton摄",
+    "width": 1280,
+    "height": 1707,
+    "original_url": "https://images.mertonmuseum.com/museum-notes/van-gogh/originals/Image_20261207232858_3771_19.jpg",
+    "sha256": "3e732e16fe6e69d15fe40603d07b0f4e8c58314728d5b4063812b771185586a9",
+    "variants": [
+      {
+        "url": "https://images.mertonmuseum.com/museum-notes/van-gogh/images/p103-400.webp",
+        "width": 400,
+        "height": 533
+      },
+      {
+        "url": "https://images.mertonmuseum.com/museum-notes/van-gogh/images/p103-960.webp",
+        "width": 960,
+        "height": 1280
+      },
+      {
+        "url": "https://images.mertonmuseum.com/museum-notes/van-gogh/images/p103-1280.webp",
+        "width": 1280,
+        "height": 1707
+      }
+    ]
+  },
+  "p104": {
+    "source_number": 104,
+    "source_filename": "Image_20261207232858_3772_19.jpg",
+    "record_ids": [
+      "vg-104"
+    ],
+    "role": "artwork",
+    "kind": "personal",
+    "caption": "自画像 · 现场照片",
+    "credit": "Merton摄",
+    "width": 960,
+    "height": 1280,
+    "original_url": "https://images.mertonmuseum.com/museum-notes/van-gogh/originals/Image_20261207232858_3772_19.jpg",
+    "sha256": "3bc5ae3e4f246754d3c464734aeaa8c68fcbc17894fd04fbef7ac29d9a2f5612",
+    "variants": [
+      {
+        "url": "https://images.mertonmuseum.com/museum-notes/van-gogh/images/p104-400.webp",
+        "width": 400,
+        "height": 533
+      },
+      {
+        "url": "https://images.mertonmuseum.com/museum-notes/van-gogh/images/p104-960.webp",
+        "width": 960,
+        "height": 1280
+      }
+    ]
+  },
+  "p105": {
+    "source_number": 105,
+    "source_filename": "Image_20261207232858_3773_19.jpg",
+    "record_ids": [
+      "vg-104"
+    ],
+    "role": "label",
+    "kind": "personal",
+    "caption": "自画像 · 现场展签",
+    "credit": "Merton摄",
+    "width": 1280,
+    "height": 1707,
+    "original_url": "https://images.mertonmuseum.com/museum-notes/van-gogh/originals/Image_20261207232858_3773_19.jpg",
+    "sha256": "fa878fdc23e50699ba025e867ffc71009a794e8ecac112ed84ed1b459cc4d31a",
+    "variants": [
+      {
+        "url": "https://images.mertonmuseum.com/museum-notes/van-gogh/images/p105-400.webp",
+        "width": 400,
+        "height": 533
+      },
+      {
+        "url": "https://images.mertonmuseum.com/museum-notes/van-gogh/images/p105-960.webp",
+        "width": 960,
+        "height": 1280
+      },
+      {
+        "url": "https://images.mertonmuseum.com/museum-notes/van-gogh/images/p105-1280.webp",
+        "width": 1280,
+        "height": 1707
+      }
+    ]
+  },
+  "p106": {
+    "source_number": 106,
+    "source_filename": "Image_20261207232858_3774_19.jpg",
+    "record_ids": [
+      "vg-106"
+    ],
+    "role": "artwork",
+    "kind": "personal",
+    "caption": "农夫归家的茅屋 · 现场照片",
+    "credit": "Merton摄",
+    "width": 1702,
+    "height": 1276,
+    "original_url": "https://images.mertonmuseum.com/museum-notes/van-gogh/originals/Image_20261207232858_3774_19.jpg",
+    "sha256": "5ce225e2d75fee8e82ae8e570c042281ea8b53ac1b76755b119ebef0420ad6a0",
+    "variants": [
+      {
+        "url": "https://images.mertonmuseum.com/museum-notes/van-gogh/images/p106-400.webp",
+        "width": 400,
+        "height": 300
+      },
+      {
+        "url": "https://images.mertonmuseum.com/museum-notes/van-gogh/images/p106-960.webp",
+        "width": 960,
+        "height": 720
+      },
+      {
+        "url": "https://images.mertonmuseum.com/museum-notes/van-gogh/images/p106-1600.webp",
+        "width": 1600,
+        "height": 1200
+      }
+    ]
+  },
+  "p107": {
+    "source_number": 107,
+    "source_filename": "Image_20261207232858_3775_19.jpg",
+    "record_ids": [
+      "vg-106"
+    ],
+    "role": "label",
+    "kind": "personal",
+    "caption": "农夫归家的茅屋 · 现场展签",
+    "credit": "Merton摄",
+    "width": 1280,
+    "height": 1707,
+    "original_url": "https://images.mertonmuseum.com/museum-notes/van-gogh/originals/Image_20261207232858_3775_19.jpg",
+    "sha256": "4890310d29604740a2f1986234f6ea08786caf9884e1e008c87b72361a21b3a2",
+    "variants": [
+      {
+        "url": "https://images.mertonmuseum.com/museum-notes/van-gogh/images/p107-400.webp",
+        "width": 400,
+        "height": 533
+      },
+      {
+        "url": "https://images.mertonmuseum.com/museum-notes/van-gogh/images/p107-960.webp",
+        "width": 960,
+        "height": 1280
+      },
+      {
+        "url": "https://images.mertonmuseum.com/museum-notes/van-gogh/images/p107-1280.webp",
+        "width": 1280,
+        "height": 1707
+      }
+    ]
+  },
+  "p108": {
+    "source_number": 108,
+    "source_filename": "Image_20261207232858_3776_19.jpg",
+    "record_ids": [
+      "vg-108"
+    ],
+    "role": "artwork",
+    "kind": "personal",
+    "caption": "风暴之后（牧羊人与羊群） · 现场照片",
+    "credit": "Merton摄",
+    "width": 1702,
+    "height": 1276,
+    "original_url": "https://images.mertonmuseum.com/museum-notes/van-gogh/originals/Image_20261207232858_3776_19.jpg",
+    "sha256": "1dd27a2f9da22ea8f6d04313a528d3b771fc10eb9a8d1d5eb362ebf4aa69dcf6",
+    "variants": [
+      {
+        "url": "https://images.mertonmuseum.com/museum-notes/van-gogh/images/p108-400.webp",
+        "width": 400,
+        "height": 300
+      },
+      {
+        "url": "https://images.mertonmuseum.com/museum-notes/van-gogh/images/p108-960.webp",
+        "width": 960,
+        "height": 720
+      },
+      {
+        "url": "https://images.mertonmuseum.com/museum-notes/van-gogh/images/p108-1600.webp",
+        "width": 1600,
+        "height": 1200
+      }
+    ]
+  },
+  "p109": {
+    "source_number": 109,
+    "source_filename": "Image_20261207232858_3777_19.jpg",
+    "record_ids": [
+      "vg-108"
+    ],
+    "role": "label",
+    "kind": "personal",
+    "caption": "风暴之后（牧羊人与羊群） · 现场展签",
+    "credit": "Merton摄",
+    "width": 1280,
+    "height": 1707,
+    "original_url": "https://images.mertonmuseum.com/museum-notes/van-gogh/originals/Image_20261207232858_3777_19.jpg",
+    "sha256": "9e13601306a6ee64e58eae30c825d09d629bf9c337c413970a80090be7e42a4c",
+    "variants": [
+      {
+        "url": "https://images.mertonmuseum.com/museum-notes/van-gogh/images/p109-400.webp",
+        "width": 400,
+        "height": 533
+      },
+      {
+        "url": "https://images.mertonmuseum.com/museum-notes/van-gogh/images/p109-960.webp",
+        "width": 960,
+        "height": 1280
+      },
+      {
+        "url": "https://images.mertonmuseum.com/museum-notes/van-gogh/images/p109-1280.webp",
+        "width": 1280,
+        "height": 1707
+      }
+    ]
+  },
+  "p110": {
+    "source_number": 110,
+    "source_filename": "Image_20261207232858_3778_19.jpg",
+    "record_ids": [
+      "vg-110"
+    ],
+    "role": "artwork",
+    "kind": "personal",
+    "caption": "保罗·加歇医生 · 现场照片",
+    "credit": "Merton摄",
+    "width": 1280,
+    "height": 1707,
+    "original_url": "https://images.mertonmuseum.com/museum-notes/van-gogh/originals/Image_20261207232858_3778_19.jpg",
+    "sha256": "6770713675de36f84c36a63a64d9381eea98dd66a7019085fdc0c3118e32ff91",
+    "variants": [
+      {
+        "url": "https://images.mertonmuseum.com/museum-notes/van-gogh/images/p110-400.webp",
+        "width": 400,
+        "height": 533
+      },
+      {
+        "url": "https://images.mertonmuseum.com/museum-notes/van-gogh/images/p110-960.webp",
+        "width": 960,
+        "height": 1280
+      },
+      {
+        "url": "https://images.mertonmuseum.com/museum-notes/van-gogh/images/p110-1280.webp",
+        "width": 1280,
+        "height": 1707
+      }
+    ]
+  },
+  "p111": {
+    "source_number": 111,
+    "source_filename": "Image_20261207232858_3779_19.jpg",
+    "record_ids": [
+      "vg-110"
+    ],
+    "role": "label",
+    "kind": "personal",
+    "caption": "保罗·加歇医生 · 现场展签",
+    "credit": "Merton摄",
+    "width": 1280,
+    "height": 1707,
+    "original_url": "https://images.mertonmuseum.com/museum-notes/van-gogh/originals/Image_20261207232858_3779_19.jpg",
+    "sha256": "f4dc060bd1c42a2df663c87b3caacb942e6d8b654c127a3076d1b14948a052cd",
+    "variants": [
+      {
+        "url": "https://images.mertonmuseum.com/museum-notes/van-gogh/images/p111-400.webp",
+        "width": 400,
+        "height": 533
+      },
+      {
+        "url": "https://images.mertonmuseum.com/museum-notes/van-gogh/images/p111-960.webp",
+        "width": 960,
+        "height": 1280
+      },
+      {
+        "url": "https://images.mertonmuseum.com/museum-notes/van-gogh/images/p111-1280.webp",
+        "width": 1280,
+        "height": 1707
+      }
+    ]
+  },
+  "p112": {
+    "source_number": 112,
+    "source_filename": "Image_20261207232858_3780_19.jpg",
+    "record_ids": [
+      "vg-112"
+    ],
+    "role": "artwork",
+    "kind": "personal",
+    "caption": "自画像 · 现场照片",
+    "credit": "Merton摄",
+    "width": 1280,
+    "height": 1707,
+    "original_url": "https://images.mertonmuseum.com/museum-notes/van-gogh/originals/Image_20261207232858_3780_19.jpg",
+    "sha256": "7faeb7b4263c84c386038e4076a1681c65a68adbe93492b1ef4d3b60aeadb921",
+    "variants": [
+      {
+        "url": "https://images.mertonmuseum.com/museum-notes/van-gogh/images/p112-400.webp",
+        "width": 400,
+        "height": 533
+      },
+      {
+        "url": "https://images.mertonmuseum.com/museum-notes/van-gogh/images/p112-960.webp",
+        "width": 960,
+        "height": 1280
+      },
+      {
+        "url": "https://images.mertonmuseum.com/museum-notes/van-gogh/images/p112-1280.webp",
+        "width": 1280,
+        "height": 1707
+      }
+    ]
+  },
+  "p113": {
+    "source_number": 113,
+    "source_filename": "Image_20261207232858_3781_19.jpg",
+    "record_ids": [
+      "vg-112"
+    ],
+    "role": "label",
+    "kind": "personal",
+    "caption": "自画像 · 现场展签",
+    "credit": "Merton摄",
+    "width": 1280,
+    "height": 1707,
+    "original_url": "https://images.mertonmuseum.com/museum-notes/van-gogh/originals/Image_20261207232858_3781_19.jpg",
+    "sha256": "cdba5e9f2049b487da64cb6ad9ae1ec0d0c966a983bf0ec0d376d04a25008fdd",
+    "variants": [
+      {
+        "url": "https://images.mertonmuseum.com/museum-notes/van-gogh/images/p113-400.webp",
+        "width": 400,
+        "height": 533
+      },
+      {
+        "url": "https://images.mertonmuseum.com/museum-notes/van-gogh/images/p113-960.webp",
+        "width": 960,
+        "height": 1280
+      },
+      {
+        "url": "https://images.mertonmuseum.com/museum-notes/van-gogh/images/p113-1280.webp",
+        "width": 1280,
+        "height": 1707
+      }
+    ]
+  },
+  "p114": {
+    "source_number": 114,
+    "source_filename": "Image_20261207232858_3782_19.jpg",
+    "record_ids": [
+      "vg-114"
+    ],
+    "role": "artwork",
+    "kind": "personal",
+    "caption": "园丁 · 现场照片",
+    "credit": "Merton摄",
+    "width": 1280,
+    "height": 1707,
+    "original_url": "https://images.mertonmuseum.com/museum-notes/van-gogh/originals/Image_20261207232858_3782_19.jpg",
+    "sha256": "ee19c6e594230cf8e1b7f886e90dbb617f36f5cb8f0e975071aa301a9bfb99c3",
+    "variants": [
+      {
+        "url": "https://images.mertonmuseum.com/museum-notes/van-gogh/images/p114-400.webp",
+        "width": 400,
+        "height": 533
+      },
+      {
+        "url": "https://images.mertonmuseum.com/museum-notes/van-gogh/images/p114-960.webp",
+        "width": 960,
+        "height": 1280
+      },
+      {
+        "url": "https://images.mertonmuseum.com/museum-notes/van-gogh/images/p114-1280.webp",
+        "width": 1280,
+        "height": 1707
+      }
+    ]
+  },
+  "p115": {
+    "source_number": 115,
+    "source_filename": "Image_20261207232858_3783_19.jpg",
+    "record_ids": [
+      "vg-114"
+    ],
+    "role": "label",
+    "kind": "personal",
+    "caption": "园丁 · 现场展签",
+    "credit": "Merton摄",
+    "width": 960,
+    "height": 1280,
+    "original_url": "https://images.mertonmuseum.com/museum-notes/van-gogh/originals/Image_20261207232858_3783_19.jpg",
+    "sha256": "b761959c604b8b4fdc8ab26ce2bf5da8303ea77102e0c8605d49943b3c7a52db",
+    "variants": [
+      {
+        "url": "https://images.mertonmuseum.com/museum-notes/van-gogh/images/p115-400.webp",
+        "width": 400,
+        "height": 533
+      },
+      {
+        "url": "https://images.mertonmuseum.com/museum-notes/van-gogh/images/p115-960.webp",
+        "width": 960,
+        "height": 1280
+      }
+    ]
+  },
+  "p116": {
+    "source_number": 116,
+    "source_filename": "Image_20261207232858_3784_19.jpg",
+    "record_ids": [
+      "vg-116"
+    ],
+    "role": "artwork",
+    "kind": "personal",
+    "caption": "星月夜 · 现场照片",
+    "credit": "Merton摄",
+    "width": 1433,
+    "height": 1188,
+    "original_url": "https://images.mertonmuseum.com/museum-notes/van-gogh/originals/Image_20261207232858_3784_19.jpg",
+    "sha256": "243b489b20c53eb4a96c6cdf195dfb26a7c6bd71c08044db5de48cfa198a93cc",
+    "variants": [
+      {
+        "url": "https://images.mertonmuseum.com/museum-notes/van-gogh/images/p116-400.webp",
+        "width": 400,
+        "height": 332
+      },
+      {
+        "url": "https://images.mertonmuseum.com/museum-notes/van-gogh/images/p116-960.webp",
+        "width": 960,
+        "height": 796
+      },
+      {
+        "url": "https://images.mertonmuseum.com/museum-notes/van-gogh/images/p116-1433.webp",
+        "width": 1433,
+        "height": 1188
+      }
+    ]
+  },
+  "p117": {
+    "source_number": 117,
+    "source_filename": "Image_20261207232858_3785_19.jpg",
+    "record_ids": [
+      "vg-116"
+    ],
+    "role": "label",
+    "kind": "personal",
+    "caption": "星月夜 · 现场展签",
+    "credit": "Merton摄",
+    "width": 1280,
+    "height": 1707,
+    "original_url": "https://images.mertonmuseum.com/museum-notes/van-gogh/originals/Image_20261207232858_3785_19.jpg",
+    "sha256": "bd3506aab4e268bc489414a57b8bdae460518409316d3faedd49e39e9781e5b2",
+    "variants": [
+      {
+        "url": "https://images.mertonmuseum.com/museum-notes/van-gogh/images/p117-400.webp",
+        "width": 400,
+        "height": 533
+      },
+      {
+        "url": "https://images.mertonmuseum.com/museum-notes/van-gogh/images/p117-960.webp",
+        "width": 960,
+        "height": 1280
+      },
+      {
+        "url": "https://images.mertonmuseum.com/museum-notes/van-gogh/images/p117-1280.webp",
+        "width": 1280,
+        "height": 1707
+      }
+    ]
+  },
+  "p118": {
+    "source_number": 118,
+    "source_filename": "Image_20261207232858_3786_19.jpg",
+    "record_ids": [
+      "vg-118"
+    ],
+    "role": "artwork",
+    "kind": "personal",
+    "caption": "橄榄树 · 现场照片",
+    "credit": "Merton摄",
+    "width": 1702,
+    "height": 1276,
+    "original_url": "https://images.mertonmuseum.com/museum-notes/van-gogh/originals/Image_20261207232858_3786_19.jpg",
+    "sha256": "6af54984d57b9ccac63921ff5ed7b45cb5976bd387d3d9b05be07d94e1e0fda9",
+    "variants": [
+      {
+        "url": "https://images.mertonmuseum.com/museum-notes/van-gogh/images/p118-400.webp",
+        "width": 400,
+        "height": 300
+      },
+      {
+        "url": "https://images.mertonmuseum.com/museum-notes/van-gogh/images/p118-960.webp",
+        "width": 960,
+        "height": 720
+      },
+      {
+        "url": "https://images.mertonmuseum.com/museum-notes/van-gogh/images/p118-1600.webp",
+        "width": 1600,
+        "height": 1200
+      }
+    ]
+  },
+  "p119": {
+    "source_number": 119,
+    "source_filename": "Image_20261207232858_3787_19.jpg",
+    "record_ids": [
+      "vg-118"
+    ],
+    "role": "label",
+    "kind": "personal",
+    "caption": "橄榄树 · 现场展签",
+    "credit": "Merton摄",
+    "width": 1280,
+    "height": 1707,
+    "original_url": "https://images.mertonmuseum.com/museum-notes/van-gogh/originals/Image_20261207232858_3787_19.jpg",
+    "sha256": "48d4eafb219d0587e027db3eaba30fcab44409b73605682ededd6fd665506d83",
+    "variants": [
+      {
+        "url": "https://images.mertonmuseum.com/museum-notes/van-gogh/images/p119-400.webp",
+        "width": 400,
+        "height": 533
+      },
+      {
+        "url": "https://images.mertonmuseum.com/museum-notes/van-gogh/images/p119-960.webp",
+        "width": 960,
+        "height": 1280
+      },
+      {
+        "url": "https://images.mertonmuseum.com/museum-notes/van-gogh/images/p119-1280.webp",
+        "width": 1280,
+        "height": 1707
+      }
+    ]
+  },
+  "p120": {
+    "source_number": 120,
+    "source_filename": "Image_20261207232858_3788_19.jpg",
+    "record_ids": [
+      "vg-120"
+    ],
+    "role": "artwork",
+    "kind": "personal",
+    "caption": "向日葵 · 现场照片",
+    "credit": "Merton摄",
+    "width": 1702,
+    "height": 1276,
+    "original_url": "https://images.mertonmuseum.com/museum-notes/van-gogh/originals/Image_20261207232858_3788_19.jpg",
+    "sha256": "db67198dfb714d4b75e611e0e8ab330a534799bc95f2ae1ee51345c0ece81f7e",
+    "variants": [
+      {
+        "url": "https://images.mertonmuseum.com/museum-notes/van-gogh/images/p120-400.webp",
+        "width": 400,
+        "height": 300
+      },
+      {
+        "url": "https://images.mertonmuseum.com/museum-notes/van-gogh/images/p120-960.webp",
+        "width": 960,
+        "height": 720
+      },
+      {
+        "url": "https://images.mertonmuseum.com/museum-notes/van-gogh/images/p120-1600.webp",
+        "width": 1600,
+        "height": 1200
+      }
+    ]
+  },
+  "p121": {
+    "source_number": 121,
+    "source_filename": "Image_20261207232858_3789_19.jpg",
+    "record_ids": [
+      "vg-120"
+    ],
+    "role": "label",
+    "kind": "personal",
+    "caption": "向日葵 · 现场展签",
+    "credit": "Merton摄",
+    "width": 1280,
+    "height": 1707,
+    "original_url": "https://images.mertonmuseum.com/museum-notes/van-gogh/originals/Image_20261207232858_3789_19.jpg",
+    "sha256": "9e34aa7056b65f8444b88f78055cde27a1640c587b5369842e7f560f6018ada7",
+    "variants": [
+      {
+        "url": "https://images.mertonmuseum.com/museum-notes/van-gogh/images/p121-400.webp",
+        "width": 400,
+        "height": 533
+      },
+      {
+        "url": "https://images.mertonmuseum.com/museum-notes/van-gogh/images/p121-960.webp",
+        "width": 960,
+        "height": 1280
+      },
+      {
+        "url": "https://images.mertonmuseum.com/museum-notes/van-gogh/images/p121-1280.webp",
+        "width": 1280,
+        "height": 1707
+      }
+    ]
+  },
+  "p122": {
+    "source_number": 122,
+    "source_filename": "Image_20261207232858_3790_19.jpg",
+    "record_ids": [
+      "vg-122"
+    ],
+    "role": "artwork",
+    "kind": "personal",
+    "caption": "鸢尾花 · 现场照片",
+    "credit": "Merton摄",
+    "width": 1702,
+    "height": 1276,
+    "original_url": "https://images.mertonmuseum.com/museum-notes/van-gogh/originals/Image_20261207232858_3790_19.jpg",
+    "sha256": "5016385c30e564635bbf77eb6a69ae5652c0a75001cc2ac07db3a59925094917",
+    "variants": [
+      {
+        "url": "https://images.mertonmuseum.com/museum-notes/van-gogh/images/p122-400.webp",
+        "width": 400,
+        "height": 300
+      },
+      {
+        "url": "https://images.mertonmuseum.com/museum-notes/van-gogh/images/p122-960.webp",
+        "width": 960,
+        "height": 720
+      },
+      {
+        "url": "https://images.mertonmuseum.com/museum-notes/van-gogh/images/p122-1600.webp",
+        "width": 1600,
+        "height": 1200
+      }
+    ]
+  },
+  "p123": {
+    "source_number": 123,
+    "source_filename": "Image_20261207232858_3791_19.jpg",
+    "record_ids": [
+      "vg-122"
+    ],
+    "role": "label",
+    "kind": "personal",
+    "caption": "鸢尾花 · 现场展签",
+    "credit": "Merton摄",
+    "width": 1280,
+    "height": 1707,
+    "original_url": "https://images.mertonmuseum.com/museum-notes/van-gogh/originals/Image_20261207232858_3791_19.jpg",
+    "sha256": "5c7655eafe541f7d73a7a38953cfc1f97f12d476dabc1397dd382d9c9f82dd39",
+    "variants": [
+      {
+        "url": "https://images.mertonmuseum.com/museum-notes/van-gogh/images/p123-400.webp",
+        "width": 400,
+        "height": 533
+      },
+      {
+        "url": "https://images.mertonmuseum.com/museum-notes/van-gogh/images/p123-960.webp",
+        "width": 960,
+        "height": 1280
+      },
+      {
+        "url": "https://images.mertonmuseum.com/museum-notes/van-gogh/images/p123-1280.webp",
+        "width": 1280,
+        "height": 1707
+      }
+    ]
+  },
+  "p124": {
+    "source_number": 124,
+    "source_filename": "Image_20261207232858_3792_19.jpg",
+    "record_ids": [
+      "vg-124"
+    ],
+    "role": "artwork",
+    "kind": "personal",
+    "caption": "戴草帽的自画像 · 现场照片",
+    "credit": "Merton摄",
+    "width": 1280,
+    "height": 1707,
+    "original_url": "https://images.mertonmuseum.com/museum-notes/van-gogh/originals/Image_20261207232858_3792_19.jpg",
+    "sha256": "f576d21bd633711aedd35f3f37473ba9c5816e8cfd27f349900878ecd7fa8334",
+    "variants": [
+      {
+        "url": "https://images.mertonmuseum.com/museum-notes/van-gogh/images/p124-400.webp",
+        "width": 400,
+        "height": 533
+      },
+      {
+        "url": "https://images.mertonmuseum.com/museum-notes/van-gogh/images/p124-960.webp",
+        "width": 960,
+        "height": 1280
+      },
+      {
+        "url": "https://images.mertonmuseum.com/museum-notes/van-gogh/images/p124-1280.webp",
+        "width": 1280,
+        "height": 1707
+      }
+    ]
+  },
+  "p125": {
+    "source_number": 125,
+    "source_filename": "Image_20261207232858_3793_19.jpg",
+    "record_ids": [
+      "vg-124"
+    ],
+    "role": "label",
+    "kind": "personal",
+    "caption": "戴草帽的自画像 · 现场展签",
+    "credit": "Merton摄",
+    "width": 1280,
+    "height": 1707,
+    "original_url": "https://images.mertonmuseum.com/museum-notes/van-gogh/originals/Image_20261207232858_3793_19.jpg",
+    "sha256": "18d1034ef1d309483ffa0da2ce7acfb915de6cbec458456febe3a1c9c230ff50",
+    "variants": [
+      {
+        "url": "https://images.mertonmuseum.com/museum-notes/van-gogh/images/p125-400.webp",
+        "width": 400,
+        "height": 533
+      },
+      {
+        "url": "https://images.mertonmuseum.com/museum-notes/van-gogh/images/p125-960.webp",
+        "width": 960,
+        "height": 1280
+      },
+      {
+        "url": "https://images.mertonmuseum.com/museum-notes/van-gogh/images/p125-1280.webp",
+        "width": 1280,
+        "height": 1707
+      }
+    ]
+  },
+  "p126": {
+    "source_number": 126,
+    "source_filename": "Image_20261207232858_3794_19.jpg",
+    "record_ids": [
+      "vg-126"
+    ],
+    "role": "artwork",
+    "kind": "personal",
+    "caption": "柏树 · 现场照片",
+    "credit": "Merton摄",
+    "width": 1280,
+    "height": 1707,
+    "original_url": "https://images.mertonmuseum.com/museum-notes/van-gogh/originals/Image_20261207232858_3794_19.jpg",
+    "sha256": "1553483cda996d254e6d7e737764615f7b0bbb3ae7d3de8353896bdf961dc0a5",
+    "variants": [
+      {
+        "url": "https://images.mertonmuseum.com/museum-notes/van-gogh/images/p126-400.webp",
+        "width": 400,
+        "height": 533
+      },
+      {
+        "url": "https://images.mertonmuseum.com/museum-notes/van-gogh/images/p126-960.webp",
+        "width": 960,
+        "height": 1280
+      },
+      {
+        "url": "https://images.mertonmuseum.com/museum-notes/van-gogh/images/p126-1280.webp",
+        "width": 1280,
+        "height": 1707
+      }
+    ]
+  },
+  "p127": {
+    "source_number": 127,
+    "source_filename": "Image_20261207232858_3795_19.jpg",
+    "record_ids": [
+      "vg-126"
+    ],
+    "role": "label",
+    "kind": "personal",
+    "caption": "柏树 · 现场展签",
+    "credit": "Merton摄",
+    "width": 1280,
+    "height": 1707,
+    "original_url": "https://images.mertonmuseum.com/museum-notes/van-gogh/originals/Image_20261207232858_3795_19.jpg",
+    "sha256": "c22fa433c6cbb3a2f5dcf1c341f661e87aa998e9fbe74500c2f9ff6c92ae80d1",
+    "variants": [
+      {
+        "url": "https://images.mertonmuseum.com/museum-notes/van-gogh/images/p127-400.webp",
+        "width": 400,
+        "height": 533
+      },
+      {
+        "url": "https://images.mertonmuseum.com/museum-notes/van-gogh/images/p127-960.webp",
+        "width": 960,
+        "height": 1280
+      },
+      {
+        "url": "https://images.mertonmuseum.com/museum-notes/van-gogh/images/p127-1280.webp",
+        "width": 1280,
+        "height": 1707
+      }
+    ]
+  },
+  "p128": {
+    "source_number": 128,
+    "source_filename": "Image_20261207232858_3796_19.jpg",
+    "record_ids": [
+      "vg-128"
+    ],
+    "role": "artwork",
+    "kind": "personal",
+    "caption": "玫瑰 · 现场照片",
+    "credit": "Merton摄",
+    "width": 1280,
+    "height": 1707,
+    "original_url": "https://images.mertonmuseum.com/museum-notes/van-gogh/originals/Image_20261207232858_3796_19.jpg",
+    "sha256": "cb293698823dbf38f7c9822a0e58f6ed4015fd3761cc373bb1854e2a7acd555c",
+    "variants": [
+      {
+        "url": "https://images.mertonmuseum.com/museum-notes/van-gogh/images/p128-400.webp",
+        "width": 400,
+        "height": 533
+      },
+      {
+        "url": "https://images.mertonmuseum.com/museum-notes/van-gogh/images/p128-960.webp",
+        "width": 960,
+        "height": 1280
+      },
+      {
+        "url": "https://images.mertonmuseum.com/museum-notes/van-gogh/images/p128-1280.webp",
+        "width": 1280,
+        "height": 1707
+      }
+    ]
+  },
+  "p129": {
+    "source_number": 129,
+    "source_filename": "Image_20261207232858_3797_19.jpg",
+    "record_ids": [
+      "vg-128"
+    ],
+    "role": "label",
+    "kind": "personal",
+    "caption": "玫瑰 · 现场展签",
+    "credit": "Merton摄",
+    "width": 1280,
+    "height": 1707,
+    "original_url": "https://images.mertonmuseum.com/museum-notes/van-gogh/originals/Image_20261207232858_3797_19.jpg",
+    "sha256": "3163405249e35101c7d6a38de83c038785496d4d13c753b6a84310e08c5a4d9a",
+    "variants": [
+      {
+        "url": "https://images.mertonmuseum.com/museum-notes/van-gogh/images/p129-400.webp",
+        "width": 400,
+        "height": 533
+      },
+      {
+        "url": "https://images.mertonmuseum.com/museum-notes/van-gogh/images/p129-960.webp",
+        "width": 960,
+        "height": 1280
+      },
+      {
+        "url": "https://images.mertonmuseum.com/museum-notes/van-gogh/images/p129-1280.webp",
+        "width": 1280,
+        "height": 1707
+      }
+    ]
+  },
+  "p130": {
+    "source_number": 130,
+    "source_filename": "Image_20261207232858_3798_19.jpg",
+    "record_ids": [
+      "vg-130"
+    ],
+    "role": "artwork",
+    "kind": "personal",
+    "caption": "鞋 · 现场照片",
+    "credit": "Merton摄",
+    "width": 1702,
+    "height": 1276,
+    "original_url": "https://images.mertonmuseum.com/museum-notes/van-gogh/originals/Image_20261207232858_3798_19.jpg",
+    "sha256": "beb975527ccb6c83fa843cb2be5df2ffe5cc71b5b973142f90f30032a2157aae",
+    "variants": [
+      {
+        "url": "https://images.mertonmuseum.com/museum-notes/van-gogh/images/p130-400.webp",
+        "width": 400,
+        "height": 300
+      },
+      {
+        "url": "https://images.mertonmuseum.com/museum-notes/van-gogh/images/p130-960.webp",
+        "width": 960,
+        "height": 720
+      },
+      {
+        "url": "https://images.mertonmuseum.com/museum-notes/van-gogh/images/p130-1600.webp",
+        "width": 1600,
+        "height": 1200
+      }
+    ]
+  },
+  "p131": {
+    "source_number": 131,
+    "source_filename": "Image_20261207232858_3799_19.jpg",
+    "record_ids": [
+      "vg-130"
+    ],
+    "role": "label",
+    "kind": "personal",
+    "caption": "鞋 · 现场展签",
+    "credit": "Merton摄",
+    "width": 1280,
+    "height": 1707,
+    "original_url": "https://images.mertonmuseum.com/museum-notes/van-gogh/originals/Image_20261207232858_3799_19.jpg",
+    "sha256": "2993005a37f80f1291d89fec4b820e7f9a42cb7528041893b2d6ecc0e4b32c8d",
+    "variants": [
+      {
+        "url": "https://images.mertonmuseum.com/museum-notes/van-gogh/images/p131-400.webp",
+        "width": 400,
+        "height": 533
+      },
+      {
+        "url": "https://images.mertonmuseum.com/museum-notes/van-gogh/images/p131-960.webp",
+        "width": 960,
+        "height": 1280
+      },
+      {
+        "url": "https://images.mertonmuseum.com/museum-notes/van-gogh/images/p131-1280.webp",
+        "width": 1280,
+        "height": 1707
+      }
+    ]
+  },
+  "p132": {
+    "source_number": 132,
+    "source_filename": "Image_20261207232858_3800_19.jpg",
+    "record_ids": [
+      "vg-132"
+    ],
+    "role": "artwork",
+    "kind": "personal",
+    "caption": "有柏树的麦田 · 现场照片",
+    "credit": "Merton摄",
+    "width": 1702,
+    "height": 1276,
+    "original_url": "https://images.mertonmuseum.com/museum-notes/van-gogh/originals/Image_20261207232858_3800_19.jpg",
+    "sha256": "331223b1425917e25b6389b297fa641396f35400822737e92552e61d3bcd9267",
+    "variants": [
+      {
+        "url": "https://images.mertonmuseum.com/museum-notes/van-gogh/images/p132-400.webp",
+        "width": 400,
+        "height": 300
+      },
+      {
+        "url": "https://images.mertonmuseum.com/museum-notes/van-gogh/images/p132-960.webp",
+        "width": 960,
+        "height": 720
+      },
+      {
+        "url": "https://images.mertonmuseum.com/museum-notes/van-gogh/images/p132-1600.webp",
+        "width": 1600,
+        "height": 1200
+      }
+    ]
+  },
+  "p133": {
+    "source_number": 133,
+    "source_filename": "Image_20261207232858_3801_19.jpg",
+    "record_ids": [
+      "vg-132"
+    ],
+    "role": "label",
+    "kind": "personal",
+    "caption": "有柏树的麦田 · 现场展签",
+    "credit": "Merton摄",
+    "width": 1280,
+    "height": 1707,
+    "original_url": "https://images.mertonmuseum.com/museum-notes/van-gogh/originals/Image_20261207232858_3801_19.jpg",
+    "sha256": "601ad6faf86c86d3bd15fa14b7f58c0df9b174e705ac50d57e28c5b03ee5714c",
+    "variants": [
+      {
+        "url": "https://images.mertonmuseum.com/museum-notes/van-gogh/images/p133-400.webp",
+        "width": 400,
+        "height": 533
+      },
+      {
+        "url": "https://images.mertonmuseum.com/museum-notes/van-gogh/images/p133-960.webp",
+        "width": 960,
+        "height": 1280
+      },
+      {
+        "url": "https://images.mertonmuseum.com/museum-notes/van-gogh/images/p133-1280.webp",
+        "width": 1280,
+        "height": 1707
+      }
+    ]
+  },
+  "p134": {
+    "source_number": 134,
+    "source_filename": "Image_20261207232858_3802_19.jpg",
+    "record_ids": [
+      "vg-134"
+    ],
+    "role": "artwork",
+    "kind": "personal",
+    "caption": "橄榄树 · 现场照片",
+    "credit": "Merton摄",
+    "width": 1702,
+    "height": 1276,
+    "original_url": "https://images.mertonmuseum.com/museum-notes/van-gogh/originals/Image_20261207232858_3802_19.jpg",
+    "sha256": "c2d1509c9a1e29e2a15555271d33459de09b0522bf63fa73528deebc5acc70a4",
+    "variants": [
+      {
+        "url": "https://images.mertonmuseum.com/museum-notes/van-gogh/images/p134-400.webp",
+        "width": 400,
+        "height": 300
+      },
+      {
+        "url": "https://images.mertonmuseum.com/museum-notes/van-gogh/images/p134-960.webp",
+        "width": 960,
+        "height": 720
+      },
+      {
+        "url": "https://images.mertonmuseum.com/museum-notes/van-gogh/images/p134-1600.webp",
+        "width": 1600,
+        "height": 1200
+      }
+    ]
+  },
+  "p135": {
+    "source_number": 135,
+    "source_filename": "Image_20261207232858_3803_19.jpg",
+    "record_ids": [
+      "vg-134"
+    ],
+    "role": "label",
+    "kind": "personal",
+    "caption": "橄榄树 · 现场展签",
+    "credit": "Merton摄",
+    "width": 1280,
+    "height": 1707,
+    "original_url": "https://images.mertonmuseum.com/museum-notes/van-gogh/originals/Image_20261207232858_3803_19.jpg",
+    "sha256": "391f302a58bd28869dd4ba506e99cdc1559d509e2f1e9ce053386d4384017464",
+    "variants": [
+      {
+        "url": "https://images.mertonmuseum.com/museum-notes/van-gogh/images/p135-400.webp",
+        "width": 400,
+        "height": 533
+      },
+      {
+        "url": "https://images.mertonmuseum.com/museum-notes/van-gogh/images/p135-960.webp",
+        "width": 960,
+        "height": 1280
+      },
+      {
+        "url": "https://images.mertonmuseum.com/museum-notes/van-gogh/images/p135-1280.webp",
+        "width": 1280,
+        "height": 1707
+      }
+    ]
+  },
+  "p136": {
+    "source_number": 136,
+    "source_filename": "Image_20261207232858_3804_19.jpg",
+    "record_ids": [
+      "vg-136"
+    ],
+    "role": "artwork",
+    "kind": "personal",
+    "caption": "阿涅尔的里斯帕尔餐厅 · 现场照片",
+    "credit": "Merton摄",
+    "width": 1280,
+    "height": 1707,
+    "original_url": "https://images.mertonmuseum.com/museum-notes/van-gogh/originals/Image_20261207232858_3804_19.jpg",
+    "sha256": "e3ea436b7a3781d3a90c819f98f4977d9ad1a26c62219c8d9043fc3122484f04",
+    "variants": [
+      {
+        "url": "https://images.mertonmuseum.com/museum-notes/van-gogh/images/p136-400.webp",
+        "width": 400,
+        "height": 533
+      },
+      {
+        "url": "https://images.mertonmuseum.com/museum-notes/van-gogh/images/p136-960.webp",
+        "width": 960,
+        "height": 1280
+      },
+      {
+        "url": "https://images.mertonmuseum.com/museum-notes/van-gogh/images/p136-1280.webp",
+        "width": 1280,
+        "height": 1707
+      }
+    ]
+  },
+  "p137": {
+    "source_number": 137,
+    "source_filename": "Image_20261207232858_3805_19.jpg",
+    "record_ids": [
+      "vg-136"
+    ],
+    "role": "label",
+    "kind": "personal",
+    "caption": "阿涅尔的里斯帕尔餐厅 · 现场展签",
+    "credit": "Merton摄",
+    "width": 1280,
+    "height": 1707,
+    "original_url": "https://images.mertonmuseum.com/museum-notes/van-gogh/originals/Image_20261207232858_3805_19.jpg",
+    "sha256": "f2d342886fde8bd1087f9d5c6a867056a7486e1d98ac6e034ec0d4d4c67806ed",
+    "variants": [
+      {
+        "url": "https://images.mertonmuseum.com/museum-notes/van-gogh/images/p137-400.webp",
+        "width": 400,
+        "height": 533
+      },
+      {
+        "url": "https://images.mertonmuseum.com/museum-notes/van-gogh/images/p137-960.webp",
+        "width": 960,
+        "height": 1280
+      },
+      {
+        "url": "https://images.mertonmuseum.com/museum-notes/van-gogh/images/p137-1280.webp",
+        "width": 1280,
+        "height": 1707
+      }
+    ]
+  },
+  "p138": {
+    "source_number": 138,
+    "source_filename": "Image_20261207232858_3806_19.jpg",
+    "record_ids": [
+      "vg-138"
+    ],
+    "role": "artwork",
+    "kind": "personal",
+    "caption": "圣雷米附近阿尔皮耶山的两棵白杨 · 现场局部",
+    "credit": "Merton摄",
+    "width": 1280,
+    "height": 1707,
+    "original_url": "https://images.mertonmuseum.com/museum-notes/van-gogh/originals/Image_20261207232858_3806_19.jpg",
+    "sha256": "53414f271f0c3739a4bb0d525dc90a5106d1877024d1b775914b1745590168c2",
+    "variants": [
+      {
+        "url": "https://images.mertonmuseum.com/museum-notes/van-gogh/images/p138-400.webp",
+        "width": 400,
+        "height": 533
+      },
+      {
+        "url": "https://images.mertonmuseum.com/museum-notes/van-gogh/images/p138-960.webp",
+        "width": 960,
+        "height": 1280
+      },
+      {
+        "url": "https://images.mertonmuseum.com/museum-notes/van-gogh/images/p138-1280.webp",
+        "width": 1280,
+        "height": 1707
+      }
+    ]
+  },
+  "p139": {
+    "source_number": 139,
+    "source_filename": "Image_20261207232858_3807_19.jpg",
+    "record_ids": [
+      "vg-138"
+    ],
+    "role": "label",
+    "kind": "personal",
+    "caption": "圣雷米附近阿尔皮耶山的两棵白杨 · 现场展签",
+    "credit": "Merton摄",
+    "width": 1280,
+    "height": 1707,
+    "original_url": "https://images.mertonmuseum.com/museum-notes/van-gogh/originals/Image_20261207232858_3807_19.jpg",
+    "sha256": "b519ccd8595de70e34c9ee107449be7014f4e10b79eafe81addf85ab00bbd330",
+    "variants": [
+      {
+        "url": "https://images.mertonmuseum.com/museum-notes/van-gogh/images/p139-400.webp",
+        "width": 400,
+        "height": 533
+      },
+      {
+        "url": "https://images.mertonmuseum.com/museum-notes/van-gogh/images/p139-960.webp",
+        "width": 960,
+        "height": 1280
+      },
+      {
+        "url": "https://images.mertonmuseum.com/museum-notes/van-gogh/images/p139-1280.webp",
+        "width": 1280,
+        "height": 1707
+      }
+    ]
+  },
+  "p140": {
+    "source_number": 140,
+    "source_filename": "Image_20261207232858_3808_19.jpg",
+    "record_ids": [
+      "vg-140"
+    ],
+    "role": "artwork",
+    "kind": "personal",
+    "caption": "大悬铃木（圣雷米的修路工人） · 现场局部",
+    "credit": "Merton摄",
+    "width": 1702,
+    "height": 1276,
+    "original_url": "https://images.mertonmuseum.com/museum-notes/van-gogh/originals/Image_20261207232858_3808_19.jpg",
+    "sha256": "f81592fc27a66fde55770cda04ef4e7cedfe5d944c722423f3c252b596b4a741",
+    "variants": [
+      {
+        "url": "https://images.mertonmuseum.com/museum-notes/van-gogh/images/p140-400.webp",
+        "width": 400,
+        "height": 300
+      },
+      {
+        "url": "https://images.mertonmuseum.com/museum-notes/van-gogh/images/p140-960.webp",
+        "width": 960,
+        "height": 720
+      },
+      {
+        "url": "https://images.mertonmuseum.com/museum-notes/van-gogh/images/p140-1600.webp",
+        "width": 1600,
+        "height": 1200
+      }
+    ]
+  },
+  "p141": {
+    "source_number": 141,
+    "source_filename": "Image_20261207232858_3809_19.jpg",
+    "record_ids": [
+      "vg-140"
+    ],
+    "role": "label",
+    "kind": "personal",
+    "caption": "大悬铃木（圣雷米的修路工人） · 现场展签",
+    "credit": "Merton摄",
+    "width": 1280,
+    "height": 1707,
+    "original_url": "https://images.mertonmuseum.com/museum-notes/van-gogh/originals/Image_20261207232858_3809_19.jpg",
+    "sha256": "53abd110c15bc215486448ba51ef2d51c5ac4a6c4ebe9142dbf2983270389117",
+    "variants": [
+      {
+        "url": "https://images.mertonmuseum.com/museum-notes/van-gogh/images/p141-400.webp",
+        "width": 400,
+        "height": 533
+      },
+      {
+        "url": "https://images.mertonmuseum.com/museum-notes/van-gogh/images/p141-960.webp",
+        "width": 960,
+        "height": 1280
+      },
+      {
+        "url": "https://images.mertonmuseum.com/museum-notes/van-gogh/images/p141-1280.webp",
+        "width": 1280,
+        "height": 1707
+      }
+    ]
+  },
+  "p142": {
+    "source_number": 142,
+    "source_filename": "Image_20261207232858_3810_19.jpg",
+    "record_ids": [
+      "vg-142"
+    ],
+    "role": "artwork",
+    "kind": "personal",
+    "caption": "一对恋人（普罗旺斯牧歌） · 现场照片",
+    "credit": "Merton摄",
+    "width": 1280,
+    "height": 1707,
+    "original_url": "https://images.mertonmuseum.com/museum-notes/van-gogh/originals/Image_20261207232858_3810_19.jpg",
+    "sha256": "098cf91824e6a81c64e3b773294d9afe7e204e7284ae9552e7c8d4e0f3184c7d",
+    "variants": [
+      {
+        "url": "https://images.mertonmuseum.com/museum-notes/van-gogh/images/p142-400.webp",
+        "width": 400,
+        "height": 533
+      },
+      {
+        "url": "https://images.mertonmuseum.com/museum-notes/van-gogh/images/p142-960.webp",
+        "width": 960,
+        "height": 1280
+      },
+      {
+        "url": "https://images.mertonmuseum.com/museum-notes/van-gogh/images/p142-1280.webp",
+        "width": 1280,
+        "height": 1707
+      }
+    ]
+  },
+  "p143": {
+    "source_number": 143,
+    "source_filename": "Image_20261207232858_3811_19.jpg",
+    "record_ids": [
+      "vg-142"
+    ],
+    "role": "label",
+    "kind": "personal",
+    "caption": "一对恋人（普罗旺斯牧歌） · 现场展签",
+    "credit": "Merton摄",
+    "width": 1280,
+    "height": 1707,
+    "original_url": "https://images.mertonmuseum.com/museum-notes/van-gogh/originals/Image_20261207232858_3811_19.jpg",
+    "sha256": "712182b3d3b72dc1e6f3eac38914913179876039734a83e25a220f496b8c040a",
+    "variants": [
+      {
+        "url": "https://images.mertonmuseum.com/museum-notes/van-gogh/images/p143-400.webp",
+        "width": 400,
+        "height": 533
+      },
+      {
+        "url": "https://images.mertonmuseum.com/museum-notes/van-gogh/images/p143-960.webp",
+        "width": 960,
+        "height": 1280
+      },
+      {
+        "url": "https://images.mertonmuseum.com/museum-notes/van-gogh/images/p143-1280.webp",
+        "width": 1280,
+        "height": 1707
+      }
+    ]
+  },
+  "p144": {
+    "source_number": 144,
+    "source_filename": "Image_20261207232858_3812_19.jpg",
+    "record_ids": [
+      "vg-144"
+    ],
+    "role": "artwork",
+    "kind": "personal",
+    "caption": "阿德琳·拉武 · 现场局部",
+    "credit": "Merton摄",
+    "width": 1280,
+    "height": 1707,
+    "original_url": "https://images.mertonmuseum.com/museum-notes/van-gogh/originals/Image_20261207232858_3812_19.jpg",
+    "sha256": "4ec82cd958d97c516e1f2b38f75774f7b0ef89de003d5f20167e4ab5ccd7a9b7",
+    "variants": [
+      {
+        "url": "https://images.mertonmuseum.com/museum-notes/van-gogh/images/p144-400.webp",
+        "width": 400,
+        "height": 533
+      },
+      {
+        "url": "https://images.mertonmuseum.com/museum-notes/van-gogh/images/p144-960.webp",
+        "width": 960,
+        "height": 1280
+      },
+      {
+        "url": "https://images.mertonmuseum.com/museum-notes/van-gogh/images/p144-1280.webp",
+        "width": 1280,
+        "height": 1707
+      }
+    ]
+  },
+  "p145": {
+    "source_number": 145,
+    "source_filename": "Image_20261207232858_3813_19.jpg",
+    "record_ids": [
+      "vg-144"
+    ],
+    "role": "label",
+    "kind": "personal",
+    "caption": "阿德琳·拉武 · 现场展签",
+    "credit": "Merton摄",
+    "width": 1280,
+    "height": 1707,
+    "original_url": "https://images.mertonmuseum.com/museum-notes/van-gogh/originals/Image_20261207232858_3813_19.jpg",
+    "sha256": "7696e9c931360b5c2e8d9c1cd50283a93358b174329cb92e349269bba322def6",
+    "variants": [
+      {
+        "url": "https://images.mertonmuseum.com/museum-notes/van-gogh/images/p145-400.webp",
+        "width": 400,
+        "height": 533
+      },
+      {
+        "url": "https://images.mertonmuseum.com/museum-notes/van-gogh/images/p145-960.webp",
+        "width": 960,
+        "height": 1280
+      },
+      {
+        "url": "https://images.mertonmuseum.com/museum-notes/van-gogh/images/p145-1280.webp",
+        "width": 1280,
+        "height": 1707
+      }
+    ]
+  },
+  "p146": {
+    "source_number": 146,
+    "source_filename": "Image_20261207232858_3814_19.jpg",
+    "record_ids": [
+      "vg-146"
+    ],
+    "role": "artwork",
+    "kind": "personal",
+    "caption": "麦田 · 现场照片",
+    "credit": "Merton摄",
+    "width": 1707,
+    "height": 1280,
+    "original_url": "https://images.mertonmuseum.com/museum-notes/van-gogh/originals/Image_20261207232858_3814_19.jpg",
+    "sha256": "e33eafcc321ceb589965914b33386884b3ebcba0fc4bbd72f6031f596e8a7c3e",
+    "variants": [
+      {
+        "url": "https://images.mertonmuseum.com/museum-notes/van-gogh/images/p146-400.webp",
+        "width": 400,
+        "height": 300
+      },
+      {
+        "url": "https://images.mertonmuseum.com/museum-notes/van-gogh/images/p146-960.webp",
+        "width": 960,
+        "height": 720
+      },
+      {
+        "url": "https://images.mertonmuseum.com/museum-notes/van-gogh/images/p146-1600.webp",
+        "width": 1600,
+        "height": 1200
+      }
+    ]
+  },
+  "p147": {
+    "source_number": 147,
+    "source_filename": "Image_20261207232858_3815_19.jpg",
+    "record_ids": [
+      "vg-146"
+    ],
+    "role": "label",
+    "kind": "personal",
+    "caption": "麦田 · 现场展签",
+    "credit": "Merton摄",
+    "width": 1280,
+    "height": 1707,
+    "original_url": "https://images.mertonmuseum.com/museum-notes/van-gogh/originals/Image_20261207232858_3815_19.jpg",
+    "sha256": "fc1237b8460cb4baab4b47bff1992d0ce3871a4bdfda23bace73c2baf05a526e",
+    "variants": [
+      {
+        "url": "https://images.mertonmuseum.com/museum-notes/van-gogh/images/p147-400.webp",
+        "width": 400,
+        "height": 533
+      },
+      {
+        "url": "https://images.mertonmuseum.com/museum-notes/van-gogh/images/p147-960.webp",
+        "width": 960,
+        "height": 1280
+      },
+      {
+        "url": "https://images.mertonmuseum.com/museum-notes/van-gogh/images/p147-1280.webp",
+        "width": 1280,
+        "height": 1707
+      }
+    ]
+  },
+  "p148": {
+    "source_number": 148,
+    "source_filename": "Image_20261207232858_3816_19.jpg",
+    "record_ids": [
+      "vg-148"
+    ],
+    "role": "artwork",
+    "kind": "personal",
+    "caption": "奥维尔的绿色麦田 · 现场照片",
+    "credit": "Merton摄",
+    "width": 1702,
+    "height": 1276,
+    "original_url": "https://images.mertonmuseum.com/museum-notes/van-gogh/originals/Image_20261207232858_3816_19.jpg",
+    "sha256": "20810c6eabb71cbca46c2c4bfe172d40faa90db64fd6180134ca89e3eee60248",
+    "variants": [
+      {
+        "url": "https://images.mertonmuseum.com/museum-notes/van-gogh/images/p148-400.webp",
+        "width": 400,
+        "height": 300
+      },
+      {
+        "url": "https://images.mertonmuseum.com/museum-notes/van-gogh/images/p148-960.webp",
+        "width": 960,
+        "height": 720
+      },
+      {
+        "url": "https://images.mertonmuseum.com/museum-notes/van-gogh/images/p148-1600.webp",
+        "width": 1600,
+        "height": 1200
+      }
+    ]
+  },
+  "p149": {
+    "source_number": 149,
+    "source_filename": "Image_20261207232858_3817_19.jpg",
+    "record_ids": [
+      "vg-148"
+    ],
+    "role": "label",
+    "kind": "personal",
+    "caption": "奥维尔的绿色麦田 · 现场展签",
+    "credit": "Merton摄",
+    "width": 1280,
+    "height": 1707,
+    "original_url": "https://images.mertonmuseum.com/museum-notes/van-gogh/originals/Image_20261207232858_3817_19.jpg",
+    "sha256": "ab1efce846b6562ad2a2b4930e65da96e1f04657da06045055cc826038604407",
+    "variants": [
+      {
+        "url": "https://images.mertonmuseum.com/museum-notes/van-gogh/images/p149-400.webp",
+        "width": 400,
+        "height": 533
+      },
+      {
+        "url": "https://images.mertonmuseum.com/museum-notes/van-gogh/images/p149-960.webp",
+        "width": 960,
+        "height": 1280
+      },
+      {
+        "url": "https://images.mertonmuseum.com/museum-notes/van-gogh/images/p149-1280.webp",
+        "width": 1280,
+        "height": 1707
+      }
+    ]
+  },
+  "p150": {
+    "source_number": 150,
+    "source_filename": "Image_20261207232858_3818_19.jpg",
+    "record_ids": [
+      "vg-150"
+    ],
+    "role": "artwork",
+    "kind": "personal",
+    "caption": "玫瑰 · 现场照片",
+    "credit": "Merton摄",
+    "width": 1702,
+    "height": 1276,
+    "original_url": "https://images.mertonmuseum.com/museum-notes/van-gogh/originals/Image_20261207232858_3818_19.jpg",
+    "sha256": "0313ece87d118c9cbc70a4221356b19d75f81c5a6b058a6080eb314324059cbb",
+    "variants": [
+      {
+        "url": "https://images.mertonmuseum.com/museum-notes/van-gogh/images/p150-400.webp",
+        "width": 400,
+        "height": 300
+      },
+      {
+        "url": "https://images.mertonmuseum.com/museum-notes/van-gogh/images/p150-960.webp",
+        "width": 960,
+        "height": 720
+      },
+      {
+        "url": "https://images.mertonmuseum.com/museum-notes/van-gogh/images/p150-1600.webp",
+        "width": 1600,
+        "height": 1200
+      }
+    ]
+  },
+  "p151": {
+    "source_number": 151,
+    "source_filename": "Image_20261207232858_3819_19.jpg",
+    "record_ids": [
+      "vg-150"
+    ],
+    "role": "label",
+    "kind": "personal",
+    "caption": "玫瑰 · 现场展签",
+    "credit": "Merton摄",
+    "width": 1280,
+    "height": 1707,
+    "original_url": "https://images.mertonmuseum.com/museum-notes/van-gogh/originals/Image_20261207232858_3819_19.jpg",
+    "sha256": "f09ad401399624e425826c2284917952c630181bd8412beb45abdd05f67a3549",
+    "variants": [
+      {
+        "url": "https://images.mertonmuseum.com/museum-notes/van-gogh/images/p151-400.webp",
+        "width": 400,
+        "height": 533
+      },
+      {
+        "url": "https://images.mertonmuseum.com/museum-notes/van-gogh/images/p151-960.webp",
+        "width": 960,
+        "height": 1280
+      },
+      {
+        "url": "https://images.mertonmuseum.com/museum-notes/van-gogh/images/p151-1280.webp",
+        "width": 1280,
+        "height": 1707
+      }
+    ]
+  },
+  "p152": {
+    "source_number": 152,
+    "source_filename": "Image_20261207232858_3820_19.jpg",
+    "record_ids": [
+      "vg-152"
+    ],
+    "role": "artwork",
+    "kind": "personal",
+    "caption": "鲁兰家的婴儿 · 现场照片",
+    "credit": "Merton摄",
+    "width": 1280,
+    "height": 1707,
+    "original_url": "https://images.mertonmuseum.com/museum-notes/van-gogh/originals/Image_20261207232858_3820_19.jpg",
+    "sha256": "14148bd333acc60194fef112f0d60de5b7891fcbed9b0eb0baab8cb93cfb6287",
+    "variants": [
+      {
+        "url": "https://images.mertonmuseum.com/museum-notes/van-gogh/images/p152-400.webp",
+        "width": 400,
+        "height": 533
+      },
+      {
+        "url": "https://images.mertonmuseum.com/museum-notes/van-gogh/images/p152-960.webp",
+        "width": 960,
+        "height": 1280
+      },
+      {
+        "url": "https://images.mertonmuseum.com/museum-notes/van-gogh/images/p152-1280.webp",
+        "width": 1280,
+        "height": 1707
+      }
+    ]
+  },
+  "p153": {
+    "source_number": 153,
+    "source_filename": "Image_20261207232858_3821_19.jpg",
+    "record_ids": [
+      "vg-152"
+    ],
+    "role": "label",
+    "kind": "personal",
+    "caption": "鲁兰家的婴儿 · 现场展签",
+    "credit": "Merton摄",
+    "width": 1280,
+    "height": 1707,
+    "original_url": "https://images.mertonmuseum.com/museum-notes/van-gogh/originals/Image_20261207232858_3821_19.jpg",
+    "sha256": "96d242874511ca76db55550a862d918ed308924532c03ca8bac352167fe48902",
+    "variants": [
+      {
+        "url": "https://images.mertonmuseum.com/museum-notes/van-gogh/images/p153-400.webp",
+        "width": 400,
+        "height": 533
+      },
+      {
+        "url": "https://images.mertonmuseum.com/museum-notes/van-gogh/images/p153-960.webp",
+        "width": 960,
+        "height": 1280
+      },
+      {
+        "url": "https://images.mertonmuseum.com/museum-notes/van-gogh/images/p153-1280.webp",
+        "width": 1280,
+        "height": 1707
+      }
+    ]
+  },
+  "p154": {
+    "source_number": 154,
+    "source_filename": "Image_20261207232858_3822_19.jpg",
+    "record_ids": [
+      "vg-154"
+    ],
+    "role": "artwork",
+    "kind": "personal",
+    "caption": "牛车 · 现场照片",
+    "credit": "Merton摄",
+    "width": 1707,
+    "height": 1280,
+    "original_url": "https://images.mertonmuseum.com/museum-notes/van-gogh/originals/Image_20261207232858_3822_19.jpg",
+    "sha256": "efaac69a0beb34eff8e1af86f05cae9de11fe3ba79ce9d49558bf35b59bf0c1a",
+    "variants": [
+      {
+        "url": "https://images.mertonmuseum.com/museum-notes/van-gogh/images/p154-400.webp",
+        "width": 400,
+        "height": 300
+      },
+      {
+        "url": "https://images.mertonmuseum.com/museum-notes/van-gogh/images/p154-960.webp",
+        "width": 960,
+        "height": 720
+      },
+      {
+        "url": "https://images.mertonmuseum.com/museum-notes/van-gogh/images/p154-1600.webp",
+        "width": 1600,
+        "height": 1200
+      }
+    ]
+  },
+  "p155": {
+    "source_number": 155,
+    "source_filename": "Image_20261207232858_3823_19.jpg",
+    "record_ids": [
+      "vg-154"
+    ],
+    "role": "label",
+    "kind": "personal",
+    "caption": "牛车 · 现场展签",
+    "credit": "Merton摄",
+    "width": 1280,
+    "height": 1707,
+    "original_url": "https://images.mertonmuseum.com/museum-notes/van-gogh/originals/Image_20261207232858_3823_19.jpg",
+    "sha256": "11491e688a1835b473e181922c8827d91e1ebb1d3356dbe57a3cdea80e7471c4",
+    "variants": [
+      {
+        "url": "https://images.mertonmuseum.com/museum-notes/van-gogh/images/p155-400.webp",
+        "width": 400,
+        "height": 533
+      },
+      {
+        "url": "https://images.mertonmuseum.com/museum-notes/van-gogh/images/p155-960.webp",
+        "width": 960,
+        "height": 1280
+      },
+      {
+        "url": "https://images.mertonmuseum.com/museum-notes/van-gogh/images/p155-1280.webp",
+        "width": 1280,
+        "height": 1707
+      }
+    ]
+  },
+  "p156": {
+    "source_number": 156,
+    "source_filename": "Image_20261207232858_3824_19.jpg",
+    "record_ids": [
+      "vg-156"
+    ],
+    "role": "artwork",
+    "kind": "personal",
+    "caption": "雨后的麦田（奥维尔平原） · 现场照片",
+    "credit": "Merton摄",
+    "width": 1707,
+    "height": 1280,
+    "original_url": "https://images.mertonmuseum.com/museum-notes/van-gogh/originals/Image_20261207232858_3824_19.jpg",
+    "sha256": "bf05df546230fe2ac01c0ef8fd570ea183c778b918eb48fadd20831ab01bbcdf",
+    "variants": [
+      {
+        "url": "https://images.mertonmuseum.com/museum-notes/van-gogh/images/p156-400.webp",
+        "width": 400,
+        "height": 300
+      },
+      {
+        "url": "https://images.mertonmuseum.com/museum-notes/van-gogh/images/p156-960.webp",
+        "width": 960,
+        "height": 720
+      },
+      {
+        "url": "https://images.mertonmuseum.com/museum-notes/van-gogh/images/p156-1600.webp",
+        "width": 1600,
+        "height": 1200
+      }
+    ]
+  },
+  "p157": {
+    "source_number": 157,
+    "source_filename": "Image_20261207232858_3825_19.jpg",
+    "record_ids": [
+      "vg-156"
+    ],
+    "role": "label",
+    "kind": "personal",
+    "caption": "雨后的麦田（奥维尔平原） · 现场展签",
+    "credit": "Merton摄",
+    "width": 1280,
+    "height": 1707,
+    "original_url": "https://images.mertonmuseum.com/museum-notes/van-gogh/originals/Image_20261207232858_3825_19.jpg",
+    "sha256": "6af89a0028f4997eea012beeac699871b8c82f121879b15feb34cc1deb1487cb",
+    "variants": [
+      {
+        "url": "https://images.mertonmuseum.com/museum-notes/van-gogh/images/p157-400.webp",
+        "width": 400,
+        "height": 533
+      },
+      {
+        "url": "https://images.mertonmuseum.com/museum-notes/van-gogh/images/p157-960.webp",
+        "width": 960,
+        "height": 1280
+      },
+      {
+        "url": "https://images.mertonmuseum.com/museum-notes/van-gogh/images/p157-1280.webp",
+        "width": 1280,
+        "height": 1707
+      }
+    ]
+  },
+  "p158": {
+    "source_number": 158,
+    "source_filename": "Image_20261207232858_3826_19.jpg",
+    "record_ids": [
+      "vg-158"
+    ],
+    "role": "artwork",
+    "kind": "personal",
+    "caption": "煎饼磨坊 · 现场照片",
+    "credit": "Merton摄",
+    "width": 1280,
+    "height": 1707,
+    "original_url": "https://images.mertonmuseum.com/museum-notes/van-gogh/originals/Image_20261207232858_3826_19.jpg",
+    "sha256": "004b7d9c10f91d9957f4809a072864e433ff9f8281f28e4b1ec653ea21c37b3f",
+    "variants": [
+      {
+        "url": "https://images.mertonmuseum.com/museum-notes/van-gogh/images/p158-400.webp",
+        "width": 400,
+        "height": 533
+      },
+      {
+        "url": "https://images.mertonmuseum.com/museum-notes/van-gogh/images/p158-960.webp",
+        "width": 960,
+        "height": 1280
+      },
+      {
+        "url": "https://images.mertonmuseum.com/museum-notes/van-gogh/images/p158-1280.webp",
+        "width": 1280,
+        "height": 1707
+      }
+    ]
+  },
+  "p159": {
+    "source_number": 159,
+    "source_filename": "Image_20261207232858_3827_19.jpg",
+    "record_ids": [
+      "vg-158"
+    ],
+    "role": "label",
+    "kind": "personal",
+    "caption": "煎饼磨坊 · 现场展签",
+    "credit": "Merton摄",
+    "width": 1280,
+    "height": 1707,
+    "original_url": "https://images.mertonmuseum.com/museum-notes/van-gogh/originals/Image_20261207232858_3827_19.jpg",
+    "sha256": "16f62fc0908498d25ef71fa47f50794caba53fe0729ac0a658a5168359ca8341",
+    "variants": [
+      {
+        "url": "https://images.mertonmuseum.com/museum-notes/van-gogh/images/p159-400.webp",
+        "width": 400,
+        "height": 533
+      },
+      {
+        "url": "https://images.mertonmuseum.com/museum-notes/van-gogh/images/p159-960.webp",
+        "width": 960,
+        "height": 1280
+      },
+      {
+        "url": "https://images.mertonmuseum.com/museum-notes/van-gogh/images/p159-1280.webp",
+        "width": 1280,
+        "height": 1707
+      }
+    ]
+  },
+  "p160": {
+    "source_number": 160,
+    "source_filename": "Image_20261207232858_3828_19.jpg",
+    "record_ids": [
+      "vg-160"
+    ],
+    "role": "artwork",
+    "kind": "personal",
+    "caption": "旧磨坊 · 现场照片",
+    "credit": "Merton摄",
+    "width": 1280,
+    "height": 1707,
+    "original_url": "https://images.mertonmuseum.com/museum-notes/van-gogh/originals/Image_20261207232858_3828_19.jpg",
+    "sha256": "c742a146a1c32b68e22d40959e9c2dee06c17b24639816c4188c774affb79099",
+    "variants": [
+      {
+        "url": "https://images.mertonmuseum.com/museum-notes/van-gogh/images/p160-400.webp",
+        "width": 400,
+        "height": 533
+      },
+      {
+        "url": "https://images.mertonmuseum.com/museum-notes/van-gogh/images/p160-960.webp",
+        "width": 960,
+        "height": 1280
+      },
+      {
+        "url": "https://images.mertonmuseum.com/museum-notes/van-gogh/images/p160-1280.webp",
+        "width": 1280,
+        "height": 1707
+      }
+    ]
+  },
+  "p161": {
+    "source_number": 161,
+    "source_filename": "Image_20261207232858_3829_19.jpg",
+    "record_ids": [
+      "vg-161"
+    ],
+    "role": "artwork",
+    "kind": "personal",
+    "caption": "有人物的风景 · 现场照片",
+    "credit": "Merton摄",
+    "width": 1707,
+    "height": 1280,
+    "original_url": "https://images.mertonmuseum.com/museum-notes/van-gogh/originals/Image_20261207232858_3829_19.jpg",
+    "sha256": "1c23470b4d6e224f16ba13fe5b462f9fc3d5655bd1ed613474698a42d0eb9dbb",
+    "variants": [
+      {
+        "url": "https://images.mertonmuseum.com/museum-notes/van-gogh/images/p161-400.webp",
+        "width": 400,
+        "height": 300
+      },
+      {
+        "url": "https://images.mertonmuseum.com/museum-notes/van-gogh/images/p161-960.webp",
+        "width": 960,
+        "height": 720
+      },
+      {
+        "url": "https://images.mertonmuseum.com/museum-notes/van-gogh/images/p161-1600.webp",
+        "width": 1600,
+        "height": 1200
+      }
+    ]
+  },
+  "p162": {
+    "source_number": 162,
+    "source_filename": "Image_20261207232858_3830_19.jpg",
+    "record_ids": [
+      "vg-161"
+    ],
+    "role": "label",
+    "kind": "personal",
+    "caption": "有人物的风景 · 现场展签",
+    "credit": "Merton摄",
+    "width": 1280,
+    "height": 1707,
+    "original_url": "https://images.mertonmuseum.com/museum-notes/van-gogh/originals/Image_20261207232858_3830_19.jpg",
+    "sha256": "5832d11908b432dd63a4a2330e9ad52e9d89508fc8f0ad855bc48e2d072a9437",
+    "variants": [
+      {
+        "url": "https://images.mertonmuseum.com/museum-notes/van-gogh/images/p162-400.webp",
+        "width": 400,
+        "height": 533
+      },
+      {
+        "url": "https://images.mertonmuseum.com/museum-notes/van-gogh/images/p162-960.webp",
+        "width": 960,
+        "height": 1280
+      },
+      {
+        "url": "https://images.mertonmuseum.com/museum-notes/van-gogh/images/p162-1280.webp",
+        "width": 1280,
+        "height": 1707
+      }
+    ]
+  },
+  "p163": {
+    "source_number": 163,
+    "source_filename": "Image_20261207232858_3831_19.jpg",
+    "record_ids": [
+      "vg-163"
+    ],
+    "role": "artwork",
+    "kind": "personal",
+    "caption": "一双靴子 · 现场照片",
+    "credit": "Merton摄",
+    "width": 1707,
+    "height": 1280,
+    "original_url": "https://images.mertonmuseum.com/museum-notes/van-gogh/originals/Image_20261207232858_3831_19.jpg",
+    "sha256": "c0756e156d9bd5c4068528afb8dee848ec08410bba88e53e3b0e9e71c2a51ae4",
+    "variants": [
+      {
+        "url": "https://images.mertonmuseum.com/museum-notes/van-gogh/images/p163-400.webp",
+        "width": 400,
+        "height": 300
+      },
+      {
+        "url": "https://images.mertonmuseum.com/museum-notes/van-gogh/images/p163-960.webp",
+        "width": 960,
+        "height": 720
+      },
+      {
+        "url": "https://images.mertonmuseum.com/museum-notes/van-gogh/images/p163-1600.webp",
+        "width": 1600,
+        "height": 1200
+      }
+    ]
+  },
+  "p164": {
+    "source_number": 164,
+    "source_filename": "Image_20261207232858_3832_19.jpg",
+    "record_ids": [
+      "vg-163"
+    ],
+    "role": "label",
+    "kind": "personal",
+    "caption": "一双靴子 · 现场展签",
+    "credit": "Merton摄",
+    "width": 1280,
+    "height": 1707,
+    "original_url": "https://images.mertonmuseum.com/museum-notes/van-gogh/originals/Image_20261207232858_3832_19.jpg",
+    "sha256": "f7c3036396041882fd92caf365b532026da420d8957d25acbaa099311f9bec7b",
+    "variants": [
+      {
+        "url": "https://images.mertonmuseum.com/museum-notes/van-gogh/images/p164-400.webp",
+        "width": 400,
+        "height": 533
+      },
+      {
+        "url": "https://images.mertonmuseum.com/museum-notes/van-gogh/images/p164-960.webp",
+        "width": 960,
+        "height": 1280
+      },
+      {
+        "url": "https://images.mertonmuseum.com/museum-notes/van-gogh/images/p164-1280.webp",
+        "width": 1280,
+        "height": 1707
+      }
+    ]
+  },
+  "cma-1958.32": {
+    "kind": "supplement",
+    "work_id": "vg-138",
+    "caption": "圣雷米附近阿尔皮耶山的两棵白杨 · 馆方完整图",
+    "credit": "Cleveland Museum of Art · CC0",
+    "license": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "source_url": "https://www.clevelandart.org/art/1958.32",
+    "download_url": "https://openaccess-cdn.clevelandart.org/1958.32/1958.32_print.jpg",
+    "width": 2543,
+    "height": 3400,
+    "original_url": "https://images.mertonmuseum.com/museum-notes/van-gogh/originals/cma-1958.32.jpg",
+    "sha256": "13ccd9a837ac1234a539c2fbe31ca78290d136e2af3775232cd3a4e4ce246145",
+    "variants": [
+      {
+        "url": "https://images.mertonmuseum.com/museum-notes/van-gogh/images/cma-1958.32-400.webp",
+        "width": 400,
+        "height": 535
+      },
+      {
+        "url": "https://images.mertonmuseum.com/museum-notes/van-gogh/images/cma-1958.32-960.webp",
+        "width": 960,
+        "height": 1284
+      },
+      {
+        "url": "https://images.mertonmuseum.com/museum-notes/van-gogh/images/cma-1958.32-1600.webp",
+        "width": 1600,
+        "height": 2139
+      }
+    ]
+  },
+  "cma-1947.209": {
+    "kind": "supplement",
+    "work_id": "vg-140",
+    "caption": "大悬铃木（圣雷米的修路工人） · 馆方完整图",
+    "credit": "Cleveland Museum of Art · CC0",
+    "license": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "source_url": "https://www.clevelandart.org/art/1947.209",
+    "download_url": "https://openaccess-cdn.clevelandart.org/1947.209/1947.209_print.jpg",
+    "width": 3400,
+    "height": 2713,
+    "original_url": "https://images.mertonmuseum.com/museum-notes/van-gogh/originals/cma-1947.209.jpg",
+    "sha256": "349d3b4d6b373d957710b57eedd77b81d45c7a652c91df6d173377568bcc981a",
+    "variants": [
+      {
+        "url": "https://images.mertonmuseum.com/museum-notes/van-gogh/images/cma-1947.209-400.webp",
+        "width": 400,
+        "height": 319
+      },
+      {
+        "url": "https://images.mertonmuseum.com/museum-notes/van-gogh/images/cma-1947.209-960.webp",
+        "width": 960,
+        "height": 766
+      },
+      {
+        "url": "https://images.mertonmuseum.com/museum-notes/van-gogh/images/cma-1947.209-1600.webp",
+        "width": 1600,
+        "height": 1277
+      }
+    ]
+  },
+  "cma-1958.31": {
+    "kind": "supplement",
+    "work_id": "vg-144",
+    "caption": "阿德琳·拉武 · 馆方完整图",
+    "credit": "Cleveland Museum of Art · CC0",
+    "license": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "source_url": "https://www.clevelandart.org/art/1958.31",
+    "download_url": "https://openaccess-cdn.clevelandart.org/1958.31/1958.31_print.jpg",
+    "width": 3400,
+    "height": 3389,
+    "original_url": "https://images.mertonmuseum.com/museum-notes/van-gogh/originals/cma-1958.31.jpg",
+    "sha256": "93307cc6eef480d9bfb249bdb07baa1b977077f10ca2d6be9925ef7fcc90865b",
+    "variants": [
+      {
+        "url": "https://images.mertonmuseum.com/museum-notes/van-gogh/images/cma-1958.31-400.webp",
+        "width": 400,
+        "height": 399
+      },
+      {
+        "url": "https://images.mertonmuseum.com/museum-notes/van-gogh/images/cma-1958.31-960.webp",
+        "width": 960,
+        "height": 957
+      },
+      {
+        "url": "https://images.mertonmuseum.com/museum-notes/van-gogh/images/cma-1958.31-1600.webp",
+        "width": 1600,
+        "height": 1595
+      }
+    ]
+  }
+}
