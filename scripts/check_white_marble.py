@@ -11,8 +11,8 @@ photos = json.loads((BASE/'data/photos.json').read_text())
 page = html.fromstring((BASE/'index.html').read_text())
 ids = page.xpath('//@id')
 assert len(ids) == len(set(ids)), 'Duplicate anchor'
-expected = ['cleveland-fang', 'shanxi-foguang', 'freer-double-pensive', 'guimet-stele',
-            'cleveland-stele', 'freer-zhou', 'seattle-buddha', 'portland-bodhisattva',
+expected = ['cleveland-fang', 'shanxi-foguang', 'seattle-buddha', 'freer-double-pensive',
+            'guimet-stele', 'cleveland-stele', 'freer-zhou', 'portland-bodhisattva',
             'nelson-buddha', 'nelson-pensive', 'nelson-torso', 'nelson-sui', 'nelson-pair',
             'cernuschi-amitabha', 'cernuschi-head', 'cleveland-tang', 'freer-pensive', 'freer-tang']
 assert [w['slug'] for w in works] == expected
