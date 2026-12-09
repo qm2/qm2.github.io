@@ -193,3 +193,6 @@ build_money_trees()
 
 from build_van_gogh import build as build_van_gogh
 build_van_gogh()
+
+from build_egypt import build as build_egypt
+build_egypt()

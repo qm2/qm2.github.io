@@ -1,0 +1,90 @@
+[
+  {
+    "id": "philbrook",
+    "name": "菲尔布鲁克艺术博物馆",
+    "english": "Philbrook Museum of Art",
+    "city": "塔尔萨",
+    "longitude": -95.975,
+    "latitude": 36.125
+  },
+  {
+    "id": "louvre",
+    "name": "卢浮宫",
+    "english": "Musée du Louvre",
+    "city": "巴黎",
+    "longitude": 2.3364,
+    "latitude": 48.8606
+  },
+  {
+    "id": "vatican",
+    "name": "梵蒂冈博物馆",
+    "english": "Vatican Museums",
+    "city": "梵蒂冈",
+    "longitude": 12.4545,
+    "latitude": 41.9065
+  },
+  {
+    "id": "carlos",
+    "name": "卡洛斯博物馆",
+    "english": "Michael C. Carlos Museum, Emory University",
+    "city": "亚特兰大",
+    "longitude": -84.322,
+    "latitude": 33.79
+  },
+  {
+    "id": "hmns",
+    "name": "休斯顿自然科学博物馆",
+    "english": "Houston Museum of Natural Science",
+    "city": "休斯顿",
+    "longitude": -95.39,
+    "latitude": 29.722
+  },
+  {
+    "id": "dallas",
+    "name": "达拉斯艺术博物馆",
+    "english": "Dallas Museum of Art",
+    "city": "达拉斯",
+    "longitude": -96.8,
+    "latitude": 32.788
+  },
+  {
+    "id": "met",
+    "name": "大都会艺术博物馆",
+    "english": "The Metropolitan Museum of Art",
+    "city": "纽约",
+    "longitude": -73.964,
+    "latitude": 40.779
+  },
+  {
+    "id": "nelson",
+    "name": "纳尔逊—阿特金斯美术馆",
+    "english": "Nelson-Atkins Museum of Art",
+    "city": "堪萨斯城",
+    "longitude": -94.581,
+    "latitude": 39.045
+  },
+  {
+    "id": "cleveland",
+    "name": "克利夫兰美术馆",
+    "english": "Cleveland Museum of Art",
+    "city": "克利夫兰",
+    "longitude": -81.612,
+    "latitude": 41.509
+  },
+  {
+    "id": "walters",
+    "name": "沃尔特斯艺术博物馆",
+    "english": "Walters Art Museum",
+    "city": "巴尔的摩",
+    "longitude": -76.616,
+    "latitude": 39.296
+  },
+  {
+    "id": "sama",
+    "name": "圣安东尼奥美术馆",
+    "english": "San Antonio Museum of Art",
+    "city": "圣安东尼奥",
+    "longitude": -98.482,
+    "latitude": 29.438
+  }
+]

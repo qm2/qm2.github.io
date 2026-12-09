@@ -1,0 +1,90 @@
+"""Validate generated Egyptian pages, public records and local navigation."""
+from pathlib import Path
+from urllib.parse import urlsplit, unquote
+from collections import Counter
+import json
+from html.parser import HTMLParser
+class Element(dict):
+ def __init__(self,tag,attrs,parent=None):
+  super().__init__(attrs);self.tag=tag;self.parent=parent
+ def find_parent(self,tag,class_=None):
+  node=self.parent
+  while node:
+   if node.tag==tag and (class_ is None or class_ in node.get('class','').split()):return node
+   node=node.parent
+  return None
+class Document(HTMLParser):
+ def __init__(self,text):
+  super().__init__();self.nodes=[];self.stack=[];self.feed(text)
+ def handle_starttag(self,tag,attrs):
+  n=Element(tag,attrs,self.stack[-1] if self.stack else None);self.nodes.append(n)
+  if tag not in {'img','input','link','meta','br','hr','source','area','wbr'}:self.stack.append(n)
+ def handle_endtag(self,tag):
+  for i in range(len(self.stack)-1,-1,-1):
+   if self.stack[i].tag==tag:self.stack=self.stack[:i];break
+ def select(self,selector):
+  result=[]
+  for pattern in selector.split(','):
+   tag,_,condition=pattern.strip().partition('[');condition=condition.rstrip(']')
+   attr,eq,value=condition.partition('=');value=value.strip('"')
+   result.extend(n for n in self.nodes if (not tag or n.tag==tag) and (not attr or attr in n and (not eq or n[attr]==value)))
+  return result
+ def find(self,id):return next((n for n in self.nodes if n.get('id')==id),None)
+ROOT=Path(__file__).resolve().parents[1]
+TOPIC=ROOT/'museum-notes/ancient-egypt/coffins'
+load=lambda n:json.loads((TOPIC/'data'/f'{n}.json').read_text())
+works,photos,editorial,museums=(load(n) for n in ['works','photos','editorial','museums'])
+ids=[w['id'] for w in works];assert len(ids)==len(set(ids))
+assert not {'E04','E08','E20'} & set(ids)
+assert 'E07' in ids and next(w for w in works if w['id']=='E07')['sensitive']
+assert next(w for w in works if w['id']=='E11')['owner']=='大都会艺术博物馆'
+assert next(w for w in works if w['id']=='E23')['publication_mode']=='group_only'
+assert {'3884','3885','3898'}.isdisjoint(photos)
+mid={m['id'] for m in museums};used=set()
+for w in works:
+ assert w['museum_id'] in mid
+ assert w['start']<=w['end']
+ assert w['visit_date'] is None
+ for pid in [w['main']]+w['labels']+w['extras']:
+  assert pid in photos,(w['id'],pid)
+  used.add(pid)
+for pid,p in photos.items():
+ assert p['width']>0 and p['height']>0
+ assert p['variants'] and len({x['width'] for x in p['variants']})==len(p['variants'])
+ for v in p['variants']:
+  assert v['width']<=p['width']
+  assert v['url'].endswith(f"-{v['width']}.webp")
+  assert v['url'].startswith('https://images.mertonmuseum.com/museum-notes/ancient-egypt/coffins/')
+ assert p['original_url'].endswith('.jpg')
+ if p['kind']=='detail':assert p['source_photo'] in used
+pages=list((ROOT/'museum-notes/ancient-egypt').rglob('index.html'))
+cache={}
+def soup(path):
+ if path not in cache:cache[path]=Document(path.read_text())
+ return cache[path]
+links=0
+for path in pages:
+ s=soup(path)
+ anchors=[x['id'] for x in s.select('[id]')]
+ assert len(anchors)==len(set(anchors)),(path,'duplicate IDs')
+ assert not any(x in path.read_text() for x in ['/home/qingxi','待上传','占位页面'])
+ for im in s.select('img'):
+  if im.get('id')=='large-photo':continue
+  assert im.get('alt') and im.get('width') and im.get('height'),path
+ for a in s.select('a[href],script[src],link[href]'):
+  href=a.get('href',a.get('src'));u=urlsplit(href)
+  if u.scheme or u.netloc:continue
+  dest=(ROOT/unquote(u.path.lstrip('/'))) if u.path.startswith('/') else (path.parent/unquote(u.path)) if u.path else path
+  if dest.is_dir():dest=dest/'index.html'
+  assert dest.exists(),(path,href)
+  if u.fragment and dest.suffix=='.html':assert soup(dest).find(id=unquote(u.fragment)),(path,href,'missing anchor')
+  links+=1
+for r in editorial['readings']:
+ assert set(r['works'])<=set(ids)
+ assert (TOPIC/r['slug']/'index.html').exists()
+ s=soup(TOPIC/r['slug']/'index.html')
+ if r.get('sensitive'):
+  for a in s.select('a[data-photo="3851"]'):assert a.find_parent('details',class_='eg-sensitive')
+for path in pages:
+ for a in soup(path).select('a[data-photo="3894"]'):assert a.find_parent('details',class_='eg-sensitive')
+print(f'PASS: {len(works)} records, {len(used)} source photos, {len(museums)} museums, {len(pages)} pages, {links} local links; source/photo ownership and opt-in guards.')

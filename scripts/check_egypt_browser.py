@@ -1,0 +1,64 @@
+from playwright.sync_api import sync_playwright
+from pathlib import Path
+import json,os,threading
+from http.server import ThreadingHTTPServer,SimpleHTTPRequestHandler
+from functools import partial
+OUT=Path(os.environ.get('EGYPT_QA_OUTPUT','/tmp/egypt-browser-qa'));OUT.mkdir(exist_ok=True)
+base=os.environ.get('EGYPT_PREVIEW_URL')
+server=None
+if not base:
+ class QuietHandler(SimpleHTTPRequestHandler):
+  def log_message(self,*args):pass
+ server=ThreadingHTTPServer(('127.0.0.1',0),partial(QuietHandler,directory=str(Path(__file__).resolve().parents[1])))
+ threading.Thread(target=server.serve_forever,daemon=True).start()
+ base=f'http://127.0.0.1:{server.server_port}/museum-notes/ancient-egypt/'
+report=[]
+with sync_playwright() as p:
+ browser=p.chromium.launch(headless=True,args=['--no-sandbox']);page=browser.new_page();errors=[];page.on('pageerror',lambda x:errors.append(str(x)))
+ for width in [1440,820,390,320]:
+  page.set_viewport_size({'width':width,'height':950 if width>650 else 844})
+  for route in ['','coffins/','coffins/old-kingdom-mummy/','coffins/middle-kingdom/','coffins/three-coffins/','coffins/black-stone/','coffins/meret-it-es/','coffins/lady-of-the-vatican/','coffins/guide/','coffins/atlas/']:
+   page.goto(base+route,wait_until='networkidle');page.wait_for_timeout(150)
+   assert page.evaluate('document.documentElement.scrollWidth<=innerWidth+1'),(width,route,'overflow')
+   if width in [1440,390] and route in ['coffins/','coffins/old-kingdom-mummy/','coffins/meret-it-es/','coffins/atlas/','coffins/lady-of-the-vatican/']:
+    page.locator('img[src]').evaluate_all("els=>els.forEach(e=>e.loading='eager')")
+    page.wait_for_function("Array.from(document.querySelectorAll('img[src]')).filter(e=>e.id!=='large-photo').every(e=>e.complete&&e.naturalWidth>0)", timeout=60000)
+    page.screenshot(path=str(OUT/(str(width)+'-'+(route.replace('/','-') or 'index')+'.png')),full_page=True)
+   report.append({'width':width,'route':route,'overflow':False})
+ page.set_viewport_size({'width':390,'height':844});page.goto(base+'coffins/atlas/',wait_until='networkidle')
+ assert page.locator('.eg-object').count()==25
+ assert page.locator('.eg-map a').count()==11
+ page.locator('.eg-museum-list [data-museum="carlos"]').click();assert page.locator('.eg-object:not([hidden])').count()==5
+ assert 'museum=carlos' in page.url
+ page.locator('button[type=reset]').click();page.wait_for_timeout(100);assert page.locator('.eg-object:not([hidden])').count()==25
+ page.go_back();page.wait_for_timeout(100);assert page.locator('.eg-object:not([hidden])').count()==5
+ page.go_forward();page.wait_for_timeout(100)
+ page.locator('#eg-type').select_option('石棺');assert page.locator('.eg-object:not([hidden])').count()==3
+ page.locator('button[type=reset]').click();page.wait_for_timeout(100)
+ page.locator('#eg-next').click();page.wait_for_timeout(600);pos=page.locator('.eg-ribbon').evaluate('e=>({x:e.scrollLeft,max:e.scrollWidth-e.clientWidth})');assert 100<pos['x']<pos['max']-100,pos
+ page.goto(base+'coffins/atlas/#E21',wait_until='networkidle');assert page.locator('#E21').get_attribute('open') is not None
+ page.locator('#E21 a[data-photo="3886"]').click();page.wait_for_timeout(200);assert page.locator('#art-lightbox').evaluate('e=>e.open');assert '/full/3886.jpg' in page.locator('#large-photo').get_attribute('src')
+ page.locator('#zoom-toggle').click();assert page.locator('#photo-stage').get_attribute('class')=='is-zoomed';page.keyboard.press('Escape');assert not page.locator('#art-lightbox').evaluate('e=>e.open')
+ labels=page.locator('#E21 .eg-note').last;labels.locator('summary').click();labels.locator('a[data-photo="3887"]').click();assert '/full/3887.jpg' in page.locator('#large-photo').get_attribute('src');page.keyboard.press('Escape')
+ page.goto(base+'coffins/guide/#nut',wait_until='networkidle');assert page.locator('#nut').get_attribute('open') is not None
+ page.locator('#eg-guide-search').fill('ba');assert page.locator('#ba').is_visible();assert page.locator('.eg-glossary:not([hidden])').count()==1
+ page.goto(base+'coffins/guide/#intermediate',wait_until='networkidle');assert page.locator('#intermediate').get_attribute('open') is not None
+ assert page.locator('#intermediate summary strong').evaluate('e=>getComputedStyle(e).transform')=='none'
+ page.goto(base+'coffins/old-kingdom-mummy/',wait_until='networkidle')
+ assert not page.locator('a[data-photo="3851"]').is_visible()
+ page.locator('.eg-sensitive summary').click()
+ assert page.locator('a[data-photo="3851"]').is_visible()
+ page.locator('a[data-photo="3851"] img').scroll_into_view_if_needed()
+ page.wait_for_function("document.querySelector('a[data-photo=\"3851\"] img').naturalWidth>0", timeout=30000)
+ page.screenshot(path=str(OUT/'390-old-kingdom-expanded.png'),full_page=True)
+ page.locator('a[data-photo="3851"]').click();assert '/full/3851.jpg' in page.locator('#large-photo').get_attribute('src');page.keyboard.press('Escape')
+ page.goto(base+'coffins/atlas/#E07',wait_until='networkidle')
+ assert page.locator('#E07').get_attribute('open') is not None
+ assert not page.locator('#E07 a[data-photo="3851"]').is_visible()
+ page.locator('#E07 .eg-note summary').last.click()
+ page.locator('#E07 a[data-photo="3852"]').click();assert '/full/3852.jpg' in page.locator('#large-photo').get_attribute('src');page.keyboard.press('Escape')
+ assert not errors,errors
+ browser.close()
+if server:server.shutdown()
+(OUT/'browser-results.json').write_text(json.dumps({'pages':report,'interactions':'pass','errors':errors},indent=2))
+print('PASS: 40 viewport/page checks; map, reset/back, filters, short-step ribbon, deep links, label/full lightbox and zoom.')
