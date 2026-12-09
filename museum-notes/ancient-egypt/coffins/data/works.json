@@ -24,7 +24,25 @@
     "source_basis": "馆方档案与现场照片",
     "sensitive": false,
     "publication_mode": "main_or_supplement",
-    "visit_date": null
+    "visit_date": null,
+    "person": {
+      "name": "Sedem",
+      "identity": null
+    },
+    "period_ids": [
+      "ptolemaic"
+    ],
+    "type_ids": [
+      "wood-human"
+    ],
+    "site_links": [],
+    "icon_ids": [],
+    "discovery_ids": [],
+    "tomb": null,
+    "verification": {
+      "identity": "馆方档案与现场照片",
+      "geography": "以逐件来源说明为准；关联地点不等于制作地"
+    }
   },
   {
     "id": "E02",
@@ -51,7 +69,23 @@
     "source_basis": "馆方档案与现场照片",
     "sensitive": false,
     "publication_mode": "comparative_sidebar",
-    "visit_date": null
+    "visit_date": null,
+    "person": {
+      "name": "Eshmunazar II",
+      "identity": null
+    },
+    "period_ids": [],
+    "type_ids": [
+      "stone-human"
+    ],
+    "site_links": [],
+    "icon_ids": [],
+    "discovery_ids": [],
+    "tomb": null,
+    "verification": {
+      "identity": "馆方档案与现场照片",
+      "geography": "以逐件来源说明为准；关联地点不等于制作地"
+    }
   },
   {
     "id": "E03",
@@ -78,7 +112,30 @@
     "source_basis": "馆方档案与现场照片",
     "sensitive": false,
     "publication_mode": "main_or_supplement",
-    "visit_date": null
+    "visit_date": null,
+    "person": {
+      "name": "Tacheretpaankh",
+      "identity": null
+    },
+    "period_ids": [
+      "ptolemaic"
+    ],
+    "type_ids": [
+      "cartonnage"
+    ],
+    "site_links": [
+      {
+        "id": "akhmim",
+        "basis": "馆方提出的可能来源"
+      }
+    ],
+    "icon_ids": [],
+    "discovery_ids": [],
+    "tomb": null,
+    "verification": {
+      "identity": "馆方档案与现场照片",
+      "geography": "以逐件来源说明为准；关联地点不等于制作地"
+    }
   },
   {
     "id": "E05",
@@ -106,7 +163,32 @@
     "source_basis": "馆方档案与现场照片",
     "sensitive": false,
     "publication_mode": "main_or_supplement",
-    "visit_date": null
+    "visit_date": null,
+    "person": {
+      "name": null,
+      "identity": null
+    },
+    "period_ids": [
+      "roman"
+    ],
+    "type_ids": [
+      "shroud"
+    ],
+    "site_links": [
+      {
+        "id": "antinoopolis",
+        "basis": "发现／来源记录"
+      }
+    ],
+    "icon_ids": [],
+    "discovery_ids": [
+      "gayet"
+    ],
+    "tomb": null,
+    "verification": {
+      "identity": "馆方档案与现场照片",
+      "geography": "以逐件来源说明为准；关联地点不等于制作地"
+    }
   },
   {
     "id": "E06",
@@ -133,7 +215,30 @@
     "source_basis": "现场展签及研究包中的馆录核对",
     "sensitive": false,
     "publication_mode": "main_or_supplement",
-    "visit_date": null
+    "visit_date": null,
+    "person": {
+      "name": "Nebetit",
+      "identity": null
+    },
+    "period_ids": [
+      "middle"
+    ],
+    "type_ids": [
+      "wood-box"
+    ],
+    "site_links": [
+      {
+        "id": "asyut",
+        "basis": "馆方来源"
+      }
+    ],
+    "icon_ids": [],
+    "discovery_ids": [],
+    "tomb": null,
+    "verification": {
+      "identity": "现场展签及研究包中的馆录核对",
+      "geography": "以逐件来源说明为准；关联地点不等于制作地"
+    }
   },
   {
     "id": "E07",
@@ -160,7 +265,28 @@
     "source_basis": "馆方2023年文章、2015年技术论文与现场展签",
     "sensitive": true,
     "publication_mode": "user_requested_reading",
-    "visit_date": null
+    "visit_date": null,
+    "person": {
+      "name": null,
+      "identity": "古王国死者，姓名未详"
+    },
+    "period_ids": [
+      "old"
+    ],
+    "type_ids": [],
+    "site_links": [
+      {
+        "id": "abydos",
+        "basis": "研究中的地域关联"
+      }
+    ],
+    "icon_ids": [],
+    "discovery_ids": [],
+    "tomb": null,
+    "verification": {
+      "identity": "馆方2023年文章、2015年技术论文与现场展签",
+      "geography": "以逐件来源说明为准；关联地点不等于制作地"
+    }
   },
   {
     "id": "E09",
@@ -187,7 +313,35 @@
     "source_basis": "现场展签及研究包中的馆录核对",
     "sensitive": false,
     "publication_mode": "main_or_supplement",
-    "visit_date": null
+    "visit_date": null,
+    "person": {
+      "name": "Tanakhtnettahat / Ta-Aset",
+      "identity": "前者为阿蒙神庙歌者，棺底后改名"
+    },
+    "period_ids": [
+      "yellow"
+    ],
+    "type_ids": [
+      "wood-human",
+      "yellow-coffin"
+    ],
+    "site_links": [
+      {
+        "id": "thebes",
+        "basis": "馆方地域关联"
+      },
+      {
+        "id": "karnak",
+        "basis": "人物与机构关联"
+      }
+    ],
+    "icon_ids": [],
+    "discovery_ids": [],
+    "tomb": null,
+    "verification": {
+      "identity": "现场展签及研究包中的馆录核对",
+      "geography": "以逐件来源说明为准；关联地点不等于制作地"
+    }
   },
   {
     "id": "E10",
@@ -214,7 +368,25 @@
     "source_basis": "现场展签及研究包中的馆录核对",
     "sensitive": true,
     "publication_mode": "main_or_supplement",
-    "visit_date": null
+    "visit_date": null,
+    "person": {
+      "name": null,
+      "identity": null
+    },
+    "period_ids": [
+      "ptolemaic"
+    ],
+    "type_ids": [
+      "cartonnage"
+    ],
+    "site_links": [],
+    "icon_ids": [],
+    "discovery_ids": [],
+    "tomb": null,
+    "verification": {
+      "identity": "现场展签及研究包中的馆录核对",
+      "geography": "以逐件来源说明为准；关联地点不等于制作地"
+    }
   },
   {
     "id": "E11",
@@ -241,7 +413,30 @@
     "source_basis": "现场展签",
     "sensitive": false,
     "publication_mode": "label_supported",
-    "visit_date": null
+    "visit_date": null,
+    "person": {
+      "name": "Asetirdis",
+      "identity": null
+    },
+    "period_ids": [
+      "ptolemaic"
+    ],
+    "type_ids": [
+      "stone-human"
+    ],
+    "site_links": [
+      {
+        "id": "saqqara",
+        "basis": "现场展签记载的来源"
+      }
+    ],
+    "icon_ids": [],
+    "discovery_ids": [],
+    "tomb": null,
+    "verification": {
+      "identity": "现场展签",
+      "geography": "以逐件来源说明为准；关联地点不等于制作地"
+    }
   },
   {
     "id": "E12",
@@ -268,7 +463,23 @@
     "source_basis": "现场展签",
     "sensitive": true,
     "publication_mode": "label_supported",
-    "visit_date": null
+    "visit_date": null,
+    "person": {
+      "name": null,
+      "identity": null
+    },
+    "period_ids": [
+      "yellow"
+    ],
+    "type_ids": [],
+    "site_links": [],
+    "icon_ids": [],
+    "discovery_ids": [],
+    "tomb": null,
+    "verification": {
+      "identity": "现场展签",
+      "geography": "以逐件来源说明为准；关联地点不等于制作地"
+    }
   },
   {
     "id": "E13",
@@ -295,7 +506,25 @@
     "source_basis": "现场展签",
     "sensitive": true,
     "publication_mode": "label_supported",
-    "visit_date": null
+    "visit_date": null,
+    "person": {
+      "name": "Ankhhap",
+      "identity": null
+    },
+    "period_ids": [
+      "ptolemaic"
+    ],
+    "type_ids": [
+      "wood-human"
+    ],
+    "site_links": [],
+    "icon_ids": [],
+    "discovery_ids": [],
+    "tomb": null,
+    "verification": {
+      "identity": "现场展签",
+      "geography": "以逐件来源说明为准；关联地点不等于制作地"
+    }
   },
   {
     "id": "E14",
@@ -322,7 +551,26 @@
     "source_basis": "现场展签",
     "sensitive": false,
     "publication_mode": "label_supported",
-    "visit_date": null
+    "visit_date": null,
+    "person": {
+      "name": null,
+      "identity": null
+    },
+    "period_ids": [
+      "ptolemaic",
+      "roman"
+    ],
+    "type_ids": [
+      "mask-type"
+    ],
+    "site_links": [],
+    "icon_ids": [],
+    "discovery_ids": [],
+    "tomb": null,
+    "verification": {
+      "identity": "现场展签",
+      "geography": "以逐件来源说明为准；关联地点不等于制作地"
+    }
   },
   {
     "id": "E15",
@@ -349,7 +597,25 @@
     "source_basis": "现场展签及研究包中的馆录核对",
     "sensitive": false,
     "publication_mode": "main_or_supplement",
-    "visit_date": null
+    "visit_date": null,
+    "person": {
+      "name": "Horankh",
+      "identity": null
+    },
+    "period_ids": [
+      "intermediate"
+    ],
+    "type_ids": [
+      "wood-human"
+    ],
+    "site_links": [],
+    "icon_ids": [],
+    "discovery_ids": [],
+    "tomb": null,
+    "verification": {
+      "identity": "现场展签及研究包中的馆录核对",
+      "geography": "以逐件来源说明为准；关联地点不等于制作地"
+    }
   },
   {
     "id": "E16",
@@ -376,7 +642,30 @@
     "source_basis": "馆方档案与现场照片",
     "sensitive": false,
     "publication_mode": "main_or_supplement",
-    "visit_date": null
+    "visit_date": null,
+    "person": {
+      "name": "Wah",
+      "identity": "Meketre庄园管事"
+    },
+    "period_ids": [
+      "middle"
+    ],
+    "type_ids": [
+      "wood-box"
+    ],
+    "site_links": [
+      {
+        "id": "deir-bahri",
+        "basis": "出土／馆方来源"
+      }
+    ],
+    "icon_ids": [],
+    "discovery_ids": [],
+    "tomb": "MMA 1102，Meketre墓旁",
+    "verification": {
+      "identity": "馆方档案与现场照片",
+      "geography": "以逐件来源说明为准；关联地点不等于制作地"
+    }
   },
   {
     "id": "E17",
@@ -401,7 +690,30 @@
     "source_basis": "馆方档案与现场照片",
     "sensitive": false,
     "publication_mode": "main_or_supplement",
-    "visit_date": null
+    "visit_date": null,
+    "person": {
+      "name": "Harkhebit",
+      "identity": "王室封印持有者及高级祭司"
+    },
+    "period_ids": [
+      "late"
+    ],
+    "type_ids": [
+      "stone-human"
+    ],
+    "site_links": [
+      {
+        "id": "saqqara",
+        "basis": "有出土记录"
+      }
+    ],
+    "icon_ids": [],
+    "discovery_ids": [],
+    "tomb": null,
+    "verification": {
+      "identity": "馆方档案与现场照片",
+      "geography": "以逐件来源说明为准；关联地点不等于制作地"
+    }
   },
   {
     "id": "E18",
@@ -428,7 +740,32 @@
     "source_basis": "馆方档案与现场照片",
     "sensitive": false,
     "publication_mode": "main_or_supplement",
-    "visit_date": null
+    "visit_date": null,
+    "person": {
+      "name": "Tabakenkhonsu",
+      "identity": "底比斯祭司家庭女性"
+    },
+    "period_ids": [
+      "intermediate"
+    ],
+    "type_ids": [
+      "wood-box",
+      "wood-human",
+      "nested"
+    ],
+    "site_links": [
+      {
+        "id": "deir-bahri",
+        "basis": "出土／馆方来源"
+      }
+    ],
+    "icon_ids": [],
+    "discovery_ids": [],
+    "tomb": "哈特谢普苏特祭庙内家族墓",
+    "verification": {
+      "identity": "馆方档案与现场照片",
+      "geography": "以逐件来源说明为准；关联地点不等于制作地"
+    }
   },
   {
     "id": "E19",
@@ -455,7 +792,30 @@
     "source_basis": "馆方档案与现场照片",
     "sensitive": false,
     "publication_mode": "main_or_supplement",
-    "visit_date": null
+    "visit_date": null,
+    "person": {
+      "name": null,
+      "identity": null
+    },
+    "period_ids": [
+      "roman"
+    ],
+    "type_ids": [
+      "portrait"
+    ],
+    "site_links": [
+      {
+        "id": "antinoopolis",
+        "basis": "发现／来源记录"
+      }
+    ],
+    "icon_ids": [],
+    "discovery_ids": [],
+    "tomb": null,
+    "verification": {
+      "identity": "馆方档案与现场照片",
+      "geography": "以逐件来源说明为准；关联地点不等于制作地"
+    }
   },
   {
     "id": "E21",
@@ -497,7 +857,43 @@
     "source_basis": "馆方档案与现场照片",
     "sensitive": false,
     "publication_mode": "main_or_supplement",
-    "visit_date": null
+    "visit_date": null,
+    "person": {
+      "name": "Meret-it-es",
+      "identity": "生平记录有限"
+    },
+    "period_ids": [
+      "late",
+      "ptolemaic"
+    ],
+    "type_ids": [
+      "wood-human",
+      "nested",
+      "mask-type"
+    ],
+    "site_links": [],
+    "icon_ids": [
+      "osiris",
+      "isis-nephthys",
+      "anubis",
+      "nut",
+      "thoth",
+      "ra-khepri",
+      "maat",
+      "ba",
+      "ankh",
+      "djed",
+      "wings",
+      "solar-boat",
+      "bier",
+      "judgment"
+    ],
+    "discovery_ids": [],
+    "tomb": null,
+    "verification": {
+      "identity": "馆方档案与现场照片",
+      "geography": "以逐件来源说明为准；关联地点不等于制作地"
+    }
   },
   {
     "id": "E22",
@@ -524,7 +920,30 @@
     "source_basis": "馆方档案与现场照片",
     "sensitive": false,
     "publication_mode": "main_or_supplement",
-    "visit_date": null
+    "visit_date": null,
+    "person": {
+      "name": null,
+      "identity": null
+    },
+    "period_ids": [
+      "roman"
+    ],
+    "type_ids": [
+      "portrait"
+    ],
+    "site_links": [
+      {
+        "id": "hawara",
+        "basis": "馆方地域关联"
+      }
+    ],
+    "icon_ids": [],
+    "discovery_ids": [],
+    "tomb": null,
+    "verification": {
+      "identity": "馆方档案与现场照片",
+      "geography": "以逐件来源说明为准；关联地点不等于制作地"
+    }
   },
   {
     "id": "E23",
@@ -553,7 +972,30 @@
     "sensitive": false,
     "publication_mode": "group_only",
     "visit_date": null,
-    "other_source": "https://www.clevelandart.org/art/1914.714"
+    "other_source": "https://www.clevelandart.org/art/1914.714",
+    "person": {
+      "name": null,
+      "identity": null
+    },
+    "period_ids": [
+      "yellow"
+    ],
+    "type_ids": [
+      "yellow-coffin"
+    ],
+    "site_links": [
+      {
+        "id": "thebes",
+        "basis": "馆方地域关联"
+      }
+    ],
+    "icon_ids": [],
+    "discovery_ids": [],
+    "tomb": null,
+    "verification": {
+      "identity": "馆方档案与现场照片",
+      "geography": "以逐件来源说明为准；关联地点不等于制作地"
+    }
   },
   {
     "id": "E24",
@@ -580,7 +1022,26 @@
     "source_basis": "馆方档案与现场照片",
     "sensitive": false,
     "publication_mode": "main_or_supplement",
-    "visit_date": null
+    "visit_date": null,
+    "person": {
+      "name": null,
+      "identity": null
+    },
+    "period_ids": [
+      "ptolemaic",
+      "roman"
+    ],
+    "type_ids": [
+      "cartonnage"
+    ],
+    "site_links": [],
+    "icon_ids": [],
+    "discovery_ids": [],
+    "tomb": null,
+    "verification": {
+      "identity": "馆方档案与现场照片",
+      "geography": "以逐件来源说明为准；关联地点不等于制作地"
+    }
   },
   {
     "id": "E25",
@@ -607,7 +1068,32 @@
     "source_basis": "馆方档案与现场照片",
     "sensitive": false,
     "publication_mode": "main_or_supplement",
-    "visit_date": null
+    "visit_date": null,
+    "person": {
+      "name": "Senbi",
+      "identity": null
+    },
+    "period_ids": [
+      "middle"
+    ],
+    "type_ids": [
+      "wood-box"
+    ],
+    "site_links": [
+      {
+        "id": "meir",
+        "basis": "馆方来源"
+      }
+    ],
+    "icon_ids": [
+      "wedjat"
+    ],
+    "discovery_ids": [],
+    "tomb": null,
+    "verification": {
+      "identity": "馆方档案与现场照片",
+      "geography": "以逐件来源说明为准；关联地点不等于制作地"
+    }
   },
   {
     "id": "E26",
@@ -635,7 +1121,37 @@
     "source_basis": "馆方档案与现场照片",
     "sensitive": false,
     "publication_mode": "main_or_supplement",
-    "visit_date": null
+    "visit_date": null,
+    "person": {
+      "name": "Mery",
+      "identity": "现代所取名字"
+    },
+    "period_ids": [
+      "cartonnage-period"
+    ],
+    "type_ids": [
+      "cartonnage"
+    ],
+    "site_links": [
+      {
+        "id": "thebes",
+        "basis": "馆方地域关联"
+      },
+      {
+        "id": "deir-bahri",
+        "basis": "出土／馆方来源"
+      }
+    ],
+    "icon_ids": [
+      "horus-sons",
+      "scarab"
+    ],
+    "discovery_ids": [],
+    "tomb": null,
+    "verification": {
+      "identity": "馆方档案与现场照片",
+      "geography": "以逐件来源说明为准；关联地点不等于制作地"
+    }
   },
   {
     "id": "E27",
@@ -662,7 +1178,26 @@
     "source_basis": "现场展签",
     "sensitive": false,
     "publication_mode": "label_supported",
-    "visit_date": null
+    "visit_date": null,
+    "person": {
+      "name": null,
+      "identity": null
+    },
+    "period_ids": [
+      "ptolemaic"
+    ],
+    "type_ids": [
+      "cartonnage",
+      "mask-type"
+    ],
+    "site_links": [],
+    "icon_ids": [],
+    "discovery_ids": [],
+    "tomb": null,
+    "verification": {
+      "identity": "现场展签",
+      "geography": "以逐件来源说明为准；关联地点不等于制作地"
+    }
   },
   {
     "id": "E28",
@@ -689,6 +1224,24 @@
     "source_basis": "现场展签",
     "sensitive": false,
     "publication_mode": "label_supported",
-    "visit_date": null
+    "visit_date": null,
+    "person": {
+      "name": null,
+      "identity": null
+    },
+    "period_ids": [
+      "ptolemaic"
+    ],
+    "type_ids": [
+      "wood-human"
+    ],
+    "site_links": [],
+    "icon_ids": [],
+    "discovery_ids": [],
+    "tomb": null,
+    "verification": {
+      "identity": "现场展签",
+      "geography": "以逐件来源说明为准；关联地点不等于制作地"
+    }
   }
 ]

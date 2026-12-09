@@ -33,7 +33,7 @@
         "E23",
         "E26"
       ],
-      "reading": null,
+      "reading": "yellow-coffins",
       "after": "有些棺还经历了再次使用。Tanakhtnettahat的棺底留下擦除与改写姓名的证据，而今天被称为Mery的女性，名字来自现代展示，并非新发现的古代题记。棺上的身份与身体的身份，需要分别倾听。"
     },
     {
@@ -159,6 +159,14 @@
           "text": "2015年技术论文指出，本件四肢分别包裹，部分位置还保存至少七层亚麻布；脑部仍在颅内，是否取出内脏则难以判断。作者借它讨论古王国的一种取向：借包裹塑出死者形象，而非只追求内部组织的保存。",
           "refs": [
             "old-paper"
+          ]
+        },
+        {
+          "kind": "p",
+          "text": "与后来较熟悉的新王国做法相比，这一时期更容易看见包裹、树脂或灰泥对外形的塑造。新王国尤其是王室遗存，提供了更多脱水、取出部分内脏和脑组织、分别处理后再包裹的证据；但古王国已有内脏容器，各时期也存在多种做法。它们不是一条从“完全不会”到“终于成熟”的单线进步史。",
+          "refs": [
+            "mummification-old",
+            "mummification-new"
           ]
         },
         {
@@ -354,6 +362,16 @@
           "text": "从外向内看三层"
         },
         {
+          "kind": "structure"
+        },
+        {
+          "kind": "p",
+          "text": "先对照编号：箱形外棺为96.4.1，外层人形棺为96.4.2，内层为96.4.3。今天最上方悬起的是外箱盖，中层展示外层人形棺的部件，最内层留在下面的箱体之中。三种外壳各有轮廓，却逐层围绕着同一个身体。",
+          "refs": [
+            "E18"
+          ]
+        },
+        {
           "kind": "layers",
           "items": [
             [
@@ -418,7 +436,14 @@
         },
         {
           "kind": "p",
-          "text": "Harkhebit石棺高256.5厘米，属于第26王朝。材料是杂砂岩，英文馆录写greywacke。1902年埃及政府在萨卡拉发掘了这座深竖井墓；棺内还保存过镀金雪松木棺残片，墓主身上有贵金属面具与护身符。今日单独陈列的黑石外壳，曾包围着更复杂的葬具。",
+          "text": "Harkhebit石棺高256.5厘米，属于第26王朝。材料是杂砂岩，英文馆录写greywacke。今日单独陈列的黑石外壳，曾包围着镀金木棺、面具与护身符。",
+          "refs": [
+            "E17"
+          ]
+        },
+        {
+          "kind": "p",
+          "text": "他的头衔包括王室封印持有者、唯一的伙伴与上下埃及神龛的高级祭司。石棺来自阶梯金字塔东侧约十八米深的竖井墓，墓室以留下的石灰岩岩芯凿成。1902年的发现还包括镀金雪松内棺、面具、金指套与趾套、护身符等；石棺于1907年进入大都会，其余发现留在开罗。",
           "refs": [
             "E17"
           ]
@@ -440,6 +465,13 @@
           "refs": []
         },
         {
+          "kind": "p",
+          "text": "抛光与粗糙并存也值得留意：馆方提出，凹刻内部较粗的表面可能原本准备上色，甚至可能用绿色。这是由表面处理提出的解释，今天的黑色并不自动等于古代完成时的全部面貌。",
+          "refs": [
+            "E17"
+          ]
+        },
+        {
           "kind": "h",
           "text": "一副埃及式身体，另一位国王"
         },
@@ -453,6 +485,15 @@
           "text": "卢浮宫的Eshmunazar II石棺，也有宽阔头巾和假须。可它属于西顿国王，1855年发现于今日黎巴嫩，胸前是腓尼基文。埃及式棺的身体能够被地中海另一端的王权采用，材料与外形的相似，并不会抹去语言和身份的区别。",
           "refs": [
             "E02"
+          ]
+        },
+        {
+          "kind": "note",
+          "title": "与莱顿石棺比较",
+          "text": "莱顿Wahibreëmachet石棺（AM 4-a，约前600年）也以宽脸、假须与硬石身体构成稳定形象。它是另一件可核对的比较作品；大都会文字提到的、以阿玛西斯王名断年的莱顿实例，尚未核定其编号。",
+          "refs": [
+            "leiden",
+            "E17"
           ]
         },
         {
@@ -562,11 +603,52 @@
           ]
         },
         {
+          "kind": "photo",
+          "photo": "3880-wings",
+          "caption": "原片局部：展翼甲虫、努特与葬床，从胸部向腹部相接。"
+        },
+        {
+          "kind": "p",
+          "text": "在同一条中轴上，甲虫举起日轮，努特伸展双臂，下面的身体平卧在葬床上。向两边舒展的羽翼与居中的身体互相配合，把“展开”与“包裹”放在一起。照片可以看见这些位置关系；女神身份依内棺的馆方说明。",
+          "refs": [
+            "inner"
+          ]
+        },
+        {
+          "kind": "photo",
+          "photo": "3880-thoth",
+          "caption": "原片局部：Meret-it-es在托特面前；细部保留原片清晰度。"
+        },
+        {
+          "kind": "p",
+          "text": "再往下，死者面对朱鹭首的托特。颈下红色小画格则表现她接近奥西里斯：同一个人在不同位置反复出现，让棺身同时容纳抵达、获准与受保护的过程。",
+          "refs": [
+            "inner"
+          ]
+        },
+        {
           "kind": "p",
           "text": "背面的细节同样值得绕过去看。中央柱形标志联系奥西里斯，伊西斯与奈芙蒂斯分立两侧；横向的图像与纵向文字交替，使“背后”也成为受保护的空间。照片里保留着木面裂纹与颜色的起伏，提醒我们这份完整的想象依附于脆弱的材料。",
           "refs": [
             "inner"
           ]
+        },
+        {
+          "kind": "photo",
+          "photo": "3881-djed",
+          "caption": "原片局部：背面杰德柱与两旁女神。"
+        },
+        {
+          "kind": "p",
+          "text": "背面头部有圣牛Ihet，馆方将它联系到拉的母亲与保护头部的作用；下方狒狒迎接日出。更低处的杰德柱像一根有手臂的脊柱，把稳定与奥西里斯的身体联系起来。绕到背面并非只看制作痕迹，也是继续读这套完整的重生图像。",
+          "refs": [
+            "inner"
+          ]
+        },
+        {
+          "kind": "photo",
+          "photo": "3881-boat",
+          "caption": "原片局部：足端神船。船的弧线把下方横向空间重新连接起来。"
         },
         {
           "kind": "h",
@@ -607,7 +689,8 @@
           "title": "资料与继续阅读",
           "text": "馆方据内棺铭文推测来源为赫尔摩波利斯；原始发掘背景仍不完整。Kathleen Garland、Johanna Bernstein、Joe Rogers：Raising Meret-it-es，Journal of the American Institute for Conservation 54（2015），102—113页，为专门修复研究；本页仅采用馆方可见书目及对象说明，未据未读全文增加技术判断。",
           "refs": [
-            "inner"
+            "inner",
+            "conservation"
           ]
         }
       ],
@@ -640,6 +723,13 @@
         {
           "kind": "p",
           "text": "木板葬礼肖像常把观看集中到脸上，这幅裹尸布则把衣服、双手与双脚都纳入人物。馆方根据伸展并落在垫子上的足部，把她理解为斜倚的姿态。接近真人尺度的图像，为将要包裹的身体留下另一个身体。",
+          "refs": [
+            "E05"
+          ]
+        },
+        {
+          "kind": "p",
+          "text": "梵蒂冈把这种接近真人大小、表现女性全身的彩绘裹尸布列为目前所知六例之一。这一数字指特定形制，不是所有埃及彩绘裹尸布的总量。平展的布、凸起的灰泥首饰和贴金，使绘画同时获得几分身体的体积。",
           "refs": [
             "E05"
           ]
@@ -688,169 +778,123 @@
         "E19",
         "E22"
       ]
-    }
-  ],
-  "periods": [
-    {
-      "id": "old",
-      "title": "古王国",
-      "date": "约前2686—2181年",
-      "text": "古王国是保存身体技术不断探索的时期。埃默里这具第6王朝木乃伊向右侧卧，四肢仍有分别包裹的痕迹。它使后来的箱形棺与人形棺有了一个更早的身体参照。",
-      "works": [
-        "E07"
-      ]
     },
     {
-      "id": "middle",
-      "title": "中王国",
-      "date": "约前2030—1650年",
-      "text": "重新统一之后，地方精英的墓葬与棺上供养文字发展。",
-      "works": [
-        "E06",
-        "E16",
-        "E25"
-      ]
-    },
-    {
-      "id": "new",
-      "title": "新王国",
-      "date": "约前1550—1070年",
-      "text": "人形棺与多层葬具发展，《亡灵书》广见于葬礼装备。本辑尚无这一时期的完整棺椁。",
-      "works": []
-    },
-    {
-      "id": "intermediate",
-      "title": "第三中间期",
-      "date": "约前1070—664年",
-      "text": "地域权力并存；底比斯彩绘棺和第25王朝的多层棺构成本辑的重要段落。",
+      "slug": "yellow-coffins",
+      "title": "把一座宇宙画在身边",
+      "subtitle": "黄色棺、底比斯祭司家庭与再利用",
+      "photo": "3900",
       "works": [
         "E09",
         "E23",
-        "E18"
+        "E26",
+        "E12"
+      ],
+      "blocks": [
+        {
+          "kind": "p",
+          "text": "先沿克利夫兰的棺身往下看：宽领之后，神鸟、人身神祇和文字挤进一层层画带。它不像一幅只让我们远望的壁画，而是把保护压缩到贴近身体的每一处表面。",
+          "refs": []
+        },
+        {
+          "kind": "h",
+          "text": "当王权与祭司分居南北"
+        },
+        {
+          "kind": "p",
+          "text": "新王国结束后，塔尼斯的王权与底比斯的阿蒙祭司集团分别占据重要位置。南方祭司及家人的墓葬常不再有铺陈宏大的新壁画，棺的表面便承担了更多图像工作。第21至第22王朝初的黄色棺，把太阳循环、奥西里斯复活和死者姓名汇在一起。",
+          "refs": [
+            "yellow",
+            "E23"
+          ]
+        },
+        {
+          "kind": "p",
+          "text": "这不等于宗教生活突然衰落。神庙人员、家庭与工匠仍共同经营葬礼；变化的是资源怎样分配，以及保护怎样被安置。北方王墓的金银葬具与南方密绘木棺，可以属于同一个时代。",
+          "refs": [
+            "tanis",
+            "yellow"
+          ]
+        },
+        {
+          "kind": "h",
+          "text": "两个人的身份，两套不同的画面"
+        },
+        {
+          "kind": "p",
+          "text": "Bakenmut的棺内出现图特摩斯三世和被尊为墓地守护者的阿蒙霍特普一世：更早的国王在数百年后仍参与保护。Nesykhonsu则有“家之女主人”及穆特女神歌者的称号；她的棺内，两只相对的胡狼明确指向阿努比斯。相近的黄色底子，并没有抹去每位使用者的身份。",
+          "refs": [
+            "E23",
+            "nesykhonsu"
+          ]
+        },
+        {
+          "kind": "p",
+          "text": "现场合照适合比较两套棺的整体节奏，但若要把棺盖、棺底与具体人物逐一对应，仍需结合馆藏记录。因此图录保留这一组陈列的完整关系，展签也放在同一条目下。",
+          "refs": []
+        },
+        {
+          "kind": "h",
+          "text": "一口棺为何留下另一个名字？"
+        },
+        {
+          "kind": "photo",
+          "photo": "3855",
+          "caption": "Tanakhtnettahat的棺盖 · 埃默里大学卡洛斯博物馆"
+        },
+        {
+          "kind": "p",
+          "text": "Tanakhtnettahat曾在卡纳克阿蒙神庙歌唱。配套棺底后来改写为Ta-Aset，旧图像和新的姓名共同留下两次使用的痕迹。姓名并非外加标签：它使祷文知道要保护谁。",
+          "refs": [
+            "reuse"
+          ]
+        },
+        {
+          "kind": "p",
+          "text": "棺木、颜料和熟练劳动都需要资源。黄色棺研究把改名、重绘、改变性别特征以及拆改木板分别考察；这些做法显示葬具可以重新进入使用，而不只是从制作一直静止到发掘。具体一口棺经历了哪一步，要靠文字、层次和材料研究判断。",
+          "refs": [
+            "yellow",
+            "vatican-project"
+          ]
+        },
+        {
+          "kind": "h",
+          "text": "从木板走到贴身外壳"
+        },
+        {
+          "kind": "photo",
+          "photo": "3906",
+          "caption": "Mery的复合材料外壳 · 沃尔特斯艺术博物馆"
+        },
+        {
+          "kind": "p",
+          "text": "沃尔特斯这件属于第22—23王朝，材料是亚麻布与灰泥形成的外壳。它延续密集画带，却贴得更近：宽领下面的圣甲虫、四位守护者、索卡尔神船与葬床，一段段顺着身体展开。Mery是现代所取的名字，不能据此复原古代题名。",
+          "refs": [
+            "E26"
+          ]
+        },
+        {
+          "kind": "photo",
+          "photo": "3906-scarab",
+          "caption": "原片局部：宽领下的展翼甲虫。保留真实斜视角度；点击看完整陈列。"
+        },
+        {
+          "kind": "p",
+          "text": "休斯顿Neskhons的展示又提供另一种提醒：身体、外壳和棺不一定原来相配。先看各层怎样相接，再读展签说明，能把今天的博物馆组合与古代葬礼关系分别理解。",
+          "refs": [
+            "E12"
+          ]
+        },
+        {
+          "kind": "note",
+          "title": "继续阅读：黄色棺与工坊研究",
+          "text": "Faces Revealed以黄色棺的年代、制作与再利用为主题；Vatican Coffin Project聚焦第三中间期彩绘葬具的材料、工坊和收藏。这里依据项目公开说明与馆藏记录，不将同类比较写成已确认的同一工坊。",
+          "refs": [
+            "yellow",
+            "vatican-project"
+          ]
+        }
       ]
-    },
-    {
-      "id": "late",
-      "title": "晚期",
-      "date": "约前664—332年",
-      "text": "硬石棺和复古形式；法老统治与波斯征服等政治变化交织。",
-      "works": [
-        "E17"
-      ]
-    },
-    {
-      "id": "ptolemaic",
-      "title": "托勒密时期",
-      "date": "前332—30年（含马其顿统治开端）",
-      "text": "亚历山大征服后，希腊王朝与埃及宗教传统长期共存。",
-      "works": [
-        "E21",
-        "E01",
-        "E27"
-      ]
-    },
-    {
-      "id": "roman",
-      "title": "罗马时期",
-      "date": "前30年以后",
-      "text": "肖像、衣饰与材料变化，继续服务于埃及的葬礼需求。",
-      "works": [
-        "E24",
-        "E22",
-        "E05"
-      ]
-    }
-  ],
-  "glossary": [
-    {
-      "id": "osiris",
-      "title": "奥西里斯 · Osiris",
-      "memory": "来世与再生",
-      "text": "木乃伊般收束的身体、冠与权杖，是常见的线索。死者在葬具中取得奥西里斯式形象，意味着参与他的再生。",
-      "look": "内棺金色面容下的收束身体，以及棺端的柱形标志。",
-      "work": "E21",
-      "source": "inner"
-    },
-    {
-      "id": "isis",
-      "title": "伊西斯与奈芙蒂斯 · Isis / Nephthys",
-      "memory": "哀悼与保护",
-      "text": "两位女神守护奥西里斯，也出现在死者的葬床两端。辨认具体女神要结合冠饰与馆方释读，不能只凭展开翅膀。",
-      "look": "Meret-it-es外棺前的小像；圣安东尼奥棺底的伊西斯。",
-      "work": "E28",
-      "source": "E21"
-    },
-    {
-      "id": "nut",
-      "title": "努特 · Nut",
-      "memory": "天空包围身体",
-      "text": "天空女神常以身体或双翼覆盖、保护死者。棺成为她所环抱的空间，身体也被放进宇宙秩序。",
-      "look": "Meret-it-es内棺正面，宽领下方展开的双翼。",
-      "work": "E21",
-      "source": "inner"
-    },
-    {
-      "id": "anubis",
-      "title": "阿努比斯 · Anubis",
-      "memory": "墓地与防腐的守护",
-      "text": "常见胡狼或胡狼首人身形象。卧在神龛上的黑色动物，是看彩绘棺时容易找到的入口。",
-      "look": "外棺时辰神祇下方，连续伏卧的胡狼。",
-      "work": "E21",
-      "source": "E21"
-    },
-    {
-      "id": "horus",
-      "title": "荷鲁斯四子 · Four Sons of Horus",
-      "memory": "保护内脏与死者",
-      "text": "四位神祇与内脏保存和死者保护相关，常以人、狒狒、胡狼和鹰首区分。也会画在棺或葬床附近，并不限于内脏罐。",
-      "look": "沃尔特斯外壳的多层画带，身份依据馆方说明。",
-      "work": "E26",
-      "source": "E26"
-    },
-    {
-      "id": "scarab",
-      "title": "圣甲虫与太阳",
-      "memory": "每日重新开始",
-      "text": "甲虫推动圆盘的形象联系太阳的运行与重生；展翼形象又加入保护意味。不能把每只甲虫都解释成同一种护身符用途。",
-      "look": "Meret-it-es内棺宽领下方的甲虫与圆盘。",
-      "work": "E21",
-      "source": "inner"
-    },
-    {
-      "id": "wedjat",
-      "title": "荷鲁斯之眼 · wedjat",
-      "memory": "完整与保护",
-      "text": "人眼形状结合鹰的面部标记，联系恢复完整与保护。箱形棺上的双眼还帮助理解死者的朝向。",
-      "look": "Senbi箱形棺长边的一端。",
-      "work": "E25",
-      "source": "E25"
-    },
-    {
-      "id": "ba",
-      "title": "ba、ka与akh",
-      "memory": "三种联系，不是三个同义词",
-      "text": "ba联系一个人的个性与往返能力，常画成人首鸟；ka是需要持续供养的生命力量；akh是经过转化、能有效存在的状态。它们共同帮助理解保存身体与供养为何重要。",
-      "look": "Meret-it-es外棺顶部的ba返回葬床图像，见现场解说；不要求从远景逐字辨认。",
-      "work": "E21",
-      "source": "belief"
-    },
-    {
-      "id": "texts",
-      "title": "为来世准备的文字",
-      "memory": "祈愿、指引与转化",
-      "text": "《金字塔文》《棺文》《亡灵书》是不同的葬仪文本传统，不是一本不断改名的书。《亡灵书》的篇章也会出现在石棺等器物上，并不限于纸莎草卷。",
-      "look": "Harkhebit棺盖的长篇文字，据馆方辨为《亡灵书》。",
-      "work": "E17",
-      "source": "E17"
-    },
-    {
-      "id": "cartonnage",
-      "title": "复合外壳 · cartonnage",
-      "memory": "先看材料，再叫它“棺”",
-      "text": "多层亚麻布或纸莎草与灰泥形成可塑的轻质材料，再施彩绘和金箔。它可制成完整外壳，也可分块覆盖身体；不宜都叫木棺。",
-      "look": "面具、胸饰与腿前饰片分别成形的圣安东尼奥陈列。",
-      "work": "E27",
-      "source": "mask"
     }
   ],
   "sources": {
@@ -981,6 +1025,86 @@
     "E07": {
       "label": "古王国木乃伊｜馆方收藏说明",
       "url": "https://carlos.emory.edu/changing-ethics"
+    },
+    "yellow": {
+      "label": "都灵埃及博物馆｜黄色棺研究",
+      "url": "https://facesrevealed.museoegizio.it/section/The-Project/The-Yellow-Coffins/"
+    },
+    "vatican-project": {
+      "label": "梵蒂冈棺椁研究计划",
+      "url": "https://www.museivaticani.va/content/museivaticani/en/collezioni/musei/museo-gregoriano-egizio/museo-gregoriano-egizio/progetti-scientifici/vatican-coffin-project.html"
+    },
+    "nk": {
+      "label": "UCL｜新王国棺椁",
+      "url": "https://www.ucl.ac.uk/museums-static/digitalegypt/burialcustoms/coffinsnk.html"
+    },
+    "rishi": {
+      "label": "大都会｜羽毛棺，14.10.1a,b",
+      "url": "https://www.metmuseum.org/art/collection/search/544783"
+    },
+    "funerary-texts": {
+      "label": "菲茨威廉｜葬礼文献的不同传统",
+      "url": "https://book-of-the-dead.fitzmuseum.cam.ac.uk/explore/book-of-the-dead/funerary-literature"
+    },
+    "amduat": {
+      "label": "澳大利亚博物馆｜葬礼文本",
+      "url": "https://australian.museum/learn/cultures/international-collection/ancient-egyptian/funerary-texts-in-ancient-egypt/"
+    },
+    "two-ways": {
+      "label": "Global Egyptian Museum｜棺文与《两路书》",
+      "url": "https://www.globalegyptianmuseum.org/glossary.aspx?id=115"
+    },
+    "tomb10a": {
+      "label": "波士顿美术馆｜10A墓的发现",
+      "url": "https://www.mfa.org/exhibitions/secrets-tomb-10a"
+    },
+    "kv46": {
+      "label": "埃及文物部门｜Yuya与Thuya墓",
+      "url": "https://egymonuments.gov.eg/en/subportals-group/the-egyptian-museum/the-egyptian-museum-our-story/tomb-of-yuya-and-thuya/"
+    },
+    "caches": {
+      "label": "埃及文物部门｜两处底比斯藏匿墓",
+      "url": "https://egymonuments.gov.eg/en/events/the-117-anniversary-of-the-opening-of-the-egyptian-museum"
+    },
+    "tanis": {
+      "label": "法国东方考古研究所｜塔尼斯",
+      "url": "https://www.ifao.egnet.net/recherche/archeologie/tanis/"
+    },
+    "geography": {
+      "label": "UCL｜古埃及地图与地点索引",
+      "url": "https://www.ucl.ac.uk/museums-static/digitalegypt/sitemap.html"
+    },
+    "leiden": {
+      "label": "莱顿国家古物博物馆｜Wahibreëmachet石棺",
+      "url": "https://www.rmo.nl/collectie/topstukken/mummievormige-sarcofaag-van-wahibreemachet/"
+    },
+    "conservation": {
+      "label": "Garland等，2015｜Meret-it-es保护研究",
+      "url": "https://doi.org/10.1179/1945233015Y.0000000003"
+    },
+    "slam": {
+      "label": "圣路易斯｜Kay-neferwy面具",
+      "url": "https://www.slam.org/collection/objects/29655/"
+    },
+    "kimbell-future": {
+      "label": "金贝尔｜2027年法老珍宝展",
+      "url": "https://kimbellart.org/treasures-pharaohs"
+    },
+    "judgment": {
+      "label": "大英博物馆｜阿尼《亡灵书》审判图",
+      "url": "https://artsandculture.google.com/asset/papyrus-from-the-book-of-the-dead-of-ani/UgHfZBaRoZAhvg?hl=en"
+    },
+    "afterlife": {
+      "label": "澳大利亚博物馆｜来世与审判",
+      "url": "https://australian.museum/learn/cultures/international-collection/ancient-egyptian/the-underworld-and-the-afterlife-in-ancient-egypt/"
+    },
+    "mummification-old": {
+      "label": "UCL｜古王国身体处理",
+      "url": "https://www.ucl.ac.uk/museums-static/digitalegypt/mummy/ok.html"
+    },
+    "mummification-new": {
+      "label": "UCL｜新王国防腐技术",
+      "url": "https://www.ucl.ac.uk/museums-static/digitalegypt/mummy/nk.html"
     }
   }
 }

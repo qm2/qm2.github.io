@@ -1727,5 +1727,132 @@
     "crop": null,
     "rotation": 0,
     "sensitive": false
+  },
+  "3880-wings": {
+    "width": 505,
+    "height": 374,
+    "caption": "原片局部：内棺胸腹局部：展翼甲虫、努特与葬床",
+    "kind": "detail",
+    "credit": "Merton",
+    "original_url": "https://images.mertonmuseum.com/museum-notes/ancient-egypt/coffins/full/3880.jpg",
+    "variants": [
+      {
+        "width": 400,
+        "url": "https://images.mertonmuseum.com/museum-notes/ancient-egypt/coffins/images/3880-wings-400.webp"
+      },
+      {
+        "width": 505,
+        "url": "https://images.mertonmuseum.com/museum-notes/ancient-egypt/coffins/images/3880-wings-505.webp"
+      }
+    ],
+    "crop": [
+      0.285,
+      0.375,
+      0.68,
+      0.594
+    ],
+    "rotation": 0,
+    "sensitive": false,
+    "source_photo": "3880"
+  },
+  "3880-thoth": {
+    "width": 211,
+    "height": 121,
+    "caption": "原片局部：内棺下方局部：Meret-it-es与托特",
+    "kind": "detail",
+    "credit": "Merton",
+    "original_url": "https://images.mertonmuseum.com/museum-notes/ancient-egypt/coffins/full/3880.jpg",
+    "variants": [
+      {
+        "width": 211,
+        "url": "https://images.mertonmuseum.com/museum-notes/ancient-egypt/coffins/images/3880-thoth-211.webp"
+      }
+    ],
+    "crop": [
+      0.39,
+      0.587,
+      0.555,
+      0.658
+    ],
+    "rotation": 0,
+    "sensitive": false,
+    "source_photo": "3880"
+  },
+  "3881-djed": {
+    "width": 416,
+    "height": 311,
+    "caption": "原片局部：内棺背面局部：杰德柱与两旁女神",
+    "kind": "detail",
+    "credit": "Merton",
+    "original_url": "https://images.mertonmuseum.com/museum-notes/ancient-egypt/coffins/full/3881.jpg",
+    "variants": [
+      {
+        "width": 400,
+        "url": "https://images.mertonmuseum.com/museum-notes/ancient-egypt/coffins/images/3881-djed-400.webp"
+      },
+      {
+        "width": 416,
+        "url": "https://images.mertonmuseum.com/museum-notes/ancient-egypt/coffins/images/3881-djed-416.webp"
+      }
+    ],
+    "crop": [
+      0.325,
+      0.269,
+      0.65,
+      0.451
+    ],
+    "rotation": 0,
+    "sensitive": false,
+    "source_photo": "3881"
+  },
+  "3881-boat": {
+    "width": 429,
+    "height": 162,
+    "caption": "原片局部：内棺足端局部：神船",
+    "kind": "detail",
+    "credit": "Merton",
+    "original_url": "https://images.mertonmuseum.com/museum-notes/ancient-egypt/coffins/full/3881.jpg",
+    "variants": [
+      {
+        "width": 400,
+        "url": "https://images.mertonmuseum.com/museum-notes/ancient-egypt/coffins/images/3881-boat-400.webp"
+      },
+      {
+        "width": 429,
+        "url": "https://images.mertonmuseum.com/museum-notes/ancient-egypt/coffins/images/3881-boat-429.webp"
+      }
+    ],
+    "crop": [
+      0.34,
+      0.895,
+      0.675,
+      0.99
+    ],
+    "rotation": 0,
+    "sensitive": false,
+    "source_photo": "3881"
+  },
+  "3906-scarab": {
+    "width": 289,
+    "height": 293,
+    "caption": "原片局部：Mery外壳局部：展翼圣甲虫与宽领",
+    "kind": "detail",
+    "credit": "Merton",
+    "original_url": "https://images.mertonmuseum.com/museum-notes/ancient-egypt/coffins/full/3906.jpg",
+    "variants": [
+      {
+        "width": 289,
+        "url": "https://images.mertonmuseum.com/museum-notes/ancient-egypt/coffins/images/3906-scarab-289.webp"
+      }
+    ],
+    "crop": [
+      0.49,
+      0.51,
+      0.66,
+      0.74
+    ],
+    "rotation": 0,
+    "sensitive": false,
+    "source_photo": "3906"
   }
 }

@@ -17,7 +17,7 @@ with sync_playwright() as p:
  browser=p.chromium.launch(headless=True,args=['--no-sandbox']);page=browser.new_page();errors=[];page.on('pageerror',lambda x:errors.append(str(x)))
  for width in [1440,820,390,320]:
   page.set_viewport_size({'width':width,'height':950 if width>650 else 844})
-  for route in ['','coffins/','coffins/old-kingdom-mummy/','coffins/middle-kingdom/','coffins/three-coffins/','coffins/black-stone/','coffins/meret-it-es/','coffins/lady-of-the-vatican/','coffins/guide/','coffins/atlas/']:
+  for route in ['','coffins/','coffins/old-kingdom-mummy/','coffins/middle-kingdom/','coffins/three-coffins/','coffins/black-stone/','coffins/meret-it-es/','coffins/lady-of-the-vatican/','coffins/guide/','coffins/atlas/','coffins/types/','coffins/beliefs/','coffins/sites/','coffins/research/','coffins/yellow-coffins/']:
    page.goto(base+route,wait_until='networkidle');page.wait_for_timeout(150)
    assert page.evaluate('document.documentElement.scrollWidth<=innerWidth+1'),(width,route,'overflow')
    if width in [1440,390] and route in ['coffins/','coffins/old-kingdom-mummy/','coffins/meret-it-es/','coffins/atlas/','coffins/lady-of-the-vatican/']:
@@ -40,8 +40,11 @@ with sync_playwright() as p:
  page.locator('#E21 a[data-photo="3886"]').click();page.wait_for_timeout(200);assert page.locator('#art-lightbox').evaluate('e=>e.open');assert '/full/3886.jpg' in page.locator('#large-photo').get_attribute('src')
  page.locator('#zoom-toggle').click();assert page.locator('#photo-stage').get_attribute('class')=='is-zoomed';page.keyboard.press('Escape');assert not page.locator('#art-lightbox').evaluate('e=>e.open')
  labels=page.locator('#E21 .eg-note').last;labels.locator('summary').click();labels.locator('a[data-photo="3887"]').click();assert '/full/3887.jpg' in page.locator('#large-photo').get_attribute('src');page.keyboard.press('Escape')
- page.goto(base+'coffins/guide/#nut',wait_until='networkidle');assert page.locator('#nut').get_attribute('open') is not None
- page.locator('#eg-guide-search').fill('ba');assert page.locator('#ba').is_visible();assert page.locator('.eg-glossary:not([hidden])').count()==1
+ page.goto(base+'coffins/beliefs/#nut',wait_until='networkidle');assert page.locator('#nut').get_attribute('open') is not None
+ page.locator('[data-knowledge-search]').fill('杰德');assert page.locator('#djed').is_visible()
+ page.goto(base+'coffins/sites/#saqqara',wait_until='networkidle');assert page.locator('#saqqara').get_attribute('open') is not None
+ page.locator('.eg-nile a[href="#thebes"]').click();assert page.locator('#thebes').get_attribute('open') is not None
+ page.goto(base+'coffins/types/#nested',wait_until='networkidle');assert page.locator('#nested').get_attribute('open') is not None
  page.goto(base+'coffins/guide/#intermediate',wait_until='networkidle');assert page.locator('#intermediate').get_attribute('open') is not None
  assert page.locator('#intermediate summary strong').evaluate('e=>getComputedStyle(e).transform')=='none'
  page.goto(base+'coffins/old-kingdom-mummy/',wait_until='networkidle')
@@ -57,8 +60,16 @@ with sync_playwright() as p:
  assert not page.locator('#E07 a[data-photo="3851"]').is_visible()
  page.locator('#E07 .eg-note summary').last.click()
  page.locator('#E07 a[data-photo="3852"]').click();assert '/full/3852.jpg' in page.locator('#large-photo').get_attribute('src');page.keyboard.press('Escape')
+  # All disclosure text, labels and image wrappers stay upright in both states.
+ for route in ['coffins/guide/','coffins/atlas/','coffins/beliefs/','coffins/types/','coffins/sites/']:
+  page.goto(base+route,wait_until='networkidle')
+  for opened in [True,False]:
+   page.locator('details').evaluate_all('(els,state)=>els.forEach(e=>e.open=state)',opened)
+   page.wait_for_timeout(200)
+   rotated=page.locator('summary span,summary strong,summary small').evaluate_all("els=>els.filter(e=>getComputedStyle(e).transform!=='none').map(e=>e.textContent.slice(0,80))")
+   assert not rotated,(route,rotated)
  assert not errors,errors
  browser.close()
 if server:server.shutdown()
 (OUT/'browser-results.json').write_text(json.dumps({'pages':report,'interactions':'pass','errors':errors},indent=2))
-print('PASS: 40 viewport/page checks; map, reset/back, filters, short-step ribbon, deep links, label/full lightbox and zoom.')
+print('PASS: 60 viewport/page checks; map, reset/back, filters, short-step ribbon, deep links, label/full lightbox and zoom.')

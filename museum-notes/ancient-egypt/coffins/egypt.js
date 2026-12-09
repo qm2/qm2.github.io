@@ -26,6 +26,7 @@
   const el=document.getElementById(id);if(!el)return;
   if(el.classList.contains('eg-object')&&el.hidden){form.reset();apply();}
   if(el.classList.contains('eg-glossary')&&el.hidden){$('#eg-guide-search').value='';searchGuide();}
+  if(el.classList.contains('eg-knowledge')&&el.hidden){document.querySelectorAll('[data-knowledge-search]').forEach(input=>{input.value='';input.dispatchEvent(new Event('input'));});}
   for(let n=el;n;n=n.parentElement)if(n.tagName==='DETAILS')n.open=true;
   requestAnimationFrame(()=>el.scrollIntoView({block:'start',behavior:'instant'}));
  }
@@ -42,6 +43,14 @@
  const guide=$('#eg-guide-search'),entries=[...document.querySelectorAll('.eg-glossary')];
  function searchGuide(){if(!guide)return;const t=guide.value.trim().toLocaleLowerCase();let n=0;entries.forEach(el=>{el.hidden=!el.dataset.search.toLocaleLowerCase().includes(t);if(!el.hidden)n++;});$('#eg-guide-count').textContent=`${n} / ${entries.length} 个图像与概念`;}
  if(guide){guide.addEventListener('input',searchGuide);searchGuide();}
+ document.querySelectorAll('details').forEach(d=>d.addEventListener('toggle',()=>{const icon=d.querySelector(':scope > summary > .eg-toggle');if(icon)icon.textContent=d.open?'−':'＋';}));
+ document.querySelectorAll('.eg-learning-nav a').forEach(a=>{if(a.pathname===location.pathname)a.setAttribute('aria-current','page');});
+ document.querySelectorAll('[data-knowledge-search]').forEach(input=>{
+  const scope=input.closest('section')||document.querySelector('main');
+  const records=[...scope.querySelectorAll('.eg-knowledge')],count=input.parentElement.nextElementSibling;
+  input.addEventListener('input',()=>{const terms=input.value.trim().toLocaleLowerCase().split(/\s+/).filter(Boolean);let total=0;records.forEach(el=>{el.hidden=!terms.every(t=>el.dataset.search.toLocaleLowerCase().includes(t));if(!el.hidden)total++;});count.textContent=terms.length?`${total} / ${records.length} 条相关内容`:'';});
+ });
+ document.querySelectorAll('.eg-sensitive').forEach(el=>el.addEventListener('toggle',()=>{if(el.open)el.querySelectorAll('img').forEach(im=>im.loading='eager');}));
  // Plain object links navigate normally; only an actual local fragment reveals a detail.
  window.addEventListener('hashchange',revealHash);window.addEventListener('popstate',()=>{restore();revealHash();});
  document.querySelectorAll('a[href^="#"]').forEach(a=>a.addEventListener('click',()=>setTimeout(revealHash,0)));

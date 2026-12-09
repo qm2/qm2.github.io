@@ -57,6 +57,26 @@ for pid,p in photos.items():
   assert v['url'].startswith('https://images.mertonmuseum.com/museum-notes/ancient-egypt/coffins/')
  assert p['original_url'].endswith('.jpg')
  if p['kind']=='detail':assert p['source_photo'] in used
+# Relations drive shared learning pages; reject orphaned or duplicate IDs.
+knowledge=load('knowledge')
+for group in ['periods','types','icons','sites','discoveries']:
+ group_ids=[entry['id'] for entry in knowledge[group]]
+ assert len(group_ids)==len(set(group_ids)),group
+for work in works:
+ for field,group in [('period_ids','periods'),('type_ids','types'),('icon_ids','icons'),('discovery_ids','discoveries')]:
+  assert set(work[field])<={entry['id'] for entry in knowledge[group]},(work['id'],field)
+ assert {link['id'] for link in work['site_links']}<={entry['id'] for entry in knowledge['sites']}
+for group in ['periods','types','beliefs','texts','icons','sites','discoveries']:
+ for entry in knowledge[group]:
+  for source in entry.get('refs',[]) + ([entry['source']] if entry.get('source') else []):
+   assert source in editorial['sources'],(group,entry['id'],source)
+  if entry.get('photo'):assert entry['photo'] in photos
+  if entry.get('work'):assert entry['work'] in ids
+  assert set(entry.get('works',[]))<=set(ids)
+# This specimen is Ptolemaic, despite its formal resemblance to Late Period stone coffins.
+assert next(w for w in works if w['id']=='E11')['period_ids']==['ptolemaic']
+assert 'details[open] summary span{transform' not in (ROOT/'museum-notes/museum.css').read_text()
+
 pages=list((ROOT/'museum-notes/ancient-egypt').rglob('index.html'))
 cache={}
 def soup(path):
