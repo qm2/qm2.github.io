@@ -21,7 +21,7 @@ assert not {'w1514','w1625','w1627','w1717'} & wb.keys()
 assert wb['w1486']['himalayan_default_inclusion'] is False
 assert read('work_aliases')['w1514']=='w1486'
 assert not {'h1487','h1515','h1625','h1626','h1627','h1628','h1717','h1718'} & pb.keys()
-assert set(p.stem for p in (BASE/'images/originals').glob('*')) == {p['photo_id'] for p in photos if not p.get('remote_asset')}
+assert set(p.stem for p in (BASE/'images/originals').glob('*')) == {p['photo_id'] for p in photos if not p.get('remote_asset') and not p.get('remote_media')}
 assert all(not p['do_not_publish'] and p['public_asset'] for p in photos)
 allowed = {n for w in works for n in w['art_photos'] + w['detail_photos'] + w.get('public_label_photos',[]) + [w['primary_photo']]}
 assert allowed == pb.keys(), 'Only mapped artwork photos may be published'
@@ -41,7 +41,7 @@ for c in crops.values():
 assert {p.stem for p in (BASE/'images/details').glob('*')}==crops.keys()
 for w in works:
     assert all(s in sources for s in w['source_ids'])
-    if w['primary_photo'].startswith('s'):
+    if w['primary_path'].startswith('https://'):
         assert w['primary_path'].startswith('https://images.mertonmuseum.com/') and w['thumbnail_path'].startswith('https://images.mertonmuseum.com/')
     else: assert (BASE/w['primary_path']).is_file() and (BASE/w['thumbnail_path']).is_file()
     assert (BASE/w['work_id']/'index.html').is_file()
@@ -49,6 +49,12 @@ for u in units:
     assert all(w in wb for w in u['work_ids'])
     assert (BASE/u['unit_id']/'index.html').is_file()
 for p in photos:
+    if p.get('remote_media'):
+        m=read('standing_media')[p['remote_media']]
+        assert m['sha256']==p['sha256'] and m['original']==p['path']
+        assert [v['width'] for v in m['variants']]==sorted({min(x,p['width']) for x in [400,900,1600]})
+        assert all(abs(v['height']/v['width']-p['height']/p['width'])<.005 for v in m['variants'])
+        continue
     if p.get('remote_asset'):
         assert p['sha256']==sama_media()[p['remote_asset']]['sha256']; continue
     path = BASE/p['path']

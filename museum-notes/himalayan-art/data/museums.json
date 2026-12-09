@@ -189,5 +189,15 @@
     "longitude": -98.482,
     "url": "https://www.samuseum.org/",
     "coordinates_precision": "institution_navigation"
+  },
+  {
+    "museum_id": "oberlin",
+    "label_zh": "艾伦纪念艺术博物馆",
+    "name_en": "Allen Memorial Art Museum, Oberlin College",
+    "city": "奥伯林",
+    "latitude": 41.293714,
+    "longitude": -82.216782,
+    "url": "https://amam.oberlin.edu/",
+    "coordinate_source": "https://commons.wikimedia.org/wiki/Category:Allen_Memorial_Art_Museum"
   }
 ]

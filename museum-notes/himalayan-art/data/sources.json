@@ -294,7 +294,7 @@
     ],
     "claims": "约1400西藏，可能尼瓦尔工匠；装藏背部开口、开眼礼；鎏金铜。",
     "kind": "museum_record",
-    "checked_on": "2026-11-03",
+    "checked_on": "2026-12-08",
     "retrieval_ref": "turn59search1",
     "primary": true
   },
@@ -529,7 +529,7 @@
     ],
     "claims": "复核题名、年代、材质、馆藏号。断代更新另见work.date_history。",
     "kind": "museum_record",
-    "checked_on": "2026-11-03",
+    "checked_on": "2026-12-08",
     "retrieval_ref": "turn64view2",
     "primary": true
   },
@@ -555,7 +555,7 @@
     ],
     "claims": "复核题名、年代、材质、馆藏号。断代更新另见work.date_history。",
     "kind": "museum_record",
-    "checked_on": "2026-11-03",
+    "checked_on": "2026-12-08",
     "retrieval_ref": "turn64view5",
     "primary": true
   },
@@ -1477,6 +1477,42 @@
     "claims": "已取得JSTOR Early Journal Content扫描本，核读本件相关段落与图8；JSTOR书目另见stable/4169825。 1922年购入、George Bruce Upton Fund、Padmapani旧题及历史照片。扫描本首页明示允许非商业网上再发布；原文及图版在美国已属公有领域。",
     "kind": "research",
     "checked_on": "2026-11-26",
+    "primary": true
+  },
+  {
+    "source_id": "S169",
+    "url": "https://allenartcollection.oberlin.edu/objects/2721/padmapani-bodhisattva",
+    "title": "艾伦纪念艺术博物馆｜持莲观音，1973.26",
+    "work_ids": [
+      "w3913"
+    ],
+    "claims": "馆录全文：11世纪，青铜，45.5 × 17 × 9.5厘米；古格风格判断；1973年从Doris Wiener Gallery购藏。",
+    "kind": "museum_record",
+    "checked_on": "2026-12-08",
+    "primary": true
+  },
+  {
+    "source_id": "S170",
+    "url": "https://allenartcollection.oberlin.edu/objects/3235/padmapani-lokesvara-avalokitesvara-as-lotus-holder",
+    "title": "艾伦纪念艺术博物馆｜持莲观音，1974.22",
+    "work_ids": [
+      "w3919"
+    ],
+    "claims": "馆录全文：13世纪尼泊尔，高74.2厘米；鎏金金属，铜材质带问号，宝石镶嵌；莲茎已失；1974年Paul F. Walter赠馆。",
+    "kind": "museum_record",
+    "checked_on": "2026-12-08",
+    "primary": true
+  },
+  {
+    "source_id": "S171",
+    "url": "https://asia-archive.si.edu/object/F2001.2a-d/",
+    "title": "史密森尼国立亚洲艺术博物馆｜观音，F2001.2a–d",
+    "work_ids": [
+      "w1677"
+    ],
+    "claims": "馆录全文：尺寸、黄铜嵌铜与锡、彩蜡、归于Mati、Nitta Muneichi旧藏、2001年从Rossi & Rossi购藏；馆录所列1987年展览图录及Paths to Perfection仅见书目。",
+    "kind": "museum_record",
+    "checked_on": "2026-12-08",
     "primary": true
   }
 ]

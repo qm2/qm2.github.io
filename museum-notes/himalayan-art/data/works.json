@@ -2591,14 +2591,25 @@
       "western-himalaya"
     ],
     "accession": "1975.101",
-    "primary_photo": "h1544",
+    "primary_photo": "h3932",
     "art_photos": [
+      "h3932",
+      "h3933",
+      "h3934",
+      "h3935",
+      "h3936",
+      "h3937",
+      "h3938",
       "h1544"
     ],
     "label_photos": [
-      "h1545"
+      "h1545",
+      "h3939"
     ],
-    "detail_photos": [],
+    "detail_photos": [
+      "h3935",
+      "h3936"
+    ],
     "tier": "catalogue",
     "scope": "himalayan",
     "religious_context": "Buddhist",
@@ -2651,17 +2662,46 @@
     "museum_label": "克利夫兰美术馆",
     "has_shared_frame": false,
     "default_gallery_photos": [
+      "h3932",
+      "h3935",
+      "h3936"
+    ],
+    "alternate_photos": [
+      "h3933",
+      "h3934",
+      "h3937",
+      "h3938",
       "h1544"
     ],
-    "alternate_photos": [],
     "object_type": "sculpture",
     "map_enabled": true,
-    "image_alt_zh": "十一面观音 · 约1000年（现行馆录） · Merton现场摄影",
-    "primary_path": "images/originals/h1544.jpg",
-    "thumbnail_path": "images/h1544-400.webp",
+    "image_alt_zh": "十一面观音全貌：六条手臂围绕直立的身体展开；Merton现场摄影",
+    "primary_path": "https://images.mertonmuseum.com/museum-notes/himalayan-art/standing/originals/h3932.jpg",
+    "thumbnail_path": "https://images.mertonmuseum.com/museum-notes/himalayan-art/standing/previews/h3932-400.webp",
     "reader_notes": [
-      "现行馆录定为约1000年，现场旧签为11世纪中期。"
-    ]
+      "现行馆录与此次重拍的展签均记约1000年；此前现场旧签记11世纪中期。"
+    ],
+    "public_label_photos": [
+      "h3939"
+    ],
+    "dimensions_display": "39.4 × 14 × 7.6厘米",
+    "catalogue_paragraphs": [
+      "这尊观音的身体很窄，六臂却向两侧舒展，头顶的面容一层层升高。近看时，平静的脸与露齿、张口的脸并不相同；同一尊像把多种表情收在了一起。"
+    ],
+    "catalogue_sections": [
+      {
+        "title": "从最下层面容看到顶端",
+        "paragraphs": [
+          {
+            "text": "馆方将十一面分述为三张平静、三张忿怒、三张惊惧呼号的脸，一张笑脸，以及最上方的阿弥陀佛。嘴唇与舌头嵌铜，冠中又有微小的阿弥陀佛；王子般的珠饰、肩披兽皮与手中念珠同时出现。",
+            "source_ids": [
+              "S41"
+            ]
+          }
+        ]
+      }
+    ],
+    "height_cm": 39.4
   },
   {
     "work_id": "w1546",
@@ -2896,14 +2936,26 @@
       "kathmandu-valley"
     ],
     "accession": "1964.370",
-    "primary_photo": "h1552",
+    "primary_photo": "h3940",
     "art_photos": [
+      "h3940",
+      "h3941",
+      "h3942",
+      "h3943",
+      "h3944",
+      "h3945",
+      "h3946",
+      "h3947",
       "h1552"
     ],
     "label_photos": [
-      "h1553"
+      "h1553",
+      "h3948"
     ],
-    "detail_photos": [],
+    "detail_photos": [
+      "h3946",
+      "h3947"
+    ],
     "tier": "focus",
     "scope": "himalayan",
     "religious_context": "Buddhist",
@@ -2950,16 +3002,29 @@
     "museum_label": "克利夫兰美术馆",
     "has_shared_frame": false,
     "default_gallery_photos": [
+      "h3940",
+      "h3946",
+      "h3947"
+    ],
+    "alternate_photos": [
+      "h3941",
+      "h3942",
+      "h3943",
+      "h3944",
+      "h3945",
       "h1552"
     ],
-    "alternate_photos": [],
     "object_type": "sculpture",
     "map_enabled": true,
-    "image_alt_zh": "四臂文殊 · 15世纪 · Merton现场摄影",
-    "primary_path": "images/originals/h1552.jpg",
-    "thumbnail_path": "images/h1552-400.webp",
+    "image_alt_zh": "四臂文殊全貌：高冠、四臂与展开的双腿；Merton现场摄影",
+    "primary_path": "https://images.mertonmuseum.com/museum-notes/himalayan-art/standing/originals/h3940.jpg",
+    "thumbnail_path": "https://images.mertonmuseum.com/museum-notes/himalayan-art/standing/previews/h3940-400.webp",
     "reader_notes": [],
-    "dimensions_display": "整体78.1 × 67.6厘米"
+    "dimensions_display": "整体78.1 × 67.6厘米",
+    "public_label_photos": [
+      "h3948"
+    ],
+    "height_cm": 78.1
   },
   {
     "work_id": "w1554",
@@ -3365,14 +3430,23 @@
       "kathmandu-valley"
     ],
     "accession": "1956.8",
-    "primary_photo": "h1565",
+    "primary_photo": "h3926",
     "art_photos": [
+      "h3926",
+      "h3927",
+      "h3928",
+      "h3929",
+      "h3930",
       "h1565"
     ],
     "label_photos": [
-      "h1566"
+      "h1566",
+      "h3931"
     ],
-    "detail_photos": [],
+    "detail_photos": [
+      "h3929",
+      "h3930"
+    ],
     "tier": "catalogue",
     "scope": "himalayan",
     "religious_context": "Buddhist",
@@ -3416,15 +3490,53 @@
     "museum_label": "克利夫兰美术馆",
     "has_shared_frame": false,
     "default_gallery_photos": [
+      "h3926",
+      "h3929",
+      "h3930"
+    ],
+    "alternate_photos": [
+      "h3927",
+      "h3928",
       "h1565"
     ],
-    "alternate_photos": [],
     "object_type": "sculpture",
     "map_enabled": true,
-    "image_alt_zh": "文殊菩萨立像 · 15世纪 · Merton现场摄影",
-    "primary_path": "images/originals/h1565.jpg",
-    "thumbnail_path": "images/h1565-400.webp",
-    "reader_notes": []
+    "image_alt_zh": "文殊菩萨立像全貌：左肩莲花上横放经书；Merton现场摄影",
+    "primary_path": "https://images.mertonmuseum.com/museum-notes/himalayan-art/standing/originals/h3926.jpg",
+    "thumbnail_path": "https://images.mertonmuseum.com/museum-notes/himalayan-art/standing/previews/h3926-400.webp",
+    "reader_notes": [],
+    "public_label_photos": [
+      "h3931"
+    ],
+    "dimensions_display": "42.4 × 16.5厘米",
+    "catalogue_paragraphs": [
+      "肩边的一朵花，让这尊安静站立的菩萨有了名字：花上横放一册经书。垂下的右手与稍稍向外的左掌之间，细小珠链贴着腰身落下，裙面上还有一行行花纹。"
+    ],
+    "catalogue_sections": [
+      {
+        "title": "莲花上的经书",
+        "paragraphs": [
+          {
+            "text": "馆方以左肩莲花上的经书识别文殊，书卷联系般若智慧。尼泊尔佛教传统还讲述文殊排去加德满都山谷湖水的故事，让智慧菩萨与人们居住的山谷有了亲近的联系。",
+            "source_ids": [
+              "S43"
+            ]
+          }
+        ]
+      },
+      {
+        "title": "从诺韦布收藏入馆",
+        "paragraphs": [
+          {
+            "text": "这尊像于1956年由Norweb夫人赠入克利夫兰美术馆，1977年参加吉美与慕尼黑的喜马拉雅艺术展。馆录另列Reedy《Himalayan Bronzes》（1997）第240页、图N279，可继续追索其研究。",
+            "source_ids": [
+              "S43"
+            ]
+          }
+        ]
+      }
+    ],
+    "height_cm": 42.4
   },
   {
     "work_id": "w1567",
@@ -4303,14 +4415,24 @@
       "central-tibet"
     ],
     "accession": "54.3098",
-    "primary_photo": "h1587",
+    "primary_photo": "h3949",
     "art_photos": [
+      "h3949",
+      "h3950",
+      "h3951",
+      "h3952",
+      "h3953",
+      "h3954",
       "h1587"
     ],
     "label_photos": [
-      "h1588"
+      "h1588",
+      "h3955"
     ],
-    "detail_photos": [],
+    "detail_photos": [
+      "h3951",
+      "h3954"
+    ],
     "tier": "focus",
     "scope": "himalayan",
     "religious_context": "Buddhist",
@@ -4327,7 +4449,7 @@
     "label_source_ids": [
       "L_h1588"
     ],
-    "materials_display": "鎏金铜、残彩、半宝石",
+    "materials_display": "鎏金铜，残存彩绘与半宝石镶嵌",
     "material_status": "reviewed",
     "reading_unit_ids": [
       "u21"
@@ -4356,17 +4478,54 @@
     "museum_label": "沃尔特斯艺术博物馆",
     "has_shared_frame": false,
     "default_gallery_photos": [
+      "h3949",
+      "h3951",
+      "h3954"
+    ],
+    "alternate_photos": [
+      "h3950",
+      "h3952",
+      "h3953",
       "h1587"
     ],
-    "alternate_photos": [],
     "object_type": "sculpture",
     "map_enabled": true,
-    "image_alt_zh": "开光与装藏的观音立像 · 约1400年 · Merton现场摄影",
-    "primary_path": "images/originals/h1587.jpg",
-    "thumbnail_path": "images/h1587-400.webp",
-    "reader_notes": [
-      "背部装藏开口与开眼仪式的解释据沃尔特斯馆方；这里的现场照片为正面。"
-    ]
+    "image_alt_zh": "观音立像全貌：垂下的手臂与肩侧莲花；Merton现场摄影",
+    "primary_path": "https://images.mertonmuseum.com/museum-notes/himalayan-art/standing/originals/h3949.jpg",
+    "thumbnail_path": "https://images.mertonmuseum.com/museum-notes/himalayan-art/standing/previews/h3949-400.webp",
+    "reader_notes": [],
+    "public_label_photos": [
+      "h3955"
+    ],
+    "dimensions_display": "像高38.7厘米，宽16.51、深8厘米；另列底座高8.5厘米",
+    "catalogue_paragraphs": [
+      "正面先看见冠上的花叶、胸前珠饰与肩边莲花。绕到背后，装饰变得疏朗，肩胛之间留着一道矩形轮廓：这也是理解佛像如何被供奉的入口。"
+    ],
+    "catalogue_sections": [
+      {
+        "title": "背后的矩形开口",
+        "paragraphs": [
+          {
+            "text": "馆方把背部开口联系到装藏：经卷等供物可置入像内，开眼等仪式则使造像成为供奉对象。新拍的背面照片清楚交代开口轮廓，内部填藏并不在这张照片中。馆方认为其风格接近加德满都山谷，可能出自在藏地工作的尼泊尔工匠。",
+            "source_ids": [
+              "S23"
+            ]
+          }
+        ]
+      },
+      {
+        "title": "福特夫妇的收藏",
+        "paragraphs": [
+          {
+            "text": "1997年，John与Berthe Ford从Ian Alsop购得此像；它参加2001—2003年《Desire and Devotion》巡展，2014年由夫妇二人赠入沃尔特斯。",
+            "source_ids": [
+              "S23"
+            ]
+          }
+        ]
+      }
+    ],
+    "height_cm": 38.7
   },
   {
     "work_id": "w1589",
@@ -7074,7 +7233,8 @@
     "metadata_basis": "photographed_label",
     "verification_status": "official_record_checked",
     "source_ids": [
-      "S32"
+      "S32",
+      "S171"
     ],
     "uncertainties": [],
     "input_group_id": "nmaa",
@@ -7118,7 +7278,36 @@
     "image_alt_zh": "从高处降下的观音 · 1000—1050年 · Merton现场摄影",
     "primary_path": "images/originals/h1677.jpg",
     "thumbnail_path": "images/h1677-400.webp",
-    "reader_notes": []
+    "reader_notes": [],
+    "dimensions_display": "82.3 × 32.1 × 21.6厘米",
+    "catalogue_paragraphs": [
+      "细长的花环垂到膝前，把伸出的右手、左肩莲花与微弯的身体连在一起。衣纹没有遮住腿部的形状；红与黑的花纹贴着金属表面，目光也会随着它们向下移动。"
+    ],
+    "catalogue_sections": [
+      {
+        "title": "金属之上的颜色",
+        "paragraphs": [
+          {
+            "text": "馆方记录为黄铜合金，嵌铜、锡，并有彩蜡、残存鎏金与颜料。不同材料赋予眼睛、嘴唇和衣服不同的光泽。馆方将它归于来自克什米尔的工匠Mati，联系西藏西部寺院的制作。",
+            "source_ids": [
+              "S171"
+            ]
+          }
+        ]
+      },
+      {
+        "title": "从旧藏到华盛顿",
+        "paragraphs": [
+          {
+            "text": "馆录追溯至20世纪60年代的新田栋一收藏；2001年，弗里尔从伦敦Rossi & Rossi购入。馆方列有1987年台北新田藏佛教铜像展览图录，以及《Paths to Perfection》第90—91页的著录。",
+            "source_ids": [
+              "S171"
+            ]
+          }
+        ]
+      }
+    ],
+    "height_cm": 82.3
   },
   {
     "work_id": "w1679",
@@ -7880,7 +8069,10 @@
         "label": "虚舟收藏中的同一件作品"
       }
     ],
-    "reader_notes": []
+    "reader_notes": [],
+    "catalogue_intro": "高冠、项链与正直站姿，使这尊佛与许多菩萨像有了相近的外观。它已失去原有双手，身份辨认还须借助相近立像；绕到背后，敞开的像身让铸造与损伤的历史显露出来。",
+    "height_cm": 123,
+    "dimensions_display": "123 × 45.7 × 27.9厘米（据收藏图录，详见虚舟作品页）"
   },
   {
     "work_id": "w1709",
@@ -10277,5 +10469,217 @@
       "s2454"
     ],
     "site_links": []
+  },
+  {
+    "work_id": "w3913",
+    "title_zh": "持莲观音",
+    "title_en": "Padmapani Lokesvara (Avalokitesvara as Lotus Holder)",
+    "date_label": "11世纪",
+    "date_start": 1000,
+    "date_end": 1099,
+    "region_ids": [
+      "guge"
+    ],
+    "accession": "1973.26",
+    "primary_photo": "h3913",
+    "art_photos": [
+      "h3913",
+      "h3914",
+      "h3915",
+      "h3916",
+      "h3917"
+    ],
+    "label_photos": [
+      "h3918"
+    ],
+    "detail_photos": [
+      "h3916",
+      "h3917"
+    ],
+    "tier": "catalogue",
+    "scope": "himalayan",
+    "religious_context": "Buddhist",
+    "editorial_notes": "",
+    "metadata_basis": "photographed_label_and_official_record",
+    "verification_status": "official_record_checked",
+    "source_ids": [
+      "S169"
+    ],
+    "uncertainties": [],
+    "input_group_id": "oberlin",
+    "public": true,
+    "scope_reason": "",
+    "label_source_ids": [],
+    "materials_display": "青铜",
+    "material_status": "reviewed",
+    "reading_unit_ids": [],
+    "chapter_ids": [
+      "c5"
+    ],
+    "exchange_extension": false,
+    "date_values_usage": "date_start/end仅用于宽年代筛选；以date_label及date_history呈现学术断代，不作为精确制作年。",
+    "date_history": [],
+    "origin_status": "style_attribution",
+    "origin_note": "馆方据造型提出西藏西部古格的风格归属；旧归属包括印度、克什米尔及Chamba。",
+    "scope_basis": "regional_tradition",
+    "style_region_ids": [
+      "guge"
+    ],
+    "research_state": "catalogued",
+    "map_associations": [
+      {
+        "place_id": "guge",
+        "relationship": "style_and_candidate_origin",
+        "certainty": "stylistic_attribution"
+      }
+    ],
+    "collection_museum_id": "oberlin",
+    "display_museum_id": "oberlin",
+    "collection_label": "奥伯林学院艾伦纪念艺术博物馆",
+    "museum_label": "艾伦纪念艺术博物馆",
+    "has_shared_frame": false,
+    "default_gallery_photos": [
+      "h3913",
+      "h3916",
+      "h3917"
+    ],
+    "alternate_photos": [
+      "h3914",
+      "h3915"
+    ],
+    "object_type": "sculpture",
+    "map_enabled": true,
+    "image_alt_zh": "持莲观音全貌：抬起的右掌、肩边莲花与修长站姿；Merton现场摄影",
+    "primary_path": "https://images.mertonmuseum.com/museum-notes/himalayan-art/standing/originals/h3913.jpg",
+    "thumbnail_path": "https://images.mertonmuseum.com/museum-notes/himalayan-art/standing/previews/h3913-400.webp",
+    "reader_notes": [],
+    "dimensions_display": "45.5 × 17 × 9.5厘米",
+    "public_label_photos": [
+      "h3918"
+    ],
+    "catalogue_paragraphs": [
+      "先看右掌，再看左肩：手掌朝向观者，莲花沿着细长的茎向上开放。冠叶、项链与裙带十分密集，露出的胸腹却保持着平缓的起伏；装饰越繁，身体的安静越清楚。"
+    ],
+    "catalogue_sections": [
+      {
+        "title": "莲花与抬起的手",
+        "paragraphs": [
+          {
+            "text": "馆方把肩披的鹿皮、冠中阿弥陀佛与莲花联系起来，辨认为持莲观音。抬起的右掌作施无畏印。馆方据造型提出古格风格的归属；这尊青铜像于1973年从纽约Doris Wiener Gallery购入。",
+            "source_ids": [
+              "S169"
+            ]
+          }
+        ]
+      }
+    ],
+    "height_cm": 45.5
+  },
+  {
+    "work_id": "w3919",
+    "title_zh": "持莲观音",
+    "title_en": "Padmapani Lokesvara (Avalokitesvara as Lotus Holder)",
+    "date_label": "13世纪",
+    "date_start": 1200,
+    "date_end": 1299,
+    "region_ids": [
+      "kathmandu-valley"
+    ],
+    "accession": "1974.22",
+    "primary_photo": "h3919",
+    "art_photos": [
+      "h3919",
+      "h3920",
+      "h3921",
+      "h3922",
+      "h3923",
+      "h3924"
+    ],
+    "label_photos": [
+      "h3925"
+    ],
+    "detail_photos": [
+      "h3922",
+      "h3924"
+    ],
+    "tier": "catalogue",
+    "scope": "himalayan",
+    "religious_context": "Buddhist",
+    "editorial_notes": "",
+    "metadata_basis": "photographed_label_and_official_record",
+    "verification_status": "official_record_checked",
+    "source_ids": [
+      "S170"
+    ],
+    "uncertainties": [],
+    "input_group_id": "oberlin",
+    "public": true,
+    "scope_reason": "",
+    "label_source_ids": [],
+    "materials_display": "鎏金金属（铜？），宝石镶嵌",
+    "material_status": "reviewed",
+    "reading_unit_ids": [],
+    "chapter_ids": [
+      "c3"
+    ],
+    "exchange_extension": false,
+    "date_values_usage": "date_start/end仅用于宽年代筛选；以date_label及date_history呈现学术断代，不作为精确制作年。",
+    "date_history": [],
+    "origin_status": "region_only",
+    "origin_note": "按照片展签的地域／风格归属登记；不是完整来源史。",
+    "scope_basis": "regional_tradition",
+    "style_region_ids": [],
+    "research_state": "catalogued",
+    "map_associations": [
+      {
+        "place_id": "kathmandu-valley",
+        "relationship": "regional_attribution",
+        "certainty": "regional_only"
+      }
+    ],
+    "collection_museum_id": "oberlin",
+    "display_museum_id": "oberlin",
+    "collection_label": "奥伯林学院艾伦纪念艺术博物馆",
+    "museum_label": "艾伦纪念艺术博物馆",
+    "has_shared_frame": false,
+    "default_gallery_photos": [
+      "h3919",
+      "h3922",
+      "h3924"
+    ],
+    "alternate_photos": [
+      "h3920",
+      "h3921",
+      "h3923"
+    ],
+    "object_type": "sculpture",
+    "map_enabled": true,
+    "image_alt_zh": "持莲观音全貌：身体的重心向一侧移动，双足完整可见；Merton现场摄影",
+    "primary_path": "https://images.mertonmuseum.com/museum-notes/himalayan-art/standing/originals/h3919.jpg",
+    "thumbnail_path": "https://images.mertonmuseum.com/museum-notes/himalayan-art/standing/previews/h3919-400.webp",
+    "reader_notes": [
+      "馆方材料栏作“鎏金金属（铜？），宝石镶嵌”，铜材质的问号予以保留。"
+    ],
+    "dimensions_display": "高74.2厘米",
+    "public_label_photos": [
+      "h3925"
+    ],
+    "catalogue_paragraphs": [
+      "从胸肩往下看，腰身向一侧收束，髋部又转向另一侧；一条腿承担重量，另一条腿稍稍放松。相较于近旁11世纪观音的直立，这尊像像是把一小段舞姿留在了金属里。"
+    ],
+    "catalogue_sections": [
+      {
+        "title": "身体的三次转折",
+        "paragraphs": [
+          {
+            "text": "馆方将这种肩颈、腰髋与腿部相应倾斜的姿态称为三屈式，并联系马拉时期加德满都山谷的尼瓦尔金属工艺。右手向下施愿，左手原握的莲茎已经缺失，莲花仍留在肩边。馆方依据同类作品辨认观音；这尊像由Paul F. Walter于1974年赠馆。",
+            "source_ids": [
+              "S170"
+            ]
+          }
+        ]
+      }
+    ],
+    "height_cm": 74.2
   }
 ]

@@ -1118,8 +1118,8 @@
           "certainty": "regional_only"
         }
       ],
-      "primary_photo": "h1544",
-      "thumbnail_path": "images/h1544-400.webp",
+      "primary_photo": "h3932",
+      "thumbnail_path": "https://images.mertonmuseum.com/museum-notes/himalayan-art/standing/previews/h3932-400.webp",
       "chapter_ids": [
         "c1"
       ],
@@ -1248,8 +1248,8 @@
           "certainty": "regional_only"
         }
       ],
-      "primary_photo": "h1552",
-      "thumbnail_path": "images/h1552-400.webp",
+      "primary_photo": "h3940",
+      "thumbnail_path": "https://images.mertonmuseum.com/museum-notes/himalayan-art/standing/previews/h3940-400.webp",
       "chapter_ids": [
         "c3"
       ],
@@ -1452,8 +1452,8 @@
           "certainty": "regional_only"
         }
       ],
-      "primary_photo": "h1565",
-      "thumbnail_path": "images/h1565-400.webp",
+      "primary_photo": "h3926",
+      "thumbnail_path": "https://images.mertonmuseum.com/museum-notes/himalayan-art/standing/previews/h3926-400.webp",
       "chapter_ids": [
         "c3"
       ],
@@ -1842,13 +1842,13 @@
           "certainty": "regional_only"
         }
       ],
-      "primary_photo": "h1587",
-      "thumbnail_path": "images/h1587-400.webp",
+      "primary_photo": "h3949",
+      "thumbnail_path": "https://images.mertonmuseum.com/museum-notes/himalayan-art/standing/previews/h3949-400.webp",
       "chapter_ids": [
         "c6"
       ],
       "collection": "沃尔特斯艺术博物馆",
-      "search": "开光与装藏的观音立像 Bodhisattva Avalokiteshvara 54.3098 鎏金铜、残彩、半宝石 沃尔特斯艺术博物馆 沃尔特斯艺术博物馆",
+      "search": "开光与装藏的观音立像 Bodhisattva Avalokiteshvara 54.3098 鎏金铜，残存彩绘与半宝石镶嵌 沃尔特斯艺术博物馆 沃尔特斯艺术博物馆",
       "material": "金属",
       "theme": "观音",
       "reading_unit_ids": [
@@ -4230,6 +4230,68 @@
       "material": "金属",
       "theme": "其他尊神与人物",
       "reading_unit_ids": []
+    },
+    {
+      "work_id": "w3913",
+      "title_zh": "持莲观音",
+      "title_en": "Padmapani Lokesvara (Avalokitesvara as Lotus Holder)",
+      "date_start": 1000,
+      "date_end": 1099,
+      "date_label": "11世纪",
+      "region_ids": [
+        "guge"
+      ],
+      "display_museum_id": "oberlin",
+      "collection_museum_id": "oberlin",
+      "map_enabled": true,
+      "map_associations": [
+        {
+          "place_id": "guge",
+          "relationship": "style_and_candidate_origin",
+          "certainty": "stylistic_attribution"
+        }
+      ],
+      "primary_photo": "h3913",
+      "thumbnail_path": "https://images.mertonmuseum.com/museum-notes/himalayan-art/standing/previews/h3913-400.webp",
+      "chapter_ids": [
+        "c5"
+      ],
+      "collection": "奥伯林学院艾伦纪念艺术博物馆",
+      "search": "持莲观音 Padmapani Lokesvara (Avalokitesvara as Lotus Holder) 1973.26 青铜 奥伯林学院艾伦纪念艺术博物馆 艾伦纪念艺术博物馆",
+      "material": "金属",
+      "theme": "观音",
+      "reading_unit_ids": []
+    },
+    {
+      "work_id": "w3919",
+      "title_zh": "持莲观音",
+      "title_en": "Padmapani Lokesvara (Avalokitesvara as Lotus Holder)",
+      "date_start": 1200,
+      "date_end": 1299,
+      "date_label": "13世纪",
+      "region_ids": [
+        "kathmandu-valley"
+      ],
+      "display_museum_id": "oberlin",
+      "collection_museum_id": "oberlin",
+      "map_enabled": true,
+      "map_associations": [
+        {
+          "place_id": "kathmandu-valley",
+          "relationship": "regional_attribution",
+          "certainty": "regional_only"
+        }
+      ],
+      "primary_photo": "h3919",
+      "thumbnail_path": "https://images.mertonmuseum.com/museum-notes/himalayan-art/standing/previews/h3919-400.webp",
+      "chapter_ids": [
+        "c3"
+      ],
+      "collection": "奥伯林学院艾伦纪念艺术博物馆",
+      "search": "持莲观音 Padmapani Lokesvara (Avalokitesvara as Lotus Holder) 1974.22 鎏金金属（铜？），宝石镶嵌 奥伯林学院艾伦纪念艺术博物馆 艾伦纪念艺术博物馆",
+      "material": "金属",
+      "theme": "观音",
+      "reading_unit_ids": []
     }
   ],
   "external_works": {
@@ -5063,6 +5125,16 @@
       "longitude": -98.482,
       "url": "https://www.samuseum.org/",
       "coordinates_precision": "institution_navigation"
+    },
+    {
+      "museum_id": "oberlin",
+      "label_zh": "艾伦纪念艺术博物馆",
+      "name_en": "Allen Memorial Art Museum, Oberlin College",
+      "city": "奥伯林",
+      "latitude": 41.293714,
+      "longitude": -82.216782,
+      "url": "https://amam.oberlin.edu/",
+      "coordinate_source": "https://commons.wikimedia.org/wiki/Category:Allen_Memorial_Art_Museum"
     }
   ]
 }

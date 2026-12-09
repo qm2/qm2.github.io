@@ -73,7 +73,8 @@
   const regionName=id=>groupsBy.get(id)?.label || places.find(p=>p.place_id===id)?.label_zh || id;
   const names=new Map(data.museums.map(m=>[m.museum_id,m.label_zh]));
   const es=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
-  let state={}, timer;
+  let state={}, timer, expanded=false, renderedState="";
+  const RESULT_LIMIT=8;
   const fromURL=()=>{
    const q=new URLSearchParams(location.search);state=Object.fromEntries(q);
    if(!['regions','museums','collections'].includes(state.view))state.view=state.museum?'museums':state.collection?'collections':'regions';
@@ -100,6 +101,8 @@
   const change=patch=>{state={...state,...patch};if(patch.region&&parentGroup(patch.region)?.extension)state.ext='1';writeURL();render();};
   const mini=w=>`<a class="ha-mini" href="${es(w.work_id)}/"><img src="${es(w.thumbnail_path || `images/${w.primary_photo}-400.webp`)}" width="70" height="100" loading="lazy" alt="${es(w.title_zh)}"><span>${es(w.title_zh)}<small>${es(w.date_label)}</small></span></a>`;
   function render(){
+   const signature=JSON.stringify(Object.entries(state).sort());
+   if(signature!==renderedState){expanded=false;renderedState=signature;}
    const selected=ws.filter(w=>matches(w)), ids=new Set(selected.map(w=>w.work_id));
    for(const [k,id] of [['q','search'],['museum','museum'],['period','period'],['material','material'],['theme','theme']])$('#ha-'+id).value=state[k]||'';
    const group=parentGroup(state.region), child=$('#ha-place');
@@ -126,7 +129,12 @@
    const active=Object.entries(state).some(([k,v])=>v&&!['view','ext'].includes(k));
    $('#ha-map-result').hidden=!active;
    $('#ha-count').textContent=selected.length+' / '+ws.length+' 条记录'+(selected.length===0?' · 没有符合条件的作品':'');
-   $('#ha-matches').innerHTML=selected.slice(0,8).map(mini).join('');
+   const visible=expanded?selected:selected.slice(0,RESULT_LIMIT);
+   $('#ha-matches').innerHTML=visible.map(mini).join('');
+   $('#ha-visible-count').textContent='已显示 '+visible.length+' / 共 '+selected.length+' 件';
+   const more=$('#ha-show-all');more.hidden=selected.length<=RESULT_LIMIT;
+   more.textContent=expanded?'收起至前 '+RESULT_LIMIT+' 件':'展开全部 '+selected.length+' 件';
+   more.setAttribute('aria-expanded',String(expanded));
    const readings=data.units.filter(u=>u.works.some(k=>ids.has(k)));
    $('#ha-readings-result').innerHTML=readings.length?'<p>相关细读</p>'+readings.map(u=>`<a href="${es(u.id)}/">${es(u.title)} →</a>`).join(''):'';
    $$('.ha-record').forEach(el=>el.hidden=!ids.has(el.dataset.work));$('#ha-empty').hidden=selected.length!==0;
@@ -149,6 +157,7 @@
   $('#ha-place').addEventListener('change',ev=>change({region:ev.target.value || parentGroup(state.region)?.id || '',work:'',view:'regions'}));
   for(const k of ['museum','period','material','theme'])$('#ha-'+k).addEventListener('change',ev=>change({[k]:ev.target.value,work:''}));
   $('#ha-search').addEventListener('input',ev=>{clearTimeout(timer);const q=ev.target.value;timer=setTimeout(()=>change({q,work:''}),180);});
+  $('#ha-show-all').addEventListener('click',()=>{expanded=!expanded;render();if(!expanded)$('#ha-map-result').scrollIntoView({block:'start'});});
   $('#ha-open-catalogue').addEventListener('click',()=>$('#ha-catalogue').open=true);
   const revealHash=()=>{if(location.hash&&$(location.hash)?.classList.contains('ha-record'))$('#ha-catalogue').open=true;};
   window.addEventListener('popstate',()=>{clearTimeout(timer);fromURL();render();revealHash();});window.addEventListener('hashchange',revealHash);

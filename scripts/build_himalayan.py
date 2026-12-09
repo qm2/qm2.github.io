@@ -7,6 +7,7 @@ from concurrent.futures import ThreadPoolExecutor
 from PIL import Image, ImageOps
 from build_homer import LIGHTBOX
 from museum_assets import asset_url, sama_media
+from himalayan_favorites import build_favorites
 from himalayan_learning import navigation as learning_nav, backlinks as learning_backlinks, build_learning
 ROOT=Path(__file__).resolve().parents[1]
 BASE=ROOT/'museum-notes/himalayan-art'
@@ -16,7 +17,7 @@ def build(base=BASE, integrate=True):
     dump=lambda n,d:(base/'data'/f'{n}.json').write_text(json.dumps(d,ensure_ascii=False,indent=2)+'\n')
     records=read('works'); works=[w for w in records if w.get('himalayan_default_inclusion',True)]
     by={w['work_id']:w for w in records}; units=read('reading_units'); ub={u['unit_id']:u for u in units}
-    aliases=read('work_aliases'); topic_links=read('topic_links')
+    aliases=read('work_aliases'); topic_links=read('topic_links'); standing=read('favorites'); remote_media=read('standing_media')
     chapters=read('chapters'); places=read('places'); pb={p['place_id']:p for p in places}; museums=read('museums'); mb={m['museum_id']:m for m in museums}
     sources={s['source_id']:s for s in read('sources')}; photos=read('photos'); caps=read('photo_captions')
     introduction=read('introduction'); visits=read('visits'); updates=read('updates'); history=read('history'); crops=read('photo_crops')
@@ -49,6 +50,7 @@ def build(base=BASE, integrate=True):
     assert all(old not in by and target in by for old,target in aliases.items())
     def derive(p):
         n=p['photo_id']
+        if p.get('remote_media'):return n,remote_media[p['remote_media']]
         if p.get('remote_asset'):return n,sama_media()[p['remote_asset']]
         src=base/'images/originals'/f'{n}.jpg'
         im=ImageOps.exif_transpose(Image.open(src)).convert('RGB'); variants=[]
@@ -143,14 +145,14 @@ def build(base=BASE, integrate=True):
         body+=gallery(w) if wid=='w1692' else fig(photo,caption(w),'../',True)
         us=[ub[u] for u in w['reading_unit_ids'] if u in ub]
         if us:
-            body+='<div class="ha-prose"><p>'+e('；'.join(us[0]['look_for'][:2]))+'。</p><p>'+' · '.join(f'<a href="../{u["unit_id"]}/">细读：{e(u["title_zh"])} →</a>' for u in us)+'</p></div>'
+            body+='<div class="ha-prose"><p>'+e(w.get('catalogue_intro') or '；'.join(us[0]['look_for'][:2])+'。')+'</p><p>'+' · '.join(f'<a href="../{u["unit_id"]}/">细读：{e(u["title_zh"])} →</a>' for u in us)+'</p></div>'
         maplink=f'<p><a href="../?work={wid}#places">在地图中看相关地区 →</a></p>' if w.get('himalayan_default_inclusion',True) else ''
         if w.get('catalogue_paragraphs'):body+='<div class="ha-prose">'+''.join('<p>'+e(t)+'</p>' for t in w['catalogue_paragraphs'])+research_sections(w.get('catalogue_sections',[]),w['source_ids'])+'</div>'
         body+=notes(w)+(gallery(w) if wid!='w1692' else '')+f'<section class="ha-section ha-prose"><h2>作品资料</h2>{facts(w)}{links(w)}{maplink}</section>'
         # Independent labels are explicitly private in the supplied photo manifest.
         if w.get('public_label_photos'):body+='<details class="ha-prose" id="labels"><summary>现场展签</summary>'+''.join(fig(n,caps[n],'../') for n in w['public_label_photos'])+'</details>'
         elif w['label_photos']:body+='<details class="ha-prose"><summary>现场资料</summary><p>基本资料依据现场展签整理。'+e(w['title_en'])+(('；馆藏号 '+w['accession']) if w.get('accession') else '')+'。</p>'+notes(w)+'</details>'
-        others=[n for n in w['art_photos'] if n!=photo]
+        others=[n for n in w['art_photos'] if n!=photo and n not in w['detail_photos']]
         if others:body+='<details class="ha-alternates"><summary>其他现场视角</summary><div class="ha-plates">'+''.join(fig(n,caps.get(n,w['title_zh']+' · 另一张现场照片'),'../') for n in others)+'</div></details>'
         observations=[v for v in visits if v['work_id']==wid and v.get('public',False) and has_visit_note(v)]
         if observations:
@@ -167,6 +169,7 @@ def build(base=BASE, integrate=True):
                 body+='</article>'
             body+='</section>'
         if wid in pala_ids:body+=f'<p class="ha-prose"><a href="../../pala-stone/{wid}/">新照片与细读：帕拉黑石造像 →</a></p>'
+        if wid in {x['work_id'] for x in standing['main']}:body+='<p class="ha-prose ha-note"><a href="../favorites/#'+wid+'">回到精选：雪域庄严 →</a></p>'
         body+=history_links(wid)+refs(w['source_ids']);write(wid,w['title_zh'],body,photo)
     # Stable aliases retain old URLs without creating another work or photo record.
     for old,target in aliases.items():
@@ -307,7 +310,7 @@ def build(base=BASE, integrate=True):
             for i,m in enumerate(mids):maphtml+=f'<a href="?{("museum" if mode=="museums" else "collection")}={m["museum_id"]}#places" data-{("museum" if mode=="museums" else "collection")}="{m["museum_id"]}">{str(i+1)+" · " if mode=="museums" else ""}{e(m["label_zh"])}</a>'
             maphtml+=f'<a href="?{("museum" if mode=="museums" else "collection")}=unknown#places" data-{("museum" if mode=="museums" else "collection")}="unknown">'+('展出地点未详' if mode=='museums' else '私人收藏／机构未详')+'</a>'
         maphtml+='</nav>'
-    maphtml+='</div><p id="ha-map-status" class="ha-note" role="status"></p><div class="ha-filters" hidden><label>搜索<input id="ha-search" type="search" placeholder="题名、馆名、馆藏号"></label>'+select('region','大区域',[(g['id'],g.get('filter_label',g['label'])) for g in groups])+'<label id="ha-place-label" hidden>相关地区／寺院<select id="ha-place" aria-describedby="ha-map-status"><option value="">全部关联地点</option></select></label>'+select('museum','观看机构',[(m['museum_id'],m['label_zh']) for m in museums if any(w.get('display_museum_id')==m['museum_id'] for w in works)]+[('unknown','地点未详')])+select('period','年代',[('0,799','9世纪以前'),('800,1199','9—12世纪'),('1200,1499','13—15世纪'),('1500,2099','16世纪以后'),('unknown','年代未详')])+select('material','材料',[(v,v) for v in sorted({c['material'] for c in client})])+select('theme','题材',[(v,v) for v in sorted({c['theme'] for c in client})])+'<label class="ha-checkbox"><input id="ha-unknown" type="checkbox" checked> 包含年代未定</label><button type="button" data-reset>清除筛选</button></div><div id="ha-map-result" hidden><p id="ha-count" role="status"></p><div id="ha-matches" class="ha-mini-grid"></div><div id="ha-readings-result"></div><p><a href="#catalogue" id="ha-open-catalogue">查看全部筛选结果 ↓</a></p></div><noscript><p>可通过下方章节与完整目录阅读全部作品；地图中的地区名称提供地理参照。</p></noscript></section>'
+    maphtml+='</div><p id="ha-map-status" class="ha-note" role="status"></p><div class="ha-filters" hidden><label>搜索<input id="ha-search" type="search" placeholder="题名、馆名、馆藏号"></label>'+select('region','大区域',[(g['id'],g.get('filter_label',g['label'])) for g in groups])+'<label id="ha-place-label" hidden>相关地区／寺院<select id="ha-place" aria-describedby="ha-map-status"><option value="">全部关联地点</option></select></label>'+select('museum','观看机构',[(m['museum_id'],m['label_zh']) for m in museums if any(w.get('display_museum_id')==m['museum_id'] for w in works)]+[('unknown','地点未详')])+select('period','年代',[('0,799','9世纪以前'),('800,1199','9—12世纪'),('1200,1499','13—15世纪'),('1500,2099','16世纪以后'),('unknown','年代未详')])+select('material','材料',[(v,v) for v in sorted({c['material'] for c in client})])+select('theme','题材',[(v,v) for v in sorted({c['theme'] for c in client})])+'<label class="ha-checkbox"><input id="ha-unknown" type="checkbox" checked> 包含年代未定</label><button type="button" data-reset>清除筛选</button></div><div id="ha-map-result" hidden><p id="ha-count" role="status"></p><div id="ha-matches" class="ha-mini-grid"></div><div class="ha-results-more"><p id="ha-visible-count" aria-live="polite"></p><button id="ha-show-all" type="button" aria-controls="ha-matches" aria-expanded="false" hidden>展开全部作品</button></div><div id="ha-readings-result"></div><p><a href="#catalogue" id="ha-open-catalogue">查看全部筛选结果 ↓</a></p></div><noscript><p>可通过下方章节与完整目录阅读全部作品；地图中的地区名称提供地理参照。</p></noscript></section>'
     cover=by['w1677']
     body='<nav class="breadcrumbs"><a href="../">博物馆札记</a><span>/</span><span>喜马拉雅艺术</span></nav><section class="ha-cover"><div><p class="eyebrow">HIMALAYAN ART</p><h1>喜马拉雅艺术</h1><p class="ha-subtitle">山口、河谷与神圣的形体</p><p class="ha-prose">'+e(introduction['lead'])+'</p><p><a href="#chapters">开始阅读 ↓</a> · <a href="#places">打开地域导览 ↓</a>'+(' · <a href="#recent-notes">最近札记 ↓</a>' if recent else '')+'</p></div><div>'+fig('h1677',caption(cover),high=True)+'<p class="ha-note"><a href="w1677/">封面作品资料 →</a></p></div></section>'
     epigraph=introduction['epigraph']
@@ -342,6 +345,7 @@ def build(base=BASE, integrate=True):
     body+='</div><p id="ha-empty" hidden>没有符合条件的记录。<button data-reset>清除筛选</button></p></details></section><section class="ha-section"><h2>沿着同一件作品继续读</h2><p><a href="../xuzhou/">虚舟收藏 →</a>　<a href="../densatil/">丹萨替寺造像 →</a>　<a href="../early-buddhist-art/">早期佛教艺术 →</a></p><details><summary>资料与摄影</summary><p>现场摄影：Merton。作品资料依据拍摄展签及各馆公开记录；具体来源随作品列出。地域图中的点与圆用于阅读导航，收藏机构与拍摄展馆分别记录。</p><p>作品年代及归属可能随研究更新，旧展签与现行馆录的差异保留在相应作品页。</p></details></section>'
     for old,target in external.items():body+='<p class="ha-prose" id="'+old+'" hidden><a href="'+e(target)+'">这件作品已收入永宣宫廷造像 →</a></p>'
     write('', '喜马拉雅艺术',body)
+    build_favorites(base,standing,by,mb,manifest,img,fig,shell)
     if integrate:
         home=ROOT/'museum-notes/index.html';h=home.read_text();entry='<!-- himalayan-home --><a class="issue-link" href="himalayan-art/"><img src="himalayan-art/images/h1677-900.webp" width="1280" height="1707" loading="lazy" alt="古格观音全貌，冠饰、双手与底座；Merton现场摄影" style="object-fit:contain"><div><p class="eyebrow">HIMALAYAN ART</p><h2>喜马拉雅艺术</h2><p>山口、河谷与神圣的形体。从供养铭文到曼荼罗，重新连接散见于不同博物馆的作品。</p><p class="issue-meta">'+str(len(chapters))+'章 · '+str(len(units))+'篇细读 · 地域与观看机构导览</p><span class="text-link">走进这一辑 →</span></div></a><!-- /himalayan-home -->'
         h=re.sub(r'<!-- himalayan-home -->.*?<!-- /himalayan-home -->','',h,flags=re.S)

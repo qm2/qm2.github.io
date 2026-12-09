@@ -159,3 +159,11 @@ New `/museum-notes/xiangtangshan/` unit: 24 attributed sculptures, 1 separately 
 ## South Asian art / Chola bronzes, 2026-11-23
 
 `chola-bronzes/` adds 36 viewing groups (38 sculptures), 78 personal photographs and 12 confirmed viewing museums. Six chapters, nine deity/saint stories, six comparisons, historical guide and sticky chronological navigation share structured records. The Houston Rama loan, NMAA returned/borrowed Nataraja and private loans keep ownership separate from viewing. See [topic documentation](chola-bronzes/README.md) for intake corrections and research limits. Rebuilt by `build_museum.py`; verify with `check_chola_bronzes.py` and `check_chola_browser.py`. Images remain on the existing R2 image domain, outside Git.
+
+## 新专题的编辑范本
+
+作者以《水月观音》的实际陈列体验为标杆，《雪域庄严》将这一方向落实为个人精选：一张完整封面、简短缘起、集中并排的作品照片、图下简明资料与一条观看提示，深入内容进入既有单件档案。选件由审美决定，研究深度由兴趣决定，不为地域、年代、尊格完整性补齐作品。
+
+新专题默认展示精选；藏品较多时另提供完整目录。作品只维护一个档案，以稳定ID和精选标记跨页引用。主页面不机械增加地图、时间线、分类或通史；母专题可继续承担完整收藏、历史与检索功能。只建立已有充足内容的小专题，不留空白占位。
+
+不同形制与身份可以平等陈列，完整轮廓、原图比例与手机可读性优先。折叠时文字保持正向，不旋转标题或展签文字。已完成的其他旧专题保持原样，未来按具体需求逐步调整。
