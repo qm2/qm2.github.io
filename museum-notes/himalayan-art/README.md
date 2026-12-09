@@ -141,7 +141,7 @@ u16逐件区分馆方来源与Estournel研究归属；西雅图约1360年／第�
 ## 雪域庄严 · 2026-12-08
 
 - `/himalayan-art/bronzes/`：**雪域庄严 / Sacred Splendor of the Himalayas**，副标题“喜马拉雅金铜造像 · 个人精选”。八件同等陈列，不再设立像／坐像／佛／菩萨或地域分区；主图、短看点与独立档案入口延续《水月观音》。母专题以“雪域庄严”进入。
-- `data/favorites.json` 只记录顺序、展示题名、观看提示与题诗出处；身份、材料、尺寸、主图引用 `works.json`。八件为 w1677、w1544、w3913、w3919、w1587、w1565、w1705、w1552。纳尔逊 w1530 不进入精选，原档案及总目录保留。旧 `favorites/`、`bodhisattvas/` 直接跳转新地址，保留查询参数与作品锚点，旧 `#beyond`／`#sources` 定位至 `#collection`。
+- `data/favorites.json` 只记录顺序、展示题名、观看提示与题诗出处；身份、材料、尺寸、主图引用 `works.json`。八件为 w1677、w1544、w3913、w3919、w1587、w1565、w1705、w1552。纳尔逊 w1530 不进入精选，原档案及总目录保留。按用户后续要求，旧 `favorites/`、`bodhisattvas/` 页面及生成逻辑已删除，不再保留跳转；站内入口仅指向 `bronzes/`。
 - 新作 w3913（Oberlin1973.26）、w3919（Oberlin1974.22）此前不在目录。其余四组新照片并入 w1565、w1544、w1552、w1587；u25使用同一权威作品记录，既有研究保留。
 - 43张新原片见 `photos.json` 与 `standing_media.json`，逐张核对素材包 SHA-256；原始文件名、包内相对路径、像素尺寸保留。172个公开原图及预览在R2验证。无覆盖、删除原片，无生成式改图。构建不依赖素材包或网络。
 - 本地原包：`/home/qingxi/museum/himalayan-standing-bodhisattvas-codex.zip`；工作档：同名目录；上传与验证报告：`/home/qingxi/museum/standing-bodhisattvas-assets/`。接触表、未亲见备选不发布。两次后续命名／名单要求优先于ZIP。
@@ -164,4 +164,4 @@ python3 scripts/check_himalayan_browser.py
 
 轻量精修：题记采用曾缄译《六世达赖情歌六十六首》其一，四句与《人民日报海外版》2018-03-31刊本逐字核对，署名链接至原文。个人缘起依用户定稿；展示题名只在精选配置覆盖，不修改权威作品记录。八件统一“详细资料”入口，w1705档案保留至x01、w1552档案保留至u25的既有研究链接。
 
-正式地址为 `bronzes/`，英文眉题为 HIMALAYAN BRONZES。作品配置与样式文件继续复用 `favorites.json`、`favorites.css`，不复制数据或图片。博物馆首页及母专题入口直达新地址。单独构建后运行 `python3 scripts/build_sitemap.py` 更新全站索引；旧跳转页不进入 sitemap。
+正式地址为 `bronzes/`，英文眉题为 HIMALAYAN BRONZES。作品配置与样式文件继续复用 `favorites.json`、`favorites.css`，不复制数据或图片。博物馆首页及母专题入口直达新地址。单独构建后运行 `python3 scripts/build_sitemap.py` 更新全站索引；两个旧地址不进入 sitemap。

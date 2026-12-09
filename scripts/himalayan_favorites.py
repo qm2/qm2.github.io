@@ -32,7 +32,3 @@ def build_favorites(base, selection, works, museums, manifest, img, fig, shell):
     html=html.replace('从山口与河谷，到金属、木与色彩：以亲见作品阅读喜马拉雅艺术中的供养、传承与制作。',f'{selection["title"]}：{len(selected)}件亲见的喜马拉雅金铜造像个人精选，以完整现场照片欣赏形体、冠饰与眉眼。')
     html=html.replace('<a href="../#places">地域导览</a><a href="../#catalogue">亲见目录</a>','<a href="#collection">个人精选</a><a href="../#catalogue">完整收藏</a>')
     dest=base/'bronzes';dest.mkdir(exist_ok=True);(dest/'index.html').write_text(html)
-    # Both former addresses go directly to the canonical page, retaining deep links.
-    for name in ['favorites','bodhisattvas']:
-        old=base/name;old.mkdir(exist_ok=True)
-        (old/'index.html').write_text('''<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>雪域庄严 | Merton</title><meta name="robots" content="noindex,follow"><link rel="canonical" href="https://qm2.github.io/museum-notes/himalayan-art/bronzes/"><script>const target=new URL('../bronzes/',location.href);target.search=location.search;target.hash=['#beyond','#sources'].includes(location.hash)?'#collection':location.hash;location.replace(target.href);</script><noscript><meta http-equiv="refresh" content="0;url=../bronzes/"></noscript></head><body><p>《雪域庄严》已迁至新地址。<a href="../bronzes/">进入喜马拉雅金铜造像个人精选 →</a></p></body></html>''')

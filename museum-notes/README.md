@@ -168,7 +168,7 @@ New `/museum-notes/xiangtangshan/` unit: 24 attributed sculptures, 1 separately 
 
 不同形制与身份可以平等陈列，完整轮廓、原图比例与手机可读性优先。折叠时文字保持正向，不旋转标题或展签文字。已完成的其他旧专题保持原样，未来按具体需求逐步调整。
 
-《雪域庄严》正式地址为 `/museum-notes/himalayan-art/bronzes/`，定位中世纪尼泊尔与西藏金铜造像个人精选。旧 `favorites/` 与 `bodhisattvas/` 保留跳转；作品、诗歌、照片仍由同一份数据生成。
+《雪域庄严》正式地址为 `/museum-notes/himalayan-art/bronzes/`，定位中世纪尼泊尔与西藏金铜造像个人精选。旧 `favorites/` 与 `bodhisattvas/` 已按用户要求删除，不再保留跳转；作品、诗歌、照片仍由同一份数据生成。
 
 ## Sitemap
 

@@ -66,8 +66,7 @@ with sync_playwright() as p:
    link=page.locator('#'+row['work_id']+' .hb-detail-link');href=link.get_attribute('href');link.click();assert page.url.endswith(href.lstrip('../'));page.go_back();assert '/bronzes/' in page.url
   page.goto(url+'u25/');assert 'h3940' in page.locator('main > .ha-figure img').get_attribute('src');overflow()
  for old in ['favorites','bodhisattvas']:
-  for oldhash,newhash in [('#w1705','#w1705'),('#beyond','#collection'),('#sources','#collection')]:
-   page.goto(url+old+'/?from=bookmark'+oldhash);page.wait_for_url('**/bronzes/?from=bookmark'+newhash);expect(page.locator(newhash)).to_be_visible()
+  assert page.request.get(url+old+'/').status==404,old
  assert not errors,errors;assert not bad,bad
  b.close()
-server.shutdown();print('PASS: desktop/tablet/390px, eight equal works, labels/original zoom/focus, all map modes and complete result sets, filter reset/back, Oberlin linked regions, stable objects; no console or image errors.')
+server.shutdown();print('PASS: desktop/tablet/390px, eight equal works, labels/original zoom/focus, all map modes and complete result sets, filter reset/back, Oberlin linked regions, stable objects, retired URLs return 404; no console or image errors.')
