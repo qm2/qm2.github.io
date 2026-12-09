@@ -126,7 +126,8 @@ def build(root=ROOT, objects=None, museums=None, render=None, viewer=lightbox, s
         main_aliases=''
         if extended:
             main_aliases=''.join(f'<p id="object-{n}" data-extension-target="../#object-{n}">宾大 {e(by_id[n]["accession"])} 已移入木雕主线：<a href="../#object-{n}">{e(by_id[n]["title"])} →</a></p>' for n in guide.get('main_aliases',[]))
-        return '<aside class="wrap editorial-note">'+main_aliases+''.join(f'<p id="object-{x["id"]}" data-extension-target="{prefix}{x["path"]}#object-{x["id"]}"><a href="{prefix}{x["path"]}#object-{x["id"]}">{e(x["title"])} →</a>：{e(x["reason"])}</p>' for x in guide.get('relocated',[]))+'</aside>'
+        aliases=''.join(f'<span hidden id="object-{x["id"]}" data-extension-target="{prefix}{x["path"]}#object-{x["id"]}"></span>' for x in guide.get('relocated',[]))
+        return ('<aside class="wrap editorial-note">'+main_aliases+'</aside>' if main_aliases else '')+aliases
     ending='''<section class="wrap topic-next"><h2>接着看</h2><a href="../song-liao-jin-wood/">五代至元木雕 →</a><a href="../dry-lacquer/">干漆与漆塑 →</a><a href="../yixian-luohan/">易县三彩罗汉 →</a></section>'''
     path=root/'museum-notes/water-moon-guanyin';(path/'extended').mkdir(parents=True,exist_ok=True)
     (path/'index.html').write_text(shell('水月观音',intro+poem+map_section+collection+dealer_section+extensions+relocated()+ending))
