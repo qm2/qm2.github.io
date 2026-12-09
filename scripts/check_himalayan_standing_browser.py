@@ -24,7 +24,7 @@ with sync_playwright() as p:
   assert page.locator('#large-photo').get_attribute('src').endswith(href.lstrip('../')) or page.locator('#large-photo').get_attribute('src')==href
   page.locator('#zoom-toggle').click();expect(page.locator('#zoom-toggle')).to_have_attribute('aria-pressed','true');page.keyboard.press('Escape');expect(page.locator('#art-lightbox')).to_be_hidden();expect(link).to_be_focused()
  for width in [1440,820,390]:
-  page.set_viewport_size({'width':width,'height':1000 if width>650 else 844});page.goto(url+'favorites/',wait_until='networkidle');decode('.hb-cover img');overflow();shot(f'new-{width}-hero')
+  page.set_viewport_size({'width':width,'height':1000 if width>650 else 844});page.goto(url+'bronzes/',wait_until='networkidle');decode('.hb-cover img');overflow();shot(f'new-{width}-hero')
   expect(page.locator('.hb-grid .hb-work')).to_have_count(len(selection['main']));expect(page.locator('.hb-grid .hb-work')).to_have_count(8)
   assert not page.locator('#w1530').count();assert not page.locator('#places').count()
   page.locator('#collection').scroll_into_view_if_needed();decode('.hb-grid img');page.wait_for_timeout(200);shot(f'new-{width}-collection');overflow()
@@ -61,12 +61,13 @@ with sync_playwright() as p:
    home('?region='+region+'&museum=oberlin#places');expect(page.locator('#ha-matches > a')).to_have_count(1);expect(page.locator('#ha-matches > a')).to_have_attribute('href',wid+'/')
   home('?work=w1705#places');expect(page.locator('#ha-count')).to_contain_text('1 /');assert not next(w for w in nav['works'] if w['work_id']=='w1705')['collection_museum_id']
   home('');page.locator('#topic-studies').scroll_into_view_if_needed();decode('#topic-studies img');shot(f'topic-entrance-{width}');overflow()
-  page.locator('#topic-studies a[href="favorites/"]').click();assert page.url.endswith('/favorites/')
+  page.locator('#topic-studies a[href="bronzes/"]').click();assert page.url.endswith('/bronzes/')
   for row in selection['main']:
-   link=page.locator('#'+row['work_id']+' .hb-detail-link');href=link.get_attribute('href');link.click();assert page.url.endswith(href.lstrip('../'));page.go_back();assert '/favorites/' in page.url
+   link=page.locator('#'+row['work_id']+' .hb-detail-link');href=link.get_attribute('href');link.click();assert page.url.endswith(href.lstrip('../'));page.go_back();assert '/bronzes/' in page.url
   page.goto(url+'u25/');assert 'h3940' in page.locator('main > .ha-figure img').get_attribute('src');overflow()
- for oldhash,newhash in [('#w1705','#w1705'),('#beyond','#collection')]:
-  page.goto(url+'bodhisattvas/'+oldhash);page.wait_for_url('**/favorites/'+newhash);expect(page.locator(newhash)).to_be_visible()
+ for old in ['favorites','bodhisattvas']:
+  for oldhash,newhash in [('#w1705','#w1705'),('#beyond','#collection'),('#sources','#collection')]:
+   page.goto(url+old+'/?from=bookmark'+oldhash);page.wait_for_url('**/bronzes/?from=bookmark'+newhash);expect(page.locator(newhash)).to_be_visible()
  assert not errors,errors;assert not bad,bad
  b.close()
 server.shutdown();print('PASS: desktop/tablet/390px, eight equal works, labels/original zoom/focus, all map modes and complete result sets, filter reset/back, Oberlin linked regions, stable objects; no console or image errors.')

@@ -196,3 +196,6 @@ build_van_gogh()
 
 from build_egypt import build as build_egypt
 build_egypt()
+
+from build_sitemap import build as build_sitemap
+build_sitemap()

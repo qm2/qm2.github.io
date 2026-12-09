@@ -167,3 +167,9 @@ New `/museum-notes/xiangtangshan/` unit: 24 attributed sculptures, 1 separately 
 新专题默认展示精选；藏品较多时另提供完整目录。作品只维护一个档案，以稳定ID和精选标记跨页引用。主页面不机械增加地图、时间线、分类或通史；母专题可继续承担完整收藏、历史与检索功能。只建立已有充足内容的小专题，不留空白占位。
 
 不同形制与身份可以平等陈列，完整轮廓、原图比例与手机可读性优先。折叠时文字保持正向，不旋转标题或展签文字。已完成的其他旧专题保持原样，未来按具体需求逐步调整。
+
+《雪域庄严》正式地址为 `/museum-notes/himalayan-art/bronzes/`，定位中世纪尼泊尔与西藏金铜造像个人精选。旧 `favorites/` 与 `bodhisattvas/` 保留跳转；作品、诗歌、照片仍由同一份数据生成。
+
+## Sitemap
+
+`python3 scripts/build_sitemap.py` 从已发布的博物馆 HTML 与网站首页生成根目录 `sitemap.xml`，排除跳转页、noindex 页和 canonical 指向其他地址的重复页。不推测 lastmod。`robots.txt` 提供索引入口；`build_museum.py` 全站构建末尾自动更新，单独构建专题后也运行此命令。

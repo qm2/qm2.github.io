@@ -169,7 +169,7 @@ def build(base=BASE, integrate=True):
                 body+='</article>'
             body+='</section>'
         if wid in pala_ids:body+=f'<p class="ha-prose"><a href="../../pala-stone/{wid}/">新照片与细读：帕拉黑石造像 →</a></p>'
-        if wid in {x['work_id'] for x in standing['main']}:body+='<p class="ha-prose ha-note"><a href="../favorites/#'+wid+'">回到精选：雪域庄严 →</a></p>'
+        if wid in {x['work_id'] for x in standing['main']}:body+='<p class="ha-prose ha-note"><a href="../bronzes/#'+wid+'">回到精选：雪域庄严 →</a></p>'
         body+=history_links(wid)+refs(w['source_ids']);write(wid,w['title_zh'],body,photo)
     # Stable aliases retain old URLs without creating another work or photo record.
     for old,target in aliases.items():
@@ -347,7 +347,7 @@ def build(base=BASE, integrate=True):
     write('', '喜马拉雅艺术',body)
     build_favorites(base,standing,by,mb,manifest,img,fig,shell)
     if integrate:
-        home=ROOT/'museum-notes/index.html';h=home.read_text();entry='<!-- himalayan-home --><a class="issue-link" href="himalayan-art/"><img src="himalayan-art/images/h1677-900.webp" width="1280" height="1707" loading="lazy" alt="古格观音全貌，冠饰、双手与底座；Merton现场摄影" style="object-fit:contain"><div><p class="eyebrow">HIMALAYAN ART</p><h2>喜马拉雅艺术</h2><p>山口、河谷与神圣的形体。从供养铭文到曼荼罗，重新连接散见于不同博物馆的作品。</p><p class="issue-meta">'+str(len(chapters))+'章 · '+str(len(units))+'篇细读 · 地域与观看机构导览</p><span class="text-link">走进这一辑 →</span></div></a><!-- /himalayan-home -->'
+        home=ROOT/'museum-notes/index.html';h=home.read_text();entry='<!-- himalayan-home --><article class="issue-link"><a href="himalayan-art/" aria-label="喜马拉雅艺术总览"><img src="himalayan-art/images/h1677-900.webp" width="1280" height="1707" loading="lazy" alt="古格观音全貌，冠饰、双手与底座；Merton现场摄影" style="object-fit:contain"></a><div><p class="eyebrow">HIMALAYAN ART</p><h2>喜马拉雅艺术</h2><p>山口、河谷与神圣的形体。从供养铭文到曼荼罗，重新连接散见于不同博物馆的作品。</p><p class="issue-meta">'+str(len(chapters))+'章 · '+str(len(units))+'篇细读 · 地域与观看机构导览</p><a class="text-link" href="himalayan-art/">走进这一辑 →</a><p><a href="himalayan-art/bronzes/">雪域庄严 · 金铜造像个人精选 →</a></p></div></article><!-- /himalayan-home -->'
         h=re.sub(r'<!-- himalayan-home -->.*?<!-- /himalayan-home -->','',h,flags=re.S)
         h=h.replace('<!-- early-buddhist-home -->',entry+'<!-- early-buddhist-home -->',1)
         h=re.sub(r'<li><h3>喜马拉雅艺术</h3>.*?</li>','',h);home.write_text(h)
