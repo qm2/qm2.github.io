@@ -1,0 +1,53 @@
+/* The Water-Moon notebook's paper, type, cards and viewer, with room for reliefs. */
+.marble-page .hero{gap:65px;padding-block:52px 64px}
+.marble-page .hero-image{width:100%;max-width:400px;justify-self:center}
+.marble-page .hero-image figure{margin:0}
+.marble-page .hero-image .photo-link img{height:auto;max-height:none}
+.marble-page .hero-image figcaption{line-height:1.8;font-size:12px}
+.marble-page .marble-english{font:16px/1.65 Georgia,serif;color:var(--muted);margin:0 0 25px}
+.marble-page .hero h1{font-size:clamp(46px,5.7vw,78px)}
+.marble-page .intro{font-size:15px;line-height:2;max-width:450px}
+.marble-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:52px 48px;margin-top:30px}
+.marble-page .object-card>.photo-link img{height:550px;width:100%;object-fit:contain}
+.marble-page .object-card:target{outline:none;border-color:var(--accent)}
+.marble-page .object-topline{font-size:12px;margin-bottom:10px;line-height:1.8}
+.marble-page .permalink{font-style:normal}
+.marble-page .object-body h3{font-size:26px;line-height:1.6}
+.marble-date{font-size:13px;color:var(--muted);margin:4px 0}
+.marble-page .observation{font-size:14px;line-height:1.95;margin:13px 0 21px}
+.marble-page .work-details>summary{min-height:50px;align-items:center;font-size:14px}
+.marble-page .disclosure-mark{font:20px var(--sans);flex-shrink:0;width:1em;text-align:center}
+.marble-page .disclosure-mark::after{content:'＋'}
+.marble-page details[open]>summary>.disclosure-mark::after{content:'−'}
+.marble-notes{font-size:15px;line-height:2;overflow-wrap:break-word;padding-bottom:20px}
+.marble-facts{font-size:13px;line-height:1.9;padding-block:14px;border-bottom:1px solid var(--line)}
+.marble-facts>div{grid-template-columns:2em minmax(0,1fr);gap:14px;margin-bottom:5px}
+.marble-reading{margin-block:28px 34px}
+.marble-reading h4,.marble-sources h4{font:500 21px/1.65 var(--serif);margin:0 0 14px}
+.marble-reading>p{margin:0 0 17px}
+.marble-reading .marble-citation{font-size:11px;color:var(--accent);line-height:1.9;margin-top:-4px}
+.marble-photos{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px 16px;margin-top:22px;align-items:start}
+.marble-photos figure{margin:0;min-width:0}
+.marble-photos .photo-link img{height:330px;width:100%;object-fit:contain}
+.marble-photos figure:only-child{grid-column:1/-1}
+.marble-photos figure:only-child .photo-link img{height:auto;max-height:580px}
+.marble-photos figcaption{font-size:11px;line-height:1.8;color:var(--muted);margin-top:8px}
+.marble-supplement{margin:24px 0}
+.marble-supplement>summary{min-height:48px;align-items:center;font-size:13px}
+.marble-supplement .marble-photos{grid-template-columns:1fr;margin-top:8px}
+.marble-supplement .photo-link img{height:auto;max-height:none}
+.marble-quotation{margin:25px 0;border-left:2px solid #b09779;padding-left:20px}
+.marble-quotation blockquote{margin:0;font:500 26px/1.9 var(--serif);letter-spacing:.12em}
+.marble-quotation figcaption{font-size:12px;color:var(--muted);margin-top:10px}
+.marble-sources{border-top:1px solid var(--line);padding-top:20px;font-size:12px;line-height:1.9;color:var(--muted)}
+.marble-sources h4{font-size:17px;color:var(--ink)}
+.marble-sources ol{padding-left:20px}
+.marble-sources li{padding:4px 0 12px;scroll-margin-top:28px}
+.marble-sources li p{margin:5px 0 0}
+.marble-sources a{overflow-wrap:anywhere}
+.marble-record-notes{border-left:1px solid var(--line);padding-left:14px}
+.marble-related{border-top:1px solid var(--line);padding-top:14px;font-size:12px;line-height:2.1;color:var(--accent)}
+.marble-related>p:first-child{color:var(--muted);margin:0 0 8px}
+.marble-page .site-header nav a{display:inline}
+@media(max-width:1050px){.marble-grid{gap:42px 28px}.marble-page .hero{gap:35px}.marble-page .object-card>.photo-link img{height:440px}.marble-photos{grid-template-columns:1fr}.marble-photos .photo-link img{height:auto;max-height:550px}}
+@media(max-width:650px){.marble-page .hero{padding-block:32px 40px;gap:30px}.marble-page .hero-image{max-width:380px}.marble-page .marble-english{font-size:14px}.marble-page .site-header nav{gap:15px}.marble-page .site-header nav a{font-size:11px}.marble-grid{grid-template-columns:1fr;gap:42px;margin-top:24px}.marble-page .object-card>.photo-link img{height:auto;max-height:570px}.marble-page .object-body h3{font-size:25px}.marble-notes{font-size:15px}.marble-photos .photo-link img,.marble-photos figure:only-child .photo-link img{height:auto;max-height:none}.marble-reading h4{font-size:21px}.marble-page .collection-heading>p{margin-bottom:0}}

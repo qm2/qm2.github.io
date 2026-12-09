@@ -59,7 +59,7 @@
     document.querySelectorAll('.photo-link').forEach(link => link.addEventListener('click', event => {
       if (event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
       event.preventDefault();
-      large.src = link.href;
+      large.src = link.dataset.full || link.href;
       large.alt = link.querySelector('img').alt;
       document.querySelector('#lightbox-caption').textContent = link.dataset.caption;
       document.querySelector('#original-link').href = link.href;

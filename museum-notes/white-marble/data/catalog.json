@@ -1,0 +1,1169 @@
+[
+  {
+    "slug": "cleveland-fang",
+    "title": "北齐无量寿佛与房玄龄莲座",
+    "museum": "克利夫兰美术馆",
+    "accession": "1915.334.1 / 1915.334.2",
+    "date": "北齐约570年代；唐647年",
+    "cover": "3967",
+    "photos": [
+      "3967",
+      "IMG_4310",
+      "IMG_4311",
+      "IMG_4312",
+      "IMG_4313",
+      "IMG_7527",
+      "IMG_7528",
+      "IMG_7529"
+    ],
+    "labels": [
+      "3968"
+    ],
+    "featured": true,
+    "material": "大理石",
+    "region": "中国",
+    "dimensions": "佛像高110、宽66.1厘米；莲座高66厘米",
+    "related": [
+      "nelson-buddha",
+      "shanxi-foguang"
+    ],
+    "notes": [
+      "莲座铭文尚缺可逐字核对的完整录文；这里采用馆方内容解释，不据现场照片补写原文。"
+    ],
+    "sources": [
+      {
+        "id": "buddha",
+        "title": "克利夫兰｜无量寿佛，1915.334.1",
+        "url": "https://www.clevelandart.org/art/1915.334.1",
+        "note": "",
+        "status": "read"
+      },
+      {
+        "id": "pedestal",
+        "title": "克利夫兰｜房玄龄莲座，1915.334.2",
+        "url": "https://www.clevelandart.org/art/1915.334.2",
+        "note": "",
+        "status": "read"
+      },
+      {
+        "id": "sizer",
+        "title": "Theodore Sizer，1925",
+        "url": "https://www.jstor.org/stable/25136823",
+        "note": "“A Note on Two Pieces of Chinese Sculpture in the Worcester R. Warner Collection”，馆刊12(2)，23—26页；本件见25页及封面。书目与对象对应据馆方，全文待读。",
+        "status": "bibliography"
+      },
+      {
+        "id": "ho",
+        "title": "何惠鉴，Three Seated Stone Buddhas，1966",
+        "url": "https://www.jstor.org/stable/25152098",
+        "note": "馆刊53(4)，83—102页；本件见85—85a页，图见83页。馆方所列延伸阅读。",
+        "status": "bibliography"
+      }
+    ],
+    "observation": "宽阔的佛身之下，一方莲座留下了唐代宰相为家人造像的故事。",
+    "sections": [
+      {
+        "title": "佛身与莲座，两个时代的相遇",
+        "paragraphs": [
+          "从正面看，佛的肩、胸与展开的双膝构成了很稳的轮廓。衣纹细得像绳，贴着胸腹一层层弯下去；转到背后，同样的线条仍在延续。雕刻并没有用繁密的衣褶削弱身体的分量，反而让这份沉静更清楚。",
+          "馆方将佛身定为北齐约570年代，称为无量寿佛；下方莲座则刻于唐代647年。两者并非原配。莲座上的垂衣纹样和仰覆莲瓣，使这次后来的组合看起来相当自然，却也容易让人忽略中间相隔的数十年。"
+        ],
+        "sources": [
+          "buddha",
+          "pedestal"
+        ],
+        "photos": [
+          "IMG_7527",
+          "IMG_7528",
+          "IMG_7529"
+        ]
+      },
+      {
+        "title": "房玄龄的愿望",
+        "paragraphs": [
+          "莲座把观看带向一个有名有姓的家庭。克利夫兰的解释将这次造像供养联系到梁国公房玄龄：他为次子与儿媳高阳公主祈福。馆方依据图像与铭文判断，座上原来更可能是一尊释迦牟尼，而不是今天与它组合的无量寿佛。",
+          "先沿莲座束腰看一圈：站立人物与建筑形象被分置在小龛中，上层衣缘与下层莲瓣又把这些画面围合起来。这里的莲花不只是装饰；它托起佛身，也容纳供养人的祈愿，让一件宗教器物与唐代家庭生活有了具体的联系。"
+        ],
+        "sources": [
+          "pedestal"
+        ],
+        "photos": [
+          "IMG_4310",
+          "IMG_4311",
+          "IMG_4312",
+          "IMG_4313"
+        ]
+      },
+      {
+        "title": "在克利夫兰被重新观看",
+        "paragraphs": [
+          "佛与座均于1915年由Worcester R. Warner捐入克利夫兰，1916年参加开馆展。1925年Sizer已讨论这组收藏，1966年何惠鉴又将佛像纳入三尊石佛的研究。早期出版、后来重新分辨的年代与尊格，使它不只是一件静止的展品，也是一段不断被重读的艺术史。"
+        ],
+        "sources": [
+          "buddha",
+          "pedestal"
+        ],
+        "photos": []
+      }
+    ]
+  },
+  {
+    "slug": "shanxi-foguang",
+    "title": "佛光寺白石释迦坐像",
+    "museum": "山西博物院",
+    "accession": "",
+    "date": "唐代（618—907年）",
+    "cover": "3994",
+    "photos": [
+      "3994"
+    ],
+    "labels": [
+      "3995"
+    ],
+    "featured": true,
+    "material": "白色大理石",
+    "region": "山西五台山佛光寺；展签记由佛光寺文管所征集",
+    "dimensions": "",
+    "related": [
+      "freer-tang",
+      "cleveland-fang"
+    ],
+    "notes": [
+      "展签采用“唐”，右上NO.5018在导览设备符号旁，暂不作为馆藏号。梁思成文章及Gillman讨论采用752年；五台山景区资料引另一段题记作745年。两种录文与像、座的具体对应仍待拓片及原报告复核。"
+    ],
+    "sources": [
+      {
+        "id": "liang",
+        "title": "梁思成｜记五台山佛光寺的建筑（转载）",
+        "url": "https://www.thepaper.cn/newsDetail_forward_10143234",
+        "note": "所读为文章转载，重点为石像与须弥座段落。",
+        "status": "read"
+      },
+      {
+        "id": "gillman",
+        "title": "Derek Gillman，1996｜佛光寺白石像的比较研究",
+        "url": "https://www.shin-ibs.edu/documents/bForum/v4/v4.pdf#page=110",
+        "note": "“General Munthe’s Chinese Buddhist Sculpture: An Embarrassment of Riches?”，The Buddhist Forum IV，第107—109页及注53—56。",
+        "status": "read"
+      },
+      {
+        "id": "wutai",
+        "title": "五台山风景名胜区资料｜唐代石雕佛",
+        "url": "https://m.wtsykfwzx.com/ztzl_show.aspx?id=77",
+        "note": "这一介绍采用745年；与梁思成文中的752年有异。",
+        "status": "read"
+      }
+    ],
+    "observation": "衣袍越过双膝，仿佛一块厚重的织物铺在石座上。",
+    "sections": [
+      {
+        "title": "让衣袍带着目光走",
+        "paragraphs": [
+          "先看胸前的小结，再顺着衣缘向下：衣袍跨过腹部，铺上膝头，最后在座前分成几道宽大的下垂褶。脸颊与身体都有厚实的分量，衣纹却留出了深浅不一的阴影。它与北齐坐佛的细线衣褶很不一样，石头在这里更接近一件可以翻折、垂落的织物。"
+        ],
+        "sources": [],
+        "photos": []
+      },
+      {
+        "title": "梁思成见过的石像",
+        "paragraphs": [
+          "1937年调查佛光寺时，梁思成除了记录唐代木构与彩塑，也注意到殿内的白石释迦。他写到胸前衣带的结、覆盖须弥座的衣袍，并据座上题记记为天宝十一载（752年）、比丘融山等造。这段记录让眼前的像与一次具体的古建筑调查相接：它原本是寺院里长期供奉的像，后来才进入博物馆展厅。",
+          "无垢净光塔是理解这批白石造像的另一条线索。Gillman援引调查资料指出，1950年在塔址发现了罗汉、天王、力士等白石像，并用它们与这尊坐佛作比较。那一批出土像与早已在寺内被记录的坐佛，需要分开叙述；不能把1950年发现直接当作本尊的发现日期。"
+        ],
+        "sources": [
+          "liang",
+          "gillman"
+        ],
+        "photos": []
+      }
+    ]
+  },
+  {
+    "slug": "freer-double-pensive",
+    "title": "双思惟菩萨造像碑",
+    "museum": "弗里尔美术馆",
+    "accession": "F1913.27",
+    "date": "565年；1516年重供",
+    "cover": "3974",
+    "photos": [
+      "3974",
+      "3972",
+      "3973"
+    ],
+    "labels": [
+      "3975",
+      "3976"
+    ],
+    "featured": true,
+    "material": "大理石，残存彩绘",
+    "region": "河北曲阳",
+    "dimensions": "95.1 × 60.6 × 35.4厘米",
+    "related": [
+      "freer-pensive",
+      "nelson-pensive",
+      "cleveland-stele"
+    ],
+    "notes": [
+      "北齐题记采用论文释文的节引；1516年重供的时间与位置据馆方说明，尚不在此刊出完整录文。"
+    ],
+    "sources": [
+      {
+        "id": "museum",
+        "title": "馆方藏品记录",
+        "url": "https://asia-archive.si.edu/object/F1913.27/",
+        "note": "",
+        "status": "read"
+      },
+      {
+        "id": "tsiang",
+        "title": "Katherine R. Tsiang，2008｜Resolve to Become a Buddha",
+        "url": "https://www.academia.edu/79086511/Resolve_to_Become_a_Buddha_Chengfo_Changing_Aspirations_and_Imagery_in_Sixth_Century_Chinese_Buddhism",
+        "note": "Early Medieval China 13–14.2，重点见129页图4及156页铭文、注53。",
+        "status": "read"
+      }
+    ],
+    "observation": "两尊菩萨一同沉思；碑背的发愿却向更广阔的人群展开。",
+    "existing_record": "../images-and-vows/atlas/#work-museum-1848",
+    "sections": [
+      {
+        "title": "树下的两个人",
+        "paragraphs": [
+          "两尊菩萨并排坐着，各有一手靠近面颊。树干向上生长，枝叶围出透空的背屏；再向上，飞天、龙与小塔把视线引向高处。最下方的力士、狮子和香炉又将这片繁密的世界稳稳托住。主尊的动作很小，围绕他们的空间却充满运动。馆方把这对思惟像解释为可能的弥勒菩萨，等待来到人间成佛。"
+        ],
+        "sources": [
+          "museum"
+        ],
+        "photos": [
+          "3974",
+          "3972"
+        ]
+      },
+      {
+        "title": "一块碑，两次供养",
+        "paragraphs": [
+          "碑背记着两次相隔近千年的供养：北齐565年的造像，以及明代1516年的重新奉献。Tsiang所引北齐题记，将曲阳县刘村邑众、师僧、父母、皇帝与先亡者放在同一祈愿中，最后延及边地众生。最值得停留的四个字，是“俱时成佛”。",
+          "这不只是祈求来世平安。依Tsiang的讨论，六世纪的一些造像发愿开始更直接地表达成佛的愿望；两尊相伴的思惟像因此也可以放在众人共同趋向觉悟的愿景中看。文字从一村人写起，愿望却没有停在村庄的边界。"
+        ],
+        "sources": [
+          "museum",
+          "tsiang"
+        ],
+        "photos": [
+          "3973"
+        ],
+        "quote": {
+          "text": "俱時成佛",
+          "caption": "北齐题记节引，据Tsiang（2008），第156页；意为共同成佛。"
+        }
+      },
+      {
+        "title": "从山中商会到弗里尔",
+        "paragraphs": [
+          "1913年，Charles Lang Freer从纽约山中商会购得这件碑，1920年随其捐赠进入弗里尔收藏。双像、透雕与背面的明代题记让它比单一纪年更复杂：今天看见的既是北齐雕刻，也是一件在后来时代继续被供奉的旧像。"
+        ],
+        "sources": [
+          "museum"
+        ],
+        "photos": []
+      }
+    ]
+  },
+  {
+    "slug": "guimet-stele",
+    "title": "双面五尊造像碑",
+    "museum": "吉美博物馆",
+    "accession": "MA 6346",
+    "date": "北齐",
+    "cover": "3985",
+    "photos": [
+      "3985",
+      "3986"
+    ],
+    "labels": [
+      "3987"
+    ],
+    "featured": true,
+    "material": "白色大理石，残存彩绘",
+    "region": "中国北部，可能河北（展签）",
+    "dimensions": "",
+    "related": [
+      "cleveland-stele",
+      "freer-double-pensive"
+    ],
+    "notes": [
+      "现以现场展签的1998年入藏为准。尺寸在大学记录与Joconde转录中不一致，暂不列单一数值。两僧姓名汉字、1978年著录与1989年具体成交日期继续留作档案核对。"
+    ],
+    "sources": [
+      {
+        "id": "uw",
+        "title": "华盛顿大学 Silk Road｜MA 6346",
+        "url": "https://depts.washington.edu/silkroad/museums/mg/mgchinawei.html",
+        "note": "依据吉美馆藏图录的作品与照片记录。",
+        "status": "read"
+      },
+      {
+        "id": "liu",
+        "title": "Hao Liu，2017｜英国铁路退休基金的艺术收藏",
+        "url": "https://eprints.soas.ac.uk/24912/1/Liu_4398.pdf",
+        "note": "The purpose, operation and impacts of the art investment of the British Rail Pension Fund’s collection，194页及注337—339；本页据可读章节摘录。",
+        "status": "excerpt"
+      }
+    ],
+    "observation": "正面是围绕立佛的集会，转过来，千佛之中又出现一座小佛殿。",
+    "existing_record": "../images-and-vows/atlas/#work-guimet-ma6346",
+    "sections": [
+      {
+        "title": "两面，各有一座佛国",
+        "paragraphs": [
+          "正面的五尊像从圆形莲座上立起，中央佛的体量最大，两旁人物略向内聚拢。背屏边缘是飞天与花叶，顶部小塔几乎形成第二个中心。转到背面，密密排列的小佛围住一座拱形龛，龛内坐像双腿垂下，与正面的直立姿态构成清楚的对照。",
+          "展签把这座碑理解为面向未来佛的信仰图景，并提出正面可能是弥勒在翅头末城说法；背面的倚坐佛也作弥勒解释。供养人则在题记说明中留下Fayin、Fayao两位僧人的名字。姓名的汉字尚待可靠释文，保留展签拼写。"
+        ],
+        "sources": [],
+        "photos": [
+          "3985",
+          "3986"
+        ]
+      },
+      {
+        "title": "一座碑与一家退休基金",
+        "paragraphs": [
+          "近代的旅程同样曲折。Hao Liu研究英国铁路退休基金的艺术投资时，将这件碑列入其收藏：它曾借展于欧美博物馆，1989年又出现在基金藏品拍卖中，论文将其记为第31号。根据吉美现场展签，博物馆于1998年购入。寺院供养物、投资收藏、巡展文物、博物馆藏品——每一个环境，都改变了人们观看它的方式。"
+        ],
+        "sources": [
+          "liu"
+        ],
+        "photos": []
+      }
+    ]
+  },
+  {
+    "slug": "cleveland-stele",
+    "title": "释迦与弥勒双面造像碑",
+    "museum": "克利夫兰美术馆",
+    "accession": "1993.108",
+    "date": "北齐约570年代",
+    "cover": "3969",
+    "photos": [
+      "3969",
+      "3970"
+    ],
+    "labels": [
+      "3971"
+    ],
+    "featured": true,
+    "material": "大理石，彩绘",
+    "region": "中国",
+    "dimensions": "高119厘米",
+    "related": [
+      "guimet-stele",
+      "freer-double-pensive"
+    ],
+    "notes": [],
+    "sources": [
+      {
+        "id": "museum",
+        "title": "馆方藏品记录",
+        "url": "https://www.clevelandart.org/art/1993.108",
+        "note": "",
+        "status": "read"
+      },
+      {
+        "id": "wilson",
+        "title": "Wilson与Wardwell，1994｜New Objects/New Insights",
+        "url": "https://www.jstor.org/stable/25161465",
+        "note": "馆刊81(8)，本件313—320页及前后封面；页码与封面信息据馆方书目。",
+        "status": "bibliography"
+      }
+    ],
+    "observation": "立佛向外伸手，背面菩萨低头思惟，一块石头容纳两种相遇。",
+    "existing_record": "../images-and-vows/cle-570s-dual/",
+    "sections": [
+      {
+        "title": "先看手，再转到背后",
+        "paragraphs": [
+          "正面佛像右掌抬起、左手向下，形成施无畏与施愿的组合。肩旁的弟子与菩萨、背光周围的飞天，把中心身影衬得格外舒展。红色痕迹仍在凹处停留：白石曾是彩绘的承托，并不只有今天所见的浅色表面。",
+          "背面换成了树下的思惟姿态。斜下的头、支起的腿和靠近面颊的手，与前方正面示人的立像形成不同节奏。馆方以释迦与弥勒命名这两面，同时说明思惟姿势也可联系释迦初次禅思。把两面并看，比只记住一个尊名更能理解这座碑的安排。"
+        ],
+        "sources": [
+          "museum"
+        ],
+        "photos": [
+          "3969",
+          "3970"
+        ]
+      },
+      {
+        "title": "一件作品，两次成为封面",
+        "paragraphs": [
+          "1993年，克利夫兰从伦敦J. E. Eskenazi Ltd.购入这件碑。同年的Eskenazi展览图录以它为封面；次年馆刊“New Objects/New Insights”又把正反两面放在前后封面。背面没有被视为主像的附属，它本身就是重新理解作品的重要入口。"
+        ],
+        "sources": [
+          "museum"
+        ],
+        "photos": []
+      }
+    ]
+  },
+  {
+    "slug": "freer-zhou",
+    "title": "弥勒与毗卢舍那佛双面碑",
+    "museum": "弗里尔美术馆",
+    "accession": "F1911.412",
+    "date": "北周557–581",
+    "cover": "4000",
+    "photos": [
+      "4000",
+      "4001"
+    ],
+    "labels": [
+      "4002"
+    ],
+    "featured": true,
+    "material": "大理石，残存彩绘",
+    "region": "中国，可能陕西",
+    "dimensions": "102.4 × 47.2 × 12.8厘米",
+    "related": [
+      "guimet-stele",
+      "freer-double-pensive"
+    ],
+    "notes": [],
+    "sources": [
+      {
+        "id": "museum",
+        "title": "馆方藏品记录",
+        "url": "https://asia-archive.si.edu/object/F1911.412/",
+        "note": "",
+        "status": "read"
+      },
+      {
+        "id": "howard",
+        "title": "Angela Falco Howard｜The Imagery of the Cosmological Buddha",
+        "url": "https://asia-archive.si.edu/object/F1911.412/",
+        "note": "馆方所列图版29、30，作为背面图像的后续阅读入口。",
+        "status": "bibliography"
+      }
+    ],
+    "observation": "前面人物拥簇，背面线条浅淡；两种雕刻深度构成两种观看。",
+    "existing_record": "../images-and-vows/atlas/#work-museum-1852",
+    "sections": [
+      {
+        "title": "未来佛的集会",
+        "paragraphs": [
+          "中央菩萨双脚交叉，身体向外展开。主尊两旁的弟子、菩萨与更上方的小像，将窄长背屏填得层层递进。展签特别指出其中还包括辟支佛，其头顶盘起的发髻提供了一种辨认线索。弥勒作为未来佛，在佛法衰微之后重新教化世间，这使簇拥在他周围的集会也带着等待与更新的意味。",
+          "北周与北齐处于同一个动荡的六世纪。眼前这场热闹而有秩序的集会，把对未来佛的等待转化成了可以围绕观看的形象。"
+        ],
+        "sources": [],
+        "photos": []
+      },
+      {
+        "title": "在另一面，慢下来",
+        "paragraphs": [
+          "翻到背面，浮雕的厚度几乎消失了。馆方将这里的线刻佛定为毗卢舍那，也就是经常与遍照世界、广大法界相联系的佛。现场照片中线条已经很淡，可以先辨外轮廓，再贴近看细部。若要进一步解释衣内宇宙图像，需要借助研究拓片；这张照片最能让人感受到的，是石面上深雕与浅刻之间的反差。"
+        ],
+        "sources": [
+          "museum"
+        ],
+        "photos": [
+          "4000",
+          "4001"
+        ]
+      },
+      {
+        "title": "进入弗里尔收藏",
+        "paragraphs": [
+          "馆方记载，Freer在1911年从北京的Ta Ge Shang购得，1920年归入其捐赠收藏。这件碑的地域归属作“可能陕西”，与本辑多件曲阳、定州系统的白石像一起看，也提醒我们白石佛教雕刻并不只属于一座城市。"
+        ],
+        "sources": [
+          "museum"
+        ],
+        "photos": []
+      }
+    ]
+  },
+  {
+    "slug": "seattle-buddha",
+    "title": "白石佛立像",
+    "museum": "西雅图亚洲艺术博物馆",
+    "accession": "43.99",
+    "date": "约565—577年；展签作北齐至隋",
+    "cover": "3963",
+    "photos": [
+      "3963",
+      "IMG_0373",
+      "IMG_0374",
+      "IMG_0807"
+    ],
+    "labels": [
+      "3964"
+    ],
+    "featured": true,
+    "material": "大理石",
+    "region": "中国",
+    "dimensions": "181.5 × 49.5厘米",
+    "related": [
+      "portland-bodhisattva",
+      "cleveland-fang"
+    ],
+    "notes": [
+      "馆方现行数据库采用约565—577年；现场展签给出的范围较宽，为北齐至隋、6世纪末至7世纪初。两种记录分别保留。"
+    ],
+    "sources": [
+      {
+        "id": "museum",
+        "title": "馆方藏品记录",
+        "url": "https://art.seattleartmuseum.org/objects/3315/standing-buddha",
+        "note": "",
+        "status": "read"
+      }
+    ],
+    "observation": "那个夏天，我几乎每周都去看这尊佛像。",
+    "sections": [
+      {
+        "title": "一次次走到它面前",
+        "paragraphs": [
+          "那个夏天，我几乎每周都去看这尊佛像。它的衣纹从两肩垂下，在身前叠成一道道长弧；眉眼与嘴角的转折，却比衣纹更细。正面的宁静，到了侧面又变成另一种感受：肩背很厚，身体几乎像一根立柱，衣缘缓缓绕过去。"
+        ],
+        "sources": [],
+        "photos": []
+      },
+      {
+        "title": "从全身走到眉眼",
+        "paragraphs": [
+          "这尊佛高逾1.8米。完整身影与眉眼局部并看，才能感到面容的细密与身体尺度之间的距离。脸上尚有色彩痕迹，耳后发卷也排得很有秩序；这些局部让它不只是一个“白石”的轮廓。"
+        ],
+        "sources": [
+          "museum"
+        ],
+        "photos": [
+          "IMG_0807",
+          "IMG_0373",
+          "IMG_0374"
+        ]
+      },
+      {
+        "title": "1943年的一次购藏",
+        "paragraphs": [
+          "西雅图的来源记录将它追溯到山中商会，并明确列出1943年由美国敌产管理机构经手的清算拍卖第407号；博物馆在这一年购得。它后来收入1973年馆藏图录第95号，如今仍是馆中中国雕塑的重要一页。"
+        ],
+        "sources": [
+          "museum"
+        ],
+        "photos": []
+      }
+    ]
+  },
+  {
+    "slug": "portland-bodhisattva",
+    "title": "白石菩萨立像",
+    "museum": "波特兰艺术博物馆",
+    "accession": "40.31",
+    "date": "北齐550–577",
+    "cover": "3961",
+    "photos": [
+      "3961"
+    ],
+    "labels": [
+      "3962"
+    ],
+    "featured": true,
+    "material": "白色大理石",
+    "region": "中国，可能河北",
+    "dimensions": "",
+    "related": [
+      "seattle-buddha",
+      "nelson-sui"
+    ],
+    "notes": [
+      "论文108页引用库存卡81483并记一件白石像的成交过程，但尚缺将该卡明确对应40.31的档案，故不把相关价格写入本件来源。1940年照片仅链接原文，未复制进本站图库。"
+    ],
+    "sources": [
+      {
+        "id": "wang",
+        "title": "Yiyou Wang，2007｜The Loouvre from China",
+        "url": "https://rave.ohiolink.edu/etdc/view?acc_num=ohiou1195498748",
+        "note": "重点为108页、注229—231与257页图31；211—212页讨论另两尊白石菩萨。",
+        "status": "read"
+      },
+      {
+        "id": "pam",
+        "title": "波特兰艺术博物馆｜亚洲艺术收藏",
+        "url": "https://portlandartmuseum.org/collection/collection-areas/",
+        "note": "基本编目采用本页所附现场展签；此为馆方收藏入口，不是单件档案。",
+        "status": "context"
+      }
+    ],
+    "observation": "薄衣与璎珞沿身体垂下；一张1940年的展览旧照留下了它的身影。",
+    "sections": [
+      {
+        "title": "少一点起伏，多一点线条",
+        "paragraphs": [
+          "冠叶、胸前的串珠与腰间的圆结，给端正的身体划出几个清楚的停顿。下垂璎珞顺着薄衣走向双腿，衣缘几乎贴在石面上。残缺的双臂让胸腹暴露出来，反而更容易看出工匠怎样用很浅的起伏，把衣服与身体分开。"
+        ],
+        "sources": [],
+        "photos": []
+      },
+      {
+        "title": "旧展厅里的相遇",
+        "paragraphs": [
+          "1940年，波特兰艺术博物馆向几家纽约古董商借来十件中国雕塑。Wang的论文收录了当时《Art News》的展览照片：三尊白石菩萨并排站立，正中的高像，冠饰、腰间结饰与手臂断口都与眼前这尊相合。隔了数十年，展台与光线已经换过，石像仍保留着同样的轮廓。",
+          "论文还用这次借展说明一种收藏方式：作品先到博物馆展出，获得公众和赞助者的注意，再由馆方筹款购入。对波特兰这尊而言，旧展照比一句笼统的“西方收藏”更具体——它使我们看见一件造像如何在新的展厅里被认识。"
+        ],
+        "sources": [
+          "wang"
+        ],
+        "photos": []
+      }
+    ]
+  },
+  {
+    "slug": "nelson-buddha",
+    "title": "莲座佛坐像",
+    "museum": "纳尔逊－阿特金斯艺术博物馆",
+    "accession": "59-15",
+    "date": "北齐（550—577年）",
+    "cover": "3965",
+    "photos": [
+      "3965"
+    ],
+    "labels": [
+      "3966"
+    ],
+    "featured": false,
+    "material": "白色大理石",
+    "region": "中国",
+    "dimensions": "高63.5、宽27.94厘米",
+    "related": [
+      "cleveland-fang",
+      "cernuschi-amitabha"
+    ],
+    "notes": [],
+    "sources": [
+      {
+        "id": "museum",
+        "title": "馆方藏品记录",
+        "url": "https://art.nelson-atkins.org/objects/12647/buddha-seated-on-a-lotus-throne",
+        "note": "",
+        "status": "read"
+      }
+    ],
+    "observation": "细线般的袈裟与丰满莲瓣相接，让安静的身体有了轻柔的承托。",
+    "sections": [
+      {
+        "title": "在佛身与莲座之间",
+        "paragraphs": [
+          "身前的衣褶收成一层层细弧，双膝之下却展开厚厚的莲瓣。把目光停在两者相接的地方，会发现工匠用同一种白石做出了薄与厚、紧与松的差别。它可以与克利夫兰北齐佛身并看，比较较小体量如何仍保持端正、完整的气势。"
+        ],
+        "sources": [],
+        "photos": []
+      },
+      {
+        "title": "收藏中的时间",
+        "paragraphs": [
+          "馆方记这尊佛于1959年从Alice Spalding Bowen购入。现行记录将它定为北齐，材质为白色大理石；完整的莲座为比较佛身、台座和六世纪衣纹提供了很好的尺度。"
+        ],
+        "sources": [
+          "museum"
+        ],
+        "photos": []
+      }
+    ]
+  },
+  {
+    "slug": "nelson-pensive",
+    "title": "思惟弥勒残像",
+    "museum": "纳尔逊－阿特金斯艺术博物馆",
+    "accession": "40-34",
+    "date": "东魏，541年",
+    "cover": "3979",
+    "photos": [
+      "3979"
+    ],
+    "labels": [
+      "3980"
+    ],
+    "featured": false,
+    "material": "细质白色大理石，残存原彩",
+    "region": "河北定州（馆方）",
+    "dimensions": "44.45 × 42.85 × 27.31厘米",
+    "related": [
+      "freer-pensive",
+      "freer-double-pensive"
+    ],
+    "notes": [
+      "馆方记载背面有题记；现有现场照片未摄到碑背，完整录文留待后续研究。"
+    ],
+    "sources": [
+      {
+        "id": "museum",
+        "title": "馆方藏品记录",
+        "url": "https://art.nelson-atkins.org/objects/29103/fragment-of-maitreya-as-a-meditating-bodhisattva",
+        "note": "",
+        "status": "read"
+      }
+    ],
+    "observation": "上身虽已失去，支起的腿与铺开的衣纹仍保留思惟像的姿态。",
+    "sections": [
+      {
+        "title": "从留下的部分，读一尊思惟像",
+        "paragraphs": [
+          "一腿抬起，另一足落在莲瓣小垫上；衣裙在身前展开，重复的弧线像缓缓叠起的波纹。头部与靠近面颊的手都已不在，但腿与衣褶仍留下坐姿的骨架。再看弗里尔的完整思惟像，就能理解这件残像失去的上身原本怎样与双腿呼应。"
+        ],
+        "sources": [],
+        "photos": []
+      },
+      {
+        "title": "541年与一段旧藏",
+        "paragraphs": [
+          "馆方将它纪为541年，注明背面有长篇题记；1940年从Otto Burchard购入。一段残躯因此仍有确切的时间坐标，可以与二十多年后的双思惟碑比较衣褶、坐姿和座部的变化。"
+        ],
+        "sources": [
+          "museum"
+        ],
+        "photos": []
+      }
+    ]
+  },
+  {
+    "slug": "nelson-torso",
+    "title": "菩萨残躯",
+    "museum": "纳尔逊－阿特金斯艺术博物馆",
+    "accession": "40-30",
+    "date": "6世纪晚期",
+    "cover": "3977",
+    "photos": [
+      "3977"
+    ],
+    "labels": [
+      "3978"
+    ],
+    "featured": false,
+    "material": "白色大理石",
+    "region": "据传出自河北定州",
+    "dimensions": "38.1 × 20.32 × 10.16厘米",
+    "related": [
+      "nelson-sui",
+      "cleveland-tang"
+    ],
+    "notes": [],
+    "sources": [
+      {
+        "id": "museum",
+        "title": "馆方藏品记录",
+        "url": "https://art.nelson-atkins.org/objects/995",
+        "note": "",
+        "status": "read"
+      }
+    ],
+    "observation": "没有头与手，贴身薄衣与胸前垂饰仍让菩萨的身体清楚可感。",
+    "sections": [
+      {
+        "title": "一段安静的身体",
+        "paragraphs": [
+          "圆弧形衣纹并不深，几乎只是把光轻轻分开。胸前饰物从颈部垂向腹部，给缺少头、手、足的身体留下纵向的秩序。与同馆那尊高大的隋代残躯相比，这件只有约38厘米高，浅刻的衣纹却同样能使石面显出柔软。"
+        ],
+        "sources": [],
+        "photos": []
+      },
+      {
+        "title": "定州的线索",
+        "paragraphs": [
+          "馆方来源栏保留“据传出自定州”的说法，并记载1940年从Otto Burchard购入。它与同馆数件经同一古董商入藏的菩萨像，共同留下了白石雕刻进入美国收藏的一段历史。"
+        ],
+        "sources": [
+          "museum"
+        ],
+        "photos": []
+      }
+    ]
+  },
+  {
+    "slug": "nelson-sui",
+    "title": "大型菩萨残躯",
+    "museum": "纳尔逊－阿特金斯艺术博物馆",
+    "accession": "40-46",
+    "date": "隋，6世纪晚期",
+    "cover": "3981",
+    "photos": [
+      "3981"
+    ],
+    "labels": [
+      "3982"
+    ],
+    "featured": false,
+    "material": "白色大理石",
+    "region": "河北定州（馆方）",
+    "dimensions": "像身142.24 × 40.64 × 20.32厘米；基座另计",
+    "related": [
+      "nelson-pair",
+      "cleveland-tang",
+      "portland-bodhisattva"
+    ],
+    "notes": [],
+    "sources": [
+      {
+        "id": "museum",
+        "title": "馆方藏品记录",
+        "url": "https://art.nelson-atkins.org/objects/11535/torso-of-a-bodhisattva",
+        "note": "",
+        "status": "read"
+      }
+    ],
+    "observation": "长串璎珞压着薄衣下垂，失去的头与双臂也留下了拼接工艺的线索。",
+    "sections": [
+      {
+        "title": "白石之外，曾有颜色",
+        "paragraphs": [
+          "这件像的身体很正，衣褶浅而对称，最醒目的是长串珠饰。馆方指出，原来的石面覆有薄底料、彩绘与贴金；头、臂及可能的侧披帛用铁件与躯干连接。当表面完整时，这些接合会隐藏在颜色与衣饰之中。今天的残缺，也让我们有机会理解大型造像如何装配。"
+        ],
+        "sources": [
+          "museum"
+        ],
+        "photos": []
+      },
+      {
+        "title": "在同一展厅里比较",
+        "paragraphs": [
+          "馆方记它于1940年从Otto Burchard购入，地域列为河北定州。可与下面的成对菩萨、以及克利夫兰唐代残躯连着看：同样是头臂缺失的身体，前者强调正面秩序，后者的腰胯却出现更明显的转折。"
+        ],
+        "sources": [
+          "museum"
+        ],
+        "photos": []
+      }
+    ]
+  },
+  {
+    "slug": "nelson-pair",
+    "title": "成对菩萨残躯",
+    "museum": "纳尔逊－阿特金斯艺术博物馆",
+    "accession": "40-32 / 40-33",
+    "date": "隋（581—618年）",
+    "cover": "3983",
+    "photos": [
+      "3983"
+    ],
+    "labels": [
+      "3984"
+    ],
+    "featured": false,
+    "material": "白色大理石",
+    "region": "据传出自河北定州",
+    "dimensions": "每尊像身约116.84 × 38.1 × 25.4厘米；基座另计",
+    "related": [
+      "nelson-sui",
+      "cleveland-tang"
+    ],
+    "notes": [
+      "合照仅将左右两尊作为本条的成对作品，不将中间展品计入。尚未为左右位置分别指定40-32与40-33。"
+    ],
+    "sources": [
+      {
+        "id": "museum",
+        "title": "馆方藏品记录",
+        "url": "https://art.nelson-atkins.org/objects/17020/torso-of-a-bodhisattva-one-of-a-pair",
+        "note": "",
+        "status": "read"
+      },
+      {
+        "id": "second",
+        "title": "纳尔逊｜另一尊，40-33",
+        "url": "https://art.nelson-atkins.org/objects/26297/torso-of-a-bodhisattva-one-of-a-pair",
+        "note": "",
+        "status": "read"
+      }
+    ],
+    "observation": "两侧菩萨相伴而立，腰间披帛与身体的微倾可以互相参照。",
+    "sections": [
+      {
+        "title": "在相似中找不同",
+        "paragraphs": [
+          "合照两侧的白石像属于这一对菩萨，中间另陈一尊立像。两侧的衣带在腹前穿过环结，垂下的珠饰与腰部的转折互相呼应。尽管头、臂已失，身体仍有朝向感；并排看时，不必急着追索缺损的部分，先比较两件衣纹怎样落到腿上。"
+        ],
+        "sources": [],
+        "photos": []
+      },
+      {
+        "title": "成对，却不必完全相同",
+        "paragraphs": [
+          "两件都在1940年从Otto Burchard进入纳尔逊收藏。馆方将它们列为一对，说明中同时提出由不同工匠制作。现行年代栏采用隋；馆方另存的旧展签文字曾以初唐风格讨论衣褶与腰部的运动，资料中保留了认识变化的痕迹。"
+        ],
+        "sources": [
+          "museum",
+          "second"
+        ],
+        "photos": []
+      }
+    ]
+  },
+  {
+    "slug": "cernuschi-amitabha",
+    "title": "阿弥陀佛坐像",
+    "museum": "赛努奇博物馆",
+    "accession": "MC 8763",
+    "date": "北齐（现展签）；另有辽代仿古说",
+    "cover": "3988",
+    "photos": [
+      "3988"
+    ],
+    "labels": [
+      "3989"
+    ],
+    "featured": false,
+    "material": "大理石，彩绘痕迹",
+    "region": "中国",
+    "dimensions": "",
+    "related": [
+      "nelson-buddha",
+      "cleveland-fang"
+    ],
+    "notes": [
+      "捐赠者为Marie-Madeleine Wannieck，现场展签记1956年；其他数据库的1955年说法尚待入藏档案比对。响堂山归属为展签提出的可能性。"
+    ],
+    "sources": [
+      {
+        "id": "museum",
+        "title": "赛努奇｜Bouddha Amitābha",
+        "url": "https://www.cernuschi.paris.fr/fr/node/1051",
+        "note": "网页说明保留辽代仿古说；现场展签采用北齐。",
+        "status": "read"
+      }
+    ],
+    "observation": "背光上的小人从莲花间出现，把净土中的新生刻在佛的周围。",
+    "sections": [
+      {
+        "title": "莲花里的人",
+        "paragraphs": [
+          "佛坐在莲座上，背光又生出另一重莲花世界。其间的小人合掌，从花中出现；馆方将它们解释为往生阿弥陀佛净土的信众。相比单纯围绕佛头的光焰，这些可以细看的身体，把往生的期待变成了具体形象。"
+        ],
+        "sources": [
+          "museum"
+        ],
+        "photos": []
+      },
+      {
+        "title": "在北齐与辽代之间",
+        "paragraphs": [
+          "现场展签采用北齐，并提出作品可能与响堂山有关；馆方网页则仍保留辽代仿古作品的解释。这种差异值得与照片一同留下：清简的面容、厚重的莲瓣和净土图像，都成为重新讨论年代的入口，而不只是给作品贴上一个朝代标签。"
+        ],
+        "sources": [
+          "museum"
+        ],
+        "photos": []
+      }
+    ]
+  },
+  {
+    "slug": "cernuschi-head",
+    "title": "菩萨头像",
+    "museum": "赛努奇博物馆",
+    "accession": "MC 9942",
+    "date": "北齐（现展签）；1998年著录作隋",
+    "cover": "3990",
+    "photos": [
+      "3990"
+    ],
+    "labels": [
+      "3991"
+    ],
+    "featured": false,
+    "material": "白色大理石",
+    "region": "中国",
+    "dimensions": "",
+    "related": [
+      "portland-bodhisattva",
+      "cleveland-tang"
+    ],
+    "notes": [
+      "公开单件数据库链接暂不可读，基本信息以现场展签及1998年馆藏报告交叉核对。"
+    ],
+    "sources": [
+      {
+        "id": "persee",
+        "title": "Béguin、Maucuer、Gournay，1998｜Activités du musée Cernuschi",
+        "url": "https://www.persee.fr/doc/arasi_0004-3958_1998_num_53_1_1420?pageId=T1_86",
+        "note": "Arts Asiatiques 53，85—95页；86页图4、5为本件正侧面。",
+        "status": "read"
+      }
+    ],
+    "observation": "半闭的眼睛与微微张开的嘴，把石头像中的神情留了下来。",
+    "sections": [
+      {
+        "title": "从眉眼到嘴角",
+        "paragraphs": [
+          "高冠只剩部分轮廓，眉眼却仍清楚。眼睑向下收，嘴唇间留着一道暗线；这一点点开合，使头像并不显得僵硬。放大时可以比较光如何落在额头、脸颊和唇边，体会不靠深刻轮廓也能形成的面部表情。"
+        ],
+        "sources": [],
+        "photos": []
+      },
+      {
+        "title": "一张旧图版留下的断代",
+        "paragraphs": [
+          "现场展签作北齐，1998年的《Arts Asiatiques》馆藏活动报告则在本件正侧面图下注为隋代。将两份记录并置，比强行抹平差别更能保留研究的来路。现行展示采用现场展签，旧断代留在资料中。"
+        ],
+        "sources": [
+          "persee"
+        ],
+        "photos": []
+      }
+    ]
+  },
+  {
+    "slug": "cleveland-tang",
+    "title": "唐代菩萨立像残躯",
+    "museum": "克利夫兰美术馆",
+    "accession": "1929.981",
+    "date": "唐，8世纪",
+    "cover": "3992",
+    "photos": [
+      "3992"
+    ],
+    "labels": [
+      "3993"
+    ],
+    "featured": false,
+    "material": "白色大理石",
+    "region": "中国河北",
+    "dimensions": "总高177.8厘米；不含座高157.4厘米",
+    "related": [
+      "nelson-sui",
+      "nelson-pair"
+    ],
+    "notes": [],
+    "sources": [
+      {
+        "id": "museum",
+        "title": "馆方藏品记录",
+        "url": "https://www.clevelandart.org/art/1929.981",
+        "note": "",
+        "status": "read"
+      }
+    ],
+    "observation": "腰向一侧收，胸肩向另一侧转，残躯仍保留着完整的身体节奏。",
+    "sections": [
+      {
+        "title": "石头中的转身",
+        "paragraphs": [
+          "胸部、腰部与腿部不再只沿一条中线向下。菩萨的腰略向侧方偏，披帛与璎珞随之改变方向；没有头与双臂，仍能感到身体原来怎样站立。与纳尔逊隋代残躯并看，差别不仅在珠饰多少，更在身体是否带动了衣服。"
+        ],
+        "sources": [],
+        "photos": []
+      },
+      {
+        "title": "一尊早已被著录的唐像",
+        "paragraphs": [
+          "这件河北白石像于1929年从纽约山中商会进入克利夫兰。馆方书目还列有大村西崖1915年《中国美术史》的图版记录；1930年馆刊文章曾以“七世纪菩萨”为题介绍，现行数据库则采用8世纪。作品进入馆藏后，断代仍随着比较与研究继续调整。"
+        ],
+        "sources": [
+          "museum"
+        ],
+        "photos": []
+      }
+    ]
+  },
+  {
+    "slug": "freer-pensive",
+    "title": "树下思惟弥勒",
+    "museum": "弗里尔美术馆",
+    "accession": "F1911.411",
+    "date": "北齐，约575年",
+    "cover": "3996",
+    "photos": [
+      "3996"
+    ],
+    "labels": [
+      "3997"
+    ],
+    "featured": false,
+    "material": "大理石，残存底料与彩绘",
+    "region": "中国",
+    "dimensions": "33 × 17.5 × 15.4厘米",
+    "related": [
+      "freer-double-pensive",
+      "nelson-pensive"
+    ],
+    "notes": [],
+    "sources": [
+      {
+        "id": "museum",
+        "title": "馆方藏品记录",
+        "url": "https://asia-archive.si.edu/object/F1911.411/",
+        "note": "",
+        "status": "read"
+      }
+    ],
+    "observation": "一只手靠近脸颊，树枝在身后围出一个小小的沉思空间。",
+    "sections": [
+      {
+        "title": "把沉思安放在树下",
+        "paragraphs": [
+          "主尊的一足抬起，手指靠近面颊；细小的身体被树形背屏与座下人物围住。镂空让树枝之间真正透进光，而不是只在石面上画一棵树。与565年的双思惟碑相比，这里只有一个中心；与541年的残像比较，又能看见思惟姿态在完整上身中的安排。"
+        ],
+        "sources": [],
+        "photos": []
+      },
+      {
+        "title": "完整的小世界",
+        "paragraphs": [
+          "馆方将其定为约575年，材料中仍记有底料与颜料痕迹。它高33厘米，却没有因此省去人物、树叶和座部装饰。观看时可以先把它当作一个完整小空间，再回头放大局部。"
+        ],
+        "sources": [
+          "museum"
+        ],
+        "photos": []
+      }
+    ]
+  },
+  {
+    "slug": "freer-tang",
+    "title": "唐代佛坐像",
+    "museum": "弗里尔美术馆",
+    "accession": "F1917.243",
+    "date": "唐，8世纪初",
+    "cover": "3998",
+    "photos": [
+      "3998"
+    ],
+    "labels": [
+      "3999"
+    ],
+    "featured": false,
+    "material": "大理石，残存彩绘",
+    "region": "中国",
+    "dimensions": "51.5 × 35.6 × 32.5厘米",
+    "related": [
+      "shanxi-foguang",
+      "cleveland-fang"
+    ],
+    "notes": [],
+    "sources": [
+      {
+        "id": "museum",
+        "title": "馆方藏品记录",
+        "url": "https://asia-archive.si.edu/object/F1917.243/",
+        "note": "",
+        "status": "read"
+      }
+    ],
+    "observation": "衣褶从双腿前垂下，与佛光寺坐佛构成一场跨展厅的对看。",
+    "sections": [
+      {
+        "title": "衣服怎样落在莲座上",
+        "paragraphs": [
+          "弯曲的衣缘从肩头经过胸腹，在双腿前堆叠成宽大的褶。与本辑北齐坐佛细细的衣纹相比，这尊像更愿意让衣服占据空间，仿佛身体与莲座之间还有一层柔软的织物。把它与佛光寺释迦并看，可以沿着胸前、膝头、座前依次比较。"
+        ],
+        "sources": [],
+        "photos": []
+      },
+      {
+        "title": "颜色也有自己的年代",
+        "paragraphs": [
+          "现场展签提醒，胸前今天所见的彩绘并非原始装饰。白石上的颜色不能一概当作唐代原貌，却仍记录着旧像后来被观看、修整与供奉的经历。馆方采用8世纪初的断代；它于1917年进入Freer收藏，1920年归入其捐赠。"
+        ],
+        "sources": [
+          "museum"
+        ],
+        "photos": []
+      }
+    ]
+  }
+]
