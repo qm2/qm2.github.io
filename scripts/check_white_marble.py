@@ -17,7 +17,9 @@ expected = ['cleveland-fang', 'shanxi-foguang', 'seattle-buddha', 'freer-double-
             'cernuschi-amitabha', 'cernuschi-head', 'cleveland-tang', 'freer-pensive', 'freer-tang']
 assert [w['slug'] for w in works] == expected
 assert page.xpath('//article/@id') == expected
-assert len(works) == 18 and len(photos) == 52
+assert len(works) == 18
+assert sum(p['role'] in ('work', 'label') for p in photos.values()) == 52
+assert {p['role'] for p in photos.values()} <= {'work', 'label', 'reference', 'detail'}
 assert len(page.xpath('//details[@class="work-details"]')) == 18
 assert not page.xpath('//details[@open]')
 assert {p for w in works for p in w['photos']+w['labels']} == set(photos)
@@ -36,6 +38,13 @@ for a in page.xpath('//a[@data-photo]'):
     assert img.get('alt') and img.get('srcset') and img.get('loading')
     assert img.get('width') == str(p['width'])
     assert img.get('height') == str(p['height'])
+    if p['role'] == 'reference':
+        assert p['source_url'] and p['credit'] and p['rights']
+        assert 'Merton现场摄影' not in img.get('alt')
+    elif p['role'] == 'detail':
+        assert p['parent_photo'] in photos
+        assert p['original'] == photos[p['parent_photo']]['original']
+        assert '局部' in p['caption']
     for v in p['variants']:
         assert v['url'].endswith(f'-{v["width"]}.webp')
 for href in page.xpath('//a/@href') + page.xpath('//script/@src') + page.xpath('//link[@rel="stylesheet"]/@href'):
@@ -52,4 +61,4 @@ for relative in ['museum-notes/index.html', 'museum-notes/chinese-buddhist-art/i
     p = html.fromstring((ROOT/relative).read_text())
     assert len(p.xpath('//a[contains(@href,"white-marble/")]')) == 1, relative
 assert 'https://qm2.github.io/museum-notes/white-marble/' in (ROOT/'sitemap.xml').read_text()
-print('PASS: 18 ordered entries; 52 accounted photographs; native disclosures; source, internal and navigation links; sitemap.')
+print('PASS: 18 ordered entries; 52 camera photographs plus attributed supporting images; native disclosures; source, internal and navigation links; sitemap.')

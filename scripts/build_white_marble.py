@@ -29,12 +29,15 @@ def build():
         variants = p['variants']
         src = next((v['url'] for v in variants if v['width'] == 900), variants[-1]['url'])
         srcset = ', '.join(f'{v["url"]} {v["width"]}w' for v in variants)
-        alt = p['caption'].rstrip('。') + '，Merton现场摄影'
+        alt = p.get('alt', p['caption'].rstrip('。') + '，Merton现场摄影')
         loading = 'eager' if hero else 'lazy'
         priority = ' fetchpriority="high"' if hero else ''
         link = f'''<a class="photo-link" href="{e(p['original'])}" data-full="{e(p['full'])}" data-photo="{e(pid)}" data-caption="{e(alt)}" aria-label="放大照片：{e(p['caption'])}"><img src="{e(src)}" srcset="{e(srcset)}" sizes="(max-width: 650px) calc(100vw - 36px), (max-width: 1050px) 45vw, 570px" width="{p['width']}" height="{p['height']}" alt="{e(alt)}" loading="{loading}" decoding="async"{priority}><span class="photo-hint" aria-hidden="true">查看大图 ↗</span></a>'''
         if caption:
-            return f'<figure>{link}<figcaption>{e(p["caption"])}</figcaption></figure>'
+            credit = ''
+            if p.get('credit'):
+                credit = f' <a href="{e(p["source_url"])}" target="_blank" rel="noopener noreferrer">{e(p["credit"])} ↗</a>'
+            return f'<figure>{link}<figcaption>{e(p["caption"])}{credit}</figcaption></figure>'
         return link
 
     def gallery(ids):
@@ -42,12 +45,17 @@ def build():
             return ''
         return '<div class="marble-photos">' + ''.join(photo(pid) for pid in ids) + '</div>'
 
+    def quotation(q):
+        modifier = ' marble-inscription' if q.get('kind') == 'inscription' else ''
+        return f'<figure class="marble-quotation{modifier}"><blockquote>{e(q["text"])}</blockquote><figcaption>{e(q["caption"])}</figcaption></figure>'
+
     def section(w, s):
-        body = ''.join(f'<p>{e(p)}</p>' for p in s['paragraphs'])
+        if s.get('blocks'):
+            body = ''.join(quotation(b) if b['type'] == 'quote' else f'<p>{e(b["text"])}</p>' for b in s['blocks'])
+        else:
+            body = ''.join(f'<p>{e(p)}</p>' for p in s['paragraphs'])
         if s.get('quote'):
-            q = s['quote']
-            modifier = ' marble-inscription' if q.get('kind') == 'inscription' else ''
-            quote = f'<figure class="marble-quotation{modifier}"><blockquote>{e(q["text"])}</blockquote><figcaption>{e(q["caption"])}</figcaption></figure>'
+            quote = quotation(s['quote'])
             body = quote + body if s.get('quote_first') else body + quote
         if s.get('timeline'):
             rows = ''.join(f'<li><span class="marble-year">{e(t["year"])}</span><span>{e(t["text"])}</span></li>' for t in s['timeline'])
@@ -135,7 +143,8 @@ def build():
     s = re.sub(r'\d+(?=个专题)', str(count), s)
     directory.write_text(s)
     insert(ROOT/'museum-notes/index.html', '<p class="featured-note"><a href="white-marble/">白石佛光：北朝至唐代的十八件亲见造像 →</a></p>', r'<a class="issue-link" href="chinese-buddhist-art/">.*?</a>')
-    print(f'White marble: {len(works)} work entries, {len(photos)} original photographs, one page.')
+    originals = sum(p['role'] in ('work', 'label') for p in photos.values())
+    print(f'White marble: {len(works)} work entries, {originals} original photographs, {len(photos)-originals} supporting images, one page.')
 
 
 if __name__ == '__main__':

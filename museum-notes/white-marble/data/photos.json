@@ -1558,5 +1558,71 @@
     ],
     "sha256": "0b8f8bf3024055f967c493d6fae21ee7000fc13a9ae8091530b41dcc6b9b19cc",
     "caption": "唐代佛坐像 · 现场展签。"
+  },
+  "cleveland-handbook-1928-p63": {
+    "id": "cleveland-handbook-1928-p63",
+    "work": "cleveland-fang",
+    "role": "reference",
+    "source_file": "Handbook of the Cleveland Museum of Art, 1928, p.63 (PDF page 67)",
+    "original": "https://images.mertonmuseum.com/museum-notes/white-marble/research/references/cleveland-handbook-1928-p63.jpg",
+    "full": "https://images.mertonmuseum.com/museum-notes/white-marble/research/references/cleveland-handbook-1928-p63.jpg",
+    "width": 866,
+    "height": 1328,
+    "rotation": 0,
+    "sha256": "945d39c5af699e749544e8336e1f414095f5f90732fc7b7e3fc072e26659da87",
+    "caption": "1928年馆藏手册，第63页。完整保留花园庭院照片、印刷说明与后加的手写校订。",
+    "alt": "1928年克利夫兰美术馆馆藏手册第63页：花园庭院中的佛像与莲座，含原说明及手写校订",
+    "credit": "克利夫兰美术馆／Internet Archive",
+    "source_url": "https://archive.org/details/CMAHandbook1928/page/n67/mode/2up",
+    "rights": "1928年美国出版物，印刷内容已进入公有领域；保留扫描本上的后加手写校订。",
+    "variants": [
+      {
+        "url": "https://images.mertonmuseum.com/museum-notes/white-marble/research/images/cleveland-handbook-1928-p63-400.webp",
+        "width": 400,
+        "height": 613
+      },
+      {
+        "url": "https://images.mertonmuseum.com/museum-notes/white-marble/research/images/cleveland-handbook-1928-p63-866.webp",
+        "width": 866,
+        "height": 1328
+      }
+    ]
+  },
+  "IMG_4313-biantong-detail": {
+    "id": "IMG_4313-biantong-detail",
+    "work": "cleveland-fang",
+    "role": "detail",
+    "source_file": "objects/cleveland-fang/IMG_4313.jpeg",
+    "parent_photo": "IMG_4313",
+    "crop": [
+      850,
+      570,
+      3110,
+      1230
+    ],
+    "original": "https://images.mertonmuseum.com/museum-notes/white-marble/originals/cleveland-fang/IMG_4313.jpeg",
+    "full": "https://images.mertonmuseum.com/museum-notes/white-marble/research/details/IMG_4313-biantong-detail-full.webp",
+    "width": 2260,
+    "height": 660,
+    "rotation": 0,
+    "sha256": "6501b9ce7986419e9e66eb26a4a20a580b4fa85369ec7ee7665e7744ced9e626",
+    "caption": "舍利塔上方横向题记，IMG_4313原片局部。点开放大，可与上方的舍利塔全貌对照。",
+    "variants": [
+      {
+        "url": "https://images.mertonmuseum.com/museum-notes/white-marble/research/images/IMG_4313-biantong-detail-400.webp",
+        "width": 400,
+        "height": 117
+      },
+      {
+        "url": "https://images.mertonmuseum.com/museum-notes/white-marble/research/images/IMG_4313-biantong-detail-900.webp",
+        "width": 900,
+        "height": 263
+      },
+      {
+        "url": "https://images.mertonmuseum.com/museum-notes/white-marble/research/images/IMG_4313-biantong-detail-1600.webp",
+        "width": 1600,
+        "height": 467
+      }
+    ]
   }
 }

@@ -14,7 +14,9 @@
       "IMG_4313",
       "IMG_7527",
       "IMG_7528",
-      "IMG_7529"
+      "IMG_7529",
+      "IMG_4313-biantong-detail",
+      "cleveland-handbook-1928-p63"
     ],
     "labels": [
       "3968"
@@ -173,6 +175,38 @@
         "note": "Sarah Laursen与Angela Chang，2025。讲座介绍梳理1923—1924年考察取走莫高窟壁画残片的经过，以及后来的保护与展示。此处引用讲座简介。",
         "status": "summary",
         "short_title": "华尔纳与敦煌"
+      },
+      {
+        "id": "vibhasha-biantong",
+        "title": "《阿毘達磨大毘婆沙論》卷一｜译经人员题记（SAT）",
+        "url": "https://21dzk.l.u-tokyo.ac.jp/SAT/ddb-sat2.php?mode=detail&nonum=1&useid=1545_%2C27%2C0005",
+        "note": "《大正新修大藏经》第27册，第1545号。显庆元年译经日期见4c19—20；“大慈恩寺沙門辯通執筆”见5a7。",
+        "status": "read_excerpt",
+        "short_title": "译经题记｜SAT"
+      },
+      {
+        "id": "vibhasha-cbeta",
+        "title": "《阿毘達磨大毘婆沙論》卷一｜CBETA电子文本",
+        "url": "https://deerpark.app/reader/T1545/1#T27n1545_p0004c19",
+        "note": "卷一末尾附译经日期与人员名单，可与SAT所收《大正藏》文本对读。",
+        "status": "read_excerpt",
+        "short_title": "译经题记｜CBETA"
+      },
+      {
+        "id": "tang-xuanzang",
+        "title": "《旧唐书》卷一百九十一｜玄奘传",
+        "url": "https://zh.wikisource.org/zh-hant/舊唐書/卷191#僧_玄奘",
+        "note": "贞观十九年（645）玄奘归国后，房玄龄、许敬宗奉敕召集僧人，协助整理、翻译梵本。",
+        "status": "read_excerpt",
+        "short_title": "《旧唐书》玄奘传"
+      },
+      {
+        "id": "ci-en",
+        "title": "《大唐大慈恩寺三藏法师传》卷六",
+        "url": "https://deerpark.app/reader/T2053/6",
+        "note": "玄奘归国、入住弘福寺及经房玄龄奏请译经人员的记载。",
+        "status": "read_excerpt",
+        "short_title": "《慈恩传》卷六"
       }
     ],
     "observation": "佛身属北齐，莲座刻于647年，记着房玄龄为家人的供养。",
@@ -260,6 +294,49 @@
         ]
       },
       {
+        "title": "舍利塔上的名字：辯通",
+        "anchor": "cleveland-fang-biantong",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "我注意到舍利塔上方还有细小的横向题记，其中一行，我暂读作："
+          },
+          {
+            "type": "quote",
+            "kind": "inscription",
+            "text": "比丘辯通主持香火",
+            "caption": "据现场照片的个人试读。"
+          },
+          {
+            "type": "paragraph",
+            "text": "查阅佛教文献时，我又遇见了这个名字。《阿毘達磨大毘婆沙論》卷一题记记载，玄奘于唐高宗显庆元年（656）在长安大慈恩寺翻经院译经，人员名单中列有："
+          },
+          {
+            "type": "quote",
+            "kind": "inscription",
+            "text": "大慈恩寺沙門辯通執筆",
+            "caption": "《大正新修大藏经》第27册，第1545号，第5页上栏第7行。"
+          },
+          {
+            "type": "paragraph",
+            "text": "房玄龄本人也参与过玄奘译经事业的筹备。《旧唐书·玄奘传》记载，645年玄奘归国后，唐太宗命房玄龄与许敬宗召集精通佛学的僧人，协助译经。《大唐大慈恩寺三藏法师传》卷六还记下，玄奘把译经所需人员报给房玄龄，再由他安排奏请。"
+          },
+          {
+            "type": "paragraph",
+            "text": "这让我想到：莲座上题名主持香火的辯通，会不会就是后来参与玄奘译经的那位僧人？目前还没有直接证据将两人联系起来，这些小字题记的刻写年代也未确定。这是我在观察照片、查阅文献时产生的一个猜想，留待日后继续研究。"
+          }
+        ],
+        "sources": [
+          "vibhasha-biantong",
+          "vibhasha-cbeta",
+          "tang-xuanzang",
+          "ci-en"
+        ],
+        "photos": [
+          "IMG_4313-biantong-detail"
+        ]
+      },
+      {
         "title": "从唐代到北齐：佛像怎样被重新断代",
         "paragraphs": [
           "刚进入美国收藏时，这尊佛像一直被放在唐代艺术中理解。1916年开馆展图录把佛身与莲座分列为第33、117号，莲座纪年误作629年。1921年的Warner收藏图录仍以“唐代”为栏题，说明文字却又写成十世纪；这些早期记录显示，当时的年代判断尚在摸索。",
@@ -335,6 +412,7 @@
         "title": "花园庭院里的中国佛像",
         "paragraphs": [
           "佛与莲座均在1915年进入克利夫兰收藏，并参加翌年的开馆展。1928年手册第63页的历史照片，已经能清楚认出今天这组造像：佛坐在额外加高的展台上，四周放着繁密的植物，背后是庭院的建筑立面。这里的“花园”，是博物馆内的Garden Court。Adams指出，中国佛像曾与古代近东及古典雕塑共同陈列。",
+          "手册的印刷说明已指出佛身与莲座并非原配，却仍认为两者属于同一时期，并把莲座纪年写成627年。照片下方还保留着后来的手写断代校订。把这页与今天的陈列并看，既能看见展厅的变化，也能看见人们对这组造像的认识如何改变。",
           "这样的安排与建馆之初的想法有关。1914年，首任馆长Frederic Allen Whiting在给Denman Ross的信中提出，中国艺术可能成为赋予新博物馆独特面貌的收藏领域。他也预计中国可能收紧艺术品出口，希望尽早购藏。由这封信回看佛像入藏，既能看到一家新博物馆建立中国艺术收藏的抱负，也能看到这一抱负与当时文物流散、国际交易之间的关系。"
         ],
         "sources": [
@@ -345,7 +423,11 @@
         "source_labels": {
           "adams": "Adams，第6、18页"
         },
-        "photos": []
+        "photos": [
+          "cleveland-handbook-1928-p63",
+          "3967"
+        ],
+        "anchor": "cleveland-fang-garden-court"
       }
     ]
   },

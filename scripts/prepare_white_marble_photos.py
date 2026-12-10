@@ -57,11 +57,14 @@ def prepare(source, stage):
             uploads.append(dict(source=str(path.resolve()), key='museum-notes/white-marble/' + path.relative_to(stage).as_posix(),
                 sha256=hashlib.sha256(path.read_bytes()).hexdigest(), size=path.stat().st_size,
                 content_type='image/webp' if path.suffix == '.webp' else 'image/jpeg'))
+    assert len(photos) == 52
+    # Historical references and explicitly cropped details have separate provenance.
+    # Rebuilding the camera-file inventory must not discard these additions.
+    photos.update({k: p for k, p in previous.items() if p['role'] in ('reference', 'detail')})
     out.mkdir(parents=True, exist_ok=True)
     (out / 'photos.json').write_text(json.dumps(photos, ensure_ascii=False, indent=2) + '\n')
     (stage / 'upload-manifest.json').write_text(json.dumps(uploads, indent=2) + '\n')
-    assert len(photos) == 52
-    print(f'{len(photos)} originals preserved; {len(uploads)} assets ready for R2.')
+    print(f'52 originals preserved; {len(uploads)} assets ready for R2; {len(photos)-52} supporting image records retained.')
 
 if __name__ == '__main__':
     prepare(Path(sys.argv[1]), Path(sys.argv[2]))
