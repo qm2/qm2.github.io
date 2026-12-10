@@ -58,7 +58,16 @@ def build():
         sid = w['slug']
         facts = [('年代', w['date']), ('地域', w['region']), ('材质', w['material']),
                  ('尺寸', w['dimensions']), ('收藏', w['museum']), ('编号', w['accession'])]
-        facts_html = ''.join(f'<div><dt>{k}</dt><dd>{e(v)}</dd></div>' for k, v in facts if v)
+        facts_html = ''
+        for k, v in facts:
+            if not v:
+                continue
+            citations = ''
+            if k == '尺寸' and w.get('dimension_sources'):
+                source_by_id = {s['id']: s for s in w['sources']}
+                links = ' · '.join(f'<a href="#source-{sid}-{ref}">{e(source_by_id[ref]["title"])}</a>' for ref in w['dimension_sources'])
+                citations = f'<p class="marble-citation">{links}</p>'
+            facts_html += f'<div><dt>{k}</dt><dd>{e(v)}{citations}</dd></div>'
         research = ''.join(section(w, s) for s in w['sections'])
         shown = {p for s in w['sections'] for p in s.get('photos', [])} | {w['cover']}
         extra = [p for p in w['photos'] if p not in shown]
@@ -68,7 +77,7 @@ def build():
         refs = ''.join(f'<li id="source-{sid}-{s["id"]}"><a href="{e(s["url"])}" target="_blank" rel="noopener noreferrer">{e(s["title"])} ↗</a>' + (f'<p>{e(s["note"])}</p>' if s['note'] else '') + '</li>' for s in w['sources'])
         notes = ''.join(f'<p>{e(t)}</p>' for t in w['notes'])
         notes_html = f'<div class="marble-record-notes">{notes}</div>' if notes else ''
-        sources = f'<section class="marble-sources"><h4>资料与来源</h4><p>基本编目参照现场展签；研究与馆藏记录列于下方。</p><ol>{refs}</ol>{notes_html}</section>'
+        sources = f'<section class="marble-sources"><h4>资料与来源</h4><ol>{refs}</ol>{notes_html}</section>'
         related = ' · '.join(f'<a href="#{r}">{e(by_id[r]["title"])}</a>' for r in w['related'])
         old_record = f'<p><a href="{e(w["existing_record"])}">在《造像与发愿》中继续看 →</a></p>' if w.get('existing_record') else ''
         return f'''<article class="object-card" id="{sid}" aria-labelledby="title-{sid}">
@@ -94,7 +103,7 @@ def build():
 <main class="wrap"><section class="hero" aria-labelledby="page-title"><div class="hero-copy"><p class="eyebrow">MUSEUM NOTES · WHITE MARBLE</p><h1 id="page-title">白石佛光</h1><p class="subtitle">北朝至唐代佛教造像</p><p class="marble-english" lang="en">Buddhist Sculpture in White Marble:<br>Northern Dynasties to Tang</p>
 <p class="intro">我第一次见到白石造像，是在山西博物院。那尊来自五台山佛光寺的白石释迦，最先吸引我的是一张肉嘟嘟的脸，看着很萌，甚至有点像卡通人物。当时还不了解它的来历，只觉得怎么会这么好看。</p><p class="intro">后来在海外的博物馆里，又陆续遇见了更多。有的可能来自河北，有的来处已难追寻。读过它们的题记与收藏故事，我越来越觉得，这些来自东方的大理石造像，完全可以与西方的大理石雕塑相媲美。</p><p class="intro">白石上的衣纹，有的细得像线，有的深深垂下。转到背后，还有另一幅佛国、另一段题记，让人愿意再多看一会儿。</p><a class="text-link" href="#collection">看这十八件造像 <span>↓</span></a></div><div class="hero-image">{cover}</div></section>
 <section class="collection" id="collection" aria-labelledby="collection-title"><div class="collection-heading"><div><p class="eyebrow">SEEN IN MUSEUMS</p><h2 id="collection-title">所见白石造像</h2></div><p>十八件／组 · 现场摄影</p></div><div class="object-grid marble-grid">{cards}</div></section>
-<aside class="editorial-note" id="sources"><h2>沿着照片，继续读</h2><p>关于曲阳、定州一带的白石造像，可参读李静杰、田军《定州系白石佛像研究》，《故宫博物院院刊》1999年第3期：<a href="https://img.dpm.org.cn/Uploads/pdf/1522/T00066_00.pdf" target="_blank" rel="noopener noreferrer">论文全文 ↗</a>。</p><p><a href="../water-moon-guanyin/">水月观音：另一种材质中的自在形体 →</a>　<a href="../images-and-vows/">造像与发愿：从题记走近供养人 →</a></p></aside>
+<aside class="editorial-note" id="sources"><h2>沿着照片，继续读</h2><p>基本信息参照现场展签与馆藏记录，具体出处见各件详细资料。</p><p>关于曲阳、定州一带的白石造像，可参读李静杰、田军《定州系白石佛像研究》，《故宫博物院院刊》1999年第3期：<a href="https://img.dpm.org.cn/Uploads/pdf/1522/T00066_00.pdf" target="_blank" rel="noopener noreferrer">论文全文 ↗</a>。</p><p><a href="../water-moon-guanyin/">水月观音：另一种材质中的自在形体 →</a>　<a href="../images-and-vows/">造像与发愿：从题记走近供养人 →</a></p></aside>
 </main><footer class="site-footer wrap"><a href="../chinese-buddhist-art/">← 中国佛教艺术</a><a href="../">博物馆首页</a><span>现场摄影与观看札记 © Merton</span></footer>
 <dialog id="lightbox" aria-labelledby="lightbox-caption"><button class="close-lightbox" type="button" aria-label="关闭大图">关闭 ×</button><img id="lightbox-image" alt=""><p id="lightbox-caption"></p><a id="original-link" href="#" target="_blank" rel="noopener">单独打开原始照片 ↗</a></dialog>
 </body></html>''')
