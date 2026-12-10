@@ -39,6 +39,12 @@
 .marble-quotation{margin:25px 0;border-left:2px solid #b09779;padding-left:20px}
 .marble-quotation blockquote{margin:0;font:500 26px/1.9 var(--serif);letter-spacing:.12em}
 .marble-quotation figcaption{font-size:12px;color:var(--muted);margin-top:10px}
+.marble-inscription blockquote{font-size:21px;line-height:2;letter-spacing:.035em;overflow-wrap:anywhere}
+.marble-inscription figcaption{font-size:11px;line-height:1.8}
+.marble-chronology{list-style:none;margin:22px 0;padding:0;font-size:13px;line-height:1.9;border-block:1px solid var(--line)}
+.marble-chronology li{display:grid;grid-template-columns:6.8em minmax(0,1fr);gap:14px;padding:11px 0;border-bottom:1px solid var(--line)}
+.marble-chronology li:last-child{border-bottom:0}
+.marble-year{color:var(--accent);font-variant-numeric:tabular-nums}
 .marble-sources{border-top:1px solid var(--line);padding-top:20px;font-size:12px;line-height:1.9;color:var(--muted)}
 .marble-sources h4{font-size:17px;color:var(--ink)}
 .marble-sources ol{padding-left:20px}

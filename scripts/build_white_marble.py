@@ -46,13 +46,19 @@ def build():
         body = ''.join(f'<p>{e(p)}</p>' for p in s['paragraphs'])
         if s.get('quote'):
             q = s['quote']
-            body += f'<figure class="marble-quotation"><blockquote>{e(q["text"])}</blockquote><figcaption>{e(q["caption"])}</figcaption></figure>'
+            modifier = ' marble-inscription' if q.get('kind') == 'inscription' else ''
+            quote = f'<figure class="marble-quotation{modifier}"><blockquote>{e(q["text"])}</blockquote><figcaption>{e(q["caption"])}</figcaption></figure>'
+            body = quote + body if s.get('quote_first') else body + quote
+        if s.get('timeline'):
+            rows = ''.join(f'<li><span class="marble-year">{e(t["year"])}</span><span>{e(t["text"])}</span></li>' for t in s['timeline'])
+            body += f'<ol class="marble-chronology" aria-label="相关历史年表">{rows}</ol>'
         if s.get('sources'):
             sources = {s['id']: s for s in w['sources']}
-            refs = ' · '.join(f'<a href="#source-{w["slug"]}-{sid}">{e(sources[sid]["title"])}</a>' for sid in s['sources'])
+            refs = ' · '.join(f'<a href="#source-{w["slug"]}-{sid}">{e(s.get("source_labels", {}).get(sid, sources[sid].get("short_title", sources[sid]["title"])))}</a>' for sid in s['sources'])
             body += f'<p class="marble-citation">{refs}</p>'
         body += gallery(s.get('photos', []))
-        return f'<section class="marble-reading"><h4>{e(s["title"])}</h4>{body}</section>'
+        anchor = f' id="{e(s["anchor"])}"' if s.get('anchor') else ''
+        return f'<section class="marble-reading"{anchor}><h4>{e(s["title"])}</h4>{body}</section>'
 
     def work(w, n):
         sid = w['slug']

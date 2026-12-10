@@ -28,22 +28,73 @@
       "shanxi-foguang"
     ],
     "notes": [
-      "莲座题记采用馆方释义。"
+      "佛身的确切出土地未有记录。喜龙仁曾推测陕西；何惠鉴讨论过河北西南部或陕西东南部的石材来源，并以天龙山、临晋慈云寺作风格比较。这里沿用馆方“中国”的地域信息。",
+      "1915年欧洲购藏的“两件大型中国石雕”尚未与本组的两个馆藏号对应；该档案线索不作为本件已确定的经手记录。"
     ],
     "sources": [
       {
         "id": "buddha",
         "title": "克利夫兰｜无量寿佛，1915.334.1",
         "url": "https://www.clevelandart.org/art/1915.334.1",
-        "note": "",
-        "status": "read"
+        "note": "北齐约570年代；大理石，高110、宽66.1厘米。馆方记录列出1915年入藏与1916年开馆展。",
+        "status": "read",
+        "short_title": "佛身馆藏记录"
       },
       {
         "id": "pedestal",
         "title": "克利夫兰｜房玄龄莲座，1915.334.2",
         "url": "https://www.clevelandart.org/art/1915.334.2",
-        "note": "",
-        "status": "read"
+        "note": "唐647年；大理石，高66厘米。馆方认为原来承托的应为释迦牟尼像。",
+        "status": "read",
+        "short_title": "莲座馆藏记录"
+      },
+      {
+        "id": "ho-1968",
+        "title": "何惠鉴｜Notes on Chinese Sculpture from Northern Ch’i to Sui, Part I: Two Seated Stone Buddhas in the Cleveland Museum",
+        "url": "https://www.jstor.org/stable/20111000",
+        "note": "Archives of Asian Art 22（1968—1969），6—55页。莲座图像见8—9页、图2—3；断代与面部保存见9—12页；造型及艺术来源见10—18页、注13；铭文据46页 Chinese Characters 条目o手写释文，已对照原页。",
+        "status": "read_excerpt",
+        "short_title": "何惠鉴，1968—1969"
+      },
+      {
+        "id": "adams",
+        "title": "Christa Adams｜Bringing “Culture” to Cleveland: East Asian Art, Sympathetic Appropriation, and the Cleveland Museum of Art, 1914–1930",
+        "url": "https://rave.ohiolink.edu/etdc/view?acc_num=akron1447097382",
+        "note": "University of Akron博士论文，2015。相关正文：6页为Whiting致Ross信；18页为花园庭院陈列；190—191、264—267页为捐款与购藏。1915年欧洲购藏报告的档案出处为Langdon Warner致馆长报告，1917年6月，CMA Archives，Director’s Office: Frederic Allen Whiting，Box 13，Folder 135。",
+        "status": "read",
+        "short_title": "Adams，2015"
+      },
+      {
+        "id": "inaugural",
+        "title": "克利夫兰美术馆｜Catalogue of the Inaugural Exhibition，1916",
+        "url": "https://library.si.edu/digital-library/book/catalogueinaugu00clev",
+        "note": "佛像与莲座分别列于172页第33号、183页第117号；莲座旧录作629年。早期展览编目。",
+        "status": "read_excerpt",
+        "short_title": "1916年开馆展图录"
+      },
+      {
+        "id": "warner-1921",
+        "title": "Selections from Oriental Objects of Art Collected by Worcester Reed Warner，1921",
+        "url": "https://archive.org/details/selectionsfromor00warn/page/114/mode/2up",
+        "note": "书名续为Most of Which Have Been Presented to the Cleveland Museum of Art。本件见114页说明及115页图版；114页以唐代为栏题，正文却作十世纪，反映早期断代的不稳定。",
+        "status": "read_excerpt",
+        "short_title": "1921年Warner收藏图录"
+      },
+      {
+        "id": "ashton",
+        "title": "Leigh Ashton｜An Introduction to the Study of Chinese Sculpture，1924",
+        "url": "https://archive.org/details/introductiontost00asht",
+        "note": "相关图版XXXI，作为早期著录的查阅入口；图版位置据所提供的研究书目。",
+        "status": "bibliography",
+        "short_title": "Ashton，1924"
+      },
+      {
+        "id": "siren",
+        "title": "喜龙仁｜Chinese Sculpture from the Fifth to the Fourteenth Century，1925",
+        "url": "https://archive.org/details/chinesesculpture00sire",
+        "note": "第一卷108页；第三卷图版405a—b（链接为第三卷）。正文对其断代的介绍依据何惠鉴的讨论。",
+        "status": "bibliography",
+        "short_title": "喜龙仁，1925"
       },
       {
         "id": "sizer",
@@ -53,11 +104,75 @@
         "status": "bibliography"
       },
       {
+        "id": "handbook-1928",
+        "title": "克利夫兰美术馆｜Handbook of the Museum，1928",
+        "url": "https://archive.org/details/CMAHandbook1928/page/n67/mode/2up",
+        "note": "第63页刊本件在花园庭院的照片，印刷文字仍列唐代，莲座误记为627年，却已说明并非原配。数字化本上的手写断代更正与原印刷文字应分开阅读。第5页为庭院环境。",
+        "status": "read_excerpt",
+        "short_title": "1928年馆藏手册"
+      },
+      {
         "id": "ho",
         "title": "何惠鉴，Three Seated Stone Buddhas，1966",
         "url": "https://www.jstor.org/stable/25152098",
         "note": "馆刊53(4)，83—102页；本件见85—85a页，图见83页。馆方所列延伸阅读。",
         "status": "bibliography"
+      },
+      {
+        "id": "tang-fang",
+        "title": "《旧唐书》卷六十六｜房玄龄、杜如晦传",
+        "url": "https://zh.wikisource.org/zh-hans/舊唐書/卷66",
+        "note": "梁国公封爵、房杜合作、凌烟阁及房遗爱与高阳公主的婚姻。生平与政治史背景，非莲座释文。",
+        "status": "read",
+        "short_title": "《旧唐书》房玄龄传"
+      },
+      {
+        "id": "tang-taizong",
+        "title": "《旧唐书》卷三｜太宗下",
+        "url": "https://zh.wikisource.org/zh-hans/舊唐書/卷3",
+        "note": "贞观二十二年（648）房玄龄去世；二十三年（649）太宗去世。",
+        "status": "read",
+        "short_title": "《旧唐书》太宗本纪"
+      },
+      {
+        "id": "tang-gaozong",
+        "title": "《旧唐书》卷四｜高宗上",
+        "url": "https://zh.wikisource.org/zh-hans/舊唐書/卷4",
+        "note": "649年高宗即位，永徽四年（653）房遗爱案及高阳公主赐死。",
+        "status": "read",
+        "short_title": "《旧唐书》高宗本纪"
+      },
+      {
+        "id": "xuanzang",
+        "title": "中国国家博物馆｜《大唐西域记》写本",
+        "url": "https://www.chnmuseum.cn/zp/zpml/201812/t20181218_25871.shtml",
+        "note": "玄奘于贞观十九年（645）回国，作为造像纪年前后的佛教史参照。",
+        "status": "read",
+        "short_title": "国博｜玄奘归国"
+      },
+      {
+        "id": "worcester",
+        "title": "Case Western Reserve University｜Worcester Reed Warner",
+        "url": "https://case.edu/ech/articles/w/warner-worcester-reed",
+        "note": "Encyclopedia of Cleveland History人物条目：1846—1929，Warner & Swasey Company创办人之一，精密机械与天文仪器制造者。",
+        "status": "read",
+        "short_title": "Worcester Warner生平"
+      },
+      {
+        "id": "langdon",
+        "title": "哈佛图书馆｜Langdon Warner的敦煌考察照片",
+        "url": "https://library.harvard.edu/exhibits/langdon-warner-photographs-1924-dunhuang-expedition",
+        "note": "人物履历与1924年莫高窟考察照片。关于取走壁画及塑像的背景，另见哈佛馆员与修复师的下列讲座。",
+        "status": "read",
+        "short_title": "Langdon Warner生平"
+      },
+      {
+        "id": "dunhuang",
+        "title": "敦煌基金会｜Harvard and Dunhuang: 100 Years Later",
+        "url": "https://www.dunhuangfoundation.us/webinars/v/hosted-with-custom-z9ehj-dwh9x-8xzl9",
+        "note": "Sarah Laursen与Angela Chang，2025。讲座介绍梳理1923—1924年考察取走莫高窟壁画残片的经过，以及后来的保护与展示。此处引用讲座简介。",
+        "status": "summary",
+        "short_title": "华尔纳与敦煌"
       }
     ],
     "observation": "佛身属北齐，莲座刻于647年，记着房玄龄为家人的供养。",
@@ -65,43 +180,171 @@
       {
         "title": "佛身与莲座，两个时代的相遇",
         "paragraphs": [
-          "馆方将佛身定为北齐约570年代，称为无量寿佛；下方莲座则刻于唐代647年。两者并非原配。莲座上的垂衣纹样与佛身衔接得很自然，容易让人忽略它们之间相隔的数十年。"
+          "馆方将佛身定为北齐约570年代，称为无量寿佛；下方莲座则刻于唐代647年。两者并非原配。莲座上的垂衣纹样与佛身衔接得很自然，容易让人忽略它们之间相隔的数十年。",
+          "分开看，佛身保存了一类大型北齐坐佛的造型，莲座则留下初唐一位宰相的供养记录。今天的组合，让两段不同的历史出现在同一件展品中。"
         ],
         "sources": [
           "buddha",
           "pedestal"
         ],
+        "photos": []
+      },
+      {
+        "title": "贞观二十一年四月八日",
+        "anchor": "cleveland-fang-inscription",
+        "quote_first": true,
+        "quote": {
+          "kind": "inscription",
+          "text": "大唐貞觀二十一年，歲次丁未，四月八日，梁公造玉佛像一區，主祀高陽公主，上祝皇帝常登安樂，下為房氏子孫祈福。",
+          "caption": "何惠鉴，1968—1969，第46页，Chinese Characters，条目o。据论文手写释文抄录，保留繁体，标点略作整理。"
+        },
+        "paragraphs": [
+          "贞观二十一年是647年，干支丁未。四月八日是传统佛诞日，在这一天造像，也把一次家族供养放进了佛教的纪念日历。“玉佛像”在这里指白石雕成的佛像，并非今天矿物学意义上的玉。",
+          "何惠鉴将“梁公”考定为梁国公房玄龄。释文明确写出高阳公主，却没有直接写出房玄龄或房遗爱的名字；儿子与儿媳的关系，要从家族史补足。祈愿的对象则很清楚：上祝皇帝，下及房氏子孙。",
+          "房玄龄是辅佐李世民的重要宰相，参与开国与贞观时期的政务建设，与杜如晦的合作后来被概括为“房谋杜断”，也位列凌烟阁功臣。他的次子房遗爱娶了唐太宗之女高阳公主。造像的次年房玄龄去世；六年后，房遗爱在谋反案中被处死，高阳公主被赐死。把这些年份与“下為房氏子孫祈福”放在一起读，便能看见这份家族愿望后来面对的变故。"
+        ],
+        "timeline": [
+          {
+            "year": "645年",
+            "text": "玄奘从印度返回长安。"
+          },
+          {
+            "year": "647年四月八日",
+            "text": "房玄龄造像祈福，莲座留下纪年。"
+          },
+          {
+            "year": "648年",
+            "text": "房玄龄去世。"
+          },
+          {
+            "year": "649年",
+            "text": "唐太宗去世，唐高宗即位。"
+          },
+          {
+            "year": "653年",
+            "text": "房遗爱被处死，高阳公主被赐死。"
+          }
+        ],
+        "sources": [
+          "ho-1968",
+          "tang-fang",
+          "tang-taizong",
+          "tang-gaozong",
+          "xuanzang"
+        ],
+        "source_labels": {
+          "ho-1968": "何惠鉴，第8—9、46页"
+        },
         "photos": [
-          "IMG_7527",
-          "IMG_7528",
-          "IMG_7529"
+          "IMG_4310"
         ]
       },
       {
-        "title": "房玄龄的愿望",
+        "title": "莲座上的尼僧与舍利塔",
         "paragraphs": [
-          "莲座把观看带向一个有名有姓的家庭。克利夫兰的解释将这次造像供养联系到梁国公房玄龄：他为次子与儿媳高阳公主祈福。馆方依据图像与铭文判断，座上原来更可能是一尊释迦牟尼，而不是今天与它组合的无量寿佛。",
-          "沿莲座束腰看一圈，人物与建筑形象被分置在小龛中，上方是垂衣，下方是莲瓣。这里除了装饰，还有值得逐面细看的叙事浮雕。"
+          "沿束腰绕一圈，看到的并非一套重复的花纹。何惠鉴辨认出七位礼拜中的尼僧，以及一座舍利塔。人物各占一面，姿态和衣褶略有变化；塔也进入这组礼拜图像，与她们共同环绕着原来的佛像。",
+          "他由此提出：舍利塔联系着释迦牟尼的涅槃，而铭文的四月八日又指向佛陀诞生。图像与纪念日相互参照，座上原来更可能是释迦牟尼佛。那尊原配佛像现已不知所在，今天的北齐无量寿佛是后来的组合。尼僧中没有哪一位能够据现有资料指认为高阳公主。",
+          "上下两层莲花包围着束腰，莲瓣又加上珠宝般的细部装饰。何惠鉴把这种双莲花须弥座放在北齐至隋唐的发展中讨论：北齐已有重要先例，到了初唐，形式更加繁复。房玄龄莲座所展示的，正是与宫廷供养相联系的这一面。"
         ],
         "sources": [
+          "ho-1968",
           "pedestal"
         ],
+        "source_labels": {
+          "ho-1968": "何惠鉴，第8—9、17—18页，图2—3"
+        },
         "photos": [
-          "IMG_4310",
           "IMG_4311",
           "IMG_4312",
           "IMG_4313"
         ]
       },
       {
-        "title": "在克利夫兰被重新观看",
+        "title": "从唐代到北齐：佛像怎样被重新断代",
         "paragraphs": [
-          "佛与座均于1915年由Worcester R. Warner捐入克利夫兰，1916年参加开馆展。1925年Sizer已讨论这组收藏，1966年何惠鉴又将佛像纳入三尊石佛的研究。"
+          "刚进入美国收藏时，这尊佛像一直被放在唐代艺术中理解。1916年开馆展图录把佛身与莲座分列为第33、117号，莲座纪年误作629年。1921年的Warner收藏图录仍以“唐代”为栏题，说明文字却又写成十世纪；这些早期记录显示，当时的年代判断尚在摸索。",
+          "1925年喜龙仁将佛身归入唐代陕西雕塑，沿用莲座629年的读法，并认为佛身更晚。1928年博物馆手册已经说明二者并非原配，但仍称它们为同时期作品，莲座又误记为627年。因此，发现“不是一套”与弄清“各自属于什么时代”，是两个不同的研究步骤。",
+          "何惠鉴在1960年代重新比较造型与铭文，将莲座纪年厘清为647年，把佛身提前到北齐约570年。佛像不再依附于唐代莲座来断代，而成为研究北齐大型坐佛的重要实例。馆方目前采用北齐约570年代的判断。"
         ],
         "sources": [
-          "buddha",
-          "pedestal"
+          "inaugural",
+          "warner-1921",
+          "siren",
+          "handbook-1928",
+          "ho-1968",
+          "buddha"
         ],
+        "source_labels": {
+          "ho-1968": "何惠鉴，第9—12页"
+        },
+        "photos": []
+      },
+      {
+        "title": "衣纹为什么像画出来的线",
+        "paragraphs": [
+          "佛身高110厘米，宽厚的肩胸与近乎圆柱形的躯干，坐在展开的双膝之上。何惠鉴将它与天龙山第16窟西壁的北齐坐佛比较：正面的对称、几何化的体积与安定的禅坐，被他理解为佛陀超越日常生命变化的表现，而不是雕刻能力的不足。",
+          "从侧面转到背后，袈裟的褶纹不是大幅起伏的深沟，而是一道道细凸棱。腹部的两组衣纹从左右相向汇合，并不只是整齐地从肩头垂下。何惠鉴把这种处理比作人物画“铁线描”的雕塑版本，并以南京西善桥南朝墓《竹林七贤与荣启期》砖画作比较。石刻与绘画都用清晰、连续的线组织衣服，线条之下的身体则保持完整的体积。",
+          "在讨论艺术来源时，他没有只沿用笈多影响的单一路径，还把克什米尔、南印度与斯里兰卡的造像纳入比较，提出海路传入南朝、再向北方传播的可能。半闭的眼睛、低平肉髻、禅定姿态和莲座形式，都是他的比较线索。这是何惠鉴的艺术史解释，并不是这尊佛像已有文献记录的行程。"
+        ],
+        "sources": [
+          "ho-1968"
+        ],
+        "source_labels": {
+          "ho-1968": "何惠鉴，第10—18页、注13"
+        },
+        "photos": [
+          "IMG_7529",
+          "IMG_7528"
+        ]
+      },
+      {
+        "title": "佛首上留下的修整痕迹",
+        "paragraphs": [
+          "何惠鉴在1960年代观察到，佛首曾在颈部断裂，后来重新接合；额间白毫原来可能是圆形凹孔，后来嵌入大理石构件；双眼也曾为镶嵌瞳仁而重新刻凿。今天观看面部时，看到的是古代雕刻与后世修整共同留下的面貌。",
+          "他认为嘴唇与嘴角凹陷仍较多保留原作特征，并把那一点微笑理解为禅定中的内在喜悦。放大斜侧照片，可以同时看佛首、颈部与胸前衣纹；上述修整判断出自他的观察记录，不代替此后可能进行的保护修复报告。"
+        ],
+        "sources": [
+          "ho-1968"
+        ],
+        "source_labels": {
+          "ho-1968": "何惠鉴，第11页"
+        },
+        "photos": [
+          "IMG_7527"
+        ]
+      },
+      {
+        "title": "两个Warner与1915年的购藏计划",
+        "paragraphs": [
+          "展签上的Worcester R. Warner Collection，首先联系着一位实业家。Worcester Reed Warner（1846—1929）是Warner & Swasey Company的创办人之一，从事精密机械与天文仪器制造。1915年6月，他承诺给正在筹建的克利夫兰美术馆五万美元购藏经费，另设十万美元基金，用于维护和扩充收藏；随信寄来的第一笔支票为两万五千美元。",
+          "作品的选择主要交给博物馆，购入的东亚艺术以他的名字统称。因此，“Warner收藏”既是捐赠人的署名，也是一个由资金支持的博物馆购藏计划，未必意味着每件作品都曾长期摆在他的家中。",
+          "另一位Langdon Warner（1881—1955）则是研究者与购藏代理人，也就是华尔纳。他后来因在敦煌剥取壁画、取走塑像而受到批评。Adams援引的1917年报告记载，他在1915年夏季赴欧洲，为上述计划购入两件重要的大型中国石雕。这是值得追查的早期线索，但报告所说的两件还没有与这尊佛及莲座一一对应。"
+        ],
+        "sources": [
+          "worcester",
+          "adams",
+          "langdon",
+          "dunhuang"
+        ],
+        "source_labels": {
+          "adams": "Adams，第190—191、264—267页"
+        },
+        "photos": []
+      },
+      {
+        "title": "花园庭院里的中国佛像",
+        "paragraphs": [
+          "佛与莲座均在1915年进入克利夫兰收藏，并参加翌年的开馆展。1928年手册第63页的历史照片，已经能清楚认出今天这组造像：佛坐在额外加高的展台上，四周放着繁密的植物，背后是庭院的建筑立面。这里的“花园”，是博物馆内的Garden Court。Adams指出，中国佛像曾与古代近东及古典雕塑共同陈列。",
+          "这样的安排与建馆之初的想法有关。1914年，首任馆长Frederic Allen Whiting在给Denman Ross的信中提出，中国艺术可能成为赋予新博物馆独特面貌的收藏领域。他也预计中国可能收紧艺术品出口，希望尽早购藏。由这封信回看佛像入藏，既能看到一家新博物馆建立中国艺术收藏的抱负，也能看到这一抱负与当时文物流散、国际交易之间的关系。"
+        ],
+        "sources": [
+          "inaugural",
+          "handbook-1928",
+          "adams"
+        ],
+        "source_labels": {
+          "adams": "Adams，第6、18页"
+        },
         "photos": []
       }
     ]
