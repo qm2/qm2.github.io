@@ -1595,33 +1595,33 @@
     "source_file": "objects/cleveland-fang/IMG_4313.jpeg",
     "parent_photo": "IMG_4313",
     "crop": [
-      850,
-      570,
-      3110,
-      1230
+      600,
+      0,
+      3550,
+      570
     ],
     "original": "https://images.mertonmuseum.com/museum-notes/white-marble/originals/cleveland-fang/IMG_4313.jpeg",
-    "full": "https://images.mertonmuseum.com/museum-notes/white-marble/research/details/IMG_4313-biantong-detail-full.webp",
-    "width": 2260,
-    "height": 660,
+    "full": "https://images.mertonmuseum.com/museum-notes/white-marble/research/details/IMG_4313-biantong-upper-v2-full.webp",
+    "width": 2950,
+    "height": 570,
     "rotation": 0,
-    "sha256": "6501b9ce7986419e9e66eb26a4a20a580b4fa85369ec7ee7665e7744ced9e626",
-    "caption": "舍利塔上方横向题记，IMG_4313原片局部。点开放大，可与上方的舍利塔全貌对照。",
+    "sha256": "092eefe2482f7cedc9e9fe6f579fc86c493c8552245686041c5af0f5ef11839c",
+    "caption": "舍利塔上方的上行题记：辯通。IMG_4313原片局部，可点开放大。",
     "variants": [
       {
-        "url": "https://images.mertonmuseum.com/museum-notes/white-marble/research/images/IMG_4313-biantong-detail-400.webp",
+        "url": "https://images.mertonmuseum.com/museum-notes/white-marble/research/images/IMG_4313-biantong-upper-v2-400.webp",
         "width": 400,
-        "height": 117
+        "height": 77
       },
       {
-        "url": "https://images.mertonmuseum.com/museum-notes/white-marble/research/images/IMG_4313-biantong-detail-900.webp",
+        "url": "https://images.mertonmuseum.com/museum-notes/white-marble/research/images/IMG_4313-biantong-upper-v2-900.webp",
         "width": 900,
-        "height": 263
+        "height": 174
       },
       {
-        "url": "https://images.mertonmuseum.com/museum-notes/white-marble/research/images/IMG_4313-biantong-detail-1600.webp",
+        "url": "https://images.mertonmuseum.com/museum-notes/white-marble/research/images/IMG_4313-biantong-upper-v2-1600.webp",
         "width": 1600,
-        "height": 467
+        "height": 309
       }
     ]
   }
