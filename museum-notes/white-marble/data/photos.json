@@ -1624,5 +1624,105 @@
         "height": 309
       }
     ]
+  },
+  "foguang-liang-1944": {
+    "id": "foguang-liang-1944",
+    "caption": "梁思成所绘释迦像，1944年第十八图。完整保留手写说明与指向底座铭文的箭头；右侧关于祖师塔的推测后来被修正。",
+    "alt": "梁思成佛光寺白石释迦坐像手绘，完整图版及手写注记，1944年发表",
+    "credit": "梁思成，1944｜原文及图版",
+    "source_url": "https://www.thepaper.cn/newsDetail_forward_13478440",
+    "rights": "用户提供的历史研究图版，按明确要求完整引用于对该图及梁思成观察的讨论中。公开转载未标开放许可证，不声明为CC0或可自由再使用。",
+    "reference_image_url": "https://imagepphcloud.thepaper.cn/pph/image/141/408/552.jpg",
+    "work": "shanxi-foguang",
+    "role": "reference",
+    "source_file": "/home/qingxi/museum/64d026a1201ea405855d935351688330.jpg",
+    "original": "https://images.mertonmuseum.com/museum-notes/white-marble/research/foguang/foguang-liang-1944.jpg",
+    "full": "https://images.mertonmuseum.com/museum-notes/white-marble/research/foguang/foguang-liang-1944.jpg",
+    "width": 425,
+    "height": 645,
+    "rotation": 0,
+    "variants": [
+      {
+        "url": "https://images.mertonmuseum.com/museum-notes/white-marble/research/foguang/foguang-liang-1944-400.webp",
+        "width": 400,
+        "height": 607
+      },
+      {
+        "url": "https://images.mertonmuseum.com/museum-notes/white-marble/research/foguang/foguang-liang-1944-425.webp",
+        "width": 425,
+        "height": 645
+      }
+    ],
+    "sha256": "8131a4ef97a9a3477060f0ed02527c0ed7df56a412d383c67bf9680045352feb"
+  },
+  "foguang-met-28114-front": {
+    "id": "foguang-met-28114-front",
+    "caption": "大都会28.114，正面。约54.6厘米高；对照佛光寺像的胸前衣带、膝部垂衣与束腰座。",
+    "alt": "研究对照：大都会28.114号白石佛像正面，馆方开放图像",
+    "credit": "The Metropolitan Museum of Art · CC0",
+    "source_url": "https://www.metmuseum.org/art/collection/search/61549",
+    "rights": "The Metropolitan Museum of Art Open Access, CC0; API isPublicDomain=true.",
+    "reference_image_url": "https://images.metmuseum.org/CRDImages/as/original/DP-38769-001.jpg",
+    "work": "shanxi-foguang",
+    "role": "reference",
+    "source_file": "/tmp/foguang-research/met-1.jpg",
+    "original": "https://images.mertonmuseum.com/museum-notes/white-marble/research/foguang/foguang-met-28114-front.jpg",
+    "full": "https://images.mertonmuseum.com/museum-notes/white-marble/research/foguang/foguang-met-28114-front.jpg",
+    "width": 3002,
+    "height": 4000,
+    "rotation": 0,
+    "variants": [
+      {
+        "url": "https://images.mertonmuseum.com/museum-notes/white-marble/research/foguang/foguang-met-28114-front-400.webp",
+        "width": 400,
+        "height": 533
+      },
+      {
+        "url": "https://images.mertonmuseum.com/museum-notes/white-marble/research/foguang/foguang-met-28114-front-900.webp",
+        "width": 900,
+        "height": 1199
+      },
+      {
+        "url": "https://images.mertonmuseum.com/museum-notes/white-marble/research/foguang/foguang-met-28114-front-1600.webp",
+        "width": 1600,
+        "height": 2132
+      }
+    ],
+    "sha256": "13d95ba7e5cf752564ff7d5c2fd0755396bb4f72d3c043ef685a4db8d75fcacc"
+  },
+  "foguang-met-28114-back": {
+    "id": "foguang-met-28114-back",
+    "caption": "同一尊大都会佛像的背面：衣物绕过肩背，垂至坐具两侧。此图为研究参照，不是我的现场照片。",
+    "alt": "研究对照：大都会28.114号白石佛像背面，馆方开放图像",
+    "credit": "The Metropolitan Museum of Art · CC0",
+    "source_url": "https://www.metmuseum.org/art/collection/search/61549",
+    "rights": "The Metropolitan Museum of Art Open Access, CC0; API isPublicDomain=true.",
+    "reference_image_url": "https://images.metmuseum.org/CRDImages/as/original/DP-38769-003.jpg",
+    "work": "shanxi-foguang",
+    "role": "reference",
+    "source_file": "/tmp/foguang-research/met-3.jpg",
+    "original": "https://images.mertonmuseum.com/museum-notes/white-marble/research/foguang/foguang-met-28114-back.jpg",
+    "full": "https://images.mertonmuseum.com/museum-notes/white-marble/research/foguang/foguang-met-28114-back.jpg",
+    "width": 3002,
+    "height": 4000,
+    "rotation": 0,
+    "variants": [
+      {
+        "url": "https://images.mertonmuseum.com/museum-notes/white-marble/research/foguang/foguang-met-28114-back-400.webp",
+        "width": 400,
+        "height": 533
+      },
+      {
+        "url": "https://images.mertonmuseum.com/museum-notes/white-marble/research/foguang/foguang-met-28114-back-900.webp",
+        "width": 900,
+        "height": 1199
+      },
+      {
+        "url": "https://images.mertonmuseum.com/museum-notes/white-marble/research/foguang/foguang-met-28114-back-1600.webp",
+        "width": 1600,
+        "height": 2132
+      }
+    ],
+    "sha256": "92025567a5ed0feb0f3c0f127a46c6c4b234579a326e08704006e15d6d06f0a4"
   }
 }

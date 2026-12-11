@@ -88,6 +88,56 @@ with sync_playwright() as p:
         assert page.locator('#freer-double-pensive .work-details').get_attribute('open') is not None
         assert summary.evaluate('(s)=>getComputedStyle(s).transform') == 'none'
         assert not page.evaluate('document.documentElement.scrollWidth > innerWidth+1')
+        # Foguang: deep links open both levels; published inscription and references
+        # must remain readable without affecting the neighbouring work.
+        page.goto(url+'#shanxi-foguang-inscription')
+        assert page.locator('#shanxi-foguang .work-details').get_attribute('open') is not None
+        inscription = page.locator('#shanxi-foguang-inscription blockquote')
+        assert '刘……友……刘二郎' in inscription.inner_text()
+        assert inscription.inner_text().endswith('骑都尉刘庭玉母李，刘文贡母赵')
+        assert not page.evaluate('document.documentElement.scrollWidth > innerWidth+1')
+        page.locator('#shanxi-foguang-inscription').screenshot(path=str(out/f'foguang-inscription-{width}.png'))
+        page.goto(url+'#shanxi-foguang-liang')
+        pair = page.locator('#shanxi-foguang-liang .marble-photos')
+        for img in pair.locator('img').all():
+            img.scroll_into_view_if_needed()
+            img.evaluate('(i)=>i.decode()')
+        pair.screenshot(path=str(out/f'foguang-drawing-{width}.png'))
+        boxes = [i.bounding_box() for i in pair.locator('figure').all()]
+        if width > 1050:
+            assert abs(boxes[0]['y'] - boxes[1]['y']) < 2
+            assert boxes[1]['x'] > boxes[0]['x']
+        else:
+            assert boxes[1]['y'] >= boxes[0]['y'] + boxes[0]['height']
+        for anchor in ('shanxi-foguang-donors', 'shanxi-foguang-comparison'):
+            page.goto(url+'#'+anchor)
+            for img in page.locator('#'+anchor+' img').all():
+                img.scroll_into_view_if_needed()
+                img.evaluate('(i)=>i.decode()')
+            page.locator('#'+anchor).screenshot(path=str(out/f'{anchor}-{width}.png'))
+        for pid in ('foguang-liang-1944', 'foguang-met-28114-front', 'foguang-met-28114-back'):
+            page.locator(f'#shanxi-foguang a[data-photo="{pid}"]').click()
+            page.locator('#lightbox-image').evaluate('(i)=>i.decode()')
+            assert page.locator('#lightbox-image').get_attribute('src') == photos[pid]['full']
+            assert page.locator('#original-link').get_attribute('href') == photos[pid]['original']
+            page.keyboard.press('Escape')
+        page.goto(url+'#shanxi-foguang-history')
+        history = page.locator('#shanxi-foguang-history')
+        assert history.get_attribute('open') is not None
+        history.locator(':scope > summary').focus()
+        page.keyboard.press('Enter')
+        assert history.get_attribute('open') is None
+        page.keyboard.press('Enter')
+        assert history.get_attribute('open') is not None
+        page.goto(url+'#source-shanxi-foguang-yang')
+        assert page.locator('#shanxi-foguang .marble-sources').get_attribute('open') is not None
+        assert page.locator('#source-shanxi-foguang-yang').is_visible()
+        page.goto(url+'#labels-shanxi-foguang')
+        page.locator('#labels-shanxi-foguang a[data-photo="3995"]').click()
+        page.locator('#lightbox-image').evaluate('(i)=>i.decode()')
+        assert page.locator('#original-link').get_attribute('href') == photos['3995']['original']
+        page.keyboard.press('Escape')
+        assert not page.evaluate('document.documentElement.scrollWidth > innerWidth+1')
         print(f'PASS {width}px: images, labels, keyboard, independent details, history, deep anchors and lightbox.', flush=True)
         page.close()
     context = browser.new_context(java_script_enabled=False)

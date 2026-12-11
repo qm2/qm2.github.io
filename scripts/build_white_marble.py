@@ -57,21 +57,37 @@ def build():
         if s.get('quote'):
             quote = quotation(s['quote'])
             body = quote + body if s.get('quote_first') else body + quote
+        if s.get('family'):
+            f = s['family']
+            children = ''.join(f'<li><span>{e(name)}</span><small>{e(rank)}</small></li>' for name, rank in f['children'])
+            body += f'<figure class="marble-family"><p class="family-parents">{e(f["parents"])}</p><p class="family-generation">四子</p><ul>{children}</ul><p class="family-descendants">{e(f["descendants"])}</p><figcaption>{e(f["note"])}</figcaption></figure>'
+        if s.get('inventory'):
+            rows = ''.join(f'<div><dt>{e(name)}</dt><dd>{e(size)}</dd></div>' for name, size in s['inventory'])
+            body += f'<figure class="marble-inventory"><figcaption>{e(s["inventory_caption"])}</figcaption><dl>{rows}</dl></figure>'
+        if s.get('composition'):
+            body += '<p class="marble-composition" aria-label="研究推测的九尊组合，不表示原始位置">' + ' · '.join(e(c) for c in s['composition']) + '</p>'
         if s.get('timeline'):
             rows = ''.join(f'<li><span class="marble-year">{e(t["year"])}</span><span>{e(t["text"])}</span></li>' for t in s['timeline'])
             body += f'<ol class="marble-chronology" aria-label="相关历史年表">{rows}</ol>'
+        body += ''.join(f'<p>{e(p)}</p>' for p in s.get('after', []))
+        if s.get('links'):
+            body += '<p class="marble-reading-links">' + ' · '.join(f'<a href="{e(link["href"])}">{e(link["label"])}</a>' for link in s['links']) + '</p>'
         if s.get('sources'):
             sources = {s['id']: s for s in w['sources']}
             refs = ' · '.join(f'<a href="#source-{w["slug"]}-{sid}">{e(s.get("source_labels", {}).get(sid, sources[sid].get("short_title", sources[sid]["title"])))}</a>' for sid in s['sources'])
             body += f'<p class="marble-citation">{refs}</p>'
         body += gallery(s.get('photos', []))
         anchor = f' id="{e(s["anchor"])}"' if s.get('anchor') else ''
+        if s.get('collapsible'):
+            return f'<details class="marble-reading marble-research-fold"{anchor}><summary>{e(s["title"])} <span class="disclosure-mark" aria-hidden="true"></span></summary><div>{body}</div></details>'
         return f'<section class="marble-reading"{anchor}><h4>{e(s["title"])}</h4>{body}</section>'
 
     def work(w, n):
         sid = w['slug']
         facts = [('年代', w['date']), ('地域', w['region']), ('材质', w['material']),
                  ('尺寸', w['dimensions']), ('收藏', w['museum']), ('编号', w['accession'])]
+        if w.get('official_title'):
+            facts.insert(0, ('名称', w['official_title']))
         facts_html = ''
         for k, v in facts:
             if not v:
@@ -92,6 +108,8 @@ def build():
         notes = ''.join(f'<p>{e(t)}</p>' for t in w['notes'])
         notes_html = f'<div class="marble-record-notes">{notes}</div>' if notes else ''
         sources = f'<section class="marble-sources"><h4>资料与来源</h4><ol>{refs}</ol>{notes_html}</section>'
+        if w.get('collapse_sources'):
+            sources = f'<details class="marble-sources marble-research-fold"><summary>资料与来源 <span class="disclosure-mark" aria-hidden="true"></span></summary><ol>{refs}</ol>{notes_html}</details>'
         related = ' · '.join(f'<a href="#{r}">{e(by_id[r]["title"])}</a>' for r in w['related'])
         old_record = f'<p><a href="{e(w["existing_record"])}">在《造像与发愿》中继续看 →</a></p>' if w.get('existing_record') else ''
         return f'''<article class="object-card" id="{sid}" aria-labelledby="title-{sid}">
