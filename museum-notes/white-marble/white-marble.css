@@ -74,6 +74,13 @@
 .marble-inventory dd{text-align:right;color:var(--muted)}
 .marble-composition{font-size:14px;text-align:center;line-height:2.2;color:var(--accent)}
 .marble-reading-links{font-size:13px}
+.marble-research-table{width:100%;table-layout:fixed;border-collapse:collapse;margin:22px 0;font-size:12px;line-height:1.85;text-align:left}
+.marble-research-table caption{text-align:left;font-size:11px;color:var(--muted);padding-bottom:9px}
+.marble-research-table th,.marble-research-table td{padding:10px 8px;vertical-align:top;border-bottom:1px solid var(--line);overflow-wrap:anywhere;font-weight:400}
+.marble-research-table thead th{color:var(--accent);border-top:1px solid var(--line)}
+.marble-research-table th:first-child{width:4em;padding-left:0}
+#shanxi-foguang-siren-originals .marble-photos figure{grid-column:1/-1}
+#shanxi-foguang-siren-originals .marble-photos .photo-link img{height:auto;max-height:680px}
 #shanxi-foguang-comparison .marble-photos figure:last-child{grid-column:1/-1;justify-self:center;max-width:330px}
 @media(max-width:1050px){.marble-grid{gap:42px 28px}.marble-page .hero{gap:35px}.marble-page .object-card>.photo-link img{height:440px}.marble-photos{grid-template-columns:1fr}.marble-photos .photo-link img{height:auto;max-height:550px}}
 @media(max-width:650px){.marble-page .hero{padding-block:32px 40px;gap:30px}.marble-page .hero-image{max-width:380px}.marble-page .marble-english{font-size:14px}.marble-page .site-header nav{gap:15px}.marble-page .site-header nav a{font-size:11px}.marble-grid{grid-template-columns:1fr;gap:42px;margin-top:24px}.marble-page .object-card>.photo-link img{height:auto;max-height:570px}.marble-page .object-body h3{font-size:25px}.marble-notes{font-size:15px}.marble-photos .photo-link img,.marble-photos figure:only-child .photo-link img{height:auto;max-height:none}.marble-reading h4{font-size:21px}.marble-page .collection-heading>p{margin-bottom:0}}

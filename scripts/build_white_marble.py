@@ -69,6 +69,11 @@ def build():
         if s.get('timeline'):
             rows = ''.join(f'<li><span class="marble-year">{e(t["year"])}</span><span>{e(t["text"])}</span></li>' for t in s['timeline'])
             body += f'<ol class="marble-chronology" aria-label="相关历史年表">{rows}</ol>'
+        if s.get('table'):
+            table = s['table']
+            headers = ''.join(f'<th scope="col">{e(label)}</th>' for label in table['headers'])
+            rows = ''.join('<tr>' + ''.join(f'<th scope="row">{e(cell)}</th>' if i == 0 else f'<td>{e(cell)}</td>' for i, cell in enumerate(row)) + '</tr>' for row in table['rows'])
+            body += f'<table class="marble-research-table"><caption>{e(table["caption"])}</caption><thead><tr>{headers}</tr></thead><tbody>{rows}</tbody></table>'
         body += ''.join(f'<p>{e(p)}</p>' for p in s.get('after', []))
         if s.get('links'):
             body += '<p class="marble-reading-links">' + ' · '.join(f'<a href="{e(link["href"])}">{e(link["label"])}</a>' for link in s['links']) + '</p>'

@@ -1753,11 +1753,120 @@
       }
     ],
     "sha256": "e88692b0542fc9564ace7f5cfc2d6f848efd0545efc2b05269b7a937e417cda8",
-    "caption": "喜龙仁《中国雕塑》（1925），第四卷，第546图版：左为A，右为B。",
+    "caption": "第546图版完整页：左为A，右为B。1925年的说明分别记作北京Munthe收藏与京都山中商会；B现藏旧金山亚洲艺术博物馆。",
     "alt": "喜龙仁1925年第546图版，两尊带背屏的立佛，A在左、B在右",
     "credit": "Osvald Sirén，1925／Internet Archive",
     "source_url": "https://archive.org/details/chinesesculpture19252sire/page/n268/mode/1up",
     "rights": "1925年原版出版图版，在美国已进入公有领域。取自Internet Archive公开扫描；仅旋转整页及生成缩图，非Merton现场摄影。",
     "reference_image_url": "https://archive.org/download/chinesesculpture19252sire/page/n268.jpg"
+  },
+  "foguang-siren-545": {
+    "id": "foguang-siren-545",
+    "work": "shanxi-foguang",
+    "role": "reference",
+    "source_file": "/tmp/foguang-546b-review/plate545-original.jpg",
+    "original": "https://images.mertonmuseum.com/museum-notes/white-marble/research/siren-dingzhou/plate-545-original.jpg",
+    "full": "https://images.mertonmuseum.com/museum-notes/white-marble/research/siren-dingzhou/plate-545-full.webp",
+    "width": 4168,
+    "height": 2781,
+    "rotation": 90,
+    "variants": [
+      {
+        "url": "https://images.mertonmuseum.com/museum-notes/white-marble/research/siren-dingzhou/plate-545-400.webp",
+        "width": 400,
+        "height": 267
+      },
+      {
+        "url": "https://images.mertonmuseum.com/museum-notes/white-marble/research/siren-dingzhou/plate-545-900.webp",
+        "width": 900,
+        "height": 601
+      },
+      {
+        "url": "https://images.mertonmuseum.com/museum-notes/white-marble/research/siren-dingzhou/plate-545-1600.webp",
+        "width": 1600,
+        "height": 1068
+      }
+    ],
+    "sha256": "e5c3c4d28c4f2b25e51fd649f78a8d7cf095a9bba23d59ac0c5270bed127a267",
+    "caption": "第545图版：A为力士，B为合掌比丘；1925年均著录在北京Munthe将军收藏。",
+    "alt": "喜龙仁1925年第545图版完整页，力士A与合掌比丘B",
+    "credit": "Osvald Sirén，1925／Internet Archive",
+    "source_url": "https://archive.org/details/chinesesculpture19252sire/page/n266/mode/1up",
+    "rights": "1925年原版出版内容，在美国进入公有领域。按原数字化机构署名；非Merton现场摄影。"
+  },
+  "foguang-siren-546b": {
+    "id": "foguang-siren-546b",
+    "work": "shanxi-foguang",
+    "role": "detail",
+    "source_file": "/tmp/siren-546/plate-546-original.jpg",
+    "original": "https://images.mertonmuseum.com/museum-notes/white-marble/research/foguang-siren/plate-546-original.jpg",
+    "full": "https://images.mertonmuseum.com/museum-notes/white-marble/research/siren-dingzhou/plate-546b-full.webp",
+    "width": 1900,
+    "height": 2500,
+    "rotation": 90,
+    "variants": [
+      {
+        "url": "https://images.mertonmuseum.com/museum-notes/white-marble/research/siren-dingzhou/plate-546b-400.webp",
+        "width": 400,
+        "height": 526
+      },
+      {
+        "url": "https://images.mertonmuseum.com/museum-notes/white-marble/research/siren-dingzhou/plate-546b-900.webp",
+        "width": 900,
+        "height": 1184
+      },
+      {
+        "url": "https://images.mertonmuseum.com/museum-notes/white-marble/research/siren-dingzhou/plate-546b-1600.webp",
+        "width": 1600,
+        "height": 2105
+      }
+    ],
+    "sha256": "e88692b0542fc9564ace7f5cfc2d6f848efd0545efc2b05269b7a937e417cda8",
+    "caption": "第546图版B局部：1925年著录为京都山中商会藏，现对应旧金山B60S411。",
+    "alt": "1925年第546B图版局部，带残损火焰背屏的白石立佛，保留原有B标记",
+    "credit": "Osvald Sirén，1925／Internet Archive",
+    "source_url": "https://archive.org/details/chinesesculpture19252sire/page/n268/mode/1up",
+    "rights": "1925年原版出版内容，在美国进入公有领域。按原数字化机构署名；非Merton现场摄影。",
+    "parent_photo": "foguang-siren-546",
+    "crop_after_rotation": [
+      2100,
+      100,
+      4000,
+      2600
+    ]
+  },
+  "foguang-siren-p146": {
+    "id": "foguang-siren-p146",
+    "work": "shanxi-foguang",
+    "role": "reference",
+    "source_file": "/tmp/foguang-546b-review/siren-vol1-p146.png",
+    "original": "https://images.mertonmuseum.com/museum-notes/white-marble/research/siren-dingzhou/vol1-p146-original.png",
+    "full": "https://images.mertonmuseum.com/museum-notes/white-marble/research/siren-dingzhou/vol1-p146-full.webp",
+    "width": 2549,
+    "height": 3796,
+    "rotation": 0,
+    "variants": [
+      {
+        "url": "https://images.mertonmuseum.com/museum-notes/white-marble/research/siren-dingzhou/vol1-p146-400.webp",
+        "width": 400,
+        "height": 596
+      },
+      {
+        "url": "https://images.mertonmuseum.com/museum-notes/white-marble/research/siren-dingzhou/vol1-p146-900.webp",
+        "width": 900,
+        "height": 1340
+      },
+      {
+        "url": "https://images.mertonmuseum.com/museum-notes/white-marble/research/siren-dingzhou/vol1-p146-1600.webp",
+        "width": 1600,
+        "height": 2383
+      }
+    ],
+    "sha256": "7e5f9c54f531500db95c06431bb037046d49609e9c47d43807acb064fc890e69",
+    "caption": "第一卷第146页：546B条目写“Messrs. Yamanaka, Kyoto”；页末记这批造像来自直隶南部定州的一座佛塔。",
+    "alt": "喜龙仁1925年第一卷第146页完整扫描，含545、546图版说明和定州佛塔来源记录",
+    "credit": "Osvald Sirén，1925／密歇根大学藏本，Google数字化，HathiTrust",
+    "source_url": "https://hdl.handle.net/2027/mdp.39015016808175?urlappend=%3Bseq=366",
+    "rights": "1925年原版出版内容，在美国进入公有领域。按原数字化机构署名；非Merton现场摄影。"
   }
 }

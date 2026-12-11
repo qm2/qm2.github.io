@@ -443,7 +443,10 @@
       "foguang-liang-1944",
       "foguang-met-28114-front",
       "foguang-met-28114-back",
-      "foguang-siren-546"
+      "foguang-siren-546",
+      "foguang-siren-545",
+      "foguang-siren-546b",
+      "foguang-siren-p146"
     ],
     "labels": [
       "3995"
@@ -479,8 +482,8 @@
       {
         "id": "gillman",
         "title": "Derek Gillman｜General Munthe’s Chinese Buddhist Sculpture: An Embarrassment of Riches?（1996）",
-        "url": "https://www.shin-ibs.edu/documents/bForum/v4/v4.pdf#page=110",
-        "note": "The Buddhist Forum IV，93—129页；本件讨论见107—108页及注53—57。该文转述Howard与Gridley的断代意见；117页附录将喜龙仁图版545a、b对应为力士与迦叶，提示梁思成所引图号有待复查。",
+        "url": "https://www.shin-ibs.edu/documents/bForum/v4/v4.pdf#page=119",
+        "note": "The Buddhist Forum IV，93—124页。93、100、107—111、115页讨论相关造像的分组及断代；116页附录第12项将喜龙仁546B、京都山中商会及Lefebvre d’Argencé 1974年第131号对应到旧金山。545A、B与546A见附录第17、16、10项；543A、B见第1、2项。",
         "short_title": "Gillman，1996，107—108页",
         "status": "read_excerpt"
       },
@@ -591,18 +594,50 @@
       {
         "id": "howard",
         "title": "Angela Falco Howard｜Buddhist Sculptures of the Liao Dynasty, A Reassessment of Osvald Sirén’s Study（1984）",
-        "url": "https://www.shin-ibs.edu/documents/bForum/v4/v4.pdf#page=110",
-        "note": "关于本件佛身与底座同时期的意见，见Gillman108页注56所引Howard第20页；本页经Gillman转述。",
+        "url": "https://dlbs.liberal.ntu.edu.tw/en/search/search_detail.jsp?seq=272799",
+        "note": "“Buddhist Sculptures of the Liao Dynasty, A Reassessment of Osvald Sirén’s Study”，BMFEA 56（1984），1—95页，相关18—21页。关于卑尔根建筑装饰组及佛光寺坐佛的意见，经Gillman 100页、108页注55—56转述；此处不是对B60S411逐件重定年的原文。链接为书目入口。",
         "short_title": "Howard，1984",
         "status": "cited"
       },
       {
         "id": "siren-546",
-        "title": "Osvald Sirén（喜龙仁）｜Chinese Sculpture from the Fifth to the Fourteenth Century（1925）",
+        "title": "Osvald Sirén（喜龙仁）｜Chinese Sculpture from the Fifth to the Fourteenth Century（1925），第四卷，图版545—546",
         "short_title": "喜龙仁，1925，第546图版",
         "url": "https://archive.org/details/chinesesculpture19252sire/page/n268/mode/1up",
-        "note": "第四卷，第546图版，A、B两尊立佛。1925年原版公开扫描；本页将其作为梁思成所引图号的候选线索，尚未确定对应哪一尊。",
+        "note": "London: Ernest Benn，1925。第545图版为力士与合掌比丘，第546图版为两尊立佛；对应说明见第一卷146页。Internet Archive原版扫描，与所提供第四卷PDF第267、269页对应。",
         "status": "read_plate"
+      },
+      {
+        "id": "siren-p146",
+        "title": "Osvald Sirén｜Chinese Sculpture（1925），第一卷，第145—146页",
+        "short_title": "喜龙仁，1925，146页",
+        "url": "https://hdl.handle.net/2027/mdp.39015016808175?urlappend=%3Bseq=366",
+        "note": "146页记545A、B和546A为北京Munthe收藏、546B为京都山中商会；末段记541—546这一系列来自定州佛塔。145页记543A在宾大、543B在巴黎卢芹斋。使用用户提供的HathiTrust单页PDF；原本藏于密歇根大学，由Google数字化。",
+        "status": "read_excerpt"
+      },
+      {
+        "id": "sf-b60s411",
+        "title": "旧金山亚洲艺术博物馆｜Standing Buddha，B60S411",
+        "short_title": "旧金山B60S411馆藏记录",
+        "url": "https://searchcollection.asianart.org/objects/5717/standing-buddha",
+        "note": "The Avery Brundage Collection。地域Dingzhou, Hebei；材料Pale cream, coarse-grained marble；高100.3、宽35.6厘米；馆方列辽代（916—1125）。现代馆藏图像通过此链接查看。",
+        "status": "read_indexed_record"
+      },
+      {
+        "id": "wang-chang",
+        "title": "王静娴、常青｜试论佛顶髻珠的来源与发展（2022）",
+        "short_title": "王静娴、常青，36页图六",
+        "url": "https://www.dpm.org.cn/Uploads/File/2022/11/01/u6360d15254c64.pdf#page=5",
+        "note": "《故宫博物院院刊》2022年第10期，第36页图六，编号B60S411，著录为宋代；图源为《海外遗珍：佛像（二）》143页图版138。图六与1925年第546B图版左右方向相反；比对时需注意。本文以髻珠为研究主题，没有专门论证本件的宋、辽分界。",
+        "status": "read_excerpt"
+      },
+      {
+        "id": "siren-1942",
+        "title": "Osvald Sirén｜Chinese Sculptures of the Sung, Liao and Chin Dynasties（1942）",
+        "short_title": "喜龙仁，1942",
+        "url": "https://dlbs.liberal.ntu.edu.tw/search/search_detail.jsp?seq=272309",
+        "note": "BMFEA 14（1942），45—64页。重定年意见经Gillman 93页及注1、110—111页转述，涉及一组相关造像，不作为B60S411逐件断代的直接引文。链接为书目入口。",
+        "status": "cited"
       }
     ],
     "observation": "肉嘟嘟的面容，是我初见时最喜欢的地方。座下的题记，又把我带到752年河北乡村的一次共同发愿。",
@@ -626,6 +661,117 @@
         "photos": [
           "3994",
           "foguang-liang-1944"
+        ]
+      },
+      {
+        "title": "从梁思成的一个引文，到旧金山的一尊佛像",
+        "anchor": "shanxi-foguang-siren",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "梁思成在1937年调查佛光寺，1944年发表记录。他将这尊释迦与一尊“现流落日本之定县某塔上释迦立像”比较，并问："
+          },
+          {
+            "type": "quote",
+            "text": "其神情手法，与此像完全相同，殆同一匠师所镌耶？",
+            "caption": "梁思成《记五台山佛光寺建筑》，“石像”一节。"
+          },
+          {
+            "type": "paragraph",
+            "text": "我循着他的引文翻开喜龙仁1925年的《中国雕塑：五至十四世纪》，却发现第545图版是力士和合掌比丘，立佛在紧接着的第546图版。第一次看到A、B两尊时，我还不知道该选哪一尊；再读第一卷第146页的说明，收藏地点给出了关键线索。"
+          }
+        ],
+        "table": {
+          "caption": "第一卷第146页与第四卷图版对应｜收藏地点为1925年记录",
+          "headers": [
+            "图版",
+            "造像",
+            "1925年收藏记录"
+          ],
+          "rows": [
+            [
+              "545A",
+              "白石护法力士",
+              "北京，Munthe将军收藏"
+            ],
+            [
+              "545B",
+              "白石合掌比丘",
+              "北京，Munthe将军收藏"
+            ],
+            [
+              "546A",
+              "持长杖的白石佛立像",
+              "北京，Munthe将军收藏"
+            ],
+            [
+              "546B",
+              "右手施无畏印的白石佛立像",
+              "京都，山中商会"
+            ]
+          ]
+        },
+        "after": [
+          "546B条目下的“Messrs. Yamanaka, Kyoto”，与梁思成说的“流落日本”相合。结合造像类型和地域记录，我认为可以高度推定，他想引用的是546B，第545号很可能是引文中的一处误记。",
+          "这尊立佛后来去了哪里？Gillman在1996年论文第116页附录第12项，把546B、京都山中商会、1974年Lefebvre d’Argencé图录第131号连到了旧金山亚洲艺术博物馆。2022年王静娴、常青的论文又刊出它的照片，明确标注B60S411。斜向残损的背屏、头光外的火焰纹、胸腹间的弧形衣褶和宽瓣莲座，让百年前的图版与现代照片接在了一起。",
+          "馆方以Standing Buddha登记，材料为浅乳白色粗颗粒大理石，高100.3、宽35.6厘米，列入Avery Brundage收藏，地域记作河北定州。我还没有亲眼看过它；这次相遇，是从山西的一尊坐佛和一本老图录开始的。"
+        ],
+        "links": [
+          {
+            "label": "查看B60S411馆藏档案与现代照片 ↗",
+            "href": "https://searchcollection.asianart.org/objects/5717/standing-buddha"
+          },
+          {
+            "label": "对照2022年论文图六 ↗",
+            "href": "https://www.dpm.org.cn/Uploads/File/2022/11/01/u6360d15254c64.pdf#page=5"
+          }
+        ],
+        "sources": [
+          "liang",
+          "siren-p146",
+          "siren-546",
+          "gillman",
+          "sf-b60s411",
+          "wang-chang"
+        ],
+        "source_labels": {
+          "gillman": "Gillman，116页附录12"
+        },
+        "photos": [
+          "foguang-liang-1944",
+          "foguang-siren-546b"
+        ]
+      },
+      {
+        "title": "重看原书：两张图版与一座定州佛塔",
+        "anchor": "shanxi-foguang-siren-originals",
+        "collapsible": true,
+        "paragraphs": [
+          "第146页的最后一段，还解释了梁思成为什么称它为“定县某塔上”的佛像。喜龙仁写道："
+        ],
+        "quote": {
+          "text": "Two more figures of the same series as Plates 541-546 are known to us. They all come from Ting chow in Southern Chili, where they served as decorations in a pagoda.",
+          "caption": "Osvald Sirén，Chinese Sculpture，1925，第一卷，第146页。",
+          "kind": "inscription"
+        },
+        "after": [
+          "这段话的大意是：作者还知道两件与图版541—546同属一个系列的造像；它们均来自直隶南部的定州，曾用于一座佛塔的装饰。Ting chow即定州，Chili或Chihli即直隶，河北省在1928年以前使用的旧称。书中没有写出塔名，这是一条早期来源记录，并非正式发掘报告。",
+          "佛光寺释迦也与佛塔相连：无垢净光塔留下了它的供养题记，捐造家族又来自河北定州地区。白石材料、地方雕刻传统与佛塔供养，让两尊像有了值得继续比较的背景；至于那座定州佛塔，仍不能与无垢净光塔或任何已知塔址直接画上等号。",
+          "Gillman的附录也为同组作品留下了去向：545A、545B和546A在卑尔根的Munthe收藏；543A、543B在宾夕法尼亚大学博物馆。其中543A在1925年已经列入宾大，543B当时还在巴黎卢芹斋手中；546B则由京都山中商会的记录，接到旧金山。它们提供了继续追踪这批定州白石像的线索。"
+        ],
+        "sources": [
+          "siren-p146",
+          "siren-546",
+          "gillman",
+          "yang"
+        ],
+        "source_labels": {
+          "gillman": "Gillman，116—117页，附录1、2、10、12、16、17"
+        },
+        "photos": [
+          "foguang-siren-546",
+          "foguang-siren-545",
+          "foguang-siren-p146"
         ]
       },
       {
@@ -835,24 +981,78 @@
         "paragraphs": [
           "底座上有752年的题记，并没有让佛身的年代从此不再成为问题。Howard在1984年认为佛身与底座同属8世纪；Gridley则曾提出，佛身可能是12世纪的补配。Gillman在1996年取得更清晰的照片后，倾向8世纪，并以修德寺746年的纪年像加强这一判断。2026年杨菊、王炜把它放回同批白石造像中，整体支持盛唐组合，但没有专门重新论证Gridley的补配说。",
           "争论也牵涉海外藏品。挪威卑尔根Munthe旧藏的一些白石佛、弟子像，在衣褶和鞋履上与佛光寺像很相近。Gillman认为，这既可能出于时代接近，也可能来自后世对唐代样式的模仿，不能只凭相似就将卑尔根那一组全部归入唐代。佛光寺的题记与同批遗存，因此成为研究海外白石像的一组重要参照。",
-          "梁思成还把本尊与当时流散日本的一尊定县立佛比较，甚至怀疑出于同一工匠。不过，他所引喜龙仁1925年图版545，在Gillman的著录中对应的是力士、迦叶，图号有误的可能。",
-          "我翻到相邻的第546图版，看到A、B两尊立佛。梁思成所说的，会不会是其中一尊？把这张图版放在这里，也为继续查找留下一个线索。这只是我的猜想，目前还不能确定A或B与他所指的定县立佛是否相同。"
+          "找到546B的现藏记录，也使梁思成的“同一匠师”猜想有了新的问题。旧金山馆方将B60S411定为辽代（916—1125），王静娴、常青2022年图六则著录为宋代。若采用馆方断代，它就不可能与752年的佛光寺释迦出自同一工匠。梁思成看到的相似仍然重要：它提示我们，唐代的雕刻样式可能被后来的工匠继续采用、重新理解。",
+          "本专题中赛努奇阿弥陀佛的北齐、辽代断代分歧，也提出了相近的问题：一尊像保留早期样式，究竟意味着它制作于那个时代，还是后来对旧有形象的重访？"
         ],
         "sources": [
           "gillman",
           "howard",
-          "liang",
           "yang",
-          "siren-546"
+          "sf-b60s411",
+          "wang-chang"
         ],
         "source_labels": {
-          "gillman": "Gillman，107—108、117页",
-          "yang": "杨菊、王炜，72—74页",
-          "siren-546": "喜龙仁，1925，第546图版"
+          "gillman": "Gillman，107—111、115页",
+          "yang": "杨菊、王炜，72—74页"
         },
-        "photos": [
-          "foguang-siren-546"
+        "photos": [],
+        "links": [
+          {
+            "label": "并看赛努奇阿弥陀佛的断代讨论 →",
+            "href": "#cernuschi-amitabha"
+          }
         ]
+      },
+      {
+        "title": "断代意见：本件与相关造像群",
+        "anchor": "shanxi-foguang-dating-records",
+        "collapsible": true,
+        "paragraphs": [
+          "以下将针对B60S411的著录，与针对相关造像群的研究分开。"
+        ],
+        "timeline": [
+          {
+            "year": "1925年",
+            "text": "喜龙仁将541—546图版编入唐代部分，包括546B；第一卷146页列其收藏地点与定州来源。"
+          },
+          {
+            "year": "1937／1944年",
+            "text": "梁思成调查并发表佛光寺记录，怀疑日本所藏定县立佛与752年坐佛出于同一工匠。546B的对应是本札记据图录提出的判断。"
+          },
+          {
+            "year": "1942年",
+            "text": "据Gillman转述，喜龙仁重新讨论这批及相关造像，将其中许多原归唐代的作品联系到12世纪、尤其金代的雕刻；这是群组断代的调整。"
+          },
+          {
+            "year": "1984年",
+            "text": "据Gillman转述，Howard依据佛光寺比较材料，将卑尔根建筑装饰组及部分独立造像重新联系到8世纪中后期。此处不把这一判断自动套用于B60S411。"
+          },
+          {
+            "year": "1996年",
+            "text": "Gillman在比较衣饰、造型和同时期作品后，认为所研究的Munthe寺塔造像群更可能属于11世纪晚期至13世纪初，倾向金代；其中一些继承唐代样式。附录另提供546B的馆藏对应。"
+          },
+          {
+            "year": "2022年",
+            "text": "王静娴、常青将B60S411著录为宋代，用它说明头顶发髻与凸起髻珠的关系；文章没有专门论证这尊像的宋、辽分界。"
+          },
+          {
+            "year": "馆方档案",
+            "text": "旧金山亚洲艺术博物馆B60S411：辽代，916—1125年。"
+          }
+        ],
+        "sources": [
+          "siren-p146",
+          "liang",
+          "siren-1942",
+          "howard",
+          "gillman",
+          "wang-chang",
+          "sf-b60s411"
+        ],
+        "source_labels": {
+          "gillman": "Gillman，93、100、107—111、115—117页"
+        },
+        "photos": []
       },
       {
         "title": "从佛光寺到博物馆：百年记录",

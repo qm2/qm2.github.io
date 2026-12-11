@@ -31,6 +31,9 @@ with sync_playwright() as p:
             details = card.locator('.work-details')
             details.locator(':scope > summary').click()
             assert details.get_attribute('open') is not None
+            for fold in details.locator('.marble-research-fold').all():
+                if fold.get_attribute('open') is None:
+                    fold.locator(':scope > summary').click()
             for img in details.locator('.marble-reading img').all():
                 img.scroll_into_view_if_needed()
                 img.evaluate('(i)=>i.decode()')
@@ -116,11 +119,43 @@ with sync_playwright() as p:
                 img.evaluate('(i)=>i.decode()')
             page.locator('#'+anchor).screenshot(path=str(out/f'{anchor}-{width}.png'))
         for pid in ('foguang-liang-1944', 'foguang-met-28114-front', 'foguang-met-28114-back'):
-            page.locator(f'#shanxi-foguang a[data-photo="{pid}"]').click()
+            page.locator(f'#shanxi-foguang a[data-photo="{pid}"]').first.click()
             page.locator('#lightbox-image').evaluate('(i)=>i.decode()')
             assert page.locator('#lightbox-image').get_attribute('src') == photos[pid]['full']
             assert page.locator('#original-link').get_attribute('href') == photos[pid]['original']
             page.keyboard.press('Escape')
+        page.goto(url+'#shanxi-foguang-siren')
+        siren = page.locator('#shanxi-foguang-siren')
+        table = siren.locator('table')
+        assert table.locator('th[scope="row"]').count() == 4
+        assert not page.evaluate('document.documentElement.scrollWidth > innerWidth+1')
+        for img in siren.locator('img').all():
+            img.scroll_into_view_if_needed()
+            img.evaluate('(i)=>i.decode()')
+        siren.screenshot(path=str(out/f'foguang-siren-{width}.png'))
+        page.locator('#shanxi-foguang-siren a[data-photo="foguang-siren-546b"]').click()
+        page.locator('#lightbox-image').evaluate('(i)=>i.decode()')
+        assert page.locator('#lightbox-image').get_attribute('src') == photos['foguang-siren-546b']['full']
+        assert page.locator('#original-link').get_attribute('href') == photos['foguang-siren-546']['original']
+        page.keyboard.press('Escape')
+        page.goto(url+'#shanxi-foguang-siren-originals')
+        originals = page.locator('#shanxi-foguang-siren-originals')
+        assert originals.get_attribute('open') is not None
+        for pid in ('foguang-siren-546', 'foguang-siren-545', 'foguang-siren-p146'):
+            a = originals.locator(f'a[data-photo="{pid}"]')
+            a.locator('img').scroll_into_view_if_needed()
+            a.locator('img').evaluate('(i)=>i.decode()')
+            a.click()
+            page.locator('#lightbox-image').evaluate('(i)=>i.decode()')
+            assert page.locator('#lightbox-image').get_attribute('src') == photos[pid]['full']
+            assert page.locator('#original-link').get_attribute('href') == photos[pid]['original']
+            page.keyboard.press('Escape')
+        originals.screenshot(path=str(out/f'foguang-originals-{width}.png'))
+        page.goto(url+'#shanxi-foguang-dating-records')
+        assert page.locator('#shanxi-foguang-dating-records').get_attribute('open') is not None
+        assert not page.evaluate('document.documentElement.scrollWidth > innerWidth+1')
+        page.goto(url+'#source-shanxi-foguang-sf-b60s411')
+        assert page.locator('#source-shanxi-foguang-sf-b60s411').is_visible()
         page.goto(url+'#shanxi-foguang-history')
         history = page.locator('#shanxi-foguang-history')
         assert history.get_attribute('open') is not None
