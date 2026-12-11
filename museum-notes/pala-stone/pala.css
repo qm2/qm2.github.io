@@ -30,3 +30,52 @@
 @media(max-width:650px){.ps-research-module h3{font-size:23px}.ps-scale-heading{gap:12px}.ps-research-module{padding-top:22px}.ps-scale-heading>a{min-width:0}}
 
 .ps-scale-axis span:nth-child(2){text-align:center}.ps-scale-axis span:last-child{text-align:right}
+
+/* The homepage follows the same open, photo-first catalogue as White Marble. */
+.ps-gallery-page .wrap{max-width:1240px}
+.ps-gallery-page .ps-hero{gap:65px;padding:45px 0 54px}
+.ps-gallery-page .ps-hero>.ps-figure{width:min(100%,410px)}
+.ps-gallery-page .ps-hero .ps-prose{max-width:450px;margin-left:0;font-size:16px}
+.ps-gallery-page .ps-hero .ps-heading h1{font-size:clamp(40px,4.8vw,64px)}
+.ps-gallery-section{padding-bottom:55px}
+.ps-work-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:52px 48px;align-items:start}
+.ps-work{min-width:0;scroll-margin-top:24px}
+.ps-work-photo{display:block;background:#e9e6de}
+.ps-work-photo img{display:block;width:100%;height:550px;object-fit:contain}
+.ps-work-body{padding-top:17px}
+.ps-work-topline{display:flex;align-items:baseline;justify-content:space-between;gap:18px;font:12px/1.8 var(--sans);color:var(--muted);margin:0 0 10px}
+.ps-work-topline>a{font:18px/1.7 var(--serif);color:var(--ps-accent);text-decoration:none}
+.ps-work-body>h2{font:500 26px/1.55 var(--serif);margin:0 0 7px}
+.ps-work-date{font:13px/1.9 var(--sans);color:var(--muted);margin:0}
+.ps-work-hint{font:15px/1.95 var(--serif);margin:15px 0 22px}
+.ps-work-details{border-block:1px solid var(--line)}
+.ps-work-details>summary{display:flex;align-items:center;justify-content:space-between;min-height:58px;gap:20px;cursor:pointer;list-style:none;color:var(--accent);font:14px/1.8 var(--sans)}
+.ps-work-details>summary::-webkit-details-marker{display:none}
+.ps-disclosure{flex-shrink:0;width:1em;text-align:center;font:22px/1 var(--sans)}
+.ps-disclosure::after{content:'＋'}
+.ps-work-details[open]>summary .ps-disclosure::after{content:'−'}
+.ps-work-research{padding:0 0 22px;overflow-wrap:anywhere}
+.ps-work-research .ps-prose{font-size:15px;line-height:2;max-width:none}
+.ps-work-research .ps-prose .ps-lead{font-size:16px;line-height:2;margin-top:20px}
+.ps-work-research .ps-prose>.ps-deck{font-size:20px;line-height:1.7;margin:15px 0}
+.ps-work-research .ps-prose h3{font:500 22px/1.6 var(--serif);margin:30px 0 12px}
+.ps-work-research .ps-notes{font-size:13px}
+.ps-work-research .ps-notes>summary{font-size:14px}
+.ps-work-research .ps-story-links{font-size:13px}
+.ps-work-research .ps-localnav{font-size:12px;gap:8px 18px}
+.ps-work-research .ps-research-module{font-size:15px}
+.ps-work-research .ps-research-module h4{font-size:18px}
+.ps-work-research .ps-scale-heading{font-size:13px}
+.ps-work-research .ps-research-comparison{gap:18px}
+.ps-related-links{border-top:1px solid var(--line);padding-top:16px;font:13px/2 var(--sans)}
+.ps-close-reading{border:0;background:none;color:var(--accent);cursor:pointer;padding:10px 0;min-height:44px;font:13px var(--sans)}
+.ps-legacy-anchor{display:block;scroll-margin-top:24px}
+.ps-museum-buttons a[aria-current=true]{color:var(--accent);text-decoration-thickness:2px}
+#ps-map-selection{scroll-margin-top:24px}
+.ps-reading-links{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:24px;margin-top:28px}
+.ps-reading-links>a{text-decoration:none;border-top:1px solid var(--line);padding:18px 0}
+.ps-reading-links strong{display:block;font:500 21px/1.6 var(--serif)}
+.ps-reading-links span{display:block;font:12px/1.8 var(--sans);color:var(--muted);margin-top:8px}
+.ps-reading-links a:hover strong{color:var(--accent)}
+@media(max-width:1050px){.ps-work-grid{gap:42px 28px}.ps-work-photo img{height:440px}.ps-gallery-page .ps-hero{gap:35px}.ps-reading-links{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:650px){.ps-gallery-page .ps-hero{padding:28px 0 38px;gap:28px}.ps-gallery-page .ps-hero>.ps-figure{max-width:360px}.ps-work-grid{grid-template-columns:1fr;gap:42px}.ps-work-photo img{height:auto;max-height:570px}.ps-work-body>h2{font-size:25px}.ps-work-body{padding-top:15px}.ps-work-hint{font-size:14px}.ps-work-research .ps-prose h3{font-size:21px}.ps-reading-links{gap:10px 24px}.ps-reading-links strong{font-size:19px}.ps-reading-links span{font-size:11px}}

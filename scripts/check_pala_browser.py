@@ -9,6 +9,32 @@ with sync_playwright() as p:
  for width in [1440,768,390]:
   page=browser.new_page(viewport={'width':width,'height':950});page.on('pageerror',lambda error:errors.append(str(error)))
   page.add_init_script("document.addEventListener('DOMContentLoaded',()=>{document.documentElement.style.scrollBehavior='auto'})")
+  # The photo-led homepage keeps the complete research in native, independent disclosures.
+  page.goto(BASE)
+  assert page.locator('.ps-work').evaluate_all('(els)=>els.slice(0,6).map(e=>e.id)')==['w1510','w1698','w1579','w1649','w1488','w1662']
+  assert page.locator('.ps-work-details').count()==24 and page.locator('.ps-work-details[open]').count()==0
+  for wid in ['w1510','w1698']:
+   page.locator(f'#{wid} .ps-work-photo img').evaluate('(i)=>i.decode()')
+  a=page.locator('#w1510 .ps-work-photo').bounding_box();b=page.locator('#w1698 .ps-work-photo').bounding_box()
+  if width>650:assert abs(a['y']-b['y'])<1 and abs(a['width']-b['width'])<1
+  else:assert b['y']>a['y'] and abs(a['x']-b['x'])<1
+  page.locator('#w1510').scroll_into_view_if_needed();page.screenshot(path=str(OUT/f'gallery-{width}.png'))
+  page.locator('#w1510-details>summary').focus();page.keyboard.press('Enter')
+  page.locator('#w1698-details>summary').click();assert page.locator('.ps-work-details[open]').count()==2
+  assert page.locator('#w1510-details>summary').evaluate('(el)=>getComputedStyle(el).transform')=='none'
+  page.locator('#w1510-details>summary').evaluate('(el)=>el.scrollIntoView({block:"start"})');page.screenshot(path=str(OUT/f'gallery-research-{width}.png'))
+  page.locator('#w1698 .ps-detail a[data-photo]').first.click();page.locator('#large-photo').evaluate('(i)=>i.decode()');assert '局部' in page.locator('#lightbox-caption').inner_text();page.keyboard.press('Escape')
+  page.locator('#w1698-record>summary').click();page.locator('#w1698-record a[data-photo]').click();page.locator('#large-photo').evaluate('(i)=>i.decode()');assert '3301' in page.locator('#large-photo').get_attribute('src');page.keyboard.press('Escape')
+  page.goto(BASE+'#w1510-provenance');page.wait_for_function("document.getElementById('w1510-provenance').open&&document.getElementById('w1510-details').open");assert page.locator('#w1510-provenance li').count()==10
+  assert not page.evaluate('document.documentElement.scrollWidth>innerWidth+1')
+  page.goto(BASE+'#w1510');page.wait_for_function("document.getElementById('w1510-details').open")
+  page.locator('#w1510 .ps-close-reading').click();assert not page.locator('#w1510-details').evaluate('(el)=>el.open')
+  page.locator('#w1510 .ps-work-topline a').click();page.wait_for_function("document.getElementById('w1510-details').open")
+  page.goto(BASE+'#compassion');page.wait_for_function("document.getElementById('w1698-details').open")
+  page.goto(BASE+'#map');page.wait_for_selector('[data-map-box]:not([hidden])')
+  page.locator('[data-viewing-museum=met]').click();assert page.locator('#ps-map-selection .ps-card').count()==4
+  page.locator('#ps-map-selection a[href="#w1510"]').click();page.wait_for_function("document.getElementById('w1510-details').open")
+  assert page.url==BASE+'#w1510';page.go_back();assert page.url==BASE+'#map'
   page.goto(BASE.replace('pala-stone/','south-asian-art/'))
   assert page.locator('.notebook-index > .issue-link').count()==4
   for selector in ['', ' > img', ' > div']:
@@ -89,6 +115,6 @@ with sync_playwright() as p:
   page.goto(BASE+'compare/#lokanatha');assert page.locator('#lokanatha .ps-figure').count()==2
   page.goto(BASE+'atlas/');page.locator('#ps-search').fill('22.381');page.wait_for_function("document.querySelector('#ps-result-count').textContent.startsWith('当前1件')");assert page.locator('[data-record-id]:visible').get_attribute('data-record-id')=='w1510'
   print('PASS',width,'layouts, map/cluster, filter/back/reload, sort, original/label lightbox, captions and sources',flush=True);page.close()
- ctx=browser.new_context(java_script_enabled=False,viewport={'width':390,'height':844});page=ctx.new_page();page.goto(BASE+'atlas/');assert page.locator('[data-record-id]').count()==24;assert page.locator('.ps-museum-buttons a').count()==12;ctx.close()
+ ctx=browser.new_context(java_script_enabled=False,viewport={'width':390,'height':844});page=ctx.new_page();page.goto(BASE);assert page.locator('.ps-work').count()==24;page.locator('#w1510-details>summary').click();assert page.locator('#w1510-details').evaluate('(el)=>el.open');assert page.locator('#w1510 .ps-prose').first.is_visible();page.goto(BASE+'atlas/');assert page.locator('[data-record-id]').count()==24;assert page.locator('.ps-museum-buttons a').count()==12;ctx.close()
  page=browser.new_page();page.route('**/ne_110m_land.geojson',lambda route:route.abort());page.goto(BASE+'atlas/');page.wait_for_selector('#ps-filters:not([hidden])');assert page.locator('[data-record-id]').count()==24;assert page.locator('.ps-museum-buttons a').count()==12;page.close()
  assert not errors,errors;browser.close();print('PASS fallback without JS/basemap; no browser exceptions.')

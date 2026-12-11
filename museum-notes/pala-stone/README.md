@@ -1,12 +1,14 @@
 # 帕拉黑石造像
 
-24件作品、48张作者现场照片；20件核心、2件地域延展、2件前史比较。五条阅读线索、24篇作品札记、神话参考、历史导览、七组并看、十二家观看博物馆的地图与完整图录。
+24件作品、48张作者现场照片；20件核心、2件地域延展、2件前史比较。首页以双列作品照片陈列，详细研究原地展开；保留24篇单件阅读页、神话参考、历史导览、七组并看及十二家观看博物馆的地图与筛选图录。
 
 ## 编辑与生成
 
 - `data/catalogue.json`：作品身份、照片配对、专题分组和观看信息。九条 `canonical_ref` 在构建时读取 `../himalayan-art/data/works.json`，不另造藏品身份；保留原作品ID和双向入口。
 - `data/media.json`：48张原片的文件名、SHA256、角色及响应式尺寸。照片文件名不作为参观日期。
-- `data/readings.json` / `stories.json` / `chapters.json`：中文短文、故事、首页编排。
+- `data/readings.json` / `stories.json`：作品研究与故事。首页展开区和单件页共用同一个研究渲染函数，正文只维护一份。
+- `data/display.json`：封面和陈列顺序；首页与筛选图录保持一致。先列大都会、金贝尔观音，再列四件触地印佛。新作品入录后须在此添加一次，构建会检查是否遗漏或重复。
+- `data/chapters.json`：旧章节记录，仅用于保留原章节锚点兼容，不再输出长篇主题分章。
 - `data/museums.json`：实际观看馆址；作品收藏机构另列。地图不代表古代制作地或出土地。
 - `content/guide.md`：历史与观看；`content/journeys.md`：黑石的远行。
 - `data/history-places.json` / `history-periods.json`：历史地点与年代背景，相关作品复用catalogue，现代河道复用本站Natural Earth数据。
@@ -31,6 +33,10 @@ python3 scripts/check_pala_browser.py http://127.0.0.1:8774
 素材包与原片留在仓库外的 `museum/pala-black-stone-handoff/`；`scripts/prepare_pala_images.py` 从原片生成 WebP，不裁切、不补画、不改变颜色。48张原片和144张衍生图放在既有R2域名 `images.mertonmuseum.com/museum-notes/pala-stone/`，不把图片二进制再放进Git。
 
 本批新照片补充了旧记录，而不是覆盖旧照片。要添加未来重访：将照片加入media并绑定已有ID，记录实际提供的观看日期；不要复制同件作品。新作品加入catalogue/readings，相应博物馆若为新馆再加入museums；数量、筛选项、地图数据由构建生成。
+
+## 同页图录（2026-12-10）
+
+首页作品锚点沿用作品ID，例如 `#w1510`，打开时自动展开对应资料；深层研究锚点加作品前缀，例如 `#w1510-provenance`。旧单件页及其章节锚点不变。允许同时展开多件，底部提供收起按钮；无脚本时仍可使用原生折叠阅读。首页地图显示所选馆的全部作品，点击回到同页相应条目；独立atlas保留筛选、排序与浏览器返回状态。
 
 ## 本轮核对
 

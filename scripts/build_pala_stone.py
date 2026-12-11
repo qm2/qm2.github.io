@@ -1,6 +1,7 @@
 """Pala stone notebook. Shared works resolve from Himalayan authority; own photographs with explicitly credited public-domain historical comparisons."""
 from pathlib import Path
 from html import escape as e
+from urllib.parse import urljoin
 import json,re,hashlib
 from build_homer import LIGHTBOX
 from pala_context import context
@@ -20,7 +21,10 @@ def resolve():
             c=authority[w['canonical_ref']['work_id']]
             w.update(title=w.get('short_title') or c['title_zh'],title_en=c['title_en'],date=c['date_label'],medium=c['materials_display'],collection=c['collection_label'],viewing_museum_id=c['display_museum_id'],accession=c.get('accession'),dimensions=c.get('dimensions_display'),former_accession=c.get('former_accession'),canonical_url='/museum-notes/himalayan-art/'+c['work_id']+'/')
         result.append(w)
-    return result
+    order=load('display')['order']
+    by={w['id']:w for w in result}
+    assert len(order)==len(set(order))==len(by) and set(order)==set(by), 'Display list must include every work once'
+    return [by[k] for k in order]
 
 def build():
     works=resolve();by={w['id']:w for w in works};media=load('media');sources=load('sources');museums=load('museums');mb={m['museum_id']:m for m in museums};readings=load('readings');stories=load('stories');chapters=load('chapters');details=load('details');research_images={r['id']:r for r in load('research-images')}
@@ -71,33 +75,16 @@ def build():
     def heading(t,deck=''):
         return f'<header class="ps-heading"><p class="eyebrow">PALA STONE SCULPTURE · A MUSEUM NOTEBOOK</p><h1>{e(t)}</h1>'+ (f'<p class="ps-deck">{e(deck)}</p>' if deck else '')+'</header>'
     def shell(t,b,slug='',cover=3300):
-        nav=[('',TITLE),('atlas/','博物馆地图'),('stories/','神的故事'),('guide/','历史与观看'),('compare/','放在一起看'),('journeys/','黑石的远行')]
+        nav=[('',TITLE),('#collection','所见造像'),('#map','博物馆地图'),('#reading','延伸阅读')] if not slug else [('',TITLE),('#collection','所见造像'),('atlas/','博物馆地图'),('guide/','历史与观看')]
         canonical='https://qm2.github.io'+URL+(slug+'/' if slug else '')
-        return f'''<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>{e(t)} | 博物馆札记 · Merton</title><meta name="description" content="从佛的一生到众神的故事，沿24件亲见石像、48张现场照片，认识东印度的帕拉艺术。"><link rel="canonical" href="{canonical}"><meta property="og:title" content="{e(t)}"><meta property="og:url" content="{canonical}"><meta property="og:image" content="{media[str(cover)]['variants'][-1]['url']}"><link rel="stylesheet" href="/museum-notes/museum.css"><link rel="stylesheet" href="/museum-notes/caravaggio/caravaggio.css"><link rel="stylesheet" href="{URL}pala.css?v={revision}"><script src="/museum-notes/caravaggio/caravaggio.js" defer></script><script src="{URL}pala.js?v={revision}" defer></script></head><body class="ps-page" id="top"><a class="skip-link" href="#main">跳至正文</a><header class="site-header"><a class="signature" href="/museum-notes/">Merton</a><nav aria-label="专题导航">'''+''.join(f'<a href="{URL}{u}"'+(' aria-current="page"' if u.rstrip('/')==slug else '')+f'>{n}</a>' for u,n in nav)+f'''</nav></header><main class="wrap" id="main"><nav class="breadcrumbs"><a href="/museum-notes/">博物馆札记</a><span>/</span><a href="/museum-notes/south-asian-art/">南亚艺术</a><span>/</span><a href="{URL}">{TITLE}</a></nav>{b}</main><footer class="site-footer wrap"><a href="{URL}">返回专题</a><a href="{URL}sources/">资料与来源</a><a href="/museum-notes/himalayan-art/">喜马拉雅艺术</a><a href="#top">回到顶部</a></footer>{LIGHTBOX}</body></html>'''
+        return f'''<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>{e(t)} | 博物馆札记 · Merton</title><meta name="description" content="从佛的一生到众神的故事，沿24件亲见石像、48张现场照片，认识东印度的帕拉艺术。"><link rel="canonical" href="{canonical}"><meta property="og:title" content="{e(t)}"><meta property="og:url" content="{canonical}"><meta property="og:image" content="{media[str(cover)]['variants'][-1]['url']}"><link rel="stylesheet" href="/museum-notes/museum.css"><link rel="stylesheet" href="/museum-notes/caravaggio/caravaggio.css"><link rel="stylesheet" href="{URL}pala.css?v={revision}"><script src="/museum-notes/caravaggio/caravaggio.js" defer></script><script src="{URL}pala.js?v={revision}" defer></script></head><body class="ps-page{" ps-gallery-page" if not slug else ""}" id="top"><a class="skip-link" href="#main">跳至正文</a><header class="site-header"><a class="signature" href="/museum-notes/">Merton</a><nav aria-label="专题导航">'''+''.join(f'<a href="{URL}{u}"'+(' aria-current="page"' if u.rstrip('/')==slug else '')+f'>{n}</a>' for u,n in nav)+f'''</nav></header><main class="wrap" id="main"><nav class="breadcrumbs"><a href="/museum-notes/">博物馆札记</a><span>/</span><a href="/museum-notes/south-asian-art/">南亚艺术</a><span>/</span><a href="{URL}">{TITLE}</a></nav>{b}</main><footer class="site-footer wrap"><a href="{URL}">返回专题</a><a href="{URL}sources/">资料与来源</a><a href="/museum-notes/himalayan-art/">喜马拉雅艺术</a><a href="#top">回到顶部</a></footer>{LIGHTBOX}</body></html>'''
     def write(slug,t,b,cover=3300):
         p=BASE/slug;p.mkdir(exist_ok=True,parents=True);(p/'index.html').write_text(shell(t,b,slug,cover))
     def mapbox(compact=False):
         return '''<div class="ps-map-box" data-map-box hidden><div class="ps-map-tools" aria-label="地图范围"><button type="button" data-map="mainland" aria-pressed="true">美国本土</button><button type="button" data-map="east" aria-pressed="false">东部放大</button><button type="button" data-map="hawaii" aria-pressed="false">夏威夷</button></div><svg id="ps-map" viewBox="0 0 1000 470" role="group" aria-label="亲见博物馆分布，使用Tab键选择馆址"></svg><p class="ps-caption">地图标记实际观看的博物馆，包括借展；不是作品产地。底图：<a href="https://www.naturalearthdata.com/">Natural Earth</a>，公有领域。圆点数字为作品数；标“馆”的聚合点可点击放大。夏威夷可切换查看。</p><div id="ps-map-selection" aria-live="polite"></div></div>'''
-    museum_buttons='<div class="ps-museum-buttons">'+''.join(f'<a href="{URL}atlas/?museum={m["museum_id"]}#catalogue">{e(m["city"])} · {sum(w["viewing_museum_id"]==m["museum_id"] for w in works)}件</a>' for m in museums)+'</div>'
-    # Quiet opening, then a real museum map and five short narrative chapters.
-    core_count=sum(w['group']=='core' for w in works);counts=f'{core_count}件核心作品 · {len(works)-core_count}件前史与相关作品 · {len(media)}张现场照片'
-    hero=by['w1698'];b='<section class="ps-hero"><div>'+heading(TITLE,'佛陀、众神与东印度的故事')+'<div class="ps-prose"><p>一只指向地面的手，一头托起大地的野猪，一个跪在佛座下的人。石像看起来安静，背后却有成道、冒险、战斗，也有普通人的愿望。</p><p>这辑从博物馆里亲见的作品出发，把帕拉时期的佛教与印度教造像放在一起看：先认识身体与姿态，再走进它们的故事。</p></div><p class="ps-caption">20件核心作品 · 4件前史与相关作品 · 48张现场照片</p><nav class="ps-localnav"><a href="#chapters">从五条线索进入</a><a href="stories/">先认识众神</a></nav></div>'+fig(hero,eager=True)+'</section>'
-    b+='<section class="ps-section"><div class="ps-prose"><h2>柔软、庄严与力量</h2><p>观音低首伸手，毗湿奴正面而立，难近母的手臂向四周展开。三种身体，三种回应世界的方式；相近的黑石，在它们身上呈现出不同的温度。</p></div><div class="ps-comparison">'+''.join('<div>'+fig(by[k])+f'<p><a href="{href(k)}">{e(by[k]["title"])} · 进入细读 →</a></p></div>' for k in ['p3294','p3280'])+'</div><nav class="ps-localnav"><a href="guide/#homeland">恒河两岸：历史地图</a><a href="guide/#timeline">沿年代重看</a><a href="journeys/">黑石的远行：收藏史</a></nav></section>'
-    b+=f'<section class="ps-section" id="map"><div class="ps-section-heading"><div><p class="eyebrow">WHERE I SAW THEM</p><h2>在{len(museums)}家博物馆相遇</h2></div><a href="atlas/">完整图录与筛选 →</a></div>'+mapbox(True)+museum_buttons+'</section>'
-    b+='<section id="chapters" class="ps-section"><p class="eyebrow">FIVE WAYS OF LOOKING</p><h2>从一个动作，走进一个故事</h2>'
-    chapter_copy={
-      'life':'同样是坐在莲座上的佛，有时正在成道，有时正在说法。手势和身边的小人物，把一生中的不同片刻分开；一块八大事迹碑，又能把这些片刻聚在一起。',
-      'compassion':'观音的名字与听见求救、回应苦难相连。看莲花、伸出的手，也看脚边的众生。与他并看的文殊，则把观看引向智慧：姿态相近，职责并不相同。',
-      'vishnu':'毗湿奴维持世界的秩序，也会以不同化身来到危机之中。野猪救起大地，迦楼罗承载主神；一块布满小像的背屏，便是一串等待辨认的故事。',
-      'power':'难近母把众神的力量集中在一场战斗里，象头神则走进婚姻、旅途与新的开始。一位踏住水牛，一位挺着圆肚，两种截然不同的身体，都回应着人们寻求保护的心愿。',
-      'people':'有的石像保留供养人的名字，有的留下石匠的署名。把目光从佛脸移向台座，便能遇见制作、赠献和礼拜的人；戴冠佛首的近代经历，则把另一段历史带到眼前。'}
-    for i,ch in enumerate(chapters):
-        w=by[ch['cover']];b+=f'<article class="ps-chapter" id="{ch["id"]}"><div class="ps-feature">'+fig(w)+f'<div class="ps-prose"><p class="eyebrow">0{i+1}</p><h2>{e(ch["title"])}</h2><p>{e(chapter_copy[ch["id"]])}</p><p><a href="{href(w)}">细看：{e(w["title"])} →</a></p></div></div>'+grid([k for k in ch['works'] if k!=ch['cover']])+'</article>'
-    b+='</section><section class="ps-section ps-paths"><div><h2>这些石像的家乡</h2><p>比哈尔、孟加拉、那烂陀：把展签上的地名放回寺院、神庙与旅行者的世界。</p><a href="guide/">历史与观看 →</a></div><div><h2>换一件，继续看</h2><p>比较降魔的手势、迦楼罗的身体，以及供养人与石匠留下的名字。</p><a href="compare/">按题材并看 →</a></div></section>'
-    write('',TITLE,b)
-    # One thematic page per canonical work, no duplicate object identity.
-    for i,w in enumerate(works):
-        r=readings[w['id']];b=heading(w['title'],w['title_en'])+f'<p class="ps-meta">{e(w["date"])} · {e(w["region"])}</p><div class="ps-full">'+fig(w,eager=True)+'</div><article class="ps-prose">'+(f'<p class="ps-deck">{e(r["subtitle"])}</p>' if r.get('subtitle') else '')+'<p class="ps-lead">'+inline(r['lead'])+'</p>'
+    def work_reading(w):
+        r=readings[w['id']]
+        b='<article class="ps-prose">'+(f'<p class="ps-deck">{e(r["subtitle"])}</p>' if r.get('subtitle') else '')+'<p class="ps-lead">'+inline(r['lead'])+'</p>'
         if all(s.get('id') for s in r['sections']):b+='<nav class="ps-localnav ps-reading-nav" aria-label="本文目录">'+''.join(f'<a href="#{s["id"]}">{e(s["title"])}</a>' for s in r['sections'])+'</nav>'
         for si,section in enumerate(r['sections']):
             b+='<section'+(f' id="{section["id"]}"' if section.get('id') else '')+'><h2>'+e(section['title'])+'</h2>'+''.join('<p>'+inline(p)+'</p>' for p in section['paragraphs'])
@@ -124,6 +111,37 @@ def build():
         keys=w['source_ids']+[k for section in r['sections'] if section.get('research_module') for k in load('research-modules')[section['research_module']]['sources']]+re.findall(r'\[\[([A-Z0-9-]+)\]\]',json.dumps(r,ensure_ascii=False));b+=refs(keys)
         if w.get('canonical_url'):b+='<p class="ps-prose ps-caption">同一件作品也收在<a href="'+w['canonical_url']+'">喜马拉雅艺术作品档案</a>；这里从新照片继续看东印度的故事。</p>'
         b+='<nav class="ps-localnav"><a href="'+URL+'guide/#homeland">历史地图</a><a href="'+URL+'guide/#timeline">年代与作品</a><a href="'+URL+'journeys/">收藏史</a></nav>'
+        return b
+    def in_place_reading(w):
+        # Prefix fragment IDs without changing the stable IDs on standalone pages.
+        text=work_reading(w)
+        ids=re.findall(r'\bid="([^"]+)"',text)
+        for key in sorted(ids,key=len,reverse=True):
+            target=w['id']+'-'+key
+            for attr in ['id','aria-labelledby']:
+                text=text.replace(f'{attr}="{key}"',f'{attr}="{target}"')
+            text=text.replace(f'href="#{key}"',f'href="#{target}"')
+        text=re.sub(r'<h2>(.*?)</h2>',r'<h3>\1</h3>',text)
+        text=re.sub(r'href="(\.\.?/[^\"]*)"',lambda m:'href="'+urljoin(href(w),m[1])+'"',text)
+        return text
+    museum_buttons='<div class="ps-museum-buttons">'+''.join(f'<a data-viewing-museum="{m["museum_id"]}" href="{URL}atlas/?museum={m["museum_id"]}#catalogue">{e(m["city"])} · {sum(w["viewing_museum_id"]==m["museum_id"] for w in works)}件</a>' for m in museums)+'</div>'
+    # Photo-led gallery; research remains in readings.json for both reading formats.
+    hero=by[load('display')['cover']]
+    b='<section class="ps-hero"><div>'+heading(TITLE,'佛陀与众神 · 东印度石雕亲见录')+'<div class="ps-prose"><p>一只指向地面的手，一头托起大地的野猪，一个跪在佛座下的人。石像看起来安静，背后却有成道、冒险、战斗，也有普通人的愿望。</p></div>'+f'<p class="ps-caption">{len(works)}件亲见作品 · {len(museums)}家博物馆</p><nav class="ps-localnav"><a href="#collection">看作品</a><a href="#map">博物馆地图</a><a href="#reading">延伸阅读</a></nav></div>'+fig(hero,eager=True)+'</section>'
+    b+='<section id="collection" class="ps-section ps-gallery-section"><div class="ps-section-heading"><div><p class="eyebrow">THE SCULPTURES</p><h2>所见造像</h2></div><a href="atlas/#catalogue">按馆藏与年代查找 →</a></div><span id="chapters" class="ps-legacy-anchor" data-work-target="'+works[0]['id']+'"></span><div class="ps-work-grid">'
+    for i,w in enumerate(works):
+        r=readings[w['id']];cap=w['title']+' · '+w['date']+'｜Merton摄于'+mb[w['viewing_museum_id']]['label_zh']
+        aliases=''.join(f'<span id="{ch["id"]}" class="ps-legacy-anchor" data-work-target="{w["id"]}"></span>' for ch in chapters if ch['cover']==w['id'])
+        b+=f'<article class="ps-work" id="{w["id"]}" aria-labelledby="{w["id"]}-title">{aliases}<a class="ps-work-photo" data-photo href="{media[str(w["photo"])]["original_url"]}" data-caption="{e(cap)}">'+image(w['photo'],cap)+f'</a><div class="ps-work-body"><p class="ps-work-topline"><span>亲见 · {e(mb[w["viewing_museum_id"]]["label_zh"])}</span><a href="#{w["id"]}" aria-label="{e(w["title"])}的固定链接">{i+1:02}</a></p><h2 id="{w["id"]}-title">{e(w["title"])}</h2><p class="ps-work-date">{e(w["date"])} · {e(w["region"])}</p><p class="ps-work-hint">{e(r["remember"])}</p><details class="ps-work-details" id="{w["id"]}-details"><summary>详细资料<span class="ps-disclosure" aria-hidden="true"></span></summary><div class="ps-work-research">'+in_place_reading(w)
+        b+='<p class="ps-related-links">放在一起看：'+' · '.join(f'<a href="#{k}">{e(by[k]["title"])}</a>' for k in r['related'])+'</p>'+f'<p class="ps-caption"><a href="{href(w)}">打开单件阅读页 →</a></p><button class="ps-close-reading" type="button" hidden>收起详细资料 ↑</button></div></details></div></article>'
+    b+='</div></section>'
+    b+=f'<section class="ps-section" id="map"><div class="ps-section-heading"><div><p class="eyebrow">WHERE I SAW THEM</p><h2>在{len(museums)}家博物馆相遇</h2></div><a href="atlas/">地图与筛选 →</a></div>'+mapbox(True)+museum_buttons+'</section>'
+    b+='<section id="reading" class="ps-section ps-reading-entrance"><p class="eyebrow">FURTHER READING</p><h2>从作品继续读</h2><div class="ps-reading-links"><a href="stories/"><strong>神的故事</strong><span>佛传、观音与印度诸神</span></a><a href="guide/"><strong>历史与观看</strong><span>历史地图与年代时间线</span></a><a href="compare/"><strong>放在一起看</strong><span>手势、眷属与供养人</span></a><a href="journeys/"><strong>黑石的远行</strong><span>收藏与流传的故事</span></a></div></section>'
+    write('',TITLE,b)
+    # One thematic page per canonical work, no duplicate object identity.
+    for i,w in enumerate(works):
+        r=readings[w['id']];b=heading(w['title'],w['title_en'])+f'<p class="ps-meta">{e(w["date"])} · {e(w["region"])}</p><div class="ps-full">'+fig(w,eager=True)+'</div>'
+        b+=work_reading(w)
         b+='<section class="ps-section"><h2>放在一起看</h2>'+grid(r['related'])+'</section><nav class="ps-sequence" aria-label="前后作品">'
         if i:b+=f'<a href="{href(works[i-1])}">← {e(works[i-1]["title"])}</a>'
         b+=f'<a href="{URL}atlas/?museum={w["viewing_museum_id"]}#catalogue">回到观看馆</a>'
@@ -159,7 +177,7 @@ def build():
     write('sources','资料与来源',b)
     # Stable parent entrances, regenerated after parent builders.
     p=ROOT/'museum-notes/south-asian-art/index.html';s=p.read_text();s=re.sub(r'<!-- pala-stone -->.*?<!-- /pala-stone -->','',s,flags=re.S)
-    entry='<a class="issue-link" href="../pala-stone/">'+image(3300,'空行观音',small=True).replace('<img ', '<img style="object-fit:contain" ')+'<div><p class="eyebrow">STONE · BUDDHIST & HINDU ART</p><h2>帕拉黑石造像</h2><p>从佛的一生到众神的故事，沿'+str(len(works))+'件亲见石像，认识东印度的寺院、神庙与供养者。</p><p class="issue-meta">'+str(len(chapters))+'条阅读线索 · '+str(len(museums))+'家博物馆 · 地图与完整图录</p><span class="text-link">进入专题 →</span></div></a>'
+    entry='<a class="issue-link" href="../pala-stone/">'+image(3300,'空行观音',small=True).replace('<img ', '<img style="object-fit:contain" ')+'<div><p class="eyebrow">STONE · BUDDHIST & HINDU ART</p><h2>帕拉黑石造像</h2><p>从佛的一生到众神的故事，沿'+str(len(works))+'件亲见石像，认识东印度的寺院、神庙与供养者。</p><p class="issue-meta">'+str(len(works))+'件作品 · '+str(len(museums))+'家博物馆 · 地图与完整图录</p><span class="text-link">进入专题 →</span></div></a>'
     assert '</section></main>' in s
     s=s.replace('</section></main>','<!-- pala-stone -->'+entry+'<!-- /pala-stone --></section></main>');p.write_text(s)
     p=ROOT/'museum-notes/index.html';s=p.read_text();s=re.sub(r'<!-- pala-stone-home -->.*?<!-- /pala-stone-home -->','',s,flags=re.S);s=s.replace('<!-- /khajuraho-home -->','<!-- /khajuraho-home --><!-- pala-stone-home --><p class="featured-note"><a href="pala-stone/">新辑：帕拉黑石造像｜佛陀、众神与东印度的故事</a></p><!-- /pala-stone-home -->');p.write_text(s)

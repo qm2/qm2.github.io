@@ -51,6 +51,20 @@ def main():
     if unquote(parts.fragment) not in cache[key]:bad.append((str(p),u,'missing anchor'))
  assert not bad,bad
  module=load('research-modules')['large-pala-guanyin']
+ home=(BASE/'index.html').read_text()
+ assert home.count('class="ps-work"')==24 and home.count('class="ps-work-details"')==24
+ order=load('display')['order'];assert order[:6]==['w1510','w1698','w1579','w1649','w1488','w1662']
+ assert [w['id'] for w in works]==order==[w['id'] for w in load('atlas-index')]
+ assert 'ps-chapter"' not in home and '从五条线索进入' not in home
+ assert 'id="map"' in home and 'id="reading"' in home
+ # Each old chapter deep link still has a destination; every work retains its label and research.
+ assert all(f'id="{ch["id"]}"' in home for ch in load('chapters'))
+ from html import escape
+ for w in works:
+  assert f'id="{w["id"]}-record"' in home and media[str(w['label'])]['original_url'] in home
+  assert all('<h3>'+escape(s['title'])+'</h3>' in home for s in load('readings')[w['id']]['sections'])
+  assert all('/sources/#'+k in home for k in w['source_ids'])
+ assert 'id="w1510-large-pala-guanyin"' in home and 'id="w1510-provenance"' in home
  assert len(module['objects'])==7 and sum(o['kind']=='研究对照' for o in module['objects'])==5
  assert {o['key'] for o in module['objects'] if o['kind']=='研究对照'}.isdisjoint(by)
  assert [o['height_cm'] for o in module['objects']]==[147.4,124.9,139.1,125,137,275,110.5]

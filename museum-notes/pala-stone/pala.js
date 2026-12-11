@@ -1,8 +1,29 @@
 (() => {
   'use strict';
   const root='/museum-notes/pala-stone/';
-  function openHash(){let el;try{el=document.getElementById(decodeURIComponent(location.hash.slice(1)));}catch{return;}if(!el)return;for(let p=el;p;p=p.parentElement)if(p.tagName==='DETAILS')p.open=true;requestAnimationFrame(()=>el.scrollIntoView({block:'start'}));}
+  function openHash(){
+    let el;try{el=document.getElementById(decodeURIComponent(location.hash.slice(1)));}catch{return;}
+    if(!el)return;
+    if(el.dataset.workTarget)el=document.getElementById(el.dataset.workTarget)||el;
+    if(el.matches('.ps-work'))el.querySelector('.ps-work-details').open=true;
+    for(let p=el;p;p=p.parentElement)if(p.tagName==='DETAILS')p.open=true;
+    requestAnimationFrame(()=>el.scrollIntoView({block:'start'}));
+  }
   addEventListener('hashchange',openHash);if(location.hash)setTimeout(openHash,100);
+  // Native details work without scripting; deep links also reveal their contents.
+  document.addEventListener('click',event=>{
+    const a=event.target.closest('a[href]');if(!a||event.ctrlKey||event.metaKey||event.shiftKey||event.altKey)return;
+    const u=new URL(a.href,location.href);
+    if(u.origin===location.origin&&u.pathname===location.pathname&&u.search===location.search&&u.hash&&u.hash===location.hash){event.preventDefault();openHash();}
+  });
+  document.querySelectorAll('.ps-close-reading').forEach(button=>{
+    button.hidden=false;
+    button.addEventListener('click',()=>{
+      const detail=button.closest('.ps-work-details');detail.open=false;
+      detail.querySelector('summary').focus({preventScroll:true});
+      detail.closest('.ps-work').scrollIntoView({block:'start'});
+    });
+  });
   const svg=document.getElementById('ps-map');if(!svg)return;
   const form=document.getElementById('ps-filters');const fields=['search','museum','religion','group','sort'];const controls=Object.fromEntries(fields.map(k=>[k,document.getElementById('ps-'+k)]));
   const esc=s=>String(s||'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
@@ -11,9 +32,10 @@
   const filter=()=>{const q=(controls.search?.value||'').trim().toLowerCase();return records.filter(w=>(!q||w.search.toLowerCase().includes(q))&&['museum','religion','group'].every(k=>!controls[k]?.value||w[k==='museum'?'viewing_museum_id':k]===controls[k].value));};
   function readState(){if(!form)return;const qs=new URLSearchParams(location.search);fields.forEach(k=>{const c=controls[k];c.value=qs.get(k)|| (k==='sort'?'catalogue':'');if(c.tagName==='SELECT'&&c.selectedIndex<0)c.selectedIndex=0;});}
   function writeState(){if(!form)return;const qs=new URLSearchParams(location.search);fields.forEach(k=>{const v=controls[k].value;if(v&&!(k==='sort'&&v==='catalogue'))qs.set(k,v);else qs.delete(k);});const u=location.pathname+(qs.size?'?'+qs:'')+location.hash;if(u!==location.pathname+location.search+location.hash)history.pushState({},'',u);}
-  function card(w){return `<a class="ps-card" href="${w.url}"><img src="${w.image}" alt="${esc(w.title)}" width="400" height="533" loading="lazy"><h3>${esc(w.title)}</h3><p>${esc(w.date)}</p></a>`;}
+  const gallery=document.body.classList.contains('ps-gallery-page');
+  function card(w){return `<a class="ps-card" href="${gallery?'#'+w.id:w.url}"><img src="${w.image}" alt="${esc(w.title)}" width="400" height="533" loading="lazy"><h3>${esc(w.title)}</h3><p>${esc(w.date)}</p></a>`;}
   function selection(){const box=document.getElementById('ps-map-selection');if(!selected){box.innerHTML='';return;}const m=museums.find(m=>m.museum_id===selected),ws=visible.filter(w=>w.viewing_museum_id===selected);if(!ws.length){box.innerHTML='';return;}box.innerHTML=`<h3>${esc(m.label_zh)}</h3><p>${esc(m.city)} · 当前${ws.length}件作品 · <a href="${root}atlas/?museum=${m.museum_id}#catalogue">打开该馆完整图录</a></p><div class="ps-grid">${ws.map(card).join('')}</div>`;}
-  function choose(id){selected=id;if(form){controls.museum.value=id;writeState();update();svg.querySelector(`[data-museum="${id}"]`)?.focus({preventScroll:true});}else selection();}
+  function choose(id){selected=id;if(form){controls.museum.value=id;writeState();update();svg.querySelector(`[data-museum="${id}"]`)?.focus({preventScroll:true});}else{selection();document.querySelectorAll('[data-viewing-museum]').forEach(a=>{if(a.dataset.viewingMuseum===id)a.setAttribute('aria-current','true');else a.removeAttribute('aria-current');});}}
   let customBounds=null;
   function draw(){
     if(!land)return;
@@ -39,7 +61,7 @@
     });
   }
   function update(){visible=filter();if(form){const ids=new Set(visible.map(w=>w.id));document.querySelectorAll('[data-record-id]').forEach(el=>el.hidden=!ids.has(el.dataset.recordId));document.getElementById('ps-result-count').textContent=`当前${visible.length}件 / 全部${records.length}件`;document.getElementById('ps-empty').hidden=visible.length>0;const sorted=[...records];if(controls.sort.value==='date')sorted.sort((a,b)=>a.date_start-b.date_start);if(controls.sort.value==='museum')sorted.sort((a,b)=>a.viewing_museum_id.localeCompare(b.viewing_museum_id));const grid=document.querySelector('.ps-catalogue');sorted.forEach(w=>grid.append(document.querySelector(`[data-record-id="${w.id}"]`)));if(controls.museum.value)selected=controls.museum.value;}draw();selection();}
-  Promise.all([fetch(root+'data/atlas-index.json').then(r=>{if(!r.ok)throw Error();return r.json();}),fetch(root+'data/museums.json').then(r=>{if(!r.ok)throw Error();return r.json();})]).then(([rs,ms])=>{records=rs;museums=ms;readState();if(form){form.hidden=false;form.addEventListener('submit',ev=>ev.preventDefault());let timer;controls.search.addEventListener('input',()=>{clearTimeout(timer);timer=setTimeout(()=>{writeState();update();},220);});fields.filter(k=>k!=='search').forEach(k=>controls[k].addEventListener('change',()=>{writeState();update();}));form.addEventListener('reset',()=>{selected='';setTimeout(()=>{writeState();update();},0);});addEventListener('popstate',()=>{selected='';readState();update();});}update();return fetch('/museum-notes/homer/data/ne_110m_land.geojson').then(r=>{if(!r.ok)throw Error();return r.json();});}).then(data=>{land=data;document.querySelector('[data-map-box]').hidden=false;document.querySelectorAll('[data-map]').forEach(b=>b.addEventListener('click',()=>{region=b.dataset.map;customBounds=null;document.querySelectorAll('[data-map]').forEach(a=>a.setAttribute('aria-pressed',String(a===b)));draw();}));draw();let resize;addEventListener('resize',()=>{clearTimeout(resize);resize=setTimeout(draw,120);});}).catch(()=>{/* Static museum links and complete catalogue remain available. */});
+  Promise.all([fetch(root+'data/atlas-index.json').then(r=>{if(!r.ok)throw Error();return r.json();}),fetch(root+'data/museums.json').then(r=>{if(!r.ok)throw Error();return r.json();})]).then(([rs,ms])=>{records=rs;museums=ms;readState();if(form){form.hidden=false;form.addEventListener('submit',ev=>ev.preventDefault());let timer;controls.search.addEventListener('input',()=>{clearTimeout(timer);timer=setTimeout(()=>{writeState();update();},220);});fields.filter(k=>k!=='search').forEach(k=>controls[k].addEventListener('change',()=>{writeState();update();}));form.addEventListener('reset',()=>{selected='';setTimeout(()=>{writeState();update();},0);});addEventListener('popstate',()=>{selected='';readState();update();});}update();return fetch('/museum-notes/homer/data/ne_110m_land.geojson').then(r=>{if(!r.ok)throw Error();return r.json();});}).then(data=>{land=data;document.querySelector('[data-map-box]').hidden=false;if(gallery)document.querySelectorAll('[data-viewing-museum]').forEach(a=>a.addEventListener('click',event=>{if(event.ctrlKey||event.metaKey||event.shiftKey||event.altKey)return;event.preventDefault();choose(a.dataset.viewingMuseum);document.getElementById('ps-map-selection').scrollIntoView({block:'start'});}));document.querySelectorAll('[data-map]').forEach(b=>b.addEventListener('click',()=>{region=b.dataset.map;customBounds=null;document.querySelectorAll('[data-map]').forEach(a=>a.setAttribute('aria-pressed',String(a===b)));draw();}));draw();let resize;addEventListener('resize',()=>{clearTimeout(resize);resize=setTimeout(draw,120);});}).catch(()=>{/* Static museum links and complete catalogue remain available. */});
 })();
 // Progressive timeline filter; static cards and place links remain usable without JS.
 (()=>{const tools=document.getElementById('ps-time-filters');if(!tools)return;tools.hidden=false;const records=[...document.querySelectorAll('[data-time-work]')];const apply=()=>{const faith=new URL(location.href).searchParams.get('faith')||'';let n=0;for(const r of records){r.hidden=!!faith&&r.dataset.faith!==faith;if(!r.hidden)n++;}for(const b of tools.querySelectorAll('button'))b.setAttribute('aria-pressed',String(b.dataset.time===faith));document.getElementById('ps-time-count').textContent=`当前${n}件作品`;};tools.addEventListener('click',e=>{const b=e.target.closest('[data-time]');if(!b)return;const u=new URL(location.href);if(b.dataset.time)u.searchParams.set('faith',b.dataset.time);else u.searchParams.delete('faith');history.pushState({},'',u);apply();});window.addEventListener('popstate',apply);apply();})();
