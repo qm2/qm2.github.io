@@ -3357,7 +3357,7 @@
       "original_title": "Standing Buddha",
       "region_label": "中国",
       "date_label": "北魏，471年",
-      "date_display": "北魏，471年",
+      "date_display": "北魏，皇兴五年（471）",
       "material_label": "鎏金青铜",
       "collection": "xuzhou",
       "main_photo": "1046",
@@ -3383,35 +3383,86 @@
         },
         "independent_full_resolution_label_review": true,
         "visual_review": "all-main-photos-compared; high-risk-details-opened-at-original-resolution",
-        "external_object_record": null
+        "external_object_record": null,
+        "supplementary_research": {
+          "date": "2026-12-11",
+          "source_bundle": "standing_buddha_codex_update.zip",
+          "catalogue_number": 19,
+          "catalogue_photos": [
+            "x26-standing-buddha-back",
+            "x26-standing-buddha-inscription-detail"
+          ],
+          "inscription_basis": "Provided catalogue research summary and published discussions, not independent image transcription"
+        }
       },
       "research_questions": [
-        "1049为同像背面，勿新增一件；铭文释读按证据"
+        "Xincheng County的地望及中文异读",
+        "与大英博物馆同施主观音的原始陈设关系",
+        "2011年以后进入虚舟收藏的交接记录"
       ],
       "notes": [
         {
-          "text": "正面主佛周围排列五尊小坐佛，头光和叶形背光又用细密纹线围住它们。转到背面，另一尊形象以浅刻线条显现，视觉效果比正面浮起的金色人物含蓄得多；底座侧面还能看到题记。",
+          "text": "正面的立佛双足并拢，一手举在胸前，一手拈衣。衣褶沿着身躯向下铺开，头后的莲瓣状头光外，五尊小坐佛分列两侧和上方；更外层是刻满火焰纹的叶形背光。正面的人物凸起，背面的形象却很浅，转过来便像换了一种画法。",
           "kind": "visual-observation",
           "sources": []
         },
         {
-          "text": "馆方将作品定为北魏471年，解释正面的小佛为过去佛、背面为弥勒，并提到供养者为父母来世发愿。前后两面因而各有内容，不能只凭正面照片理解这件造像。",
-          "kind": "label-interpretation",
+          "heading": "背光后，树下的人",
+          "photo": "x26-standing-buddha-back",
+          "text": "背面是一尊戴宝冠的思惟菩萨，一腿支起，手指贴近面颊；画面右侧的树干向上弯曲，阔叶垂到冠顶附近。衣褶、座具和枝叶挤在小小的背光上，却各有层次。在展柜的镜子里，这些细线不容易看清，图录照片让树下人物的姿态完整显露出来。",
+          "kind": "visual-observation",
+          "sources": []
+        },
+        {
+          "text": "MFAH展签把正面的五尊小佛解释为过去佛，中央立佛为释迦牟尼，背面的思惟者则联系到未来佛弥勒。依这一解读，过去、现在与未来被安排在同一尊小像的前后两面。不过，思惟姿在早期佛教造像中并不只属于弥勒；这里称作“树下思惟菩萨”，保留这种关于佛教时间的可能解释。",
+          "kind": "attributed-interpretation",
           "sources": [
             "label"
+          ],
+          "references": [
+            "chien"
+          ]
+        },
+        {
+          "heading": "皇兴五年，为父母造像",
+          "photo": "x26-standing-buddha-inscription-detail",
+          "text": "底座侧面和背面刻着供养铭文。依图录与已有释读，皇兴五年三月二十七日，也就是公元471年，仇寄奴（Qiu Jinu）为父母造了这尊像。他希望父母“上生天上”，能够遇见诸佛；若“下生人间”，则成为侯王长者。愿文既盼望亲人亲近佛法，也为他们设想了一个有福报、受尊重的来世。",
+          "kind": "published-inscription-summary",
+          "sources": [],
+          "references": [
+            "huntington",
+            "chien"
+          ]
+        },
+        {
+          "text": "Huntington将这类供养理解为功德的回向：造像者希望善行带来的利益能够惠及父母。于是，正面的小佛、背面的思惟菩萨与底座的愿文，也有了人的牵挂。今天读到仇寄奴的名字，我们仍能知道，他为什么愿意出资造下这尊佛。",
+          "kind": "research-and-reading",
+          "sources": [],
+          "references": [
+            "huntington"
+          ]
+        },
+        {
+          "heading": "同一位施主，另一尊观音",
+          "text": "这条线索还通向伦敦。Huntington在图录文章的注7中特别指出，仇寄奴也供养了一尊现藏大英博物馆的鎏金铜观音。馆方所列的471年持莲观音（1958,0428.1）高25厘米，与虚舟像体量相近。一个以袈裟和五尊小佛为正面主体，一个手持莲蕾、身披帔帛：同一位供养人的名字，把今天分藏两地的佛与菩萨重新联系起来。",
+          "kind": "attributed-research",
+          "sources": [],
+          "references": [
+            "huntington",
+            "british-museum"
           ]
         }
       ],
-      "short": "正面五尊小佛，背面另有浅刻形象。",
-      "record_note": "1049号照片为本像背面，1050号为同件底座题记；年代与愿文大意依据现场展签。",
+      "short": "背光后的树下思惟菩萨，底座上为父母发下的愿。",
+      "record_note": "",
       "related": [
         "x24",
         "x27",
         "x09"
       ],
       "accession": null,
-      "dimensions": null,
-      "confidence": "现场展签及照片对应已核；独立图录条目未取得",
+      "dimensions": "高约26厘米（据收藏图录）",
+      "confidence": "现场展签、读者所供图录摘录与照片、Huntington专文及苏富比比较著录；地名释读保留差异",
       "label_original": {
         "region": "China",
         "date": "Northern Wei dynasty, 471",
@@ -3429,7 +3480,82 @@
           "reviewed": "2026-10-25"
         }
       ],
-      "visit_date": null
+      "visit_date": null,
+      "photo_layout": "aligned",
+      "natural_captions": true,
+      "photo_captions": {
+        "1047": "佛立像 · 斜侧现场照片 · Merton摄",
+        "1048": "佛立像 · 现场细部 · Merton摄",
+        "1049": "背光背面的现场照片 · Merton摄",
+        "1050": "底座题记的现场照片 · Merton摄",
+        "x26-standing-buddha-back": "叶形背光背面的树下思惟菩萨 · 收藏图录照片翻拍，读者提供",
+        "x26-standing-buddha-inscription-detail": "底座背面的供养铭文 · 收藏图录照片翻拍，读者提供；点击放大"
+      },
+      "references": {
+        "catalogue": {
+          "title": "《Approaching the Buddha: Transmission and Transformation》，2026年，Standing Buddha，Cat. 19",
+          "short_title": "虚舟收藏图录，Cat. 19",
+          "url": "https://yalebooks.yale.edu/book/9780300286427/approaching-the-buddha/",
+          "note": "造像档案及早期著录据读者提供的图录研究摘录；链接为出版社书目。"
+        },
+        "huntington": {
+          "title": "Susan L. Huntington，〈Creating Merit: Art in Buddhist Practice〉，2026年，第26—27页、注7",
+          "short_title": "Huntington：为父母造像与同施主观音",
+          "url": "https://www.academia.edu/165486666/Creating_Merit_Art_in_Buddhist_Practice",
+          "note": "讨论本件供养铭文的愿望；注7指出同一位施主还供养了一尊现藏大英博物馆的观音。"
+        },
+        "chien": {
+          "title": "Chien Li-kuei，The Siwei Bodhisattva: The Contemplating Image in Popular Buddhism of Sixth Century China，SOAS博士论文，2009年，第6章、图6.17",
+          "short_title": "Chien：思惟菩萨与供养铭文",
+          "url": "https://soas-repository.worktribe.com/output/394592",
+          "note": "第6章讨论本件的背面图像与仇寄奴题记；论文认为思惟形象的身份需要结合造像组合和铭文理解。"
+        },
+        "sothebys": {
+          "title": "苏富比，2016年坂本五郎早期佛教金铜像专场，第3210号拍品说明中的比较著录",
+          "short_title": "苏富比：1959年展览与2011年拍卖记录",
+          "url": "https://www.sothebys.com/en/auctions/ecatalogue/2016/chinese-art-through-eye-of-sakamoto-goro-early-buddhist-bronzes-hk0679/lot.3210.html",
+          "note": "本链接的主拍品是另一件佛像；文末明确列出本件1959年展览编号C.7及2011年9月14日纽约苏富比第315号拍卖记录。"
+        },
+        "british-museum": {
+          "title": "大英博物馆：持莲观音，1958,0428.1，馆方发布于Google Arts & Culture的作品档案",
+          "short_title": "大英博物馆：471年持莲观音",
+          "url": "https://artsandculture.google.com/asset/gilt-bronze-figure-of-padmapani/gwFOAzbe7Wzy0w",
+          "note": "馆录列北魏471年、鎏金铜、高25厘米。此处为文献比较对象，不计入本站亲见图录。"
+        }
+      },
+      "reading_notes": [
+        {
+          "title": "从东京展览到虚舟收藏",
+          "paragraphs": [
+            "1959年，本件参加东京日本桥高岛屋《中国古代雕刻展》，编号C.7。此后，水野清一《中国の彫刻》（1960）、松原三郎《中国仏教彫刻史研究》（1966）及《中国仏教彫刻史論》（1995）陆续著录它。2009年，Chien Li-kuei又在思惟菩萨的专题研究中讨论了它的背面图像与铭文。",
+            "2011年9月14日，这尊佛像见于纽约苏富比拍卖，第315号。如今，它作为虚舟收藏借展于休斯顿美术馆。早期展览、著录与拍卖记录，让这尊小型铜佛的近现代经历逐渐清楚；进入虚舟收藏的具体交接时间仍待补充。"
+          ],
+          "references": [
+            "catalogue",
+            "chien",
+            "sothebys"
+          ]
+        },
+        {
+          "title": "铭文与地名：资料注",
+          "paragraphs": [
+            "施主名采用图录的仇寄奴（Qiu Jinu）。愿文依已有著录概述，个别文字有“直／值”等异读，不据照片补写全文。图录英译作Xincheng County，释为近今河南郑州；Chien的论文则联系到今河北。本文不据此确定本件制作地。",
+            "同施主的两尊像有密切的供养关联，但是否同批制作、原来如何陈设，现有资料仍未交代。"
+          ],
+          "references": [
+            "catalogue",
+            "chien",
+            "huntington"
+          ]
+        }
+      ],
+      "bibliography": [
+        "catalogue",
+        "huntington",
+        "chien",
+        "british-museum",
+        "sothebys"
+      ]
     },
     {
       "id": "x27",

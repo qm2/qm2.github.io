@@ -1,0 +1,59 @@
+{
+  "work_id": "x26",
+  "role": "supplementary-catalogue-photographs",
+  "received": "2026-12-11",
+  "photos": {
+    "x26-standing-buddha-back": {
+      "original": "https://images.mertonmuseum.com/museum-notes/xuzhou/x26-research/originals/standing-buddha-back.jpg",
+      "original_filename": "standing-buddha-back.jpg",
+      "object_id": "x26",
+      "role": "catalogue-reverse",
+      "width": 1536,
+      "height": 2048,
+      "sha256": "86e7ab129698ff217f2f2f41d3f69f05db5aee801f8b717d6d12f6c4881dc7fa",
+      "bytes": 860863,
+      "cropped": false,
+      "photography": "读者提供的收藏图录照片翻拍；非博物馆现场照片",
+      "source": "Approaching the Buddha: Transmission and Transformation, Standing Buddha (Cat. 19)",
+      "permission": "User supplied and explicitly requested publication in standing_buddha_codex_update.zip",
+      "variants": [
+        {
+          "file": "https://images.mertonmuseum.com/museum-notes/xuzhou/x26-research/previews/standing-buddha-back-480.webp",
+          "width": 480,
+          "height": 640
+        },
+        {
+          "file": "https://images.mertonmuseum.com/museum-notes/xuzhou/x26-research/previews/standing-buddha-back-960.webp",
+          "width": 960,
+          "height": 1280
+        }
+      ]
+    },
+    "x26-standing-buddha-inscription-detail": {
+      "original": "https://images.mertonmuseum.com/museum-notes/xuzhou/x26-research/originals/standing-buddha-inscription-detail.jpg",
+      "original_filename": "standing-buddha-inscription-detail.jpg",
+      "object_id": "x26",
+      "role": "catalogue-inscription-detail",
+      "width": 2048,
+      "height": 1536,
+      "sha256": "bdfc9753946d90929106ec0368f638d616c83d9901cbf829baf010f08ff22f87",
+      "bytes": 1263621,
+      "cropped": false,
+      "photography": "读者提供的收藏图录照片翻拍；非博物馆现场照片",
+      "source": "Approaching the Buddha: Transmission and Transformation, Standing Buddha (Cat. 19)",
+      "permission": "User supplied and explicitly requested publication in standing_buddha_codex_update.zip",
+      "variants": [
+        {
+          "file": "https://images.mertonmuseum.com/museum-notes/xuzhou/x26-research/previews/standing-buddha-inscription-detail-480.webp",
+          "width": 480,
+          "height": 360
+        },
+        {
+          "file": "https://images.mertonmuseum.com/museum-notes/xuzhou/x26-research/previews/standing-buddha-inscription-detail-960.webp",
+          "width": 960,
+          "height": 720
+        }
+      ]
+    }
+  }
+}
