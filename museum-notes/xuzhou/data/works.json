@@ -3393,10 +3393,38 @@
             "x26-standing-buddha-inscription-detail"
           ],
           "inscription_basis": "Provided catalogue research summary and published discussions, not independent image transcription"
+        },
+        "jin_shen_1994": {
+          "reviewed": "2026-12-11",
+          "edition": "1994年6月第一版",
+          "figures": [
+            19,
+            20
+          ],
+          "printed_pages": [
+            25,
+            26,
+            27,
+            28,
+            29,
+            440,
+            441
+          ],
+          "pdf_pages": [
+            55,
+            56,
+            57,
+            58,
+            59,
+            470,
+            471
+          ],
+          "basis": "Direct reading of supplied book scan, not transcription from object photographs",
+          "donor_title_note": "p.440 prints 请信士仇成; prose uses the conventional term 清信士 with an explicit note"
         }
       },
       "research_questions": [
-        "Xincheng County的地望及中文异读",
+        "金申所录新成县与新城县的地望和文字差异",
         "与大英博物馆同施主观音的原始陈设关系",
         "2011年以后进入虚舟收藏的交接记录"
       ],
@@ -3424,32 +3452,68 @@
           ]
         },
         {
-          "heading": "皇兴五年，为父母造像",
-          "photo": "x26-standing-buddha-inscription-detail",
-          "text": "底座侧面和背面刻着供养铭文。依图录与已有释读，皇兴五年三月二十七日，也就是公元471年，仇寄奴（Qiu Jinu）为父母造了这尊像。他希望父母“上生天上”，能够遇见诸佛；若“下生人间”，则成为侯王长者。愿文既盼望亲人亲近佛法，也为他们设想了一个有福报、受尊重的来世。",
-          "kind": "published-inscription-summary",
+          "text": "底座侧面和背面刻着供养铭文，留下了皇兴五年三月廿七日（471年）的造像日期，也留下施主仇寄奴的名字。金申在《中国历代纪年佛像图典》中录出这段发愿文：",
+          "kind": "published-inscription",
           "sources": [],
+          "heading": "皇兴五年，为父母造像",
           "references": [
-            "huntington",
-            "chien"
-          ]
+            "jin-shen"
+          ],
+          "quote": {
+            "lang": "zh-CN",
+            "text": "皇兴五年三月廿七日，新成县民仇寄奴为父母造像一区。愿父母上生天上，直遇诸佛，下生人间侯王长者。",
+            "credit": "据金申，1994年，第440页，图19说明；节录发愿文，保留“直遇”“一区”等原书用字。"
+          },
+          "photo": "x26-standing-buddha-inscription-detail"
         },
         {
-          "text": "Huntington将这类供养理解为功德的回向：造像者希望善行带来的利益能够惠及父母。于是，正面的小佛、背面的思惟菩萨与底座的愿文，也有了人的牵挂。今天读到仇寄奴的名字，我们仍能知道，他为什么愿意出资造下这尊佛。",
-          "kind": "research-and-reading",
+          "text": "愿文为父母设想了两种来世：生于天上，能够遇见诸佛；生于人间，则成为侯王长者。亲近佛法与人间的福报，并列在同一个愿望里。Huntington把这种造像供养放在功德回向的背景中讨论：仇寄奴希望自己的善行，也能惠及父母。",
+          "kind": "inscription-reading",
           "sources": [],
           "references": [
+            "jin-shen",
             "huntington"
           ]
         },
         {
-          "heading": "同一位施主，另一尊观音",
-          "text": "这条线索还通向伦敦。Huntington在图录文章的注7中特别指出，仇寄奴也供养了一尊现藏大英博物馆的鎏金铜观音。馆方所列的471年持莲观音（1958,0428.1）高25厘米，与虚舟像体量相近。一个以袈裟和五尊小佛为正面主体，一个手持莲蕾、身披帔帛：同一位供养人的名字，把今天分藏两地的佛与菩萨重新联系起来。",
-          "kind": "attributed-research",
+          "text": "铭文中还出现清信士仇成、佛主伯生、萨主阿寄和韩双等供养人的名字。仇成、阿寄、韩双的题名后，都有“侍佛时”字样。小小的底座不仅记下一人的孝亲之愿，也保存了其他参与供养者的姓名与称谓。",
+          "kind": "published-inscription-summary",
           "sources": [],
           "references": [
-            "huntington",
+            "jin-shen"
+          ]
+        },
+        {
+          "text": "金申紧接着著录了另一尊仇寄奴造观音，现藏大英博物馆（1958,0428.1）。两件铭文记着同一天，也都为父母发愿。这尊观音的录文开头是：",
+          "kind": "published-inscription",
+          "sources": [],
+          "heading": "同一天，两尊仇寄奴造像",
+          "references": [
+            "jin-shen-bm",
             "british-museum"
+          ],
+          "quote": {
+            "lang": "zh-CN",
+            "text": "皇兴五年三月廿七日新城县民仇寄奴为父母造观音像为亡父母上生天上……",
+            "credit": "据金申，1994年，第441页，图20说明；省略号沿用原书。"
+          }
+        },
+        {
+          "text": "两尊像的尺寸很接近：金申记佛立像高25.8厘米，观音高25.5厘米。佛身穿袈裟，背光上围着五尊小坐佛；观音手持莲蕾，耳后扬起长长的宝幡。金申将这类宝幡的形式追溯到古代西亚帝王冠后的束带，并指出中亚佛像也多见相似装饰。",
+          "kind": "attributed-comparison",
+          "sources": [],
+          "references": [
+            "jin-shen",
+            "jin-shen-bm"
+          ]
+        },
+        {
+          "text": "更值得并看的是背面。虚舟佛立像刻树下思惟菩萨，大英博物馆观音则阴刻释迦、多宝二佛并坐及供养人。同一位施主在同日发愿，选择的主尊与背面图像却各有安排；这让我们看到，追念父母可以通过不同的佛教形象表达。",
+          "kind": "attributed-comparison",
+          "sources": [],
+          "references": [
+            "jin-shen-bm",
+            "huntington"
           ]
         }
       ],
@@ -3461,8 +3525,8 @@
         "x09"
       ],
       "accession": null,
-      "dimensions": "高约26厘米（据收藏图录）",
-      "confidence": "现场展签、读者所供图录摘录与照片、Huntington专文及苏富比比较著录；地名释读保留差异",
+      "dimensions": "高25.8厘米（金申，1994）",
+      "confidence": "现场照与展签、金申1994年原书图19—20及第440—441页已核对；铭文以金申录文为准",
       "label_original": {
         "region": "China",
         "date": "Northern Wei dynasty, 471",
@@ -3502,11 +3566,11 @@
           "title": "Susan L. Huntington，〈Creating Merit: Art in Buddhist Practice〉，2026年，第26—27页、注7",
           "short_title": "Huntington：为父母造像与同施主观音",
           "url": "https://www.academia.edu/165486666/Creating_Merit_Art_in_Buddhist_Practice",
-          "note": "讨论本件供养铭文的愿望；注7指出同一位施主还供养了一尊现藏大英博物馆的观音。"
+          "note": "讨论本件为父母造像的功德回向；注7提及同施主观音。中文铭文采用金申原书录文。"
         },
         "chien": {
           "title": "Chien Li-kuei，The Siwei Bodhisattva: The Contemplating Image in Popular Buddhism of Sixth Century China，SOAS博士论文，2009年，第6章、图6.17",
-          "short_title": "Chien：思惟菩萨与供养铭文",
+          "short_title": "Chien：背面的思惟菩萨",
           "url": "https://soas-repository.worktribe.com/output/394592",
           "note": "第6章讨论本件的背面图像与仇寄奴题记；论文认为思惟形象的身份需要结合造像组合和铭文理解。"
         },
@@ -3521,35 +3585,51 @@
           "short_title": "大英博物馆：471年持莲观音",
           "url": "https://artsandculture.google.com/asset/gilt-bronze-figure-of-padmapani/gwFOAzbe7Wzy0w",
           "note": "馆录列北魏471年、鎏金铜、高25厘米。此处为文献比较对象，不计入本站亲见图录。"
+        },
+        "jin-shen": {
+          "title": "金申：《中国历代纪年佛像图典》，北京：文物出版社，1994年6月第一版，图18—20，第24—29、440—441页",
+          "short_title": "金申，图19、第440页",
+          "url": "https://dlbs.liberal.ntu.edu.tw/search/search_detail.jsp?seq=340587",
+          "note": "本件见图19、第25—26页，释文与旧藏记录见第440页；同施主观音见图20。 释文据原书扫描件；链接为台大佛学数位图书馆书目。"
+        },
+        "jin-shen-bm": {
+          "title": "金申：《中国历代纪年佛像图典》，北京：文物出版社，1994年6月第一版，图18—20，第24—29、440—441页",
+          "short_title": "金申，图20、第440—441页",
+          "url": "https://dlbs.liberal.ntu.edu.tw/search/search_detail.jsp?seq=340587",
+          "note": "大英博物馆仇寄奴观音的铭文、宝幡与背面图像。 释文据原书扫描件；链接为台大佛学数位图书馆书目。"
         }
       },
       "reading_notes": [
         {
           "title": "从东京展览到虚舟收藏",
           "paragraphs": [
-            "1959年，本件参加东京日本桥高岛屋《中国古代雕刻展》，编号C.7。此后，水野清一《中国の彫刻》（1960）、松原三郎《中国仏教彫刻史研究》（1966）及《中国仏教彫刻史論》（1995）陆续著录它。2009年，Chien Li-kuei又在思惟菩萨的专题研究中讨论了它的背面图像与铭文。",
+            "1959年，本件参加东京日本桥高岛屋《中国古代雕刻展》，编号C.7。此后，水野清一《中国の彫刻》（1960）与松原三郎《中国仏教彫刻史研究》（1966）著录它。金申1994年出版《中国历代纪年佛像图典》时，将它列为图19，收藏记录为“日本个人收藏”。松原三郎1995年的《中国仏教彫刻史論》及Chien Li-kuei 2009年的思惟菩萨研究又继续讨论了它。",
             "2011年9月14日，这尊佛像见于纽约苏富比拍卖，第315号。如今，它作为虚舟收藏借展于休斯顿美术馆。早期展览、著录与拍卖记录，让这尊小型铜佛的近现代经历逐渐清楚；进入虚舟收藏的具体交接时间仍待补充。"
           ],
           "references": [
+            "jin-shen",
             "catalogue",
             "chien",
             "sothebys"
           ]
         },
         {
-          "title": "铭文与地名：资料注",
+          "title": "铭文与尺寸：资料注",
           "paragraphs": [
-            "施主名采用图录的仇寄奴（Qiu Jinu）。愿文依已有著录概述，个别文字有“直／值”等异读，不据照片补写全文。图录英译作Xincheng County，释为近今河南郑州；Chien的论文则联系到今河北。本文不据此确定本件制作地。",
-            "同施主的两尊像有密切的供养关联，但是否同批制作、原来如何陈设，现有资料仍未交代。"
+            "中文引文以金申1994年录文为据：佛立像作“新成县”，大英博物馆观音作“新城县”，分别保留，不统一地名。“直遇”“一区”也照原书用字。",
+            "仇成题名前，原书印作“请信士”；正文按通常含义称“清信士”，即在家佛教信徒。其余带方框缺字的题名不补录，佛主、萨主的具体职责也不在这里推定。",
+            "金申记本件高25.8厘米，虚舟收藏图录约记26厘米；大英博物馆观音在金申书中为25.5厘米，馆方现行网上记录为25厘米。两尊仇寄奴造像的原始陈设关系，现有资料未作说明。"
           ],
           "references": [
+            "jin-shen",
+            "jin-shen-bm",
             "catalogue",
-            "chien",
-            "huntington"
+            "british-museum"
           ]
         }
       ],
       "bibliography": [
+        "jin-shen",
         "catalogue",
         "huntington",
         "chien",
@@ -3565,7 +3645,7 @@
       "original_title": "Padmapani, Lotus-Bearing Avalokitesvara",
       "region_label": "中国",
       "date_label": "北魏，470年",
-      "date_display": "北魏，470年",
+      "date_display": "北魏，皇兴四年（470）",
       "material_label": "鎏金青铜",
       "collection": "xuzhou",
       "main_photo": "1052",
@@ -3589,10 +3669,28 @@
         },
         "independent_full_resolution_label_review": true,
         "visual_review": "all-main-photos-compared; high-risk-details-opened-at-original-resolution",
-        "external_object_record": null
+        "external_object_record": null,
+        "jin_shen_1994": {
+          "reviewed": "2026-12-11",
+          "edition": "1994年6月第一版",
+          "figures": [
+            18
+          ],
+          "printed_pages": [
+            24,
+            440
+          ],
+          "pdf_pages": [
+            54,
+            470
+          ],
+          "basis": "Direct reading of supplied book scan, not transcription from object photographs",
+          "photo_note": "Fig.18 p.24 shows front only; p.26 is x26 reverse and p.29 is British Museum 1958,0428.1 reverse"
+        }
       },
       "research_questions": [
-        "必须区分相邻471年佛像"
+        "背面照片线索",
+        "1994年日本私人收藏至虚舟收藏的交接记录"
       ],
       "notes": [
         {
@@ -3601,14 +3699,38 @@
           "sources": []
         },
         {
-          "text": "馆方题名为持莲观音，将其断为北魏470年。展签提到一对供养者为父母祈愿，希望他们与观音同处。与旁边471年的佛立像相比，两件既接近于年代，也都保留了把个人愿望托付于造像的文字线索。",
-          "kind": "label-interpretation",
-          "sources": [
-            "label"
+          "text": "这尊持莲观音的供养者，如今可以叫出名字了。金申图录将它著录为“王钟造观音立像”，并在第440页抄录发愿文：",
+          "kind": "published-inscription",
+          "sources": [],
+          "heading": "王钟夫妻，为亡父母造观音",
+          "references": [
+            "jin-shen"
+          ],
+          "quote": {
+            "lang": "zh-CN",
+            "text": "皇兴四年七月九王钟夫妻为亡父母造观世音像一躯。愿令亡父母常与观世音菩萨共生一处。",
+            "credit": "据金申，1994年，第440页，图18说明；保留原书“七月九”“王钟夫妻”及“观世音菩萨”等用字。"
+          }
+        },
+        {
+          "text": "王钟夫妻的愿望很具体：让亡父母常与观音同处，生在有菩萨相伴的地方。望着这尊手持莲花、双足立在莲座上的菩萨，再读底座中的题记，便知道这个形象寄托着怎样的牵挂。",
+          "kind": "inscription-reading",
+          "sources": [],
+          "references": [
+            "jin-shen"
+          ]
+        },
+        {
+          "text": "金申把它放在北魏造像题材逐渐丰富的时期来看。按他的概括，十六国及北魏早期的金铜像，多是方座上的单尊坐佛，两旁配狮子；从皇兴年间（467年起），站立的观音、弥勒像更多出现。这尊470年的观音正处在变化之中：立姿、肩旁的莲花和高耸的火焰背光，让菩萨有了与早期坐佛不同的形象。",
+          "kind": "attributed-research",
+          "sources": [],
+          "heading": "当菩萨开始更多地站立",
+          "references": [
+            "jin-shen"
           ]
         }
       ],
-      "short": "莲花与透空火焰背光，一起向上延伸。",
+      "short": "王钟夫妻的愿望：与观音菩萨共生一处。",
       "record_note": null,
       "related": [
         "x26",
@@ -3616,8 +3738,8 @@
         "x08"
       ],
       "accession": null,
-      "dimensions": null,
-      "confidence": "现场展签及照片对应已核；独立图录条目未取得",
+      "dimensions": "高27.8厘米（金申，1994）",
+      "confidence": "现场照片与金申1994年图18对应；发愿文、尺寸、1994年旧藏记录及造像史观点直接据第440页",
       "label_original": {
         "region": "China",
         "date": "Northern Wei dynasty, 470",
@@ -3635,7 +3757,44 @@
           "reviewed": "2026-10-25"
         }
       ],
-      "visit_date": null
+      "visit_date": null,
+      "references": {
+        "jin-shen": {
+          "title": "金申：《中国历代纪年佛像图典》，北京：文物出版社，1994年6月第一版，图18—20，第24—29、440—441页",
+          "short_title": "金申，图18、第440页",
+          "url": "https://dlbs.liberal.ntu.edu.tw/search/search_detail.jsp?seq=340587",
+          "note": "本件正面图版见第24页；第440页记高度27.8厘米、日本个人收藏，并录发愿文及造像题材变化。 释文据原书扫描件；链接为台大佛学数位图书馆书目。"
+        }
+      },
+      "reading_notes": [
+        {
+          "title": "1994年的著录与今天的相遇",
+          "paragraphs": [
+            "金申1994年将本件记作“日本个人收藏”，高度27.8厘米。如今它属于虚舟收藏，借展于休斯顿美术馆。图18的透空火焰背光、莲花与底座轮廓，仍可同今天的现场照片逐一对照。",
+            "本文发愿文直接据金申原书录文，不从展签英文回译。“七月九”后没有擅补“日”字。"
+          ],
+          "references": [
+            "jin-shen"
+          ]
+        }
+      ],
+      "bibliography": [
+        "jin-shen"
+      ],
+      "photo_layout": "aligned",
+      "natural_captions": true,
+      "photo_captions": {
+        "1053": "持莲观音立像 · 现场近照 · Merton摄",
+        "1054": "持莲观音立像 · 斜侧面与台座 · Merton摄"
+      },
+      "comparisons": [
+        {
+          "work_id": "x26",
+          "title": "仇寄奴造佛立像 · 皇兴五年（471）",
+          "url": "../x26/",
+          "text": "相隔一年，两则题记都为父母发愿。王钟夫妻愿亡父母与观音共生一处；仇寄奴则写下“上生天上，直遇诸佛，下生人间侯王长者”。并看两像，也能读到不同家庭对来世的具体期待。"
+        }
+      ]
     },
     {
       "id": "x28",
