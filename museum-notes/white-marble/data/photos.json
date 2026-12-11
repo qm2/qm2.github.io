@@ -1724,5 +1724,40 @@
       }
     ],
     "sha256": "92025567a5ed0feb0f3c0f127a46c6c4b234579a326e08704006e15d6d06f0a4"
+  },
+  "foguang-siren-546": {
+    "id": "foguang-siren-546",
+    "work": "shanxi-foguang",
+    "role": "reference",
+    "source_file": "/home/qingxi/museum/white-marble-siren-546-assets/foguang-siren/plate-546-original.jpg",
+    "original": "https://images.mertonmuseum.com/museum-notes/white-marble/research/foguang-siren/plate-546-original.jpg",
+    "full": "https://images.mertonmuseum.com/museum-notes/white-marble/research/foguang-siren/plate-546-upright.webp",
+    "width": 4168,
+    "height": 2781,
+    "rotation": 90,
+    "variants": [
+      {
+        "url": "https://images.mertonmuseum.com/museum-notes/white-marble/research/foguang-siren/plate-546-400.webp",
+        "width": 400,
+        "height": 267
+      },
+      {
+        "url": "https://images.mertonmuseum.com/museum-notes/white-marble/research/foguang-siren/plate-546-900.webp",
+        "width": 900,
+        "height": 601
+      },
+      {
+        "url": "https://images.mertonmuseum.com/museum-notes/white-marble/research/foguang-siren/plate-546-1600.webp",
+        "width": 1600,
+        "height": 1068
+      }
+    ],
+    "sha256": "e88692b0542fc9564ace7f5cfc2d6f848efd0545efc2b05269b7a937e417cda8",
+    "caption": "喜龙仁《中国雕塑》（1925），第四卷，第546图版：左为A，右为B。",
+    "alt": "喜龙仁1925年第546图版，两尊带背屏的立佛，A在左、B在右",
+    "credit": "Osvald Sirén，1925／Internet Archive",
+    "source_url": "https://archive.org/details/chinesesculpture19252sire/page/n268/mode/1up",
+    "rights": "1925年原版出版图版，在美国已进入公有领域。取自Internet Archive公开扫描；仅旋转整页及生成缩图，非Merton现场摄影。",
+    "reference_image_url": "https://archive.org/download/chinesesculpture19252sire/page/n268.jpg"
   }
 }
