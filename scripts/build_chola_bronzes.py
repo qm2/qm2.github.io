@@ -14,6 +14,25 @@ def build():
  gallery=load('gallery')
  themes=gallery['themes']
  features=gallery['features']
+ selections={f['slug']:f['works'] for f in features}
+ comparisons=load('comparisons')
+ for comp in comparisons:
+  if 'feature' in comp:comp['works']=selections[comp['feature']]
+ for w in works:
+  if not w.get('measurements'):continue
+  parts=[]
+  for m in w['measurements']:
+   prefix={'overall':'通高','figure':'像高','diameter':'直径','base':'高'}[m['kind']]
+   if m['source'] not in w['source_ids']:raise ValueError(f"Missing measurement source for {w['id']}")
+   if len(m['cm'])>1:prefix=' ' if m['part'] else ''
+   parts.append(m['part']+prefix+' × '.join(map(str,m['cm']))+'厘米')
+  w['dimensions']='，'.join(parts)
+ def height(w):
+  heights=[m for m in w.get('measurements',[]) if m['kind'] in ('overall','figure')]
+  if not heights:return ''
+  label='像高' if heights[0]['kind']=='figure' else '通高'
+  if len(heights)==1:return label+str(heights[0]['cm'][0])+'厘米'
+  return '、'.join(m['part']+label+str(m['cm'][0])+'厘米' for m in heights)
  entries={item['id']:item for theme in themes for item in theme['items']}
  theme_by_work={item['id']:theme['id'] for theme in themes for item in theme['items']}
  if sum(len(t['items']) for t in themes)!=len(works) or entries.keys()!=by.keys():
@@ -58,7 +77,11 @@ def build():
   nav=[first,('atlas/','图录与地图'),('stories/','神与圣徒'),('guide/','历史与观看'),('compare/','放在一起看')];canonical='https://qm2.github.io'+URL+(slug+'/' if slug else '')
   html=f'''<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>{e(t)} | 博物馆札记 · Merton</title><meta name="description" content="{e(description)}"><link rel="canonical" href="{canonical}"><meta property="og:title" content="{e(t)}"><meta property="og:url" content="{canonical}"><meta property="og:image" content="{media[str(cover)]['variants'][-1]['url']}"><link rel="stylesheet" href="/museum-notes/museum.css"><link rel="stylesheet" href="/museum-notes/caravaggio/caravaggio.css"><link rel="stylesheet" href="{URL}chola.css?v={revision}"><script src="/museum-notes/caravaggio/caravaggio.js" defer></script><script src="{URL}chola.js?v={revision}" defer></script></head><body class="cb-page" id="top"><a class="skip-link" href="#main">跳至正文</a><header class="site-header"><a class="signature" href="/museum-notes/">Merton</a><nav aria-label="专题导航">'''+''.join(f'<a href="{URL}{u}"'+(' aria-current="page"' if u.rstrip('/')==slug else '')+f'>{n}</a>' for u,n in nav)+f'''</nav></header><main class="wrap" id="main"><nav class="breadcrumbs"><a href="/museum-notes/">博物馆札记</a><span>/</span><a href="/museum-notes/south-asian-art/">南亚艺术</a><span>/</span><a href="{URL}">{TITLE}</a></nav>{b}</main><footer class="site-footer wrap"><a href="{URL}">返回专题</a><a href="{URL}sources/">资料与来源</a><a href="/museum-notes/pala-stone/">帕拉黑石造像</a><a href="#top">回到顶部</a></footer>{LIGHTBOX}</body></html>'''
   p=BASE/slug;p.mkdir(exist_ok=True,parents=True);(p/'index.html').write_text(html)
- def mapbox():return '''<div class="cb-map-box" data-map-box hidden><div class="cb-map-tools" aria-label="地图范围"><button type="button" data-map="mainland" aria-pressed="true">美国本土</button><button type="button" data-map="east" aria-pressed="false">东部放大</button></div><svg id="cb-map" viewBox="0 0 1000 470" role="group" aria-label="亲见博物馆分布，使用Tab键选择馆址"></svg><p class="cb-caption">地图标记实际观看的博物馆，包括借展；不是古代制作地点。数字为观看组数，标“馆”的聚合点可点击放大。底图：<a href="https://www.naturalearthdata.com/">Natural Earth</a>，公有领域。</p><div id="cb-map-selection" aria-live="polite"></div></div>'''
+ def mapbox(selected=()):
+  ids=' data-works="'+' '.join(selected)+'"' if selected else ''
+  caption='数字为本辑精选作品组数。' if selected else '地图标记实际观看的博物馆，包括借展。数字为观看组数。'
+  reset='<button type="button" data-fit hidden>返回全图</button>' if selected else ''
+  return f'''<div class="cb-map-box" data-map-box{ids} hidden><div class="cb-map-tools" aria-label="地图范围"><button type="button" data-map="mainland" aria-pressed="true">美国本土</button><button type="button" data-map="east" aria-pressed="false">东部放大</button></div>{reset}<svg id="cb-map" viewBox="0 0 1000 470" role="group" aria-label="亲见博物馆分布，使用Tab键选择馆址"></svg><p class="cb-caption">{caption}标“馆”的聚合点可点击放大。底图：<a href="https://www.naturalearthdata.com/">Natural Earth</a>，公有领域。</p><div id="cb-map-selection" aria-live="polite"></div></div>'''
  def tamil_map():
   geo=json.loads((BASE/'data/tamil-geography.geojson').read_text());xmin,ymin,xmax,ymax=geo['bbox'];width,height=900,650
   def xy(c):return ((c[0]-xmin)/(xmax-xmin)*width,(ymax-c[1])/(ymax-ymin)*height)
@@ -131,7 +154,7 @@ def build():
   b+=('<p class="cb-prose"><a href="'+URL+'guide/#buddhist-port">海港里的佛陀：南印度佛教背景</a></p>' if w['religion']=='佛教' else '')
   return b
 
- def gallery_card(key,number,eager=False):
+ def gallery_card(key,number,eager=False,featured=False):
   entry=entries[key]
   w=by[key]
   title=entry.get('title',w['title'])
@@ -140,6 +163,8 @@ def build():
   if key=='c02':accession='费城 '+accession
   museum=place['label_zh'] if place['city'] in place['label_zh'] else place['city']+' · '+place['label_zh']
   label=w['date']+(' · '+GROUPS[w['group']] if w['group']!='core' else '')
+  if featured and height(w):label+=' · '+height(w)
+  note=w.get('ownership_note') if featured else None
   return f'''<article class="object-card cb-work" id="{key}" aria-labelledby="{key}-title">
     <div class="cb-portrait">{fig(w,photo_only=True,eager=eager)}</div>
     <div class="object-body cb-intro">
@@ -147,18 +172,19 @@ def build():
       <h3 id="{key}-title"><a href="{href(w)}">{e(title)}</a></h3>
       <p class="cb-english" lang="en">{e(w["title_en"])}</p>
       <p class="cb-date">{e(label)} · {e(accession)}</p>
-      <p class="cb-observation">{e(entry["note"])}</p>
+      <p class="cb-observation">{e(note or entry["note"])}</p>
     </div>
     <a class="cb-read" href="{href(w)}" aria-label="详细资料 · {e(title)} · {e(museum)}">详细资料 <span aria-hidden="true">→</span></a>
   </article>'''
 
- def gallery_grid(ids,start=1):
-  return '<div class="object-grid cb-gallery">'+'\n'.join(gallery_card(key,i,i==1) for i,key in enumerate(ids,start))+'</div>'
+ def gallery_grid(ids,start=1,featured=False):
+  return '<div class="object-grid cb-gallery">'+'\n'.join(gallery_card(key,i,i==1,featured) for i,key in enumerate(ids,start))+'</div>'
 
  def feature_link(f):
   title=f['title']
-  name=by[f['thumbnail_work']]['title']
-  return f'<a href="{href(f["slug"])}">{image(f["thumbnail"],name+" · 休斯顿美术馆",small=True)}<span>{title}<small>{f["subtitle"]} →</small></span></a>'
+  cover=by[f['cover']]
+  name=cover['title']+' · '+mb[cover['viewing_museum_id']]['label_zh']
+  return f'<a href="{href(f["slug"])}">{image(cover["photo"],name,eager=True,small=True)}<span>{title}<small>{f["subtitle"]} →</small></span></a>'
 
  def feature_text(f):
   return f'<a href="{href(f["slug"])}">{f["title"]} →</a>'
@@ -194,9 +220,14 @@ def build():
   b=f'''<header class="cb-selection-heading">
    <div><p class="cb-translit" lang="sa-Latn">{f["name"]}</p><h1>{f["title"]}</h1><p class="cb-deck">{f["subtitle"]}</p></div>
    <div class="cb-selection-copy">{intro}<nav class="cb-localnav" aria-label="延伸阅读">{reading_links}</nav></div></header>'''
-  b+='<section id="collection" aria-label="'+f['subtitle']+'">'+gallery_grid(f['works'])+'</section>'
+  b+='<section id="collection" aria-label="'+f['subtitle']+'">'+gallery_grid(f['works'],featured=True)+'</section>'
   if f['compare']:
-   b+='<section class="cb-group cb-continuation"><h2>'+f['comparison']+'</h2>'+gallery_grid(f['compare'],len(f['works'])+1)+'</section>'
+   b+='<section class="cb-group cb-continuation"><h2>'+f['comparison']+'</h2>'+gallery_grid(f['compare'],len(f['works'])+1,featured=True)+'</section>'
+  # The featured map covers the main selection, excluding the separate comparisons.
+  stops={}
+  for key in f['works']:stops.setdefault(by[key]['viewing_museum_id'],[]).append(key)
+  links=''.join(f'<a data-stop="{mid}" href="#{keys[0]}">{e(mb[mid]["city"])} · {len(keys)}</a>' for mid,keys in stops.items())
+  b+=f'<section class="cb-section cb-selected-map" id="map"><h2>亲见地图</h2>{mapbox(f["works"])}<nav class="cb-museum-buttons" aria-label="精选造像的观看地点">{links}</nav></section>'
   b+='<nav class="cb-sequence" aria-label="继续欣赏"><a href="'+URL+'#collection">← 朱罗青铜造像总图录</a>'+''.join(feature_text(other) for other in features if f!=other)+'</nav>'
   write(f['slug'],f['title']+' · '+f['name'],b,by[f['cover']]['photo'],f['subtitle']+'。'+f['intro'][0])
 
@@ -211,6 +242,23 @@ def build():
   b+=f'<a href="{URL}#{w["id"]}">回到所见造像</a>'
   if i<len(displayed)-1:b+=f'<a href="{href(displayed[i+1])}">{e(displayed[i+1]["title"])} →</a>'
   write(w['id'],w['title'],b+'</nav>',w['photo'])
+ def dance_table(slug):
+  rows=[]
+  for key in selections[slug]:
+   w=by[key]
+   detail=w.get('dance_details',{})
+   museum=mb[w['viewing_museum_id']]
+   measurement=next((m for m in w.get('measurements',[]) if m['kind']=='overall'),None)
+   number='—'
+   if measurement:
+    record=e(source_link(measurement['source']))
+    number=f'<a href="{record}" aria-label="{e(museum["city"])}，馆方通高{measurement["cm"][0]}厘米">{measurement["cm"][0]}厘米</a>'
+   label=museum['city']+' · '+w['date']
+   rows.append(f'''<tr data-dance="{key}"><th scope="row"><a href="{href(w)}">{image(w["photo"],label+" · "+w["title"],small=True)}<span>{e(museum["city"])}</span></a></th>
+    <td data-label="年代">{e(w["date"])}</td><td data-label="通高">{number}</td>
+    <td data-label="发式">{e(detail.get('hair','—'))}</td><td data-label="火焰环">{e(detail.get('ring','—'))}</td></tr>''')
+  return '<table class="cb-dance-table"><caption>点照片看原作细节，点通高查馆方尺寸。发式与火焰环按现场照片所见。</caption><thead><tr><th scope="col">亲见地点</th><th scope="col">年代</th><th scope="col">通高</th><th scope="col">发式</th><th scope="col">火焰环</th></tr></thead><tbody>'+''.join(rows)+'</tbody></table>'
+
  for a in load('essays'):
   b=heading(a['title'],a['deck'])+'<nav class="cb-localnav"><a href="'+URL+'guide/">历史与观看</a><a href="'+URL+'guide/#tamil-map">泰米尔历史地图</a>'+''.join('<a href="#'+q['id']+'">'+e(q['title'])+'</a>' for q in a['sections'])+'</nav><div class="cb-full">'+fig(by[a['work']],eager=True)+'</div><article class="cb-prose"><p class="cb-lead">'+inline(a['lead'])+'</p>'
   for q in a['sections']:
@@ -220,6 +268,7 @@ def build():
    if q.get('photo'):b+=fig(by[q.get('work',a['work'])],q['photo'],q['caption'])
    b+=faces(q['faces']) if q.get('faces') else ''
    b+=pictures(q.get('pictures'),by[a['work']])
+   if q.get('comparison'):b+=dance_table(q['comparison'])
    if q.get('works'):b+='<div class="cb-essay-works">'+grid(q['works'])+'</div>'
    b+='</section>'
   b+='</article>'+refs(re.findall(r'\[\[([A-Z0-9-]+)\]\]',json.dumps(a,ensure_ascii=False)))
@@ -247,8 +296,8 @@ def build():
  b+='</div></section><section class="cb-section cb-prose"><h2>下次看展，可以先问四件事</h2><p>它在做什么动作？手里原本拿着什么？谁站在它旁边？台座怎样让它固定或移动？拍完整身体、侧面与背面，再拍最喜欢的局部和完整展签，下一次就能从这些线索继续读。</p><a href="../atlas/">带着问题回到图录 →</a></section>'
  b+='<section class="cb-section"><h2>继续读</h2><div class="cb-paths">'+''.join('<div><h3><a href="'+URL+a['slug']+'/">'+e(a['title'])+'</a></h3><p>'+e(a['deck'])+'</p></div>' for a in load('essays'))+'</div></section>'
  write('guide','历史与观看',b,3379)
- b=heading('放在一起看','让相似与差别都留在眼前')+'<p class="cb-caption">照片按阅读需要缩放，不表示实物等大。各图保留完整构图，点击可查看原片。</p><nav class="cb-localnav">'+''.join(f'<a href="#{p["id"]}">{e(p["title"])}</a>' for p in load('comparisons'))+'</nav>'
- for p in load('comparisons'):
+ b=heading('放在一起看','让相似与差别都留在眼前')+'<p class="cb-caption">照片按阅读需要缩放，不表示实物等大。各图保留完整构图，点击可查看原片。</p><nav class="cb-localnav">'+''.join(f'<a href="#{p["id"]}">{e(p["title"])}</a>' for p in comparisons)+'</nav>'
+ for p in comparisons:
   b+=f'<section class="cb-section" id="{p["id"]}"><h2>{e(p["title"])}</h2><p class="cb-prose">{inline(p["text"])}</p><div class="cb-comparison">'+''.join('<div>'+fig(by[k])+'<p><a href="'+href(k)+'">'+e(by[k]['title'])+' · 进入细读</a></p><p class="cb-caption">'+e(by[k].get('dimensions','尺寸待补'))+'</p><p class="cb-caption">'+e(p.get('observations',{}).get(k,''))+'</p></div>' for k in p['works'])+'</div></section>'
  write('compare','放在一起看',b,3364)
  b=heading('所见地图与完整图录',count)+f'<p class="cb-prose">朱罗时期共{len(core)}组、{sum(w["object_count"] for w in core)}件，包括佛教与耆那教造像。另有{len(works)-len(core)}组前史与后续对照。地图按在{len(museums)}家博物馆的实际观看地点标记，收藏和借展记录见各件资料。</p>'
@@ -262,7 +311,8 @@ def build():
  write('sources','资料与来源',b)
  # Reinsert only this topic's parent entrances, after existing parent builders.
  p=ROOT/'museum-notes/south-asian-art/index.html';s=p.read_text();s=re.sub(r'<!-- chola-bronzes -->.*?<!-- /chola-bronzes -->','',s,flags=re.S)
- entry='<a class="issue-link" href="../chola-bronzes/">'+image(3316,'湿婆舞王，朱罗青铜造像',small=True).replace('<img ','<img style="object-fit:contain" ')+'<div><p class="eyebrow">CHOLA BRONZES · SOUTH INDIA</p><h2>朱罗青铜造像</h2><p>从舞王的火焰到圣徒的赞歌，沿亲见铜像走进南印度的神庙与史诗。</p><p class="issue-meta">'+str(len(works))+'组作品（含对照） · '+str(len(museums))+'家博物馆 · 地图与年代导览</p><span class="text-link">进入专题 →</span></div></a>'
+ portals=''.join(f'<a class="text-link" href="../chola-bronzes/{f["slug"]}/">{f["title"]} →</a>' for f in features)
+ entry='<article class="issue-link chola-issue">'+image(by['c29']['photo'],'舞王湿婆，朱罗青铜造像',small=True)+'<div><p class="eyebrow">CHOLA BRONZES · SOUTH INDIA</p><h2><a href="../chola-bronzes/">朱罗青铜造像</a></h2><p>从舞王的火焰到圣徒的赞歌，沿亲见铜像走进南印度的神庙与史诗。</p><p class="issue-meta">'+str(len(works))+'组作品（含对照） · '+str(len(museums))+'家博物馆 · 地图与年代导览</p><nav aria-label="朱罗青铜造像"><a class="text-link" href="../chola-bronzes/">进入专题 →</a>'+portals+'</nav></div></article>'
  assert '</section></main>' in s;s=s.replace('</section></main>','<!-- chola-bronzes -->'+entry+'<!-- /chola-bronzes --></section></main>');p.write_text(s)
  p=ROOT/'museum-notes/index.html';s=p.read_text();s=re.sub(r'<!-- chola-bronzes-home -->.*?<!-- /chola-bronzes-home -->','',s,flags=re.S);assert '<!-- /pala-stone-home -->' in s
  s=s.replace('<!-- /pala-stone-home -->','<!-- /pala-stone-home --><!-- chola-bronzes-home --><p class="featured-note"><a href="chola-bronzes/">朱罗青铜造像</a>　'+ '　'.join(f'<a href="chola-bronzes/{f["slug"]}/">{f["title"]}</a>' for f in features)+'</p><!-- /chola-bronzes-home -->');p.write_text(s)

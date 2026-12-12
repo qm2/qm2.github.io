@@ -1,8 +1,11 @@
 """Real desktop/tablet/phone checks of navigation, images and map enhancement."""
 from pathlib import Path
 from playwright.sync_api import sync_playwright
-import sys
+import sys,json
 ROOT=Path(__file__).resolve().parents[1];B=ROOT/'museum-notes/chola-bronzes'
+records=json.loads((B/'data/atlas-index.json').read_text())
+total=len(records)
+dance=[w for w in records if w['theme']=='nataraja']
 BASE=(sys.argv[1] if len(sys.argv)>1 else 'http://127.0.0.1:8765')+'/museum-notes/chola-bronzes/'
 OUT=Path('/tmp/chola-browser');OUT.mkdir(exist_ok=True)
 with sync_playwright() as p:
@@ -16,6 +19,11 @@ with sync_playwright() as p:
    boxes=[el.bounding_box() for el in page.locator('.notebook-index > .issue-link'+sel).all()]
    assert max(v['x'] for v in boxes)-min(v['x'] for v in boxes)<1
    assert max(v['width'] for v in boxes)-min(v['width'] for v in boxes)<1
+  if width==390:
+   for slug in ['nataraja','parvati']:
+    page.locator('.chola-issue nav a[href$="/'+slug+'/"]').click()
+    page.wait_for_url(BASE+slug+'/')
+    page.go_back()
   routes=['','nataraja/','parvati/','dance/','c05/','c06/','c39/','atlas/','guide/','compare/','stories/','c20/','c27/','c10/','c23/','c29/','c33/','c37/','c38/']
   if width==1440:routes=['' if f.parent==B else str(f.parent.relative_to(B))+'/' for f in B.rglob('index.html')]
   for slug in routes:
@@ -31,7 +39,7 @@ with sync_playwright() as p:
   page.goto(BASE)
   page.locator('.site-header a[href$="#collection"]').click()
   works=page.locator('.cb-gallery>.cb-work')
-  assert works.count()==39 and works.first.get_attribute('id')=='c29'
+  assert works.count()==total and works.first.get_attribute('id')=='c29'
   works.first.locator('.cb-portrait img').evaluate('(i)=>{i.loading="eager";return i.decode()}')
   page.screenshot(path=str(OUT/f'collection-{width}.png'))
   page.locator('#c20 .cb-read').click();assert page.url.endswith('/c20/')
@@ -41,28 +49,28 @@ with sync_playwright() as p:
   page.wait_for_url(BASE+'#c20');page.wait_for_selector('#c20 .cb-read')
   page.goto(BASE+'c23/');im=page.locator('.cb-full img');im.evaluate('(i)=>{i.loading="eager";return i.decode()}');box=im.bounding_box();cap=page.locator('.cb-full figcaption').bounding_box();assert abs(box['x']-cap['x'])<2 and abs(box['width']-cap['width'])<2 and 0<=cap['y']-box['y']-box['height']<20
   page.locator('.cb-detail a').first.click();page.locator('#large-photo').evaluate('(i)=>{i.loading="eager";return i.decode()}');assert '局部' in page.locator('#lightbox-caption').inner_text();page.keyboard.press('Escape')
-  page.goto(BASE+'atlas/');page.wait_for_selector('[data-map-box]:not([hidden])');assert page.locator('[data-record-id]:visible').count()==39
+  page.goto(BASE+'atlas/');page.wait_for_selector('[data-map-box]:not([hidden])');assert page.locator('[data-record-id]:visible').count()==total
   assert page.locator('[data-record-id]').first.get_attribute('data-record-id')=='c29'
   page.locator('#cb-search').fill('1961.94');page.wait_for_function("document.querySelector('#cb-result-count').textContent.startsWith('当前1组')");assert page.locator('[data-record-id]:visible').count()==1
-  page.locator('button[type=reset]').click();page.wait_for_function("document.querySelector('#cb-result-count').textContent.startsWith('当前39组')")
+  page.locator('button[type=reset]').click();page.wait_for_function(f"document.querySelector('#cb-result-count').textContent.startsWith('当前{total}组')")
   page.locator('#cb-museum').select_option('noma');assert page.locator('[data-record-id]:visible').count()==5
   page.locator('#cb-religion').select_option('佛教');assert page.locator('[data-record-id]:visible').count()==2
   page.locator('#cb-religion').select_option('');page.locator('#cb-religion').select_option('耆那教');assert page.locator('[data-record-id]:visible').count()==1
   page.go_back();assert page.locator('[data-record-id]:visible').count()==5;assert page.locator('#cb-religion').input_value()==''
   page.reload();page.wait_for_selector('[data-map-box]:not([hidden])');assert page.locator('#cb-museum').input_value()=='noma'
-  page.locator('button[type=reset]').click();page.wait_for_function("document.querySelector('#cb-result-count').textContent.startsWith('当前39组')")
+  page.locator('button[type=reset]').click();page.wait_for_function(f"document.querySelector('#cb-result-count').textContent.startsWith('当前{total}组')")
   page.locator('#cb-group').select_option('extension');assert page.locator('[data-record-id]:visible').count()==2
-  page.locator('button[type=reset]').click();page.wait_for_function("document.querySelector('#cb-result-count').textContent.startsWith('当前39组')")
+  page.locator('button[type=reset]').click();page.wait_for_function(f"document.querySelector('#cb-result-count').textContent.startsWith('当前{total}组')")
   page.locator('#cb-sort').select_option('date');assert page.locator('[data-record-id]').first.get_attribute('data-record-id')=='c38'
   assert page.locator('[data-record-id]').last.get_attribute('data-record-id')=='c39'
-  page.locator('#cb-theme').select_option('nataraja');assert page.locator('[data-record-id]:visible').count()==8
-  page.locator('#cb-group').select_option('core');assert page.locator('[data-record-id]:visible').count()==7
+  page.locator('#cb-theme').select_option('nataraja');assert page.locator('[data-record-id]:visible').count()==len(dance)
+  page.locator('#cb-group').select_option('core');assert page.locator('[data-record-id]:visible').count()==sum(w['group']=='core' for w in dance)
   page.locator('#cb-museum').select_option('mfah');assert page.locator('[data-record-id]:visible').get_attribute('id')=='c06'
   page.locator('#cb-group').select_option('modern');assert page.locator('[data-record-id]:visible').get_attribute('id')=='c39'
-  page.locator('button[type=reset]').click();page.wait_for_function("document.querySelector('#cb-result-count').textContent.startsWith('当前39组')")
+  page.locator('button[type=reset]').click();page.wait_for_function(f"document.querySelector('#cb-result-count').textContent.startsWith('当前{total}组')")
   page.locator('[data-map-box]').scroll_into_view_if_needed();page.screenshot(path=str(OUT/f'map-{width}.png'))
   page.locator('#cb-map [data-museum=seattle]').focus();page.keyboard.press('Enter');assert page.locator('#cb-museum').input_value()=='seattle';assert page.locator('[data-record-id]:visible').count()==1
-  page.locator('button[type=reset]').click();page.wait_for_function("document.querySelector('#cb-result-count').textContent.startsWith('当前39组')")
+  page.locator('button[type=reset]').click();page.wait_for_function(f"document.querySelector('#cb-result-count').textContent.startsWith('当前{total}组')")
   clusters=page.locator('#cb-map [data-cluster]:not([data-museum])')
   if clusters.count():clusters.first.focus();page.keyboard.press('Enter');assert page.locator('#cb-map [data-museum]').count()>0
   page.goto(BASE+'sources/#PORTRAIT');page.wait_for_function("document.getElementById('PORTRAIT').open")
@@ -73,10 +81,10 @@ with sync_playwright() as p:
   page.locator('#cb-time-period').evaluate('(el)=>el.focus({preventScroll:true})');page.keyboard.press('End');page.keyboard.press('Enter');page.wait_for_function("document.getElementById('cb-time-next').disabled");assert abs(page.evaluate('scrollY')-y)<2
   page.screenshot(path=str(OUT/f'timeline-{width}.png'));page.locator('#cb-time-period').select_option('0');page.wait_for_function("document.getElementById('cb-time-prev').disabled")
   print('PASS',width,'layouts, captions, viewer, map, filters/history, timeline, navigation',flush=True);page.close()
- ctx=browser.new_context(java_script_enabled=False,viewport={'width':390,'height':844});page=ctx.new_page();page.goto(BASE+'atlas/');assert page.locator('[data-record-id]').count()==39 and page.locator('.cb-museum-buttons a').count()==12
- page.goto(BASE);assert page.locator('.cb-gallery>.cb-work').count()==39
+ ctx=browser.new_context(java_script_enabled=False,viewport={'width':390,'height':844});page=ctx.new_page();page.goto(BASE+'atlas/');assert page.locator('[data-record-id]').count()==total and page.locator('.cb-museum-buttons a').count()==len({w['viewing_museum_id'] for w in records})
+ page.goto(BASE);assert page.locator('.cb-gallery>.cb-work').count()==total
  page.locator('#c27 .cb-read').click();page.locator('#record summary').click()
  assert page.locator('#record .cb-facts').is_visible()
  ctx.close()
- page=browser.new_page();page.route('**/ne_110m_land.geojson',lambda route:route.abort());page.goto(BASE+'atlas/');page.wait_for_selector('#cb-filters:not([hidden])');assert page.locator('[data-record-id]').count()==39;page.close()
+ page=browser.new_page();page.route('**/ne_110m_land.geojson',lambda route:route.abort());page.goto(BASE+'atlas/');page.wait_for_selector('#cb-filters:not([hidden])');assert page.locator('[data-record-id]').count()==total;page.close()
  assert not errors,errors;browser.close();print('PASS: no browser exceptions; no-JS and map failure fallbacks.')

@@ -22,3 +22,8 @@
 .sc-inscription-image{margin:22px 0}.sc-inscription-image .photo-link img{display:block;width:100%;height:auto;object-fit:contain}.sc-inscription-image figcaption{font-size:11px;line-height:1.85;color:var(--muted);margin-top:8px}.sc-inscription-text .sc-transcription{white-space:pre-wrap;overflow-wrap:anywhere;font-family:inherit;line-height:2.1;letter-spacing:.02em;margin:18px 0 24px}.sc-inscription-text{margin-bottom:24px}
 
 .note-section h5{font-size:14px;font-weight:500;line-height:1.8;margin:20px 0 12px}.sc-colophon{margin:18px 0;padding:0 0 0 14px;border-left:1px solid var(--line)}.sc-colophon p{white-space:pre-wrap;overflow-wrap:anywhere;line-height:2.1}
+.chola-issue{position:relative}
+.chola-issue h2 a{text-decoration:none}
+.chola-issue h2 a::after{content:"";position:absolute;inset:0}
+.chola-issue nav{display:flex;gap:0 22px;flex-wrap:wrap}
+.chola-issue nav a{position:relative}

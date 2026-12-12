@@ -91,3 +91,10 @@ python3 scripts/check_chola_refinement_browser.py http://127.0.0.1:8765
 - c05 乌玛和 c06 舞王保留旧照片与旧展签，将新拍摄场次写入各自的 `revisits`。新建 c39 近代舞王并保留两张展签。18 张 WebP 按原文件上传至 `originals/houston-2026/`，照片与日期源自作者的 chola_bronzes_codex_update 包。
 - `nataraja/` 与 `parvati/` 的主选与对照按作者喜好单独排序。作品页由 `readings.json` 维护，导读由 `essays.json` 维护。舞王导读的三幅耳饰局部用原片相对坐标展示，点击打开原片。
 - 朱罗时期含佛教与耆那教，共 35 组 37 件。其余 4 组用于比较。地图按实际观看馆统计，个别藏品的现所有权、馆藏号和借展关系见各件详情。
+
+## 精选页数据
+
+- 入口照片沿用各辑 `cover` 所指的现场主图，专题间共用作品 ID。桌面图录每排三件，末排靠左。
+- 精选地图只取 `features[].works` 的实际观看馆。延展比较保留在页内，计入总图录与总地图。
+- `catalogue.json` 的 `measurements` 按馆录保留厘米值、测量部位和来源。overall 为整体，figure 为单个人物，base 为独立台座，diameter 为直径。未见尺寸时省略高度。
+- 舞王的发式与圆环描述存于 `dance_details`。导读末表和并看都从 `nataraja` 主选顺序生成。保留旧锚点 `dance/#seven`。

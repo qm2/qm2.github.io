@@ -1,7 +1,7 @@
 [
   {
     "id": "c01",
-    "title": "湿婆舞王",
+    "title": "舞王湿婆",
     "title_en": "Shiva Nataraja",
     "viewing_museum_id": "dallas",
     "collection": "达拉斯艺术博物馆",
@@ -33,7 +33,22 @@
         "title": "如何看舞王湿婆"
       }
     ],
-    "dimensions": "87.63 × 71.76 × 24.77厘米（整体，馆方）"
+    "measurements": [
+      {
+        "kind": "overall",
+        "part": "",
+        "cm": [
+          87.63,
+          71.76,
+          24.77
+        ],
+        "source": "DMA-DANCE"
+      }
+    ],
+    "dance_details": {
+      "hair": "发束分股向外，点缀小花",
+      "ring": "成环，外缘火舌密集"
+    }
   },
   {
     "id": "c02",
@@ -68,7 +83,7 @@
   },
   {
     "id": "c03",
-    "title": "湿婆舞王",
+    "title": "舞王湿婆",
     "title_en": "Shiva as Lord of Dance (Nataraja)",
     "viewing_museum_id": "met",
     "collection": "纽约大都会艺术博物馆",
@@ -94,13 +109,34 @@
       "L03",
       "MET-DANCE"
     ],
-    "dimensions": "高68.3厘米；环直径56.5厘米（馆方）",
     "backgrounds": [
       {
         "href": "dance/",
         "title": "如何看舞王湿婆"
       }
-    ]
+    ],
+    "measurements": [
+      {
+        "kind": "overall",
+        "part": "",
+        "cm": [
+          68.3
+        ],
+        "source": "MET-DANCE"
+      },
+      {
+        "kind": "diameter",
+        "part": "火焰环",
+        "cm": [
+          56.5
+        ],
+        "source": "MET-DANCE"
+      }
+    ],
+    "dance_details": {
+      "hair": "细密的发束横向飞开，梢头上扬",
+      "ring": "成环，发梢连到环内缘"
+    }
   },
   {
     "id": "c04",
@@ -183,11 +219,22 @@
         ]
       }
     ],
-    "dimensions": "53.3 × 21.6 × 16.2厘米"
+    "measurements": [
+      {
+        "kind": "overall",
+        "part": "",
+        "cm": [
+          53.3,
+          21.6,
+          16.2
+        ],
+        "source": "MFAH-UMA"
+      }
+    ]
   },
   {
     "id": "c06",
-    "title": "湿婆舞王",
+    "title": "舞王湿婆",
     "title_en": "Shiva Nataraja",
     "viewing_museum_id": "mfah",
     "collection": "休斯顿美术馆",
@@ -230,7 +277,6 @@
     ],
     "notes": [],
     "credit": "斯特劳斯夫妇捐赠，1973年4月18日",
-    "dimensions": "74.3 × 53.3 × 22.9厘米",
     "photo_captions": {
       "3322": "此前在休斯顿拍摄的正面",
       "3323": "此前拍摄的展签"
@@ -249,11 +295,27 @@
           "mfah-73.77-07"
         ]
       }
-    ]
+    ],
+    "measurements": [
+      {
+        "kind": "overall",
+        "part": "",
+        "cm": [
+          74.3,
+          53.3,
+          22.9
+        ],
+        "source": "MFAH-DANCE"
+      }
+    ],
+    "dance_details": {
+      "hair": "高冠呈扇形，两侧露出耳饰",
+      "ring": "未见整环，座旁有断端"
+    }
   },
   {
     "id": "c07",
-    "title": "湿婆舞王",
+    "title": "舞王湿婆",
     "title_en": "Shiva Nataraja",
     "viewing_museum_id": "nelson",
     "collection": "纳尔逊—阿特金斯艺术博物馆",
@@ -279,7 +341,8 @@
     "viewing_evidence": "作者确认的现场观看；日期未提供",
     "source_ids": [
       "L07",
-      "NELSON-DANCE-LARGE"
+      "NELSON-DANCE-LARGE",
+      "NELSON-DANCE-SMALL"
     ],
     "backgrounds": [
       {
@@ -287,10 +350,25 @@
         "title": "如何看舞王湿婆"
       }
     ],
-    "dimensions": "87 × 69.85 × 33.02厘米（整体，馆方）",
     "notes": [
       "现场展签列朱罗王朝850—1278年的范围，当前馆方对象页细化为13世纪早期。"
-    ]
+    ],
+    "measurements": [
+      {
+        "kind": "overall",
+        "part": "",
+        "cm": [
+          87,
+          69.85,
+          33.02
+        ],
+        "source": "NELSON-DANCE-LARGE"
+      }
+    ],
+    "dance_details": {
+      "hair": "高髻直立，冠下可见一排卷发",
+      "ring": "环已佚，座旁留有凹口"
+    }
   },
   {
     "id": "c08",
@@ -433,7 +511,7 @@
   },
   {
     "id": "c12",
-    "title": "湿婆舞王",
+    "title": "舞王湿婆",
     "title_en": "Shiva Nataraja",
     "viewing_museum_id": "nelson",
     "collection": "纳尔逊—阿特金斯艺术博物馆",
@@ -465,7 +543,21 @@
         "title": "如何看舞王湿婆"
       }
     ],
-    "dimensions": "33.5 × 24.77厘米（整体，馆方）"
+    "measurements": [
+      {
+        "kind": "overall",
+        "part": "",
+        "cm": [
+          33.5,
+          24.77
+        ],
+        "source": "NELSON-DANCE-SMALL"
+      }
+    ],
+    "dance_details": {
+      "hair": "发髻如扇，发绺在两侧弯起",
+      "ring": "成环，细小火舌沿外圈排列"
+    }
   },
   {
     "id": "c13",
@@ -492,7 +584,20 @@
     "visit_date": null,
     "viewing_evidence": "作者确认的现场观看；日期未提供",
     "source_ids": [
-      "L13"
+      "L13",
+      "NELSON-PARVATI"
+    ],
+    "measurements": [
+      {
+        "kind": "overall",
+        "part": "",
+        "cm": [
+          52.07,
+          19.69,
+          13.34
+        ],
+        "source": "NELSON-PARVATI"
+      }
     ]
   },
   {
@@ -520,7 +625,27 @@
     "visit_date": null,
     "viewing_evidence": "作者确认的现场观看；日期未提供",
     "source_ids": [
-      "L14"
+      "L14",
+      "NELSON-SHIVA-SITTING",
+      "NELSON-PARVATI-SITTING"
+    ],
+    "measurements": [
+      {
+        "kind": "overall",
+        "part": "湿婆",
+        "cm": [
+          40.64
+        ],
+        "source": "NELSON-SHIVA-SITTING"
+      },
+      {
+        "kind": "overall",
+        "part": "帕尔瓦蒂",
+        "cm": [
+          27.94
+        ],
+        "source": "NELSON-PARVATI-SITTING"
+      }
     ]
   },
   {
@@ -705,11 +830,41 @@
     ],
     "notes": [
       "现行馆录定为约1020—1040年；现场旧展签写约950—960年，保留展签原片供对读。两尊合用一个馆藏号，不将3386、3387重复计作新作品。"
+    ],
+    "measurements": [
+      {
+        "kind": "figure",
+        "part": "湿婆",
+        "cm": [
+          81.9,
+          48.7
+        ],
+        "source": "CMA-PAIR"
+      },
+      {
+        "kind": "figure",
+        "part": "帕尔瓦蒂",
+        "cm": [
+          65.1,
+          16.5
+        ],
+        "source": "CMA-PAIR"
+      },
+      {
+        "kind": "base",
+        "part": "共用底座",
+        "cm": [
+          21.6,
+          79.5,
+          24.9
+        ],
+        "source": "CMA-PAIR"
+      }
     ]
   },
   {
     "id": "c21",
-    "title": "湿婆舞王",
+    "title": "舞王湿婆",
     "title_en": "Shiva Nataraja",
     "viewing_museum_id": "cleveland",
     "collection": "克利夫兰美术馆",
@@ -735,7 +890,6 @@
       "L21",
       "CMA-DANCE"
     ],
-    "dimensions": "113 × 102 × 30厘米（馆方）",
     "backgrounds": [
       {
         "href": "dance/",
@@ -745,7 +899,23 @@
         "href": "afterlives/",
         "title": "离开神庙以后"
       }
-    ]
+    ],
+    "measurements": [
+      {
+        "kind": "overall",
+        "part": "",
+        "cm": [
+          113,
+          102,
+          30
+        ],
+        "source": "CMA-DANCE"
+      }
+    ],
+    "dance_details": {
+      "hair": "发髻向上散开，两耳旁留空",
+      "ring": "成环，环顶与发髻相接"
+    }
   },
   {
     "id": "c22",
@@ -924,12 +1094,24 @@
     "viewing_evidence": "作者确认的现场观看；日期未提供",
     "source_ids": [
       "L27",
-      "UMA"
+      "UMA",
+      "NMAA-UMA"
     ],
     "notes": [
       "年代约990年沿现场展签；馆方教育页概列10世纪。Sembiyan Mahadevi 王后肖像说是学者提出的解释。"
     ],
-    "dimensions": "107.3 × 33.4 × 25.7厘米（馆方）"
+    "measurements": [
+      {
+        "kind": "overall",
+        "part": "",
+        "cm": [
+          107.3,
+          33.4,
+          25.7
+        ],
+        "source": "NMAA-UMA"
+      }
+    ]
   },
   {
     "id": "c28",
@@ -967,7 +1149,7 @@
   },
   {
     "id": "c29",
-    "title": "湿婆舞王",
+    "title": "舞王湿婆",
     "title_en": "Shiva Nataraja",
     "viewing_museum_id": "nmaa",
     "collection": "印度政府；长期借展史密森尼国立亚洲艺术博物馆",
@@ -999,7 +1181,6 @@
     "provenance_photos": [
       3372
     ],
-    "dimensions": "70.8 × 53.3 × 24.6厘米（整体，馆方）",
     "backgrounds": [
       {
         "href": "dance/",
@@ -1009,7 +1190,24 @@
         "href": "afterlives/",
         "title": "离开神庙以后"
       }
-    ]
+    ],
+    "measurements": [
+      {
+        "kind": "overall",
+        "part": "",
+        "cm": [
+          70.8,
+          53.3,
+          24.6
+        ],
+        "source": "NMAA-DANCE"
+      }
+    ],
+    "ownership_note": "已归还印度，长期借展华盛顿",
+    "dance_details": {
+      "hair": "发绺在耳侧分开，起伏如波纹",
+      "ring": "成环，头顶与圆环间留有空隙"
+    }
   },
   {
     "id": "c30",
@@ -1337,7 +1535,6 @@
     "object_count": 1,
     "visit_date": "2026-12-11",
     "viewing_evidence": "休斯顿美术馆现场摄影，作者参观记录。",
-    "dimensions": "193 × 151.4 × 63.5厘米",
     "credit": "Alfred C. Glassell, Jr. 购藏基金资助，2025年",
     "source_ids": [
       "MFAH-L39",
@@ -1352,6 +1549,18 @@
         "title": "如何看舞王湿婆"
       }
     ],
-    "date_sort": 1900
+    "date_sort": 1900,
+    "measurements": [
+      {
+        "kind": "overall",
+        "part": "",
+        "cm": [
+          193,
+          151.4,
+          63.5
+        ],
+        "source": "MFAH-LATE"
+      }
+    ]
   }
 ]

@@ -1,6 +1,6 @@
 {
   "L01": {
-    "title": "达拉斯艺术博物馆现场展签 · 湿婆舞王",
+    "title": "达拉斯艺术博物馆现场展签 · 舞王湿婆",
     "photo": 3313,
     "read_status": "已逐张查看作者现场展签照片，转录基本资料并概述相关说明。",
     "used_for": "题名、年代、材料、馆藏号及展签所述故事；照片观察另由现场图像支持。",
@@ -14,7 +14,7 @@
     "checked_on": "2026-11-23"
   },
   "L03": {
-    "title": "纽约大都会艺术博物馆现场展签 · 湿婆舞王",
+    "title": "纽约大都会艺术博物馆现场展签 · 舞王湿婆",
     "photo": 3317,
     "read_status": "已逐张查看作者现场展签照片，转录基本资料并概述相关说明。",
     "used_for": "题名、年代、材料、馆藏号及展签所述故事；照片观察另由现场图像支持。",
@@ -35,14 +35,14 @@
     "checked_on": "2026-11-24"
   },
   "L06": {
-    "title": "休斯顿美术馆早期现场展签 · 湿婆舞王",
+    "title": "休斯顿美术馆早期现场展签 · 舞王湿婆",
     "photo": 3323,
     "read_status": "已逐张查看作者现场展签照片，转录基本资料并概述相关说明。",
     "used_for": "题名、年代、材料、馆藏号及展签所述故事；照片观察另由现场图像支持。",
     "checked_on": "2026-11-24"
   },
   "L07": {
-    "title": "纳尔逊—阿特金斯艺术博物馆现场展签 · 湿婆舞王",
+    "title": "纳尔逊—阿特金斯艺术博物馆现场展签 · 舞王湿婆",
     "photo": 3327,
     "read_status": "已逐张查看作者现场展签照片，转录基本资料并概述相关说明。",
     "used_for": "题名、年代、材料、馆藏号及展签所述故事；照片观察另由现场图像支持。",
@@ -77,7 +77,7 @@
     "checked_on": "2026-11-23"
   },
   "L12": {
-    "title": "纳尔逊—阿特金斯艺术博物馆现场展签 · 湿婆舞王",
+    "title": "纳尔逊—阿特金斯艺术博物馆现场展签 · 舞王湿婆",
     "photo": 3337,
     "read_status": "已逐张查看作者现场展签照片，转录基本资料并概述相关说明。",
     "used_for": "题名、年代、材料、馆藏号及展签所述故事；照片观察另由现场图像支持。",
@@ -140,7 +140,7 @@
     "checked_on": "2026-11-23"
   },
   "L21": {
-    "title": "克利夫兰美术馆现场展签 · 湿婆舞王",
+    "title": "克利夫兰美术馆现场展签 · 舞王湿婆",
     "photo": 3355,
     "read_status": "已逐张查看作者现场展签照片，转录基本资料并概述相关说明。",
     "used_for": "题名、年代、材料、馆藏号及展签所述故事；照片观察另由现场图像支持。",
@@ -196,7 +196,7 @@
     "checked_on": "2026-11-23"
   },
   "L29": {
-    "title": "史密森尼国立亚洲艺术博物馆现场展签 · 湿婆舞王",
+    "title": "史密森尼国立亚洲艺术博物馆现场展签 · 舞王湿婆",
     "photo": 3371,
     "read_status": "已逐张查看作者现场展签照片，转录基本资料并概述相关说明。",
     "used_for": "题名、年代、材料、馆藏号及展签所述故事；照片观察另由现场图像支持。",
@@ -259,7 +259,7 @@
     "checked_on": "2026-11-23"
   },
   "MET-DANCE": {
-    "title": "纽约大都会艺术博物馆／馆方资料 · 湿婆舞王",
+    "title": "纽约大都会艺术博物馆／馆方资料 · 舞王湿婆",
     "url": "https://www.metmuseum.org/art/collection/search/39328",
     "used_for": "本件年代、身份、图像解释及有记录的收藏信息。",
     "read_status": "已阅读公开正文／馆藏记录；未把网页所列书目视作已读。",
@@ -303,12 +303,12 @@
   "CMA-PAIR": {
     "title": "克利夫兰美术馆／馆方资料 · 湿婆与帕尔瓦蒂",
     "url": "https://www.clevelandart.org/art/1961.94",
-    "used_for": "本件年代、身份、图像解释及有记录的收藏信息。",
+    "used_for": "年代、来源、两尊人物与共用底座的分项尺寸。",
     "read_status": "已阅读公开正文／馆藏记录；未把网页所列书目视作已读。",
     "checked_on": "2026-11-23"
   },
   "CMA-DANCE": {
-    "title": "克利夫兰美术馆／馆方资料 · 湿婆舞王",
+    "title": "克利夫兰美术馆／馆方资料 · 舞王湿婆",
     "url": "https://www.clevelandart.org/art/1930.331",
     "used_for": "本件年代、身份、图像解释及有记录的收藏信息。",
     "read_status": "已阅读公开正文／馆藏记录；未把网页所列书目视作已读。",
@@ -690,6 +690,34 @@
     "url": "https://chazen.wisc.edu/collection/15241/na-ar-ja-iva-as-lord-of/",
     "read_status": "馆藏条目",
     "used_for": "图像导读第7点解释左右耳饰与男、女性特征的联系。",
+    "checked_on": "2026-12-11"
+  },
+  "NELSON-PARVATI": {
+    "title": "纳尔逊—阿特金斯艺术博物馆 · Parvati，50-18",
+    "url": "https://art.nelson-atkins.org/objects/13136/parvati",
+    "read_status": "馆藏条目",
+    "used_for": "年代、馆藏号与整体尺寸。",
+    "checked_on": "2026-12-11"
+  },
+  "NELSON-SHIVA-SITTING": {
+    "title": "纳尔逊—阿特金斯艺术博物馆 · Shiva，34-8",
+    "url": "https://art.nelson-atkins.org/objects/26773/shiva",
+    "read_status": "馆藏条目",
+    "used_for": "年代、馆藏号与整体尺寸。",
+    "checked_on": "2026-12-11"
+  },
+  "NELSON-PARVATI-SITTING": {
+    "title": "纳尔逊—阿特金斯艺术博物馆 · Parvati，34-9",
+    "url": "https://art.nelson-atkins.org/objects/10352/parvati",
+    "read_status": "馆藏条目",
+    "used_for": "年代、馆藏号与整体尺寸。",
+    "checked_on": "2026-12-11"
+  },
+  "NMAA-UMA": {
+    "title": "史密森尼馆藏记录 · Queen Sembiyan Mahadevi as the Goddess Uma，F1929.84",
+    "url": "https://www.si.edu/object/queen-sembiyan-mahadevi-goddess-uma%3Afsg_F1929.84",
+    "read_status": "馆藏条目",
+    "used_for": "乌玛的尺寸。",
     "checked_on": "2026-12-11"
   }
 }
