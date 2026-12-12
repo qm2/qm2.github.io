@@ -23,6 +23,7 @@
 .iv-preface p{font:1.12rem/1.8 var(--serif);letter-spacing:.1em;margin:0}
 .iv-preface .eyebrow{font:.72rem/1.6 var(--sans);letter-spacing:.22em;color:var(--iv-red);text-transform:uppercase}
 .iv-preface .iv-motto{font-size:.98rem;letter-spacing:.03em;color:var(--muted);margin-top:1rem;text-wrap:balance}
+.iv-preface .iv-opening{max-width:36em;margin:.65rem auto 0;font:.93rem/1.9 var(--serif);color:var(--muted);letter-spacing:.01em;text-align:left;text-wrap:pretty}
 .iv-index,.iv-index>div,.iv-notes nav{display:flex;flex-wrap:wrap;align-items:center;gap:.5rem 1.7rem}
 .iv-index{justify-content:space-between;border-block:1px solid var(--line);padding:.5rem 0}
 .iv-index a{padding:.42rem 0;text-decoration:none;font:1rem/1.6 var(--serif)}
@@ -51,6 +52,7 @@
 .iv-strips img{aspect-ratio:3/4;object-fit:contain;object-position:bottom}
 .iv-notes{font-size:.94rem;overflow-wrap:anywhere}
 .iv-notes h3{font-size:1.5rem;letter-spacing:.03em;margin:0}
+.iv-notes .iv-viewing-note{font-family:var(--serif);white-space:pre-line}
 .iv-notes .iv-rubric,.iv-refs{font-size:.8rem;line-height:1.8;color:var(--muted)}
 .iv-notes .iv-rubric{margin:1.6rem 0 .4rem}
 .iv-notes blockquote{margin:.45rem 0 1rem;padding:0;color:var(--iv-red);font:1.14rem/2 var(--serif);white-space:pre-line}

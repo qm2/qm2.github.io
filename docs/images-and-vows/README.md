@@ -1,6 +1,8 @@
-# 造像与发愿 · 中国佛教铭文造像图录
+# 造像与发愿 · 我所见的中国佛教铭文造像
 
 ## 维护图录
+
+首页副标题、题句、个人引言和“阅读与札记”标题保存在 `data/editorial.json`。单件的个人文字可写在 `data/inscriptions.json` 对应作品的 `viewing_note` 字段，使用纯文本，可换行。只有展开作品后才会显示“观看札记”，留空或省略时整段隐藏。馆方记录和题记依据仍写在 `evidence`。
 
 在 `museum-notes/images-and-vows/data/` 编辑资料。首页和 atlas 由同一次筛选生成，构建入口为 `python3 scripts/build_images_and_vows.py`。全站构建为 `python3 scripts/build_museum.py`。下方的初次入库记录及 `atlas-review.md` 记录当时的范围，当前正式名单以 `inscriptions.json` 为准。
 

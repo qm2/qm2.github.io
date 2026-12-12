@@ -27,7 +27,7 @@ def plate(photos, n, title, thumbnail=False):
 
 def reading(record, original, sources):
     if record['status'] != 'text':
-        return '<p class="iv-meta">题记全文待补。</p>'
+        return ''
     text = original.get('inscription_data', record)
     source = sources[text['full_source_id']]
     selected = text['passages'][record['passage'] - 1] if record.get('passage') else None
@@ -46,6 +46,9 @@ def reading(record, original, sources):
 def entry(w, photos, original, sources):
     key, title, ins = w['id'], w['title'], w['inscription']
     focus = ins.get('focus', w['hero'])
+    note = (ins.get('viewing_note') or '').strip()
+    personal = (f'<p class="iv-viewing-note"><span class="iv-small-label">观看札记</span>{escape(note)}</p>'
+                if note else '')
     date = w['period'] + ' · ' + w['date']
     collection = w.get('owner') or w['museum']
     where = w['museum']
@@ -79,7 +82,7 @@ def entry(w, photos, original, sources):
 <strong>{escape(title)}</strong><span>{escape(date)}</span><span>{escape(where)}</span></summary>
 <div id="panel-{key}" class="iv-panel compare-group">
 <div class="iv-plates">{plate(photos,focus,title)}<div class="iv-strips">{others}</div></div>
-<div class="iv-notes"><h3>{escape(title)}</h3><p>{escape(ins['evidence'])}</p>
+<div class="iv-notes"><h3>{escape(title)}</h3>{personal}<p>{escape(ins['evidence'])}</p>
 {reading(ins,original,sources)}
 <dl>{facts_html}</dl>
 {''.join('<p>'+escape(note)+'</p>' for note in notes)}
@@ -88,18 +91,20 @@ def entry(w, photos, original, sources):
 <button type="button" hidden data-fold>收起资料 ↑</button></div></details>'''
 
 
-def grid(data, originals, sources):
+def grid(data, originals, sources, editorial):
     groups = data['groups']
+    chapters_title = escape(editorial['chapters_title'])
     nav = ''.join(f'<a href="#{g["id"]}">{g["title"]}</a>' for g in groups)
     body = f'''<header class="iv-preface"><p class="eyebrow">Images and Vows</p>
-<h1>造像与发愿</h1><p>中国佛教铭文造像图录</p>
-<p class="iv-motto">石会风化，人的姓名却有时因一尊佛像而留存。</p></header>
+<h1>造像与发愿</h1><p>{escape(editorial["subtitle"])}</p>
+<p class="iv-motto">{escape(editorial["motto"])}</p>
+<p class="iv-opening">{escape(editorial["opening"])}</p></header>
 <nav id="catalogue" class="iv-index" aria-label="朝代与图录工具"><div>{nav}</div>
-<div><a href="atlas/#museum-map">博物馆地图</a><a href="atlas/#timeline">沿年代看</a><a href="#research">专题研究</a></div></nav>'''
+<div><a href="atlas/#museum-map">博物馆地图</a><a href="atlas/#timeline">沿年代看</a><a href="#research">{chapters_title}</a></div></nav>'''
     for group in groups:
         works = [w for w in data['works'] if w['group'] == group['id']]
         works.sort(key=lambda w: w['inscription']['order'])
         body += f'<section class="iv-dynasty" id="{group["id"]}"><h2>{group["title"]}</h2><div class="iv-plates-grid">'
         body += ''.join(entry(w, data['photos'], originals.get(w['id'], {}), sources) for w in works)
         body += '</div></section>'
-    return body + '<section class="iv-studies" id="research"><h2>专题研究</h2>'
+    return body + f'<section class="iv-studies" id="research"><h2>{chapters_title}</h2>'

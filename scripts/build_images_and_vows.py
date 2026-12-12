@@ -68,8 +68,9 @@ def build(integrate=True):
  def shell(title,body,slug='',hero=1864,description='从亲见的南北朝石造像，看供养者、发愿文与石上的佛国。'):
   pre='../' if slug else '';note='../../' if slug else '../';url='https://qm2.github.io/museum-notes/images-and-vows/'+(slug+'/' if slug else '')
   og='https://qm2.github.io/museum-notes/images-and-vows/'+photos[str(hero)]['variants'][-1]['file']
+  share_description=f'<meta property="og:description" content="{e(description)}">' if not slug else ''
   catalogue_nav=f'<a href="{pre}#catalogue">作品目录</a>' if slug else '<a href="atlas/">所见造像</a>'
-  return f'''<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>{e(title)} | Merton</title><meta name="description" content="{e(description)}"><link rel="canonical" href="{url}"><meta property="og:title" content="{e(title)}"><meta property="og:image" content="{og}"><link rel="stylesheet" href="{note}museum.css"><link rel="stylesheet" href="{note}caravaggio/caravaggio.css"><link rel="stylesheet" href="{pre}vows.css"><script src="{note}caravaggio/caravaggio.js" defer></script><script src="{pre}vows.js" defer></script></head><body class="iv-page" id="top"><a class="iv-skip" href="#main">跳至正文</a><header class="site-header"><a class="signature" href="{note}">Merton</a><nav aria-label="主导航"><a href="{note}chinese-buddhist-art/">中国佛教艺术</a><a href="{pre or './'}">造像与发愿</a>{catalogue_nav}</nav></header><main class="wrap" id="main">{body}</main><footer class="site-footer wrap"><a href="{note}">← 博物馆札记</a><span>现场摄影与札记 / Merton</span><a href="#top">回到顶部 ↑</a></footer>{LIGHTBOX}</body></html>'''
+  return f'''<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>{e(title)} | Merton</title><meta name="description" content="{e(description)}"><link rel="canonical" href="{url}"><meta property="og:title" content="{e(title)}">{share_description}<meta property="og:image" content="{og}"><link rel="stylesheet" href="{note}museum.css"><link rel="stylesheet" href="{note}caravaggio/caravaggio.css"><link rel="stylesheet" href="{pre}vows.css"><script src="{note}caravaggio/caravaggio.js" defer></script><script src="{pre}vows.js" defer></script></head><body class="iv-page" id="top"><a class="iv-skip" href="#main">跳至正文</a><header class="site-header"><a class="signature" href="{note}">Merton</a><nav aria-label="主导航"><a href="{note}chinese-buddhist-art/">中国佛教艺术</a><a href="{pre or './'}">造像与发愿</a>{catalogue_nav}</nav></header><main class="wrap" id="main">{body}</main><footer class="site-footer wrap"><a href="{note}">← 博物馆札记</a><span>现场摄影与札记 / Merton</span><a href="#top">回到顶部 ↑</a></footer>{LIGHTBOX}</body></html>'''
  for w in works:
   used.clear();ins=w['inscription_data'];pre='../'
   body='<nav class="breadcrumbs"><a href="../../chinese-buddhist-art/">中国佛教艺术</a><span>/</span><a href="../">造像与发愿</a></nav>'
@@ -98,7 +99,8 @@ def build(integrate=True):
   body+='<section class="iv-related"><h2>放在一起看</h2><div class="iv-grid">'+''.join(card(by[k],pre) for k in w['related'])+'</div></section><p class="iv-prose"><a href="../#'+target+'">← 回到造像与发愿</a></p>'
   dest=BASE/w['slug'];dest.mkdir(exist_ok=True);(dest/'index.html').write_text(shell(w['title'],body,w['slug'],w['hero'],w['lead']))
  used.clear()
- body=grid(data,by,sources)
+ title='造像与发愿 · '+ed['subtitle']
+ body=grid(data,by,sources,ed)
  for i,g in enumerate(ed['chapters']):
   body+=f'<details class="iv-chapter" id="{g["id"]}"><summary>{e(g["title"])}</summary><header class="iv-prose"><p class="eyebrow">{i+1:02} / {e(g["english"])}</p>'+''.join(para(x) for x in g['intro'])+'</header>'
   for f in g.get('features',[]):
@@ -123,13 +125,13 @@ def build(integrate=True):
   body+='</details>'
  body+='</section>'+source_list(fold=True)
  body+='<nav class="iv-prose iv-crosslinks" aria-label="相关专题"><a href="../chinese-buddhist-art/">中国佛教艺术 →</a><a href="../xuzhou/">虚舟收藏 →</a><a href="../xiangtangshan/">响堂山石窟 →</a><a href="../early-buddhist-art/">早期佛教艺术 →</a></nav>'
- (BASE/'index.html').write_text(shell('造像与发愿 · 中国佛教铭文造像图录',body,description='从亲见的南北朝佛教造像读供养题记与发愿文，按朝代、观看地点与纪年并看。'))
+ (BASE/'index.html').write_text(shell(title,body,description=ed['opening']))
  if integrate:
   parent=ROOT/'museum-notes/chinese-buddhist-art/index.html';text=parent.read_text();text=re.sub(r'<!-- vows-entry -->.*?<!-- /vows-entry -->','',text,flags=re.S)
-  entry='<!-- vows-entry --><a class="issue-link" href="../images-and-vows/"><img src="../images-and-vows/images/1864-900.webp" width="1280" height="1707" alt="北魏494年尹受国造释迦佛像，正面全貌" loading="lazy" style="object-fit:contain"><div><p class="eyebrow">IMAGES AND VOWS</p><h2>造像与发愿</h2><p>中国佛教铭文造像图录</p><p class="issue-meta">供养题记 · 发愿文 · 博物馆地图与年代</p><span class="text-link">进入这一辑 →</span></div></a><!-- /vows-entry -->'
+  entry=f'<!-- vows-entry --><a class="issue-link" href="../images-and-vows/"><img src="../images-and-vows/images/1864-900.webp" width="1280" height="1707" alt="北魏494年尹受国造释迦佛像，正面全貌" loading="lazy" style="object-fit:contain"><div><p class="eyebrow">IMAGES AND VOWS</p><h2>造像与发愿</h2><p>{e(ed["subtitle"])}</p><p class="issue-meta">供养题记 · 发愿文 · 博物馆地图与年代</p><span class="text-link">进入这一辑 →</span></div></a><!-- /vows-entry -->'
   anchor='</section><section class="material-directory"';assert anchor in text;text=text.replace(anchor,entry+anchor,1);count=len(re.findall(r'<a class="issue-link"',text.split(anchor)[0]));text=re.sub(r'造像 · [一二三四五六七八九十\d]+个专题','造像 · '+str(count)+'个专题',text);parent.write_text(text)
   home=ROOT/'museum-notes/index.html';text=home.read_text();text=re.sub(r'<!-- vows-home -->.*?<!-- /vows-home -->','',text,flags=re.S);anchor='<a class="issue-link" href="chinese-painting/">';assert anchor in text
-  text=text.replace(anchor,'<!-- vows-home --><p class="topic-return"><a href="images-and-vows/">造像与发愿 · 中国佛教铭文造像图录 →</a></p><!-- /vows-home -->'+anchor,1);text=re.sub(r'\d+ 个造像专题 ·',str(count)+' 个造像专题 ·',text);home.write_text(text)
+  text=text.replace(anchor,f'<!-- vows-home --><p class="topic-return"><a href="images-and-vows/">{e(title)} →</a></p><!-- /vows-home -->'+anchor,1);text=re.sub(r'\d+ 个造像专题 ·',str(count)+' 个造像专题 ·',text);home.write_text(text)
  build_atlas(catalogue)
  print(f'Built Images and Vows: {len(works)} detail pages, {len(photos)} photos, {sum(bool(w["inscription_data"].get("full_text")) for w in works)} published transcriptions.')
 if __name__=='__main__':build()
