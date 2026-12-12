@@ -30,7 +30,7 @@
     "backgrounds": [
       {
         "href": "dance/",
-        "title": "湿婆为何舞蹈"
+        "title": "如何看舞王湿婆"
       }
     ],
     "dimensions": "87.63 × 71.76 × 24.77厘米（整体，馆方）"
@@ -98,7 +98,7 @@
     "backgrounds": [
       {
         "href": "dance/",
-        "title": "湿婆为何舞蹈"
+        "title": "如何看舞王湿婆"
       }
     ]
   },
@@ -135,7 +135,7 @@
   {
     "id": "c05",
     "title": "乌玛",
-    "title_en": "Uma",
+    "title_en": "Uma / Parvati",
     "viewing_museum_id": "mfah",
     "collection": "休斯顿美术馆",
     "accession": "2007.1295",
@@ -143,11 +143,15 @@
     "date_start": 1125,
     "date_end": 1125,
     "date_precision": "approximate",
-    "photo": 3320,
-    "label": 3321,
+    "photo": "mfah-2007.1295-01",
+    "label": "mfah-2007.1295-04",
     "photos": [
       3320,
-      3321
+      3321,
+      "mfah-2007.1295-01",
+      "mfah-2007.1295-02",
+      "mfah-2007.1295-03",
+      "mfah-2007.1295-04"
     ],
     "medium": "青铜",
     "region": "印度南部，泰米尔纳德",
@@ -155,12 +159,31 @@
     "group": "core",
     "object_count": 1,
     "visit_date": null,
-    "viewing_evidence": "作者于2026-11-24纠正：在休斯顿美术馆亲见，非达拉斯现场；参观日期未提供",
+    "viewing_evidence": "作者确认于休斯顿美术馆亲见，重访日期据现场记录。",
     "source_ids": [
-      "L05"
+      "MFAH-L05",
+      "L05",
+      "MFAH-UMA"
     ],
     "notes": [],
-    "credit": "Agnes Cullen Arnold Endowment购藏（现场展签）"
+    "credit": "Agnes Cullen Arnold 基金资助购藏",
+    "photo_captions": {
+      "3320": "此前在休斯顿拍摄的正面",
+      "3321": "此前拍摄的展签"
+    },
+    "revisits": [
+      {
+        "date": "2026-12-11",
+        "museum": "mfah",
+        "photos": [
+          "mfah-2007.1295-01",
+          "mfah-2007.1295-02",
+          "mfah-2007.1295-03",
+          "mfah-2007.1295-04"
+        ]
+      }
+    ],
+    "dimensions": "53.3 × 21.6 × 16.2厘米"
   },
   {
     "id": "c06",
@@ -173,11 +196,18 @@
     "date_start": 1200,
     "date_end": 1299,
     "date_precision": "range",
-    "photo": 3322,
-    "label": 3323,
+    "photo": "mfah-73.77-01",
+    "label": "mfah-73.77-07",
     "photos": [
       3322,
-      3323
+      3323,
+      "mfah-73.77-01",
+      "mfah-73.77-02",
+      "mfah-73.77-03",
+      "mfah-73.77-04",
+      "mfah-73.77-05",
+      "mfah-73.77-06",
+      "mfah-73.77-07"
     ],
     "medium": "青铜",
     "region": "印度南部，泰米尔纳德",
@@ -185,20 +215,41 @@
     "group": "core",
     "object_count": 1,
     "visit_date": null,
-    "viewing_evidence": "作者于2026-11-24纠正：在休斯顿美术馆亲见，非达拉斯现场；参观日期未提供",
+    "viewing_evidence": "作者确认于休斯顿美术馆亲见，重访日期据现场记录。",
     "source_ids": [
+      "MFAH-L06",
       "L06",
-      "MFAH-DANCE"
+      "MFAH-DANCE",
+      "MFAH-LIBRARY"
     ],
     "backgrounds": [
       {
         "href": "dance/",
-        "title": "湿婆为何舞蹈"
+        "title": "如何看舞王湿婆"
       }
     ],
     "notes": [],
-    "credit": "Carol与Robert Straus捐赠（现场展签）",
-    "dimensions": "74.3 × 53.3 × 22.9厘米（整体，馆方）"
+    "credit": "斯特劳斯夫妇捐赠，1973年4月18日",
+    "dimensions": "74.3 × 53.3 × 22.9厘米",
+    "photo_captions": {
+      "3322": "此前在休斯顿拍摄的正面",
+      "3323": "此前拍摄的展签"
+    },
+    "revisits": [
+      {
+        "date": "2026-12-11",
+        "museum": "mfah",
+        "photos": [
+          "mfah-73.77-01",
+          "mfah-73.77-02",
+          "mfah-73.77-03",
+          "mfah-73.77-04",
+          "mfah-73.77-05",
+          "mfah-73.77-06",
+          "mfah-73.77-07"
+        ]
+      }
+    ]
   },
   {
     "id": "c07",
@@ -233,7 +284,7 @@
     "backgrounds": [
       {
         "href": "dance/",
-        "title": "湿婆为何舞蹈"
+        "title": "如何看舞王湿婆"
       }
     ],
     "dimensions": "87 × 69.85 × 33.02厘米（整体，馆方）",
@@ -411,7 +462,7 @@
     "backgrounds": [
       {
         "href": "dance/",
-        "title": "湿婆为何舞蹈"
+        "title": "如何看舞王湿婆"
       }
     ],
     "dimensions": "33.5 × 24.77厘米（整体，馆方）"
@@ -688,7 +739,7 @@
     "backgrounds": [
       {
         "href": "dance/",
-        "title": "湿婆为何舞蹈"
+        "title": "如何看舞王湿婆"
       },
       {
         "href": "afterlives/",
@@ -952,7 +1003,7 @@
     "backgrounds": [
       {
         "href": "dance/",
-        "title": "湿婆为何舞蹈"
+        "title": "如何看舞王湿婆"
       },
       {
         "href": "afterlives/",
@@ -1250,5 +1301,57 @@
     "photo_captions": {
       "noma_three_buddhas_case": "展柜合照：左为7世纪释迦牟尼，中央为10世纪佛立像；右侧犍陀罗像仅为陈列背景"
     }
+  },
+  {
+    "id": "c39",
+    "title": "舞王湿婆",
+    "title_en": "Shiva Nataraja",
+    "viewing_museum_id": "mfah",
+    "collection": "休斯顿美术馆",
+    "accession": "2025.227",
+    "date": "19世纪末至20世纪初",
+    "date_start": null,
+    "date_end": null,
+    "date_precision": "broad_period",
+    "photo": "mfah-2025.227-01",
+    "label": "mfah-2025.227-06",
+    "additional_labels": [
+      {
+        "id": "mfah-2025.227-07",
+        "caption": "现场展签 · 铸造与礼拜传统"
+      }
+    ],
+    "photos": [
+      "mfah-2025.227-01",
+      "mfah-2025.227-02",
+      "mfah-2025.227-03",
+      "mfah-2025.227-04",
+      "mfah-2025.227-05",
+      "mfah-2025.227-06",
+      "mfah-2025.227-07"
+    ],
+    "medium": "青铜",
+    "region": "印度南部，泰米尔纳德",
+    "religion": "印度教",
+    "group": "modern",
+    "object_count": 1,
+    "visit_date": "2026-12-11",
+    "viewing_evidence": "休斯顿美术馆现场摄影，作者参观记录。",
+    "dimensions": "193 × 151.4 × 63.5厘米",
+    "credit": "Alfred C. Glassell, Jr. 购藏基金资助，2025年",
+    "source_ids": [
+      "MFAH-L39",
+      "MFAH-L39B",
+      "MFAH-LATE",
+      "MFAH-GODS"
+    ],
+    "notes": [],
+    "backgrounds": [
+      {
+        "href": "dance/",
+        "title": "如何看舞王湿婆"
+      }
+    ],
+    "date_sort": 1900
   }
 ]

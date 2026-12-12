@@ -5,8 +5,7 @@
     let target;
     try { target=document.getElementById(decodeURIComponent(location.hash.slice(1))); } catch { return; }
     if(!target)return;
-    const work=target.closest('.cb-work');
-    if(work)work.querySelector('.cb-work-details').open=true;
+    if(target.hasAttribute('data-redirect')){location.replace(target.href);return;}
     for(let p=target;p;p=p.parentElement)if(p.tagName==='DETAILS')p.open=true;
     requestAnimationFrame(()=>target.scrollIntoView({block:'start',behavior:'instant'}));
   }
@@ -16,21 +15,12 @@
     const link=event.target.closest('a[href^="#"]');
     if(link && link.hash===location.hash && !event.ctrlKey && !event.metaKey)openHash();
   });
-  document.querySelectorAll('[data-collapse]').forEach(button=>{
-    button.hidden=false;
-    button.addEventListener('click',()=>{
-      const details=button.closest('.cb-work-details');
-      details.open=false;
-      details.querySelector('summary').focus({preventScroll:true});
-      details.closest('.cb-work').scrollIntoView({block:'start',behavior:'instant'});
-    });
-  });
   const svg=document.getElementById('cb-map');if(!svg)return;
-  const form=document.getElementById('cb-filters');const fields=['search','museum','religion','group','sort'];const controls=Object.fromEntries(fields.map(k=>[k,document.getElementById('cb-'+k)]));
+  const form=document.getElementById('cb-filters');const fields=['search','museum','theme','religion','group','sort'];const controls=Object.fromEntries(fields.map(k=>[k,document.getElementById('cb-'+k)]));
   const esc=s=>String(s||'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
   let records=[],museums=[],land=null,region='mainland',selected='',visible=[];
   const bounds={mainland:[-126,-66,23,50],east:[-97,-70,24,45],hawaii:[-161,-154,18,23]};
-  const filter=()=>{const q=(controls.search?.value||'').trim().toLowerCase();return records.filter(w=>(!q||w.search.toLowerCase().includes(q))&&['museum','religion','group'].every(k=>!controls[k]?.value||w[k==='museum'?'viewing_museum_id':k]===controls[k].value));};
+  const filter=()=>{const q=(controls.search?.value||'').trim().toLowerCase();return records.filter(w=>(!q||w.search.toLowerCase().includes(q))&&['museum','theme','religion','group'].every(k=>!controls[k]?.value||w[k==='museum'?'viewing_museum_id':k]===controls[k].value));};
   function readState(){if(!form)return;const qs=new URLSearchParams(location.search);fields.forEach(k=>{const c=controls[k];c.value=qs.get(k)|| (k==='sort'?'catalogue':'');if(c.tagName==='SELECT'&&c.selectedIndex<0)c.selectedIndex=0;});}
   function writeState(){if(!form)return;const qs=new URLSearchParams(location.search);fields.forEach(k=>{const v=controls[k].value;if(v&&!(k==='sort'&&v==='catalogue'))qs.set(k,v);else qs.delete(k);});const u=location.pathname+(qs.size?'?'+qs:'')+location.hash;if(u!==location.pathname+location.search+location.hash)history.pushState({},'',u);}
   function card(w){return `<a class="cb-card" href="${form?w.url:'#'+w.id}"><span class="cb-image-frame"><img style="max-width:min(100%, ${w.width}px)" src="${w.image}" alt="${esc(w.title)}" width="${w.width}" height="${w.height}" loading="lazy"></span><h3>${esc(w.title)}</h3><p>${esc(w.date)}</p></a>`;}
@@ -60,8 +50,22 @@
       el.addEventListener('click',activate);el.addEventListener('keydown',ev=>{if(ev.key==='Enter'||ev.key===' '){ev.preventDefault();activate();}});
     });
   }
-  function update(){visible=filter();if(form){const ids=new Set(visible.map(w=>w.id));document.querySelectorAll('[data-record-id]').forEach(el=>el.hidden=!ids.has(el.dataset.recordId));document.getElementById('cb-result-count').textContent=`当前${visible.length}组 / 全部${records.length}组`;document.getElementById('cb-empty').hidden=visible.length>0;const sorted=[...records];if(controls.sort.value==='date')sorted.sort((a,b)=>a.date_start-b.date_start);if(controls.sort.value==='museum')sorted.sort((a,b)=>a.viewing_museum_id.localeCompare(b.viewing_museum_id));const grid=document.querySelector('.cb-catalogue');sorted.forEach(w=>grid.append(document.querySelector(`[data-record-id="${w.id}"]`)));selected=controls.museum.value||'';}draw();selection();}
-  Promise.all([fetch(root+'data/atlas-index.json').then(r=>{if(!r.ok)throw Error();return r.json();}),fetch(root+'data/museums.json').then(r=>{if(!r.ok)throw Error();return r.json();})]).then(([rs,ms])=>{records=rs;museums=ms;readState();if(form){form.hidden=false;form.addEventListener('submit',ev=>ev.preventDefault());let timer;controls.search.addEventListener('input',()=>{clearTimeout(timer);timer=setTimeout(()=>{writeState();update();},220);});fields.filter(k=>k!=='search').forEach(k=>controls[k].addEventListener('change',()=>{writeState();update();}));form.addEventListener('reset',()=>{selected='';setTimeout(()=>{writeState();update();},0);});addEventListener('popstate',()=>{selected='';readState();update();});}update();return fetch('/museum-notes/homer/data/ne_110m_land.geojson').then(r=>{if(!r.ok)throw Error();return r.json();});}).then(data=>{land=data;document.querySelector('[data-map-box]').hidden=false;document.querySelectorAll('[data-map]').forEach(b=>b.addEventListener('click',()=>{region=b.dataset.map;customBounds=null;document.querySelectorAll('[data-map]').forEach(a=>a.setAttribute('aria-pressed',String(a===b)));draw();}));draw();let resize;addEventListener('resize',()=>{clearTimeout(resize);resize=setTimeout(draw,120);});}).catch(()=>{/* Static museum links and complete catalogue remain available. */});
+  function update(){
+    visible=filter();
+    if(form){
+      for(const link of document.querySelectorAll('.cb-museum-buttons a')){
+        const u=new URL(link.href);
+        const museum=u.searchParams.get('museum');
+        const n=visible.filter(w=>w.viewing_museum_id===museum).length;
+        link.hidden=!n;
+        link.textContent=link.textContent.split(' · ')[0]+' · '+n+'组';
+        u.search=location.search;
+        u.searchParams.set('museum',museum);
+        link.href=u.href;
+      }
+      const ids=new Set(visible.map(w=>w.id));document.querySelectorAll('[data-record-id]').forEach(el=>el.hidden=!ids.has(el.dataset.recordId));document.getElementById('cb-result-count').textContent=`当前${visible.length}组 · ${visible.reduce((sum,w)=>sum+w.object_count,0)}件 / 全部${records.length}组`;document.getElementById('cb-empty').hidden=visible.length>0;const sorted=[...records];if(controls.sort.value==='date')sorted.sort((a,b)=>a.date_sort-b.date_sort);if(controls.sort.value==='museum')sorted.sort((a,b)=>a.viewing_museum_id.localeCompare(b.viewing_museum_id));const grid=document.querySelector('.cb-catalogue');sorted.forEach(w=>grid.append(document.querySelector(`[data-record-id="${w.id}"]`)));selected=controls.museum.value||'';}draw();selection();}
+  const version=new URL(document.currentScript.src).search;
+  Promise.all([fetch(root+'data/atlas-index.json'+version).then(r=>{if(!r.ok)throw Error();return r.json();}),fetch(root+'data/museums.json'+version).then(r=>{if(!r.ok)throw Error();return r.json();})]).then(([rs,ms])=>{records=rs;museums=ms;readState();if(form){form.hidden=false;form.addEventListener('submit',ev=>ev.preventDefault());let timer;controls.search.addEventListener('input',()=>{clearTimeout(timer);timer=setTimeout(()=>{writeState();update();},220);});fields.filter(k=>k!=='search').forEach(k=>controls[k].addEventListener('change',()=>{writeState();update();}));form.addEventListener('reset',()=>{selected='';setTimeout(()=>{writeState();update();},0);});addEventListener('popstate',()=>{selected='';readState();update();});}update();return fetch('/museum-notes/homer/data/ne_110m_land.geojson').then(r=>{if(!r.ok)throw Error();return r.json();});}).then(data=>{land=data;document.querySelector('[data-map-box]').hidden=false;document.querySelectorAll('[data-map]').forEach(b=>b.addEventListener('click',()=>{region=b.dataset.map;customBounds=null;document.querySelectorAll('[data-map]').forEach(a=>a.setAttribute('aria-pressed',String(a===b)));draw();}));draw();if(form&&location.hash==='#catalogue')openHash();let resize;addEventListener('resize',()=>{clearTimeout(resize);resize=setTimeout(draw,120);});}).catch(()=>{/* Static museum links and complete catalogue remain available. */});
 })();
 // Progressive timeline filter; static cards and place links remain usable without JS.
 (()=>{const tools=document.getElementById('cb-time-filters');if(!tools)return;tools.hidden=false;const records=[...document.querySelectorAll('[data-time-work]')];const apply=()=>{const faith=new URL(location.href).searchParams.get('faith')||'';let n=0;for(const r of records){r.hidden=!!faith&&r.dataset.faith!==faith;if(!r.hidden)n++;}for(const b of tools.querySelectorAll('button'))b.setAttribute('aria-pressed',String(b.dataset.time===faith));document.getElementById('cb-time-count').textContent=`当前${n}组作品`;};tools.addEventListener('click',e=>{const b=e.target.closest('[data-time]');if(!b)return;const u=new URL(location.href);if(b.dataset.time)u.searchParams.set('faith',b.dataset.time);else u.searchParams.delete('faith');history.pushState({},'',u);apply();});window.addEventListener('popstate',apply);apply();})();

@@ -28,14 +28,14 @@
     "checked_on": "2026-11-23"
   },
   "L05": {
-    "title": "休斯顿美术馆现场展签 · 乌玛（达拉斯艺术博物馆藏）",
+    "title": "休斯顿美术馆早期现场展签 · 乌玛",
     "photo": 3321,
     "read_status": "已逐张查看作者现场展签照片，转录基本资料并概述相关说明。",
     "used_for": "题名、年代、材料、馆藏号及展签所述故事；照片观察另由现场图像支持。",
     "checked_on": "2026-11-24"
   },
   "L06": {
-    "title": "休斯顿美术馆现场展签 · 湿婆舞王（达拉斯艺术博物馆藏）",
+    "title": "休斯顿美术馆早期现场展签 · 湿婆舞王",
     "photo": 3323,
     "read_status": "已逐张查看作者现场展签照片，转录基本资料并概述相关说明。",
     "used_for": "题名、年代、材料、馆藏号及展签所述故事；照片观察另由现场图像支持。",
@@ -581,11 +581,11 @@
     "checked_on": "2026-11-24"
   },
   "MFAH-DANCE": {
-    "title": "休斯顿美术馆：Shiva Nataraja，73.77",
+    "title": "休斯顿美术馆 · Shiva Nataraja，73.77",
     "url": "https://emuseum.mfah.org/objects/252/visit",
-    "used_for": "收藏馆与尺寸。",
-    "read_status": "核对馆方索引记录及作者现场展签3323；对象页直接访问有限制。",
-    "checked_on": "2026-11-24"
+    "read_status": "馆藏条目",
+    "used_for": "尺寸、卢芹斋公司与斯特劳斯夫妇、捐赠日期、1957年展览。1981及1989年两书据馆方著录。",
+    "checked_on": "2026-12-11"
   },
   "NELSON-DANCE-LARGE": {
     "title": "纳尔逊—阿特金斯：Shiva Nataraja，34-7",
@@ -614,5 +614,82 @@
     "used_for": "六十三位圣徒、12世纪Periya Puranam及其在Tirumurai中的位置。",
     "read_status": "阅读公开Introduction摘录；未取得付费条目全文。",
     "checked_on": "2026-11-24"
+  },
+  "MFAH-L05": {
+    "title": "休斯顿美术馆展签 · 乌玛 · 2007.1295",
+    "photo": "mfah-2007.1295-04",
+    "read_status": "2026年12月11日现场摄影",
+    "used_for": "展厅断代约1125年、三屈式、神庙成组供奉。",
+    "checked_on": "2026-12-11"
+  },
+  "MFAH-L06": {
+    "title": "休斯顿美术馆展签 · 舞王湿婆 · 73.77",
+    "photo": "mfah-73.77-07",
+    "read_status": "2026年12月11日现场摄影",
+    "used_for": "13世纪、失蜡法、鼓、手印与足下人物。",
+    "checked_on": "2026-12-11"
+  },
+  "MFAH-L39": {
+    "title": "休斯顿美术馆展签 · 舞王湿婆 · 2025.227 · 图像",
+    "photo": "mfah-2025.227-06",
+    "read_status": "2026年12月11日现场摄影",
+    "used_for": "四臂、足下人物、发间恒河女神、蛇与骷髅。",
+    "checked_on": "2026-12-11"
+  },
+  "MFAH-L39B": {
+    "title": "休斯顿美术馆展签 · 舞王湿婆 · 2025.227 · 工艺",
+    "photo": "mfah-2025.227-07",
+    "read_status": "2026年12月11日现场摄影",
+    "used_for": "泰米尔纳德铸造、工匠家族与奇丹巴拉姆的礼拜传统。",
+    "checked_on": "2026-12-11"
+  },
+  "MFAH-UMA": {
+    "title": "休斯顿美术馆 · Parvati，2007.1295",
+    "url": "https://emuseum.mfah.org/objects/88321/parvati",
+    "read_status": "馆藏条目",
+    "used_for": "线上题名、11世纪断代、尺寸、亲属关系及供奉组合。",
+    "checked_on": "2026-12-11"
+  },
+  "MFAH-LIBRARY": {
+    "title": "休斯顿美术馆赫希图书馆 · Shiva Nataraja，73.77",
+    "url": "https://static.mfah.com/documents/shiva-nataraja-indian.14004735512433043452.pdf",
+    "read_status": "馆藏研究指南，2页",
+    "used_for": "尺寸及延伸书目。",
+    "checked_on": "2026-12-11"
+  },
+  "MFAH-LATE": {
+    "title": "休斯顿美术馆 · Shiva Nataraja，2025.227",
+    "url": "https://emuseum.mfah.org/objects/160975/visit",
+    "read_status": "馆藏条目",
+    "used_for": "尺寸、英国旧藏、伦敦经手记录、购藏年份与四次展览。",
+    "checked_on": "2026-12-11"
+  },
+  "MFAH-GODS": {
+    "title": "休斯顿美术馆 · Living with the Gods: Art, Beliefs, and Peoples",
+    "url": "https://www.mfah.org/art/exhibitions/living-with-the-gods",
+    "read_status": "展览档案",
+    "used_for": "2024年10月27日至2025年1月20日的展览。",
+    "checked_on": "2026-12-11"
+  },
+  "NMAA-ICON": {
+    "title": "史密森尼 · Shiva Nataraja Iconography",
+    "url": "https://asia-archive.si.edu/wp-content/uploads/2018/11/iconography_shiva.pdf",
+    "read_status": "图像导读，尤其第2页",
+    "used_for": "神话、鼓与火、苦行者的发绺、恒河女神与抬足。",
+    "checked_on": "2026-12-11"
+  },
+  "DELHI-NATA": {
+    "title": "新德里国家博物馆 · Siva Nataraja，57.16/1",
+    "url": "https://museumsofindia.gov.in/repository/record/nat_del-57-16-1-259",
+    "read_status": "馆藏条目",
+    "used_for": "四臂的方位、头饰和两耳的形制名称。",
+    "checked_on": "2026-12-11"
+  },
+  "CHAZEN": {
+    "title": "威斯康星大学查森美术馆 · Naṭarāja, Śiva as Lord of Dancers",
+    "url": "https://chazen.wisc.edu/collection/15241/na-ar-ja-iva-as-lord-of/",
+    "read_status": "馆藏条目",
+    "used_for": "图像导读第7点解释左右耳饰与男、女性特征的联系。",
+    "checked_on": "2026-12-11"
   }
 }

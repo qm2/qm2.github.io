@@ -2301,5 +2301,347 @@
     ],
     "derived_from": "noma_three_buddhas_case",
     "display_note": "由展柜合照裁切；点击查看完整原片"
+  },
+  "mfah-2007.1295-01": {
+    "id": "mfah-2007.1295-01",
+    "original_filename": "6df6f28840ff6a77bd213af9808b9b3a.webp",
+    "source_folder": "2007.1295_uma",
+    "sha256": "d5c52a0a6edb438aa0d6fcc69e046463518f27b4c2ba725c71d051b382d4037c",
+    "width": 1280,
+    "height": 1707,
+    "rotation": 0,
+    "role": "front",
+    "visit_date": "2026-12-11",
+    "original_url": "https://images.mertonmuseum.com/museum-notes/chola-bronzes/originals/houston-2026/2007.1295_uma/01_front.webp",
+    "variants": [
+      {
+        "url": "https://images.mertonmuseum.com/museum-notes/chola-bronzes/originals/houston-2026/2007.1295_uma/01_front.webp",
+        "width": 1280,
+        "height": 1707
+      }
+    ]
+  },
+  "mfah-2007.1295-02": {
+    "id": "mfah-2007.1295-02",
+    "original_filename": "debce56366c95aa5976338538e3f873a.webp",
+    "source_folder": "2007.1295_uma",
+    "sha256": "b69b41da959d2665bc087ab41999134d8f6bde7e2810f72e86c0f840a4fd39bb",
+    "width": 1280,
+    "height": 1707,
+    "rotation": 0,
+    "role": "back",
+    "visit_date": "2026-12-11",
+    "original_url": "https://images.mertonmuseum.com/museum-notes/chola-bronzes/originals/houston-2026/2007.1295_uma/02_back.webp",
+    "variants": [
+      {
+        "url": "https://images.mertonmuseum.com/museum-notes/chola-bronzes/originals/houston-2026/2007.1295_uma/02_back.webp",
+        "width": 1280,
+        "height": 1707
+      }
+    ]
+  },
+  "mfah-2007.1295-03": {
+    "id": "mfah-2007.1295-03",
+    "original_filename": "6300bd28c9f625c79df709c94557cf01.webp",
+    "source_folder": "2007.1295_uma",
+    "sha256": "01239427c3cfa9a01344c704900bac2a8a54ec56fcac831ac321974d2aa50bae",
+    "width": 1280,
+    "height": 1707,
+    "rotation": 0,
+    "role": "upper_body",
+    "visit_date": "2026-12-11",
+    "original_url": "https://images.mertonmuseum.com/museum-notes/chola-bronzes/originals/houston-2026/2007.1295_uma/03_upper_body.webp",
+    "variants": [
+      {
+        "url": "https://images.mertonmuseum.com/museum-notes/chola-bronzes/originals/houston-2026/2007.1295_uma/03_upper_body.webp",
+        "width": 1280,
+        "height": 1707
+      }
+    ]
+  },
+  "mfah-2007.1295-04": {
+    "id": "mfah-2007.1295-04",
+    "original_filename": "de0017ad55c92a2c31db700db3389aba.webp",
+    "source_folder": "2007.1295_uma",
+    "sha256": "758d35f7b9706cc17cf278568853b9d0270c8865305dfbd77170b9f2651b635e",
+    "width": 1702,
+    "height": 1276,
+    "rotation": 0,
+    "role": "label",
+    "visit_date": "2026-12-11",
+    "original_url": "https://images.mertonmuseum.com/museum-notes/chola-bronzes/originals/houston-2026/2007.1295_uma/04_gallery_label.webp",
+    "variants": [
+      {
+        "url": "https://images.mertonmuseum.com/museum-notes/chola-bronzes/originals/houston-2026/2007.1295_uma/04_gallery_label.webp",
+        "width": 1702,
+        "height": 1276
+      }
+    ]
+  },
+  "mfah-73.77-01": {
+    "id": "mfah-73.77-01",
+    "original_filename": "f3f917c9b60e62bf5dd3ec5829996154.webp",
+    "source_folder": "73.77_nataraja_chola",
+    "sha256": "0ee4654dc2633deb68c0a5610c52bec74a4831c53a92670a757273157c1fdec7",
+    "width": 1280,
+    "height": 1707,
+    "rotation": 0,
+    "role": "front",
+    "visit_date": "2026-12-11",
+    "original_url": "https://images.mertonmuseum.com/museum-notes/chola-bronzes/originals/houston-2026/73.77_nataraja_chola/01_front.webp",
+    "variants": [
+      {
+        "url": "https://images.mertonmuseum.com/museum-notes/chola-bronzes/originals/houston-2026/73.77_nataraja_chola/01_front.webp",
+        "width": 1280,
+        "height": 1707
+      }
+    ]
+  },
+  "mfah-73.77-02": {
+    "id": "mfah-73.77-02",
+    "original_filename": "bfb0b8db64523eabbf36db97502a3204.webp",
+    "source_folder": "73.77_nataraja_chola",
+    "sha256": "23a2b0fc017d808c75c326ff8edac788fd285effd876b486037acfee1daea3ba",
+    "width": 1280,
+    "height": 1707,
+    "rotation": 0,
+    "role": "front_close",
+    "visit_date": "2026-12-11",
+    "original_url": "https://images.mertonmuseum.com/museum-notes/chola-bronzes/originals/houston-2026/73.77_nataraja_chola/02_front_close.webp",
+    "variants": [
+      {
+        "url": "https://images.mertonmuseum.com/museum-notes/chola-bronzes/originals/houston-2026/73.77_nataraja_chola/02_front_close.webp",
+        "width": 1280,
+        "height": 1707
+      }
+    ]
+  },
+  "mfah-73.77-03": {
+    "id": "mfah-73.77-03",
+    "original_filename": "1f7c2879f8e8010f656337c1952c0707.webp",
+    "source_folder": "73.77_nataraja_chola",
+    "sha256": "e6bbe530f591ae8a9a693b83b106a3b890a9058cec2009fd7e9315628a48e441",
+    "width": 1280,
+    "height": 1707,
+    "rotation": 0,
+    "role": "three_quarter",
+    "visit_date": "2026-12-11",
+    "original_url": "https://images.mertonmuseum.com/museum-notes/chola-bronzes/originals/houston-2026/73.77_nataraja_chola/03_three_quarter.webp",
+    "variants": [
+      {
+        "url": "https://images.mertonmuseum.com/museum-notes/chola-bronzes/originals/houston-2026/73.77_nataraja_chola/03_three_quarter.webp",
+        "width": 1280,
+        "height": 1707
+      }
+    ]
+  },
+  "mfah-73.77-04": {
+    "id": "mfah-73.77-04",
+    "original_filename": "2be76a0c5b9a7b0132f49365881c88cd.webp",
+    "source_folder": "73.77_nataraja_chola",
+    "sha256": "0fc58625560ee9ba18ba096bf38dac50cb27c9492dff07b8be637ce89bf77f5a",
+    "width": 1280,
+    "height": 1707,
+    "rotation": 0,
+    "role": "back",
+    "visit_date": "2026-12-11",
+    "original_url": "https://images.mertonmuseum.com/museum-notes/chola-bronzes/originals/houston-2026/73.77_nataraja_chola/04_back.webp",
+    "variants": [
+      {
+        "url": "https://images.mertonmuseum.com/museum-notes/chola-bronzes/originals/houston-2026/73.77_nataraja_chola/04_back.webp",
+        "width": 1280,
+        "height": 1707
+      }
+    ]
+  },
+  "mfah-73.77-05": {
+    "id": "mfah-73.77-05",
+    "original_filename": "6efd64c1dfd4aec4ce7c240efbf239dc.webp",
+    "source_folder": "73.77_nataraja_chola",
+    "sha256": "fe4c2138c1204a1804cd2409c4277b41adfb14aa83c43787a278defaa83a3761",
+    "width": 1280,
+    "height": 1707,
+    "rotation": 0,
+    "role": "face_earrings",
+    "visit_date": "2026-12-11",
+    "original_url": "https://images.mertonmuseum.com/museum-notes/chola-bronzes/originals/houston-2026/73.77_nataraja_chola/05_face_earrings.webp",
+    "variants": [
+      {
+        "url": "https://images.mertonmuseum.com/museum-notes/chola-bronzes/originals/houston-2026/73.77_nataraja_chola/05_face_earrings.webp",
+        "width": 1280,
+        "height": 1707
+      }
+    ]
+  },
+  "mfah-73.77-06": {
+    "id": "mfah-73.77-06",
+    "original_filename": "547b07af624051d9be745137e1ded13d.webp",
+    "source_folder": "73.77_nataraja_chola",
+    "sha256": "2d2046f3721665ae55c1a33a11b3ea536f8674707bbea0323f94292300dac82f",
+    "width": 1702,
+    "height": 1276,
+    "rotation": 0,
+    "role": "apasmara_base",
+    "visit_date": "2026-12-11",
+    "original_url": "https://images.mertonmuseum.com/museum-notes/chola-bronzes/originals/houston-2026/73.77_nataraja_chola/06_apasmara_base.webp",
+    "variants": [
+      {
+        "url": "https://images.mertonmuseum.com/museum-notes/chola-bronzes/originals/houston-2026/73.77_nataraja_chola/06_apasmara_base.webp",
+        "width": 1702,
+        "height": 1276
+      }
+    ]
+  },
+  "mfah-73.77-07": {
+    "id": "mfah-73.77-07",
+    "original_filename": "be457bb1489c88c6b91cabd6a1ea1bec.webp",
+    "source_folder": "73.77_nataraja_chola",
+    "sha256": "91dd7c20ee7c66c68c6385c1ef4ab888248ed1774b5e98e62c72f9d18e734593",
+    "width": 1702,
+    "height": 1276,
+    "rotation": 0,
+    "role": "label",
+    "visit_date": "2026-12-11",
+    "original_url": "https://images.mertonmuseum.com/museum-notes/chola-bronzes/originals/houston-2026/73.77_nataraja_chola/07_gallery_label.webp",
+    "variants": [
+      {
+        "url": "https://images.mertonmuseum.com/museum-notes/chola-bronzes/originals/houston-2026/73.77_nataraja_chola/07_gallery_label.webp",
+        "width": 1702,
+        "height": 1276
+      }
+    ]
+  },
+  "mfah-2025.227-01": {
+    "id": "mfah-2025.227-01",
+    "original_filename": "e44e6e19abfdac816a324abdaedb0a6e.webp",
+    "source_folder": "2025.227_nataraja_late",
+    "sha256": "c4f0d3e22542d81c0f65052857992e56ddf0bb94f24ff712326cbf2670bc0a05",
+    "width": 1280,
+    "height": 1707,
+    "rotation": 0,
+    "role": "front",
+    "visit_date": "2026-12-11",
+    "original_url": "https://images.mertonmuseum.com/museum-notes/chola-bronzes/originals/houston-2026/2025.227_nataraja_late/01_front.webp",
+    "variants": [
+      {
+        "url": "https://images.mertonmuseum.com/museum-notes/chola-bronzes/originals/houston-2026/2025.227_nataraja_late/01_front.webp",
+        "width": 1280,
+        "height": 1707
+      }
+    ]
+  },
+  "mfah-2025.227-02": {
+    "id": "mfah-2025.227-02",
+    "original_filename": "6d7b0fccecb017dba71a62efa0275cfa.webp",
+    "source_folder": "2025.227_nataraja_late",
+    "sha256": "9afcd4f8a26120261a505a2a339e0c439a6cbedc591a8af69cef68ad148321b3",
+    "width": 1280,
+    "height": 1707,
+    "rotation": 0,
+    "role": "front_close",
+    "visit_date": "2026-12-11",
+    "original_url": "https://images.mertonmuseum.com/museum-notes/chola-bronzes/originals/houston-2026/2025.227_nataraja_late/02_front_close.webp",
+    "variants": [
+      {
+        "url": "https://images.mertonmuseum.com/museum-notes/chola-bronzes/originals/houston-2026/2025.227_nataraja_late/02_front_close.webp",
+        "width": 1280,
+        "height": 1707
+      }
+    ]
+  },
+  "mfah-2025.227-03": {
+    "id": "mfah-2025.227-03",
+    "original_filename": "6dc19167a4f8cbd83c23654ab2fed4ab.webp",
+    "source_folder": "2025.227_nataraja_late",
+    "sha256": "79cdf06d331c3e97d92d11e1ea0266f0113a9899e7464b3f6a9ae208f777cd7f",
+    "width": 1280,
+    "height": 1707,
+    "rotation": 0,
+    "role": "three_quarter",
+    "visit_date": "2026-12-11",
+    "original_url": "https://images.mertonmuseum.com/museum-notes/chola-bronzes/originals/houston-2026/2025.227_nataraja_late/03_three_quarter.webp",
+    "variants": [
+      {
+        "url": "https://images.mertonmuseum.com/museum-notes/chola-bronzes/originals/houston-2026/2025.227_nataraja_late/03_three_quarter.webp",
+        "width": 1280,
+        "height": 1707
+      }
+    ]
+  },
+  "mfah-2025.227-04": {
+    "id": "mfah-2025.227-04",
+    "original_filename": "df8a8b2136bdc136e868caae27648def.webp",
+    "source_folder": "2025.227_nataraja_late",
+    "sha256": "9b4ead1d55d6e729c0e5315cd5cd507c3e6357d0ce1a1b7363b76746f28418da",
+    "width": 1280,
+    "height": 1707,
+    "rotation": 0,
+    "role": "back",
+    "visit_date": "2026-12-11",
+    "original_url": "https://images.mertonmuseum.com/museum-notes/chola-bronzes/originals/houston-2026/2025.227_nataraja_late/04_back.webp",
+    "variants": [
+      {
+        "url": "https://images.mertonmuseum.com/museum-notes/chola-bronzes/originals/houston-2026/2025.227_nataraja_late/04_back.webp",
+        "width": 1280,
+        "height": 1707
+      }
+    ]
+  },
+  "mfah-2025.227-05": {
+    "id": "mfah-2025.227-05",
+    "original_filename": "496958a398cecaca5a46877901820458.webp",
+    "source_folder": "2025.227_nataraja_late",
+    "sha256": "8dcc367509bd44623203508466e2b591d3f0b6fce1af2aa15a565520467ea1bf",
+    "width": 1702,
+    "height": 1276,
+    "rotation": 0,
+    "role": "apasmara_base",
+    "visit_date": "2026-12-11",
+    "original_url": "https://images.mertonmuseum.com/museum-notes/chola-bronzes/originals/houston-2026/2025.227_nataraja_late/05_apasmara_base.webp",
+    "variants": [
+      {
+        "url": "https://images.mertonmuseum.com/museum-notes/chola-bronzes/originals/houston-2026/2025.227_nataraja_late/05_apasmara_base.webp",
+        "width": 1702,
+        "height": 1276
+      }
+    ]
+  },
+  "mfah-2025.227-06": {
+    "id": "mfah-2025.227-06",
+    "original_filename": "30b63679fd5769e1d06d211b1aa2f393.webp",
+    "source_folder": "2025.227_nataraja_late",
+    "sha256": "a4d101e17de4ed380a20db03395449d542c612e0b062d103fd59ca824d8c5280",
+    "width": 1702,
+    "height": 1276,
+    "rotation": 0,
+    "role": "label",
+    "visit_date": "2026-12-11",
+    "original_url": "https://images.mertonmuseum.com/museum-notes/chola-bronzes/originals/houston-2026/2025.227_nataraja_late/06_gallery_label_iconography.webp",
+    "variants": [
+      {
+        "url": "https://images.mertonmuseum.com/museum-notes/chola-bronzes/originals/houston-2026/2025.227_nataraja_late/06_gallery_label_iconography.webp",
+        "width": 1702,
+        "height": 1276
+      }
+    ]
+  },
+  "mfah-2025.227-07": {
+    "id": "mfah-2025.227-07",
+    "original_filename": "d0edb8618afe38b51d274954d3b6d1d3.webp",
+    "source_folder": "2025.227_nataraja_late",
+    "sha256": "24d6d2ee20490b1ac64b621b062c5d83605b5fa4df5fbbc24b0b658310d972a5",
+    "width": 1702,
+    "height": 1276,
+    "rotation": 0,
+    "role": "label",
+    "visit_date": "2026-12-11",
+    "original_url": "https://images.mertonmuseum.com/museum-notes/chola-bronzes/originals/houston-2026/2025.227_nataraja_late/07_gallery_label_craft.webp",
+    "variants": [
+      {
+        "url": "https://images.mertonmuseum.com/museum-notes/chola-bronzes/originals/houston-2026/2025.227_nataraja_late/07_gallery_label_craft.webp",
+        "width": 1702,
+        "height": 1276
+      }
+    ]
   }
 }
