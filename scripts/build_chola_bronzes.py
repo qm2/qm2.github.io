@@ -49,7 +49,10 @@ def build():
  def href(w):return URL+(w if isinstance(w,str) else w['id'])+'/'
  def image(n,alt,eager=False,small=False):
   p=media[str(n)];vs=p['variants'];v=vs[0 if small else min(1,len(vs)-1)]
-  return (f'<img style="max-width:min(100%, {p["width"]}px)"' if p["width"]<400 else '<img')+f' src="{v["url"]}" srcset="'+', '.join(f'{v["url"]} {v["width"]}w' for v in vs)+f'" sizes="'+('(max-width:650px) 44vw, 270px' if small else '(max-width:650px) 92vw, 580px')+f'" width="{p["width"]}" height="{p["height"]}" alt="{e(alt)}" loading="'+('eager" fetchpriority="high' if eager else 'lazy')+'" decoding="async">'
+  sizes='(max-width:650px) 44vw, 270px' if small else '(max-width:650px) 92vw, 580px'
+  # The Nelson display crop retains 62% of the original width.
+  if str(n)=='3325':sizes='(max-width:650px) 71vw, 436px' if small else '(max-width:650px) 149vw, 936px'
+  return (f'<img style="max-width:min(100%, {p["width"]}px)"' if p["width"]<400 else '<img')+f' src="{v["url"]}" srcset="'+', '.join(f'{v["url"]} {v["width"]}w' for v in vs)+f'" sizes="{sizes}" width="{p["width"]}" height="{p["height"]}" alt="{e(alt)}" loading="'+('eager" fetchpriority="high' if eager else 'lazy')+'" decoding="async">'
  def fig(w,n=None,cap=None,eager=False,photo_only=False):
   n=n or w['photo'];p=media[str(n)];cap=cap or w['title']+' · '+w['date']+(' · 双尊正面合影' if w['id']=='c20' and n==3352 else '');txt=cap+(' · '+p['display_note'] if p.get('display_note') else '')+'｜Merton摄于'+mb[w['viewing_museum_id']]['label_zh'];full=media[p['derived_from']]['original_url'] if p.get('derived_from') else p['variants'][-1]['url'] if p.get('rotation') else p['original_url']
   cls=' class="photo-link"' if photo_only else ''
