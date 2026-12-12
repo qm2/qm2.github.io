@@ -1,3 +1,25 @@
+# 造像与发愿 · 中国佛教铭文造像图录
+
+## 维护图录
+
+在 `museum-notes/images-and-vows/data/` 编辑资料。首页和 atlas 由同一次筛选生成，构建入口为 `python3 scripts/build_images_and_vows.py`。全站构建为 `python3 scripts/build_museum.py`。下方的初次入库记录及 `atlas-review.md` 记录当时的范围，当前正式名单以 `inscriptions.json` 为准。
+
+- 有长文的作品继续维护在 `works.json`、`atlas-core-metadata.json` 和 `sources.json`。只有基础资料的作品使用 `atlas-extras.json`。同一 ID 只登记一次。日后写成长文时，沿用 ID、照片编号与旧锚点。
+- 图片及展签复用 `atlas-photos.json` 的原片与尺寸，观看馆使用 `atlas-museums.json` 的 ID。私人收藏借展可用 `credit_line` 缩写图注。独立文章已有的照片与铭文校记仍在原档案。
+- 在 `inscriptions.json` 的 `records` 以 ID 关联题记。每项的 `evidence` 记明题记线索或暂缓原因，证据见同件馆录、现场展签、长文出处或补充的 `references`。馆录断代、供养人画像、石刻线描、标题中的“供养”都不能单独证明存在发愿文字。
+- `text` 有录文，`recorded` 有题记依据而待补全文，`later` 以后刻追记为凭。三类进入正式图录。`pending` 待查，`absent` 仅在确有无铭依据时使用。两者仍可由旧的 `atlas/#work-ID` 查对，没有地图点、时间线卡或统计份额。
+- `groups` 的顺序控制首页，按 `period` 归组。组内按 `order` 从小到大，默认相隔十位，插入或重排无需改日期。`year_start`、`year_end`、`date_kind` 控制时间线。重刻、再奉献和重修日期另写在 `evidence`，不要延长制作年代区间。年号、供养人、发愿对象分别用 `era`、`donors`、`intent`，关联阅读用 `topics`。
+- `hero` 是合起时的全貌，`focus` 指向展开时首先看到的照片。`passage` 从 1 开始，选择长文已有的原文和今译。短铭直接显示全文。暂无独立文章时也可在本条使用同样的 `full_text`、`full_source_id`、`translation` 字段。不要从照片猜读缺字。
+- 运行 `scripts/check_images_and_vows.py`、`scripts/check_images_and_vows_atlas.py` 及对应的两个 `_browser.py`。原始入库清单及校验值只用于核对历史批次。
+
+## 个案备忘
+
+- [东京 TC-646](https://emuseum.nich.go.jp/detail?content_base_id=100863&content_part_id=0&content_pict_id=0&langId=ja&webView=) 的发愿者题名与未填写的愿文界格并存。吉美 MA 6346 现场展签 1809 和 [Joconde 档案](https://pop.culture.gouv.fr/notice/joconde/50060002448) 的人名有出入，待核拓本。
+- [宾大 C404](https://collections.penn.museum/collections/object/125145) 将 551 年记作后刻追述的初次奉献。1891、1892 仅属本碑。[弗利尔 F1913.27](https://asia-archive.si.edu/object/F1913.27/) 有 565 年题记及 1516 年再奉献，后者自右数第十一行起。
+- [弗利尔宇宙佛相关拓片](https://asia.si.edu/explore-art-culture/collections/search/edanmdm%3Afsg_F1980.86.2a-b/) 的元数据仍需与原像核对。克利夫兰 1993.108 留在《石上的佛国》和《成都与北方》中供比较。圣安东尼奥和新奥尔良目前主要依据现场展签，未找到足以确认铭文的对应公开馆录。
+
+---
+
 # Intake and editorial audit — 2026-11-06
 
 Source: `/home/qingxi/museum/南北朝石像.zip`, extracted safely to the directory of the same name. All 111 original JPG files match `intake-manifest.csv` SHA-256 values. Source filenames remain unchanged. Six contact sheets were visually inspected for object/view matching, not for reading carved inscriptions.

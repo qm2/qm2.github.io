@@ -26,13 +26,41 @@ with sync_playwright() as p:
   a.click();expect(page.locator('#art-lightbox')).to_be_visible();page.locator('#large-photo').evaluate('(im)=>im.decode()')
   page.locator('#zoom-toggle').click();expect(page.locator('#zoom-toggle')).to_have_attribute('aria-pressed','true')
   page.keyboard.press('Escape');expect(page.locator('#art-lightbox')).not_to_be_visible();expect(a).to_be_focused()
- for width in [1440,390,320]:
-  page.set_viewport_size({'width':width,'height':950});page.goto(url);overflow();imagecheck(page.locator('.iv-cover img'));page.evaluate('scrollTo(0,0)');page.screenshot(path=f'/tmp/vows-home-{width}.png')
-  page.goto(url+'#catalogue');page.locator('#iv-region').select_option('成都');expect(page.locator('.iv-catalogue li:visible')).to_have_count(4)
-  page.locator('#iv-text').select_option('full');expect(page.locator('.iv-catalogue li:visible')).to_have_count(4)
-  page.locator('.iv-filters button[type=reset]').click();expect(page.locator('.iv-catalogue li:visible')).to_have_count(15)
-  page.locator('#iv-search').fill('法兴');expect(page.locator('.iv-catalogue li:visible')).to_have_count(1)
-  page.locator('.iv-catalogue li:visible>a').click();expect(page.locator('h1')).to_have_text('法兴造释迦三尊像');overflow()
+ atlas=json.loads((BASE/'atlas/catalogue.json').read_text())
+ for width,columns in [(1440,4),(900,3),(650,2),(390,1),(320,1)]:
+  page.set_viewport_size({'width':width,'height':950});page.goto(url);overflow()
+  expect(page.locator('.iv-entry')).to_have_count(len(atlas['works']))
+  expect(page.locator('.iv-panel:visible,.iv-chapter[open]')).to_have_count(0)
+  for group in atlas['groups']:
+   grid=page.locator('#'+group['id']+' .iv-plates-grid')
+   expected=sorted((w for w in atlas['works'] if w['group']==group['id']),key=lambda w:w['inscription']['order'])
+   assert grid.locator('.iv-entry').evaluate_all('els=>els.map(el=>el.id)')==[w['id'] for w in expected]
+   assert grid.evaluate('el=>getComputedStyle(el).gridTemplateColumns.split(" ").length')==columns
+  page.locator('.iv-entry>summary img').evaluate_all('imgs=>Promise.all(imgs.map(im=>{im.loading="eager";return im.decode()}))')
+  page.screenshot(path=f'/tmp/vows-home-{width}.png')
+  first=page.locator('#na-494-yin>summary')
+  before=page.locator('#met-495-dipankara').evaluate('el=>el.offsetTop')
+  first.click();panel=page.locator('#panel-na-494-yin');expect(panel).to_be_visible()
+  page.wait_for_url('**/#na-494-yin')
+  if columns>1:assert abs(page.locator('#met-495-dipankara').evaluate('el=>el.offsetTop')-before)<2
+  focus=panel.locator('.iv-plates>figure img');imagecheck(focus)
+  assert '1866-' in focus.get_attribute('src')
+  panel.locator('img').evaluate_all('imgs=>Promise.all(imgs.map(im=>{im.loading="eager";return im.decode()}))')
+  panel.scroll_into_view_if_needed()
+  page.evaluate('el=>el.scrollIntoView({behavior:"instant"})',panel.element_handle())
+  page.screenshot(path=f'/tmp/vows-panel-{width}.png')
+  lightbox(panel.locator('.iv-plates>figure a'))
+  panel.locator('.iv-notes summary').click();expect(panel.locator('.iv-transcription')).to_be_visible();overflow()
+  page.locator('#met-495-dipankara>summary').press('Enter')
+  expect(page.locator('.iv-panel:visible')).to_have_count(2)
+  panel.locator('[data-fold]').click()
+  expect(panel).not_to_be_visible();expect(first).to_be_focused()
+  page.locator('.iv-index a[href="#southern"]').click()
+  page.wait_for_url('**/#southern')
+  page.goto(url+'#mfah-526-faxing')
+  expect(page.locator('#panel-mfah-526-faxing')).to_be_visible()
+  page.locator('#panel-mfah-526-faxing a[href="faxing-526/"]').click();expect(page.locator('h1')).to_have_text('法兴造释迦三尊像');overflow()
+  if width in (900,650):continue
   for slug in ['faxing-526','na-494-yin','cd-490-fahai','na-537-lotus','met-528-yiyi','met-543-yiyi','penn-575-c429']:
    print('Viewport',width,slug,flush=True);page.goto(url+slug+'/');overflow();gallery=page.locator('.iv-gallery');tabs=gallery.locator('.iv-gallery-tabs button')
    for tab in tabs.all():
@@ -61,6 +89,19 @@ with sync_playwright() as p:
   page.goto(url+'#north-south');page.wait_for_function('Math.abs(document.getElementById("north-south").getBoundingClientRect().top)<80');overflow()
   for im in page.locator('#north-south .iv-figure img').all():imagecheck(im)
   page.locator('#north-south .iv-comparison').scroll_into_view_if_needed();page.screenshot(path=f'/tmp/vows-comparison-{width}.png')
+ # The two views publish identical sets and the same photographs, with no duplicates per item.
+ page.goto(url)
+ for w in atlas['works']:
+  key=w['id'];page.goto(url+'#'+key)
+  panel=page.locator('#panel-'+key);expect(panel).to_be_visible()
+  assert panel.locator('a[data-photo]').count()==len(w['photos'])
+  assert panel.locator('.iv-notes blockquote').count()==int(w['inscription']['status']=='text')
+  assert panel.locator('a:text("阅读完整研究")').count()==int(bool(w['reading_url']))
+  panel.locator('img').evaluate_all('imgs=>Promise.all(imgs.map(im=>{im.loading="eager";return im.decode()}))')
+  overflow()
+ for chapter in ['parents','community','buddha-worlds','north-south','journeys']:
+  page.goto(url+'#'+chapter);expect(page.locator('#'+chapter)).to_have_attribute('open','')
+ page.locator('#parents a.iv-cite').first.click();expect(page.locator('#sources')).to_have_attribute('open','')
  # All fifteen pages and every published artwork / label image decode, including rotated labels.
  page.set_viewport_size({'width':390,'height':844})
  for w in works:
@@ -78,4 +119,4 @@ with sync_playwright() as p:
  expect(plain.locator('.iv-transcription')).to_be_visible()
  assert not errors,errors;assert not bad,bad;b.close()
 server.shutdown()
-print('PASS: desktop 1440, mobile 390/320; full photos and aligned captions, every view and label, full inscriptions, galleries, lightbox zoom/Escape/focus, filters, anchors, reciprocal navigation and no-JS reading.')
+print('PASS: desktop 1440, mobile 390/320; full photos and aligned captions, every view and label, full inscriptions, galleries, lightbox zoom/Escape/focus, curated grid, anchors, reciprocal navigation and no-JS reading.')

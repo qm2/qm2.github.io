@@ -1,0 +1,105 @@
+"""The compact, dynasty-ordered view of the same records used by the atlas."""
+from html import escape
+from urllib.parse import urljoin
+import posixpath
+
+
+def link(ref):
+    return f'<a href="{escape(ref["url"])}">{escape(ref["title"])} ↗</a>'
+
+
+def plate(photos, n, title, thumbnail=False):
+    photo = photos[str(n)]
+    variants = photo['variants']
+    caption = f"{title} · {photo['caption']}"
+    sizes = ('(max-width: 479px) 92vw, (max-width: 759px) 46vw, 340px'
+             if thumbnail else '(max-width: 720px) 92vw, 580px')
+    srcset = ', '.join(f"{urljoin('atlas/', v['file'])} {v['width']}w" for v in variants)
+    img = (f'<img src="{urljoin("atlas/", photo["file"])}" srcset="{srcset}" sizes="{sizes}"'
+           f' width="{photo["width"]}" height="{photo["height"]}" alt="{escape(caption)}"'
+           ' loading="lazy" decoding="async">')
+    if thumbnail:
+        return img
+    full = variants[-1]['file'] if photo['rotation_ccw'] else photo['original']
+    return (f'<figure><a href="{urljoin("atlas/", full)}" data-photo data-caption="{escape(caption)} · Merton摄"'
+            f' aria-label="放大{escape(caption)}">{img}</a><figcaption>{escape(photo["caption"])}</figcaption></figure>')
+
+
+def reading(record, original, sources):
+    if record['status'] != 'text':
+        return '<p class="iv-meta">题记全文待补。</p>'
+    text = original.get('inscription_data', record)
+    source = sources[text['full_source_id']]
+    selected = text['passages'][record['passage'] - 1] if record.get('passage') else None
+    quote = selected['original'] if selected else text['full_text']
+    translation = selected['translation'] if selected else text['translation']
+    label = '铭文节录' if selected else '铭文'
+    out = (f'<p class="iv-rubric">{label} · {link(source)}</p>'
+           f'<blockquote>{escape(quote)}</blockquote><p><span class="iv-small-label">白话释读</span>{escape(translation)}</p>')
+    if selected:
+        out += ('<details><summary>查看完整录文</summary>'
+                f'<p class="iv-meta">{escape(text["full_note"])}</p>'
+                f'<div class="iv-transcription">{escape(text["full_text"])}</div></details>')
+    return out
+
+
+def entry(w, photos, original, sources):
+    key, title, ins = w['id'], w['title'], w['inscription']
+    focus = ins.get('focus', w['hero'])
+    date = w['period'] + ' · ' + w['date']
+    collection = w.get('owner') or w['museum']
+    where = w['museum']
+    if w.get('credit_line'):
+        where = w['credit_line']
+    anchor = f' id="{escape(ins["summary_anchor"])}"' if ins.get('summary_anchor') else ''
+    facts = [('收藏', collection), ('馆藏号', w.get('accession')), ('年号', ins.get('era')),
+             ('形制', w['form']), ('材质', w['material']), ('尺寸', w.get('dimensions')),
+             ('地域', w.get('origin')), ('出土', w.get('discovery')),
+             ('供养人', ins.get('donors')), ('发愿', ins.get('intent'))]
+    facts_html = ''.join(f'<dt>{k}</dt><dd>{escape(v)}</dd>' for k, v in facts if v)
+    others = ''.join(plate(photos, p['number'], title) for p in w['photos'] if p['number'] != focus)
+    links = [f'<a href="{original["slug"]}/">阅读完整研究 →</a>'] if original else []
+    links.append(f'<a href="atlas/#work-{key}">图录并看 →</a>')
+    links.extend(link(t) for t in ins.get('topics', []))
+    if original.get('existing_record'):
+        ref = original['existing_record']
+        links.append(f'<a href="{posixpath.normpath(posixpath.join(original["slug"], ref["url"])) + "/"}">虚舟收藏 →</a>')
+    provenance = original.get('provenance', {})
+    history = ins.get('history') or provenance.get('text')
+    notes = [history] if history else []
+    if w.get('date_note') and w['date_kind'] != 'retrospective' and not ins.get('era'):
+        notes.append(w['date_note'])
+    refs = list(w['sources'])
+    for k in provenance.get('sources', []):
+        ref = sources[k]
+        if not any(s['url'] == ref['url'] for s in refs):
+            refs.append(ref)
+    return f'''<details class="iv-entry" id="{key}">
+<summary{anchor} aria-controls="panel-{key}">{plate(photos,w['hero'],title,True)}
+<strong>{escape(title)}</strong><span>{escape(date)}</span><span>{escape(where)}</span></summary>
+<div id="panel-{key}" class="iv-panel compare-group">
+<div class="iv-plates">{plate(photos,focus,title)}<div class="iv-strips">{others}</div></div>
+<div class="iv-notes"><h3>{escape(title)}</h3><p>{escape(ins['evidence'])}</p>
+{reading(ins,original,sources)}
+<dl>{facts_html}</dl>
+{''.join('<p>'+escape(note)+'</p>' for note in notes)}
+<ul class="iv-refs">{''.join('<li>'+link(ref)+'</li>' for ref in refs)}</ul>
+<nav aria-label="{escape(title)}延伸阅读">{''.join(links)}</nav></div>
+<button type="button" hidden data-fold>收起资料 ↑</button></div></details>'''
+
+
+def grid(data, originals, sources):
+    groups = data['groups']
+    nav = ''.join(f'<a href="#{g["id"]}">{g["title"]}</a>' for g in groups)
+    body = f'''<header class="iv-preface"><p class="eyebrow">Images and Vows</p>
+<h1>造像与发愿</h1><p>中国佛教铭文造像图录</p>
+<p class="iv-motto">石会风化，人的姓名却有时因一尊佛像而留存。</p></header>
+<nav id="catalogue" class="iv-index" aria-label="朝代与图录工具"><div>{nav}</div>
+<div><a href="atlas/#museum-map">博物馆地图</a><a href="atlas/#timeline">沿年代看</a><a href="#research">专题研究</a></div></nav>'''
+    for group in groups:
+        works = [w for w in data['works'] if w['group'] == group['id']]
+        works.sort(key=lambda w: w['inscription']['order'])
+        body += f'<section class="iv-dynasty" id="{group["id"]}"><h2>{group["title"]}</h2><div class="iv-plates-grid">'
+        body += ''.join(entry(w, data['photos'], originals.get(w['id'], {}), sources) for w in works)
+        body += '</div></section>'
+    return body + '<section class="iv-studies" id="research"><h2>专题研究</h2>'

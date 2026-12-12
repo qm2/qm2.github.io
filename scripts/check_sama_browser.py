@@ -47,8 +47,8 @@ with sync_playwright() as p:
   page.locator('#labels summary').click();lightbox(page.locator('#labels a[data-photo]').first)
   page.screenshot(path=f'/tmp/sama-roman-{width}.png')
   go('roman-sarcophagi/atlas/?museum=sama#catalogue');assert page.locator('[data-record]:not([hidden])').count()==1;assert page.locator('[data-time-record]:not([hidden])').count()==1
-  go('images-and-vows/atlas/?museum_id=sama#catalogue');assert page.locator('.va-card:not([hidden])').count()==1
-  page.locator('#work-sama-eastern-wei-maitreya summary').first.click();lightbox(page.locator('#work-sama-eastern-wei-maitreya a[data-photo]').first)
+  go('images-and-vows/atlas/#work-sama-eastern-wei-maitreya');assert page.locator('[data-museum=sama]').count()==0
+  lightbox(page.locator('#work-sama-eastern-wei-maitreya a[data-photo]').first)
   go('yuan-blue-and-white/#sama-duck-dish');page.locator('#sama-duck-dish img').first.evaluate('(im)=>im.decode()');page.screenshot(path=f'/tmp/sama-yuan-{width}.png')
   go('yuan-blue-and-white/compare/')
   assert page.locator('img[src*="sama-2026"]').count()>=3

@@ -1,0 +1,130 @@
+{
+  "groups": [
+    {"id": "northern-wei", "title": "北魏", "periods": ["北魏"]},
+    {"id": "eastern-western-wei", "title": "东魏 · 西魏", "periods": ["东魏", "西魏"]},
+    {"id": "qi-zhou", "title": "北齐 · 北周", "periods": ["北齐", "北周"]},
+    {"id": "southern", "title": "南朝", "periods": ["南齐", "南梁", "南朝"]}
+  ],
+  "records": {
+    "na-494-yin": {
+      "status": "text", "order": 10, "summary_anchor": "photo-1864", "focus": 1866, "passage": 3, "era": "太和十八年",
+      "donors": "清信士尹受国", "intent": "为亡父造像，愿七世父母与众生同受其福",
+      "evidence": "正面，佛座前有两头狮子、一只供盘和小小的供养人。翻到背面，才读到一个儿子为亡父许下的愿望。他盼望父亲往后的每一生，都还有机会听佛说法。"
+    },
+    "met-495-dipankara": {
+      "status": "recorded", "order": 20, "focus": 1815,
+      "evidence": "正面这尊三米多高的立佛是谁？大都会依据背面的铭文，认出他是过去佛燃灯佛。同一面石头上还刻着一尊交脚坐像，馆方推测那是未来佛弥勒。"
+    },
+    "met-528-yiyi": {
+      "status": "text", "order": 30, "focus": 1818, "passage": 2,
+      "donors": "杜善胜等七十人", "intent": "为皇帝、亲人及众生祈福",
+      "evidence": "供养人分列在碑的几面。把题名同长篇愿文对着读，可以从七十人的共同发愿中，单独认出为亡父母和亡兄祈福的关退。唐天宝二年（743）的题记是后来加刻的。"
+    },
+    "mfah-526-faxing": {
+      "status": "text", "order": 40, "focus": 1841, "passage": 2, "era": "孝昌二年",
+      "donors": "比丘法兴", "intent": "愿国主、师徒、父母、眷属及一切众生成正觉",
+      "evidence": "两头狮子之间，法兴把国主、师徒和家人写进同一行愿文。题首的年号与干支却对不上。孝昌二年是526年，铭中写的乙巳则早一年。"
+    },
+    "cle-500-maitreya": {
+      "status": "recorded", "order": 50, "focus": 1838,
+      "donors": "一位僧人", "intent": "为父母、家人与师长祈福",
+      "evidence": "背面的题记把两种亲缘放在了一起。按克利夫兰美术馆的介绍，造像的僧人同时记挂着养育自己的父母、家人和教导他的师长。"
+    },
+    "penn-1895": {
+      "status": "recorded", "order": 60, "focus": 1897,
+      "donors": "Zhang Qianbai 等", "intent": "供像弘法",
+      "evidence": "背铭记载，516年，Shanyang 村的 Zhang Qianbai 为弘扬佛法供奉了这尊弥勒。再看台座，正面和侧面也有刻字。展签提到近五十名供养人，其中许多人都姓张。",
+      "history": "这尊弥勒曾归端方收藏。1917年，宾夕法尼亚大学博物馆从卢芹斋手中购入。馆内另存一张有端方题跋的背铭拓片（2009-11-1）。"
+    },
+    "met-543-yiyi": {
+      "status": "text", "order": 10, "focus": 1820, "passage": 2,
+      "donors": "寺主赫连子悦、都邑主李道赞等五百余人", "intent": "修寺、营塔、供僧，祈愿国土安宁、众生成佛",
+      "evidence": "从533年到543年，营建跨过了北魏和东魏之交。碑文写到众人拿出家资，也记下寺院建成以后，僧众的衣食住药靠谁接续。"
+    },
+    "na-537-lotus": {
+      "status": "recorded", "order": 20, "focus": 1871,
+      "evidence": "从背面上方的佛龛往下看，礼拜者一排排出现，题名就在小像身旁。它们把供养人留在《法华经》的故事里。约537年是馆方断代。"
+    },
+    "cle-537-yuanning": {
+      "status": "recorded", "order": 30, "focus": 1834,
+      "donors": "元宁", "intent": "愿亡妻往生西方净土",
+      "evidence": "石碑正面，主尊与两位胁侍下方排列着供养人。转到背面才知道这次供养是为谁而作。馆方据铭文介绍，魏宗室元宁祈愿亡妻往生西方净土。"
+    },
+    "penn-1893": {
+      "status": "recorded", "order": 40, "era": "天平二年",
+      "evidence": "沿佛衣的下摆找到座前的刻字，衣缘遮住了一部分文字。普林斯顿馆录指出，题记留下了天平二年和供养人的名字，字形介于隶书与楷书之间。"
+    },
+    "other-1801": {
+      "status": "recorded", "order": 50,
+      "donors": "僧俗七十五人",
+      "evidence": "三尊像出自同一块石头。原来预备刻愿文的地方只留下界格，背光和台座上却有七十五位发愿人的名字，有些还挤到了边角。",
+      "references": [{"title": "日本国立文化财机构 · 如来三尊立像，发愿人题名", "url": "https://emuseum.nich.go.jp/detail?content_base_id=100863&content_part_id=0&content_pict_id=0&langId=ja&webView="}]
+    },
+    "na-569-daolin": {
+      "status": "recorded", "order": 10, "focus": 1857,
+      "donors": "僧人道林与约二百位供养人",
+      "evidence": "一面是立佛，一面是两层坐佛。走到侧面，石碑的厚度恰好给一行行文字留出了地方。馆方据铭文把这项营造与道林及约二百位供养人联系起来。"
+    },
+    "penn-575-c429": {
+      "status": "recorded", "order": 20, "focus": 1889, "era": "武平六年",
+      "evidence": "沿正面层层龛楣往下看，佛国的场景在这里接上了人间的日历。宾大馆录记下碑面的日期为武平六年四月八日。"
+    },
+    "museum-1848": {
+      "status": "recorded", "order": 30, "focus": 1849, "donors": "河北曲阳的供养人",
+      "evidence": "座背留下了相隔近千年的两次奉献。北齐的铭文写到河北曲阳的供养人，纪年为565年。从右数到第十一行，接着读到的却是明代人于1516年再度奉献这座碑的题记。",
+      "topics": [{"title": "白石佛光 · 双思惟菩萨", "url": "../white-marble/#freer-double-pensive"}]
+    },
+    "france-1810": {
+      "status": "recorded", "order": 40,
+      "evidence": "正面三层佛龛之上，文殊与维摩诘相对而坐。供养人的名字和发愿缘由则要到碑侧和背面去找。赛努奇的教学图册还拍下了左侧安排刻字的界格。",
+      "references": [{"title": "赛努奇博物馆 · 汉字与书写，碑侧细节", "url": "https://www.cernuschi.paris.fr/sites/default/files/ecriture_chinoise_ver2.pdf#page=6"}]
+    },
+    "other-1803": {
+      "status": "recorded", "order": 50, "era": "天保三年",
+      "donors": "长子县令夫妇、族亲及乡人", "intent": "祈愿皇室长寿、百姓安泰",
+      "evidence": "菩萨足下的方座四面刻了两千多字，大半篇幅都留给了参与结缘的人。长子县令夫妇与族亲、乡人共同造像，愿望从朝廷一直写到乡里。",
+      "references": [{"title": "日本国立文化财机构 ColBase · 菩萨立像及台座铭文", "url": "https://colbase.nich.go.jp/collection_items/tnm/TC-375?locale=ja"}]
+    },
+    "guimet-ma6346": {
+      "status": "recorded", "order": 60, "focus": 1808,
+      "evidence": "转到千佛环绕的倚坐佛一面，两足之间留出一个刻着供养人姓名的小框。现场展签把两位僧人记作 Fayin、Fayao，法国文化部馆藏档案则作 Faqi、Fayin。",
+      "references": [{"title": "法国文化部 Joconde · MA 6346，供养题名", "url": "https://pop.culture.gouv.fr/notice/joconde/50060002448"}],
+      "topics": [{"title": "白石佛光 · 吉美双面碑", "url": "../white-marble/#guimet-stele"}]
+    },
+    "penn-551-c404": {
+      "status": "later", "order": 70, "era": "天保二年（后刻追记）",
+      "evidence": "北齐的纪年，是从一篇明代题记里找回来的。据宾大馆录，碑背原铭可能已被磨去，现存的1561年重修记追述了天保二年（551）的初次奉献。"
+    },
+    "cd-490-fahai": {
+      "status": "text", "order": 10, "passage": 2, "era": "永明八年",
+      "donors": "比丘释法海与母亲", "intent": "追念亡父，愿亲属与众生在龙华三会得度",
+      "evidence": "母子把愿望刻在背面建筑的两旁。他们为已故的父亲造弥勒像，盼着未来弥勒成佛说法时，一家人都能早早赶到。"
+    },
+    "cd-545-zhangyuan": {
+      "status": "text", "order": 20, "era": "大同十一年",
+      "donors": "佛弟子张元", "intent": "为亡父母造释迦、多宝二佛",
+      "evidence": "两枝莲花从同一个罐中伸出，各托一尊佛。张元为父母造的是两佛同坐的场面，题记刻在背面说法图下。"
+    },
+    "cd-511-wang": {
+      "status": "text", "order": 30, "era": "天监十年",
+      "donors": "王州子、李慧女", "intent": "愿亡父母见佛",
+      "evidence": "背面题记里有四个字特别实在，叫“咸割身口”。夫妻俩从日常衣食里省下钱来造佛。丈夫的名字，故宫录文作王州子，现场展签作王叔子。"
+    },
+    "cd-530-huangzang": {
+      "status": "text", "order": 40, "era": "中大通二年",
+      "donors": "比丘晃藏", "intent": "为亡父母造像，愿先灵与眷属离苦",
+      "evidence": "背面两处僧人修行的场景之间，留下了晃藏的愿文。他先写亡故的父母，随后写到历代先人、眼下的亲人，最后把三界六道也包括进来。"
+    },
+    "cd-buddha-head-1784": {"status": "pending", "evidence": "宽巷子出土佛头。现场说明记录出土与年代，未见题记依据。"},
+    "cd-undated-screen": {"status": "pending", "evidence": "商业街背屏式佛造像。展签只说明组合与出土地点，不能套用同地出土纪年像的文字。"},
+    "nelson-51-27": {"status": "pending", "evidence": "51-27 下部有未完成的供养人群像，馆录未提供相应题名。"},
+    "sama-eastern-wei-maitreya": {"status": "pending", "evidence": "85.37 展签提供东魏断代与河南石窟风格比较，未列本件铭文。"},
+    "freer-cosmic-buddha": {"status": "pending", "evidence": "F1923.15 衣上为宇宙图像。相关拓片的年代字段还需与原件题记对证。"},
+    "mfa-1843": {"status": "pending", "evidence": "2014.39 展签题名为供养碑，未说明是否刻有供养文字。"},
+    "shanxi-seven-figures-1805": {"status": "pending", "evidence": "华塔村出土七尊像，展签的出土记录未列这组造像的题记。"},
+    "museum-1852": {"status": "pending", "evidence": "F1911.412 背面是阴刻佛像，未找到古代造像题记的著录。"},
+    "met-1823": {"status": "pending", "evidence": "1988.303 馆方讨论四佛塔的结构和礼拜功能，未见题刻记录。"},
+    "cle-570s-dual": {"status": "pending", "evidence": "1993.108 馆方与展签从两面图像、风格讨论约570年代的断代，未见铭文依据。"},
+    "freer-pensive-maitreya": {"status": "pending", "evidence": "F1911.411 展签与馆藏页说明思惟姿态与约年，未见发愿题名。"}
+  }
+}

@@ -93,7 +93,7 @@
     "id": "other-1801",
     "title": "如来三尊立像",
     "title_en": "Buddha with Two Attendants",
-    "date": "6世纪（东魏）",
+    "date": "6世纪",
     "period": "东魏",
     "year_start": 534,
     "year_end": 550,
@@ -140,13 +140,14 @@
     "region": "北方",
     "track": "北朝",
     "date_note": "",
-    "catalogue_note": ""
+    "catalogue_note": "",
+    "dimensions": "高126厘米"
   },
   {
     "id": "other-1803",
     "title": "菩萨立像",
     "title_en": "Bodhisattva",
-    "date": "552年（天保三年）",
+    "date": "552年",
     "period": "北齐",
     "year_start": 552,
     "year_end": 552,
@@ -193,7 +194,8 @@
     "region": "北方",
     "track": "北朝",
     "date_note": "",
-    "catalogue_note": ""
+    "catalogue_note": "",
+    "dimensions": "像高180厘米，通高257厘米"
   },
   {
     "id": "shanxi-seven-figures-1805",
@@ -252,7 +254,7 @@
     "id": "guimet-ma6346",
     "title": "双面佛教造像碑",
     "title_en": "Stèle votive bouddhique biface",
-    "date": "北齐（550—577年）",
+    "date": "550—577年",
     "period": "北齐",
     "year_start": 550,
     "year_end": 577,
@@ -305,7 +307,8 @@
     "region": "北方",
     "track": "北朝",
     "date_note": "",
-    "catalogue_note": ""
+    "catalogue_note": "",
+    "dimensions": "136 × 80 × 32厘米（法国文化部）；155 × 80 × 30厘米（华盛顿大学）"
   },
   {
     "id": "france-1810",
@@ -368,7 +371,8 @@
     "region": "北方",
     "track": "北朝",
     "date_note": "",
-    "catalogue_note": ""
+    "catalogue_note": "",
+    "dimensions": "132 × 60 × 27.5厘米"
   },
   {
     "id": "met-1823",
@@ -542,7 +546,7 @@
     "id": "museum-1848",
     "title": "多佛造像碑",
     "title_en": "Stele with Buddhas of the Past, Present and Future",
-    "date": "565年；1516年再奉献",
+    "date": "565年",
     "period": "北齐",
     "year_start": 565,
     "year_end": 565,
@@ -828,11 +832,11 @@
     "id": "penn-551-c404",
     "title": "佛教造像碑",
     "title_en": "Votive Stela",
-    "date": "551年",
+    "date": "551年（后刻追记）",
     "period": "北齐",
     "year_start": 551,
     "year_end": 551,
-    "date_kind": "exact",
+    "date_kind": "retrospective",
     "material": "石灰岩",
     "form": "多层造像碑",
     "iconography": "主龛佛与眷属；上部文殊、维摩诘问答；侧面本生故事据展签",
@@ -873,7 +877,7 @@
     "deep_reading": null,
     "dimensions": "99.01 × 59 × 28厘米",
     "note": "1891、1892从575年C429错误关联中分出；C404独立计一件。官网据后世题记记载原奉献于551年，另有1561年修复题记。本轮不释读石刻。",
-    "date_note": "展签括号将北齐终年印成557，属朝代范围问题；本件551年与官网相同。",
+    "date_note": "",
     "museum_id": "penn",
     "hero": 1891,
     "region": "北方",

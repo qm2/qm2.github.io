@@ -30,9 +30,10 @@ nav=read(M/'himalayan-art/data/navigation.json')
 assert sum(w['display_museum_id']=='sama' for w in nav['works'])==19
 assert len(read(M/'early-buddhist-art/data/readings.json'))==18
 assert len(read(M/'images-and-vows/data/works.json'))==15
-v=read(M/'images-and-vows/atlas/catalogue.json');w=next(w for w in v['works'] if w['id']=='sama-eastern-wei-maitreya')
+v=read(M/'images-and-vows/atlas/catalogue.json');w=next(w for w in read(M/'images-and-vows/data/atlas-extras.json') if w['id']=='sama-eastern-wei-maitreya')
 assert w['date_kind']=='period' and w['year_start']==534 and w['year_end']==550 and not w['discovery']
-assert v['stats']['works']==33 and v['stats']['photos']==106
+assert w['id'] not in {x['id'] for x in v['works']}
+assert len(w['photos'])==3 and read(M/'images-and-vows/data/inscriptions.json')['records'][w['id']]['status']=='pending'
 class Page(HTMLParser):
  def __init__(self,path):super().__init__();self.ids=[];self.links=[];self.feed(path.read_text())
  def handle_starttag(self,t,attrs):

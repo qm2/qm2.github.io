@@ -36,13 +36,16 @@ with sync_playwright() as pw:
  for width in [1440,390,320]:
   print('Atlas viewport',width,flush=True)
   page.set_viewport_size({'width':width,'height':900});page.goto(url);expect(page.locator('.va-card:visible')).to_have_count(len(data['works']));overflow()
+  expect(page.locator('.va-markers>a')).to_have_count(data['stats']['museums'])
+  assert page.locator('.va-map').evaluate('el=>el.scrollWidth<=el.clientWidth')
+  assert page.locator('.va-pin').evaluate_all('pins=>pins.every((a,i)=>pins.slice(i+1).every(b=>Math.hypot(a.cx.baseVal.value-b.cx.baseVal.value,a.cy.baseVal.value-b.cy.baseVal.value)>=2*a.r.baseVal.value))')
   page.screenshot(path=f'/tmp/vows-atlas-home-{width}.png')
   assert page.locator('.va-object>summary').first.evaluate('(el)=>getComputedStyle(el).display')=='block'
   page.locator('#map-canvas').scroll_into_view_if_needed();page.screenshot(path=f'/tmp/vows-atlas-map-{width}.png')
   for mode in ['america','asia','europe','world']:
    page.locator(f'[data-map-view="{mode}"]').click();expect(page.locator(f'[data-map-view="{mode}"]')).to_have_attribute('aria-pressed','true');overflow()
-  page.locator('.va-map-key [data-map-museum="noma"]').click();expect(page.locator('#museum-noma')).to_have_attribute('open','')
-  page.locator('#museum-noma .va-miniatures a').click();expect(page.locator('#work-mfa-1843>.va-object')).to_have_attribute('open','');photo(page.locator('#work-mfa-1843 .va-slides img:visible'))
+  page.locator('.va-map-key [data-map-museum="penn"]').click();expect(page.locator('#museum-penn')).to_have_attribute('open','')
+  page.locator('#museum-penn .va-miniatures a[href="#work-penn-551-c404"]').click();expect(page.locator('#work-penn-551-c404>.va-object')).to_have_attribute('open','');photo(page.locator('#work-penn-551-c404 .va-slides img:visible'))
   for field,value in [('museum_id','penn'),('period','北齐'),('region','南方／成都'),('form_group','造像碑'),('material_group','石雕')]:
    page.goto(url);page.locator(f'[name="{field}"]').select_option(value)
    expected=sum(w[field]==value for w in data['works']);expect(page.locator('.va-card:visible')).to_have_count(expected)
@@ -51,6 +54,7 @@ with sync_playwright() as pw:
    page.locator('#filters button[type=reset]').click();expect(page.locator('.va-card:visible')).to_have_count(len(data['works']))
    page.go_back();expect(page.locator('.va-card:visible')).to_have_count(expected)
   page.goto(url);page.locator('[name=q]').fill('C404');expect(page.locator('.va-card:visible')).to_have_count(1)
+  page.locator('[name=q]').fill('天平');expect(page.locator('.va-card:visible')).to_have_count(1)
   page.locator('[name=q]').fill('不存在的题名');expect(page.locator('#empty')).to_be_visible()
   page.locator('#filters button[type=reset]').click();expect(page.locator('.va-card:visible')).to_have_count(len(data['works']))
   page.locator('[name=sort]').select_option('year-desc')
@@ -80,7 +84,9 @@ with sync_playwright() as pw:
   page.locator('[data-compare-view="na-494-yin"]').select_option(index=1);lightbox(page.locator('[data-compare-work="na-494-yin"] a[data-photo]'))
   page.screenshot(path=f'/tmp/vows-atlas-compare-{width}.png');overflow()
   page.locator('#compare-clear').click();expect(page.locator('[data-compare-work]')).to_have_count(0)
-  page.goto(url+'?museum_id=penn#work-mfa-1843');expect(page.locator('#work-mfa-1843>.va-object')).to_have_attribute('open','');expect(page.locator('.va-card:visible')).to_have_count(len(data['works']))
+  page.goto(url+'?museum_id=met#work-penn-551-c404');expect(page.locator('#work-penn-551-c404>.va-object')).to_have_attribute('open','');expect(page.locator('.va-card:visible')).to_have_count(len(data['works']))
+  page.goto(url+'#work-museum-1852');expect(page.locator('#work-museum-1852 .va-object')).to_have_attribute('open','')
+  expect(page.locator('.va-catalogue #work-museum-1852')).to_have_count(0)
   page.goto(url+'#work-museum-1848');g=page.locator('#work-museum-1848 .va-gallery')
   for tab in g.locator('[data-view]').all():
    tab.press('Enter');photo(g.locator('.va-photo:visible img'));lightbox(g.locator('.va-photo:visible a[data-photo]'));overflow()
@@ -88,7 +94,7 @@ with sync_playwright() as pw:
   for im in g.locator('.va-photo img').all():photo(im)
   g.locator('[data-all]').click();expect(g.locator('.va-photo:visible')).to_have_count(1)
   assert page.locator('.va-object[open]>summary span').evaluate_all('els=>els.every(el=>getComputedStyle(el).transform==="none")')
-  page.goto(url+'#work-mfa-1843');page.locator('#work-mfa-1843 .va-slides img').scroll_into_view_if_needed();page.screenshot(path=f'/tmp/vows-atlas-detail-{width}.png')
+  page.goto(url+'#work-penn-551-c404');page.locator('#work-penn-551-c404 .va-slides img').scroll_into_view_if_needed();page.screenshot(path=f'/tmp/vows-atlas-detail-{width}.png')
   page.goto(url+'#catalogue');page.screenshot(path=f'/tmp/vows-atlas-catalogue-{width}.png')
  # Every object, original view and label at phone width.
  page.set_viewport_size({'width':390,'height':844})
@@ -101,7 +107,7 @@ with sync_playwright() as pw:
   overflow()
  # Keyboard operation, deep reading link, entrance, and no-JS catalogue.
  page.goto(url+'#work-penn-551-c404');page.locator('#work-penn-551-c404>.va-object>summary').press('Enter');expect(page.locator('#work-penn-551-c404>.va-object')).not_to_have_attribute('open','')
- page.goto(url+'#work-mfah-526-faxing');page.locator('#work-mfah-526-faxing .va-reading').click();assert page.url.endswith('/faxing-526/')
+ page.goto(url+'#work-mfah-526-faxing');page.locator('#work-mfah-526-faxing .va-reading[href="../faxing-526/"]').click();assert page.url.endswith('/faxing-526/')
  page.goto(url+'../');page.locator('a[href="atlas/"]').first.click();expect(page.locator('h1')).to_have_text('所见造像')
  plain=browser.new_page(java_script_enabled=False,viewport={'width':390,'height':844});plain.goto(url)
  expect(plain.locator('.va-card')).to_have_count(len(data['works']));plain.locator('#work-museum-1848>.va-object>summary').click();expect(plain.locator('#work-museum-1848 .va-slides img:visible')).to_have_count(5)

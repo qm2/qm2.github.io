@@ -1,106 +1,6 @@
 {
   "works": [
     {
-      "id": "cd-buddha-head-1784",
-      "title": "佛头",
-      "title_en": "Buddha Head",
-      "date": "南朝（420—589年）",
-      "period": "南朝",
-      "year_start": 420,
-      "year_end": 589,
-      "date_kind": "period",
-      "material": "石材（具体石种待核）",
-      "form": "佛首",
-      "iconography": "佛头",
-      "owner": "成都博物馆",
-      "owner_city": "成都",
-      "viewing_museum": "成都博物馆",
-      "viewing_city": "成都",
-      "viewing_museum_candidate": "成都博物馆",
-      "viewing_evidence": "同组原研究包记录为成都博物馆；照片内英文标示 Unearthed from Kuan Alley, Chengdu。",
-      "accession": null,
-      "origin": null,
-      "discovery": "成都宽巷子出土（据照片内现代展签）",
-      "photos": [
-        {
-          "number": 1784,
-          "role": "front",
-          "caption": "佛头及下方现场展签",
-          "rotation_ccw": 0
-        }
-      ],
-      "sources": [],
-      "status": "confirmed",
-      "issue": "仅一张照片，展签在作品下方；无独立展签照片、馆藏编号、具体石种或更窄断代。",
-      "scope": "main",
-      "reading_url": null,
-      "museum_id": "chengdu",
-      "visit_date": null,
-      "hero": 1784,
-      "region": "南方／成都",
-      "track": "南朝",
-      "date_note": "",
-      "catalogue_note": "",
-      "city": "成都",
-      "museum": "成都博物馆",
-      "material_group": "石雕",
-      "form_group": "佛首",
-      "date_kind_label": "时期范围"
-    },
-    {
-      "id": "cd-undated-screen",
-      "title": "背屏式佛造像",
-      "title_en": null,
-      "date": "南朝（420—589年）",
-      "period": "南朝",
-      "year_start": 420,
-      "year_end": 589,
-      "date_kind": "period",
-      "material": "石材（具体石种待核）",
-      "form": "背屏式造像",
-      "iconography": "一佛、四菩萨、四弟子、二力士（据展签）",
-      "owner": "成都博物馆",
-      "owner_city": "成都",
-      "viewing_museum": "成都博物馆",
-      "viewing_city": "成都",
-      "viewing_museum_candidate": "成都博物馆",
-      "viewing_evidence": "原研究包将这组成都商业街与西安路作品记为成都博物馆亲见；1779展签可核出土地。",
-      "accession": null,
-      "origin": null,
-      "discovery": "成都商业街出土（据展签）",
-      "photos": [
-        {
-          "number": 1778,
-          "role": "front",
-          "caption": "背屏式佛造像正面",
-          "rotation_ccw": 0
-        },
-        {
-          "number": 1779,
-          "role": "label",
-          "caption": "背屏式佛造像现场展签",
-          "rotation_ccw": 0
-        }
-      ],
-      "sources": [],
-      "status": "confirmed",
-      "issue": "展签未列馆藏编号与具体年代；420—589为南朝范围，不是精确制作年。",
-      "scope": "main",
-      "reading_url": null,
-      "museum_id": "chengdu",
-      "visit_date": null,
-      "hero": 1778,
-      "region": "南方／成都",
-      "track": "南朝",
-      "date_note": "",
-      "catalogue_note": "",
-      "city": "成都",
-      "museum": "成都博物馆",
-      "material_group": "石雕",
-      "form_group": "背屏式造像",
-      "date_kind_label": "时期范围"
-    },
-    {
       "id": "cd-490-fahai",
       "title": "释法海与母造弥勒像",
       "date": "490年",
@@ -148,7 +48,17 @@
       "museum": "成都博物馆",
       "material_group": "石雕",
       "form_group": "背屏式造像",
-      "date_kind_label": "明确纪年"
+      "date_kind_label": "明确纪年",
+      "group": "southern",
+      "inscription": {
+        "status": "text",
+        "order": 10,
+        "passage": 2,
+        "era": "永明八年",
+        "donors": "比丘释法海与母亲",
+        "intent": "追念亡父，愿亲属与众生在龙华三会得度",
+        "evidence": "母子把愿望刻在背面建筑的两旁。他们为已故的父亲造弥勒像，盼着未来弥勒成佛说法时，一家人都能早早赶到。"
+      }
     },
     {
       "id": "na-494-yin",
@@ -222,7 +132,19 @@
       "museum": "纳尔逊—阿特金斯艺术博物馆",
       "material_group": "石雕",
       "form_group": "背屏式造像",
-      "date_kind_label": "明确纪年"
+      "date_kind_label": "明确纪年",
+      "group": "northern-wei",
+      "inscription": {
+        "status": "text",
+        "order": 10,
+        "summary_anchor": "photo-1864",
+        "focus": 1866,
+        "passage": 3,
+        "era": "太和十八年",
+        "donors": "清信士尹受国",
+        "intent": "为亡父造像，愿七世父母与众生同受其福",
+        "evidence": "正面，佛座前有两头狮子、一只供盘和小小的供养人。翻到背面，才读到一个儿子为亡父许下的愿望。他盼望父亲往后的每一生，都还有机会听佛说法。"
+      }
     },
     {
       "id": "met-495-dipankara",
@@ -276,7 +198,14 @@
       "museum": "纽约大都会艺术博物馆",
       "material_group": "石雕",
       "form_group": "背屏式造像",
-      "date_kind_label": "明确纪年"
+      "date_kind_label": "明确纪年",
+      "group": "northern-wei",
+      "inscription": {
+        "status": "recorded",
+        "order": 20,
+        "focus": 1815,
+        "evidence": "正面这尊三米多高的立佛是谁？大都会依据背面的铭文，认出他是过去佛燃灯佛。同一面石头上还刻着一尊交脚坐像，馆方推测那是未来佛弥勒。"
+      }
     },
     {
       "id": "cle-500-maitreya",
@@ -334,70 +263,16 @@
       "museum": "克利夫兰美术馆",
       "material_group": "石雕",
       "form_group": "造像碑",
-      "date_kind_label": "明确纪年"
-    },
-    {
-      "id": "nelson-51-27",
-      "title": "释迦牟尼与菩萨、僧人及飞天浮雕",
-      "title_en": "Shakyamuni Buddha Attended by Bodhisattvas, Monks, and Apsaras—A Casing Slab from a Buddhist Monument",
-      "date": "6世纪初",
-      "period": "北魏",
-      "year_start": 500,
-      "year_end": 525,
-      "date_kind": "approx_range",
-      "material": "浅黄色砂岩",
-      "form": "建筑浮雕壁板",
-      "iconography": "释迦牟尼、菩萨、僧人、飞天及供养人；上角佛诞场景据馆方",
-      "owner": "纳尔逊—阿特金斯艺术博物馆",
-      "viewing_museum": "纳尔逊—阿特金斯艺术博物馆",
-      "viewing_city": "堪萨斯城",
-      "visit_date": null,
-      "visit_evidence": "现代现场展签列本馆藏品号及馆藏credit，与馆方藏品记录吻合；未使用目前在展状态推定拍摄时陈列。",
-      "accession": "51-27",
-      "origin": "可能来自陕西西安地区（现场展签）；馆方线上来源栏作西安",
-      "discovery": "",
-      "photos": [
-        {
-          "number": 1878,
-          "role": "front",
-          "caption": "佛龛、两侧眷属及下方供养人",
-          "original_filename": "Image_20261106141114_1878_19.jpg",
-          "rotation_ccw": 0
-        },
-        {
-          "number": 1879,
-          "role": "label",
-          "caption": "现场展签：佛教建筑浮雕壁板",
-          "original_filename": "Image_20261106141114_1879_19.jpg",
-          "rotation_ccw": 0
-        }
-      ],
-      "sources": [
-        {
-          "title": "纳尔逊—阿特金斯：51-27",
-          "url": "https://art.nelson-atkins.org/objects/25957/shakyamuni-buddha-attended-by-bodhisattvas-monks-and-apsar",
-          "read_status": "read"
-        }
-      ],
-      "status": "confirmed",
-      "issue": "",
-      "scope": "main",
-      "deep_reading": null,
-      "dimensions": "70.49 × 63.5厘米",
-      "year_interval_note": "500—525仅为6世纪初的时间轴显示范围，不是新的精确断代。",
-      "note": "与弗利尔F1913.27不是同件。馆方记1951年由C.T.Loo购入；不据此补写具体寺院或考古出土地。",
-      "museum_id": "nelson",
-      "hero": 1878,
-      "region": "北方",
-      "track": "北朝",
-      "date_note": "",
-      "catalogue_note": "馆方记载1951年由C. T. Loo购入。",
-      "reading_url": null,
-      "city": "堪萨斯城",
-      "museum": "纳尔逊—阿特金斯艺术博物馆",
-      "material_group": "石雕",
-      "form_group": "建筑构件／石塔",
-      "date_kind_label": "约年范围"
+      "date_kind_label": "明确纪年",
+      "group": "northern-wei",
+      "inscription": {
+        "status": "recorded",
+        "order": 50,
+        "focus": 1838,
+        "donors": "一位僧人",
+        "intent": "为父母、家人与师长祈福",
+        "evidence": "背面的题记把两种亲缘放在了一起。按克利夫兰美术馆的介绍，造像的僧人同时记挂着养育自己的父母、家人和教导他的师长。"
+      }
     },
     {
       "id": "cd-511-wang",
@@ -447,7 +322,16 @@
       "museum": "成都博物馆",
       "material_group": "石雕",
       "form_group": "背屏式造像",
-      "date_kind_label": "明确纪年"
+      "date_kind_label": "明确纪年",
+      "group": "southern",
+      "inscription": {
+        "status": "text",
+        "order": 30,
+        "era": "天监十年",
+        "donors": "王州子、李慧女",
+        "intent": "愿亡父母见佛",
+        "evidence": "背面题记里有四个字特别实在，叫“咸割身口”。夫妻俩从日常衣食里省下钱来造佛。丈夫的名字，故宫录文作王州子，现场展签作王叔子。"
+      }
     },
     {
       "id": "penn-1895",
@@ -523,7 +407,17 @@
       "museum": "宾夕法尼亚大学博物馆",
       "material_group": "石雕",
       "form_group": "背屏式造像",
-      "date_kind_label": "明确纪年"
+      "date_kind_label": "明确纪年",
+      "group": "northern-wei",
+      "inscription": {
+        "status": "recorded",
+        "order": 60,
+        "focus": 1897,
+        "donors": "Zhang Qianbai 等",
+        "intent": "供像弘法",
+        "evidence": "背铭记载，516年，Shanyang 村的 Zhang Qianbai 为弘扬佛法供奉了这尊弥勒。再看台座，正面和侧面也有刻字。展签提到近五十名供养人，其中许多人都姓张。",
+        "history": "这尊弥勒曾归端方收藏。1917年，宾夕法尼亚大学博物馆从卢芹斋手中购入。馆内另存一张有端方题跋的背铭拓片（2009-11-1）。"
+      }
     },
     {
       "id": "mfah-526-faxing",
@@ -568,6 +462,7 @@
       "catalogue_note": "",
       "museum_id": "mfah",
       "owner": "虚舟收藏（私人收藏）",
+      "credit_line": "虚舟收藏 · 休斯顿美术馆展出",
       "title_en": "Shakyamuni Buddha Triad",
       "year_start": 526,
       "year_end": 526,
@@ -581,7 +476,18 @@
       "museum": "休斯顿美术馆",
       "material_group": "石雕",
       "form_group": "背屏式造像",
-      "date_kind_label": "明确纪年"
+      "date_kind_label": "明确纪年",
+      "group": "northern-wei",
+      "inscription": {
+        "status": "text",
+        "order": 40,
+        "focus": 1841,
+        "passage": 2,
+        "era": "孝昌二年",
+        "donors": "比丘法兴",
+        "intent": "愿国主、师徒、父母、眷属及一切众生成正觉",
+        "evidence": "两头狮子之间，法兴把国主、师徒和家人写进同一行愿文。题首的年号与干支却对不上。孝昌二年是526年，铭中写的乙巳则早一年。"
+      }
     },
     {
       "id": "met-528-yiyi",
@@ -639,7 +545,17 @@
       "museum": "纽约大都会艺术博物馆",
       "material_group": "石雕",
       "form_group": "造像碑",
-      "date_kind_label": "明确纪年"
+      "date_kind_label": "明确纪年",
+      "group": "northern-wei",
+      "inscription": {
+        "status": "text",
+        "order": 30,
+        "focus": 1818,
+        "passage": 2,
+        "donors": "杜善胜等七十人",
+        "intent": "为皇帝、亲人及众生祈福",
+        "evidence": "供养人分列在碑的几面。把题名同长篇愿文对着读，可以从七十人的共同发愿中，单独认出为亡父母和亡兄祈福的关退。唐天宝二年（743）的题记是后来加刻的。"
+      }
     },
     {
       "id": "cd-530-huangzang",
@@ -689,7 +605,16 @@
       "museum": "成都博物馆",
       "material_group": "石雕",
       "form_group": "背屏式造像",
-      "date_kind_label": "明确纪年"
+      "date_kind_label": "明确纪年",
+      "group": "southern",
+      "inscription": {
+        "status": "text",
+        "order": 40,
+        "era": "中大通二年",
+        "donors": "比丘晃藏",
+        "intent": "为亡父母造像，愿先灵与眷属离苦",
+        "evidence": "背面两处僧人修行的场景之间，留下了晃藏的愿文。他先写亡故的父母，随后写到历代先人、眼下的亲人，最后把三界六道也包括进来。"
+      }
     },
     {
       "id": "met-543-yiyi",
@@ -747,13 +672,23 @@
       "museum": "纽约大都会艺术博物馆",
       "material_group": "石雕",
       "form_group": "造像碑",
-      "date_kind_label": "年代范围"
+      "date_kind_label": "年代范围",
+      "group": "eastern-western-wei",
+      "inscription": {
+        "status": "text",
+        "order": 10,
+        "focus": 1820,
+        "passage": 2,
+        "donors": "寺主赫连子悦、都邑主李道赞等五百余人",
+        "intent": "修寺、营塔、供僧，祈愿国土安宁、众生成佛",
+        "evidence": "从533年到543年，营建跨过了北魏和东魏之交。碑文写到众人拿出家资，也记下寺院建成以后，僧众的衣食住药靠谁接续。"
+      }
     },
     {
       "id": "other-1801",
       "title": "如来三尊立像",
       "title_en": "Buddha with Two Attendants",
-      "date": "6世纪（东魏）",
+      "date": "6世纪",
       "period": "东魏",
       "year_start": 534,
       "year_end": 550,
@@ -786,6 +721,10 @@
       ],
       "sources": [
         {
+          "title": "日本国立文化财机构 · 如来三尊立像，发愿人题名",
+          "url": "https://emuseum.nich.go.jp/detail?content_base_id=100863&content_part_id=0&content_pict_id=0&langId=ja&webView="
+        },
+        {
           "url": "https://www.tnm.jp/modules/r_exhibition/index.php?controller=item&id=5830&lang=en",
           "title": "东京国立博物馆：中国佛教雕塑，TC-646与TC-375馆方展品表"
         }
@@ -801,70 +740,25 @@
       "track": "北朝",
       "date_note": "",
       "catalogue_note": "",
+      "dimensions": "高126厘米",
       "city": "东京",
       "museum": "东京国立博物馆",
       "material_group": "石雕",
       "form_group": "背屏式造像",
-      "date_kind_label": "时期范围"
-    },
-    {
-      "id": "sama-eastern-wei-maitreya",
-      "package_id": "sama-28",
-      "title": "东魏弥勒佛像",
-      "title_en": "Miluo, or Maitreya Buddha, the Buddha of the Future",
-      "date": "534—550年",
-      "period": "东魏",
-      "year_start": 534,
-      "year_end": 550,
-      "date_kind": "period",
-      "material": "大理石",
-      "form": "背屏式佛像",
-      "iconography": "弥勒（据展签）",
-      "owner": "圣安东尼奥美术馆",
-      "owner_city": "圣安东尼奥",
-      "viewing_museum": "圣安东尼奥美术馆",
-      "viewing_city": "圣安东尼奥",
-      "viewing_evidence": "用户现场作品与配对展签",
-      "accession": "85.37",
-      "origin": "中国；展签提出可能与龙门相关",
-      "discovery": null,
-      "photos": [
-        {
-          "number": 2465,
-          "role": "front",
-          "caption": "东魏弥勒佛像 · 正面",
-          "rotation_ccw": 0
-        },
-        {
-          "number": 2466,
-          "role": "side",
-          "caption": "东魏弥勒佛像 · 斜侧",
-          "rotation_ccw": 0
-        },
-        {
-          "number": 2467,
-          "role": "label",
-          "caption": "东魏弥勒佛像 · 现场展签",
-          "rotation_ccw": 0
-        }
-      ],
-      "sources": [],
-      "status": "confirmed",
-      "issue": "展签提出可能与龙门有关，尚非确认出土地。本件无可核造像题记，施主与发愿内容未详。",
-      "scope": "main",
-      "reading_url": null,
-      "museum_id": "sama",
-      "visit_date": null,
-      "hero": 2465,
-      "region": "北方",
-      "track": "北朝",
-      "date_note": "",
-      "catalogue_note": "宽大的袍缘在座前层叠展开，背屏和主尊虽有残损，仍保留清楚的正面结构。与已有东魏造像碑比较，先看衣纹如何由身体外侧向下汇聚，以及光背、座具和佛身如何在一整块石头里连接。",
-      "city": "圣安东尼奥",
-      "museum": "圣安东尼奥美术馆",
-      "material_group": "石雕",
-      "form_group": "背屏式造像",
-      "date_kind_label": "时期范围"
+      "date_kind_label": "时期范围",
+      "group": "eastern-western-wei",
+      "inscription": {
+        "status": "recorded",
+        "order": 50,
+        "donors": "僧俗七十五人",
+        "evidence": "三尊像出自同一块石头。原来预备刻愿文的地方只留下界格，背光和台座上却有七十五位发愿人的名字，有些还挤到了边角。",
+        "references": [
+          {
+            "title": "日本国立文化财机构 · 如来三尊立像，发愿人题名",
+            "url": "https://emuseum.nich.go.jp/detail?content_base_id=100863&content_part_id=0&content_pict_id=0&langId=ja&webView="
+          }
+        ]
+      }
     },
     {
       "id": "penn-1893",
@@ -927,7 +821,14 @@
       "museum": "普林斯顿大学艺术博物馆",
       "material_group": "石雕",
       "form_group": "背屏式造像",
-      "date_kind_label": "明确纪年"
+      "date_kind_label": "明确纪年",
+      "group": "eastern-western-wei",
+      "inscription": {
+        "status": "recorded",
+        "order": 40,
+        "era": "天平二年",
+        "evidence": "沿佛衣的下摆找到座前的刻字，衣缘遮住了一部分文字。普林斯顿馆录指出，题记留下了天平二年和供养人的名字，字形介于隶书与楷书之间。"
+      }
     },
     {
       "id": "cle-537-yuanning",
@@ -989,7 +890,16 @@
       "museum": "克利夫兰美术馆",
       "material_group": "石雕",
       "form_group": "造像碑",
-      "date_kind_label": "明确纪年"
+      "date_kind_label": "明确纪年",
+      "group": "eastern-western-wei",
+      "inscription": {
+        "status": "recorded",
+        "order": 30,
+        "focus": 1834,
+        "donors": "元宁",
+        "intent": "愿亡妻往生西方净土",
+        "evidence": "石碑正面，主尊与两位胁侍下方排列着供养人。转到背面才知道这次供养是为谁而作。馆方据铭文介绍，魏宗室元宁祈愿亡妻往生西方净土。"
+      }
     },
     {
       "id": "na-537-lotus",
@@ -1071,7 +981,14 @@
       "museum": "纳尔逊—阿特金斯艺术博物馆",
       "material_group": "石雕",
       "form_group": "造像碑",
-      "date_kind_label": "约年"
+      "date_kind_label": "约年",
+      "group": "eastern-western-wei",
+      "inscription": {
+        "status": "recorded",
+        "order": 20,
+        "focus": 1871,
+        "evidence": "从背面上方的佛龛往下看，礼拜者一排排出现，题名就在小像身旁。它们把供养人留在《法华经》的故事里。约537年是馆方断代。"
+      }
     },
     {
       "id": "cd-545-zhangyuan",
@@ -1125,82 +1042,22 @@
       "museum": "成都博物馆",
       "material_group": "石雕",
       "form_group": "背屏式造像",
-      "date_kind_label": "明确纪年"
-    },
-    {
-      "id": "freer-cosmic-buddha",
-      "title": "毗卢舍那佛立像（宇宙佛）",
-      "title_en": "Cosmic Buddha Pilushena (Vairochana) with the Realms of Existence and other Buddhist scenes",
-      "date": "550—577年",
-      "period": "北齐",
-      "year_start": 550,
-      "year_end": 577,
-      "date_kind": "range",
-      "material": "石灰岩",
-      "form": "单尊立像",
-      "iconography": "佛衣表面刻有佛教宇宙与佛传场景",
-      "owner": "史密森尼国家亚洲艺术博物馆（弗利尔收藏）",
-      "viewing_museum": "史密森尼国家亚洲艺术博物馆（弗利尔收藏）",
-      "viewing_city": "华盛顿",
-      "visit_date": null,
-      "visit_evidence": "现代现场展签列本馆藏品号及馆藏credit，与馆方藏品记录吻合；未使用目前在展状态推定拍摄时陈列。",
-      "accession": "F1923.15",
-      "origin": "中国，可能河南省（馆方归属）",
-      "discovery": "",
-      "photos": [
-        {
-          "number": 1845,
-          "role": "front",
-          "caption": "佛衣正面的佛教世界图像与双足",
-          "original_filename": "Image_20261106141114_1845_19.jpg",
-          "rotation_ccw": 0
-        },
-        {
-          "number": 1846,
-          "role": "back",
-          "caption": "佛衣背面的浅浮雕场景",
-          "original_filename": "Image_20261106141114_1846_19.jpg",
-          "rotation_ccw": 0
-        },
-        {
-          "number": 1847,
-          "role": "label",
-          "caption": "现场展签：The Cosmic Buddha",
-          "original_filename": "Image_20261106141114_1847_19.jpg",
-          "rotation_ccw": 90
-        }
-      ],
-      "sources": [
-        {
-          "title": "国家亚洲艺术博物馆：F1923.15",
-          "url": "https://asia-archive.si.edu/object/F1923.15/",
-          "read_status": "read"
-        }
-      ],
-      "status": "confirmed",
-      "issue": "",
-      "scope": "main",
-      "deep_reading": null,
-      "dimensions": "151.3 × 62.9 × 31.3厘米",
-      "note": "现存无头立像；照片仅记录残存像身，未以网上图片补全。馆方记录1923年购自北京Taku Shanfang。",
-      "museum_id": "nmaa",
-      "hero": 1845,
-      "region": "北方",
-      "track": "北朝",
-      "date_note": "",
-      "catalogue_note": "现存像身的头部已经缺失。馆方记载1923年购自北京Taku Shanfang。",
-      "reading_url": null,
-      "city": "华盛顿",
-      "museum": "史密森尼国立亚洲艺术博物馆",
-      "material_group": "石雕",
-      "form_group": "单尊造像",
-      "date_kind_label": "年代范围"
+      "date_kind_label": "明确纪年",
+      "group": "southern",
+      "inscription": {
+        "status": "text",
+        "order": 20,
+        "era": "大同十一年",
+        "donors": "佛弟子张元",
+        "intent": "为亡父母造释迦、多宝二佛",
+        "evidence": "两枝莲花从同一个罐中伸出，各托一尊佛。张元为父母造的是两佛同坐的场面，题记刻在背面说法图下。"
+      }
     },
     {
       "id": "guimet-ma6346",
       "title": "双面佛教造像碑",
       "title_en": "Stèle votive bouddhique biface",
-      "date": "北齐（550—577年）",
+      "date": "550—577年",
       "period": "北齐",
       "year_start": 550,
       "year_end": 577,
@@ -1239,6 +1096,10 @@
       ],
       "sources": [
         {
+          "title": "法国文化部 Joconde · MA 6346，供养题名",
+          "url": "https://pop.culture.gouv.fr/notice/joconde/50060002448"
+        },
+        {
           "url": "https://depts.washington.edu/silkroad/museums/mg/mgchinawei.html",
           "title": "华盛顿大学 Silk Road：吉美藏 MA 6346 正、侧、背面记录"
         }
@@ -1254,135 +1115,41 @@
       "track": "北朝",
       "date_note": "",
       "catalogue_note": "",
+      "dimensions": "136 × 80 × 32厘米（法国文化部）；155 × 80 × 30厘米（华盛顿大学）",
       "city": "巴黎",
       "museum": "吉美博物馆",
       "material_group": "石雕",
       "form_group": "背屏式造像",
-      "date_kind_label": "时期范围"
-    },
-    {
-      "id": "mfa-1843",
-      "title": "佛教供养碑",
-      "title_en": "Buddhist Votive Stele",
-      "date": "550—577年",
-      "period": "北齐",
-      "year_start": 550,
-      "year_end": 577,
-      "date_kind": "range",
-      "material": "砂岩",
-      "form": "背屏式造像",
-      "iconography": "中央坐佛、胁侍、莲花上小坐像、双狮及炉座；各小像身份未核实",
-      "owner": "新奥尔良美术馆",
-      "viewing_museum": "新奥尔良美术馆",
-      "viewing_city": "新奥尔良",
-      "visit_date": null,
-      "visit_evidence": "作者本轮明确确认在新奥尔良美术馆观看；作品基本资料据现场展签。",
-      "accession": "2014.39",
-      "origin": "",
-      "discovery": "",
-      "photos": [
-        {
-          "number": 1843,
-          "role": "front",
-          "caption": "坐佛与胁侍，上部莲花中的小坐像",
-          "original_filename": "Image_20261106141114_1843_19.jpg",
-          "rotation_ccw": 0
-        },
-        {
-          "number": 1844,
-          "role": "label",
-          "caption": "现场展签：北齐佛教供养碑，2014.39",
-          "original_filename": "Image_20261106141114_1844_19.jpg",
-          "rotation_ccw": 0
-        }
-      ],
-      "sources": [],
-      "status": "confirmed",
-      "issue": "",
-      "scope": "main",
-      "deep_reading": null,
-      "label_credit": "Gift by exchange from Abby Rae Catledge, 2014.39",
-      "museum_id": "noma",
-      "hero": 1843,
-      "region": "北方",
-      "track": "北朝",
-      "date_note": "",
-      "catalogue_note": "",
-      "reading_url": null,
-      "viewing_evidence": "Merton确认在新奥尔良美术馆现场拍摄。",
-      "city": "新奥尔良",
-      "museum": "新奥尔良美术馆",
-      "material_group": "石雕",
-      "form_group": "背屏式造像",
-      "date_kind_label": "年代范围"
-    },
-    {
-      "id": "shanxi-seven-figures-1805",
-      "title": "释迦七尊像",
-      "title_en": "Sakyamuni and his disciples",
-      "date": "北齐（550—577年）",
-      "period": "北齐",
-      "year_start": 550,
-      "year_end": 577,
-      "date_kind": "period",
-      "material": "石材（具体石种待核）",
-      "form": "背屏式造像",
-      "iconography": "释迦与胁侍组合",
-      "owner": "山西博物院",
-      "owner_city": "太原",
-      "viewing_museum": "山西博物院",
-      "viewing_city": "太原",
-      "viewing_museum_candidate": "山西博物院",
-      "viewing_evidence": "Merton确认在收藏馆现场拍摄。",
-      "accession": null,
-      "origin": null,
-      "discovery": "山西省太原市华塔村出土（据展签）",
-      "photos": [
-        {
-          "number": 1805,
-          "role": "front",
-          "caption": "释迦七尊像正面",
-          "rotation_ccw": 0
-        },
-        {
-          "number": 1806,
-          "role": "label",
-          "caption": "释迦七尊像现场展签与台座细部",
-          "rotation_ccw": 0
-        }
-      ],
-      "sources": [
-        {
-          "url": "https://shanximuseum.com.cn/sx/index/index.html",
-          "title": "山西博物院：藏品精粹“释迦七尊像”入口"
-        }
-      ],
-      "status": "confirmed",
-      "issue": "展签 NO.5007 与耳机图示为导览编号，不能录作馆藏号；官网藏品入口确认机构，具体石种与考古年份本记录暂不扩写。",
-      "scope": "main",
-      "reading_url": null,
-      "visit_date": null,
-      "museum_id": "shanxi",
-      "hero": 1805,
-      "region": "北方",
-      "track": "北朝",
-      "date_note": "",
-      "catalogue_note": "",
-      "city": "太原",
-      "museum": "山西博物院",
-      "material_group": "石雕",
-      "form_group": "背屏式造像",
-      "date_kind_label": "时期范围"
+      "date_kind_label": "时期范围",
+      "group": "qi-zhou",
+      "inscription": {
+        "status": "recorded",
+        "order": 60,
+        "focus": 1808,
+        "evidence": "转到千佛环绕的倚坐佛一面，两足之间留出一个刻着供养人姓名的小框。现场展签把两位僧人记作 Fayin、Fayao，法国文化部馆藏档案则作 Faqi、Fayin。",
+        "references": [
+          {
+            "title": "法国文化部 Joconde · MA 6346，供养题名",
+            "url": "https://pop.culture.gouv.fr/notice/joconde/50060002448"
+          }
+        ],
+        "topics": [
+          {
+            "title": "白石佛光 · 吉美双面碑",
+            "url": "../white-marble/#guimet-stele"
+          }
+        ]
+      }
     },
     {
       "id": "penn-551-c404",
       "title": "佛教造像碑",
       "title_en": "Votive Stela",
-      "date": "551年",
+      "date": "551年（后刻追记）",
       "period": "北齐",
       "year_start": 551,
       "year_end": 551,
-      "date_kind": "exact",
+      "date_kind": "retrospective",
       "material": "石灰岩",
       "form": "多层造像碑",
       "iconography": "主龛佛与眷属；上部文殊、维摩诘问答；侧面本生故事据展签",
@@ -1423,7 +1190,7 @@
       "deep_reading": null,
       "dimensions": "99.01 × 59 × 28厘米",
       "note": "1891、1892从575年C429错误关联中分出；C404独立计一件。官网据后世题记记载原奉献于551年，另有1561年修复题记。本轮不释读石刻。",
-      "date_note": "展签括号将北齐终年印成557，属朝代范围问题；本件551年与官网相同。",
+      "date_note": "",
       "museum_id": "penn",
       "hero": 1891,
       "region": "北方",
@@ -1434,13 +1201,20 @@
       "museum": "宾夕法尼亚大学博物馆",
       "material_group": "石雕",
       "form_group": "造像碑",
-      "date_kind_label": "明确纪年"
+      "date_kind_label": "后刻追记",
+      "group": "qi-zhou",
+      "inscription": {
+        "status": "later",
+        "order": 70,
+        "era": "天保二年（后刻追记）",
+        "evidence": "北齐的纪年，是从一篇明代题记里找回来的。据宾大馆录，碑背原铭可能已被磨去，现存的1561年重修记追述了天保二年（551）的初次奉献。"
+      }
     },
     {
       "id": "other-1803",
       "title": "菩萨立像",
       "title_en": "Bodhisattva",
-      "date": "552年（天保三年）",
+      "date": "552年",
       "period": "北齐",
       "year_start": 552,
       "year_end": 552,
@@ -1473,6 +1247,10 @@
       ],
       "sources": [
         {
+          "title": "日本国立文化财机构 ColBase · 菩萨立像及台座铭文",
+          "url": "https://colbase.nich.go.jp/collection_items/tnm/TC-375?locale=ja"
+        },
+        {
           "url": "https://www.tnm.jp/modules/r_exhibition/index.php?controller=item&id=5830&lang=en",
           "title": "东京国立博物馆：中国佛教雕塑，TC-646与TC-375馆方展品表"
         }
@@ -1488,80 +1266,27 @@
       "track": "北朝",
       "date_note": "",
       "catalogue_note": "",
+      "dimensions": "像高180厘米，通高257厘米",
       "city": "东京",
       "museum": "东京国立博物馆",
       "material_group": "石雕",
       "form_group": "背屏式造像",
-      "date_kind_label": "明确纪年"
-    },
-    {
-      "id": "museum-1852",
-      "title": "弥勒与毗卢舍那双面造像碑",
-      "title_en": "Stele with Bodhisattva Maitreya (Mile); reverse with Buddha Vairochana (Pilushena)",
-      "date": "557—581年",
-      "period": "北周",
-      "year_start": 557,
-      "year_end": 581,
-      "date_kind": "range",
-      "material": "大理石，残留彩绘",
-      "form": "双面造像碑",
-      "iconography": "正面弥勒、菩萨与弟子；背面毗卢舍那（据馆方）",
-      "owner": "史密森尼国家亚洲艺术博物馆（弗利尔收藏）",
-      "viewing_museum": "史密森尼国家亚洲艺术博物馆（弗利尔收藏）",
-      "viewing_city": "华盛顿",
-      "visit_date": null,
-      "visit_evidence": "现代现场展签列本馆藏品号及馆藏credit，与馆方藏品记录吻合；未使用目前在展状态推定拍摄时陈列。",
-      "accession": "F1911.412",
-      "origin": "中国，可能陕西省（馆方归属）",
-      "discovery": "",
-      "photos": [
-        {
-          "number": 1852,
-          "role": "front",
-          "caption": "思惟主尊及两侧眷属",
-          "original_filename": "Image_20261106141114_1852_19.jpg",
-          "rotation_ccw": 0
-        },
-        {
-          "number": 1853,
-          "role": "back",
-          "caption": "背面浅刻佛像与图像线条",
-          "original_filename": "Image_20261106141114_1853_19.jpg",
-          "rotation_ccw": 0
-        },
-        {
-          "number": 1854,
-          "role": "label",
-          "caption": "现场展签：Future Buddha and Company",
-          "original_filename": "Image_20261106141114_1854_19.jpg",
-          "rotation_ccw": 90
-        }
-      ],
-      "sources": [
-        {
-          "title": "国家亚洲艺术博物馆：F1911.412",
-          "url": "https://asia-archive.si.edu/object/F1911.412/",
-          "read_status": "read"
-        }
-      ],
-      "status": "confirmed",
-      "issue": "",
-      "scope": "main",
-      "deep_reading": null,
-      "dimensions": "102.4 × 47.2 × 12.8厘米",
-      "note": "背面尊格依据馆方定名，不由照片浅淡线条自行辨认。",
-      "museum_id": "nmaa",
-      "hero": 1852,
-      "region": "北方",
-      "track": "北朝",
-      "date_note": "",
-      "catalogue_note": "背面毗卢舍那佛的辨认依据馆方记录。",
-      "reading_url": null,
-      "city": "华盛顿",
-      "museum": "史密森尼国立亚洲艺术博物馆",
-      "material_group": "石雕",
-      "form_group": "造像碑",
-      "date_kind_label": "年代范围"
+      "date_kind_label": "明确纪年",
+      "group": "qi-zhou",
+      "inscription": {
+        "status": "recorded",
+        "order": 50,
+        "era": "天保三年",
+        "donors": "长子县令夫妇、族亲及乡人",
+        "intent": "祈愿皇室长寿、百姓安泰",
+        "evidence": "菩萨足下的方座四面刻了两千多字，大半篇幅都留给了参与结缘的人。长子县令夫妇与族亲、乡人共同造像，愿望从朝廷一直写到乡里。",
+        "references": [
+          {
+            "title": "日本国立文化财机构 ColBase · 菩萨立像及台座铭文",
+            "url": "https://colbase.nich.go.jp/collection_items/tnm/TC-375?locale=ja"
+          }
+        ]
+      }
     },
     {
       "id": "france-1810",
@@ -1606,6 +1331,10 @@
       ],
       "sources": [
         {
+          "title": "赛努奇博物馆 · 汉字与书写，碑侧细节",
+          "url": "https://www.cernuschi.paris.fr/sites/default/files/ecriture_chinoise_ver2.pdf#page=6"
+        },
+        {
           "url": "https://www.cernuschi.paris.fr/sites/default/files/dossier_bouddhisme_v2.pdf",
           "title": "赛努奇博物馆：Le bouddhisme en Chine 教师资料，第3页作品表"
         },
@@ -1625,75 +1354,30 @@
       "track": "北朝",
       "date_note": "",
       "catalogue_note": "",
+      "dimensions": "132 × 60 × 27.5厘米",
       "city": "巴黎",
       "museum": "赛努奇博物馆",
       "material_group": "石雕",
       "form_group": "造像碑",
-      "date_kind_label": "明确纪年"
-    },
-    {
-      "id": "met-1823",
-      "title": "彩绘石雕四佛塔",
-      "title_en": "Pagoda base with four Buddhas",
-      "date": "约560—575年",
-      "period": "北齐",
-      "year_start": 560,
-      "year_end": 575,
-      "date_kind": "circa_range",
-      "material": "石灰岩，残存彩绘",
-      "form": "石塔／佛龛建筑构件",
-      "iconography": "中央柱四佛、周壁千佛，具体佛名未确定",
-      "owner": "纽约大都会艺术博物馆",
-      "owner_city": "纽约",
-      "viewing_museum": "纽约大都会艺术博物馆",
-      "viewing_city": "纽约",
-      "viewing_museum_candidate": "纽约大都会艺术博物馆",
-      "viewing_evidence": "作品照片可见大都会Gallery206既有完整陈列环境，现代展签与官网1988.303对应。",
-      "accession": "1988.303",
-      "origin": "中国；现场展签认为可能山东",
-      "discovery": null,
-      "photos": [
-        {
-          "number": 1823,
-          "role": "front",
-          "caption": "四佛塔的门道、中央柱与护卫形象",
-          "rotation_ccw": 0
-        },
-        {
-          "number": 1824,
-          "role": "label",
-          "caption": "彩绘石雕四佛塔现场展签",
-          "rotation_ccw": 0
-        }
-      ],
-      "sources": [
-        {
-          "url": "https://www.metmuseum.org/art/collection/search/42705",
-          "title": "大都会：Pagoda base with four Buddhas，1988.303"
-        }
-      ],
-      "status": "confirmed",
-      "issue": "官网现题与展签 Funerary Pagoda with Four Buddhas 不同；两者同号。只保留1823、1824，1825—1827属于另一件唐代造像碑。",
-      "scope": "main",
-      "reading_url": null,
-      "museum_id": "met",
-      "visit_date": null,
-      "hero": 1823,
-      "region": "北方",
-      "track": "北朝",
-      "date_note": "",
-      "catalogue_note": "",
-      "city": "纽约",
-      "museum": "纽约大都会艺术博物馆",
-      "material_group": "石雕",
-      "form_group": "建筑构件／石塔",
-      "date_kind_label": "约年范围"
+      "date_kind_label": "明确纪年",
+      "group": "qi-zhou",
+      "inscription": {
+        "status": "recorded",
+        "order": 40,
+        "evidence": "正面三层佛龛之上，文殊与维摩诘相对而坐。供养人的名字和发愿缘由则要到碑侧和背面去找。赛努奇的教学图册还拍下了左侧安排刻字的界格。",
+        "references": [
+          {
+            "title": "赛努奇博物馆 · 汉字与书写，碑侧细节",
+            "url": "https://www.cernuschi.paris.fr/sites/default/files/ecriture_chinoise_ver2.pdf#page=6"
+          }
+        ]
+      }
     },
     {
       "id": "museum-1848",
       "title": "多佛造像碑",
       "title_en": "Stele with Buddhas of the Past, Present and Future",
-      "date": "565年；1516年再奉献",
+      "date": "565年",
       "period": "北齐",
       "year_start": 565,
       "year_end": 565,
@@ -1799,7 +1483,21 @@
       "museum": "史密森尼国立亚洲艺术博物馆",
       "material_group": "石雕",
       "form_group": "背屏式造像",
-      "date_kind_label": "明确纪年"
+      "date_kind_label": "明确纪年",
+      "group": "qi-zhou",
+      "inscription": {
+        "status": "recorded",
+        "order": 30,
+        "focus": 1849,
+        "donors": "河北曲阳的供养人",
+        "evidence": "座背留下了相隔近千年的两次奉献。北齐的铭文写到河北曲阳的供养人，纪年为565年。从右数到第十一行，接着读到的却是明代人于1516年再度奉献这座碑的题记。",
+        "topics": [
+          {
+            "title": "白石佛光 · 双思惟菩萨",
+            "url": "../white-marble/#freer-double-pensive"
+          }
+        ]
+      }
     },
     {
       "id": "na-569-daolin",
@@ -1865,127 +1563,15 @@
       "museum": "纳尔逊—阿特金斯艺术博物馆",
       "material_group": "石雕",
       "form_group": "造像碑",
-      "date_kind_label": "明确纪年"
-    },
-    {
-      "id": "cle-570s-dual",
-      "title": "释迦与弥勒双面造像碑",
-      "date": "约570年代",
-      "period": "北齐",
-      "material": "大理石，彩绘",
-      "form": "双面背屏式造像碑",
-      "dimensions": "高119厘米",
-      "iconography": null,
-      "hero": 1830,
-      "photos": [
-        {
-          "number": 1830,
-          "role": "artwork"
-        },
-        {
-          "number": 1831,
-          "role": "artwork"
-        },
-        {
-          "number": 1832,
-          "role": "label"
-        }
-      ],
-      "reading_url": "../cle-570s-dual/",
-      "sources": [
-        {
-          "title": "Cleveland Museum：570s 释迦与弥勒双面碑 1993.108",
-          "url": "https://www.clevelandart.org/art/1993.108"
-        },
-        {
-          "title": "Cleveland Museum：北齐约570年代双面碑研究史",
-          "url": "https://www.clevelandart.org/print/art/1993.108"
-        }
-      ],
-      "scope": "main",
-      "visit_date": null,
-      "region": "北方",
-      "track": "北朝",
-      "accession": "1993.108",
-      "catalogue_note": "",
-      "museum_id": "cleveland",
-      "owner": "克利夫兰美术馆",
-      "title_en": null,
-      "year_start": 570,
-      "year_end": 579,
-      "date_kind": "circa_range",
-      "origin": null,
-      "discovery": null,
-      "status": "confirmed",
-      "date_note": "",
-      "viewing_evidence": "既有精读资料与作者现场照片；未从文件名推定到访日期。",
-      "city": "克利夫兰",
-      "museum": "克利夫兰美术馆",
-      "material_group": "石雕",
-      "form_group": "造像碑",
-      "date_kind_label": "约年范围"
-    },
-    {
-      "id": "freer-pensive-maitreya",
-      "title": "弥勒菩萨思惟像",
-      "title_en": "The Bodhisattva Mile (Sanskrit Maitreya), seated in “Pensive Pose”",
-      "date": "约575年",
-      "period": "北齐",
-      "year_start": 575,
-      "year_end": 575,
-      "date_kind": "circa",
-      "material": "大理石，残留彩绘与底层涂料",
-      "form": "单尊背屏菩萨像",
-      "iconography": "树下思惟弥勒；底座莲池化生（据馆方）",
-      "owner": "史密森尼国家亚洲艺术博物馆（弗利尔收藏）",
-      "viewing_museum": "史密森尼国家亚洲艺术博物馆（弗利尔收藏）",
-      "viewing_city": "华盛顿",
-      "visit_date": null,
-      "visit_evidence": "现代现场展签列本馆藏品号及馆藏credit，与馆方藏品记录吻合；未使用目前在展状态推定拍摄时陈列。",
-      "accession": "F1911.411",
-      "origin": "河北曲阳（现场展签）；官网地理栏仅列中国",
-      "discovery": "",
-      "photos": [
-        {
-          "number": 1885,
-          "role": "front",
-          "caption": "树下思惟菩萨与莲池底座",
-          "original_filename": "Image_20261106141114_1885_19.jpg",
-          "rotation_ccw": 0
-        },
-        {
-          "number": 1886,
-          "role": "label",
-          "caption": "现场展签：Promise for the Future",
-          "original_filename": "Image_20261106141114_1886_19.jpg",
-          "rotation_ccw": 0
-        }
-      ],
-      "sources": [
-        {
-          "title": "国家亚洲艺术博物馆：F1911.411",
-          "url": "https://asia-archive.si.edu/object/F1911.411/",
-          "read_status": "read"
-        }
-      ],
-      "status": "confirmed",
-      "issue": "",
-      "scope": "main",
-      "deep_reading": null,
-      "dimensions": "33 × 17.5 × 15.4厘米",
-      "date_note": "现场展签定为北齐（550—577年），馆方藏品记录进一步定为约575年。",
-      "note": "官网说明用probably represents，中文图像说明仍保留“馆方认为可能表现等待降生的弥勒”。",
-      "museum_id": "nmaa",
-      "hero": 1885,
-      "region": "北方",
-      "track": "北朝",
-      "catalogue_note": "馆方认为这尊思惟像可能表现等待降生的弥勒。",
-      "reading_url": null,
-      "city": "华盛顿",
-      "museum": "史密森尼国立亚洲艺术博物馆",
-      "material_group": "石雕",
-      "form_group": "背屏式造像",
-      "date_kind_label": "约年"
+      "date_kind_label": "明确纪年",
+      "group": "qi-zhou",
+      "inscription": {
+        "status": "recorded",
+        "order": 10,
+        "focus": 1857,
+        "donors": "僧人道林与约二百位供养人",
+        "evidence": "一面是立佛，一面是两层坐佛。走到侧面，石碑的厚度恰好给一行行文字留出了地方。馆方据铭文把这项营造与道林及约二百位供养人联系起来。"
+      }
     },
     {
       "id": "penn-575-c429",
@@ -2047,64 +1633,18 @@
       "museum": "宾夕法尼亚大学博物馆",
       "material_group": "石雕",
       "form_group": "造像碑",
-      "date_kind_label": "明确纪年"
+      "date_kind_label": "明确纪年",
+      "group": "qi-zhou",
+      "inscription": {
+        "status": "recorded",
+        "order": 20,
+        "focus": 1889,
+        "era": "武平六年",
+        "evidence": "沿正面层层龛楣往下看，佛国的场景在这里接上了人间的日历。宾大馆录记下碑面的日期为武平六年四月八日。"
+      }
     }
   ],
   "photos": {
-    "1778": {
-      "number": 1778,
-      "original": "images/originals/Image_20261106003409_1778_19.jpg",
-      "file": "images/1778-900.webp",
-      "variants": [
-        {
-          "file": "images/1778-400.webp",
-          "width": 400
-        },
-        {
-          "file": "images/1778-900.webp",
-          "width": 900
-        },
-        {
-          "file": "images/1778-1280.webp",
-          "width": 1280
-        }
-      ],
-      "width": 1280,
-      "height": 1707,
-      "sha256": "d0f8d0c5f38085ac8b28524a3f11e8dd3b73fe944440d1650debc09e2f0c6b3b",
-      "rotation_ccw": 0,
-      "caption": "背屏式佛造像正面",
-      "role": "front",
-      "work_id": "cd-undated-screen",
-      "original_filename": "Image_20261106003409_1778_19.jpg"
-    },
-    "1779": {
-      "number": 1779,
-      "original": "images/originals/Image_20261106003409_1779_19.jpg",
-      "file": "images/1779-900.webp",
-      "variants": [
-        {
-          "file": "images/1779-400.webp",
-          "width": 400
-        },
-        {
-          "file": "images/1779-900.webp",
-          "width": 900
-        },
-        {
-          "file": "images/1779-1600.webp",
-          "width": 1600
-        }
-      ],
-      "width": 1707,
-      "height": 1280,
-      "sha256": "fdb713952f6a4e504337aa47dd3424bb05aadea108e8007f9521610adaa8ade2",
-      "rotation_ccw": 0,
-      "caption": "背屏式佛造像现场展签",
-      "role": "label",
-      "work_id": "cd-undated-screen",
-      "original_filename": "Image_20261106003409_1779_19.jpg"
-    },
     "1780": {
       "number": 1780,
       "original": "../images/originals/Image_20261106003409_1780_19.jpg",
@@ -2212,33 +1752,6 @@
       "role": "label",
       "work_id": "cd-511-wang",
       "original_filename": "Image_20261106003409_1783_19.jpg"
-    },
-    "1784": {
-      "number": 1784,
-      "original": "images/originals/Image_20261106003409_1784_19.jpg",
-      "file": "images/1784-900.webp",
-      "variants": [
-        {
-          "file": "images/1784-400.webp",
-          "width": 400
-        },
-        {
-          "file": "images/1784-900.webp",
-          "width": 900
-        },
-        {
-          "file": "images/1784-1280.webp",
-          "width": 1280
-        }
-      ],
-      "width": 1280,
-      "height": 1707,
-      "sha256": "9a2e205c6312dcde1163350e0369c8eea4432df826cd473912a585b9b34bdea8",
-      "rotation_ccw": 0,
-      "caption": "佛头及下方现场展签",
-      "role": "front",
-      "work_id": "cd-buddha-head-1784",
-      "original_filename": "Image_20261106003409_1784_19.jpg"
     },
     "1785": {
       "number": 1785,
@@ -2455,60 +1968,6 @@
       "role": "label",
       "work_id": "other-1803",
       "original_filename": "Image_20261106141114_1804_19.jpg"
-    },
-    "1805": {
-      "number": 1805,
-      "original": "images/originals/Image_20261106141114_1805_19.jpg",
-      "file": "images/1805-900.webp",
-      "variants": [
-        {
-          "file": "images/1805-400.webp",
-          "width": 400
-        },
-        {
-          "file": "images/1805-900.webp",
-          "width": 900
-        },
-        {
-          "file": "images/1805-1280.webp",
-          "width": 1280
-        }
-      ],
-      "width": 1280,
-      "height": 1707,
-      "sha256": "b94ce0e7698ddc5e2d9d0134c16af5c918ab54f47527ed6d8e40b504c993273e",
-      "rotation_ccw": 0,
-      "caption": "释迦七尊像正面",
-      "role": "front",
-      "work_id": "shanxi-seven-figures-1805",
-      "original_filename": "Image_20261106141114_1805_19.jpg"
-    },
-    "1806": {
-      "number": 1806,
-      "original": "images/originals/Image_20261106141114_1806_19.jpg",
-      "file": "images/1806-900.webp",
-      "variants": [
-        {
-          "file": "images/1806-400.webp",
-          "width": 400
-        },
-        {
-          "file": "images/1806-900.webp",
-          "width": 900
-        },
-        {
-          "file": "images/1806-1280.webp",
-          "width": 1280
-        }
-      ],
-      "width": 1280,
-      "height": 1707,
-      "sha256": "011021e1728f7091e2c10745ed3c61ab194709e39b3164c309d18a48fe311948",
-      "rotation_ccw": 0,
-      "caption": "释迦七尊像现场展签与台座细部",
-      "role": "label",
-      "work_id": "shanxi-seven-figures-1805",
-      "original_filename": "Image_20261106141114_1806_19.jpg"
     },
     "1807": {
       "number": 1807,
@@ -2915,141 +2374,6 @@
       "work_id": "met-543-yiyi",
       "original_filename": "Image_20261106141114_1822_19.jpg"
     },
-    "1823": {
-      "number": 1823,
-      "original": "images/originals/Image_20261106141114_1823_19.jpg",
-      "file": "images/1823-900.webp",
-      "variants": [
-        {
-          "file": "images/1823-400.webp",
-          "width": 400
-        },
-        {
-          "file": "images/1823-900.webp",
-          "width": 900
-        },
-        {
-          "file": "images/1823-1280.webp",
-          "width": 1280
-        }
-      ],
-      "width": 1280,
-      "height": 1707,
-      "sha256": "d038ba8d6ccc767cd72403a2470bfe8d2865e5eccf8ea566132936886cc9cb4d",
-      "rotation_ccw": 0,
-      "caption": "四佛塔的门道、中央柱与护卫形象",
-      "role": "front",
-      "work_id": "met-1823",
-      "original_filename": "Image_20261106141114_1823_19.jpg"
-    },
-    "1824": {
-      "number": 1824,
-      "original": "images/originals/Image_20261106141114_1824_19.jpg",
-      "file": "images/1824-900.webp",
-      "variants": [
-        {
-          "file": "images/1824-400.webp",
-          "width": 400
-        },
-        {
-          "file": "images/1824-900.webp",
-          "width": 900
-        },
-        {
-          "file": "images/1824-1600.webp",
-          "width": 1600
-        }
-      ],
-      "width": 1702,
-      "height": 1276,
-      "sha256": "6f6bf13e8dbc7aba0c570768a3433707da5279e5f26f78a9383867b05ab43cdb",
-      "rotation_ccw": 0,
-      "caption": "彩绘石雕四佛塔现场展签",
-      "role": "label",
-      "work_id": "met-1823",
-      "original_filename": "Image_20261106141114_1824_19.jpg"
-    },
-    "1830": {
-      "number": 1830,
-      "original": "../images/originals/Image_20261106141114_1830_19.jpg",
-      "file": "../images/1830-900.webp",
-      "variants": [
-        {
-          "file": "../images/1830-400.webp",
-          "width": 400
-        },
-        {
-          "file": "../images/1830-900.webp",
-          "width": 900
-        },
-        {
-          "file": "../images/1830-1280.webp",
-          "width": 1280
-        }
-      ],
-      "width": 1280,
-      "height": 1707,
-      "sha256": "0b59ed8cbecb2519e5a5dde4f51b5d2caacc8fa06a05b4719918daddbe251768",
-      "rotation_ccw": 0,
-      "caption": "正面立佛与残存色彩",
-      "role": "artwork",
-      "work_id": "cle-570s-dual",
-      "original_filename": "Image_20261106141114_1830_19.jpg"
-    },
-    "1831": {
-      "number": 1831,
-      "original": "../images/originals/Image_20261106141114_1831_19.jpg",
-      "file": "../images/1831-900.webp",
-      "variants": [
-        {
-          "file": "../images/1831-400.webp",
-          "width": 400
-        },
-        {
-          "file": "../images/1831-900.webp",
-          "width": 900
-        },
-        {
-          "file": "../images/1831-1280.webp",
-          "width": 1280
-        }
-      ],
-      "width": 1280,
-      "height": 1707,
-      "sha256": "910a72cbad621315451fef09316016768d4ad4505f1511461098e08cf6582183",
-      "rotation_ccw": 0,
-      "caption": "背面交脚坐像",
-      "role": "artwork",
-      "work_id": "cle-570s-dual",
-      "original_filename": "Image_20261106141114_1831_19.jpg"
-    },
-    "1832": {
-      "number": 1832,
-      "original": "../images/originals/Image_20261106141114_1832_19.jpg",
-      "file": "../images/1832-900.webp",
-      "variants": [
-        {
-          "file": "../images/1832-400.webp",
-          "width": 400
-        },
-        {
-          "file": "../images/1832-900.webp",
-          "width": 900
-        },
-        {
-          "file": "../images/1832-1600.webp",
-          "width": 1600
-        }
-      ],
-      "width": 1707,
-      "height": 1280,
-      "sha256": "db8c34e96455567c67aed62131584ca4d6eb2003f30d70d969c7290dad9265f6",
-      "rotation_ccw": 90,
-      "caption": "现场展签",
-      "role": "label",
-      "work_id": "cle-570s-dual",
-      "original_filename": "Image_20261106141114_1832_19.jpg"
-    },
     "1833": {
       "number": 1833,
       "original": "../images/originals/Image_20261106141114_1833_19.jpg",
@@ -3320,141 +2644,6 @@
       "work_id": "mfah-526-faxing",
       "original_filename": "Image_20261106141114_1842_19.jpg"
     },
-    "1843": {
-      "number": 1843,
-      "original": "images/originals/Image_20261106141114_1843_19.jpg",
-      "file": "images/1843-900.webp",
-      "variants": [
-        {
-          "file": "images/1843-400.webp",
-          "width": 400
-        },
-        {
-          "file": "images/1843-900.webp",
-          "width": 900
-        },
-        {
-          "file": "images/1843-1276.webp",
-          "width": 1276
-        }
-      ],
-      "width": 1276,
-      "height": 1702,
-      "sha256": "71a99c900acfb871e1e3b873ebd5b98cda26a24a4b74962fffceac6507b1537f",
-      "rotation_ccw": 0,
-      "caption": "坐佛与胁侍，上部莲花中的小坐像",
-      "role": "front",
-      "work_id": "mfa-1843",
-      "original_filename": "Image_20261106141114_1843_19.jpg"
-    },
-    "1844": {
-      "number": 1844,
-      "original": "images/originals/Image_20261106141114_1844_19.jpg",
-      "file": "images/1844-900.webp",
-      "variants": [
-        {
-          "file": "images/1844-400.webp",
-          "width": 400
-        },
-        {
-          "file": "images/1844-900.webp",
-          "width": 900
-        },
-        {
-          "file": "images/1844-1280.webp",
-          "width": 1280
-        }
-      ],
-      "width": 1280,
-      "height": 1707,
-      "sha256": "905a9cdbf225d1906dc3da60f848b8ddb33e6f536c12b866c46f70646dc778cc",
-      "rotation_ccw": 0,
-      "caption": "现场展签：北齐佛教供养碑，2014.39",
-      "role": "label",
-      "work_id": "mfa-1843",
-      "original_filename": "Image_20261106141114_1844_19.jpg"
-    },
-    "1845": {
-      "number": 1845,
-      "original": "images/originals/Image_20261106141114_1845_19.jpg",
-      "file": "images/1845-900.webp",
-      "variants": [
-        {
-          "file": "images/1845-400.webp",
-          "width": 400
-        },
-        {
-          "file": "images/1845-900.webp",
-          "width": 900
-        },
-        {
-          "file": "images/1845-1280.webp",
-          "width": 1280
-        }
-      ],
-      "width": 1280,
-      "height": 1707,
-      "sha256": "c5ce0b0520cad69344b4927ed354bcfa40f8e776710c2ee9b5c439e3b4adc9d4",
-      "rotation_ccw": 0,
-      "caption": "佛衣正面的佛教世界图像与双足",
-      "role": "front",
-      "work_id": "freer-cosmic-buddha",
-      "original_filename": "Image_20261106141114_1845_19.jpg"
-    },
-    "1846": {
-      "number": 1846,
-      "original": "images/originals/Image_20261106141114_1846_19.jpg",
-      "file": "images/1846-900.webp",
-      "variants": [
-        {
-          "file": "images/1846-400.webp",
-          "width": 400
-        },
-        {
-          "file": "images/1846-900.webp",
-          "width": 900
-        },
-        {
-          "file": "images/1846-1280.webp",
-          "width": 1280
-        }
-      ],
-      "width": 1280,
-      "height": 1707,
-      "sha256": "929c292e5862a8775e8369c0273533abb77954186ecc809ca1e043be9121d0b1",
-      "rotation_ccw": 0,
-      "caption": "佛衣背面的浅浮雕场景",
-      "role": "back",
-      "work_id": "freer-cosmic-buddha",
-      "original_filename": "Image_20261106141114_1846_19.jpg"
-    },
-    "1847": {
-      "number": 1847,
-      "original": "images/originals/Image_20261106141114_1847_19.jpg",
-      "file": "images/1847-900.webp",
-      "variants": [
-        {
-          "file": "images/1847-400.webp",
-          "width": 400
-        },
-        {
-          "file": "images/1847-900.webp",
-          "width": 900
-        },
-        {
-          "file": "images/1847-1600.webp",
-          "width": 1600
-        }
-      ],
-      "width": 1707,
-      "height": 1280,
-      "sha256": "e8e3e5358c488589fff2ed3813b12481be9b19d9e2c0a1de71db4d37f4be9a10",
-      "rotation_ccw": 90,
-      "caption": "现场展签：The Cosmic Buddha",
-      "role": "label",
-      "work_id": "freer-cosmic-buddha",
-      "original_filename": "Image_20261106141114_1847_19.jpg"
-    },
     "1848": {
       "number": 1848,
       "original": "images/originals/Image_20261106141114_1848_19.jpg",
@@ -3562,87 +2751,6 @@
       "role": "label",
       "work_id": "museum-1848",
       "original_filename": "Image_20261106141114_1851_19.jpg"
-    },
-    "1852": {
-      "number": 1852,
-      "original": "images/originals/Image_20261106141114_1852_19.jpg",
-      "file": "images/1852-900.webp",
-      "variants": [
-        {
-          "file": "images/1852-400.webp",
-          "width": 400
-        },
-        {
-          "file": "images/1852-900.webp",
-          "width": 900
-        },
-        {
-          "file": "images/1852-1280.webp",
-          "width": 1280
-        }
-      ],
-      "width": 1280,
-      "height": 1707,
-      "sha256": "5856e179bf3d33330fa30d0236f8a42fc3cdab9f3f8883eadb9a420569577175",
-      "rotation_ccw": 0,
-      "caption": "思惟主尊及两侧眷属",
-      "role": "front",
-      "work_id": "museum-1852",
-      "original_filename": "Image_20261106141114_1852_19.jpg"
-    },
-    "1853": {
-      "number": 1853,
-      "original": "images/originals/Image_20261106141114_1853_19.jpg",
-      "file": "images/1853-900.webp",
-      "variants": [
-        {
-          "file": "images/1853-400.webp",
-          "width": 400
-        },
-        {
-          "file": "images/1853-900.webp",
-          "width": 900
-        },
-        {
-          "file": "images/1853-1280.webp",
-          "width": 1280
-        }
-      ],
-      "width": 1280,
-      "height": 1707,
-      "sha256": "6bb14f4aa1342495b7eea2d04c0c2aee11f7659d256af87b8162ff0aa49185d3",
-      "rotation_ccw": 0,
-      "caption": "背面浅刻佛像与图像线条",
-      "role": "back",
-      "work_id": "museum-1852",
-      "original_filename": "Image_20261106141114_1853_19.jpg"
-    },
-    "1854": {
-      "number": 1854,
-      "original": "images/originals/Image_20261106141114_1854_19.jpg",
-      "file": "images/1854-900.webp",
-      "variants": [
-        {
-          "file": "images/1854-400.webp",
-          "width": 400
-        },
-        {
-          "file": "images/1854-900.webp",
-          "width": 900
-        },
-        {
-          "file": "images/1854-1600.webp",
-          "width": 1600
-        }
-      ],
-      "width": 1707,
-      "height": 1280,
-      "sha256": "70caf2a83233e38e5ab5e6d2a82d4ce301f679eb60a7f3ae54ad287706d511b9",
-      "rotation_ccw": 90,
-      "caption": "现场展签：Future Buddha and Company",
-      "role": "label",
-      "work_id": "museum-1852",
-      "original_filename": "Image_20261106141114_1854_19.jpg"
     },
     "1855": {
       "number": 1855,
@@ -4265,60 +3373,6 @@
       "work_id": "na-494-yin",
       "original_filename": "Image_20261106141114_1877_19.jpg"
     },
-    "1878": {
-      "number": 1878,
-      "original": "images/originals/Image_20261106141114_1878_19.jpg",
-      "file": "images/1878-900.webp",
-      "variants": [
-        {
-          "file": "images/1878-400.webp",
-          "width": 400
-        },
-        {
-          "file": "images/1878-900.webp",
-          "width": 900
-        },
-        {
-          "file": "images/1878-1280.webp",
-          "width": 1280
-        }
-      ],
-      "width": 1280,
-      "height": 1707,
-      "sha256": "2c2a9a1e283c38171ebb76ad3731318cdb127e3c6ed42310dde2afab4ec0818b",
-      "rotation_ccw": 0,
-      "caption": "佛龛、两侧眷属及下方供养人",
-      "role": "front",
-      "work_id": "nelson-51-27",
-      "original_filename": "Image_20261106141114_1878_19.jpg"
-    },
-    "1879": {
-      "number": 1879,
-      "original": "images/originals/Image_20261106141114_1879_19.jpg",
-      "file": "images/1879-900.webp",
-      "variants": [
-        {
-          "file": "images/1879-400.webp",
-          "width": 400
-        },
-        {
-          "file": "images/1879-900.webp",
-          "width": 900
-        },
-        {
-          "file": "images/1879-1280.webp",
-          "width": 1280
-        }
-      ],
-      "width": 1280,
-      "height": 1707,
-      "sha256": "2b9557d7286648d2d2c920260efcc53a67658b77fd8e91c38043b979bb00a1da",
-      "rotation_ccw": 0,
-      "caption": "现场展签：佛教建筑浮雕壁板",
-      "role": "label",
-      "work_id": "nelson-51-27",
-      "original_filename": "Image_20261106141114_1879_19.jpg"
-    },
     "1880": {
       "number": 1880,
       "original": "images/originals/Image_20261106141114_1880_19.jpg",
@@ -4453,60 +3507,6 @@
       "role": "label",
       "work_id": "museum-1848",
       "original_filename": "Image_20261106141114_1884_19.jpg"
-    },
-    "1885": {
-      "number": 1885,
-      "original": "images/originals/Image_20261106141114_1885_19.jpg",
-      "file": "images/1885-900.webp",
-      "variants": [
-        {
-          "file": "images/1885-400.webp",
-          "width": 400
-        },
-        {
-          "file": "images/1885-900.webp",
-          "width": 900
-        },
-        {
-          "file": "images/1885-1280.webp",
-          "width": 1280
-        }
-      ],
-      "width": 1280,
-      "height": 1707,
-      "sha256": "1662398a9be87915904e3e6af8cb2560394689914ba0cbe883cfe86657e99874",
-      "rotation_ccw": 0,
-      "caption": "树下思惟菩萨与莲池底座",
-      "role": "front",
-      "work_id": "freer-pensive-maitreya",
-      "original_filename": "Image_20261106141114_1885_19.jpg"
-    },
-    "1886": {
-      "number": 1886,
-      "original": "images/originals/Image_20261106141114_1886_19.jpg",
-      "file": "images/1886-900.webp",
-      "variants": [
-        {
-          "file": "images/1886-400.webp",
-          "width": 400
-        },
-        {
-          "file": "images/1886-900.webp",
-          "width": 900
-        },
-        {
-          "file": "images/1886-1600.webp",
-          "width": 1600
-        }
-      ],
-      "width": 1702,
-      "height": 1276,
-      "sha256": "809b293c1a128af2fde3ca8ca184161796b5736ef7cf8b6b3b545d4ec90dd2a4",
-      "rotation_ccw": 0,
-      "caption": "现场展签：Promise for the Future",
-      "role": "label",
-      "work_id": "freer-pensive-maitreya",
-      "original_filename": "Image_20261106141114_1886_19.jpg"
     },
     "1887": {
       "number": 1887,
@@ -4831,94 +3831,6 @@
       "role": "label",
       "work_id": "penn-1895",
       "original_filename": "Image_20261106141114_1898_19.jpg"
-    },
-    "2465": {
-      "number": 2465,
-      "original": "https://images.mertonmuseum.com/museum-notes/sama-2026/originals/Image_20261111162027_2465_19.jpg",
-      "file": "https://images.mertonmuseum.com/museum-notes/sama-2026/2465-900.webp",
-      "variants": [
-        {
-          "file": "https://images.mertonmuseum.com/museum-notes/sama-2026/2465-400.webp",
-          "width": 400
-        },
-        {
-          "file": "https://images.mertonmuseum.com/museum-notes/sama-2026/2465-900.webp",
-          "width": 900
-        },
-        {
-          "file": "https://images.mertonmuseum.com/museum-notes/sama-2026/2465-1280.webp",
-          "width": 1280
-        }
-      ],
-      "width": 1280,
-      "height": 1707,
-      "sha256": "6f0e5b07e8f1ac4eafff16c4d23dc54075892239084c7ed8cf59bbb63feba2b7",
-      "rotation_ccw": 0,
-      "caption": "正面",
-      "role": "front",
-      "work_id": "sama-eastern-wei-maitreya",
-      "original_filename": "Image_20261111162027_2465_19.jpg",
-      "remote_asset": "2465"
-    },
-    "2466": {
-      "number": 2466,
-      "original": "https://images.mertonmuseum.com/museum-notes/sama-2026/originals/Image_20261111162027_2466_19.jpg",
-      "file": "https://images.mertonmuseum.com/museum-notes/sama-2026/2466-900.webp",
-      "variants": [
-        {
-          "file": "https://images.mertonmuseum.com/museum-notes/sama-2026/2466-400.webp",
-          "width": 400
-        },
-        {
-          "file": "https://images.mertonmuseum.com/museum-notes/sama-2026/2466-900.webp",
-          "width": 900
-        },
-        {
-          "file": "https://images.mertonmuseum.com/museum-notes/sama-2026/2466-1280.webp",
-          "width": 1280
-        }
-      ],
-      "width": 1280,
-      "height": 1707,
-      "sha256": "b9c79d7d611e254a498dc2024c4778ce06e7e60cde02a09da2a2da00c9341a26",
-      "rotation_ccw": 0,
-      "caption": "斜侧",
-      "role": "side",
-      "work_id": "sama-eastern-wei-maitreya",
-      "original_filename": "Image_20261111162027_2466_19.jpg",
-      "remote_asset": "2466"
-    },
-    "2467": {
-      "number": 2467,
-      "original": "https://images.mertonmuseum.com/museum-notes/sama-2026/originals/Image_20261111162027_2467_19.jpg",
-      "file": "https://images.mertonmuseum.com/museum-notes/sama-2026/2467-900.webp",
-      "variants": [
-        {
-          "file": "https://images.mertonmuseum.com/museum-notes/sama-2026/2467-400.webp",
-          "width": 400
-        },
-        {
-          "file": "https://images.mertonmuseum.com/museum-notes/sama-2026/2467-900.webp",
-          "width": 900
-        },
-        {
-          "file": "https://images.mertonmuseum.com/museum-notes/sama-2026/2467-1600.webp",
-          "width": 1600
-        },
-        {
-          "file": "https://images.mertonmuseum.com/museum-notes/sama-2026/2467-1707.webp",
-          "width": 1707
-        }
-      ],
-      "width": 1707,
-      "height": 1280,
-      "sha256": "4884e9973e5f4a47c91c602d26782504214b6e7c9ac56667d63cdf4ba97f0247",
-      "rotation_ccw": 0,
-      "caption": "现场展签",
-      "role": "label",
-      "work_id": "sama-eastern-wei-maitreya",
-      "original_filename": "Image_20261111162027_2467_19.jpg",
-      "remote_asset": "2467"
     }
   },
   "museums": [
@@ -5031,53 +3943,48 @@
       "lat": 35.72,
       "url": "https://www.tnm.jp/",
       "coordinate_note": "东京上野地区示意，观看机构由作者确认。"
+    }
+  ],
+  "groups": [
+    {
+      "id": "northern-wei",
+      "title": "北魏",
+      "periods": [
+        "北魏"
+      ]
     },
     {
-      "id": "shanxi",
-      "name": "山西博物院",
-      "name_en": "Shanxi Museum",
-      "city": "太原",
-      "lon": 112.54,
-      "lat": 37.87,
-      "url": "https://shanximuseum.com.cn/sx/index/index.html",
-      "coordinate_note": "太原城市级示意，观看机构由作者确认。"
+      "id": "eastern-western-wei",
+      "title": "东魏 · 西魏",
+      "periods": [
+        "东魏",
+        "西魏"
+      ]
     },
     {
-      "id": "noma",
-      "name": "新奥尔良美术馆",
-      "name_en": "New Orleans Museum of Art",
-      "city": "新奥尔良",
-      "lon": -90.08,
-      "lat": 29.97,
-      "url": "https://noma.org/",
-      "coordinate_note": "按馆方位置作城市级示意；不是精确入口坐标。"
+      "id": "qi-zhou",
+      "title": "北齐 · 北周",
+      "periods": [
+        "北齐",
+        "北周"
+      ]
     },
     {
-      "id": "sama",
-      "name": "圣安东尼奥美术馆",
-      "city": "圣安东尼奥",
-      "lat": 29.437,
-      "lon": -98.482,
-      "coordinate_basis": "观看机构位置，非作品出土地",
-      "coordinate_note": "圣安东尼奥美术馆馆舍位置；表示观看地点。",
-      "url": "https://www.samuseum.org/"
+      "id": "southern",
+      "title": "南朝",
+      "periods": [
+        "南齐",
+        "南梁",
+        "南朝"
+      ]
     }
   ],
   "stats": {
-    "works": 33,
-    "confirmed": 33,
-    "pending": 0,
-    "photos": 106,
-    "museums": 14,
-    "readings": 15,
-    "exact": 18
-  },
-  "archive": {
-    "additional_photos": 3,
-    "additional_works": 1,
-    "photos": 111,
-    "works": 35,
-    "excluded_works": 3,
-    "context_photos": 1
+    "works": 22,
+    "photos": 81,
+    "museums": 11,
+    "readings": 14,
+    "exact": 17,
+    "transcriptions": 8
   }
 }

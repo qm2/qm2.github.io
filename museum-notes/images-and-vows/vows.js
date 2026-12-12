@@ -23,27 +23,43 @@
   gallery.revealPhoto=id=>{const i=slides.findIndex(s=>s.id===id);if(i>=0){index=i;all=false;update();}};
   if(slides.length>1){controls.hidden=false;tabs.hidden=false;}update();
  });
+ // Keep native disclosure and keyboard behaviour. The shared grid can then
+ // place each open reading below its row, even when the column count changes.
+ const entries=document.querySelectorAll('.iv-entry');
+ entries.forEach(card=>{
+  const panel=card.querySelector('.iv-panel'),summary=card.querySelector('summary'),close=panel.querySelector('[data-fold]');
+  card.classList.add('iv-enhanced');
+  card.after(panel);panel.hidden=!card.open;close.hidden=false;
+  const mark=()=>history.replaceState(history.state,'',location.pathname+location.search+(card.open?'#'+card.id:''));
+  card.addEventListener('toggle',()=>{
+   panel.hidden=!card.open;
+   if(!card.open&&location.hash==='#'+card.id)mark();
+  });
+  summary.addEventListener('click',()=>{
+   requestAnimationFrame(()=>{
+    if(!card.open)return;
+    panel.hidden=false;mark();
+    // A second open work on this row may be far below the first reading.
+    if(panel.getBoundingClientRect().top-card.getBoundingClientRect().bottom>innerHeight*.5)panel.scrollIntoView({block:'start',behavior:'instant'});
+   });
+  });
+  close.addEventListener('click',()=>{
+   card.open=false;panel.hidden=true;summary.focus({preventScroll:true});
+   if(summary.getBoundingClientRect().top<0)card.scrollIntoView({block:'start',behavior:'instant'});
+  });
+ });
  const reveal=()=>{
   let id;try{id=decodeURIComponent(location.hash.slice(1));}catch{return;}
   const target=document.getElementById(id);if(!target)return;
   target.closest('.iv-gallery')?.revealPhoto?.(id);
+  if(target.matches('.iv-entry'))document.getElementById('panel-'+id).hidden=false;
   for(let p=target;p;p=p.parentElement)if(p.tagName==='DETAILS')p.open=true;
   requestAnimationFrame(()=>target.scrollIntoView({block:'start',behavior:'instant'}));
  };
  window.addEventListener('hashchange',reveal);
  document.addEventListener('click',event=>{
-  const a=event.target.closest('a[href^="#photo-"]');
+  const a=event.target.closest('a[href^="#"]');
   if(a&&a.hash===location.hash){event.preventDefault();reveal();}
  });
- const form=document.querySelector('.iv-filters');
- if(form){
-  const search=document.getElementById('iv-search'),region=document.getElementById('iv-region'),text=document.getElementById('iv-text'),rows=[...document.querySelectorAll('.iv-catalogue li')];
-  const update=()=>{
-   const terms=search.value.trim().toLocaleLowerCase().split(/\s+/).filter(Boolean);let count=0;
-   rows.forEach(row=>{row.hidden=!terms.every(t=>row.dataset.search.toLocaleLowerCase().includes(t))||(region.value&&region.value!==row.dataset.region)||(text.value&&text.value!==row.dataset.text);if(!row.hidden)count++;});
-   document.getElementById('iv-count').textContent=`${count} / ${rows.length}件`;document.querySelector('.iv-empty').hidden=count!==0;
-  };
-  form.hidden=false;form.addEventListener('submit',e=>e.preventDefault());form.addEventListener('input',update);form.addEventListener('change',update);form.addEventListener('reset',()=>setTimeout(update,0));update();
- }
  if(location.hash)reveal();
 })();
