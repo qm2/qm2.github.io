@@ -33,6 +33,15 @@ for name in ['readings','stories','history','essays','places','events','comparis
 for d in load('details'):
  assert d['photo'] in by[d['work']]['photos']
  for v in d['variants']:assert v['width']<=d['width']
+order=[item['id'] for item in load('gallery')]
+assert len(order)==len(by) and set(order)==by.keys()
+assert [item['id'] for item in load('atlas-index')]==order
+home=(BASE/'index.html').read_text()
+assert re.findall(r'<article class="object-card cb-work" id="([^"]+)"',home)==order
+assert home.count('<details class="cb-work-details">')==len(order)
+for key in order:
+ assert f'id="{key}-record"' in home and f'href="/museum-notes/chola-bronzes/{key}/"' in home
+assert all(f'id="{ch["id"]}"' in home for ch in load('chapters'))
 cache={};nlinks=0
 for p in BASE.rglob('index.html'):
  parsed=Page(p.read_text());assert len(parsed.ids)==len(set(parsed.ids)),p

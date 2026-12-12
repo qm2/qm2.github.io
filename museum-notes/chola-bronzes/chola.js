@@ -1,8 +1,30 @@
 (() => {
   'use strict';
   const root='/museum-notes/chola-bronzes/';
-  function openHash(){let el;try{el=document.getElementById(decodeURIComponent(location.hash.slice(1)));}catch{return;}if(!el)return;for(let p=el;p;p=p.parentElement)if(p.tagName==='DETAILS')p.open=true;requestAnimationFrame(()=>el.scrollIntoView({block:'start'}));}
-  addEventListener('hashchange',openHash);if(location.hash)setTimeout(openHash,100);
+  function openHash(){
+    let target;
+    try { target=document.getElementById(decodeURIComponent(location.hash.slice(1))); } catch { return; }
+    if(!target)return;
+    const work=target.closest('.cb-work');
+    if(work)work.querySelector('.cb-work-details').open=true;
+    for(let p=target;p;p=p.parentElement)if(p.tagName==='DETAILS')p.open=true;
+    requestAnimationFrame(()=>target.scrollIntoView({block:'start',behavior:'instant'}));
+  }
+  addEventListener('hashchange',openHash);
+  if(location.hash)openHash();
+  document.addEventListener('click',event=>{
+    const link=event.target.closest('a[href^="#"]');
+    if(link && link.hash===location.hash && !event.ctrlKey && !event.metaKey)openHash();
+  });
+  document.querySelectorAll('[data-collapse]').forEach(button=>{
+    button.hidden=false;
+    button.addEventListener('click',()=>{
+      const details=button.closest('.cb-work-details');
+      details.open=false;
+      details.querySelector('summary').focus({preventScroll:true});
+      details.closest('.cb-work').scrollIntoView({block:'start',behavior:'instant'});
+    });
+  });
   const svg=document.getElementById('cb-map');if(!svg)return;
   const form=document.getElementById('cb-filters');const fields=['search','museum','religion','group','sort'];const controls=Object.fromEntries(fields.map(k=>[k,document.getElementById('cb-'+k)]));
   const esc=s=>String(s||'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
@@ -11,7 +33,7 @@
   const filter=()=>{const q=(controls.search?.value||'').trim().toLowerCase();return records.filter(w=>(!q||w.search.toLowerCase().includes(q))&&['museum','religion','group'].every(k=>!controls[k]?.value||w[k==='museum'?'viewing_museum_id':k]===controls[k].value));};
   function readState(){if(!form)return;const qs=new URLSearchParams(location.search);fields.forEach(k=>{const c=controls[k];c.value=qs.get(k)|| (k==='sort'?'catalogue':'');if(c.tagName==='SELECT'&&c.selectedIndex<0)c.selectedIndex=0;});}
   function writeState(){if(!form)return;const qs=new URLSearchParams(location.search);fields.forEach(k=>{const v=controls[k].value;if(v&&!(k==='sort'&&v==='catalogue'))qs.set(k,v);else qs.delete(k);});const u=location.pathname+(qs.size?'?'+qs:'')+location.hash;if(u!==location.pathname+location.search+location.hash)history.pushState({},'',u);}
-  function card(w){return `<a class="cb-card" href="${w.url}"><span class="cb-image-frame"><img style="max-width:min(100%, ${w.width}px)" src="${w.image}" alt="${esc(w.title)}" width="${w.width}" height="${w.height}" loading="lazy"></span><h3>${esc(w.title)}</h3><p>${esc(w.date)}</p></a>`;}
+  function card(w){return `<a class="cb-card" href="${form?w.url:'#'+w.id}"><span class="cb-image-frame"><img style="max-width:min(100%, ${w.width}px)" src="${w.image}" alt="${esc(w.title)}" width="${w.width}" height="${w.height}" loading="lazy"></span><h3>${esc(w.title)}</h3><p>${esc(w.date)}</p></a>`;}
   function selection(){const box=document.getElementById('cb-map-selection');if(!selected){box.innerHTML='';return;}const m=museums.find(m=>m.museum_id===selected),ws=visible.filter(w=>w.viewing_museum_id===selected);if(!ws.length){box.innerHTML='';return;}box.innerHTML=`<h3>${esc(m.label_zh)}</h3><p>${esc(m.city)} · 当前${ws.length}组作品 · <a href="${root}atlas/?museum=${m.museum_id}#catalogue">打开该馆完整图录</a></p><div class="cb-grid">${ws.map(card).join('')}</div>`;}
   function choose(id){selected=id;if(form){controls.museum.value=id;writeState();update();svg.querySelector(`[data-museum="${id}"]`)?.focus({preventScroll:true});}else selection();}
   let customBounds=null;

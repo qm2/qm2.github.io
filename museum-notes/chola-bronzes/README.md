@@ -5,10 +5,11 @@
 ## 数据与页面
 
 - `data/catalogue.json`：38个稳定的观看对象ID（c01—c38），40件单体，81张原片；C14与C20各为两件组合。其余展厅中背景作品不另计。
+- `data/gallery.json`：首页连续陈列的顺序和每件短评。每个作品 ID 只出现一次，地图图录默认顺序与前后作品导航沿用此顺序。首页 `#c20` 等链接自动展开，`#c20-record` 等链接直接定位展签，原 `c20/` 等单件页与首页展开内容共用逐件研究。
 - `data/media.json`：81张原片及2张包内裁切的文件名、SHA256、照片角色、尺寸、公开URL与响应式衍生图。同一原片只保存一次，展柜合照可由多个对象引用；3386、3387归c20，不新增作品。
 - `data/details.json`：6个由原片生成的局部，保留像素裁切范围，不放大、不去反光、不改色。c20另用3387现场近照，c33另用3380背面全图。
 - `data/museums.json`：12家实际观看博物馆，含借展地点。坐标仅供现代馆址导航，复用本站已采用的机构定位，新加达拉斯与奥伯林。
-- `data/readings.json`：逐件文章。`stories.json`为9组神与圣徒，`history.json`为7段历史导览，`chapters.json`为首页6章，`comparisons.json`为8组并看，`sources.json`记录实际阅读范围。
+- `data/readings.json`：逐件文章。`stories.json`为9组神与圣徒，`history.json`为7段历史导览，`chapters.json`保留旧章节与锚点，`comparisons.json`为8组并看，`sources.json`记录实际阅读范围。
 - `atlas-index.json`及47个HTML页面由构建生成。年代栏按年代范围中点归类，c24/c35延续单列。顶部吸附按钮与时期选择器避免寻找底部滚动条。
 
 ## 已核实的重要修正
