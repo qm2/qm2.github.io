@@ -1,6 +1,127 @@
 {
   "works": [
     {
+      "id": "sichuan-0483-xuansong",
+      "title": "释玄嵩造无量寿佛、弥勒佛造像碑",
+      "title_en": null,
+      "date": "483年",
+      "period": "南齐",
+      "year_start": 483,
+      "year_end": 483,
+      "date_kind": "exact",
+      "material": "石",
+      "form": "四面造像碑，现存四块",
+      "dimensions": "主尊石高116.5 × 宽50.8 × 厚12厘米",
+      "iconography": "两大面各刻一尊佛，两侧小龛里还能见到并坐的比丘和在山中禅坐的人。",
+      "owner": "四川博物院",
+      "owner_city": "成都",
+      "viewing_museum": "四川博物院",
+      "viewing_city": "成都",
+      "viewing_evidence": "现场照片及同组展签",
+      "accession": null,
+      "origin": null,
+      "discovery": "四川茂县东较场坝中村寨，1921年",
+      "photos": [
+        {
+          "number": 4136,
+          "role": "front"
+        },
+        {
+          "number": 4144,
+          "role": "other_face"
+        },
+        {
+          "number": 4134,
+          "role": "context"
+        },
+        {
+          "number": 4143,
+          "role": "context"
+        },
+        {
+          "number": 4135,
+          "role": "label"
+        },
+        {
+          "number": 4145,
+          "role": "label"
+        },
+        {
+          "number": 4141,
+          "role": "side"
+        },
+        {
+          "number": 4142,
+          "role": "label"
+        },
+        {
+          "number": 4137,
+          "role": "side"
+        },
+        {
+          "number": 4138,
+          "role": "label"
+        },
+        {
+          "number": 4139,
+          "role": "side"
+        },
+        {
+          "number": 4140,
+          "role": "label"
+        }
+      ],
+      "status": "confirmed",
+      "scope": "main",
+      "reading_url": null,
+      "museum_id": "sichuan",
+      "visit_date": null,
+      "hero": 4136,
+      "region": "南方／茂县",
+      "track": "南朝",
+      "date_note": "",
+      "catalogue_note": "",
+      "sources": [
+        {
+          "title": "故宫博物院：无量寿佛像碑（永明元年）",
+          "url": "https://www.dpm.org.cn/subject_sino/project/china/98500.html"
+        },
+        {
+          "title": "故宫博物院：僧成造铜弥勒像（释玄暠异读）",
+          "url": "https://www.dpm.org.cn/collection/sculpture/228993.html"
+        }
+      ],
+      "city": "成都",
+      "museum": "四川博物院",
+      "material_group": "石雕",
+      "form_group": "造像碑",
+      "date_kind_label": "明确纪年",
+      "group": "southern",
+      "inscription": {
+        "status": "recorded",
+        "order": 13,
+        "era": "永明元年",
+        "donors": "西凉曹比丘释玄嵩",
+        "aliases": [
+          "释玄暠"
+        ],
+        "intent": "为帝主臣王、累世师长、父母兄弟、六亲眷属及一切众生造像",
+        "evidence": "展柜里一宽三窄的四块石头，原来合成一通四面都有造像和题记的碑。绕着最宽的一块走半圈，座前三层垂下的衣摆换成了一双赤足。立佛龛旁有“无量寿佛”四字，坐佛的名字却要到碑侧的愿文里去找。",
+        "excerpt": {
+          "label": "左侧上题记节录",
+          "source_id": "dpm-483",
+          "text": "敬造无量寿、当来弥勒成佛二世尊像。"
+        },
+        "history": "“当来”说的是将来。释玄嵩把西方净土的无量寿佛和未来成佛的弥勒刻在一块石头的两面，又在愿文里盼着众生有朝一日能赶上弥勒在龙华树下的三次说法。\n\n1921年，茂县农民耕地时发现了这通碑，起初就安放在当地。1935年，有人将碑盗凿成数块，挑出造像较多的四块运到成都，准备转卖。这四块被截留下来，成了今天展柜里的一组。\n\n供养人名依四川博物院展签与故宫《无量寿佛像碑》作“释玄嵩”。故宫《僧成造铜弥勒像》引同一篇愿文，作“释玄暠”。",
+        "topics": [
+          {
+            "title": "再看法海母子愿文中的龙华三会",
+            "url": "#cd-490-fahai"
+          }
+        ]
+      }
+    },
+    {
       "id": "cd-490-fahai",
       "title": "释法海与母造弥勒像",
       "date": "490年",
@@ -240,6 +361,11 @@
           {
             "title": "并读法海与母亲的愿文",
             "url": "#cd-490-fahai"
+          },
+          {
+            "title": "四川博物院 · 法爱造观世音立像",
+            "url": "#sichuan-0548-fai",
+            "compare": true
           }
         ]
       }
@@ -518,6 +644,159 @@
       }
     },
     {
+      "id": "sichuan-0523-kang-sheng",
+      "title": "康胜造释迦立像",
+      "title_en": null,
+      "date": "523年",
+      "period": "南梁",
+      "year_start": 523,
+      "year_end": 523,
+      "date_kind": "exact",
+      "material": "砂石",
+      "form": "背屏式造像",
+      "dimensions": "高36.2 × 宽30 × 厚13厘米",
+      "iconography": "据展签，正面有一佛、四菩萨、四弟子与二天王，两侧另刻四护法。背面把佛传故事、说法图和愿文安排在同一面石上。",
+      "owner": "四川博物院",
+      "owner_city": "成都",
+      "viewing_museum": "四川博物院",
+      "viewing_city": "成都",
+      "viewing_evidence": "现场照片及同组展签",
+      "accession": "川博3577号",
+      "origin": null,
+      "discovery": "成都万佛寺遗址",
+      "photos": [
+        {
+          "number": 4078,
+          "role": "front"
+        },
+        {
+          "number": 4080,
+          "role": "rubbing"
+        },
+        {
+          "number": 4079,
+          "role": "label"
+        }
+      ],
+      "status": "confirmed",
+      "scope": "main",
+      "reading_url": null,
+      "museum_id": "sichuan",
+      "visit_date": null,
+      "hero": 4078,
+      "region": "南方／成都",
+      "track": "南朝",
+      "date_note": "",
+      "catalogue_note": "",
+      "sources": [
+        {
+          "title": "刘世龙：从四川博物院所藏万佛寺佛雕看七宝瑞光之艺术考古价值（上），图1",
+          "url": "https://icloud.nmp.gov.tw/Library/EPaperContent?a=212&id=254&nid=955"
+        },
+        {
+          "title": "常青：成都万佛寺药师佛像与南北朝药师佛信仰（2021），图五",
+          "url": "https://www.thepaper.cn/newsDetail_forward_13574606"
+        },
+        {
+          "title": "Zelan Liu：万佛寺窖藏研究（2023），表1、图10及第4.2节",
+          "url": "https://www.mdpi.com/2077-1444/14/6/759"
+        }
+      ],
+      "city": "成都",
+      "museum": "四川博物院",
+      "material_group": "石雕",
+      "form_group": "背屏式造像",
+      "date_kind_label": "明确纪年",
+      "group": "southern",
+      "inscription": {
+        "status": "recorded",
+        "order": 25,
+        "era": "普通四年",
+        "donors": "康胜",
+        "intent": "愿在世眷属安稳，七世父母与一切众生都能见佛闻法、早日成佛",
+        "evidence": "先找佛脚下的莲台。再往下一层，六个小小的乐人排成一行。再看背面拓片，成排的人物下方留出了一整块长方形的地方，刻下康胜的愿文，共十一行、六十五字。",
+        "excerpt": {
+          "label": "背面发愿文节录",
+          "source_id": "nmp-523",
+          "text": "常見佛聞法，及七世父母合一切有形之類，晉同此願，早得成佛，廣度一切"
+        },
+        "history": "背屏只有三十厘米宽。正面除了佛，还有四位菩萨、四位弟子和两位天王。石头转过一个角，两侧又各有护法，佛传故事和说法图则留给了背面。",
+        "topics": [
+          {
+            "title": "十年后，上官法光的释迦立像",
+            "url": "#sichuan-0533-shangguan-faguang",
+            "compare": true
+          }
+        ]
+      }
+    },
+    {
+      "id": "sichuan-0525-shakyamuni",
+      "title": "□宜□公姥造释迦坐像",
+      "title_en": null,
+      "date": "525年",
+      "period": "南梁",
+      "year_start": 525,
+      "year_end": 525,
+      "date_kind": "exact",
+      "material": "石",
+      "form": "背屏式造像",
+      "dimensions": "高21.2厘米",
+      "iconography": "展签列出一佛、四菩萨、二弟子、二力士，两侧另有二护法。",
+      "owner": "四川博物院",
+      "owner_city": "成都",
+      "viewing_museum": "四川博物院",
+      "viewing_city": "成都",
+      "viewing_evidence": "现场照片及同组展签",
+      "accession": null,
+      "origin": null,
+      "discovery": "成都万佛寺遗址（1953—1954年，据展签）",
+      "photos": [
+        {
+          "number": 4081,
+          "role": "front"
+        },
+        {
+          "number": 4083,
+          "role": "rubbing"
+        },
+        {
+          "number": 4082,
+          "role": "label"
+        }
+      ],
+      "status": "confirmed",
+      "scope": "main",
+      "reading_url": null,
+      "museum_id": "sichuan",
+      "visit_date": null,
+      "hero": 4081,
+      "region": "南方／成都",
+      "track": "南朝",
+      "date_note": "",
+      "catalogue_note": "",
+      "sources": [
+        {
+          "title": "Zelan Liu：万佛寺窖藏研究（2023），表1、图10及第4.2节",
+          "url": "https://www.mdpi.com/2077-1444/14/6/759"
+        }
+      ],
+      "city": "成都",
+      "museum": "四川博物院",
+      "material_group": "石雕",
+      "form_group": "背屏式造像",
+      "date_kind_label": "明确纪年",
+      "group": "southern",
+      "inscription": {
+        "status": "recorded",
+        "order": 35,
+        "era": "普通六年",
+        "donors": "□宜□公姥",
+        "evidence": "两头狮子各自向外回头，伸出的前爪却几乎碰在一起。放大背面拓片，一列供养人站在铭文上方。仔细看，其中还有两个只到旁人腰间的小身影。",
+        "history": "供养人的名字只剩几个字可以辨读，题名沿用四川博物院展签的“□宜□公姥”。Zelan Liu 的万佛寺造像表将此处列作姓名难辨。"
+      }
+    },
+    {
       "id": "mfah-526-faxing",
       "title": "法兴造释迦三尊像",
       "date": "526年",
@@ -656,6 +935,85 @@
       }
     },
     {
+      "id": "sichuan-0529-standing-buddha",
+      "title": "中大通元年释迦立像",
+      "title_en": null,
+      "date": "529年",
+      "period": "南梁",
+      "year_start": 529,
+      "year_end": 529,
+      "date_kind": "exact",
+      "material": "石",
+      "form": "圆雕佛立像",
+      "dimensions": "残高155 × 宽58 × 厚37厘米",
+      "iconography": "展厅分布图里的第4尊。头与双手已失，左腿直立，右膝稍屈，双足后面留有一道石条。",
+      "owner": "四川博物院",
+      "owner_city": "成都",
+      "viewing_museum": "四川博物院",
+      "viewing_city": "成都",
+      "viewing_evidence": "展厅分布图第4号，拍摄者确认第四尊为4128",
+      "accession": null,
+      "origin": null,
+      "discovery": "成都万佛寺遗址（1937年，据展签）",
+      "photos": [
+        {
+          "number": 4128,
+          "role": "front"
+        },
+        {
+          "number": 4121,
+          "role": "label"
+        },
+        {
+          "number": 4120,
+          "role": "context"
+        }
+      ],
+      "status": "confirmed",
+      "scope": "main",
+      "reading_url": null,
+      "museum_id": "sichuan",
+      "visit_date": null,
+      "hero": 4128,
+      "region": "南方／成都",
+      "track": "南朝",
+      "date_note": "",
+      "catalogue_note": "",
+      "sources": [
+        {
+          "title": "故宫博物院：佛立像（中大通元年）",
+          "url": "https://www.dpm.org.cn/subject_sino/project/china/98626.html"
+        },
+        {
+          "title": "《成都万佛寺石刻佛教造像的源流》：注12—14（转载）",
+          "url": "https://www.sohu.com/a/479137227_121124392"
+        },
+        {
+          "title": "Zelan Liu：万佛寺窖藏研究（2023），表1、图10及第4.2节",
+          "url": "https://www.mdpi.com/2077-1444/14/6/759"
+        }
+      ],
+      "city": "成都",
+      "museum": "四川博物院",
+      "material_group": "石雕",
+      "form_group": "单尊造像",
+      "date_kind_label": "明确纪年",
+      "group": "southern",
+      "inscription": {
+        "status": "recorded",
+        "order": 16,
+        "era": "中大通元年",
+        "donors": "旧说萧范，另有道猷母子、籍莫（姥）等释读",
+        "evidence": "看展厅分布图的第4号。立佛左腿站直，右膝微屈。顺着右腿上那道长长的弧线往上看，通肩袈裟的衣纹斜斜地收向左肩。造像背面下方还留着十二行铭文，故宫著录现存一百一十九字。",
+        "excerpt": {
+          "label": "像背铭文节录",
+          "source_id": "dpm-529",
+          "text": "中大通元年太岁己酉，……敬造释迦像一躯……与一切众生等成佛果"
+        },
+        "history": "谁出资造了这尊佛？展签讲到萧范在益州任职的那几年，早年有学者把造像主认作萧范。高文、高成刚读作萧范的侍从道猷和他的母亲，吉村怜也赞同这一说法。Zelan Liu 整理万佛寺造像时，在表一列出的则是“籍莫”（姥）。"
+      }
+    },
+    {
       "id": "cd-530-huangzang",
       "title": "晃藏造释迦像",
       "date": "530年",
@@ -780,6 +1138,79 @@
         "donors": "寺主赫连子悦、都邑主李道赞等五百余人",
         "intent": "修寺、营塔、供僧，祈愿国土安宁、众生成佛",
         "evidence": "从533年到543年，营建跨过了北魏和东魏之交。碑文写到众人拿出家资，也记下寺院建成以后，僧众的衣食住药靠谁接续。"
+      }
+    },
+    {
+      "id": "sichuan-0533-shangguan-faguang",
+      "title": "上官法光造释迦立像",
+      "title_en": null,
+      "date": "533年",
+      "period": "南梁",
+      "year_start": 533,
+      "year_end": 533,
+      "date_kind": "exact",
+      "material": "石",
+      "form": "背屏式造像",
+      "dimensions": "高35.5厘米",
+      "iconography": "展签列出一佛、四菩萨、四弟子、二力士，侧面还有六身护法。",
+      "owner": "四川博物院",
+      "owner_city": "成都",
+      "viewing_museum": "四川博物院",
+      "viewing_city": "成都",
+      "viewing_evidence": "现场照片及同组展签",
+      "accession": null,
+      "origin": null,
+      "discovery": "成都万佛寺遗址",
+      "photos": [
+        {
+          "number": 4075,
+          "role": "front"
+        },
+        {
+          "number": 4077,
+          "role": "rubbing"
+        },
+        {
+          "number": 4076,
+          "role": "label"
+        }
+      ],
+      "status": "confirmed",
+      "scope": "main",
+      "reading_url": null,
+      "museum_id": "sichuan",
+      "visit_date": null,
+      "hero": 4075,
+      "region": "南方／成都",
+      "track": "南朝",
+      "date_note": "",
+      "catalogue_note": "",
+      "sources": [
+        {
+          "title": "Zelan Liu：万佛寺窖藏研究（2023），表1、图10及第4.2节",
+          "url": "https://www.mdpi.com/2077-1444/14/6/759"
+        }
+      ],
+      "city": "成都",
+      "museum": "四川博物院",
+      "material_group": "石雕",
+      "form_group": "背屏式造像",
+      "date_kind_label": "明确纪年",
+      "group": "southern",
+      "inscription": {
+        "status": "recorded",
+        "order": 26,
+        "era": "中大通五年",
+        "donors": "上官法光",
+        "evidence": "主尊的头已残失，身旁几位弟子的脸却还看得清。把目光移到背面拓片上，说法图下方，两队供养人从树下相向走来，大人身边还有几个矮小的身影。他们脚下那块长方形的地方刻着造像题记。",
+        "history": "和康胜造像相隔十年，两尊释迦的背屏几乎一样高。展签上，两件的正面都有四位菩萨和四位弟子。到边缘处，康胜请来两位天王，上官法光这里是两位力士。绕到两侧，护法也从四身换成了六身。",
+        "topics": [
+          {
+            "title": "康胜造释迦立像",
+            "url": "#sichuan-0523-kang-sheng",
+            "compare": true
+          }
+        ]
       }
     },
     {
@@ -1152,6 +1583,83 @@
       }
     },
     {
+      "id": "sichuan-0548-fai",
+      "title": "比丘法爱造观世音立像",
+      "title_en": null,
+      "date": "548年",
+      "period": "南梁",
+      "year_start": 548,
+      "year_end": 548,
+      "date_kind": "exact",
+      "material": "石",
+      "form": "背屏式造像",
+      "dimensions": "高44厘米",
+      "iconography": "观音两侧有四位胁侍菩萨、四位弟子与两位力士。展签另记两侧二护法。",
+      "owner": "四川博物院",
+      "owner_city": "成都",
+      "viewing_museum": "四川博物院",
+      "viewing_city": "成都",
+      "viewing_evidence": "现场照片及同组展签",
+      "accession": null,
+      "origin": null,
+      "discovery": "成都万佛寺遗址（1953—1954年，据展签）",
+      "photos": [
+        {
+          "number": 4086,
+          "role": "front"
+        },
+        {
+          "number": 4088,
+          "role": "rubbing"
+        },
+        {
+          "number": 4087,
+          "role": "label"
+        }
+      ],
+      "status": "confirmed",
+      "scope": "main",
+      "reading_url": null,
+      "museum_id": "sichuan",
+      "visit_date": null,
+      "hero": 4086,
+      "region": "南方／成都",
+      "track": "南朝",
+      "date_note": "",
+      "catalogue_note": "",
+      "sources": [
+        {
+          "title": "《成都万佛寺石刻佛教造像的源流》：注12—14（转载）",
+          "url": "https://www.sohu.com/a/479137227_121124392"
+        },
+        {
+          "title": "Zelan Liu：万佛寺窖藏研究（2023），表1、图10及第4.2节",
+          "url": "https://www.mdpi.com/2077-1444/14/6/759"
+        }
+      ],
+      "city": "成都",
+      "museum": "四川博物院",
+      "material_group": "石雕",
+      "form_group": "背屏式造像",
+      "date_kind_label": "明确纪年",
+      "group": "southern",
+      "inscription": {
+        "status": "recorded",
+        "order": 17,
+        "era": "中大同三年（相当于太清二年）",
+        "donors": "比丘法爱",
+        "evidence": "法爱造的观音戴着高冠，赤足立在双狮之间。座前一排小乐人的两边，还各探出一只垂着长鼻的象头。展厅里的背面拓片还保留了礼佛图和下面一方密密的题记。",
+        "history": "展签沿用题记的“中大同三年”。梁武帝在546年改元中大同，次年已改元太清。沿着旧年号数到第三年，就到了太清二年（548）。\n\n五十三年前，释法明也为观世音造像，刻的却是观世音成佛后的模样。把两尊放在一起，一尊戴冠站立，一尊披袈裟而坐，愿文里的“成佛”二字便有了形象。",
+        "topics": [
+          {
+            "title": "成都博物馆 · 释法明造观世音成佛像",
+            "url": "#cd-495-faming",
+            "compare": true
+          }
+        ]
+      }
+    },
+    {
       "id": "guimet-ma6346",
       "title": "双面佛教造像碑",
       "title_en": "Stèle votive bouddhique biface",
@@ -1419,7 +1927,14 @@
         "full_text": "太清五年九月卅日，佛弟子柱僧逸为亡儿李佛施敬造育王像供养，愿存亡眷属在所生处□（值）佛闻法，早悟无生，七□因缘及六道合令，普同斯誓，谨□。",
         "full_note": "录文及缺字据故宫本。成都现场展签节录作“佛弟子杜僧逸”，成都博物馆2020年文章与故宫本均作“柱僧逸”。",
         "translation": "太清五年九月三十日，佛弟子柱僧逸为去世的孩子李佛施造像供养，愿在世和已故的亲人无论生在何处，都能遇佛闻法，早日领悟无生。愿六道众生也同发此愿。",
-        "history": "1995年，成都西安路拓宽时发现了一处窖藏，这尊小立佛就在其中。故宫著录提到，头光背面刻着供养人，记下孩子名字的那段愿文，则刻在佛的双脚后面一块条石上。"
+        "history": "1995年，成都西安路拓宽时发现了一处窖藏，这尊小立佛就在其中。故宫著录提到，头光背面刻着供养人，记下孩子名字的那段愿文，则刻在佛的双脚后面一块条石上。",
+        "topics": [
+          {
+            "title": "四川博物院 · 宇文招造阿育王立像",
+            "url": "#sichuan-0562-0565-yuwen-zhao",
+            "compare": true
+          }
+        ]
       }
     },
     {
@@ -1655,6 +2170,88 @@
       }
     },
     {
+      "id": "sichuan-0562-0565-yuwen-zhao",
+      "title": "宇文招造阿育王立像",
+      "title_en": null,
+      "date": "约562—565年",
+      "period": "北周",
+      "year_start": 562,
+      "year_end": 565,
+      "date_kind": "range",
+      "material": "石",
+      "form": "佛立像",
+      "dimensions": null,
+      "iconography": "阿育王像沿用传说中阿育王为释迦造像的样式。展签右侧的小图是像背题记的拓片。",
+      "owner": "四川博物院",
+      "owner_city": "成都",
+      "viewing_museum": "四川博物院",
+      "viewing_city": "成都",
+      "viewing_evidence": "现场照片及同组展签",
+      "accession": null,
+      "origin": null,
+      "discovery": "成都万佛寺遗址（1937年，据展签）",
+      "photos": [
+        {
+          "number": 4114,
+          "role": "front"
+        },
+        {
+          "number": 4115,
+          "role": "label"
+        }
+      ],
+      "status": "confirmed",
+      "scope": "main",
+      "reading_url": null,
+      "museum_id": "sichuan",
+      "visit_date": null,
+      "hero": 4114,
+      "region": "南方／成都",
+      "track": "北朝",
+      "date_note": "保定二至五年间，据宇文招任职时间推定。",
+      "catalogue_note": "",
+      "sources": [
+        {
+          "title": "苏铉淑：政治、祥瑞和复古（2013），第145页注1、图一与图二",
+          "url": "https://www.dpm.org.cn/journal/247167.html"
+        },
+        {
+          "title": "《成都万佛寺石刻佛教造像的源流》：注12—14（转载）",
+          "url": "https://www.sohu.com/a/479137227_121124392"
+        },
+        {
+          "title": "Zelan Liu：万佛寺窖藏研究（2023），表1、图10及第4.2节",
+          "url": "https://www.mdpi.com/2077-1444/14/6/759"
+        }
+      ],
+      "city": "成都",
+      "museum": "四川博物院",
+      "material_group": "石雕",
+      "form_group": "单尊造像",
+      "date_kind_label": "年代范围",
+      "group": "qi-zhou",
+      "inscription": {
+        "status": "recorded",
+        "order": 15,
+        "era": "保定二至五年间（据职衔推定）",
+        "donors": "益州总管、柱国、赵国公宇文招",
+        "evidence": "从胸前往下看，几道稀疏的衣褶到了膝前，忽然叠得又深又密。把它和成都博物馆那尊还留着八字胡的立佛放在一起，便能看出两件衣裳是怎样一层层披下来的。南梁那尊的题记写“育王像”，北周这一尊写“阿育王像”。",
+        "excerpt": {
+          "label": "像背题记",
+          "photo": 4115,
+          "text": "益州总管柱国赵国公招，敬造阿育王像一躯。"
+        },
+        "history": "南梁那尊是为亡儿所造。这一尊留下的却是一串官衔和一个“招”字。苏铉淑引录时首字作“□州”，据《周书》所记宇文招出任益州总管的时间，把造像放在562至565年间。像上没有刻写年号。\n\n553年，成都转入西魏治下。到了北周，当地依然有人供奉这种相传由阿育王造立的佛像。展签记此像1937年出土，苏铉淑文中记为1882年。",
+        "topics": [
+          {
+            "title": "成都博物馆 · 551年阿育王像",
+            "url": "#cd-551-ashoka",
+            "compare": true
+          }
+        ]
+      }
+    },
+    {
       "id": "museum-1848",
       "title": "多佛造像碑",
       "title_en": "Stele with Buddhas of the Past, Present and Future",
@@ -1778,6 +2375,72 @@
             "url": "../white-marble/#freer-double-pensive"
           }
         ]
+      }
+    },
+    {
+      "id": "sichuan-0567-seated-bodhisattva",
+      "title": "天和二年菩萨坐像",
+      "title_en": null,
+      "date": "567年",
+      "period": "北周",
+      "year_start": 567,
+      "year_end": 567,
+      "date_kind": "exact",
+      "material": "石",
+      "form": "菩萨坐像",
+      "dimensions": null,
+      "iconography": "主尊头部及部分躯干残损。背面仅存纪年题记，未见尊名。",
+      "owner": "四川博物院",
+      "owner_city": "成都",
+      "viewing_museum": "四川博物院",
+      "viewing_city": "成都",
+      "viewing_evidence": "现场照片及同组展签",
+      "accession": null,
+      "origin": null,
+      "discovery": "成都万佛寺遗址（1953—1954年，据展签）",
+      "photos": [
+        {
+          "number": 4084,
+          "role": "front"
+        },
+        {
+          "number": 4085,
+          "role": "label"
+        }
+      ],
+      "status": "confirmed",
+      "scope": "main",
+      "reading_url": null,
+      "museum_id": "sichuan",
+      "visit_date": null,
+      "hero": 4084,
+      "region": "南方／成都",
+      "track": "北朝",
+      "date_note": "",
+      "catalogue_note": "",
+      "sources": [
+        {
+          "title": "Zelan Liu：万佛寺窖藏研究（2023），表1、图10及第4.2节",
+          "url": "https://www.mdpi.com/2077-1444/14/6/759"
+        }
+      ],
+      "city": "成都",
+      "museum": "四川博物院",
+      "material_group": "石雕",
+      "form_group": "单尊造像",
+      "date_kind_label": "明确纪年",
+      "group": "qi-zhou",
+      "inscription": {
+        "status": "recorded",
+        "order": 45,
+        "era": "天和二年",
+        "evidence": "菩萨垂足而坐。顺着一颗颗圆珠往下看，长长的璎珞沿两膝外侧垂落，到了脚踝上方，才在两腿之间连成一道弧。像背的纪年只剩下开头几个字。",
+        "excerpt": {
+          "label": "背面残题",
+          "photo": 4085,
+          "text": "天和二□……"
+        },
+        "history": "四川博物院展签将“天和二□”系于北周天和二年（567）。"
       }
     },
     {
@@ -4787,6 +5450,843 @@
       "role": "label",
       "work_id": "oberlin-1946-39",
       "original_filename": "1f9f6e0e548a31687f269833fcf6d4e4.jpg"
+    },
+    "4134": {
+      "number": 4134,
+      "original": "https://images.mertonmuseum.com/museum-notes/images-and-vows/sichuan-museum/originals/Image_20261212234553_4134_19.jpg",
+      "file": "https://images.mertonmuseum.com/museum-notes/images-and-vows/sichuan-museum/4134-900.webp",
+      "variants": [
+        {
+          "file": "https://images.mertonmuseum.com/museum-notes/images-and-vows/sichuan-museum/4134-400.webp",
+          "width": 400
+        },
+        {
+          "file": "https://images.mertonmuseum.com/museum-notes/images-and-vows/sichuan-museum/4134-900.webp",
+          "width": 900
+        },
+        {
+          "file": "https://images.mertonmuseum.com/museum-notes/images-and-vows/sichuan-museum/4134-1440.webp",
+          "width": 1440
+        }
+      ],
+      "width": 1440,
+      "height": 1080,
+      "sha256": "fd5b681655c20e6cd6443abf53ca045dfe5267448d083152614e2752f65053f9",
+      "rotation_ccw": 0,
+      "caption": "坐佛一侧，主尊与三块侧面残石",
+      "role": "context",
+      "work_id": "sichuan-0483-xuansong",
+      "original_filename": "Image_20261212234553_4134_19.jpg"
+    },
+    "4135": {
+      "number": 4135,
+      "original": "https://images.mertonmuseum.com/museum-notes/images-and-vows/sichuan-museum/originals/Image_20261212234553_4135_19.jpg",
+      "file": "https://images.mertonmuseum.com/museum-notes/images-and-vows/sichuan-museum/4135-900.webp",
+      "variants": [
+        {
+          "file": "https://images.mertonmuseum.com/museum-notes/images-and-vows/sichuan-museum/4135-400.webp",
+          "width": 400
+        },
+        {
+          "file": "https://images.mertonmuseum.com/museum-notes/images-and-vows/sichuan-museum/4135-900.webp",
+          "width": 900
+        },
+        {
+          "file": "https://images.mertonmuseum.com/museum-notes/images-and-vows/sichuan-museum/4135-1600.webp",
+          "width": 1600
+        }
+      ],
+      "width": 1706,
+      "height": 1279,
+      "sha256": "4224ed837c56e95e6af62ea0ce42708200fd4f0d78845f63149feb7cd7246508",
+      "rotation_ccw": 0,
+      "caption": "主展签与原碑四面示意图",
+      "role": "label",
+      "work_id": "sichuan-0483-xuansong",
+      "original_filename": "Image_20261212234553_4135_19.jpg"
+    },
+    "4136": {
+      "number": 4136,
+      "original": "https://images.mertonmuseum.com/museum-notes/images-and-vows/sichuan-museum/originals/Image_20261212234553_4136_19.jpg",
+      "file": "https://images.mertonmuseum.com/museum-notes/images-and-vows/sichuan-museum/4136-900.webp",
+      "variants": [
+        {
+          "file": "https://images.mertonmuseum.com/museum-notes/images-and-vows/sichuan-museum/4136-400.webp",
+          "width": 400
+        },
+        {
+          "file": "https://images.mertonmuseum.com/museum-notes/images-and-vows/sichuan-museum/4136-900.webp",
+          "width": 900
+        },
+        {
+          "file": "https://images.mertonmuseum.com/museum-notes/images-and-vows/sichuan-museum/4136-1279.webp",
+          "width": 1279
+        }
+      ],
+      "width": 1279,
+      "height": 1706,
+      "sha256": "544bc8d095aa4c21e76c1578953560ba8b655d8c0451ba04c6763e678ba35fd7",
+      "rotation_ccw": 0,
+      "caption": "弥勒坐佛面，三层衣摆垂在座前",
+      "role": "front",
+      "work_id": "sichuan-0483-xuansong",
+      "original_filename": "Image_20261212234553_4136_19.jpg"
+    },
+    "4137": {
+      "number": 4137,
+      "original": "https://images.mertonmuseum.com/museum-notes/images-and-vows/sichuan-museum/originals/Image_20261212234553_4137_19.jpg",
+      "file": "https://images.mertonmuseum.com/museum-notes/images-and-vows/sichuan-museum/4137-900.webp",
+      "variants": [
+        {
+          "file": "https://images.mertonmuseum.com/museum-notes/images-and-vows/sichuan-museum/4137-400.webp",
+          "width": 400
+        },
+        {
+          "file": "https://images.mertonmuseum.com/museum-notes/images-and-vows/sichuan-museum/4137-900.webp",
+          "width": 900
+        },
+        {
+          "file": "https://images.mertonmuseum.com/museum-notes/images-and-vows/sichuan-museum/4137-1279.webp",
+          "width": 1279
+        }
+      ],
+      "width": 1279,
+      "height": 1706,
+      "sha256": "a401a35006c96d37a6f872982f0145c852c0cd15e29ab27b5253a9a8de7606bc",
+      "rotation_ccw": 0,
+      "caption": "左侧下块，尖拱龛与山间坐禅的小像",
+      "role": "side",
+      "work_id": "sichuan-0483-xuansong",
+      "original_filename": "Image_20261212234553_4137_19.jpg"
+    },
+    "4138": {
+      "number": 4138,
+      "original": "https://images.mertonmuseum.com/museum-notes/images-and-vows/sichuan-museum/originals/Image_20261212234553_4138_19.jpg",
+      "file": "https://images.mertonmuseum.com/museum-notes/images-and-vows/sichuan-museum/4138-900.webp",
+      "variants": [
+        {
+          "file": "https://images.mertonmuseum.com/museum-notes/images-and-vows/sichuan-museum/4138-400.webp",
+          "width": 400
+        },
+        {
+          "file": "https://images.mertonmuseum.com/museum-notes/images-and-vows/sichuan-museum/4138-900.webp",
+          "width": 900
+        },
+        {
+          "file": "https://images.mertonmuseum.com/museum-notes/images-and-vows/sichuan-museum/4138-1080.webp",
+          "width": 1080
+        }
+      ],
+      "width": 1080,
+      "height": 1440,
+      "sha256": "5caa4892f7efda0e6903a4c0287887c1f9f93817950c0e1bb250dc6a9df7abb8",
+      "rotation_ccw": 0,
+      "caption": "左侧下题记的展签录文",
+      "role": "label",
+      "work_id": "sichuan-0483-xuansong",
+      "original_filename": "Image_20261212234553_4138_19.jpg"
+    },
+    "4139": {
+      "number": 4139,
+      "original": "https://images.mertonmuseum.com/museum-notes/images-and-vows/sichuan-museum/originals/Image_20261212234553_4139_19.jpg",
+      "file": "https://images.mertonmuseum.com/museum-notes/images-and-vows/sichuan-museum/4139-900.webp",
+      "variants": [
+        {
+          "file": "https://images.mertonmuseum.com/museum-notes/images-and-vows/sichuan-museum/4139-400.webp",
+          "width": 400
+        },
+        {
+          "file": "https://images.mertonmuseum.com/museum-notes/images-and-vows/sichuan-museum/4139-900.webp",
+          "width": 900
+        },
+        {
+          "file": "https://images.mertonmuseum.com/museum-notes/images-and-vows/sichuan-museum/4139-1279.webp",
+          "width": 1279
+        }
+      ],
+      "width": 1279,
+      "height": 1706,
+      "sha256": "ee0ef46938a44326384292e457e008e0cf028744c6b3db845e64f7b2cfc4dd76",
+      "rotation_ccw": 0,
+      "caption": "右侧残石，一龛内有两人并坐",
+      "role": "side",
+      "work_id": "sichuan-0483-xuansong",
+      "original_filename": "Image_20261212234553_4139_19.jpg"
+    },
+    "4140": {
+      "number": 4140,
+      "original": "https://images.mertonmuseum.com/museum-notes/images-and-vows/sichuan-museum/originals/Image_20261212234553_4140_19.jpg",
+      "file": "https://images.mertonmuseum.com/museum-notes/images-and-vows/sichuan-museum/4140-900.webp",
+      "variants": [
+        {
+          "file": "https://images.mertonmuseum.com/museum-notes/images-and-vows/sichuan-museum/4140-400.webp",
+          "width": 400
+        },
+        {
+          "file": "https://images.mertonmuseum.com/museum-notes/images-and-vows/sichuan-museum/4140-900.webp",
+          "width": 900
+        },
+        {
+          "file": "https://images.mertonmuseum.com/museum-notes/images-and-vows/sichuan-museum/4140-1279.webp",
+          "width": 1279
+        }
+      ],
+      "width": 1279,
+      "height": 1706,
+      "sha256": "5e097340ca801860a502b2d0a4759eda494dc78d80a1872937a3bcbde3f39cc7",
+      "rotation_ccw": 0,
+      "caption": "右侧题记的展签录文",
+      "role": "label",
+      "work_id": "sichuan-0483-xuansong",
+      "original_filename": "Image_20261212234553_4140_19.jpg"
+    },
+    "4141": {
+      "number": 4141,
+      "original": "https://images.mertonmuseum.com/museum-notes/images-and-vows/sichuan-museum/originals/Image_20261212234553_4141_19.jpg",
+      "file": "https://images.mertonmuseum.com/museum-notes/images-and-vows/sichuan-museum/4141-900.webp",
+      "variants": [
+        {
+          "file": "https://images.mertonmuseum.com/museum-notes/images-and-vows/sichuan-museum/4141-400.webp",
+          "width": 400
+        },
+        {
+          "file": "https://images.mertonmuseum.com/museum-notes/images-and-vows/sichuan-museum/4141-900.webp",
+          "width": 900
+        },
+        {
+          "file": "https://images.mertonmuseum.com/museum-notes/images-and-vows/sichuan-museum/4141-1279.webp",
+          "width": 1279
+        }
+      ],
+      "width": 1279,
+      "height": 1706,
+      "sha256": "61d0e9689ef0a15daca01f78285acf506de361f76aa0e40aac0d765b0b4c979f",
+      "rotation_ccw": 0,
+      "caption": "左侧上块，小龛下方是成行的发愿文",
+      "role": "side",
+      "work_id": "sichuan-0483-xuansong",
+      "original_filename": "Image_20261212234553_4141_19.jpg"
+    },
+    "4142": {
+      "number": 4142,
+      "original": "https://images.mertonmuseum.com/museum-notes/images-and-vows/sichuan-museum/originals/Image_20261212234553_4142_19.jpg",
+      "file": "https://images.mertonmuseum.com/museum-notes/images-and-vows/sichuan-museum/4142-900.webp",
+      "variants": [
+        {
+          "file": "https://images.mertonmuseum.com/museum-notes/images-and-vows/sichuan-museum/4142-400.webp",
+          "width": 400
+        },
+        {
+          "file": "https://images.mertonmuseum.com/museum-notes/images-and-vows/sichuan-museum/4142-900.webp",
+          "width": 900
+        },
+        {
+          "file": "https://images.mertonmuseum.com/museum-notes/images-and-vows/sichuan-museum/4142-1279.webp",
+          "width": 1279
+        }
+      ],
+      "width": 1279,
+      "height": 1706,
+      "sha256": "b4e5234ae2595253787ce38357eea95132237ab4fd248281b922e4eb8c24a5f7",
+      "rotation_ccw": 0,
+      "caption": "左侧上题记的展签录文，释玄嵩的发愿",
+      "role": "label",
+      "work_id": "sichuan-0483-xuansong",
+      "original_filename": "Image_20261212234553_4142_19.jpg"
+    },
+    "4143": {
+      "number": 4143,
+      "original": "https://images.mertonmuseum.com/museum-notes/images-and-vows/sichuan-museum/originals/Image_20261212234553_4143_19.jpg",
+      "file": "https://images.mertonmuseum.com/museum-notes/images-and-vows/sichuan-museum/4143-900.webp",
+      "variants": [
+        {
+          "file": "https://images.mertonmuseum.com/museum-notes/images-and-vows/sichuan-museum/4143-400.webp",
+          "width": 400
+        },
+        {
+          "file": "https://images.mertonmuseum.com/museum-notes/images-and-vows/sichuan-museum/4143-900.webp",
+          "width": 900
+        },
+        {
+          "file": "https://images.mertonmuseum.com/museum-notes/images-and-vows/sichuan-museum/4143-1600.webp",
+          "width": 1600
+        }
+      ],
+      "width": 1706,
+      "height": 1279,
+      "sha256": "5b400a40eaee85b27cd9d9e9df89c159e73ea8eb917c61f153147df8291a6c25",
+      "rotation_ccw": 0,
+      "caption": "绕到立佛一侧看四块残石",
+      "role": "context",
+      "work_id": "sichuan-0483-xuansong",
+      "original_filename": "Image_20261212234553_4143_19.jpg"
+    },
+    "4144": {
+      "number": 4144,
+      "original": "https://images.mertonmuseum.com/museum-notes/images-and-vows/sichuan-museum/originals/Image_20261212234553_4144_19.jpg",
+      "file": "https://images.mertonmuseum.com/museum-notes/images-and-vows/sichuan-museum/4144-900.webp",
+      "variants": [
+        {
+          "file": "https://images.mertonmuseum.com/museum-notes/images-and-vows/sichuan-museum/4144-400.webp",
+          "width": 400
+        },
+        {
+          "file": "https://images.mertonmuseum.com/museum-notes/images-and-vows/sichuan-museum/4144-900.webp",
+          "width": 900
+        },
+        {
+          "file": "https://images.mertonmuseum.com/museum-notes/images-and-vows/sichuan-museum/4144-1279.webp",
+          "width": 1279
+        }
+      ],
+      "width": 1279,
+      "height": 1706,
+      "sha256": "a371e6c6e4737389237c845f057c1622dedcc678ec225c1a56f521d23108caaa",
+      "rotation_ccw": 0,
+      "caption": "无量寿立佛面，佛足下有圆台",
+      "role": "other_face",
+      "work_id": "sichuan-0483-xuansong",
+      "original_filename": "Image_20261212234553_4144_19.jpg"
+    },
+    "4145": {
+      "number": 4145,
+      "original": "https://images.mertonmuseum.com/museum-notes/images-and-vows/sichuan-museum/originals/Image_20261212234553_4145_19.jpg",
+      "file": "https://images.mertonmuseum.com/museum-notes/images-and-vows/sichuan-museum/4145-900.webp",
+      "variants": [
+        {
+          "file": "https://images.mertonmuseum.com/museum-notes/images-and-vows/sichuan-museum/4145-400.webp",
+          "width": 400
+        },
+        {
+          "file": "https://images.mertonmuseum.com/museum-notes/images-and-vows/sichuan-museum/4145-900.webp",
+          "width": 900
+        },
+        {
+          "file": "https://images.mertonmuseum.com/museum-notes/images-and-vows/sichuan-museum/4145-1600.webp",
+          "width": 1600
+        }
+      ],
+      "width": 1706,
+      "height": 1279,
+      "sha256": "15960e9e2223008db3727a0cd159f75c4adc4a4cd8ce813b3feda16cca3521cf",
+      "rotation_ccw": 0,
+      "caption": "立佛面题名“无量寿佛”的展签录文",
+      "role": "label",
+      "work_id": "sichuan-0483-xuansong",
+      "original_filename": "Image_20261212234553_4145_19.jpg"
+    },
+    "4078": {
+      "number": 4078,
+      "original": "https://images.mertonmuseum.com/museum-notes/images-and-vows/sichuan-museum/originals/Image_20261212234553_4078_19.jpg",
+      "file": "https://images.mertonmuseum.com/museum-notes/images-and-vows/sichuan-museum/4078-900.webp",
+      "variants": [
+        {
+          "file": "https://images.mertonmuseum.com/museum-notes/images-and-vows/sichuan-museum/4078-400.webp",
+          "width": 400
+        },
+        {
+          "file": "https://images.mertonmuseum.com/museum-notes/images-and-vows/sichuan-museum/4078-900.webp",
+          "width": 900
+        },
+        {
+          "file": "https://images.mertonmuseum.com/museum-notes/images-and-vows/sichuan-museum/4078-1600.webp",
+          "width": 1600
+        }
+      ],
+      "width": 1706,
+      "height": 1279,
+      "sha256": "2a5c1c1634f6b6a69105e94484a80647a6d9872290888d2f64e287caee133d1e",
+      "rotation_ccw": 0,
+      "caption": "康胜造释迦立像，莲台下的六位乐人",
+      "role": "front",
+      "work_id": "sichuan-0523-kang-sheng",
+      "original_filename": "Image_20261212234553_4078_19.jpg"
+    },
+    "4079": {
+      "number": 4079,
+      "original": "https://images.mertonmuseum.com/museum-notes/images-and-vows/sichuan-museum/originals/Image_20261212234553_4079_19.jpg",
+      "file": "https://images.mertonmuseum.com/museum-notes/images-and-vows/sichuan-museum/4079-900.webp",
+      "variants": [
+        {
+          "file": "https://images.mertonmuseum.com/museum-notes/images-and-vows/sichuan-museum/4079-400.webp",
+          "width": 400
+        },
+        {
+          "file": "https://images.mertonmuseum.com/museum-notes/images-and-vows/sichuan-museum/4079-900.webp",
+          "width": 900
+        },
+        {
+          "file": "https://images.mertonmuseum.com/museum-notes/images-and-vows/sichuan-museum/4079-1600.webp",
+          "width": 1600
+        }
+      ],
+      "width": 1706,
+      "height": 1279,
+      "sha256": "50b1b557e0945afb3e005a1509490c4558816780113b8b0e02d5ab7a872bdb2a",
+      "rotation_ccw": 0,
+      "caption": "康胜造释迦立像展签",
+      "role": "label",
+      "work_id": "sichuan-0523-kang-sheng",
+      "original_filename": "Image_20261212234553_4079_19.jpg"
+    },
+    "4080": {
+      "number": 4080,
+      "original": "https://images.mertonmuseum.com/museum-notes/images-and-vows/sichuan-museum/originals/Image_20261212234553_4080_19.jpg",
+      "file": "https://images.mertonmuseum.com/museum-notes/images-and-vows/sichuan-museum/4080-900.webp",
+      "variants": [
+        {
+          "file": "https://images.mertonmuseum.com/museum-notes/images-and-vows/sichuan-museum/4080-400.webp",
+          "width": 400
+        },
+        {
+          "file": "https://images.mertonmuseum.com/museum-notes/images-and-vows/sichuan-museum/4080-900.webp",
+          "width": 900
+        },
+        {
+          "file": "https://images.mertonmuseum.com/museum-notes/images-and-vows/sichuan-museum/4080-1279.webp",
+          "width": 1279
+        }
+      ],
+      "width": 1279,
+      "height": 1706,
+      "sha256": "a0d0e440d8b0674d408be58146bf74210228c208b6b6163227d60b45a60f14d3",
+      "rotation_ccw": 0,
+      "caption": "展厅陈列的背面拓片，人物行列下方是愿文",
+      "role": "rubbing",
+      "work_id": "sichuan-0523-kang-sheng",
+      "original_filename": "Image_20261212234553_4080_19.jpg"
+    },
+    "4081": {
+      "number": 4081,
+      "original": "https://images.mertonmuseum.com/museum-notes/images-and-vows/sichuan-museum/originals/Image_20261212234553_4081_19.jpg",
+      "file": "https://images.mertonmuseum.com/museum-notes/images-and-vows/sichuan-museum/4081-900.webp",
+      "variants": [
+        {
+          "file": "https://images.mertonmuseum.com/museum-notes/images-and-vows/sichuan-museum/4081-400.webp",
+          "width": 400
+        },
+        {
+          "file": "https://images.mertonmuseum.com/museum-notes/images-and-vows/sichuan-museum/4081-900.webp",
+          "width": 900
+        },
+        {
+          "file": "https://images.mertonmuseum.com/museum-notes/images-and-vows/sichuan-museum/4081-1600.webp",
+          "width": 1600
+        }
+      ],
+      "width": 1706,
+      "height": 1279,
+      "sha256": "4f136e7504566ca4b16491f5423b97114bb0630e52aacb0e06cfb52cf1037d94",
+      "rotation_ccw": 0,
+      "caption": "释迦坐像，座下双狮回首",
+      "role": "front",
+      "work_id": "sichuan-0525-shakyamuni",
+      "original_filename": "Image_20261212234553_4081_19.jpg"
+    },
+    "4082": {
+      "number": 4082,
+      "original": "https://images.mertonmuseum.com/museum-notes/images-and-vows/sichuan-museum/originals/Image_20261212234553_4082_19.jpg",
+      "file": "https://images.mertonmuseum.com/museum-notes/images-and-vows/sichuan-museum/4082-900.webp",
+      "variants": [
+        {
+          "file": "https://images.mertonmuseum.com/museum-notes/images-and-vows/sichuan-museum/4082-400.webp",
+          "width": 400
+        },
+        {
+          "file": "https://images.mertonmuseum.com/museum-notes/images-and-vows/sichuan-museum/4082-900.webp",
+          "width": 900
+        },
+        {
+          "file": "https://images.mertonmuseum.com/museum-notes/images-and-vows/sichuan-museum/4082-1600.webp",
+          "width": 1600
+        }
+      ],
+      "width": 1706,
+      "height": 1279,
+      "sha256": "bb61c41e383a72fc261e85aeac996cd1179a6dff6096428482b200ae0e2b8db6",
+      "rotation_ccw": 0,
+      "caption": "释迦坐像展签，供养人名保留两处缺字",
+      "role": "label",
+      "work_id": "sichuan-0525-shakyamuni",
+      "original_filename": "Image_20261212234553_4082_19.jpg"
+    },
+    "4083": {
+      "number": 4083,
+      "original": "https://images.mertonmuseum.com/museum-notes/images-and-vows/sichuan-museum/originals/Image_20261212234553_4083_19.jpg",
+      "file": "https://images.mertonmuseum.com/museum-notes/images-and-vows/sichuan-museum/4083-900.webp",
+      "variants": [
+        {
+          "file": "https://images.mertonmuseum.com/museum-notes/images-and-vows/sichuan-museum/4083-400.webp",
+          "width": 400
+        },
+        {
+          "file": "https://images.mertonmuseum.com/museum-notes/images-and-vows/sichuan-museum/4083-900.webp",
+          "width": 900
+        },
+        {
+          "file": "https://images.mertonmuseum.com/museum-notes/images-and-vows/sichuan-museum/4083-1279.webp",
+          "width": 1279
+        }
+      ],
+      "width": 1279,
+      "height": 1706,
+      "sha256": "ec333c1a040d7ef8044290f80b062364e698dac1a6737d09094fd0d4d65006f9",
+      "rotation_ccw": 0,
+      "caption": "展厅陈列的背面拓片，上方可见一列供养人",
+      "role": "rubbing",
+      "work_id": "sichuan-0525-shakyamuni",
+      "original_filename": "Image_20261212234553_4083_19.jpg"
+    },
+    "4128": {
+      "number": 4128,
+      "original": "https://images.mertonmuseum.com/museum-notes/images-and-vows/sichuan-museum/originals/Image_20261212234553_4128_19.jpg",
+      "file": "https://images.mertonmuseum.com/museum-notes/images-and-vows/sichuan-museum/4128-900.webp",
+      "variants": [
+        {
+          "file": "https://images.mertonmuseum.com/museum-notes/images-and-vows/sichuan-museum/4128-400.webp",
+          "width": 400
+        },
+        {
+          "file": "https://images.mertonmuseum.com/museum-notes/images-and-vows/sichuan-museum/4128-900.webp",
+          "width": 900
+        },
+        {
+          "file": "https://images.mertonmuseum.com/museum-notes/images-and-vows/sichuan-museum/4128-1279.webp",
+          "width": 1279
+        }
+      ],
+      "width": 1279,
+      "height": 1706,
+      "sha256": "8384e6f3e52fd74dd97ebd17e161e7ea60d1c68e5a9accf6ab703969b2c47d37",
+      "rotation_ccw": 0,
+      "caption": "中大通元年释迦立像，通肩袈裟与赤足",
+      "role": "front",
+      "work_id": "sichuan-0529-standing-buddha",
+      "original_filename": "Image_20261212234553_4128_19.jpg"
+    },
+    "4121": {
+      "number": 4121,
+      "original": "https://images.mertonmuseum.com/museum-notes/images-and-vows/sichuan-museum/originals/Image_20261212234553_4121_19.jpg",
+      "file": "https://images.mertonmuseum.com/museum-notes/images-and-vows/sichuan-museum/4121-900.webp",
+      "variants": [
+        {
+          "file": "https://images.mertonmuseum.com/museum-notes/images-and-vows/sichuan-museum/4121-400.webp",
+          "width": 400
+        },
+        {
+          "file": "https://images.mertonmuseum.com/museum-notes/images-and-vows/sichuan-museum/4121-900.webp",
+          "width": 900
+        },
+        {
+          "file": "https://images.mertonmuseum.com/museum-notes/images-and-vows/sichuan-museum/4121-1440.webp",
+          "width": 1440
+        }
+      ],
+      "width": 1440,
+      "height": 1080,
+      "sha256": "6f206be6113221e7c2da6ee0d00bb50f28a101034d0b6110bd298472083139e3",
+      "rotation_ccw": 0,
+      "caption": "佛立像分布图与展签，本像为④",
+      "role": "label",
+      "work_id": "sichuan-0529-standing-buddha",
+      "original_filename": "Image_20261212234553_4121_19.jpg"
+    },
+    "4120": {
+      "number": 4120,
+      "original": "https://images.mertonmuseum.com/museum-notes/images-and-vows/sichuan-museum/originals/Image_20261212234553_4120_19.jpg",
+      "file": "https://images.mertonmuseum.com/museum-notes/images-and-vows/sichuan-museum/4120-900.webp",
+      "variants": [
+        {
+          "file": "https://images.mertonmuseum.com/museum-notes/images-and-vows/sichuan-museum/4120-400.webp",
+          "width": 400
+        },
+        {
+          "file": "https://images.mertonmuseum.com/museum-notes/images-and-vows/sichuan-museum/4120-900.webp",
+          "width": 900
+        },
+        {
+          "file": "https://images.mertonmuseum.com/museum-notes/images-and-vows/sichuan-museum/4120-1440.webp",
+          "width": 1440
+        }
+      ],
+      "width": 1440,
+      "height": 1080,
+      "sha256": "adf0225bae70d516df7c983d4b12953873b4d777acac11a686e6101821bbc6cd",
+      "rotation_ccw": 0,
+      "caption": "展厅九尊造像合照，立佛分列坐佛两旁",
+      "role": "context",
+      "work_id": "sichuan-0529-standing-buddha",
+      "original_filename": "Image_20261212234553_4120_19.jpg"
+    },
+    "4075": {
+      "number": 4075,
+      "original": "https://images.mertonmuseum.com/museum-notes/images-and-vows/sichuan-museum/originals/Image_20261212234553_4075_19.jpg",
+      "file": "https://images.mertonmuseum.com/museum-notes/images-and-vows/sichuan-museum/4075-900.webp",
+      "variants": [
+        {
+          "file": "https://images.mertonmuseum.com/museum-notes/images-and-vows/sichuan-museum/4075-400.webp",
+          "width": 400
+        },
+        {
+          "file": "https://images.mertonmuseum.com/museum-notes/images-and-vows/sichuan-museum/4075-900.webp",
+          "width": 900
+        },
+        {
+          "file": "https://images.mertonmuseum.com/museum-notes/images-and-vows/sichuan-museum/4075-1600.webp",
+          "width": 1600
+        }
+      ],
+      "width": 1706,
+      "height": 1279,
+      "sha256": "55a756f38fd89ed473aaddd1163e2343627c164d2b576be90fdfd500c55859ec",
+      "rotation_ccw": 0,
+      "caption": "上官法光造释迦立像，主尊足下的莲台",
+      "role": "front",
+      "work_id": "sichuan-0533-shangguan-faguang",
+      "original_filename": "Image_20261212234553_4075_19.jpg"
+    },
+    "4076": {
+      "number": 4076,
+      "original": "https://images.mertonmuseum.com/museum-notes/images-and-vows/sichuan-museum/originals/Image_20261212234553_4076_19.jpg",
+      "file": "https://images.mertonmuseum.com/museum-notes/images-and-vows/sichuan-museum/4076-900.webp",
+      "variants": [
+        {
+          "file": "https://images.mertonmuseum.com/museum-notes/images-and-vows/sichuan-museum/4076-400.webp",
+          "width": 400
+        },
+        {
+          "file": "https://images.mertonmuseum.com/museum-notes/images-and-vows/sichuan-museum/4076-900.webp",
+          "width": 900
+        },
+        {
+          "file": "https://images.mertonmuseum.com/museum-notes/images-and-vows/sichuan-museum/4076-1600.webp",
+          "width": 1600
+        }
+      ],
+      "width": 1706,
+      "height": 1279,
+      "sha256": "e41db8102db9b2f22bc89d90e3966350fbf685b2c9629a33a174943e24ed4527",
+      "rotation_ccw": 0,
+      "caption": "上官法光造释迦立像展签",
+      "role": "label",
+      "work_id": "sichuan-0533-shangguan-faguang",
+      "original_filename": "Image_20261212234553_4076_19.jpg"
+    },
+    "4077": {
+      "number": 4077,
+      "original": "https://images.mertonmuseum.com/museum-notes/images-and-vows/sichuan-museum/originals/Image_20261212234553_4077_19.jpg",
+      "file": "https://images.mertonmuseum.com/museum-notes/images-and-vows/sichuan-museum/4077-900.webp",
+      "variants": [
+        {
+          "file": "https://images.mertonmuseum.com/museum-notes/images-and-vows/sichuan-museum/4077-400.webp",
+          "width": 400
+        },
+        {
+          "file": "https://images.mertonmuseum.com/museum-notes/images-and-vows/sichuan-museum/4077-900.webp",
+          "width": 900
+        },
+        {
+          "file": "https://images.mertonmuseum.com/museum-notes/images-and-vows/sichuan-museum/4077-1279.webp",
+          "width": 1279
+        }
+      ],
+      "width": 1279,
+      "height": 1706,
+      "sha256": "d72c13807c9c2b7dcce79f031360b9ec251bbb7bd75f17de13b00cf66032aafb",
+      "rotation_ccw": 0,
+      "caption": "展厅陈列的背面拓片，说法图、供养人与题记",
+      "role": "rubbing",
+      "work_id": "sichuan-0533-shangguan-faguang",
+      "original_filename": "Image_20261212234553_4077_19.jpg"
+    },
+    "4086": {
+      "number": 4086,
+      "original": "https://images.mertonmuseum.com/museum-notes/images-and-vows/sichuan-museum/originals/Image_20261212234553_4086_19.jpg",
+      "file": "https://images.mertonmuseum.com/museum-notes/images-and-vows/sichuan-museum/4086-900.webp",
+      "variants": [
+        {
+          "file": "https://images.mertonmuseum.com/museum-notes/images-and-vows/sichuan-museum/4086-400.webp",
+          "width": 400
+        },
+        {
+          "file": "https://images.mertonmuseum.com/museum-notes/images-and-vows/sichuan-museum/4086-900.webp",
+          "width": 900
+        },
+        {
+          "file": "https://images.mertonmuseum.com/museum-notes/images-and-vows/sichuan-museum/4086-1280.webp",
+          "width": 1280
+        }
+      ],
+      "width": 1280,
+      "height": 1295,
+      "sha256": "b3e364071105c5ba37e8ffe76b55eb4a3103d88d337f09bf3afdb7cbfdb5dd1e",
+      "rotation_ccw": 0,
+      "caption": "法爱造观世音立像，双狮与座前伎乐",
+      "role": "front",
+      "work_id": "sichuan-0548-fai",
+      "original_filename": "Image_20261212234553_4086_19.jpg"
+    },
+    "4087": {
+      "number": 4087,
+      "original": "https://images.mertonmuseum.com/museum-notes/images-and-vows/sichuan-museum/originals/Image_20261212234553_4087_19.jpg",
+      "file": "https://images.mertonmuseum.com/museum-notes/images-and-vows/sichuan-museum/4087-900.webp",
+      "variants": [
+        {
+          "file": "https://images.mertonmuseum.com/museum-notes/images-and-vows/sichuan-museum/4087-400.webp",
+          "width": 400
+        },
+        {
+          "file": "https://images.mertonmuseum.com/museum-notes/images-and-vows/sichuan-museum/4087-900.webp",
+          "width": 900
+        },
+        {
+          "file": "https://images.mertonmuseum.com/museum-notes/images-and-vows/sichuan-museum/4087-1600.webp",
+          "width": 1600
+        }
+      ],
+      "width": 1706,
+      "height": 1279,
+      "sha256": "fed62526c80e59b015ab8fc064804894ea1f232353e5bfba89ddd15d8a37c9e9",
+      "rotation_ccw": 0,
+      "caption": "法爱造观世音立像展签，纪年作“中大同三年”",
+      "role": "label",
+      "work_id": "sichuan-0548-fai",
+      "original_filename": "Image_20261212234553_4087_19.jpg"
+    },
+    "4088": {
+      "number": 4088,
+      "original": "https://images.mertonmuseum.com/museum-notes/images-and-vows/sichuan-museum/originals/Image_20261212234553_4088_19.jpg",
+      "file": "https://images.mertonmuseum.com/museum-notes/images-and-vows/sichuan-museum/4088-900.webp",
+      "variants": [
+        {
+          "file": "https://images.mertonmuseum.com/museum-notes/images-and-vows/sichuan-museum/4088-400.webp",
+          "width": 400
+        },
+        {
+          "file": "https://images.mertonmuseum.com/museum-notes/images-and-vows/sichuan-museum/4088-900.webp",
+          "width": 900
+        },
+        {
+          "file": "https://images.mertonmuseum.com/museum-notes/images-and-vows/sichuan-museum/4088-1279.webp",
+          "width": 1279
+        }
+      ],
+      "width": 1279,
+      "height": 1706,
+      "sha256": "50009e1bbc7a70a68e2eb28598f6c3301b7314e9b788070f5f280f1c84e134bd",
+      "rotation_ccw": 0,
+      "caption": "展厅陈列的背面拓片，礼佛图与题记",
+      "role": "rubbing",
+      "work_id": "sichuan-0548-fai",
+      "original_filename": "Image_20261212234553_4088_19.jpg"
+    },
+    "4114": {
+      "number": 4114,
+      "original": "https://images.mertonmuseum.com/museum-notes/images-and-vows/sichuan-museum/originals/Image_20261212234553_4114_19.jpg",
+      "file": "https://images.mertonmuseum.com/museum-notes/images-and-vows/sichuan-museum/4114-900.webp",
+      "variants": [
+        {
+          "file": "https://images.mertonmuseum.com/museum-notes/images-and-vows/sichuan-museum/4114-400.webp",
+          "width": 400
+        },
+        {
+          "file": "https://images.mertonmuseum.com/museum-notes/images-and-vows/sichuan-museum/4114-900.webp",
+          "width": 900
+        },
+        {
+          "file": "https://images.mertonmuseum.com/museum-notes/images-and-vows/sichuan-museum/4114-1279.webp",
+          "width": 1279
+        }
+      ],
+      "width": 1279,
+      "height": 1706,
+      "sha256": "fee7ed86825c0d93e579f965902a8c7d696e3f51d68bbab4aa1a6836625f2364",
+      "rotation_ccw": 0,
+      "caption": "宇文招造阿育王立像，胸腹间层层下垂的衣褶",
+      "role": "front",
+      "work_id": "sichuan-0562-0565-yuwen-zhao",
+      "original_filename": "Image_20261212234553_4114_19.jpg"
+    },
+    "4115": {
+      "number": 4115,
+      "original": "https://images.mertonmuseum.com/museum-notes/images-and-vows/sichuan-museum/originals/Image_20261212234553_4115_19.jpg",
+      "file": "https://images.mertonmuseum.com/museum-notes/images-and-vows/sichuan-museum/4115-900.webp",
+      "variants": [
+        {
+          "file": "https://images.mertonmuseum.com/museum-notes/images-and-vows/sichuan-museum/4115-400.webp",
+          "width": 400
+        },
+        {
+          "file": "https://images.mertonmuseum.com/museum-notes/images-and-vows/sichuan-museum/4115-900.webp",
+          "width": 900
+        },
+        {
+          "file": "https://images.mertonmuseum.com/museum-notes/images-and-vows/sichuan-museum/4115-1600.webp",
+          "width": 1600
+        }
+      ],
+      "width": 1706,
+      "height": 1279,
+      "sha256": "e8ea4a804231067aca53f1fc53931140121f1b67c7522d1a0f3c076a40b9c866",
+      "rotation_ccw": 0,
+      "caption": "阿育王立像展签，右侧附题记拓片小图",
+      "role": "label",
+      "work_id": "sichuan-0562-0565-yuwen-zhao",
+      "original_filename": "Image_20261212234553_4115_19.jpg"
+    },
+    "4084": {
+      "number": 4084,
+      "original": "https://images.mertonmuseum.com/museum-notes/images-and-vows/sichuan-museum/originals/Image_20261212234553_4084_19.jpg",
+      "file": "https://images.mertonmuseum.com/museum-notes/images-and-vows/sichuan-museum/4084-900.webp",
+      "variants": [
+        {
+          "file": "https://images.mertonmuseum.com/museum-notes/images-and-vows/sichuan-museum/4084-400.webp",
+          "width": 400
+        },
+        {
+          "file": "https://images.mertonmuseum.com/museum-notes/images-and-vows/sichuan-museum/4084-900.webp",
+          "width": 900
+        },
+        {
+          "file": "https://images.mertonmuseum.com/museum-notes/images-and-vows/sichuan-museum/4084-1279.webp",
+          "width": 1279
+        }
+      ],
+      "width": 1279,
+      "height": 1706,
+      "sha256": "f7e2d7100d5365b093d8d98a519c5654a7ac4a6d1c55d52651e7cc265904f0b3",
+      "rotation_ccw": 0,
+      "caption": "天和二年菩萨坐像，垂至脚踝的璎珞与两侧的披帛",
+      "role": "front",
+      "work_id": "sichuan-0567-seated-bodhisattva",
+      "original_filename": "Image_20261212234553_4084_19.jpg"
+    },
+    "4085": {
+      "number": 4085,
+      "original": "https://images.mertonmuseum.com/museum-notes/images-and-vows/sichuan-museum/originals/Image_20261212234553_4085_19.jpg",
+      "file": "https://images.mertonmuseum.com/museum-notes/images-and-vows/sichuan-museum/4085-900.webp",
+      "variants": [
+        {
+          "file": "https://images.mertonmuseum.com/museum-notes/images-and-vows/sichuan-museum/4085-400.webp",
+          "width": 400
+        },
+        {
+          "file": "https://images.mertonmuseum.com/museum-notes/images-and-vows/sichuan-museum/4085-900.webp",
+          "width": 900
+        },
+        {
+          "file": "https://images.mertonmuseum.com/museum-notes/images-and-vows/sichuan-museum/4085-1440.webp",
+          "width": 1440
+        }
+      ],
+      "width": 1440,
+      "height": 1080,
+      "sha256": "46481a380d9b8872969d9547ebcfd78fdf0f8aa819784e6b77aa3d3c70d4a77c",
+      "rotation_ccw": 0,
+      "caption": "菩萨坐像展签，摘录残存纪年",
+      "role": "label",
+      "work_id": "sichuan-0567-seated-bodhisattva",
+      "original_filename": "Image_20261212234553_4085_19.jpg"
     }
   },
   "museums": [
@@ -4909,6 +6409,16 @@
       "lat": 41.2934,
       "url": "https://amam.oberlin.edu/",
       "coordinate_note": "奥伯林学院，沿用朱罗青铜专题的馆舍坐标。"
+    },
+    {
+      "id": "sichuan",
+      "name": "四川博物院",
+      "name_en": "Sichuan Museum",
+      "city": "成都",
+      "lon": 104.0315,
+      "lat": 30.6631,
+      "url": "https://www.scmuseum.cn/",
+      "coordinate_note": "成都市浣花南路251号，馆舍位置示意。"
     }
   ],
   "groups": [
@@ -4946,11 +6456,11 @@
     }
   ],
   "stats": {
-    "works": 25,
-    "photos": 106,
-    "museums": 12,
+    "works": 33,
+    "photos": 137,
+    "museums": 13,
     "readings": 14,
-    "exact": 19,
+    "exact": 26,
     "transcriptions": 10
   }
 }

@@ -148,5 +148,15 @@
     "lat": 41.2934,
     "url": "https://amam.oberlin.edu/",
     "coordinate_note": "奥伯林学院，沿用朱罗青铜专题的馆舍坐标。"
+  },
+  {
+    "id": "sichuan",
+    "name": "四川博物院",
+    "name_en": "Sichuan Museum",
+    "city": "成都",
+    "lon": 104.0315,
+    "lat": 30.6631,
+    "url": "https://www.scmuseum.cn/",
+    "coordinate_note": "成都市浣花南路251号，馆舍位置示意。"
   }
 ]

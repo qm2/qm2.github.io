@@ -36,9 +36,10 @@
 .iv-page .iv-entry{border:0;margin:0;padding:0;min-width:0}
 .iv-page .iv-entry>summary{display:block;margin:0;padding:0;position:relative;text-align:left;color:var(--muted);font-size:.8rem}
 .iv-entry>summary img{display:block;width:100%;height:auto;aspect-ratio:3/4;object-fit:contain}
-.iv-entry>summary strong{display:block;color:var(--ink);font:normal 1.11rem/1.6 var(--serif);margin:.8rem 0 .22rem;padding-right:1.35rem}
+.iv-entry>summary strong{display:block;position:relative;text-wrap:balance;color:var(--ink);font:normal 1.11rem/1.6 var(--serif);margin:.8rem 0 .22rem;padding-right:1.35rem}
+.iv-entry>summary strong:has(wbr),.iv-notes h3:has(wbr){word-break:keep-all;overflow-wrap:anywhere}
 .iv-entry>summary span{display:block}
-.iv-entry>summary strong:after{content:"＋";color:var(--iv-red);position:absolute;right:0;font:normal 1rem/1.8 var(--sans)}
+.iv-entry>summary strong:after{content:"＋";color:var(--iv-red);position:absolute;top:0;right:0;font:normal 1rem/1.8 var(--sans)}
 .iv-entry[open]>summary strong{color:var(--iv-red)}
 .iv-entry[open]>summary strong:after{content:"−"}
 .iv-entry:not(.iv-enhanced)[open],.iv-panel{grid-column:1/-1}
@@ -51,7 +52,7 @@
 .iv-strips{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1rem;margin-top:1.2rem}
 .iv-strips img{aspect-ratio:3/4;object-fit:contain;object-position:bottom}
 .iv-notes{font-size:.94rem;overflow-wrap:anywhere}
-.iv-notes h3{font-size:1.5rem;letter-spacing:.03em;margin:0}
+.iv-notes h3{text-wrap:balance;font-size:1.5rem;letter-spacing:.03em;margin:0}
 .iv-notes .iv-viewing-note{font-family:var(--serif);white-space:pre-line}
 .iv-notes .iv-rubric,.iv-refs{font-size:.8rem;line-height:1.8;color:var(--muted)}
 .iv-notes .iv-rubric{margin:1.6rem 0 .4rem}

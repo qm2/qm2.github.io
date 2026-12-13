@@ -59,6 +59,24 @@ for row in batch:
  assert (p['work_id'],p['original_filename'],p['sha256'])==(row['work_id'],row['original_filename'],row['sha256'])
 assert by['oberlin-1946-39']['date_kind']=='period' and 'era' not in by['oberlin-1946-39']['inscription']
 assert by['oberlin-1946-39']['inscription']['status']=='recorded'
+sc=list(csv.DictReader((ROOT/'docs/images-and-vows/sichuan-museum.csv').open()))
+assert len(sc)==len({r['original_number'] for r in sc})==31
+assert len({r['object_slug'] for r in sc})==8
+for r in sc:
+ w=by[r['object_slug']];n=r['original_number'];p=photos[n]
+ assert w['museum_id']=='sichuan' and p['work_id']==w['id']
+ assert (p['original_filename'],p['sha256'])==(r['original_filename'],r['sha256'])
+ assert (w['hero']==int(n))==(r['cover']=='yes')
+ if '背面拓片' in r['role']:assert p['role']=='rubbing' and '拓片' in p['caption']
+assert len(by['sichuan-0483-xuansong']['photos'])==12
+assert by['sichuan-0529-standing-buddha']['hero']==4128
+zhao=by['sichuan-0562-0565-yuwen-zhao']
+assert (zhao['date_kind'],zhao['year_start'],zhao['year_end'],zhao['track'])==('range',562,565,'北朝')
+assert by['sichuan-0567-seated-bodhisattva']['inscription']['excerpt']['text']=='天和二□……'
+for w in works:
+ for topic in w['inscription'].get('topics',[]):
+  if topic.get('compare'):
+   assert topic['url'].startswith('#') and topic['url'][1:] in by and topic['url'][1:]!=w['id']
 for key,y in [('cd-495-faming',495),('cd-551-ashoka',551)]:
  w=by[key]
  assert w['group']=='southern' and w['date_kind']=='exact' and w['year_start']==w['year_end']==y

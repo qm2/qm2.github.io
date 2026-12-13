@@ -95,7 +95,9 @@ with sync_playwright() as p:
   key=w['id'];page.goto(url+'#'+key)
   panel=page.locator('#panel-'+key);expect(panel).to_be_visible()
   assert panel.locator('a[data-photo]').count()==len(w['photos'])
-  assert panel.locator('.iv-notes blockquote').count()==int(w['inscription']['status']=='text')
+  ins=w['inscription']
+  assert panel.locator('.iv-notes blockquote').count()==int(ins['status']=='text' or 'excerpt' in ins)
+  if 'excerpt' in ins:expect(panel.locator('.iv-notes blockquote')).to_have_text(ins['excerpt']['text'])
   assert panel.locator('a:text("阅读完整研究")').count()==int(bool(w['reading_url']))
   panel.locator('img').evaluate_all('imgs=>Promise.all(imgs.map(im=>{im.loading="eager";return im.decode()}))')
   overflow()

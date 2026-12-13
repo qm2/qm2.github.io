@@ -25,7 +25,15 @@ def plate(photos, n, title, thumbnail=False):
             f' aria-label="放大{escape(caption)}">{img}</a><figcaption>{escape(photo["caption"])}</figcaption></figure>')
 
 
-def reading(record, original, sources):
+def reading(record, original, sources, photos):
+    excerpt = record.get('excerpt')
+    if excerpt:
+        if 'photo' in excerpt:
+            source = {'title': '现场展签', 'url': urljoin('atlas/', photos[str(excerpt['photo'])]['original'])}
+        else:
+            source = sources[excerpt['source_id']]
+        return (f'<p class="iv-rubric">{escape(excerpt["label"])} · {link(source)}</p>'
+                f'<blockquote>{escape(excerpt["text"])}</blockquote>')
     if record['status'] != 'text':
         return ''
     text = original.get('inscription_data', record)
@@ -47,6 +55,7 @@ def reading(record, original, sources):
 
 def entry(w, photos, original, sources):
     key, title, ins = w['id'], w['title'], w['inscription']
+    heading = escape(title).replace('、', '、<wbr>')
     focus = ins.get('focus', w['hero'])
     note = (ins.get('viewing_note') or '').strip()
     personal = (f'<p class="iv-viewing-note"><span class="iv-small-label">观看札记</span>{escape(note)}</p>'
@@ -64,8 +73,14 @@ def entry(w, photos, original, sources):
     facts_html = ''.join(f'<dt>{k}</dt><dd>{escape(v)}</dd>' for k, v in facts if v)
     others = ''.join(plate(photos, p['number'], title) for p in w['photos'] if p['number'] != focus)
     links = [f'<a href="{original["slug"]}/">阅读完整研究 →</a>'] if original else []
-    links.append(f'<a href="atlas/#work-{key}">图录并看 →</a>')
-    links.extend(link(t) for t in ins.get('topics', []))
+    topics = ins.get('topics', [])
+    atlas_label = '查看图录' if any(t.get('compare') for t in topics) else '图录并看'
+    links.append(f'<a href="atlas/#work-{key}">{atlas_label} →</a>')
+    for topic in topics:
+        links.append(link(topic))
+        if topic.get('compare'):
+            other = topic['url'].removeprefix('#')
+            links.append(f'<a href="atlas/?compare={key},{escape(other)}#compare">两件并看 →</a>')
     if original.get('existing_record'):
         ref = original['existing_record']
         links.append(f'<a href="{posixpath.normpath(posixpath.join(original["slug"], ref["url"])) + "/"}">虚舟收藏 →</a>')
@@ -81,11 +96,11 @@ def entry(w, photos, original, sources):
             refs.append(ref)
     return f'''<details class="iv-entry" id="{key}">
 <summary{anchor} aria-controls="panel-{key}">{plate(photos,w['hero'],title,True)}
-<strong>{escape(title)}</strong><span>{escape(date)}</span><span>{escape(where)}</span></summary>
+<strong>{heading}</strong><span>{escape(date)}</span><span>{escape(where)}</span></summary>
 <div id="panel-{key}" class="iv-panel compare-group">
 <div class="iv-plates">{plate(photos,focus,title)}<div class="iv-strips">{others}</div></div>
-<div class="iv-notes"><h3>{escape(title)}</h3>{personal}<p>{escape(ins['evidence'])}</p>
-{reading(ins,original,sources)}
+<div class="iv-notes"><h3>{heading}</h3>{personal}<p>{escape(ins['evidence'])}</p>
+{reading(ins,original,sources,photos)}
 <dl>{facts_html}</dl>
 {''.join('<p>'+escape(note)+'</p>' for note in notes)}
 <ul class="iv-refs">{''.join('<li>'+link(ref)+'</li>' for ref in refs)}</ul>

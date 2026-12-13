@@ -44,9 +44,13 @@ with sync_playwright() as pw:
   page.locator('#map-canvas').scroll_into_view_if_needed();page.screenshot(path=f'/tmp/vows-atlas-map-{width}.png')
   for mode in ['america','asia','europe','world']:
    page.locator(f'[data-map-view="{mode}"]').click();expect(page.locator(f'[data-map-view="{mode}"]')).to_have_attribute('aria-pressed','true');overflow()
+   if mode=='asia':
+    for key in ['sichuan','chengdu']:
+     page.locator(f'svg [data-map-museum="{key}"]').click()
+     expect(page.locator(f'#museum-{key} [data-museum-work]')).to_have_count(sum(w['museum_id']==key for w in data['works']))
   page.locator('.va-map-key [data-map-museum="penn"]').click();expect(page.locator('#museum-penn')).to_have_attribute('open','')
   page.locator('#museum-penn .va-miniatures a[href="#work-penn-551-c404"]').click();expect(page.locator('#work-penn-551-c404>.va-object')).to_have_attribute('open','');photo(page.locator('#work-penn-551-c404 .va-slides img:visible'))
-  for field,value in [('museum_id','penn'),('period','北齐'),('region','南方／成都'),('form_group','造像碑'),('material_group','石雕')]:
+  for field,value in [('museum_id','penn'),('museum_id','sichuan'),('period','北齐'),('region','南方／成都'),('form_group','造像碑'),('material_group','石雕')]:
    page.goto(url);page.locator(f'[name="{field}"]').select_option(value)
    expected=sum(w[field]==value for w in data['works']);expect(page.locator('.va-card:visible')).to_have_count(expected)
    expect(page.locator('.va-time-card')).to_have_count(expected)
@@ -54,6 +58,9 @@ with sync_playwright() as pw:
    page.locator('#filters button[type=reset]').click();expect(page.locator('.va-card:visible')).to_have_count(len(data['works']))
    page.go_back();expect(page.locator('.va-card:visible')).to_have_count(expected)
   page.goto(url);page.locator('[name=q]').fill('C404');expect(page.locator('.va-card:visible')).to_have_count(1)
+  for name in ['四川博物院','成都博物馆']:
+   page.locator('[name=q]').fill(name)
+   expect(page.locator('.va-card:visible')).to_have_count(sum(w['museum']==name for w in data['works']))
   page.locator('[name=q]').fill('天平');expect(page.locator('.va-card:visible')).to_have_count(1)
   page.locator('[name=q]').fill('不存在的题名');expect(page.locator('#empty')).to_be_visible()
   page.locator('#filters button[type=reset]').click();expect(page.locator('.va-card:visible')).to_have_count(len(data['works']))
@@ -82,6 +89,15 @@ with sync_playwright() as pw:
   page.locator('#compare-jump').click();expect(page.locator('[data-compare-work]')).to_have_count(2)
   for im in page.locator('#compare-pair img').all():photo(im)
   page.locator('[data-compare-view="na-494-yin"]').select_option(index=1);lightbox(page.locator('[data-compare-work="na-494-yin"] a[data-photo]'))
+  for w in data['works']:
+   for topic in w['inscription'].get('topics',[]):
+    if not topic.get('compare'):continue
+    page.goto(url+'../#'+w['id'])
+    page.locator('#panel-'+w['id']+' a[href*="?compare="]').click()
+    pair=page.locator('#compare-pair [data-compare-work]')
+    expect(pair).to_have_count(2)
+    assert pair.evaluate_all('els=>els.map(e=>e.dataset.compareWork)')==[w['id'],topic['url'][1:]]
+    overflow()
   page.screenshot(path=f'/tmp/vows-atlas-compare-{width}.png');overflow()
   page.locator('#compare-clear').click();expect(page.locator('[data-compare-work]')).to_have_count(0)
   page.goto(url+'?museum_id=met#work-penn-551-c404');expect(page.locator('#work-penn-551-c404>.va-object')).to_have_attribute('open','');expect(page.locator('.va-card:visible')).to_have_count(len(data['works']))

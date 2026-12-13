@@ -1271,5 +1271,433 @@
     "track": "北朝",
     "date_note": "供养人留下了姓名，确切的造像年份仍不详。馆方据风格定为北齐（550—577年），约在6世纪中叶。",
     "catalogue_note": ""
+  },
+  {
+    "id": "sichuan-0483-xuansong",
+    "title": "释玄嵩造无量寿佛、弥勒佛造像碑",
+    "title_en": null,
+    "date": "483年",
+    "period": "南齐",
+    "year_start": 483,
+    "year_end": 483,
+    "date_kind": "exact",
+    "material": "石",
+    "form": "四面造像碑，现存四块",
+    "dimensions": "主尊石高116.5 × 宽50.8 × 厚12厘米",
+    "iconography": "两大面各刻一尊佛，两侧小龛里还能见到并坐的比丘和在山中禅坐的人。",
+    "owner": "四川博物院",
+    "owner_city": "成都",
+    "viewing_museum": "四川博物院",
+    "viewing_city": "成都",
+    "viewing_evidence": "现场照片及同组展签",
+    "accession": null,
+    "origin": null,
+    "discovery": "四川茂县东较场坝中村寨，1921年",
+    "photos": [
+      {
+        "number": 4136,
+        "role": "front"
+      },
+      {
+        "number": 4144,
+        "role": "other_face"
+      },
+      {
+        "number": 4134,
+        "role": "context"
+      },
+      {
+        "number": 4143,
+        "role": "context"
+      },
+      {
+        "number": 4135,
+        "role": "label"
+      },
+      {
+        "number": 4145,
+        "role": "label"
+      },
+      {
+        "number": 4141,
+        "role": "side"
+      },
+      {
+        "number": 4142,
+        "role": "label"
+      },
+      {
+        "number": 4137,
+        "role": "side"
+      },
+      {
+        "number": 4138,
+        "role": "label"
+      },
+      {
+        "number": 4139,
+        "role": "side"
+      },
+      {
+        "number": 4140,
+        "role": "label"
+      }
+    ],
+    "source_ids": [
+      "dpm-483",
+      "dpm-sengcheng"
+    ],
+    "status": "confirmed",
+    "scope": "main",
+    "reading_url": null,
+    "museum_id": "sichuan",
+    "visit_date": null,
+    "hero": 4136,
+    "region": "南方／茂县",
+    "track": "南朝",
+    "date_note": "",
+    "catalogue_note": ""
+  },
+  {
+    "id": "sichuan-0523-kang-sheng",
+    "title": "康胜造释迦立像",
+    "title_en": null,
+    "date": "523年",
+    "period": "南梁",
+    "year_start": 523,
+    "year_end": 523,
+    "date_kind": "exact",
+    "material": "砂石",
+    "form": "背屏式造像",
+    "dimensions": "高36.2 × 宽30 × 厚13厘米",
+    "iconography": "据展签，正面有一佛、四菩萨、四弟子与二天王，两侧另刻四护法。背面把佛传故事、说法图和愿文安排在同一面石上。",
+    "owner": "四川博物院",
+    "owner_city": "成都",
+    "viewing_museum": "四川博物院",
+    "viewing_city": "成都",
+    "viewing_evidence": "现场照片及同组展签",
+    "accession": "川博3577号",
+    "origin": null,
+    "discovery": "成都万佛寺遗址",
+    "photos": [
+      {
+        "number": 4078,
+        "role": "front"
+      },
+      {
+        "number": 4080,
+        "role": "rubbing"
+      },
+      {
+        "number": 4079,
+        "role": "label"
+      }
+    ],
+    "source_ids": [
+      "nmp-523",
+      "chang-523",
+      "liu-wanfosi"
+    ],
+    "status": "confirmed",
+    "scope": "main",
+    "reading_url": null,
+    "museum_id": "sichuan",
+    "visit_date": null,
+    "hero": 4078,
+    "region": "南方／成都",
+    "track": "南朝",
+    "date_note": "",
+    "catalogue_note": ""
+  },
+  {
+    "id": "sichuan-0525-shakyamuni",
+    "title": "□宜□公姥造释迦坐像",
+    "title_en": null,
+    "date": "525年",
+    "period": "南梁",
+    "year_start": 525,
+    "year_end": 525,
+    "date_kind": "exact",
+    "material": "石",
+    "form": "背屏式造像",
+    "dimensions": "高21.2厘米",
+    "iconography": "展签列出一佛、四菩萨、二弟子、二力士，两侧另有二护法。",
+    "owner": "四川博物院",
+    "owner_city": "成都",
+    "viewing_museum": "四川博物院",
+    "viewing_city": "成都",
+    "viewing_evidence": "现场照片及同组展签",
+    "accession": null,
+    "origin": null,
+    "discovery": "成都万佛寺遗址（1953—1954年，据展签）",
+    "photos": [
+      {
+        "number": 4081,
+        "role": "front"
+      },
+      {
+        "number": 4083,
+        "role": "rubbing"
+      },
+      {
+        "number": 4082,
+        "role": "label"
+      }
+    ],
+    "source_ids": [
+      "liu-wanfosi"
+    ],
+    "status": "confirmed",
+    "scope": "main",
+    "reading_url": null,
+    "museum_id": "sichuan",
+    "visit_date": null,
+    "hero": 4081,
+    "region": "南方／成都",
+    "track": "南朝",
+    "date_note": "",
+    "catalogue_note": ""
+  },
+  {
+    "id": "sichuan-0529-standing-buddha",
+    "title": "中大通元年释迦立像",
+    "title_en": null,
+    "date": "529年",
+    "period": "南梁",
+    "year_start": 529,
+    "year_end": 529,
+    "date_kind": "exact",
+    "material": "石",
+    "form": "圆雕佛立像",
+    "dimensions": "残高155 × 宽58 × 厚37厘米",
+    "iconography": "展厅分布图里的第4尊。头与双手已失，左腿直立，右膝稍屈，双足后面留有一道石条。",
+    "owner": "四川博物院",
+    "owner_city": "成都",
+    "viewing_museum": "四川博物院",
+    "viewing_city": "成都",
+    "viewing_evidence": "展厅分布图第4号，拍摄者确认第四尊为4128",
+    "accession": null,
+    "origin": null,
+    "discovery": "成都万佛寺遗址（1937年，据展签）",
+    "photos": [
+      {
+        "number": 4128,
+        "role": "front"
+      },
+      {
+        "number": 4121,
+        "role": "label"
+      },
+      {
+        "number": 4120,
+        "role": "context"
+      }
+    ],
+    "source_ids": [
+      "dpm-529",
+      "wan-inscriptions",
+      "liu-wanfosi"
+    ],
+    "status": "confirmed",
+    "scope": "main",
+    "reading_url": null,
+    "museum_id": "sichuan",
+    "visit_date": null,
+    "hero": 4128,
+    "region": "南方／成都",
+    "track": "南朝",
+    "date_note": "",
+    "catalogue_note": ""
+  },
+  {
+    "id": "sichuan-0533-shangguan-faguang",
+    "title": "上官法光造释迦立像",
+    "title_en": null,
+    "date": "533年",
+    "period": "南梁",
+    "year_start": 533,
+    "year_end": 533,
+    "date_kind": "exact",
+    "material": "石",
+    "form": "背屏式造像",
+    "dimensions": "高35.5厘米",
+    "iconography": "展签列出一佛、四菩萨、四弟子、二力士，侧面还有六身护法。",
+    "owner": "四川博物院",
+    "owner_city": "成都",
+    "viewing_museum": "四川博物院",
+    "viewing_city": "成都",
+    "viewing_evidence": "现场照片及同组展签",
+    "accession": null,
+    "origin": null,
+    "discovery": "成都万佛寺遗址",
+    "photos": [
+      {
+        "number": 4075,
+        "role": "front"
+      },
+      {
+        "number": 4077,
+        "role": "rubbing"
+      },
+      {
+        "number": 4076,
+        "role": "label"
+      }
+    ],
+    "source_ids": [
+      "liu-wanfosi"
+    ],
+    "status": "confirmed",
+    "scope": "main",
+    "reading_url": null,
+    "museum_id": "sichuan",
+    "visit_date": null,
+    "hero": 4075,
+    "region": "南方／成都",
+    "track": "南朝",
+    "date_note": "",
+    "catalogue_note": ""
+  },
+  {
+    "id": "sichuan-0548-fai",
+    "title": "比丘法爱造观世音立像",
+    "title_en": null,
+    "date": "548年",
+    "period": "南梁",
+    "year_start": 548,
+    "year_end": 548,
+    "date_kind": "exact",
+    "material": "石",
+    "form": "背屏式造像",
+    "dimensions": "高44厘米",
+    "iconography": "观音两侧有四位胁侍菩萨、四位弟子与两位力士。展签另记两侧二护法。",
+    "owner": "四川博物院",
+    "owner_city": "成都",
+    "viewing_museum": "四川博物院",
+    "viewing_city": "成都",
+    "viewing_evidence": "现场照片及同组展签",
+    "accession": null,
+    "origin": null,
+    "discovery": "成都万佛寺遗址（1953—1954年，据展签）",
+    "photos": [
+      {
+        "number": 4086,
+        "role": "front"
+      },
+      {
+        "number": 4088,
+        "role": "rubbing"
+      },
+      {
+        "number": 4087,
+        "role": "label"
+      }
+    ],
+    "source_ids": [
+      "wan-inscriptions",
+      "liu-wanfosi"
+    ],
+    "status": "confirmed",
+    "scope": "main",
+    "reading_url": null,
+    "museum_id": "sichuan",
+    "visit_date": null,
+    "hero": 4086,
+    "region": "南方／成都",
+    "track": "南朝",
+    "date_note": "",
+    "catalogue_note": ""
+  },
+  {
+    "id": "sichuan-0562-0565-yuwen-zhao",
+    "title": "宇文招造阿育王立像",
+    "title_en": null,
+    "date": "约562—565年",
+    "period": "北周",
+    "year_start": 562,
+    "year_end": 565,
+    "date_kind": "range",
+    "material": "石",
+    "form": "佛立像",
+    "dimensions": null,
+    "iconography": "阿育王像沿用传说中阿育王为释迦造像的样式。展签右侧的小图是像背题记的拓片。",
+    "owner": "四川博物院",
+    "owner_city": "成都",
+    "viewing_museum": "四川博物院",
+    "viewing_city": "成都",
+    "viewing_evidence": "现场照片及同组展签",
+    "accession": null,
+    "origin": null,
+    "discovery": "成都万佛寺遗址（1937年，据展签）",
+    "photos": [
+      {
+        "number": 4114,
+        "role": "front"
+      },
+      {
+        "number": 4115,
+        "role": "label"
+      }
+    ],
+    "source_ids": [
+      "su-ashoka",
+      "wan-inscriptions",
+      "liu-wanfosi"
+    ],
+    "status": "confirmed",
+    "scope": "main",
+    "reading_url": null,
+    "museum_id": "sichuan",
+    "visit_date": null,
+    "hero": 4114,
+    "region": "南方／成都",
+    "track": "北朝",
+    "date_note": "保定二至五年间，据宇文招任职时间推定。",
+    "catalogue_note": ""
+  },
+  {
+    "id": "sichuan-0567-seated-bodhisattva",
+    "title": "天和二年菩萨坐像",
+    "title_en": null,
+    "date": "567年",
+    "period": "北周",
+    "year_start": 567,
+    "year_end": 567,
+    "date_kind": "exact",
+    "material": "石",
+    "form": "菩萨坐像",
+    "dimensions": null,
+    "iconography": "主尊头部及部分躯干残损。背面仅存纪年题记，未见尊名。",
+    "owner": "四川博物院",
+    "owner_city": "成都",
+    "viewing_museum": "四川博物院",
+    "viewing_city": "成都",
+    "viewing_evidence": "现场照片及同组展签",
+    "accession": null,
+    "origin": null,
+    "discovery": "成都万佛寺遗址（1953—1954年，据展签）",
+    "photos": [
+      {
+        "number": 4084,
+        "role": "front"
+      },
+      {
+        "number": 4085,
+        "role": "label"
+      }
+    ],
+    "source_ids": [
+      "liu-wanfosi"
+    ],
+    "status": "confirmed",
+    "scope": "main",
+    "reading_url": null,
+    "museum_id": "sichuan",
+    "visit_date": null,
+    "hero": 4084,
+    "region": "南方／成都",
+    "track": "北朝",
+    "date_note": "",
+    "catalogue_note": ""
   }
 ]

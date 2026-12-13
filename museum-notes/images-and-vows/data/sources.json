@@ -406,5 +406,69 @@
     "url": "https://allenartcollection.oberlin.edu/objects/11634/buddhist-stele",
     "evidence_type": "museum",
     "research_use_and_caveat": "主尊解释、年代、尺寸、材质、旧藏及巡展。现场展签另提弥勒，明载基座有供养人姓名。"
+  },
+  {
+    "source_id": "dpm-483",
+    "publisher": "故宫博物院",
+    "title": "无量寿佛像碑（永明元年）",
+    "url": "https://www.dpm.org.cn/subject_sino/project/china/98500.html",
+    "evidence_type": "inscription",
+    "research_use_and_caveat": "四块尺寸、出土与被盗凿经过、两面主尊身份及碑侧愿文。"
+  },
+  {
+    "source_id": "dpm-sengcheng",
+    "publisher": "故宫博物院",
+    "title": "僧成造铜弥勒像（释玄暠异读）",
+    "url": "https://www.dpm.org.cn/collection/sculpture/228993.html",
+    "evidence_type": "research",
+    "research_use_and_caveat": "该铜像条目引茂县碑文时作“释玄暠”。"
+  },
+  {
+    "source_id": "dpm-529",
+    "publisher": "故宫博物院",
+    "title": "佛立像（中大通元年）",
+    "url": "https://www.dpm.org.cn/subject_sino/project/china/98626.html",
+    "evidence_type": "inscription",
+    "research_use_and_caveat": "尺寸、衣纹、像背十二行铭文节录。原移动合辑中的同件独立馆录。"
+  },
+  {
+    "source_id": "liu-wanfosi",
+    "publisher": "Zelan Liu",
+    "title": "万佛寺窖藏研究（2023），表1、图10及第4.2节",
+    "url": "https://www.mdpi.com/2077-1444/14/6/759",
+    "evidence_type": "research",
+    "research_use_and_caveat": "Reconstructing the Archaeological Context of Free-Standing Buddhist Images: Considerations of the Wanfosi Hoard in Chengdu (Sichuan), Religions 14, 759. 万佛寺七件的题名与纪年，四件背屏像的尺寸及《四川出土南朝佛教造像》页码。"
+  },
+  {
+    "source_id": "wan-inscriptions",
+    "publisher": "《成都万佛寺石刻佛教造像的源流》",
+    "title": "注12—14（转载）",
+    "url": "https://www.sohu.com/a/479137227_121124392",
+    "evidence_type": "research",
+    "research_use_and_caveat": "529年供养人旧说及异读，宇文招官职与推年，法爱造像年号换算。"
+  },
+  {
+    "source_id": "nmp-523",
+    "publisher": "刘世龙",
+    "title": "从四川博物院所藏万佛寺佛雕看七宝瑞光之艺术考古价值（上），图1",
+    "url": "https://icloud.nmp.gov.tw/Library/EPaperContent?a=212&id=254&nid=955",
+    "evidence_type": "inscription",
+    "research_use_and_caveat": "台湾史前文化博物馆电子报。康胜像尺寸、伎乐与背面愿文节录。"
+  },
+  {
+    "source_id": "chang-523",
+    "publisher": "常青",
+    "title": "成都万佛寺药师佛像与南北朝药师佛信仰（2021），图五",
+    "url": "https://www.thepaper.cn/newsDetail_forward_13574606",
+    "evidence_type": "research",
+    "research_use_and_caveat": "《故宫博物院院刊》2021年第7期，澎湃转载。核对康胜像川博3577号。"
+  },
+  {
+    "source_id": "su-ashoka",
+    "publisher": "苏铉淑",
+    "title": "政治、祥瑞和复古（2013），第145页注1、图一与图二",
+    "url": "https://www.dpm.org.cn/journal/247167.html",
+    "evidence_type": "research",
+    "research_use_and_caveat": "《故宫博物院院刊》2013年第5期。两尊阿育王像、题记与断代。宇文招像出土年与展签有异。"
   }
 ]

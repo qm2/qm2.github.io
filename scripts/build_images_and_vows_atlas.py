@@ -57,6 +57,13 @@ def collect():
   if ins['status']=='text':
    text=readings.get(key,{}).get('inscription_data',ins)
    assert text.get('full_text') and text['full_source_id'] in sources,key
+  if 'excerpt' in ins:
+   excerpt=ins['excerpt']
+   assert ins['status']=='recorded' and excerpt['text'] and excerpt['label'],key
+   if 'photo' in excerpt:
+    assert any(p['number']==excerpt['photo'] and p['role']=='label' for p in w['photos']),key
+   else:
+    assert sources[excerpt['source_id']]['url'] in {s['url'] for s in w['sources']},key
   if ins['status']=='later':
    assert w['date_kind']=='retrospective',key
   w['group']=groups[w['period']]
