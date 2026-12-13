@@ -40,6 +40,8 @@ def reading(record, original, sources):
         out += ('<details><summary>查看完整录文</summary>'
                 f'<p class="iv-meta">{escape(text["full_note"])}</p>'
                 f'<div class="iv-transcription">{escape(text["full_text"])}</div></details>')
+    elif record.get('full_note'):
+        out += f'<p class="iv-meta">{escape(record["full_note"])}</p>'
     return out
 
 
@@ -69,7 +71,7 @@ def entry(w, photos, original, sources):
         links.append(f'<a href="{posixpath.normpath(posixpath.join(original["slug"], ref["url"])) + "/"}">虚舟收藏 →</a>')
     provenance = original.get('provenance', {})
     history = ins.get('history') or provenance.get('text')
-    notes = [history] if history else []
+    notes = history.split('\n\n') if history else []
     if w.get('date_note') and w['date_kind'] != 'retrospective' and not ins.get('era'):
         notes.append(w['date_note'])
     refs = list(w['sources'])

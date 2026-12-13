@@ -3,12 +3,13 @@ from pathlib import Path
 from html.parser import HTMLParser
 from urllib.parse import urlsplit,unquote
 import json,hashlib,csv
+from build_images_and_vows_atlas import reading_photos
 ROOT=Path(__file__).resolve().parents[1];BASE=ROOT/'museum-notes/images-and-vows'
 class Parser(HTMLParser):
  def __init__(self,text):super().__init__();self.tags=[];self.feed(text)
  def handle_starttag(self,tag,attrs):self.tags.append((tag,dict(attrs)))
 load=lambda n:json.loads((BASE/'data'/n).read_text())
-works=load('works.json');photos=load('photos.json');sources={s['source_id']:s for s in load('sources.json')};ed=load('editorial.json')
+works=load('works.json');photos=reading_photos(works);sources={s['source_id']:s for s in load('sources.json')};ed=load('editorial.json')
 assert len(works)>=15 and len(photos)>=59
 assert len({w['id'] for w in works})==len(works)==len({w['slug'] for w in works})
 assert len(ed['chapters'])==5
@@ -32,16 +33,21 @@ for w in works:
  for section in w['sections']:
   for paragraph in section['paragraphs']:
    for link in paragraph.get('photo_links',[]):assert link['photo'] in w['photos']+w['labels']
-for p in photos.values():
+atlas_photos=load('atlas-photos.json')
+for n,p in photos.items():
+ if urlsplit(p['original']).scheme:
+  assert p['original']==atlas_photos[n]['original'] and p['variants']==atlas_photos[n]['variants']
+  assert p['sha256']==atlas_photos[n]['sha256']
+  continue
  assert hashlib.sha256((BASE/p['original']).read_bytes()).hexdigest()==p['sha256']
  assert all((BASE/v['file']).exists() and v['width']<=p['width'] for v in p['variants'])
 assert {n for n,p in photos.items() if p['rotation']}=={'1832','1839'}
 pages=list(BASE.rglob('*.html'));assert len(pages)==len(works)+2
 extras=[ROOT/'museum-notes/index.html',ROOT/'museum-notes/chinese-buddhist-art/index.html',ROOT/'museum-notes/xuzhou/x24/index.html']
 cache={}
-# The SAMA addition uses the author's existing image host, not museum imagery.
+# Remote additions use the author's existing image host.
 atlas= json.loads((BASE/'atlas/catalogue.json').read_text())
-hosted_photos={v['file'] for p in load('atlas-photos.json').values() if p.get('remote_asset') for v in p['variants']}
+hosted_photos={v['file'] for p in atlas_photos.values() if urlsplit(p['original']).scheme for v in p['variants']}
 assert all(urlsplit(u).hostname=='images.mertonmuseum.com' for u in hosted_photos)
 def tags(p):
  if p not in cache:cache[p]=Parser(p.read_text()).tags

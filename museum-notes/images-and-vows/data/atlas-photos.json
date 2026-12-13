@@ -2867,5 +2867,734 @@
     "work_id": "sama-eastern-wei-maitreya",
     "original_filename": "Image_20261111162027_2467_19.jpg",
     "remote_asset": "2467"
+  },
+  "4027": {
+    "number": 4027,
+    "original": "https://images.mertonmuseum.com/museum-notes/images-and-vows/chengdu-oberlin/originals/Image_20261212010951_4027_19.jpg",
+    "file": "https://images.mertonmuseum.com/museum-notes/images-and-vows/chengdu-oberlin/4027-900.webp",
+    "variants": [
+      {
+        "file": "https://images.mertonmuseum.com/museum-notes/images-and-vows/chengdu-oberlin/4027-400.webp",
+        "width": 400
+      },
+      {
+        "file": "https://images.mertonmuseum.com/museum-notes/images-and-vows/chengdu-oberlin/4027-900.webp",
+        "width": 900
+      },
+      {
+        "file": "https://images.mertonmuseum.com/museum-notes/images-and-vows/chengdu-oberlin/4027-1080.webp",
+        "width": 1080
+      }
+    ],
+    "width": 1080,
+    "height": 1440,
+    "sha256": "d747edc91ad724f40c1a027af8e33e4664bd23b04296f5c34a3491e8fe9fec93",
+    "rotation_ccw": 0,
+    "caption": "观世音成佛像正面，双狮分踞佛座两侧",
+    "role": "front",
+    "work_id": "cd-495-faming",
+    "original_filename": "Image_20261212010951_4027_19.jpg"
+  },
+  "4028": {
+    "number": 4028,
+    "original": "https://images.mertonmuseum.com/museum-notes/images-and-vows/chengdu-oberlin/originals/Image_20261212010951_4028_19.jpg",
+    "file": "https://images.mertonmuseum.com/museum-notes/images-and-vows/chengdu-oberlin/4028-900.webp",
+    "variants": [
+      {
+        "file": "https://images.mertonmuseum.com/museum-notes/images-and-vows/chengdu-oberlin/4028-400.webp",
+        "width": 400
+      },
+      {
+        "file": "https://images.mertonmuseum.com/museum-notes/images-and-vows/chengdu-oberlin/4028-900.webp",
+        "width": 900
+      },
+      {
+        "file": "https://images.mertonmuseum.com/museum-notes/images-and-vows/chengdu-oberlin/4028-1600.webp",
+        "width": 1600
+      }
+    ],
+    "width": 3072,
+    "height": 4096,
+    "sha256": "9cf0cb42c6f407e12b2138a63572ddbfa37af53564c89c2085ffa5c20c77a688",
+    "rotation_ccw": 0,
+    "caption": "主尊面容与胸前残留的贴金",
+    "role": "detail",
+    "work_id": "cd-495-faming",
+    "original_filename": "Image_20261212010951_4028_19.jpg"
+  },
+  "4029": {
+    "number": 4029,
+    "original": "https://images.mertonmuseum.com/museum-notes/images-and-vows/chengdu-oberlin/originals/Image_20261212010951_4029_19.jpg",
+    "file": "https://images.mertonmuseum.com/museum-notes/images-and-vows/chengdu-oberlin/4029-900.webp",
+    "variants": [
+      {
+        "file": "https://images.mertonmuseum.com/museum-notes/images-and-vows/chengdu-oberlin/4029-400.webp",
+        "width": 400
+      },
+      {
+        "file": "https://images.mertonmuseum.com/museum-notes/images-and-vows/chengdu-oberlin/4029-900.webp",
+        "width": 900
+      },
+      {
+        "file": "https://images.mertonmuseum.com/museum-notes/images-and-vows/chengdu-oberlin/4029-1600.webp",
+        "width": 1600
+      }
+    ],
+    "width": 3072,
+    "height": 4096,
+    "sha256": "603d9dd6bfc78f8078d14c070bbb3c7ec7e4ef22a1425ca7a3624b4cb7b50d62",
+    "rotation_ccw": 0,
+    "caption": "侧看右手与膝前垂落的衣摆",
+    "role": "side",
+    "work_id": "cd-495-faming",
+    "original_filename": "Image_20261212010951_4029_19.jpg"
+  },
+  "4030": {
+    "number": 4030,
+    "original": "https://images.mertonmuseum.com/museum-notes/images-and-vows/chengdu-oberlin/originals/Image_20261212010951_4030_19.jpg",
+    "file": "https://images.mertonmuseum.com/museum-notes/images-and-vows/chengdu-oberlin/4030-900.webp",
+    "variants": [
+      {
+        "file": "https://images.mertonmuseum.com/museum-notes/images-and-vows/chengdu-oberlin/4030-400.webp",
+        "width": 400
+      },
+      {
+        "file": "https://images.mertonmuseum.com/museum-notes/images-and-vows/chengdu-oberlin/4030-900.webp",
+        "width": 900
+      },
+      {
+        "file": "https://images.mertonmuseum.com/museum-notes/images-and-vows/chengdu-oberlin/4030-1600.webp",
+        "width": 1600
+      }
+    ],
+    "width": 3072,
+    "height": 4096,
+    "sha256": "8a9a24e4ddc375b430d38b5cfff839aa066cb3d308a796a87c02351dddc9b103",
+    "rotation_ccw": 0,
+    "caption": "另一侧的背屏厚度与座下狮子",
+    "role": "side",
+    "work_id": "cd-495-faming",
+    "original_filename": "Image_20261212010951_4030_19.jpg"
+  },
+  "4031": {
+    "number": 4031,
+    "original": "https://images.mertonmuseum.com/museum-notes/images-and-vows/chengdu-oberlin/originals/Image_20261212010951_4031_19.jpg",
+    "file": "https://images.mertonmuseum.com/museum-notes/images-and-vows/chengdu-oberlin/4031-900.webp",
+    "variants": [
+      {
+        "file": "https://images.mertonmuseum.com/museum-notes/images-and-vows/chengdu-oberlin/4031-400.webp",
+        "width": 400
+      },
+      {
+        "file": "https://images.mertonmuseum.com/museum-notes/images-and-vows/chengdu-oberlin/4031-900.webp",
+        "width": 900
+      },
+      {
+        "file": "https://images.mertonmuseum.com/museum-notes/images-and-vows/chengdu-oberlin/4031-1600.webp",
+        "width": 1600
+      }
+    ],
+    "width": 3072,
+    "height": 4096,
+    "sha256": "e5008e52023e36e0798c402d33a586adf1aaee7265c723577de4b7964e0fa0b8",
+    "rotation_ccw": 0,
+    "caption": "正面近看袈裟与台座前的三层衣褶",
+    "role": "front",
+    "work_id": "cd-495-faming",
+    "original_filename": "Image_20261212010951_4031_19.jpg"
+  },
+  "4032": {
+    "number": 4032,
+    "original": "https://images.mertonmuseum.com/museum-notes/images-and-vows/chengdu-oberlin/originals/Image_20261212010951_4032_19.jpg",
+    "file": "https://images.mertonmuseum.com/museum-notes/images-and-vows/chengdu-oberlin/4032-900.webp",
+    "variants": [
+      {
+        "file": "https://images.mertonmuseum.com/museum-notes/images-and-vows/chengdu-oberlin/4032-400.webp",
+        "width": 400
+      },
+      {
+        "file": "https://images.mertonmuseum.com/museum-notes/images-and-vows/chengdu-oberlin/4032-900.webp",
+        "width": 900
+      },
+      {
+        "file": "https://images.mertonmuseum.com/museum-notes/images-and-vows/chengdu-oberlin/4032-1328.webp",
+        "width": 1328
+      }
+    ],
+    "width": 1328,
+    "height": 795,
+    "sha256": "892572366c523b561be6417f11c37c1a2a34aea4333e72e131dea93a626552be",
+    "rotation_ccw": 0,
+    "caption": "现场展签《南朝观世音成佛石造像》及发愿文",
+    "role": "label",
+    "work_id": "cd-495-faming",
+    "original_filename": "Image_20261212010951_4032_19.jpg"
+  },
+  "4033": {
+    "number": 4033,
+    "original": "https://images.mertonmuseum.com/museum-notes/images-and-vows/chengdu-oberlin/originals/Image_20261212010951_4033_19.jpg",
+    "file": "https://images.mertonmuseum.com/museum-notes/images-and-vows/chengdu-oberlin/4033-900.webp",
+    "variants": [
+      {
+        "file": "https://images.mertonmuseum.com/museum-notes/images-and-vows/chengdu-oberlin/4033-400.webp",
+        "width": 400
+      },
+      {
+        "file": "https://images.mertonmuseum.com/museum-notes/images-and-vows/chengdu-oberlin/4033-900.webp",
+        "width": 900
+      },
+      {
+        "file": "https://images.mertonmuseum.com/museum-notes/images-and-vows/chengdu-oberlin/4033-1600.webp",
+        "width": 1600
+      }
+    ],
+    "width": 3072,
+    "height": 4096,
+    "sha256": "d49d1ba7eb1861f2b2886c25209a3884cb8f4c2f66098cf218cfc2a0294628e9",
+    "rotation_ccw": 0,
+    "caption": "阿育王像正面，残存的头光与双层仰莲",
+    "role": "front",
+    "work_id": "cd-551-ashoka",
+    "original_filename": "Image_20261212010951_4033_19.jpg"
+  },
+  "4034": {
+    "number": 4034,
+    "original": "https://images.mertonmuseum.com/museum-notes/images-and-vows/chengdu-oberlin/originals/Image_20261212010951_4034_19.jpg",
+    "file": "https://images.mertonmuseum.com/museum-notes/images-and-vows/chengdu-oberlin/4034-900.webp",
+    "variants": [
+      {
+        "file": "https://images.mertonmuseum.com/museum-notes/images-and-vows/chengdu-oberlin/4034-400.webp",
+        "width": 400
+      },
+      {
+        "file": "https://images.mertonmuseum.com/museum-notes/images-and-vows/chengdu-oberlin/4034-900.webp",
+        "width": 900
+      },
+      {
+        "file": "https://images.mertonmuseum.com/museum-notes/images-and-vows/chengdu-oberlin/4034-1600.webp",
+        "width": 1600
+      }
+    ],
+    "width": 3072,
+    "height": 4096,
+    "sha256": "6b7f84439eea093f2f9667491f7131b10207e140cb1ca83432b49ee2f264feb0",
+    "rotation_ccw": 0,
+    "caption": "八字胡、衣领与胸前的弧形衣纹",
+    "role": "detail",
+    "work_id": "cd-551-ashoka",
+    "original_filename": "Image_20261212010951_4034_19.jpg"
+  },
+  "4035": {
+    "number": 4035,
+    "original": "https://images.mertonmuseum.com/museum-notes/images-and-vows/chengdu-oberlin/originals/Image_20261212010951_4035_19.jpg",
+    "file": "https://images.mertonmuseum.com/museum-notes/images-and-vows/chengdu-oberlin/4035-900.webp",
+    "variants": [
+      {
+        "file": "https://images.mertonmuseum.com/museum-notes/images-and-vows/chengdu-oberlin/4035-400.webp",
+        "width": 400
+      },
+      {
+        "file": "https://images.mertonmuseum.com/museum-notes/images-and-vows/chengdu-oberlin/4035-900.webp",
+        "width": 900
+      },
+      {
+        "file": "https://images.mertonmuseum.com/museum-notes/images-and-vows/chengdu-oberlin/4035-1600.webp",
+        "width": 1600
+      }
+    ],
+    "width": 3072,
+    "height": 4096,
+    "sha256": "3c57384a56e856f153ad900cd2a3bc68d5d6898b3095b5b96b258ea76d80b69e",
+    "rotation_ccw": 0,
+    "caption": "一侧的头光、袈裟与莲台",
+    "role": "side",
+    "work_id": "cd-551-ashoka",
+    "original_filename": "Image_20261212010951_4035_19.jpg"
+  },
+  "4036": {
+    "number": 4036,
+    "original": "https://images.mertonmuseum.com/museum-notes/images-and-vows/chengdu-oberlin/originals/Image_20261212010951_4036_19.jpg",
+    "file": "https://images.mertonmuseum.com/museum-notes/images-and-vows/chengdu-oberlin/4036-900.webp",
+    "variants": [
+      {
+        "file": "https://images.mertonmuseum.com/museum-notes/images-and-vows/chengdu-oberlin/4036-400.webp",
+        "width": 400
+      },
+      {
+        "file": "https://images.mertonmuseum.com/museum-notes/images-and-vows/chengdu-oberlin/4036-900.webp",
+        "width": 900
+      },
+      {
+        "file": "https://images.mertonmuseum.com/museum-notes/images-and-vows/chengdu-oberlin/4036-1600.webp",
+        "width": 1600
+      }
+    ],
+    "width": 3072,
+    "height": 4096,
+    "sha256": "60cd99b2b79db312d1b210b13c3956e055dc0878139e9a42da5214d32ffb1c8d",
+    "rotation_ccw": 0,
+    "caption": "另一侧的肉髻与垂落的衣角",
+    "role": "side",
+    "work_id": "cd-551-ashoka",
+    "original_filename": "Image_20261212010951_4036_19.jpg"
+  },
+  "4037": {
+    "number": 4037,
+    "original": "https://images.mertonmuseum.com/museum-notes/images-and-vows/chengdu-oberlin/originals/Image_20261212010951_4037_19.jpg",
+    "file": "https://images.mertonmuseum.com/museum-notes/images-and-vows/chengdu-oberlin/4037-900.webp",
+    "variants": [
+      {
+        "file": "https://images.mertonmuseum.com/museum-notes/images-and-vows/chengdu-oberlin/4037-400.webp",
+        "width": 400
+      },
+      {
+        "file": "https://images.mertonmuseum.com/museum-notes/images-and-vows/chengdu-oberlin/4037-900.webp",
+        "width": 900
+      },
+      {
+        "file": "https://images.mertonmuseum.com/museum-notes/images-and-vows/chengdu-oberlin/4037-1600.webp",
+        "width": 1600
+      }
+    ],
+    "width": 3072,
+    "height": 4096,
+    "sha256": "aac7ebf7e43be1e436c37cf045869d0f0025205da9188c2639767c731ecc19a4",
+    "rotation_ccw": 0,
+    "caption": "高肉髻与残存头光上的小坐佛",
+    "role": "detail",
+    "work_id": "cd-551-ashoka",
+    "original_filename": "Image_20261212010951_4037_19.jpg"
+  },
+  "4038": {
+    "number": 4038,
+    "original": "https://images.mertonmuseum.com/museum-notes/images-and-vows/chengdu-oberlin/originals/Image_20261212010951_4038_19.jpg",
+    "file": "https://images.mertonmuseum.com/museum-notes/images-and-vows/chengdu-oberlin/4038-900.webp",
+    "variants": [
+      {
+        "file": "https://images.mertonmuseum.com/museum-notes/images-and-vows/chengdu-oberlin/4038-400.webp",
+        "width": 400
+      },
+      {
+        "file": "https://images.mertonmuseum.com/museum-notes/images-and-vows/chengdu-oberlin/4038-900.webp",
+        "width": 900
+      },
+      {
+        "file": "https://images.mertonmuseum.com/museum-notes/images-and-vows/chengdu-oberlin/4038-1440.webp",
+        "width": 1440
+      }
+    ],
+    "width": 1440,
+    "height": 1080,
+    "sha256": "9555bd8f9ea4cb3ee8718d4d1d2086e84ae8dea2d59e706b8dcac53c01336f1c",
+    "rotation_ccw": 0,
+    "caption": "现场展签《阿育王像》，供养人作杜僧逸",
+    "role": "label",
+    "work_id": "cd-551-ashoka",
+    "original_filename": "Image_20261212010951_4038_19.jpg"
+  },
+  "4046": {
+    "number": 4046,
+    "original": "https://images.mertonmuseum.com/museum-notes/images-and-vows/chengdu-oberlin/originals/Image_20261212010951_4046_19.jpg",
+    "file": "https://images.mertonmuseum.com/museum-notes/images-and-vows/chengdu-oberlin/4046-900.webp",
+    "variants": [
+      {
+        "file": "https://images.mertonmuseum.com/museum-notes/images-and-vows/chengdu-oberlin/4046-400.webp",
+        "width": 400
+      },
+      {
+        "file": "https://images.mertonmuseum.com/museum-notes/images-and-vows/chengdu-oberlin/4046-900.webp",
+        "width": 900
+      },
+      {
+        "file": "https://images.mertonmuseum.com/museum-notes/images-and-vows/chengdu-oberlin/4046-1600.webp",
+        "width": 1600
+      }
+    ],
+    "width": 3072,
+    "height": 4096,
+    "sha256": "cc13e3a3aa65c703ada6e246cc940af4b0162540f90f9d74057fbc79f5a129f1",
+    "rotation_ccw": 0,
+    "caption": "正面近看双膝、垂衣与座下托举的力士",
+    "role": "artwork",
+    "work_id": "cd-490-fahai",
+    "original_filename": "Image_20261212010951_4046_19.jpg"
+  },
+  "4047": {
+    "number": 4047,
+    "original": "https://images.mertonmuseum.com/museum-notes/images-and-vows/chengdu-oberlin/originals/Image_20261212010951_4047_19.jpg",
+    "file": "https://images.mertonmuseum.com/museum-notes/images-and-vows/chengdu-oberlin/4047-900.webp",
+    "variants": [
+      {
+        "file": "https://images.mertonmuseum.com/museum-notes/images-and-vows/chengdu-oberlin/4047-400.webp",
+        "width": 400
+      },
+      {
+        "file": "https://images.mertonmuseum.com/museum-notes/images-and-vows/chengdu-oberlin/4047-900.webp",
+        "width": 900
+      },
+      {
+        "file": "https://images.mertonmuseum.com/museum-notes/images-and-vows/chengdu-oberlin/4047-1600.webp",
+        "width": 1600
+      }
+    ],
+    "width": 4096,
+    "height": 3072,
+    "sha256": "295a19c025780e540081ab9db21617dfbc98c8531a35f9f250d9d7c9ece064a1",
+    "rotation_ccw": 0,
+    "caption": "现场展签《释法海造弥勒成佛像》",
+    "role": "label",
+    "work_id": "cd-490-fahai",
+    "original_filename": "Image_20261212010951_4047_19.jpg"
+  },
+  "4058": {
+    "number": 4058,
+    "original": "https://images.mertonmuseum.com/museum-notes/images-and-vows/chengdu-oberlin/originals/Image_20261212010951_4058_19.jpg",
+    "file": "https://images.mertonmuseum.com/museum-notes/images-and-vows/chengdu-oberlin/4058-900.webp",
+    "variants": [
+      {
+        "file": "https://images.mertonmuseum.com/museum-notes/images-and-vows/chengdu-oberlin/4058-400.webp",
+        "width": 400
+      },
+      {
+        "file": "https://images.mertonmuseum.com/museum-notes/images-and-vows/chengdu-oberlin/4058-900.webp",
+        "width": 900
+      },
+      {
+        "file": "https://images.mertonmuseum.com/museum-notes/images-and-vows/chengdu-oberlin/4058-1600.webp",
+        "width": 1600
+      }
+    ],
+    "width": 3072,
+    "height": 4096,
+    "sha256": "8dae59c055ed7c5a41abba1d05ba22161cb232cc5054f557eb3fe0995d3f3bca",
+    "rotation_ccw": 0,
+    "caption": "正面近看二佛、莲茎和座前双狮",
+    "role": "artwork",
+    "work_id": "cd-545-zhangyuan",
+    "original_filename": "Image_20261212010951_4058_19.jpg"
+  },
+  "4059": {
+    "number": 4059,
+    "original": "https://images.mertonmuseum.com/museum-notes/images-and-vows/chengdu-oberlin/originals/Image_20261212010951_4059_19.jpg",
+    "file": "https://images.mertonmuseum.com/museum-notes/images-and-vows/chengdu-oberlin/4059-900.webp",
+    "variants": [
+      {
+        "file": "https://images.mertonmuseum.com/museum-notes/images-and-vows/chengdu-oberlin/4059-400.webp",
+        "width": 400
+      },
+      {
+        "file": "https://images.mertonmuseum.com/museum-notes/images-and-vows/chengdu-oberlin/4059-900.webp",
+        "width": 900
+      },
+      {
+        "file": "https://images.mertonmuseum.com/museum-notes/images-and-vows/chengdu-oberlin/4059-1600.webp",
+        "width": 1600
+      }
+    ],
+    "width": 4096,
+    "height": 3072,
+    "sha256": "5d440ac151501760462248e5f03cb4f9c2d967d64598befc17245b1ffed4a124",
+    "rotation_ccw": 0,
+    "caption": "现场展签《张元造释迦多宝像》，中英文题名",
+    "role": "label",
+    "work_id": "cd-545-zhangyuan",
+    "original_filename": "Image_20261212010951_4059_19.jpg"
+  },
+  "19463901": {
+    "number": 19463901,
+    "original": "https://images.mertonmuseum.com/museum-notes/images-and-vows/chengdu-oberlin/originals/d1c6643e71f8dd93bfe6c885e00fdfcc.jpg",
+    "file": "https://images.mertonmuseum.com/museum-notes/images-and-vows/chengdu-oberlin/19463901-900.webp",
+    "variants": [
+      {
+        "file": "https://images.mertonmuseum.com/museum-notes/images-and-vows/chengdu-oberlin/19463901-400.webp",
+        "width": 400
+      },
+      {
+        "file": "https://images.mertonmuseum.com/museum-notes/images-and-vows/chengdu-oberlin/19463901-900.webp",
+        "width": 900
+      },
+      {
+        "file": "https://images.mertonmuseum.com/museum-notes/images-and-vows/chengdu-oberlin/19463901-1280.webp",
+        "width": 1280
+      }
+    ],
+    "width": 1280,
+    "height": 1707,
+    "sha256": "7afc215654c4ef4962c2b4dd29b7042bba1bfddbe144fc641e22dcb4d8615e7b",
+    "rotation_ccw": 0,
+    "caption": "正面全貌，舟形背光与方座",
+    "role": "front",
+    "work_id": "oberlin-1946-39",
+    "original_filename": "d1c6643e71f8dd93bfe6c885e00fdfcc.jpg"
+  },
+  "19463902": {
+    "number": 19463902,
+    "original": "https://images.mertonmuseum.com/museum-notes/images-and-vows/chengdu-oberlin/originals/105fafc89f3a0a3c325e24ec115562ab.jpg",
+    "file": "https://images.mertonmuseum.com/museum-notes/images-and-vows/chengdu-oberlin/19463902-900.webp",
+    "variants": [
+      {
+        "file": "https://images.mertonmuseum.com/museum-notes/images-and-vows/chengdu-oberlin/19463902-400.webp",
+        "width": 400
+      },
+      {
+        "file": "https://images.mertonmuseum.com/museum-notes/images-and-vows/chengdu-oberlin/19463902-900.webp",
+        "width": 900
+      },
+      {
+        "file": "https://images.mertonmuseum.com/museum-notes/images-and-vows/chengdu-oberlin/19463902-1280.webp",
+        "width": 1280
+      }
+    ],
+    "width": 1280,
+    "height": 1707,
+    "sha256": "e00fb7fc13c4bddf2623a73f2e1e320658fd6f4aea373da0f7ec5b1d758079d2",
+    "rotation_ccw": 0,
+    "caption": "立佛与背光，双手一上一下",
+    "role": "detail",
+    "work_id": "oberlin-1946-39",
+    "original_filename": "105fafc89f3a0a3c325e24ec115562ab.jpg"
+  },
+  "19463903": {
+    "number": 19463903,
+    "original": "https://images.mertonmuseum.com/museum-notes/images-and-vows/chengdu-oberlin/originals/8fa9612bea08a083859fa85f345e751e.jpg",
+    "file": "https://images.mertonmuseum.com/museum-notes/images-and-vows/chengdu-oberlin/19463903-900.webp",
+    "variants": [
+      {
+        "file": "https://images.mertonmuseum.com/museum-notes/images-and-vows/chengdu-oberlin/19463903-400.webp",
+        "width": 400
+      },
+      {
+        "file": "https://images.mertonmuseum.com/museum-notes/images-and-vows/chengdu-oberlin/19463903-900.webp",
+        "width": 900
+      },
+      {
+        "file": "https://images.mertonmuseum.com/museum-notes/images-and-vows/chengdu-oberlin/19463903-1280.webp",
+        "width": 1280
+      }
+    ],
+    "width": 1280,
+    "height": 1707,
+    "sha256": "97c31099343bbe4d8930fe614de2e491c1b5e094ca080af07e48f282ef18d5e4",
+    "rotation_ccw": 0,
+    "caption": "佛面与胸前的衣结",
+    "role": "detail",
+    "work_id": "oberlin-1946-39",
+    "original_filename": "8fa9612bea08a083859fa85f345e751e.jpg"
+  },
+  "19463904": {
+    "number": 19463904,
+    "original": "https://images.mertonmuseum.com/museum-notes/images-and-vows/chengdu-oberlin/originals/18c072015f86ad938df9e19d05157c5e.jpg",
+    "file": "https://images.mertonmuseum.com/museum-notes/images-and-vows/chengdu-oberlin/19463904-900.webp",
+    "variants": [
+      {
+        "file": "https://images.mertonmuseum.com/museum-notes/images-and-vows/chengdu-oberlin/19463904-400.webp",
+        "width": 400
+      },
+      {
+        "file": "https://images.mertonmuseum.com/museum-notes/images-and-vows/chengdu-oberlin/19463904-900.webp",
+        "width": 900
+      },
+      {
+        "file": "https://images.mertonmuseum.com/museum-notes/images-and-vows/chengdu-oberlin/19463904-1600.webp",
+        "width": 1600
+      }
+    ],
+    "width": 1707,
+    "height": 1280,
+    "sha256": "ddc47f619b289c33f62d1ec7f3f69286a3a2cce31ae3101a5efacecf942b3714",
+    "rotation_ccw": 0,
+    "caption": "莲台、双狮与托举莲台的小像",
+    "role": "detail",
+    "work_id": "oberlin-1946-39",
+    "original_filename": "18c072015f86ad938df9e19d05157c5e.jpg"
+  },
+  "19463905": {
+    "number": 19463905,
+    "original": "https://images.mertonmuseum.com/museum-notes/images-and-vows/chengdu-oberlin/originals/9a356423fcc22b3f4f21ebd76096848c.jpg",
+    "file": "https://images.mertonmuseum.com/museum-notes/images-and-vows/chengdu-oberlin/19463905-900.webp",
+    "variants": [
+      {
+        "file": "https://images.mertonmuseum.com/museum-notes/images-and-vows/chengdu-oberlin/19463905-400.webp",
+        "width": 400
+      },
+      {
+        "file": "https://images.mertonmuseum.com/museum-notes/images-and-vows/chengdu-oberlin/19463905-900.webp",
+        "width": 900
+      },
+      {
+        "file": "https://images.mertonmuseum.com/museum-notes/images-and-vows/chengdu-oberlin/19463905-1600.webp",
+        "width": 1600
+      }
+    ],
+    "width": 1707,
+    "height": 1280,
+    "sha256": "9d7456ddad2fdbf0063a75d90ab693256405f728fbe80b65cf202993ed2ab979",
+    "rotation_ccw": 0,
+    "caption": "方座正面，线刻供养人与题名的位置",
+    "role": "detail",
+    "work_id": "oberlin-1946-39",
+    "original_filename": "9a356423fcc22b3f4f21ebd76096848c.jpg"
+  },
+  "19463906": {
+    "number": 19463906,
+    "original": "https://images.mertonmuseum.com/museum-notes/images-and-vows/chengdu-oberlin/originals/6c1b59f14b6ccfabdc4bb2f6b824c955.jpg",
+    "file": "https://images.mertonmuseum.com/museum-notes/images-and-vows/chengdu-oberlin/19463906-900.webp",
+    "variants": [
+      {
+        "file": "https://images.mertonmuseum.com/museum-notes/images-and-vows/chengdu-oberlin/19463906-400.webp",
+        "width": 400
+      },
+      {
+        "file": "https://images.mertonmuseum.com/museum-notes/images-and-vows/chengdu-oberlin/19463906-900.webp",
+        "width": 900
+      },
+      {
+        "file": "https://images.mertonmuseum.com/museum-notes/images-and-vows/chengdu-oberlin/19463906-1280.webp",
+        "width": 1280
+      }
+    ],
+    "width": 1280,
+    "height": 1707,
+    "sha256": "5685056ce27039a5de4a1a2c38d524e5e7a0c493365329248ba28f7e638ecbb2",
+    "rotation_ccw": 0,
+    "caption": "方座正面右侧，供养人行列与题名",
+    "role": "inscription",
+    "work_id": "oberlin-1946-39",
+    "original_filename": "6c1b59f14b6ccfabdc4bb2f6b824c955.jpg"
+  },
+  "19463907": {
+    "number": 19463907,
+    "original": "https://images.mertonmuseum.com/museum-notes/images-and-vows/chengdu-oberlin/originals/403cacb2f1d0b7f86cd3f3cdab52692c.jpg",
+    "file": "https://images.mertonmuseum.com/museum-notes/images-and-vows/chengdu-oberlin/19463907-900.webp",
+    "variants": [
+      {
+        "file": "https://images.mertonmuseum.com/museum-notes/images-and-vows/chengdu-oberlin/19463907-400.webp",
+        "width": 400
+      },
+      {
+        "file": "https://images.mertonmuseum.com/museum-notes/images-and-vows/chengdu-oberlin/19463907-900.webp",
+        "width": 900
+      },
+      {
+        "file": "https://images.mertonmuseum.com/museum-notes/images-and-vows/chengdu-oberlin/19463907-1280.webp",
+        "width": 1280
+      }
+    ],
+    "width": 1280,
+    "height": 1707,
+    "sha256": "d34c82f1403203f4fbbefcdd1f207e742f862db2cd8149464a42a0658b4c3f42",
+    "rotation_ccw": 0,
+    "caption": "方座正面左侧，供养人行列与题名",
+    "role": "inscription",
+    "work_id": "oberlin-1946-39",
+    "original_filename": "403cacb2f1d0b7f86cd3f3cdab52692c.jpg"
+  },
+  "19463908": {
+    "number": 19463908,
+    "original": "https://images.mertonmuseum.com/museum-notes/images-and-vows/chengdu-oberlin/originals/22d752f81608b8acc3e643d2d8d904dd.jpg",
+    "file": "https://images.mertonmuseum.com/museum-notes/images-and-vows/chengdu-oberlin/19463908-900.webp",
+    "variants": [
+      {
+        "file": "https://images.mertonmuseum.com/museum-notes/images-and-vows/chengdu-oberlin/19463908-400.webp",
+        "width": 400
+      },
+      {
+        "file": "https://images.mertonmuseum.com/museum-notes/images-and-vows/chengdu-oberlin/19463908-900.webp",
+        "width": 900
+      },
+      {
+        "file": "https://images.mertonmuseum.com/museum-notes/images-and-vows/chengdu-oberlin/19463908-1600.webp",
+        "width": 1600
+      }
+    ],
+    "width": 1707,
+    "height": 1280,
+    "sha256": "8814ccbcc70a318dba0e8d18001b2ab9d895f640fe7b59e5b25e8eb1a1b1a376",
+    "rotation_ccw": 0,
+    "caption": "方座中央的轮形线刻与上方托座小像",
+    "role": "detail",
+    "work_id": "oberlin-1946-39",
+    "original_filename": "22d752f81608b8acc3e643d2d8d904dd.jpg"
+  },
+  "19463909": {
+    "number": 19463909,
+    "original": "https://images.mertonmuseum.com/museum-notes/images-and-vows/chengdu-oberlin/originals/e5e7ebf96d6563e3b5ae319871eaad50.jpg",
+    "file": "https://images.mertonmuseum.com/museum-notes/images-and-vows/chengdu-oberlin/19463909-900.webp",
+    "variants": [
+      {
+        "file": "https://images.mertonmuseum.com/museum-notes/images-and-vows/chengdu-oberlin/19463909-400.webp",
+        "width": 400
+      },
+      {
+        "file": "https://images.mertonmuseum.com/museum-notes/images-and-vows/chengdu-oberlin/19463909-900.webp",
+        "width": 900
+      },
+      {
+        "file": "https://images.mertonmuseum.com/museum-notes/images-and-vows/chengdu-oberlin/19463909-1280.webp",
+        "width": 1280
+      }
+    ],
+    "width": 1280,
+    "height": 1707,
+    "sha256": "345341361578efb7644bf597a39fc97ed5f669420e97e8e4d4c91d0d0df6bc67",
+    "rotation_ccw": 0,
+    "caption": "背光正面右下缘，纵列题名与线刻人物",
+    "role": "inscription",
+    "work_id": "oberlin-1946-39",
+    "original_filename": "e5e7ebf96d6563e3b5ae319871eaad50.jpg"
+  },
+  "19463910": {
+    "number": 19463910,
+    "original": "https://images.mertonmuseum.com/museum-notes/images-and-vows/chengdu-oberlin/originals/8e987c80fbf09b09a980866495f804c6.jpg",
+    "file": "https://images.mertonmuseum.com/museum-notes/images-and-vows/chengdu-oberlin/19463910-900.webp",
+    "variants": [
+      {
+        "file": "https://images.mertonmuseum.com/museum-notes/images-and-vows/chengdu-oberlin/19463910-400.webp",
+        "width": 400
+      },
+      {
+        "file": "https://images.mertonmuseum.com/museum-notes/images-and-vows/chengdu-oberlin/19463910-900.webp",
+        "width": 900
+      },
+      {
+        "file": "https://images.mertonmuseum.com/museum-notes/images-and-vows/chengdu-oberlin/19463910-1280.webp",
+        "width": 1280
+      }
+    ],
+    "width": 1280,
+    "height": 1707,
+    "sha256": "71aea1d009a5a45d04c9d9947764adbb20f59495080fee33d8f03e8ef2e4b921",
+    "rotation_ccw": 0,
+    "caption": "背光正面左下缘，纵列题名与线刻人物",
+    "role": "inscription",
+    "work_id": "oberlin-1946-39",
+    "original_filename": "8e987c80fbf09b09a980866495f804c6.jpg"
+  },
+  "19463911": {
+    "number": 19463911,
+    "original": "https://images.mertonmuseum.com/museum-notes/images-and-vows/chengdu-oberlin/originals/1f9f6e0e548a31687f269833fcf6d4e4.jpg",
+    "file": "https://images.mertonmuseum.com/museum-notes/images-and-vows/chengdu-oberlin/19463911-900.webp",
+    "variants": [
+      {
+        "file": "https://images.mertonmuseum.com/museum-notes/images-and-vows/chengdu-oberlin/19463911-400.webp",
+        "width": 400
+      },
+      {
+        "file": "https://images.mertonmuseum.com/museum-notes/images-and-vows/chengdu-oberlin/19463911-900.webp",
+        "width": 900
+      },
+      {
+        "file": "https://images.mertonmuseum.com/museum-notes/images-and-vows/chengdu-oberlin/19463911-1280.webp",
+        "width": 1280
+      }
+    ],
+    "width": 1280,
+    "height": 1707,
+    "sha256": "fabc0fc81113c533b0fa7f9df76118f3529521b223b6eb9ce2914f6d18c5e0fd",
+    "rotation_ccw": 0,
+    "caption": "现场展签 Buddhist Stele，基座题名与主尊的两种解释",
+    "role": "label",
+    "work_id": "oberlin-1946-39",
+    "original_filename": "1f9f6e0e548a31687f269833fcf6d4e4.jpg"
   }
 }

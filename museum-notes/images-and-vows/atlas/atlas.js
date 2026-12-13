@@ -4,6 +4,7 @@
  const $=s=>document.querySelector(s), $$=s=>[...document.querySelectorAll(s)], esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
  const works=data.works, by=Object.fromEntries(works.map(w=>[w.id,w])), photos=data.photos, museums=data.museums;
  const form=$('#filters'), keys=['q','period','region','form_group','material_group','museum_id','status','sort'];
+ const museumNames=Object.fromEntries(museums.map(m=>[m.id,m.name_en]));
  let visible=works, selected=[], mapView='world', timelineExtent=null;
  const timeline=$('#timeline-scroll'), position=$('#timeline-position');
  function syncTimelineNavigation(){
@@ -35,7 +36,7 @@
  function sorting(a,b,sort) {if(sort==='museum')return a.museum.localeCompare(b.museum,'zh')||a.year_start-b.year_start;if(sort==='title')return a.title.localeCompare(b.title,'zh');return (sort==='year-desc'?-1:1)*((a.year_start??9999)-(b.year_start??9999))||a.id.localeCompare(b.id);}
  function readURL(){const p=new URL(location).searchParams;keys.forEach(k=>{form.elements[k].value=p.get(k)|| (k==='sort'?'year':'');if(form.elements[k].selectedIndex===-1)form.elements[k].value=k==='sort'?'year':'';});}
  function urlState(push=true){const u=new URL(location);keys.forEach(k=>{const v=form.elements[k].value;if(v&&!(k==='sort'&&v==='year'))u.searchParams.set(k,v);else u.searchParams.delete(k);});if(u.href!==location.href)history[push?'pushState':'replaceState']({},'',u);}
- function update(){const state=controls(),terms=state.q.toLowerCase().trim().split(/\s+/).filter(Boolean);visible=works.filter(w=>terms.every(t=>[w.title,w.title_en,w.accession,w.iconography,w.museum,w.period,w.date,w.material,w.inscription.era,w.inscription.donors,w.inscription.intent,w.inscription.evidence].join(' ').toLowerCase().includes(t))&&keys.filter(k=>!['q','sort'].includes(k)).every(k=>!state[k]||w[k]===state[k])).sort((a,b)=>sorting(a,b,state.sort));const ids=new Set(visible.map(w=>w.id));
+ function update(){const state=controls(),terms=state.q.toLowerCase().trim().split(/\s+/).filter(Boolean);visible=works.filter(w=>terms.every(t=>[w.title,w.title_en,w.accession,w.iconography,w.museum,w.city,museumNames[w.museum_id],w.period,w.date,w.material,w.inscription.era,w.inscription.donors,w.inscription.intent,w.inscription.evidence].join(' ').toLowerCase().includes(t))&&keys.filter(k=>!['q','sort'].includes(k)).every(k=>!state[k]||w[k]===state[k])).sort((a,b)=>sorting(a,b,state.sort));const ids=new Set(visible.map(w=>w.id));
   $$('.va-card').forEach(c=>c.hidden=!ids.has(c.dataset.work));visible.forEach(w=>$('.va-catalogue').append(document.getElementById('work-'+w.id)));
   $('#result').textContent=`${visible.length} / ${works.length}件作品 · ${new Set(visible.map(w=>w.museum_id).filter(Boolean)).size}家博物馆 · ${new Set(visible.flatMap(w=>w.photos.map(p=>p.number))).size}张现场照片`;$('#empty').hidden=!!visible.length;
   $$('[data-museum]').forEach(el=>{const ws=visible.filter(w=>w.museum_id===el.dataset.museum);el.hidden=!ws.length;el.querySelector('[data-museum-count]').textContent=ws.length+'件';el.querySelectorAll('[data-museum-work]').forEach(li=>li.hidden=!ids.has(li.dataset.museumWork));el.querySelector('.va-miniatures').innerHTML=ws.slice(0,3).map(w=>`<a href="#work-${w.id}">${image(w.hero)}<span>${esc(w.title)}</span></a>`).join('');});

@@ -1067,5 +1067,209 @@
     "track": "北朝",
     "date_note": "",
     "catalogue_note": "宽大的袍缘在座前层叠展开，背屏和主尊虽有残损，仍保留清楚的正面结构。与已有东魏造像碑比较，先看衣纹如何由身体外侧向下汇聚，以及光背、座具和佛身如何在一整块石头里连接。"
+  },
+  {
+    "id": "cd-495-faming",
+    "title": "释法明造观世音成佛像",
+    "title_en": null,
+    "date": "495年",
+    "period": "南齐",
+    "year_start": 495,
+    "year_end": 495,
+    "date_kind": "exact",
+    "material": "石，残存贴金、彩绘",
+    "form": "一佛二菩萨背屏式造像",
+    "dimensions": "残高36 × 座宽27 × 厚15厘米",
+    "iconography": "佛座两侧各有一头半蹲的狮子。转到侧面，可以看到袈裟的下摆越过膝头，分三层搭在座前。",
+    "owner": "成都博物馆",
+    "owner_city": "成都",
+    "viewing_museum": "成都博物馆",
+    "viewing_city": "成都",
+    "viewing_evidence": "现场照片及同组展签",
+    "accession": null,
+    "origin": null,
+    "discovery": "成都商业街出土",
+    "photos": [
+      {
+        "number": 4027,
+        "role": "front"
+      },
+      {
+        "number": 4028,
+        "role": "detail"
+      },
+      {
+        "number": 4029,
+        "role": "side"
+      },
+      {
+        "number": 4030,
+        "role": "side"
+      },
+      {
+        "number": 4031,
+        "role": "front"
+      },
+      {
+        "number": 4032,
+        "role": "label"
+      }
+    ],
+    "source_ids": [
+      "dpm-495"
+    ],
+    "status": "confirmed",
+    "scope": "main",
+    "reading_url": null,
+    "museum_id": "chengdu",
+    "visit_date": null,
+    "hero": 4027,
+    "region": "南方／成都",
+    "track": "南朝",
+    "date_note": "",
+    "catalogue_note": ""
+  },
+  {
+    "id": "cd-551-ashoka",
+    "title": "阿育王像",
+    "title_en": null,
+    "date": "551年",
+    "period": "南梁",
+    "year_start": 551,
+    "year_end": 551,
+    "date_kind": "exact",
+    "material": "石，残存贴金",
+    "form": "圆雕佛立像",
+    "dimensions": "残高48 × 宽18 × 厚8厘米",
+    "iconography": "残存的头光上还能看到小坐佛。脚下两层仰莲的花瓣上，圆形和菱形的凹处原来嵌有装饰。",
+    "owner": "成都博物馆",
+    "owner_city": "成都",
+    "viewing_museum": "成都博物馆",
+    "viewing_city": "成都",
+    "viewing_evidence": "现场照片及同组展签",
+    "accession": null,
+    "origin": null,
+    "discovery": "1995年成都西安路窖藏出土",
+    "photos": [
+      {
+        "number": 4033,
+        "role": "front"
+      },
+      {
+        "number": 4034,
+        "role": "detail"
+      },
+      {
+        "number": 4035,
+        "role": "side"
+      },
+      {
+        "number": 4036,
+        "role": "side"
+      },
+      {
+        "number": 4037,
+        "role": "detail"
+      },
+      {
+        "number": 4038,
+        "role": "label"
+      }
+    ],
+    "source_ids": [
+      "dpm-551",
+      "cdm-ashoka"
+    ],
+    "status": "confirmed",
+    "scope": "main",
+    "reading_url": null,
+    "museum_id": "chengdu",
+    "visit_date": null,
+    "hero": 4033,
+    "region": "南方／成都",
+    "track": "南朝",
+    "date_note": "",
+    "catalogue_note": ""
+  },
+  {
+    "id": "oberlin-1946-39",
+    "title": "佛教造像碑",
+    "title_en": "Buddhist Stele",
+    "date": "6世纪中叶",
+    "period": "北齐",
+    "year_start": 550,
+    "year_end": 577,
+    "date_kind": "period",
+    "material": "黑色石灰岩",
+    "form": "造像碑，立佛配舟形背光",
+    "dimensions": "高162.6 × 宽60 × 深55.9厘米",
+    "iconography": "展签把向上举起的右手解释为无畏印，垂下的左手作与愿印，一手安慰，一手施予。",
+    "owner": "艾伦纪念艺术博物馆",
+    "owner_city": "奥伯林",
+    "viewing_museum": "艾伦纪念艺术博物馆",
+    "viewing_city": "奥伯林",
+    "viewing_evidence": "现场照片及同组展签",
+    "accession": "1946.39",
+    "origin": "中国北方（馆方风格归属）",
+    "discovery": null,
+    "photos": [
+      {
+        "number": 19463901,
+        "role": "front"
+      },
+      {
+        "number": 19463902,
+        "role": "detail"
+      },
+      {
+        "number": 19463903,
+        "role": "detail"
+      },
+      {
+        "number": 19463904,
+        "role": "detail"
+      },
+      {
+        "number": 19463905,
+        "role": "detail"
+      },
+      {
+        "number": 19463906,
+        "role": "inscription"
+      },
+      {
+        "number": 19463907,
+        "role": "inscription"
+      },
+      {
+        "number": 19463908,
+        "role": "detail"
+      },
+      {
+        "number": 19463909,
+        "role": "inscription"
+      },
+      {
+        "number": 19463910,
+        "role": "inscription"
+      },
+      {
+        "number": 19463911,
+        "role": "label"
+      }
+    ],
+    "source_ids": [
+      "amam-1946-39"
+    ],
+    "status": "confirmed",
+    "scope": "main",
+    "reading_url": null,
+    "museum_id": "oberlin",
+    "visit_date": null,
+    "hero": 19463901,
+    "region": "北方",
+    "track": "北朝",
+    "date_note": "供养人留下了姓名，确切的造像年份仍不详。馆方据风格定为北齐（550—577年），约在6世纪中叶。",
+    "catalogue_note": ""
   }
 ]

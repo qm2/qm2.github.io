@@ -138,5 +138,15 @@
     "coordinate_basis": "观看机构位置，非作品出土地",
     "coordinate_note": "圣安东尼奥美术馆馆舍位置；表示观看地点。",
     "url": "https://www.samuseum.org/"
+  },
+  {
+    "id": "oberlin",
+    "name": "艾伦纪念艺术博物馆",
+    "name_en": "Allen Memorial Art Museum, Oberlin College",
+    "city": "奥伯林",
+    "lon": -82.2164,
+    "lat": 41.2934,
+    "url": "https://amam.oberlin.edu/",
+    "coordinate_note": "奥伯林学院，沿用朱罗青铜专题的馆舍坐标。"
   }
 ]

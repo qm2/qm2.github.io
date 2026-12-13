@@ -5,6 +5,19 @@ import json
 from build_homer import LIGHTBOX
 R=Path(__file__).resolve().parents[1];B=R/'museum-notes/images-and-vows';D=B/'data';A=B/'atlas'
 def load(name):return json.loads((D/name).read_text())
+def reading_photos(works):
+ # Older research pages own their local files. Later uploads have one shared CDN record.
+ photos=load('photos.json')
+ atlas=load('atlas-photos.json')
+ for w in works:
+  for n in w['photos']+w['labels']:
+   key=str(n)
+   if key not in photos:
+    p=atlas[key]
+    assert p['work_id']==w['id'] and p['original'].startswith('https://images.mertonmuseum.com/')
+    photos[key]=dict(p,rotation=p['rotation_ccw'])
+ return photos
+
 def collect():
  core=load('works.json');meta=load('atlas-core-metadata.json');photos=load('atlas-photos.json');museums=load('atlas-museums.json');mb={m['id']:m for m in museums};sources={x['source_id']:x for x in load('sources.json')};works=[]
  for w in core:
@@ -12,6 +25,8 @@ def collect():
   x.update(meta[w['id']]);works.append(x)
  works+=load('atlas-extras.json')
  for x in works:
+  if 'source_ids' in x:
+   x['sources']=[dict(title=sources[k]['publisher']+'：'+sources[k]['title'],url=sources[k]['url']) for k in x.pop('source_ids')]
   x['city']=mb[x['museum_id']]['city'] if x.get('museum_id') else None
   x['museum']=mb[x['museum_id']]['name'] if x.get('museum_id') else '观看馆待核'
   x['material_group']='石雕' if any(t in x['material'] for t in ['石','岩']) else '金属' if any(t in x['material'] for t in ['铜','铁']) else '其他／待核'
@@ -36,7 +51,8 @@ def collect():
   assert w['period'] in groups and isinstance(ins['order'],int),key
   assert any(p['number']==ins.get('focus',w['hero']) for p in w['photos']),key
   if ins['status']=='text':
-   assert readings.get(key,{}).get('inscription_data',ins).get('full_text'),key
+   text=readings.get(key,{}).get('inscription_data',ins)
+   assert text.get('full_text') and text['full_source_id'] in sources,key
   if ins['status']=='later':
    assert w['date_kind']=='retrospective',key
   w['group']=groups[w['period']]
@@ -80,7 +96,10 @@ def build(catalogue=None):
   if w['reading_url']:out+='<a class="va-reading" href="'+w['reading_url']+'">阅读全文 →</a>'
   out+='<dl>'+''.join('<dt>'+e(k)+'</dt><dd>'+e(v)+'</dd>' for k,v in facts)+'</dl>'
   if w.get('iconography'):out+='<p>'+e(w['iconography'])+'</p>'
-  if w.get('catalogue_note'):out+='<p class="va-meta">'+e(w['catalogue_note'])+'</p>'
+  note=w.get('catalogue_note') or w.get('inscription',{}).get('history','')
+  if note:
+   for paragraph in note.split('\n\n'):
+    out+='<p class="va-meta">'+e(paragraph)+'</p>'
   if w.get('date_note') and w['date_note'] not in w.get('catalogue_note',''):out+='<p class="va-meta">'+e(w['date_note'])+'</p>'
   if w['status']!='confirmed':out+='<p class="va-meta">待核：'+e(w.get('issue','身份尚待核实'))+'</p>'
   out+='<div class="va-gallery" data-gallery="'+w['id']+'"><div class="va-photo-controls" hidden><button type="button" data-step="-1" aria-label="上一张">←</button><span aria-live="polite"></span><button type="button" data-step="1" aria-label="下一张">→</button><button type="button" data-all aria-expanded="false">展开全部</button></div><div class="va-slides">'+''.join(figure(n,w['title']) for n in art)+'</div><div class="va-photo-tabs" hidden>'+''.join(f'<button type="button" data-view="{i}">{e(photos[str(n)]["caption"])}</button>' for i,n in enumerate(art))+'</div></div>'

@@ -18,6 +18,8 @@ datafile=BASE/'data/atlas-photos.json'
 photos=json.loads(datafile.read_text())
 generated=0
 for number,p in photos.items():
+ if p['original'].startswith('https://images.mertonmuseum.com/'):
+  continue  # CDN variants are published with their original, outside Git.
  original=(BASE/'atlas'/p['original']).resolve()
  assert original.is_relative_to(BASE.resolve()),original
  if not original.exists():

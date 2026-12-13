@@ -44,6 +44,23 @@ assert not {1891,1892}&{p['number'] for p in by['penn-575-c429']['photos']}
 assert by['penn-1893']['museum_id']=='princeton'
 assert by['museum-1848']['year_start']==565
 assert len(by['museum-1848']['photos'])==9
+batch=list(csv.DictReader((ROOT/'docs/images-and-vows/chengdu-oberlin.csv').open()))
+assert len(batch)==len({r['sha256'] for r in batch})==30
+assert len({p['sha256'] for p in all_photos.values()})==len(all_photos)
+for row in batch:
+ n=row['number']
+ if row['disposition']=='archive_only':
+  assert row['work_id']=='cd-buddha-head-1784' and n not in all_photos
+  continue
+ p=photos[n]
+ assert (p['work_id'],p['original_filename'],p['sha256'])==(row['work_id'],row['original_filename'],row['sha256'])
+assert by['oberlin-1946-39']['date_kind']=='period' and 'era' not in by['oberlin-1946-39']['inscription']
+assert by['oberlin-1946-39']['inscription']['status']=='recorded'
+for key,y in [('cd-495-faming',495),('cd-551-ashoka',551)]:
+ w=by[key]
+ assert w['group']=='southern' and w['date_kind']=='exact' and w['year_start']==w['year_end']==y
+ assert w['inscription']['status']=='text' and w['inscription']['translation']
+ assert not any(p['role'] in ('back','inscription') for p in w['photos'])
 for core in load(BASE/'data/works.json'):
  assert (BASE/core['slug']/'index.html').exists()
  if core['id'] not in by:
@@ -62,6 +79,15 @@ for w in works:
 for key,p in all_photos.items():
  if p.get('remote_asset'):
   assert p['sha256']==sama_media()[p['remote_asset']]['sha256']; continue
+ if p['original'].startswith('https://'):
+  prefix='https://images.mertonmuseum.com/museum-notes/images-and-vows/'
+  assert p['original'].startswith(prefix) and p['original'].endswith('/'+p['original_filename'])
+  assert p['caption'] and p['width']>0 and p['height']>0
+  assert p['file'] in {v['file'] for v in p['variants']}
+  for v in p['variants']:
+   assert v['file'].startswith(prefix) and v['file'].endswith(f'/{key}-{v["width"]}.webp')
+   assert 0<v['width']<=p['width']
+  continue
  original=(BASE/'atlas'/p['original']).resolve()
  assert hashlib.sha256(original.read_bytes()).hexdigest()==p['sha256']
  if int(key) in intake:assert p['sha256']==intake[int(key)]['sha256']

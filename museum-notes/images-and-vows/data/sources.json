@@ -374,5 +374,37 @@
     "evidence_type": "scholarly",
     "research_use_and_caveat": "已读七十人碑相关段落；743年追刻及龙门供养人造型比较据此。",
     "public_note": "已读七十人碑相关段落；743年追刻及龙门供养人造型比较据此。"
+  },
+  {
+    "source_id": "dpm-495",
+    "publisher": "故宫博物院",
+    "title": "一佛二菩萨像（齐建武二年）",
+    "url": "https://www.dpm.org.cn/subject_sino/project/china/98624.html",
+    "evidence_type": "inscription",
+    "research_use_and_caveat": "碑阴释文、正背面图像、尺寸与出土地。该页著录《四川出土南朝佛教造像》130—133页，图版47-1。"
+  },
+  {
+    "source_id": "dpm-551",
+    "publisher": "故宫博物院",
+    "title": "阿育王像（梁太清五年）",
+    "url": "https://www.dpm.org.cn/subject_sino/project/china/98629.html",
+    "evidence_type": "inscription",
+    "research_use_and_caveat": "足后条石释文、尺寸、头光与莲台。该页著录《四川出土南朝佛教造像》147—149页，图版52-1。"
+  },
+  {
+    "source_id": "cdm-ashoka",
+    "publisher": "成都博物馆",
+    "title": "映世菩提｜南朝造像，文明交融中的嬗变（2020）",
+    "url": "https://cdmuseum.com/xinwen/202011/1457.html",
+    "evidence_type": "museum",
+    "research_use_and_caveat": "阿育王瑞像、1995年西安路窖藏及柱僧逸一名。"
+  },
+  {
+    "source_id": "amam-1946-39",
+    "publisher": "艾伦纪念艺术博物馆",
+    "title": "Buddhist Stele，1946.39",
+    "url": "https://allenartcollection.oberlin.edu/objects/11634/buddhist-stele",
+    "evidence_type": "museum",
+    "research_use_and_caveat": "主尊解释、年代、尺寸、材质、旧藏及巡展。现场展签另提弥勒，明载基座有供养人姓名。"
   }
 ]

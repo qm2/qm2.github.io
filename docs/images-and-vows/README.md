@@ -16,6 +16,9 @@
 
 ## 个案备忘
 
+- [成都及奥伯林补图清单](chengdu-oberlin.csv) 对应 `images-and-vows-chengdu-oberlin-update.zip`。奥伯林原片没有序号，内部图片编号取馆号数字 194639 加包内两位顺序号。4055—4057 随宽巷子佛头旧档案仅作本地保存。其余原片与 WebP 共用 `atlas-photos.json` 的图片域名地址。给独立研究页补图时，在 `works.json` 的 `photos` 或 `labels` 中引用同一编号即可。
+- 成都两件短铭的 `full_source_id` 指向故宫单件页，`full_note` 保留与展签的差异。`atlas-extras.json` 的 `source_ids` 复用 `sources.json`。奥伯林 1946.39 的题名依据是展签，时间线区间 550—577 只标示北齐的范围。
+
 - [东京 TC-646](https://emuseum.nich.go.jp/detail?content_base_id=100863&content_part_id=0&content_pict_id=0&langId=ja&webView=) 的发愿者题名与未填写的愿文界格并存。吉美 MA 6346 现场展签 1809 和 [Joconde 档案](https://pop.culture.gouv.fr/notice/joconde/50060002448) 的人名有出入，待核拓本。
 - [宾大 C404](https://collections.penn.museum/collections/object/125145) 将 551 年记作后刻追述的初次奉献。1891、1892 仅属本碑。[弗利尔 F1913.27](https://asia-archive.si.edu/object/F1913.27/) 有 565 年题记及 1516 年再奉献，后者自右数第十一行起。
 - [弗利尔宇宙佛相关拓片](https://asia.si.edu/explore-art-culture/collections/search/edanmdm%3Afsg_F1980.86.2a-b/) 的元数据仍需与原像核对。克利夫兰 1993.108 留在《石上的佛国》和《成都与北方》中供比较。圣安东尼奥和新奥尔良目前主要依据现场展签，未找到足以确认铭文的对应公开馆录。

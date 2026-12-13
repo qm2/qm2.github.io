@@ -3,7 +3,8 @@ from pathlib import Path
 from html import escape as e
 import json,re
 from build_homer import LIGHTBOX
-from build_images_and_vows_atlas import collect, build as build_atlas
+from build_images_and_vows_atlas import collect, reading_photos, build as build_atlas
+from museum_assets import asset_url
 from images_and_vows_grid import grid
 ROOT=Path(__file__).resolve().parents[1]
 BASE=ROOT/'museum-notes/images-and-vows'
@@ -13,7 +14,7 @@ def date_label(value):
 
 def build(integrate=True):
  read=lambda n:json.loads((BASE/'data'/n).read_text())
- works=read('works.json'); by={w['id']:w for w in works}; photos=read('photos.json');sources={s['source_id']:s for s in read('sources.json')};ed=read('editorial.json')
+ works=read('works.json'); by={w['id']:w for w in works}; photos=reading_photos(works);sources={s['source_id']:s for s in read('sources.json')};ed=read('editorial.json')
  catalogue=collect()
  data,archive=catalogue
  comparison_ids={w["id"] for w in archive}
@@ -52,11 +53,11 @@ def build(integrate=True):
  def img(n,pre='',small=False,eager=False,alt=''):
   p=photos[str(n)];vs=p['variants'];v=vs[0 if small else min(1,len(vs)-1)]
   sizes='(max-width:600px) 44vw, 300px' if small else '(max-width:720px) 92vw, 620px'
-  return f'<img src="{pre}{v["file"]}" srcset="'+', '.join(f'{pre}{a["file"]} {a["width"]}w' for a in vs)+f'" sizes="{sizes}" width="{p["width"]}" height="{p["height"]}" alt="{e(alt)}" decoding="async"'+(' fetchpriority="high" loading="eager"' if eager else ' loading="lazy"')+'>'
+  return f'<img src="{asset_url(pre,v["file"])}" srcset="'+', '.join(f'{asset_url(pre,a["file"])} {a["width"]}w' for a in vs)+f'" sizes="{sizes}" width="{p["width"]}" height="{p["height"]}" alt="{e(alt)}" decoding="async"'+(' fetchpriority="high" loading="eager"' if eager else ' loading="lazy"')+'>'
  def figure(w,n,pre='',eager=False,cap=None):
   p=photos[str(n)];caption=cap or w['title']+' · '+p['caption']+' · Merton摄';href=p['variants'][-1]['file'] if p['rotation'] else p['original']
   width=min(800,740*p['width']/p['height'])
-  return f'<figure class="iv-figure" id="photo-{n}" style="--figure-width:{width:.1f}px" data-view="{e(p["caption"])}"><a href="{pre}{href}" data-photo data-caption="{e(caption)}" aria-label="放大：{e(caption)}">{img(n,pre,eager=eager,alt=caption)}</a><figcaption>{e(caption)}</figcaption></figure>'
+  return f'<figure class="iv-figure" id="photo-{n}" style="--figure-width:{width:.1f}px" data-view="{e(p["caption"])}"><a href="{asset_url(pre,href)}" data-photo data-caption="{e(caption)}" aria-label="放大：{e(caption)}">{img(n,pre,eager=eager,alt=caption)}</a><figcaption>{e(caption)}</figcaption></figure>'
  def card(w,pre='',note=None):
   return f'<article class="iv-card"><a href="{pre}{w["slug"]}/">{img(w["hero"],pre,small=True,alt=w["title"]+" · 全貌")}<h3>{e(w["title"])}</h3></a><p class="iv-meta">{e(w["period"])} · {e(date_label(w["date"]))}<br>{e(w["place"])}</p>'+('<p>'+e(note)+'</p>' if note else '')+'</article>'
  def source_list(fold=False):
@@ -67,7 +68,7 @@ def build(integrate=True):
   return out+'</ol><p>作品与现场展签摄影：Merton。铭文按各件所列已刊录文或提供的转录本呈现；白话解读为本站意译。公开资料中的缺字与异文保留在对应作品页。</p></section>'
  def shell(title,body,slug='',hero=1864,description='从亲见的南北朝石造像，看供养者、发愿文与石上的佛国。'):
   pre='../' if slug else '';note='../../' if slug else '../';url='https://qm2.github.io/museum-notes/images-and-vows/'+(slug+'/' if slug else '')
-  og='https://qm2.github.io/museum-notes/images-and-vows/'+photos[str(hero)]['variants'][-1]['file']
+  og=asset_url('https://qm2.github.io/museum-notes/images-and-vows/',photos[str(hero)]['variants'][-1]['file'])
   share_description=f'<meta property="og:description" content="{e(description)}">' if not slug else ''
   catalogue_nav=f'<a href="{pre}#catalogue">作品目录</a>' if slug else '<a href="atlas/">所见造像</a>'
   return f'''<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>{e(title)} | Merton</title><meta name="description" content="{e(description)}"><link rel="canonical" href="{url}"><meta property="og:title" content="{e(title)}">{share_description}<meta property="og:image" content="{og}"><link rel="stylesheet" href="{note}museum.css"><link rel="stylesheet" href="{note}caravaggio/caravaggio.css"><link rel="stylesheet" href="{pre}vows.css"><script src="{note}caravaggio/caravaggio.js" defer></script><script src="{pre}vows.js" defer></script></head><body class="iv-page" id="top"><a class="iv-skip" href="#main">跳至正文</a><header class="site-header"><a class="signature" href="{note}">Merton</a><nav aria-label="主导航"><a href="{note}chinese-buddhist-art/">中国佛教艺术</a><a href="{pre or './'}">造像与发愿</a>{catalogue_nav}</nav></header><main class="wrap" id="main">{body}</main><footer class="site-footer wrap"><a href="{note}">← 博物馆札记</a><span>现场摄影与札记 / Merton</span><a href="#top">回到顶部 ↑</a></footer>{LIGHTBOX}</body></html>'''
