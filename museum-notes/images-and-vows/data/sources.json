@@ -470,5 +470,45 @@
     "url": "https://www.dpm.org.cn/journal/247167.html",
     "evidence_type": "research",
     "research_use_and_caveat": "《故宫博物院院刊》2013年第5期。两尊阿育王像、题记与断代。宇文招像出土年与展签有异。"
+  },
+  {
+    "source_id": "scu-sengzhen",
+    "publisher": "四川大学博物馆",
+    "title": "释僧镇造释迦像 · 展板录文",
+    "url": "https://images.mertonmuseum.com/museum-notes/images-and-vows/sichuan-university/originals/Image_20261213010129_4211_19.jpg",
+    "evidence_type": "inscription",
+    "research_use_and_caveat": "现场照片4211，录文据拓片下方印刷文字，年款与作品题名见展签4212。"
+  },
+  {
+    "source_id": "lei-sengzhen",
+    "publisher": "雷玉华",
+    "title": "四川佛教造像的渊源及信仰（2016），第105页图二二",
+    "url": "https://www.dpm.org.cn/Uploads/File/2019/07/25/u5d391ec884146.pdf#page=14",
+    "evidence_type": "research",
+    "research_use_and_caveat": "《紫禁城》2016年第10期。正背面、尺寸、材质、题记行数及座前伎乐。图注所列公元年份、收藏机构与川大展签、常青文不合，出土地从宽。"
+  },
+  {
+    "source_id": "scu-ding",
+    "publisher": "四川大学博物馆",
+    "title": "梁太清三年丁文乱造释迦双身像",
+    "url": "https://sum.scu.edu.cn/info/1150/2163.htm",
+    "evidence_type": "inscription",
+    "research_use_and_caveat": "馆藏记录的题名、材质、造像组合及愿文。与照片4208展板录文对读，保留框字。"
+  },
+  {
+    "source_id": "scu-alumni-ding",
+    "publisher": "四川大学校友会",
+    "title": "四川大学博物馆专辑，丁文乱造像，第92页",
+    "url": "https://scuaa.scu.edu.cn/__local/0/5D/CF/8B24EBD8A5A4BDC8CFCE2E215FC_073F279D_263F8EC.pdf#page=48",
+    "evidence_type": "research",
+    "research_use_and_caveat": "通高、正面组合及发愿内容。"
+  },
+  {
+    "source_id": "chang-scu",
+    "publisher": "常青",
+    "title": "成都万佛寺药师佛像与南北朝药师佛信仰（2021），第8页",
+    "url": "https://www.dpm.org.cn/Uploads/File/2021/07/23/u60fa64d07d700.pdf#page=5",
+    "evidence_type": "research",
+    "research_use_and_caveat": "《故宫博物院院刊》2021年第7期。比较护法眷属时明确列举两件川大藏品，均列为成都地区出土。"
   }
 ]

@@ -73,6 +73,14 @@ assert by['sichuan-0529-standing-buddha']['hero']==4128
 zhao=by['sichuan-0562-0565-yuwen-zhao']
 assert (zhao['date_kind'],zhao['year_start'],zhao['year_end'],zhao['track'])==('range',562,565,'北朝')
 assert by['sichuan-0567-seated-bodhisattva']['inscription']['excerpt']['text']=='天和二□……'
+for key,year,front in [('scu-532-sengzhen',532,4210),('scu-549-ding-wenluan',549,4207)]:
+ w=by[key]
+ assert w['museum_id']=='scu' and w['group']=='southern' and w['hero']==front
+ assert w['date_kind']=='exact' and w['year_start']==w['year_end']==year
+ assert w['inscription']['status']=='text' and w['inscription']['translation']
+ for n,role in enumerate(('front','rubbing','label'),front):
+  assert photos[str(n)]['role']==role and photos[str(n)]['work_id']==key
+ assert '拓片' in photos[str(front+1)]['caption']
 for w in works:
  for topic in w['inscription'].get('topics',[]):
   if topic.get('compare'):

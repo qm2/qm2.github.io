@@ -1699,5 +1699,106 @@
     "track": "北朝",
     "date_note": "",
     "catalogue_note": ""
+  },
+  {
+    "id": "scu-532-sengzhen",
+    "title": "释僧镇造释迦像",
+    "title_en": "Stele with Śākyamuni and attendants made by Shi Sengzhen",
+    "date": "532年",
+    "period": "南梁",
+    "year_start": 532,
+    "year_end": 532,
+    "date_kind": "exact",
+    "material": "红砂岩",
+    "form": "背屏式造像",
+    "dimensions": "残高22厘米，宽25厘米",
+    "iconography": "释迦立像与胁侍分作前后几层，座前雕有五位伎乐人，背面供养人分两队相向而立。",
+    "owner": "四川大学博物馆",
+    "owner_city": "成都",
+    "viewing_museum": "四川大学博物馆",
+    "viewing_city": "成都",
+    "viewing_evidence": "作者确认，四川大学博物馆现场照片、拓片展板及展签",
+    "accession": null,
+    "origin": null,
+    "discovery": "成都地区（据常青）",
+    "photos": [
+      {
+        "number": 4210,
+        "role": "front"
+      },
+      {
+        "number": 4211,
+        "role": "rubbing"
+      },
+      {
+        "number": 4212,
+        "role": "label"
+      }
+    ],
+    "source_ids": [
+      "lei-sengzhen",
+      "chang-scu"
+    ],
+    "status": "confirmed",
+    "scope": "main",
+    "reading_url": null,
+    "museum_id": "scu",
+    "visit_date": null,
+    "hero": 4210,
+    "region": "南方／成都",
+    "track": "南朝",
+    "date_note": "",
+    "catalogue_note": ""
+  },
+  {
+    "id": "scu-549-ding-wenluan",
+    "title": "丁文乱造释迦双身像",
+    "title_en": "Stele with two seated Śākyamuni figures and attendants made by Ding Wenluan",
+    "date": "549年",
+    "period": "南梁",
+    "year_start": 549,
+    "year_end": 549,
+    "date_kind": "exact",
+    "material": "红砂岩",
+    "form": "背屏式造像",
+    "dimensions": "通高25厘米",
+    "iconography": "并坐的两尊释迦身旁有梵王、菩萨、弟子与力士。两侧各刻一尊持物神王。",
+    "owner": "四川大学博物馆",
+    "owner_city": "成都",
+    "viewing_museum": "四川大学博物馆",
+    "viewing_city": "成都",
+    "viewing_evidence": "作者确认，四川大学博物馆现场照片、拓片展板及展签",
+    "accession": null,
+    "origin": null,
+    "discovery": "成都地区（据常青）",
+    "photos": [
+      {
+        "number": 4207,
+        "role": "front"
+      },
+      {
+        "number": 4208,
+        "role": "rubbing"
+      },
+      {
+        "number": 4209,
+        "role": "label"
+      }
+    ],
+    "source_ids": [
+      "scu-ding",
+      "scu-alumni-ding",
+      "chang-scu"
+    ],
+    "status": "confirmed",
+    "scope": "main",
+    "reading_url": null,
+    "museum_id": "scu",
+    "visit_date": null,
+    "hero": 4207,
+    "region": "南方／成都",
+    "track": "南朝",
+    "date_note": "",
+    "catalogue_note": ""
   }
 ]

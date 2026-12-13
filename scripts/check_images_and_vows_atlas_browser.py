@@ -45,12 +45,12 @@ with sync_playwright() as pw:
   for mode in ['america','asia','europe','world']:
    page.locator(f'[data-map-view="{mode}"]').click();expect(page.locator(f'[data-map-view="{mode}"]')).to_have_attribute('aria-pressed','true');overflow()
    if mode=='asia':
-    for key in ['sichuan','chengdu']:
+    for key in ['sichuan','chengdu','scu']:
      page.locator(f'svg [data-map-museum="{key}"]').click()
      expect(page.locator(f'#museum-{key} [data-museum-work]')).to_have_count(sum(w['museum_id']==key for w in data['works']))
   page.locator('.va-map-key [data-map-museum="penn"]').click();expect(page.locator('#museum-penn')).to_have_attribute('open','')
   page.locator('#museum-penn .va-miniatures a[href="#work-penn-551-c404"]').click();expect(page.locator('#work-penn-551-c404>.va-object')).to_have_attribute('open','');photo(page.locator('#work-penn-551-c404 .va-slides img:visible'))
-  for field,value in [('museum_id','penn'),('museum_id','sichuan'),('period','北齐'),('region','南方／成都'),('form_group','造像碑'),('material_group','石雕')]:
+  for field,value in [('museum_id','penn'),('museum_id','sichuan'),('museum_id','scu'),('period','北齐'),('region','南方／成都'),('form_group','造像碑'),('material_group','石雕')]:
    page.goto(url);page.locator(f'[name="{field}"]').select_option(value)
    expected=sum(w[field]==value for w in data['works']);expect(page.locator('.va-card:visible')).to_have_count(expected)
    expect(page.locator('.va-time-card')).to_have_count(expected)
@@ -58,9 +58,11 @@ with sync_playwright() as pw:
    page.locator('#filters button[type=reset]').click();expect(page.locator('.va-card:visible')).to_have_count(len(data['works']))
    page.go_back();expect(page.locator('.va-card:visible')).to_have_count(expected)
   page.goto(url);page.locator('[name=q]').fill('C404');expect(page.locator('.va-card:visible')).to_have_count(1)
-  for name in ['四川博物院','成都博物馆']:
+  for name in ['四川博物院','成都博物馆','四川大学博物馆']:
    page.locator('[name=q]').fill(name)
    expect(page.locator('.va-card:visible')).to_have_count(sum(w['museum']==name for w in data['works']))
+  page.locator('[name=q]').fill('川大博物馆')
+  expect(page.locator('.va-card:visible')).to_have_count(sum(w['museum_id']=='scu' for w in data['works']))
   page.locator('[name=q]').fill('天平');expect(page.locator('.va-card:visible')).to_have_count(1)
   page.locator('[name=q]').fill('不存在的题名');expect(page.locator('#empty')).to_be_visible()
   page.locator('#filters button[type=reset]').click();expect(page.locator('.va-card:visible')).to_have_count(len(data['works']))

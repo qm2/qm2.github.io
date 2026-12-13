@@ -4,7 +4,7 @@
  const $=s=>document.querySelector(s), $$=s=>[...document.querySelectorAll(s)], esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
  const works=data.works, by=Object.fromEntries(works.map(w=>[w.id,w])), photos=data.photos, museums=data.museums;
  const form=$('#filters'), keys=['q','period','region','form_group','material_group','museum_id','status','sort'];
- const museumNames=Object.fromEntries(museums.map(m=>[m.id,m.name_en]));
+ const museumNames=Object.fromEntries(museums.map(m=>[m.id,[m.name_en,...(m.aliases||[])].join(' ')]));
  const venueNames=new Set(museums.map(m=>m.name));
  let visible=works, selected=[], mapView='world', timelineExtent=null;
  const timeline=$('#timeline-scroll'), position=$('#timeline-position');
@@ -41,7 +41,7 @@
  const searchText=new Map(works.map(w=>[w.id,[
   w.title,w.title_en,w.accession,w.iconography,w.museum,w.city,museumNames[w.museum_id],
   w.period,w.date,w.material,w.discovery,w.inscription.era,w.inscription.donors,
-  w.inscription.intent,w.inscription.evidence,w.inscription.excerpt?.text,w.inscription.aliases
+  w.inscription.intent,w.inscription.evidence,w.inscription.excerpt?.text,w.inscription.full_text,w.inscription.aliases
  ].join(' ').toLowerCase()]));
  function update(){const state=controls(),terms=state.q.toLowerCase().trim().split(/\s+/).filter(Boolean);visible=works.filter(w=>terms.every(t=>venueNames.has(t)?w.museum===t:searchText.get(w.id).includes(t))&&keys.filter(k=>!['q','sort'].includes(k)).every(k=>!state[k]||w[k]===state[k])).sort((a,b)=>sorting(a,b,state.sort));const ids=new Set(visible.map(w=>w.id));
   $$('.va-card').forEach(c=>c.hidden=!ids.has(c.dataset.work));visible.forEach(w=>$('.va-catalogue').append(document.getElementById('work-'+w.id)));

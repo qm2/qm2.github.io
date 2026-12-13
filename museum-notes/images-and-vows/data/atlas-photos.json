@@ -4433,5 +4433,167 @@
     "role": "label",
     "work_id": "sichuan-0567-seated-bodhisattva",
     "original_filename": "Image_20261212234553_4085_19.jpg"
+  },
+  "4207": {
+    "number": 4207,
+    "original": "https://images.mertonmuseum.com/museum-notes/images-and-vows/sichuan-university/originals/Image_20261213010129_4207_19.jpg",
+    "file": "https://images.mertonmuseum.com/museum-notes/images-and-vows/sichuan-university/4207-900.webp",
+    "variants": [
+      {
+        "file": "https://images.mertonmuseum.com/museum-notes/images-and-vows/sichuan-university/4207-400.webp",
+        "width": 400
+      },
+      {
+        "file": "https://images.mertonmuseum.com/museum-notes/images-and-vows/sichuan-university/4207-900.webp",
+        "width": 900
+      },
+      {
+        "file": "https://images.mertonmuseum.com/museum-notes/images-and-vows/sichuan-university/4207-1279.webp",
+        "width": 1279
+      }
+    ],
+    "width": 1279,
+    "height": 1706,
+    "sha256": "a26b0b24ea4b2bee62925b41675bd533156fa76d2731824386830b1bc0812c72",
+    "rotation_ccw": 0,
+    "caption": "并坐的两尊释迦，莲台下有一对卧狮",
+    "role": "front",
+    "work_id": "scu-549-ding-wenluan",
+    "original_filename": "Image_20261213010129_4207_19.jpg"
+  },
+  "4208": {
+    "number": 4208,
+    "original": "https://images.mertonmuseum.com/museum-notes/images-and-vows/sichuan-university/originals/Image_20261213010129_4208_19.jpg",
+    "file": "https://images.mertonmuseum.com/museum-notes/images-and-vows/sichuan-university/4208-900.webp",
+    "variants": [
+      {
+        "file": "https://images.mertonmuseum.com/museum-notes/images-and-vows/sichuan-university/4208-400.webp",
+        "width": 400
+      },
+      {
+        "file": "https://images.mertonmuseum.com/museum-notes/images-and-vows/sichuan-university/4208-900.webp",
+        "width": 900
+      },
+      {
+        "file": "https://images.mertonmuseum.com/museum-notes/images-and-vows/sichuan-university/4208-1279.webp",
+        "width": 1279
+      }
+    ],
+    "width": 1279,
+    "height": 1706,
+    "sha256": "104242411265d11ebe09c940783b332a8698952991985d1dbdeb1441a35f07ef",
+    "rotation_ccw": 0,
+    "caption": "展厅陈列的背面拓片及录文，丁文乱为亡妻苏氏发愿",
+    "role": "rubbing",
+    "work_id": "scu-549-ding-wenluan",
+    "original_filename": "Image_20261213010129_4208_19.jpg"
+  },
+  "4209": {
+    "number": 4209,
+    "original": "https://images.mertonmuseum.com/museum-notes/images-and-vows/sichuan-university/originals/Image_20261213010129_4209_19.jpg",
+    "file": "https://images.mertonmuseum.com/museum-notes/images-and-vows/sichuan-university/4209-900.webp",
+    "variants": [
+      {
+        "file": "https://images.mertonmuseum.com/museum-notes/images-and-vows/sichuan-university/4209-400.webp",
+        "width": 400
+      },
+      {
+        "file": "https://images.mertonmuseum.com/museum-notes/images-and-vows/sichuan-university/4209-900.webp",
+        "width": 900
+      },
+      {
+        "file": "https://images.mertonmuseum.com/museum-notes/images-and-vows/sichuan-university/4209-1600.webp",
+        "width": 1600
+      }
+    ],
+    "width": 1706,
+    "height": 1279,
+    "sha256": "730070058e6ecb7da120656d2a7d9d02b046060569b8309ff1f51243ee5f6ae5",
+    "rotation_ccw": 0,
+    "caption": "丁文乱造释迦双身像展签",
+    "role": "label",
+    "work_id": "scu-549-ding-wenluan",
+    "original_filename": "Image_20261213010129_4209_19.jpg"
+  },
+  "4210": {
+    "number": 4210,
+    "original": "https://images.mertonmuseum.com/museum-notes/images-and-vows/sichuan-university/originals/Image_20261213010129_4210_19.jpg",
+    "file": "https://images.mertonmuseum.com/museum-notes/images-and-vows/sichuan-university/4210-900.webp",
+    "variants": [
+      {
+        "file": "https://images.mertonmuseum.com/museum-notes/images-and-vows/sichuan-university/4210-400.webp",
+        "width": 400
+      },
+      {
+        "file": "https://images.mertonmuseum.com/museum-notes/images-and-vows/sichuan-university/4210-900.webp",
+        "width": 900
+      },
+      {
+        "file": "https://images.mertonmuseum.com/museum-notes/images-and-vows/sichuan-university/4210-1279.webp",
+        "width": 1279
+      }
+    ],
+    "width": 1279,
+    "height": 1706,
+    "sha256": "f422a747cbeea623335b2cd32a02e5c138b682f26f48d9f6ba85df8947d1c189",
+    "rotation_ccw": 0,
+    "caption": "释迦立于中央，双足下方是小小的伎乐人",
+    "role": "front",
+    "work_id": "scu-532-sengzhen",
+    "original_filename": "Image_20261213010129_4210_19.jpg"
+  },
+  "4211": {
+    "number": 4211,
+    "original": "https://images.mertonmuseum.com/museum-notes/images-and-vows/sichuan-university/originals/Image_20261213010129_4211_19.jpg",
+    "file": "https://images.mertonmuseum.com/museum-notes/images-and-vows/sichuan-university/4211-900.webp",
+    "variants": [
+      {
+        "file": "https://images.mertonmuseum.com/museum-notes/images-and-vows/sichuan-university/4211-400.webp",
+        "width": 400
+      },
+      {
+        "file": "https://images.mertonmuseum.com/museum-notes/images-and-vows/sichuan-university/4211-900.webp",
+        "width": 900
+      },
+      {
+        "file": "https://images.mertonmuseum.com/museum-notes/images-and-vows/sichuan-university/4211-1279.webp",
+        "width": 1279
+      }
+    ],
+    "width": 1279,
+    "height": 1706,
+    "sha256": "f0826419a851d2a7456176fda968476d445c086979a7d062dfec71e7d12386e1",
+    "rotation_ccw": 0,
+    "caption": "展厅陈列的背面拓片及录文，供养人像下方是十行愿文",
+    "role": "rubbing",
+    "work_id": "scu-532-sengzhen",
+    "original_filename": "Image_20261213010129_4211_19.jpg"
+  },
+  "4212": {
+    "number": 4212,
+    "original": "https://images.mertonmuseum.com/museum-notes/images-and-vows/sichuan-university/originals/Image_20261213010129_4212_19.jpg",
+    "file": "https://images.mertonmuseum.com/museum-notes/images-and-vows/sichuan-university/4212-900.webp",
+    "variants": [
+      {
+        "file": "https://images.mertonmuseum.com/museum-notes/images-and-vows/sichuan-university/4212-400.webp",
+        "width": 400
+      },
+      {
+        "file": "https://images.mertonmuseum.com/museum-notes/images-and-vows/sichuan-university/4212-900.webp",
+        "width": 900
+      },
+      {
+        "file": "https://images.mertonmuseum.com/museum-notes/images-and-vows/sichuan-university/4212-1600.webp",
+        "width": 1600
+      }
+    ],
+    "width": 1706,
+    "height": 1279,
+    "sha256": "e79d626188fa6c884d1357de7e083af5a33710688a0a05a1f06284d6922d3290",
+    "rotation_ccw": 0,
+    "caption": "释僧镇造释迦像展签",
+    "role": "label",
+    "work_id": "scu-532-sengzhen",
+    "original_filename": "Image_20261213010129_4212_19.jpg"
   }
 }

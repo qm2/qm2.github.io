@@ -158,5 +158,19 @@
     "lat": 30.6631,
     "url": "https://www.scmuseum.cn/",
     "coordinate_note": "成都市浣花南路251号，馆舍位置示意。"
+  },
+  {
+    "id": "scu",
+    "name": "四川大学博物馆",
+    "name_en": "Sichuan University Museum",
+    "aliases": [
+      "川大博物馆"
+    ],
+    "city": "成都",
+    "lon": 104.08826,
+    "lat": 30.6386,
+    "url": "https://sum.scu.edu.cn/",
+    "coordinate_note": "成都市武侯区望江路19号，望江校区馆舍位置示意。",
+    "coordinate_source": "https://mapcarta.com/W711177630"
   }
 ]

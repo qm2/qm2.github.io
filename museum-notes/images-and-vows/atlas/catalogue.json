@@ -1073,6 +1073,88 @@
       }
     },
     {
+      "id": "scu-532-sengzhen",
+      "title": "释僧镇造释迦像",
+      "title_en": "Stele with Śākyamuni and attendants made by Shi Sengzhen",
+      "date": "532年",
+      "period": "南梁",
+      "year_start": 532,
+      "year_end": 532,
+      "date_kind": "exact",
+      "material": "红砂岩",
+      "form": "背屏式造像",
+      "dimensions": "残高22厘米，宽25厘米",
+      "iconography": "释迦立像与胁侍分作前后几层，座前雕有五位伎乐人，背面供养人分两队相向而立。",
+      "owner": "四川大学博物馆",
+      "owner_city": "成都",
+      "viewing_museum": "四川大学博物馆",
+      "viewing_city": "成都",
+      "viewing_evidence": "作者确认，四川大学博物馆现场照片、拓片展板及展签",
+      "accession": null,
+      "origin": null,
+      "discovery": "成都地区（据常青）",
+      "photos": [
+        {
+          "number": 4210,
+          "role": "front"
+        },
+        {
+          "number": 4211,
+          "role": "rubbing"
+        },
+        {
+          "number": 4212,
+          "role": "label"
+        }
+      ],
+      "status": "confirmed",
+      "scope": "main",
+      "reading_url": null,
+      "museum_id": "scu",
+      "visit_date": null,
+      "hero": 4210,
+      "region": "南方／成都",
+      "track": "南朝",
+      "date_note": "",
+      "catalogue_note": "",
+      "sources": [
+        {
+          "title": "雷玉华：四川佛教造像的渊源及信仰（2016），第105页图二二",
+          "url": "https://www.dpm.org.cn/Uploads/File/2019/07/25/u5d391ec884146.pdf#page=14"
+        },
+        {
+          "title": "常青：成都万佛寺药师佛像与南北朝药师佛信仰（2021），第8页",
+          "url": "https://www.dpm.org.cn/Uploads/File/2021/07/23/u60fa64d07d700.pdf#page=5"
+        }
+      ],
+      "city": "成都",
+      "museum": "四川大学博物馆",
+      "material_group": "石雕",
+      "form_group": "背屏式造像",
+      "date_kind_label": "明确纪年",
+      "group": "southern",
+      "inscription": {
+        "status": "text",
+        "order": 23,
+        "era": "中大通四年",
+        "donors": "繁东乡齐建寺比丘释僧镇",
+        "intent": "为亡父母造像，愿逝者生天，在世者安稳，六道众生离苦得乐",
+        "evidence": "拓片上，两队供养人迎面走来。往下读，先是寺名和僧人的名字，然后是他许下的一连串愿望。直到最后，释僧镇才在短短一行里写明，这尊佛是为谁造的。",
+        "full_source_id": "scu-sengzhen",
+        "full_text": "中大通四年八月一日，繁东乡齐建寺比丘释僧镇发心敬造释迦石像一躯。愿生生世世〔因〕〔真〕出家，离一切苦，得一切乐。过去者生天，现在者安隐无诸障〔碍〕，广及六道普同此愿。\n为亡父母造。",
+        "translation": "中大通四年八月初一，齐建寺僧人释僧镇为已故的父母敬造了一尊释迦石像。他愿生生世世都能出家，远离一切痛苦，得到一切安乐。愿离世的人生到天上，在世的人平安无碍，也愿六道中的众生都能如愿。",
+        "full_note": "据四川大学博物馆拓片下方的录文。〔〕对应展板上的框字，标点为本站所加。",
+        "history": "这块背屏残高只有22厘米。正面先看立佛的足下，两狮之间还容得下五位小小的乐人。翻看雷玉华发表的背面照片，能看到供养人的双脚正好落在题记的上框线上。\n\n雷玉华图注作533年、四川博物院藏，记为1954年成都万佛寺出土。这里依川大展签和常青的著录，作532年、四川大学博物馆藏。常青只记成都地区出土。",
+        "topics": [
+          {
+            "title": "次年，上官法光造释迦立像",
+            "url": "#sichuan-0533-shangguan-faguang",
+            "compare": true
+          }
+        ]
+      }
+    },
+    {
       "id": "met-543-yiyi",
       "title": "五百余人造像碑",
       "date": "533—543年",
@@ -1209,6 +1291,10 @@
             "title": "康胜造释迦立像",
             "url": "#sichuan-0523-kang-sheng",
             "compare": true
+          },
+          {
+            "title": "四川大学博物馆 · 释僧镇造释迦像",
+            "url": "#scu-532-sengzhen"
           }
         ]
       }
@@ -1579,7 +1665,14 @@
         "era": "大同十一年",
         "donors": "佛弟子张元",
         "intent": "为亡父母造释迦、多宝二佛",
-        "evidence": "两枝莲花从同一个罐中伸出，各托一尊佛。张元为父母造的是两佛同坐的场面，题记刻在背面说法图下。"
+        "evidence": "两枝莲花从同一个罐中伸出，各托一尊佛。张元为父母造的是两佛同坐的场面，题记刻在背面说法图下。",
+        "topics": [
+          {
+            "title": "四川大学博物馆 · 丁文乱造释迦双身像",
+            "url": "#scu-549-ding-wenluan",
+            "compare": true
+          }
+        ]
       }
     },
     {
@@ -1654,6 +1747,92 @@
           {
             "title": "成都博物馆 · 释法明造观世音成佛像",
             "url": "#cd-495-faming",
+            "compare": true
+          }
+        ]
+      }
+    },
+    {
+      "id": "scu-549-ding-wenluan",
+      "title": "丁文乱造释迦双身像",
+      "title_en": "Stele with two seated Śākyamuni figures and attendants made by Ding Wenluan",
+      "date": "549年",
+      "period": "南梁",
+      "year_start": 549,
+      "year_end": 549,
+      "date_kind": "exact",
+      "material": "红砂岩",
+      "form": "背屏式造像",
+      "dimensions": "通高25厘米",
+      "iconography": "并坐的两尊释迦身旁有梵王、菩萨、弟子与力士。两侧各刻一尊持物神王。",
+      "owner": "四川大学博物馆",
+      "owner_city": "成都",
+      "viewing_museum": "四川大学博物馆",
+      "viewing_city": "成都",
+      "viewing_evidence": "作者确认，四川大学博物馆现场照片、拓片展板及展签",
+      "accession": null,
+      "origin": null,
+      "discovery": "成都地区（据常青）",
+      "photos": [
+        {
+          "number": 4207,
+          "role": "front"
+        },
+        {
+          "number": 4208,
+          "role": "rubbing"
+        },
+        {
+          "number": 4209,
+          "role": "label"
+        }
+      ],
+      "status": "confirmed",
+      "scope": "main",
+      "reading_url": null,
+      "museum_id": "scu",
+      "visit_date": null,
+      "hero": 4207,
+      "region": "南方／成都",
+      "track": "南朝",
+      "date_note": "",
+      "catalogue_note": "",
+      "sources": [
+        {
+          "title": "四川大学博物馆：梁太清三年丁文乱造释迦双身像",
+          "url": "https://sum.scu.edu.cn/info/1150/2163.htm"
+        },
+        {
+          "title": "四川大学校友会：四川大学博物馆专辑，丁文乱造像，第92页",
+          "url": "https://scuaa.scu.edu.cn/__local/0/5D/CF/8B24EBD8A5A4BDC8CFCE2E215FC_073F279D_263F8EC.pdf#page=48"
+        },
+        {
+          "title": "常青：成都万佛寺药师佛像与南北朝药师佛信仰（2021），第8页",
+          "url": "https://www.dpm.org.cn/Uploads/File/2021/07/23/u60fa64d07d700.pdf#page=5"
+        }
+      ],
+      "city": "成都",
+      "museum": "四川大学博物馆",
+      "material_group": "石雕",
+      "form_group": "背屏式造像",
+      "date_kind_label": "明确纪年",
+      "group": "southern",
+      "inscription": {
+        "status": "text",
+        "order": 21,
+        "era": "太清三年",
+        "donors": "佛弟子丁文乱",
+        "intent": "为亡妻苏氏造像，愿亡者往生西方净土，儿孙平安",
+        "evidence": "两尊佛并坐，膝下的莲瓣几乎连成了一排。成都博物馆那件早四年的张元造像，也是两佛并坐。可是一读背面的愿文，就会发现两件造像的题材有别。张元写“释迦、多宝”，丁文乱写的是“释迦双身”。",
+        "full_source_id": "scu-ding",
+        "full_text": "梁太清三年七月八日，佛弟子丁文乱为亡妻苏氏敬造释迦双身尺六刑石像一丘。愿亡妻并及七〔世〕永离幽苦，常往西方净土。现在儿〔孙〕安隐无诸灾障，一切众生普同斯愿。",
+        "translation": "太清三年七月初八，丁文乱为亡妻苏氏敬造一座一尺六寸的释迦双身石像。愿亡妻和七世先人永离幽冥之苦，往生西方净土。愿在世的儿孙平安，免遭灾祸，一切众生都能同享这份福愿。",
+        "full_note": "据川大馆录，保留“刑”“一丘”等用字。〔〕对应展板上加框的字，标点为本站所加。",
+        "history": "“西方净土”后面，紧接着就是“现在儿孙”。丁文乱盼着亡妻来世有个好去处，也惦记着家里人眼下的平安。",
+        "topics": [
+          {
+            "title": "成都博物馆 · 张元造释迦多宝像",
+            "url": "#cd-545-zhangyuan",
             "compare": true
           }
         ]
@@ -6287,6 +6466,168 @@
       "role": "label",
       "work_id": "sichuan-0567-seated-bodhisattva",
       "original_filename": "Image_20261212234553_4085_19.jpg"
+    },
+    "4207": {
+      "number": 4207,
+      "original": "https://images.mertonmuseum.com/museum-notes/images-and-vows/sichuan-university/originals/Image_20261213010129_4207_19.jpg",
+      "file": "https://images.mertonmuseum.com/museum-notes/images-and-vows/sichuan-university/4207-900.webp",
+      "variants": [
+        {
+          "file": "https://images.mertonmuseum.com/museum-notes/images-and-vows/sichuan-university/4207-400.webp",
+          "width": 400
+        },
+        {
+          "file": "https://images.mertonmuseum.com/museum-notes/images-and-vows/sichuan-university/4207-900.webp",
+          "width": 900
+        },
+        {
+          "file": "https://images.mertonmuseum.com/museum-notes/images-and-vows/sichuan-university/4207-1279.webp",
+          "width": 1279
+        }
+      ],
+      "width": 1279,
+      "height": 1706,
+      "sha256": "a26b0b24ea4b2bee62925b41675bd533156fa76d2731824386830b1bc0812c72",
+      "rotation_ccw": 0,
+      "caption": "并坐的两尊释迦，莲台下有一对卧狮",
+      "role": "front",
+      "work_id": "scu-549-ding-wenluan",
+      "original_filename": "Image_20261213010129_4207_19.jpg"
+    },
+    "4208": {
+      "number": 4208,
+      "original": "https://images.mertonmuseum.com/museum-notes/images-and-vows/sichuan-university/originals/Image_20261213010129_4208_19.jpg",
+      "file": "https://images.mertonmuseum.com/museum-notes/images-and-vows/sichuan-university/4208-900.webp",
+      "variants": [
+        {
+          "file": "https://images.mertonmuseum.com/museum-notes/images-and-vows/sichuan-university/4208-400.webp",
+          "width": 400
+        },
+        {
+          "file": "https://images.mertonmuseum.com/museum-notes/images-and-vows/sichuan-university/4208-900.webp",
+          "width": 900
+        },
+        {
+          "file": "https://images.mertonmuseum.com/museum-notes/images-and-vows/sichuan-university/4208-1279.webp",
+          "width": 1279
+        }
+      ],
+      "width": 1279,
+      "height": 1706,
+      "sha256": "104242411265d11ebe09c940783b332a8698952991985d1dbdeb1441a35f07ef",
+      "rotation_ccw": 0,
+      "caption": "展厅陈列的背面拓片及录文，丁文乱为亡妻苏氏发愿",
+      "role": "rubbing",
+      "work_id": "scu-549-ding-wenluan",
+      "original_filename": "Image_20261213010129_4208_19.jpg"
+    },
+    "4209": {
+      "number": 4209,
+      "original": "https://images.mertonmuseum.com/museum-notes/images-and-vows/sichuan-university/originals/Image_20261213010129_4209_19.jpg",
+      "file": "https://images.mertonmuseum.com/museum-notes/images-and-vows/sichuan-university/4209-900.webp",
+      "variants": [
+        {
+          "file": "https://images.mertonmuseum.com/museum-notes/images-and-vows/sichuan-university/4209-400.webp",
+          "width": 400
+        },
+        {
+          "file": "https://images.mertonmuseum.com/museum-notes/images-and-vows/sichuan-university/4209-900.webp",
+          "width": 900
+        },
+        {
+          "file": "https://images.mertonmuseum.com/museum-notes/images-and-vows/sichuan-university/4209-1600.webp",
+          "width": 1600
+        }
+      ],
+      "width": 1706,
+      "height": 1279,
+      "sha256": "730070058e6ecb7da120656d2a7d9d02b046060569b8309ff1f51243ee5f6ae5",
+      "rotation_ccw": 0,
+      "caption": "丁文乱造释迦双身像展签",
+      "role": "label",
+      "work_id": "scu-549-ding-wenluan",
+      "original_filename": "Image_20261213010129_4209_19.jpg"
+    },
+    "4210": {
+      "number": 4210,
+      "original": "https://images.mertonmuseum.com/museum-notes/images-and-vows/sichuan-university/originals/Image_20261213010129_4210_19.jpg",
+      "file": "https://images.mertonmuseum.com/museum-notes/images-and-vows/sichuan-university/4210-900.webp",
+      "variants": [
+        {
+          "file": "https://images.mertonmuseum.com/museum-notes/images-and-vows/sichuan-university/4210-400.webp",
+          "width": 400
+        },
+        {
+          "file": "https://images.mertonmuseum.com/museum-notes/images-and-vows/sichuan-university/4210-900.webp",
+          "width": 900
+        },
+        {
+          "file": "https://images.mertonmuseum.com/museum-notes/images-and-vows/sichuan-university/4210-1279.webp",
+          "width": 1279
+        }
+      ],
+      "width": 1279,
+      "height": 1706,
+      "sha256": "f422a747cbeea623335b2cd32a02e5c138b682f26f48d9f6ba85df8947d1c189",
+      "rotation_ccw": 0,
+      "caption": "释迦立于中央，双足下方是小小的伎乐人",
+      "role": "front",
+      "work_id": "scu-532-sengzhen",
+      "original_filename": "Image_20261213010129_4210_19.jpg"
+    },
+    "4211": {
+      "number": 4211,
+      "original": "https://images.mertonmuseum.com/museum-notes/images-and-vows/sichuan-university/originals/Image_20261213010129_4211_19.jpg",
+      "file": "https://images.mertonmuseum.com/museum-notes/images-and-vows/sichuan-university/4211-900.webp",
+      "variants": [
+        {
+          "file": "https://images.mertonmuseum.com/museum-notes/images-and-vows/sichuan-university/4211-400.webp",
+          "width": 400
+        },
+        {
+          "file": "https://images.mertonmuseum.com/museum-notes/images-and-vows/sichuan-university/4211-900.webp",
+          "width": 900
+        },
+        {
+          "file": "https://images.mertonmuseum.com/museum-notes/images-and-vows/sichuan-university/4211-1279.webp",
+          "width": 1279
+        }
+      ],
+      "width": 1279,
+      "height": 1706,
+      "sha256": "f0826419a851d2a7456176fda968476d445c086979a7d062dfec71e7d12386e1",
+      "rotation_ccw": 0,
+      "caption": "展厅陈列的背面拓片及录文，供养人像下方是十行愿文",
+      "role": "rubbing",
+      "work_id": "scu-532-sengzhen",
+      "original_filename": "Image_20261213010129_4211_19.jpg"
+    },
+    "4212": {
+      "number": 4212,
+      "original": "https://images.mertonmuseum.com/museum-notes/images-and-vows/sichuan-university/originals/Image_20261213010129_4212_19.jpg",
+      "file": "https://images.mertonmuseum.com/museum-notes/images-and-vows/sichuan-university/4212-900.webp",
+      "variants": [
+        {
+          "file": "https://images.mertonmuseum.com/museum-notes/images-and-vows/sichuan-university/4212-400.webp",
+          "width": 400
+        },
+        {
+          "file": "https://images.mertonmuseum.com/museum-notes/images-and-vows/sichuan-university/4212-900.webp",
+          "width": 900
+        },
+        {
+          "file": "https://images.mertonmuseum.com/museum-notes/images-and-vows/sichuan-university/4212-1600.webp",
+          "width": 1600
+        }
+      ],
+      "width": 1706,
+      "height": 1279,
+      "sha256": "e79d626188fa6c884d1357de7e083af5a33710688a0a05a1f06284d6922d3290",
+      "rotation_ccw": 0,
+      "caption": "释僧镇造释迦像展签",
+      "role": "label",
+      "work_id": "scu-532-sengzhen",
+      "original_filename": "Image_20261213010129_4212_19.jpg"
     }
   },
   "museums": [
@@ -6419,6 +6760,20 @@
       "lat": 30.6631,
       "url": "https://www.scmuseum.cn/",
       "coordinate_note": "成都市浣花南路251号，馆舍位置示意。"
+    },
+    {
+      "id": "scu",
+      "name": "四川大学博物馆",
+      "name_en": "Sichuan University Museum",
+      "aliases": [
+        "川大博物馆"
+      ],
+      "city": "成都",
+      "lon": 104.08826,
+      "lat": 30.6386,
+      "url": "https://sum.scu.edu.cn/",
+      "coordinate_note": "成都市武侯区望江路19号，望江校区馆舍位置示意。",
+      "coordinate_source": "https://mapcarta.com/W711177630"
     }
   ],
   "groups": [
@@ -6456,11 +6811,11 @@
     }
   ],
   "stats": {
-    "works": 33,
-    "photos": 137,
-    "museums": 13,
+    "works": 35,
+    "photos": 143,
+    "museums": 14,
     "readings": 14,
-    "exact": 26,
-    "transcriptions": 10
+    "exact": 28,
+    "transcriptions": 12
   }
 }
