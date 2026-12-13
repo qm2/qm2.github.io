@@ -60,7 +60,7 @@
       "group": "southern",
       "inscription": {
         "status": "text",
-        "order": 10,
+        "order": 15,
         "passage": 2,
         "era": "永明八年",
         "focus": 4046,
@@ -1097,22 +1097,14 @@
       "form": "释迦多宝二佛并坐背屏造像",
       "dimensions": "高43 × 座宽32 × 厚10厘米",
       "iconography": null,
-      "hero": 1780,
+      "hero": 4058,
       "photos": [
-        {
-          "number": 1780,
-          "role": "artwork"
-        },
         {
           "number": 4058,
           "role": "artwork"
         },
         {
           "number": 1781,
-          "role": "label"
-        },
-        {
-          "number": 4059,
           "role": "label"
         }
       ],
@@ -1154,7 +1146,6 @@
         "status": "text",
         "order": 20,
         "era": "大同十一年",
-        "focus": 4058,
         "donors": "佛弟子张元",
         "intent": "为亡父母造释迦、多宝二佛",
         "evidence": "两枝莲花从同一个罐中伸出，各托一尊佛。张元为父母造的是两佛同坐的场面，题记刻在背面说法图下。"
@@ -1419,7 +1410,7 @@
       "group": "southern",
       "inscription": {
         "status": "text",
-        "order": 15,
+        "order": 10,
         "era": "太清五年",
         "donors": "杜僧逸／柱僧逸",
         "intent": "为亡儿李佛施造像，愿在世与已故的亲人遇佛闻法",
@@ -1935,33 +1926,6 @@
     }
   ],
   "photos": {
-    "1780": {
-      "number": 1780,
-      "original": "../images/originals/Image_20261106003409_1780_19.jpg",
-      "file": "../images/1780-900.webp",
-      "variants": [
-        {
-          "file": "../images/1780-400.webp",
-          "width": 400
-        },
-        {
-          "file": "../images/1780-900.webp",
-          "width": 900
-        },
-        {
-          "file": "../images/1780-1280.webp",
-          "width": 1280
-        }
-      ],
-      "width": 1280,
-      "height": 1707,
-      "sha256": "a42880279b124a64ee02b80073ba4a005921afbc7ec1274261f56cb282707860",
-      "rotation_ccw": 0,
-      "caption": "两佛并坐与周围人物",
-      "role": "artwork",
-      "work_id": "cd-545-zhangyuan",
-      "original_filename": "Image_20261106003409_1780_19.jpg"
-    },
     "1781": {
       "number": 1781,
       "original": "../images/originals/Image_20261106003409_1781_19.jpg",
@@ -4522,37 +4486,10 @@
       "height": 4096,
       "sha256": "8dae59c055ed7c5a41abba1d05ba22161cb232cc5054f557eb3fe0995d3f3bca",
       "rotation_ccw": 0,
-      "caption": "正面近看二佛、莲茎和座前双狮",
+      "caption": "正面全貌，释迦、多宝二佛与座前双狮",
       "role": "artwork",
       "work_id": "cd-545-zhangyuan",
       "original_filename": "Image_20261212010951_4058_19.jpg"
-    },
-    "4059": {
-      "number": 4059,
-      "original": "https://images.mertonmuseum.com/museum-notes/images-and-vows/chengdu-oberlin/originals/Image_20261212010951_4059_19.jpg",
-      "file": "https://images.mertonmuseum.com/museum-notes/images-and-vows/chengdu-oberlin/4059-900.webp",
-      "variants": [
-        {
-          "file": "https://images.mertonmuseum.com/museum-notes/images-and-vows/chengdu-oberlin/4059-400.webp",
-          "width": 400
-        },
-        {
-          "file": "https://images.mertonmuseum.com/museum-notes/images-and-vows/chengdu-oberlin/4059-900.webp",
-          "width": 900
-        },
-        {
-          "file": "https://images.mertonmuseum.com/museum-notes/images-and-vows/chengdu-oberlin/4059-1600.webp",
-          "width": 1600
-        }
-      ],
-      "width": 4096,
-      "height": 3072,
-      "sha256": "5d440ac151501760462248e5f03cb4f9c2d967d64598befc17245b1ffed4a124",
-      "rotation_ccw": 0,
-      "caption": "现场展签《张元造释迦多宝像》，中英文题名",
-      "role": "label",
-      "work_id": "cd-545-zhangyuan",
-      "original_filename": "Image_20261212010951_4059_19.jpg"
     },
     "19463901": {
       "number": 19463901,
@@ -5010,7 +4947,7 @@
   ],
   "stats": {
     "works": 25,
-    "photos": 108,
+    "photos": 106,
     "museums": 12,
     "readings": 14,
     "exact": 19,

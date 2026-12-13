@@ -1680,10 +1680,9 @@
     "place": "成都博物馆",
     "accession": "",
     "photos": [
-      1780,
       4058
     ],
-    "hero": 1780,
+    "hero": 4058,
     "type": "释迦多宝二佛并坐背屏造像",
     "inscription": "published_short_damaged",
     "sources": [
@@ -1692,7 +1691,10 @@
     ],
     "slug": "cd-545-zhangyuan",
     "labels": [
-      1781,
+      1781
+    ],
+    "archived_photos": [
+      1780,
       4059
     ],
     "visit_date": null,

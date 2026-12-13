@@ -8,6 +8,7 @@
 
 - 有长文的作品继续维护在 `works.json`、`atlas-core-metadata.json` 和 `sources.json`。只有基础资料的作品使用 `atlas-extras.json`。同一 ID 只登记一次。日后写成长文时，沿用 ID、照片编号与旧锚点。
 - 图片及展签复用 `atlas-photos.json` 的原片与尺寸，观看馆使用 `atlas-museums.json` 的 ID。私人收藏借展可用 `credit_line` 缩写图注。独立文章已有的照片与铭文校记仍在原档案。
+- 更换长文作品的选片时，将不再陈列的照片或展签编号从 `photos` 或 `labels` 移入同条记录的 `archived_photos`。原片和入库记录保留，展示与计数只使用当前选片。
 - 在 `inscriptions.json` 的 `records` 以 ID 关联题记。每项的 `evidence` 记明题记线索或暂缓原因，证据见同件馆录、现场展签、长文出处或补充的 `references`。馆录断代、供养人画像、石刻线描、标题中的“供养”都不能单独证明存在发愿文字。
 - `text` 有录文，`recorded` 有题记依据而待补全文，`later` 以后刻追记为凭。三类进入正式图录。`pending` 待查，`absent` 仅在确有无铭依据时使用。两者仍可由旧的 `atlas/#work-ID` 查对，没有地图点、时间线卡或统计份额。
 - `groups` 的顺序控制首页，按 `period` 归组。组内按 `order` 从小到大，默认相隔十位，插入或重排无需改日期。`year_start`、`year_end`、`date_kind` 控制时间线。重刻、再奉献和重修日期另写在 `evidence`，不要延长制作年代区间。年号、供养人、发愿对象分别用 `era`、`donors`、`intent`，关联阅读用 `topics`。

@@ -10,6 +10,8 @@ def reading_photos(works):
  photos=load('photos.json')
  atlas=load('atlas-photos.json')
  for w in works:
+  for n in w.get('archived_photos',[]):
+   photos.pop(str(n),None)
   for n in w['photos']+w['labels']:
    key=str(n)
    if key not in photos:
@@ -34,7 +36,9 @@ def collect():
   x['date_kind_label']={'exact':'明确纪年','retrospective':'后刻追记','circa':'约年','period':'时期范围','range':'年代范围','circa_range':'约年范围','approx_range':'约年范围'}.get(x['date_kind'],'年代待核')
   x['reading_url']=x.get('reading_url') or None
  works.sort(key=lambda x:(x['year_start'] if x.get('year_start') is not None else 9999,x['id']))
- used={n['number'] for w in works for n in w['photos']};assert used==set(map(int,photos))
+ used={n['number'] for w in works for n in w['photos']}
+ archived={n for w in core for n in w.get('archived_photos',[])}
+ assert used.isdisjoint(archived) and used|archived==set(map(int,photos))
  # Review all archived images before selecting the public catalogue.
  policy=load('inscriptions.json')
  records=policy['records']

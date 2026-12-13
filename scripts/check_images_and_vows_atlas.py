@@ -25,7 +25,9 @@ all_photos=load(BASE/'data/atlas-photos.json')
 all_records={w['id']:w for w in load(BASE/'data/atlas-extras.json')+load(BASE/'data/works.json')}
 assert set(by)=={k for k,r in policy.items() if r['status'] in ('text','recorded','later')}
 assert set(policy)==set(all_records)=={p['work_id'] for p in all_photos.values()}
-assert len(photos)==sum(p['work_id'] in by for p in all_photos.values())
+archived={str(n) for w in all_records.values() for n in w.get('archived_photos',[])}
+assert all(all_photos[str(n)]['work_id']==w['id'] for w in all_records.values() for n in w.get('archived_photos',[]))
+assert set(photos)=={k for k,p in all_photos.items() if p['work_id'] in by}-archived
 assert all(p==all_photos[k] for k,p in photos.items())
 assert len(data['museums'])==len({w['museum_id'] for w in works})
 assert data['stats']['readings']==sum(bool(w['reading_url']) for w in works)
@@ -52,7 +54,8 @@ for row in batch:
  if row['disposition']=='archive_only':
   assert row['work_id']=='cd-buddha-head-1784' and n not in all_photos
   continue
- p=photos[n]
+ p=all_photos[n]
+ assert (n in photos)==(n not in archived)
  assert (p['work_id'],p['original_filename'],p['sha256'])==(row['work_id'],row['original_filename'],row['sha256'])
 assert by['oberlin-1946-39']['date_kind']=='period' and 'era' not in by['oberlin-1946-39']['inscription']
 assert by['oberlin-1946-39']['inscription']['status']=='recorded'
