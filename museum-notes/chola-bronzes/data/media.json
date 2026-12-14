@@ -1127,7 +1127,7 @@
     "width": 1702,
     "height": 1276,
     "rotation": 0,
-    "role": "alternate",
+    "role": "artwork",
     "original_url": "https://images.mertonmuseum.com/museum-notes/chola-bronzes/originals/Image_20261123211814_3352_19.jpg",
     "variants": [
       {
@@ -1144,85 +1144,6 @@
         "url": "https://images.mertonmuseum.com/museum-notes/chola-bronzes/images/3352-1600.webp",
         "width": 1600,
         "height": 1200
-      }
-    ]
-  },
-  "3353": {
-    "id": "3353",
-    "original_filename": "Image_20261123211814_3353_19.jpg",
-    "source_folder": "C20_湿婆与帕尔瓦蒂ShivaandParvati",
-    "sha256": "ba50122ee2a96d299606b1dab9d23f9cb26d0a284e02322d4b762f9d23fb6094",
-    "width": 1280,
-    "height": 1707,
-    "rotation": 0,
-    "role": "label",
-    "original_url": "https://images.mertonmuseum.com/museum-notes/chola-bronzes/originals/Image_20261123211814_3353_19.jpg",
-    "variants": [
-      {
-        "url": "https://images.mertonmuseum.com/museum-notes/chola-bronzes/images/3353-400.webp",
-        "width": 400,
-        "height": 533
-      },
-      {
-        "url": "https://images.mertonmuseum.com/museum-notes/chola-bronzes/images/3353-900.webp",
-        "width": 900,
-        "height": 1200
-      },
-      {
-        "url": "https://images.mertonmuseum.com/museum-notes/chola-bronzes/images/3353-1280.webp",
-        "width": 1280,
-        "height": 1707
-      }
-    ]
-  },
-  "3386": {
-    "id": "3386",
-    "original_filename": "Image_20261123212103_3386_19.jpg",
-    "source_folder": "C20_湿婆与帕尔瓦蒂ShivaandParvati",
-    "sha256": "22a7c943f6f84eec42bef0cfeda1fe21bd062a18498a374a1a03e260cfd7adbe",
-    "width": 768,
-    "height": 1024,
-    "rotation": 0,
-    "role": "artwork",
-    "original_url": "https://images.mertonmuseum.com/museum-notes/chola-bronzes/originals/Image_20261123212103_3386_19.jpg",
-    "variants": [
-      {
-        "url": "https://images.mertonmuseum.com/museum-notes/chola-bronzes/images/3386-400.webp",
-        "width": 400,
-        "height": 533
-      },
-      {
-        "url": "https://images.mertonmuseum.com/museum-notes/chola-bronzes/images/3386-768.webp",
-        "width": 768,
-        "height": 1024
-      }
-    ]
-  },
-  "3387": {
-    "id": "3387",
-    "original_filename": "Image_20261123212103_3387_19.jpg",
-    "source_folder": "C20_湿婆与帕尔瓦蒂ShivaandParvati",
-    "sha256": "7cedf9d687fd555f2392c81ba8799445f28fbff1514b0c0f54c11e866c8c6caa",
-    "width": 1280,
-    "height": 1707,
-    "rotation": 0,
-    "role": "detail",
-    "original_url": "https://images.mertonmuseum.com/museum-notes/chola-bronzes/originals/Image_20261123212103_3387_19.jpg",
-    "variants": [
-      {
-        "url": "https://images.mertonmuseum.com/museum-notes/chola-bronzes/images/3387-400.webp",
-        "width": 400,
-        "height": 533
-      },
-      {
-        "url": "https://images.mertonmuseum.com/museum-notes/chola-bronzes/images/3387-900.webp",
-        "width": 900,
-        "height": 1200
-      },
-      {
-        "url": "https://images.mertonmuseum.com/museum-notes/chola-bronzes/images/3387-1280.webp",
-        "width": 1280,
-        "height": 1707
       }
     ]
   },

@@ -10,9 +10,11 @@ ws=load('catalogue');by={w['id']:w for w in ws};media=load('media');sources=load
 total=sum(w['object_count'] for w in ws)
 assert len(ws)==len(by) and len(ws)>=39 and total>=41
 originals=sum(m.get('is_original',True) for m in media.values())
-counts=Counter(str(n) for w in ws for n in w['photos']);assert all(counts[str(n)]==1 for n in range(3312,3390))
+counts=Counter(str(n) for w in ws for n in w['photos'])
+numbered={n:c for n,c in counts.items() if n.isdecimal()}
+assert len(numbered)>=75 and set(numbered.values())=={1}
 assert counts['noma_three_buddhas_case']==2
-assert len([m for m in media.values() if m.get('is_original',True)])>=99
+assert originals>=96
 assert by['c05']['collection']==by['c06']['collection']=='休斯顿美术馆'
 assert len(load('places'))==10 and len(load('essays'))==3
 assert load('chapters')[-1]['title']=='同一片土地，不同的修行'
@@ -24,7 +26,17 @@ for k,m in media.items():
 assert set(media)=={str(x) for x in counts};assert set(w['viewing_museum_id'] for w in ws)==set(m['museum_id'] for m in ms)
 assert by['c02']['viewing_museum_id']=='mfah' and by['c02']['collection']=='费城艺术博物馆'
 assert by['c04']['accession']=='62.265' and by['c17']['accession']=='1969.117'
-assert by['c20']['photos']==[3352,3353,3386,3387] and by['c20']['photo']==3386
+assert by['c20']['photos']==[3352] and by['c20']['photo']==3352 and by['c20']['label'] is None
+assert by['c20']['source_ids']==['CMA-PAIR']
+assert {k for k,m in media.items() if m.get('source_folder','').startswith('C20_')}=={'3352'}
+approved_labels={media[str(v['photo'])]['original_url'] for v in sources.values() if v.get('photo')}
+assert approved_labels<={m['original_url'] for m in media.values() if m['role'] in ('label','label_crop')}
+source_page=Page((BASE/'sources/index.html').read_text())
+assert {url for url in source_page.links if 'images.mertonmuseum.com' in url}==approved_labels
+assert sources['CMA-PAIR']['url'] in source_page.links
+pair=(BASE/'c20/index.html').read_text()
+assert pair.count('data-photo')==1 and media['3352']['original_url'] in pair
+assert '其余现场照片' not in pair and '现场近照' not in pair
 assert by['c29']['ownership_status']=='returned_to_india_on_loan'
 assert by['c24']['group']==by['c35']['group']=='extension'
 assert all(not w['visit_date'] for w in ws if w['id']<'c39')
@@ -39,7 +51,7 @@ for key,num,n in [('c05','2007.1295',4),('c06','73.77',7),('c39','2025.227',7)]:
  if key!='c39':assert w['revisits'][0]['photos']==ids
  page=(BASE/key/'index.html').read_text()
  for pid in w['photos']:assert media[str(pid)]['original_url'] in page,(key,pid)
-for w in ws:assert w['photo'] in w['photos'] and w['label'] in w['photos']
+for w in ws:assert w['photo'] in w['photos'] and (w['label'] in w['photos'] or (w['id']=='c20' and w['label'] is None))
 for name in ['readings','stories','history','essays','places','events','comparisons']:
  for key in re.findall(r'\[\[([A-Z0-9-]+)\]\]',json.dumps(load(name),ensure_ascii=False)):assert key in sources,key
 for d in load('details'):

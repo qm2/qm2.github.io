@@ -11,6 +11,13 @@ GROUPS={'core':'朱罗时期','pre_chola':'前朱罗对照','extension':'晚期�
 def load(n):return json.loads((BASE/'data'/f'{n}.json').read_text())
 def build():
  works=load('catalogue');by={w['id']:w for w in works};media=load('media');sources=load('sources');museums=load('museums');mb={m['museum_id']:m for m in museums};readings=load('readings');stories=load('stories');chapters=load('chapters');details=load('details')
+ # Only the author's window photograph is cleared for this ensemble.
+ pair=by['c20']
+ approved={str(n) for w in works for n in w['photos']}
+ if pair['photos']!=[3352] or pair['photo']!=3352 or pair.get('label') or pair['source_ids']!=['CMA-PAIR']:
+  raise ValueError('Use only the window portrait and the museum record for the Cleveland pair')
+ if set(media)!=approved or {n for n,m in media.items() if m.get('source_folder','').startswith('C20_')}!={'3352'}:
+  raise ValueError('Photo index contains material outside the approved catalogue')
  gallery=load('gallery')
  themes=gallery['themes']
  features=gallery['features']
@@ -66,7 +73,14 @@ def build():
  def card(w):return f'<a class="cb-card" href="{href(w)}"><span class="cb-image-frame">{image(w["photo"],w["title"]+" · "+w["date"],small=True)}</span><h3>{e(w["title"])}</h3><p>{e(w["date"])}</p><small>{e(mb[w["viewing_museum_id"]]["city"])} · {e(w["accession"] or "私人借展")}</small></a>'
  def grid(ids):return '<div class="cb-grid">'+''.join(card(by[i]) for i in dict.fromkeys(ids))+'</div>'
  def source_link(k):
-  s=sources[k];return media[str(s['photo'])]['original_url'] if s.get('photo') else s['url']
+  s=sources[k]
+  if not s.get('photo'):
+   if 'images.mertonmuseum.com' in s['url']:raise ValueError('Unregistered photograph in sources')
+   return s['url']
+  key=str(s['photo'])
+  if key not in approved or media[key]['role'] not in ('label','label_crop'):
+   raise ValueError('Not a published label: '+k)
+  return media[key]['original_url']
  def inline(text):
   def sub(m):
    k=m[1];s=sources[k];label='展签' if s.get('photo') else '资料'
@@ -129,7 +143,6 @@ def build():
    used.update(i['id'] for i in views)
    ds=[d for d in details if d['work']==w['id'] and d['after_section']==si]
    if ds:b+='<div class="cb-detail-row">'+''.join(detail_fig(d) for d in ds)+'</div>'
-   if key=='c20' and si==0:used.add(3387);b+=fig(w,3387,'湿婆的冠饰、面容与上身 · 现场近照')
    if key=='c33' and si==0:used.add(3380);b+=fig(w,3380,'毗湿奴背面 · 后背、腰带与台座')
   b+='</article>'
   linked=[s for s in stories if w['id'] in s['works']]
@@ -143,15 +156,16 @@ def build():
   if w.get('viewing_context'):fields.append(('观看场合',w['viewing_context']))
   if w['object_count']>1:fields.append(('组合',f'{w["object_count"]}尊'))
   facts='<dl class="cb-facts">'+''.join(f'<div><dt>{k}</dt><dd>{e(v)}</dd></div>' for k,v in fields)+'</dl>'
-  b+='<details id="record" class="cb-notes"><summary>作品资料与现场展签</summary>'+facts
-  b+=''.join('<p class="cb-caption">'+e(n)+'</p>' for n in w.get('notes',[])+r.get('notes',[]))+fig(w,w['label'],'现场展签')
+  b+='<details id="record" class="cb-notes"><summary>'+('作品资料与现场展签' if w['label'] else '作品资料')+'</summary>'+facts
+  b+=''.join('<p class="cb-caption">'+e(n)+'</p>' for n in w.get('notes',[])+r.get('notes',[]))
+  if w['label']:b+=fig(w,w['label'],'现场展签')
   for label in w.get('additional_labels',[]):
    b+=fig(w,label['id'],label['caption'])
    used.add(label['id'])
   for n in w.get('provenance_photos',[]):b+=fig(w,n,'馆方归还与借展说明')
   b+='</details>'
   extras=[n for n in w['photos'] if n not in used]
-  if extras:b+='<details class="cb-notes"><summary>其余现场照片 · '+str(len(extras))+'张</summary>'+''.join(fig(w,n,{3324:'另一张完整舞姿',3326:'展厅中的大型舞王',3352:'两尊立像正面合影 · 上身与衣饰'}.get(n,w.get('photo_captions',{}).get(str(n),'现场补充视角'))) for n in extras)+'</details>'
+  if extras:b+='<details class="cb-notes"><summary>其余现场照片 · '+str(len(extras))+'张</summary>'+''.join(fig(w,n,{3324:'另一张完整舞姿',3326:'展厅中的大型舞王'}.get(n,w.get('photo_captions',{}).get(str(n),'现场补充视角'))) for n in extras)+'</details>'
   if w.get('backgrounds'):b+='<nav class="cb-localnav" aria-label="相关背景">'+''.join('<a href="'+URL+x['href']+'">'+e(x['title'])+' →</a>' for x in w['backgrounds'])+'</nav>'
   b+=refs(w['source_ids']+re.findall(r'\[\[([A-Z0-9-]+)\]\]',json.dumps(r,ensure_ascii=False)))
   b+=('<p class="cb-prose"><a href="'+URL+'guide/#buddhist-port">海港里的佛陀：南印度佛教背景</a></p>' if w['religion']=='佛教' else '')
@@ -309,7 +323,7 @@ def build():
  write('atlas','所见地图与完整图录',b+'</div></section>')
  public=[{k:w.get(k) for k in ['id','title','title_en','date','date_start','date_end','medium','collection','viewing_museum_id','accession','group','religion','object_count']}|{'theme':theme_by_work[w['id']],'date_sort':w.get('date_sort',w['date_start']),'url':href(w),'image':media[str(w['photo'])]['variants'][0]['url'],'width':media[str(w['photo'])]['width'],'height':media[str(w['photo'])]['height'],'search':' '.join(str(w.get(k) or '') for k in ['title','title_en','date','region','medium','collection','accession'])+' '+mb[w['viewing_museum_id']]['label_zh']} for w in displayed]
  (BASE/'data/atlas-index.json').write_text(json.dumps(public,ensure_ascii=False,indent=2)+'\n')
- b=heading('资料与来源','作品与展签摄影：Merton')+'<p class="cb-prose">基本资料据现场展签及馆方记录整理，观看地点由作者确认。人物故事采用注明的版本，原片与展签均可从作品页打开。下列记录说明具体使用了哪些资料。</p>'
+ b=heading('资料与来源','作品与展签摄影：Merton')+'<p class="cb-prose">基本资料据现场展签及馆方记录整理，观看地点由作者确认。人物故事采用注明的版本，作品页收录现场照片，部分作品附有展签。下列记录说明具体使用了哪些资料。</p>'
  for k,s in sources.items():b+=f'<details id="{k}" class="cb-notes"><summary>{e(s["title"])}</summary><p><a href="{e(source_link(k))}">打开原始资料</a></p><p>{e(s["read_status"])}</p><p>{e(s["used_for"])}</p><p class="cb-caption">核对日期：{e(s["checked_on"])}</p></details>'
  write('sources','资料与来源',b)
  # Reinsert only this topic's parent entrances, after existing parent builders.

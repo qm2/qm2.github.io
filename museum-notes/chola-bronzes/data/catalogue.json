@@ -809,13 +809,10 @@
     "date_start": 1020,
     "date_end": 1040,
     "date_precision": "range",
-    "photo": 3386,
-    "label": 3353,
+    "photo": 3352,
+    "label": null,
     "photos": [
-      3352,
-      3353,
-      3386,
-      3387
+      3352
     ],
     "medium": "青铜",
     "region": "印度南部，泰米尔纳德",
@@ -825,11 +822,10 @@
     "visit_date": null,
     "viewing_evidence": "作者确认的现场观看；日期未提供",
     "source_ids": [
-      "L20",
       "CMA-PAIR"
     ],
     "notes": [
-      "现行馆录定为约1020—1040年；现场旧展签写约950—960年，保留展签原片供对读。两尊合用一个馆藏号，不将3386、3387重复计作新作品。"
+      "两尊共用一个底座，合编为一组。"
     ],
     "measurements": [
       {

@@ -44,8 +44,9 @@ with sync_playwright() as p:
   works.first.locator('.cb-portrait img').evaluate('(i)=>{i.loading="eager";return i.decode()}')
   page.screenshot(path=str(OUT/f'collection-{width}.png'))
   page.locator('#c20 .cb-read').click();assert page.url.endswith('/c20/')
-  page.locator('a[data-photo]').first.click();assert page.locator('#art-lightbox').is_visible();page.locator('#large-photo').evaluate('(i)=>{i.loading="eager";return i.decode()}');page.locator('#zoom-toggle').click();assert page.locator('#zoom-toggle').get_attribute('aria-pressed')=='true';page.locator('#zoom-toggle').click();page.locator('#photo-next').click();page.locator('#large-photo').evaluate('(i)=>{i.loading="eager";return i.decode()}');page.keyboard.press('Escape');assert not page.locator('#art-lightbox').is_visible()
-  page.locator('#record summary').click();page.locator('#record a[data-photo]').click();page.locator('#large-photo').evaluate('(i)=>{i.loading="eager";return i.decode()}');page.keyboard.press('Escape')
+  page.locator('a[data-photo]').first.click();assert page.locator('#art-lightbox').is_visible();page.locator('#large-photo').evaluate('(i)=>{i.loading="eager";return i.decode()}');page.locator('#zoom-toggle').click();assert page.locator('#zoom-toggle').get_attribute('aria-pressed')=='true';page.locator('#zoom-toggle').click();assert page.locator('#photo-next').is_disabled();assert '_3352_' in page.locator('#large-photo').get_attribute('src');page.keyboard.press('Escape');assert not page.locator('#art-lightbox').is_visible()
+  page.locator('#record summary').click();assert page.locator('#record .cb-facts').is_visible()
+  assert page.locator('a[data-photo]').count()==1 and not page.locator('#record img').count()
   page.locator('.cb-sequence a[href$="#c20"]').click()
   page.wait_for_url(BASE+'#c20');page.wait_for_selector('#c20 .cb-read')
   page.goto(BASE+'c23/');im=page.locator('.cb-full img');im.evaluate('(i)=>{i.loading="eager";return i.decode()}');box=im.bounding_box();cap=page.locator('.cb-full figcaption').bounding_box();assert abs(box['x']-cap['x'])<2 and abs(box['width']-cap['width'])<2 and 0<=cap['y']-box['y']-box['height']<20
