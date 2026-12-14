@@ -1,10 +1,10 @@
-# 追寻梵高：十年的光与色彩
+# 追寻梵高
 
 第一版来源：`/home/qingxi/museum/van-gogh-catalogue-v1.1.zip`。完成本地预览与检查后，用户于2026年12月8日授权提交、推送及部署。
 
 ## 页面与维护
 
-- `index.html`：个人照片开篇、六时期导航（早期只有背景）、五段作品阅读、四幅花卉并看、八组题材入口。
+- `index.html`：默认显示 editorial.selection 的现场照片。按创作时期与题材在原位换画，作品资料和展签在画名下展开。保留 #years、#period-1 至 #period-6、#flowers、#readings 与 #reading-*。某一时期的 works 数组只控制排在前面的画，其余作品自动从图录补入。第一时期没有实物时仅展示背景。
 - `catalogue/index.html`：84条稳定作品记录，`#vg-NNN` 为作品入口；搜索及 `period`、`collection`、`viewing`、`topic` 参数可分享并支持返回。
 - `places/index.html`：独立观看地点索引。明确记录与据照片序列整理的地点分开标示，不将收藏馆数量称为参观馆数量。
 - `data/works.json`：作品身份、收藏、版本及来源。原包字段保留；新核对的字段有 `verification` 或 `label_review`。
@@ -17,19 +17,20 @@
 
 ## 补充图与使用条件
 
-CMA 1958.32、1947.209、1958.31 三件的照片原包只提供局部；馆方开放完整图并排展示，明确标注Cleveland Museum of Art、CC0和对象页。官方API的 `share_license_status` 均为CC0，下载地址和许可链接记入media。vg-142 的绘画本身是原作残片，不按“缺全图”处理。
+CMA 1958.32、1947.209、1958.31 三件的照片原包只提供局部；个人局部作为主图，馆方完整图在资料中展示，明确标注Cleveland Museum of Art、CC0和对象页。官方API的 `share_license_status` 均为CC0，下载地址和许可链接记入media。vg-142 的绘画本身是原作残片，不按“缺全图”处理。
 
 ## 增补与检查
 
 1. 新作品追加唯一ID；同名作品用馆藏号、画面版本和展签辨认，不合并。
 2. 将新照片加入manifest及media，再将新观看关系加入visits。不要用文件导出日期填写参观日期。
 3. 对现有作品增补研究时填写相邻来源；机构首页不能冒充单件作品档案。
-4. 首页题材入口由editorial维护，完整图录及地点数量自动由数据生成。新增多次观看后，筛选实现需扩展为作品对应多个visits，而不是替换旧观看记录。
+4. 首页精选和题材由 editorial.json 维护，完整图录、时期及地点数量从数据生成。观看地点支持同一作品的多条记录，同一地点按作品去重。docs/van-gogh/visit-candidates.json 只供核对，未计入图录。
 5. 重新生成与检查：
 
 ```sh
 python3 scripts/build_van_gogh.py
-python3 scripts/build_museum.py
+python3 scripts/build_european.py
+# 新增作品改变首页总数时再运行 scripts/build_museum.py
 python3 scripts/check_van_gogh.py
 python3 -m http.server 8774 --bind 127.0.0.1
 # 另一个终端：

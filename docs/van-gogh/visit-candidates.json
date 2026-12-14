@@ -1,0 +1,124 @@
+{
+  "status": "待现场照片与展签核对，未收入亲见图录",
+  "checked": "2026-12-14",
+  "institutions": {
+    "SLAM": {
+      "name": "Saint Louis Art Museum",
+      "name_zh": "圣路易斯美术馆",
+      "city": "St. Louis",
+      "url": "https://www.slam.org/collection/constituents/2944/"
+    },
+    "NSM": {
+      "name": "Norton Simon Museum",
+      "name_zh": "诺顿·西蒙博物馆",
+      "city": "Pasadena",
+      "url": "https://www.nortonsimon.org/art/browse-by-artist/artist/490"
+    }
+  },
+  "candidates": [
+    {
+      "collection_key": "SLAM",
+      "title_zh": "农妇头像",
+      "title_en": "Head of a Peasant Woman",
+      "period": 2,
+      "date": "1884-12",
+      "accession": "90:2000",
+      "dimensions": "43.8 × 34.6 cm",
+      "medium": "Oil on canvas",
+      "official_object_url": "https://www.slam.org/collection/objects/38755/",
+      "gallery_when_checked": 217
+    },
+    {
+      "collection_key": "SLAM",
+      "title_zh": "一篮苹果",
+      "title_en": "Still Life, Basket of Apples",
+      "period": 3,
+      "date": "1887",
+      "accession": "43:1972",
+      "dimensions": "46.7 × 55.3 cm",
+      "medium": "Oil on canvas",
+      "official_object_url": "https://www.slam.org/collection/objects/6667/",
+      "gallery_when_checked": 218
+    },
+    {
+      "collection_key": "SLAM",
+      "title_zh": "奥维尔的阶梯",
+      "title_en": "Stairway at Auvers",
+      "period": 6,
+      "date": "1890-05/06",
+      "accession": "1:1935",
+      "dimensions": "50 × 70.5 cm",
+      "medium": "Oil on canvas",
+      "official_object_url": "https://www.slam.org/collection/objects/33826/",
+      "date_display": "1890 年 5 月下旬至 6 月中旬",
+      "gallery_when_checked": 218
+    },
+    {
+      "collection_key": "SLAM",
+      "title_zh": "奥维尔的葡萄园",
+      "title_en": "Vineyards at Auvers",
+      "period": 6,
+      "date": "1890-06",
+      "accession": "8:1953",
+      "dimensions": "65.1 × 80.3 cm",
+      "medium": "Oil on canvas",
+      "official_object_url": "https://www.slam.org/collection/objects/820/",
+      "gallery_when_checked": 218
+    },
+    {
+      "collection_key": "NSM",
+      "title_zh": "海牙，西恩母亲家的后院",
+      "title_en": "Back Garden of Sien's Mother's House, the Hague",
+      "period": 1,
+      "date": "1882",
+      "accession": "M.1980.05.D",
+      "dimensions": "46.4 × 60.6 cm",
+      "medium": "Sepia ink, gouache and graphite on paper, laid on Bristol board",
+      "official_object_url": "https://www.nortonsimon.org/art/detail/M.1980.05.D"
+    },
+    {
+      "collection_key": "NSM",
+      "title_zh": "戴白帽的农妇头像",
+      "title_en": "Head of a Peasant Woman in a White Bonnet",
+      "period": 2,
+      "date": "1885",
+      "accession": "F.1985.1.P",
+      "dimensions": "47 × 35 cm",
+      "medium": "Oil on canvas",
+      "official_object_url": "https://www.nortonsimon.org/art/detail/F.1985.1.P"
+    },
+    {
+      "collection_key": "NSM",
+      "title_zh": "农民肖像（帕蒂安斯·埃斯卡利耶）",
+      "title_en": "Portrait of a Peasant (Patience Escalier)",
+      "period": 4,
+      "date": "1888-08",
+      "accession": "M.1975.06.P",
+      "dimensions": "64.1 × 54.6 cm",
+      "medium": "Oil on canvas",
+      "official_object_url": "https://www.nortonsimon.org/art/detail/M.1975.06.P"
+    },
+    {
+      "collection_key": "NSM",
+      "title_zh": "母亲肖像",
+      "title_en": "Portrait of the Artist's Mother",
+      "period": 4,
+      "date": "1888-10",
+      "accession": "M.1968.32.P",
+      "dimensions": "40.6 × 32.4 cm",
+      "medium": "Oil on canvas",
+      "official_object_url": "https://www.nortonsimon.org/art/detail/M.1968.32.P"
+    },
+    {
+      "collection_key": "NSM",
+      "title_zh": "桑树",
+      "title_en": "The Mulberry Tree",
+      "period": 5,
+      "date": "1889-10",
+      "accession": "M.1976.09.P",
+      "dimensions": "54 × 65 cm",
+      "medium": "Oil on canvas",
+      "official_object_url": "https://www.nortonsimon.org/art/detail/M.1976.09.P"
+    }
+  ]
+}
