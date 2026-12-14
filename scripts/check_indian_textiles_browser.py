@@ -54,6 +54,7 @@ def check(page, width):
     large = page.locator('dialog[open] img')
     large.evaluate('img => img.decode()')
     assert large.get_attribute('src') == img.get_attribute('href')
+    assert large.evaluate('i => getComputedStyle(i).transform === "none" && Math.abs(i.width * i.naturalHeight / i.naturalWidth - i.height) < 2')
     page.locator('#zoom-toggle').press('Enter')
     viewport = page.locator('.zoom-viewport')
     viewport.evaluate('el => el.scrollLeft=120')
@@ -102,6 +103,17 @@ def check(page, width):
         assert sorted(sequence) == sorted(photos)
         shown = [photos[n] for n in sequence] + item['labels']
         assert files == [f'{p["file"]}-{p["width"]}.webp' for p in shown], slug
+        for photo in shown:
+            if 'displayY' not in photo:
+                continue
+            top, bottom = photo['displayY']
+            image = panel.locator(f'.panorama img[src*="/{photo["file"]}-"]')
+            image.evaluate('i => { i.loading="eager"; return i.decode() }')
+            frame = image.locator('..').bounding_box()
+            rect = image.bounding_box()
+            assert abs(frame['width'] - panel.bounding_box()['width']) < 2
+            assert abs(frame['y'] - rect['y'] - rect['height'] * top / 100) < 2
+            assert abs(frame['height'] - rect['height'] * (bottom - top) / 100) < 2
         if width == 1440:
             panel.locator('img').evaluate_all('imgs=>Promise.all(imgs.map(i=>{i.loading="eager";return i.decode()}))')
         fits()

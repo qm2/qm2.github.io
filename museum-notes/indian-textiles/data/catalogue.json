@@ -8,10 +8,10 @@
     "cheriyal-scroll",
     "maa-dancers",
     "velvet",
-    "raslila",
-    "tent",
-    "pha-nung",
     "patka",
+    "tent",
+    "raslila",
+    "pha-nung",
     "doshalla",
     "kantha-leaves"
   ],
@@ -39,6 +39,7 @@
     "moon",
     "rumal",
     "scarf",
+    "dorukha",
     "kantha-figures",
     "kantha-whorls",
     "kantha-leaves",
@@ -74,6 +75,10 @@
             480,
             900,
             1707
+          ],
+          "displayY": [
+            31,
+            69
           ]
         },
         {
@@ -144,7 +149,7 @@
         {
           "seq": 10,
           "role": "scene",
-          "alt": "宫廷仕女图 · 持花立者，右侧有展柜竖框",
+          "alt": "宫廷仕女图 · 持花的王者与侍女",
           "width": 1280,
           "height": 1707,
           "file": "010-scene",
@@ -183,7 +188,7 @@
         {
           "seq": 9,
           "role": "scene",
-          "alt": "宫廷仕女图 · 手持器物的女子，展柜竖框遮挡局部",
+          "alt": "宫廷仕女图 · 手持器物的宫廷女子",
           "width": 1280,
           "height": 1707,
           "file": "009-scene",
@@ -496,6 +501,10 @@
             480,
             900,
             1707
+          ],
+          "displayY": [
+            24,
+            71
           ]
         },
         {
@@ -535,6 +544,10 @@
             480,
             900,
             1707
+          ],
+          "displayY": [
+            29,
+            71
           ]
         },
         {
@@ -1039,10 +1052,12 @@
       "medium": "印花、彩绘棉布",
       "accession": "2024.406",
       "credit": "The Banoo and Jeevak Parpia Collection, museum purchase funded by the Alfred C. Glassell, Jr. Accessions Endowment",
-      "caption": "深蓝的底色上，舞者的手臂和衣摆依然清晰。",
+      "caption": "一块与南宋、元代大致同时的印度棉布，为什么会保存在印度尼西亚的山区？",
       "paragraphs": [
-        "这是这组照片中年代最早的一件。古吉拉特的棉布漂洋过海，成为苏拉威西岛托拉查人的仪式用布。",
-        "和叶纹、女乐人纹两件连起来看，几个世纪间，画面从成行的舞者变到一片叶、一位乐人。展签里的同一个词 maa’ 把它们系在一起。"
+        "在葡萄牙船队抵达印度之前，印度、阿拉伯和波斯商人早已把古吉拉特的印花棉布运往东南亚，换取香料。船在苏拉威西岛靠岸，布还要往山里走。沿海的布吉人把一部分棉布带进内陆。山里的托拉查人称这样的织物为 maa’，意为“祖先的布”。",
+        "托拉查人把这样的长布整幅收好，一代代传下去。到了家族举行仪式的日子，才把它们展开，挂上家族共有的谷仓山墙。纽约大都会还保存着一整幅14世纪末至15世纪初的古吉拉特棉布，长近五米。那上面一棵树的枝叶接着另一棵，连成了森林。",
+        "回到休斯顿的这块残片。右边的女子举起手，指尖捻成一个圈，身旁的同伴转过脸来。一个穿着缀满小花的衣裙，一个肩头露出细密的方格纹。她们像在起舞，又像在列队行进。脸已经转向一侧，杏仁形的眼睛却依然正对着我们。正是这些侧身回望的舞者或女乐人，让策展人想起了西印度早期耆那教写本里的插图。",
+        "据休斯顿展签，这块布与帕尔皮亚夫妇旧藏的另外几块残片同属一组。2019年，康奈尔大学约翰逊美术馆曾在展览《Traded Treasure: Indian Textiles for Global Markets》中展出这组织物。"
       ],
       "photos": [
         {
@@ -1080,7 +1095,25 @@
         "maa-musician"
       ],
       "cover": 54,
-      "publish": true
+      "publish": true,
+      "links": [
+        [
+          "康奈尔大学约翰逊美术馆 · Traded Treasure 展览档案",
+          "https://museum.cornell.edu/exhibition/traded-treasure-indian-textiles-for-global-markets/"
+        ],
+        [
+          "牛津大学阿什莫林博物馆 · 托拉查家族怎样使用印度棉布",
+          "https://jameelcentre.ashmolean.org/collection/7Z10232/10236/10334"
+        ],
+        [
+          "纽约大都会 · Early Indonesian Textiles from Three Island Cultures，图录第18、19号",
+          "https://www.metmuseum.org/met-publications/early-indonesian-textiles-from-three-island-cultures"
+        ],
+        [
+          "纽约大都会 · 树林纹棉布，2005.407",
+          "https://www.metmuseum.org/art/collection/search/72747"
+        ]
+      ]
     },
     {
       "id": "gopis",
@@ -1790,18 +1823,81 @@
       "publish": true
     },
     {
+      "id": "dorukha",
+      "title": "双面绣织披肩",
+      "englishTitle": "Dorukha Shawl",
+      "place": "印度，克什米尔",
+      "date": "约1870至1880年",
+      "medium": "山羊绒，单重互锁斜纹缂织（kani）与刺绣（amli）",
+      "accession": "33.105",
+      "credit": "Gift of Miss Annette Finnigan",
+      "caption": "披肩两角各有一枝花，花尖朝内，像缀在头巾上的宝石饰件。",
+      "paragraphs": [
+        "沿下缘数过去，六枚硕大的卷尖花纹排成一行，底下还有一道小花边。工匠织出各色花叶，再用茎绣在正反两面勾出轮廓。披肩搭在肩上，翻折过来的花纹也一样清楚。展签还提到，布上绣的字可能是商人后来添的。",
+        "在休斯顿，这条披肩挂在墙面上方，下面依次是六枝花的腰带残片和双层合缝披肩。最下面那一条也能两面披，做法却不同，得把两条相同的披肩背靠背缝在一起。这两件都是安妮特·芬尼根（Annette Finnigan）在1933年捐赠的。"
+      ],
+      "photos": [
+        {
+          "seq": 87,
+          "role": "view",
+          "alt": "双面绣织披肩",
+          "width": 1707,
+          "height": 1280,
+          "file": "087-view",
+          "widths": [
+            480,
+            900,
+            1707
+          ]
+        }
+      ],
+      "labels": [
+        {
+          "seq": 88,
+          "role": "label",
+          "alt": "双面绣织披肩 · 作品展签",
+          "width": 1702,
+          "height": 1276,
+          "file": "088-label",
+          "widths": [
+            480,
+            900,
+            1702
+          ]
+        }
+      ],
+      "size": "307.3 × 139.7 厘米",
+      "links": [
+        [
+          "休斯顿美术馆 · Dorukha Shawl",
+          "https://emuseum.mfah.org/objects/44647/dorukha-shawl"
+        ],
+        [
+          "《HALI》· 休斯顿展厅中的两条披肩与一件腰带残片",
+          "https://www.hali.com/editorial/a-kashmir-enigma-mughal-kani-patka-at-the-mfah"
+        ]
+      ],
+      "related": [
+        "patka",
+        "doshalla"
+      ],
+      "cover": 87,
+      "publish": true
+    },
+    {
       "id": "patka",
       "title": "花枝纹腰带残片",
       "englishTitle": "Waist Sash (Patka) Fragment",
-      "place": "印度，莫卧儿时期",
+      "place": "印度，克什米尔",
       "date": "17世纪早期",
       "medium": "山羊绒（pashm），双重互锁斜纹缂织（kani）",
       "accession": "LNS 59 T",
       "credit": "The al-Sabah Collection, Dar al-Athar al-Islamiyyah, Kuwait",
-      "caption": "六枝橙红色的花在浅色地上各自站立。",
+      "caption": "这六枝花原本开在一条宫廷腰带的末端。花朵很醒目，最耐人寻味的地方却在花茎的尽头。",
       "paragraphs": [
-        "莫卧儿宫廷服饰中，腰带垂下的末端正是显示织工与佩戴者身份的地方。看这六枝花，下方只剩细细的茎，向上才渐渐展开。",
-        "再看约两个世纪后的克什米尔披肩，花、叶、芽已密密挤在一枚弯尖花纹里。把两件并排放着，空白处的差异格外明显。"
+        "顺着一枝花往下看。快碰到下边框时，细细的茎尖忽然打了个卷。六枝花，六个小螺旋。《HALI》主编本·埃文斯（Ben Evans）提到，同类花饰有的像欧洲植物图谱那样画出分叉的根，有的像细密画里的花草，从山石间长出，还有的插在瓶中。这里的花却都悬在半空。",
+        "花茎细得像一笔勾成。克什米尔织工用一种叫 kani 的细木轴来织这样的线条。每根轴上绕一种颜色的山羊绒线，织到花叶边缘便折回，与邻色的线相扣。织法指向克什米尔，花样又让人想到德干。两侧的菱格边约有上下横边的六倍宽，而早期同类腰带的纵横边饰往往近乎等宽。这种宽边配上密叶和棱角分明的鸢尾状花朵，很像德干绘画中人物所系的腰带。埃文斯重提了《HALI》早年的一个猜想，或许有位德干主顾，带着当地的花样向克什米尔织工订制了这条腰带。",
+        "莫卧儿君主会把华美的腰带赏给宠臣。看展签右边那幅约1660年的小像，王公腰间垂下两条带尾，最费工的花饰恰好露在身前。再看展柜下方那条约两百年后的双层合缝披肩，花也织在末端，枝与枝之间的大片空隙却消失了。放大一枚弯尖纹，里面就有一整束花。"
       ],
       "photos": [
         {
@@ -1834,10 +1930,37 @@
         }
       ],
       "related": [
+        "dorukha",
         "doshalla"
       ],
       "cover": 89,
-      "publish": true
+      "publish": true,
+      "sections": [
+        [
+          "六枝花下的谜题",
+          [
+            89
+          ]
+        ],
+        [
+          "克什米尔的织工与德干的审美",
+          []
+        ],
+        [
+          "从宫廷腰带到克什米尔披肩",
+          []
+        ]
+      ],
+      "links": [
+        [
+          "本·埃文斯，《HALI》· A Kashmir Enigma（含展厅全景）",
+          "https://www.hali.com/editorial/a-kashmir-enigma-mughal-kani-patka-at-the-mfah"
+        ],
+        [
+          "Impart 艺术百科 · 克什米尔的 kani 织法",
+          "https://imp-art.org/articles/kani-weaving/"
+        ]
+      ]
     },
     {
       "id": "doshalla",
@@ -1901,10 +2024,15 @@
         [
           "休斯顿美术馆 · Long Shawl (Palledar)，33.104",
           "https://emuseum.mfah.org/objects/44646/long-shawl-palledar"
+        ],
+        [
+          "《HALI》· 休斯顿展厅中的两条披肩与一件腰带残片",
+          "https://www.hali.com/editorial/a-kashmir-enigma-mughal-kani-patka-at-the-mfah"
         ]
       ],
       "related": [
         "patka",
+        "dorukha",
         "palledar"
       ],
       "cover": 91,
@@ -2031,8 +2159,10 @@
       "credit": "Museum purchase funded by the 2023 Art of the Islamic Worlds Gala",
       "caption": "羽叶围成尖拱形的格子，每一格都盛着一株花。",
       "paragraphs": [
-        "看这块深红的丝绒，可以先沿着一条羽状叶带往上走。它与旁边的叶带相遇，围成一格，再分开去围下一格。格中可以找出石竹、莲花和鸢尾。",
-        "这件丝绒可能制于贾汉吉尔统治时期。展签列举了御座华盖、宫墙装饰和皇家帐幕等用途。若让它垂直悬下，绒面和金属线的反光会随着人的脚步改变。"
+        "顺着一条羽状叶带往上走，它与相邻的叶带相遇，又分开去围下一格。放大看，格子一样，花却换了，有石竹、鸢尾，也有莲花。若让整幅丝绒垂下来，人从旁边走过，绒面和金属线会轮流亮起来。",
+        "在莫卧儿宫廷，这样的深红色丝绒专供王室和贵族使用。休斯顿美术馆认为，这一片很可能织于贾汉吉尔在位时（1605至1627年），原来的一整幅或许装点过御座上的华盖、宫墙或皇家帐幕。把帐幕想象成一座可以随行的宫殿，就不难理解，为什么同样的花卉会同时出现在宫廷建筑、细密画和织物上。",
+        "萨法维时期的伊朗织工也用金属线和丝绒织出一格格图案。纽约大都会藏有一块16世纪中叶的例子，格子里站着手上架鹰的猎人，侍从正迎面走来。回到这片莫卧儿的红地上，占据同样位置的是一株花。",
+        "这片丝绒在20世纪四五十年代已经藏于纽约，主人是古董商 Nasli Heeramaneck。他早年在巴黎经营艺术品，1927年移居纽约，后来与妻子 Alice 共同经营画廊。据休斯顿美术馆的收藏记录，丝绒由 Simonetta Angeli 和 Filippo Festini 继承，后入欧洲私人收藏。2023年，休斯顿美术馆经伦敦的 Prahlad Bubbar 购入。"
       ],
       "photos": [
         {
@@ -2069,6 +2199,14 @@
         [
           "休斯顿美术馆 · Velvet Panel",
           "https://emuseum.mfah.org/objects/155959/velvet-panel"
+        ],
+        [
+          "史密森尼国立亚洲艺术博物馆 · Heeramaneck 夫妇与画廊，藏历注释",
+          "https://asia.si.edu/explore-art-culture/collections/search/edanmdm:fsg_S1995.119/"
+        ],
+        [
+          "纽约大都会 · 萨法维时期人物纹丝绒，52.20.11",
+          "https://www.metmuseum.org/art/collection/search/451091"
         ]
       ],
       "related": [

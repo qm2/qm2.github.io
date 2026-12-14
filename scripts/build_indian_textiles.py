@@ -11,7 +11,7 @@ PAGE = NOTES / 'indian-textiles'
 BASE = 'https://images.mertonmuseum.com/museum-notes/indian-textiles/'
 CARD = '(max-width:650px) 93vw, (max-width:1050px) 47vw, (max-width:1340px) 30vw, 395px'
 MAIN = '(max-width:760px) 93vw, (max-width:1240px) 51vw, 620px'
-WIDE = '(max-width:950px) 93vw, 900px'
+WIDE = '(max-width:1340px) 94vw, 1240px'
 
 
 def url(photo, width):
@@ -33,6 +33,15 @@ def figure(photo, sizes=MAIN, caption=None):
     return (f'<figure><a class="photo-open" href="{src}" data-full-src="{src}" data-caption="{e(photo["alt"])}">'
             f'<span class="image-box" style="--ratio:{w/h:.8f};--native-width:{w}px">{image(photo, sizes)}</span>'
             f'</a>{legend}</figure>')
+
+
+def panorama(photo):
+    # Only the inline frame is cropped. The viewer copies the original image-box.
+    top, bottom = photo.get('displayY', (0, 100))
+    assert 0 <= top < bottom <= 100
+    ratio = photo['width'] / photo['height'] * 100 / (bottom - top)
+    return (f'<div class="panorama" style="--frame-ratio:{ratio:.8f};--shift:-{top}%">'
+            f'{figure(photo, WIDE, "")}</div>')
 
 
 def gallery(photos):
@@ -70,7 +79,7 @@ def facts(item):
 
 
 def feature(item):
-    """A section with a panorama opens with the whole case, followed by its details in reading order."""
+    """Research sections may share one plate or have their own sequence of details."""
     photos = {p['seq']: p for p in item['photos']}
     rotations = item.get('rotations')
     sections = item['sections']
@@ -85,10 +94,13 @@ def feature(item):
     for index, (title, numbers) in enumerate(sections):
         group = [photos[n] for n in numbers]
         out.append(f'<h4>{e(title)}</h4>')
-        if group[0]['role'].endswith('overview'):
-            out.append(f'<div class="panorama">{figure(group.pop(0), WIDE, "")}</div>')
+        if group and group[0]['role'].endswith('overview'):
+            out.append(panorama(group.pop(0)))
+        elif len(group) == 1:
+            out.append(figure(group.pop(), '(max-width:950px) 93vw, 900px', ''))
         out.append(prose(rotations[index]['text'] if rotations else [item['paragraphs'][index]]))
-        out.append(gallery(group))
+        if group:
+            out.append(gallery(group))
     for key, title in [('comparison', '对读'), ('provenance', '藏历')]:
         if item.get(key):
             out.append(f'<h4>{title}</h4><p>{e(item[key])}</p>')
@@ -172,7 +184,7 @@ def build(frame):
     page = page.replace('打开原始照片', '单独打开大图').replace('摄影 / Merton', '现场摄影与观看札记 / Merton')
     page = page.replace('class="zoom-viewport"', 'class="zoom-viewport" tabindex="0" role="region" aria-label="放大后可平移查看"')
     page = page.replace('</head>', '<link rel="canonical" href="https://qm2.github.io/museum-notes/indian-textiles/">'
-                        '<link rel="stylesheet" href="textiles.css"><script defer src="textiles.js"></script></head>')
+                        '<link rel="stylesheet" href="textiles.css?v=2"><script defer src="textiles.js"></script></head>')
     (PAGE / 'index.html').write_text(page)
     entrances(data, works)
     print(f'Indian textiles: {len(selected)} selected / {len(works)} entries.')
