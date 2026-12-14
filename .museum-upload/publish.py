@@ -89,10 +89,15 @@ def publish(row, raw, s3, bucket):
     with obj["Body"] as stream:
         verify(row, stream.read(row["size"] + 1))
     check(obj["ContentType"] == row["content_type"], "Stored Content-Type mismatch")
+    print("Verified R2 object", key, row["sha256"], flush=True)
+    public_request = Request(DOMAIN + key, headers={
+        "User-Agent": "MuseumNotes-ImageCheck/1.0 (+https://qm2.github.io/museum-notes/)",
+        "Accept": row["content_type"],
+    })
     for delay in (0, 2, 5, 12):
         time.sleep(delay)
         try:
-            with urlopen(DOMAIN + key, timeout=35) as resp:
+            with urlopen(public_request, timeout=35) as resp:
                 check(resp.headers.get_content_type() == row["content_type"], "Public Content-Type mismatch")
                 verify(row, resp.read(row["size"] + 1))
             print("Verified", DOMAIN + key, row["sha256"])
