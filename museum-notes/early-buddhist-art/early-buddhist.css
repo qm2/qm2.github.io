@@ -6,7 +6,7 @@
 @media(max-width:600px){.eb-heading{margin:28px auto}.eb-heading h1{font-size:30px}.eb-heading>p:last-child{font-size:14px}.eb-prose{font-size:17px;line-height:1.95}.eb-section{padding:36px 0}.eb-section h2{font-size:25px}.eb-plates{grid-template-columns:1fr;gap:18px}.eb-figure,.eb-plates .eb-figure{max-width:100%}.eb-catalogue-controls{display:grid;grid-template-columns:1fr}.eb-catalogue-controls label{display:flex;justify-content:space-between;gap:12px}.eb-catalogue-controls select,.eb-catalogue-controls input{width:70%;max-width:none;min-width:0}.eb-map-result .eb-mini{display:flex;width:100%}.eb-map-pins text{font-size:19px}.eb-river-labels text{font-size:20px}.eb-museum-buttons{gap:8px 12px}.eb-next{font-size:13px}.eb-facts{grid-template-columns:78px 1fr}.eb-labels{margin-top:20px}}
 @media(prefers-reduced-motion:reduce){.eb-page{scroll-behavior:auto}html:has(.eb-page){scroll-behavior:auto}}
 
-/* Four collections, with the original cover and preface. */
+/* Five collections, with the original cover and preface. */
 .eb-page .site-header{max-width:1280px}
 .eb-page .site-header nav{flex-wrap:wrap;gap:8px 25px}
 .eb-hero{display:grid;grid-template-columns:1.1fr 1fr;align-items:center;gap:7%;padding:36px 0 56px}
@@ -58,7 +58,7 @@
 .eb-plate a{display:flex;align-items:center;justify-content:center;cursor:zoom-in}
 .eb-plate{--max-height:clamp(380px,45vw,565px)}
 .eb-plate a{height:min(var(--max-height),calc(100cqw / var(--ratio)))}
-.eb-work{container-type:inline-size}
+.eb-plate{container-type:inline-size}
 .eb-plate img{width:auto;max-width:100%;height:auto;max-height:100%;object-fit:contain}
 .eb-plate figcaption{display:none}
 .eb-caption{width:min(100%,445px);margin:20px auto 0}
@@ -130,3 +130,16 @@
  .eb-caption details{margin-top:10px}
  .eb-index>div{margin-bottom:0}
 }
+
+.eb-themes a[href="#bronzes"]{grid-column:1/-1;color:var(--accent)}
+#bronzes .eb-lead{margin-bottom:30px}
+.eb-frame{display:block;max-width:100%;max-height:100%;flex:none}
+.eb-plate .eb-frame{width:min(100%,var(--native));height:100%}
+#w-met-75200 .eb-plate .eb-frame{width:min(100%,260px)}
+#photo-stage:not(.is-zoomed) .eb-frame[data-focus$="-label"]{width:320px;height:auto}
+.eb-mini .eb-frame{width:95px;height:105px}
+#photo-stage.is-zoomed .eb-frame{margin:auto;max-width:none;max-height:none;width:var(--zoom-width);height:auto}
+#photo-stage #large-photo[hidden]{display:none}
+#collection:not(.is-catalogue) :is(#w-met-38240,#w-met-38599,#w1395){grid-column:1/-1}
+#collection:not(.is-catalogue) :is(#w-met-38240,#w-met-38599) .eb-caption{width:min(100%,680px)}
+@media(max-width:960px){.eb-mini .eb-frame{width:75px;height:90px}}

@@ -113,24 +113,24 @@
   },
   "cma-1967.39": {
     "id": "cma-1967.39",
-    "title": "克利夫兰艺术博物馆：佛坐像（1967.39）",
+    "title": "克利夫兰艺术博物馆 · 佛坐像（1967.39）",
     "url": "https://www.clevelandart.org/art/1967.39",
     "kind": "official_object",
-    "reviewed": "2026-11-02"
+    "reviewed": "2026-12-14"
   },
   "cma-1967.40": {
     "id": "cma-1967.40",
-    "title": "克利夫兰艺术博物馆：在家礼拜者（1967.40）",
+    "title": "克利夫兰艺术博物馆 · 捧供物的居士（1967.40）",
     "url": "https://www.clevelandart.org/art/1967.40",
     "kind": "official_object",
-    "reviewed": "2026-11-02"
+    "reviewed": "2026-12-14"
   },
   "cma-1967.41": {
     "id": "cma-1967.41",
-    "title": "克利夫兰艺术博物馆：僧人礼拜者（1967.41）",
+    "title": "克利夫兰艺术博物馆 · 捧供物的僧人（1967.41）",
     "url": "https://www.clevelandart.org/art/1967.41",
     "kind": "official_object",
-    "reviewed": "2026-11-02"
+    "reviewed": "2026-12-14"
   },
   "cma-1930.328.1": {
     "id": "cma-1930.328.1",
@@ -296,5 +296,75 @@
     "url": "https://crowmuseum.org/exhibition/texas-collects-asia-india-and-southeast-asia/",
     "read_status": "馆方2008展览档案条目已读",
     "basis": "provided_research_and_photographed_labels"
+  },
+  "mfah-90.439": {
+    "id": "mfah-90.439",
+    "title": "休斯顿美术馆 · Maitreya（90.439）",
+    "url": "https://emuseum.mfah.org/objects/15140/maitreya",
+    "kind": "official_object",
+    "reviewed": "2026-12-14"
+  },
+  "mfah-91.314": {
+    "id": "mfah-91.314",
+    "title": "休斯顿美术馆 · Figure of a Buddhist Patron（91.314）",
+    "url": "https://emuseum.mfah.org/objects/17607/figure-of-a-buddhist-patron",
+    "kind": "official_object",
+    "reviewed": "2026-12-14"
+  },
+  "walters-25.90": {
+    "id": "walters-25.90",
+    "title": "沃尔特斯艺术博物馆 · Head of Buddha or Jina（25.90）",
+    "url": "https://art.thewalters.org/object/25.90/",
+    "kind": "official_object",
+    "reviewed": "2026-12-14"
+  },
+  "met-38634": {
+    "id": "met-38634",
+    "title": "大都会艺术博物馆 · Crowned Bodhisattva（2016.701）",
+    "url": "https://www.metmuseum.org/art/collection/search/38634",
+    "kind": "official_object",
+    "reviewed": "2026-12-14"
+  },
+  "met-38599": {
+    "id": "met-38599",
+    "title": "大都会艺术博物馆 · Architectural Frieze with Merman Playing Musical Instruments（1993.192a, b）",
+    "url": "https://www.metmuseum.org/art/collection/search/38599",
+    "kind": "official_object",
+    "reviewed": "2026-12-14"
+  },
+  "met-38238": {
+    "id": "met-38238",
+    "title": "大都会艺术博物馆 · Drum panel depicting a stupa with the Buddha’s descent from Trayastrimsa Heaven（28.31）",
+    "url": "https://www.metmuseum.org/art/collection/search/38238",
+    "kind": "official_object",
+    "reviewed": "2026-12-14"
+  },
+  "met-38239": {
+    "id": "met-38239",
+    "title": "大都会艺术博物馆 · Drum panel with scenes of the Great Departure and Temptation of the Buddha（28.105）",
+    "url": "https://www.metmuseum.org/art/collection/search/38239",
+    "kind": "official_object",
+    "reviewed": "2026-12-14"
+  },
+  "met-38240": {
+    "id": "met-38240",
+    "title": "大都会艺术博物馆 · The Conversion and Ordination of Nanda（30.29）",
+    "url": "https://www.metmuseum.org/art/collection/search/38240",
+    "kind": "official_object",
+    "reviewed": "2026-12-14"
+  },
+  "met-75200": {
+    "id": "met-75200",
+    "title": "大都会艺术博物馆 · Dharma-wheel pilaster (dharmacakrastambha)（2008.503）",
+    "url": "https://www.metmuseum.org/art/collection/search/75200",
+    "kind": "official_object",
+    "reviewed": "2026-12-14"
+  },
+  "met-38241": {
+    "id": "met-38241",
+    "title": "大都会艺术博物馆 · Naga attendant holding a fly whisk（33.25）",
+    "url": "https://www.metmuseum.org/art/collection/search/38241",
+    "kind": "official_object",
+    "reviewed": "2026-12-14"
   }
 }

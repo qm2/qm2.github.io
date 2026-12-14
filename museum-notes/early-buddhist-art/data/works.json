@@ -457,15 +457,15 @@
     "group_id": "G1353",
     "title": "戴冠菩萨像",
     "title_original": "Crowned Bodhisattva",
-    "date": "3世纪（据现场展签）",
+    "date": "3世纪至4世纪初",
     "date_range": [
       200,
-      299
+      324
     ],
     "date_range_basis": "世纪、馆方区间或约年筛选包络；不代替显示年代",
     "material": "砂岩",
-    "dimensions": null,
-    "accession": "2016.210.70",
+    "dimensions": "42.5 × 33 × 16.5 厘米",
+    "accession": "2016.701",
     "collection_museum": "met",
     "private_collection": null,
     "viewing_museum": "met",
@@ -479,10 +479,21 @@
     "labels": [
       "1354"
     ],
-    "sources": [],
-    "notes": [],
+    "sources": [
+      "met-38634"
+    ],
+    "notes": [
+      "冠上有一排狮子，胸前的项链下又垂着几只筒形护符。现场展签定为贵霜晚期的3世纪，馆藏页将年代下限延至4世纪初。"
+    ],
     "units": [],
-    "museum_map": "met"
+    "museum_map": "met",
+    "frame": [
+      929,
+      590,
+      564,
+      600
+    ],
+    "companion": "w-met-38599"
   },
   {
     "id": "w1355",
@@ -2050,33 +2061,35 @@
     "private_collection": null,
     "viewing_museum": "cma",
     "place": "hadda",
-    "place_relation": "哈达地区；具体原址未详",
+    "place_relation": "阿富汗哈达，可能出自 Tape Shotor 寺院。",
     "findspot_known": false,
     "photos": [
+      "eb-hadda-buddha",
       "1371"
     ],
-    "photo": "1371",
+    "photo": "eb-hadda-buddha",
     "labels": [
-      "1372",
-      "1373"
+      "eb-hadda-sign",
+      "eb-hadda-site"
     ],
     "sources": [
       "cma-1967.39"
     ],
-    "notes": [],
+    "notes": [
+      "双手在膝上交叠，袈裟的弧线从两肩向下，一层层落到手边。"
+    ],
     "units": [
       "u13"
     ],
-    "photo_caption": "同框左侧：佛坐像；右侧两位礼拜者分别登记",
     "official_title": "Seated Buddha",
     "museum_map": "cma",
-    "catalogue_photo": "w1371-buddha-crop"
+    "panorama": "1371"
   },
   {
     "id": "w1371-lay",
     "group_id": "G1371",
-    "title": "在家礼拜者",
-    "title_original": "Lay Worshipper",
+    "title": "捧供物的居士",
+    "title_original": "Layman bearing offerings",
     "date": "约300年",
     "date_range": [
       280,
@@ -2090,33 +2103,35 @@
     "private_collection": null,
     "viewing_museum": "cma",
     "place": "hadda",
-    "place_relation": "哈达地区；具体原址未详",
+    "place_relation": "阿富汗哈达，可能出自 Tape Shotor 寺院。",
     "findspot_known": false,
     "photos": [
+      "eb-hadda-lay",
       "1371"
     ],
-    "photo": "1371",
+    "photo": "eb-hadda-lay",
     "labels": [
-      "1372",
-      "1373"
+      "eb-hadda-sign",
+      "eb-hadda-site"
     ],
     "sources": [
       "cma-1967.40"
     ],
-    "notes": [],
+    "notes": [
+      "帽沿围着一圈扭纹，颈上戴着宽项圈。馆方还记录了珍珠母嵌饰。"
+    ],
     "units": [
       "u13"
     ],
-    "photo_caption": "同框中央：在家礼拜者",
     "official_title": "Layman bearing offerings",
     "museum_map": "cma",
-    "catalogue_photo": "w1371-lay-crop"
+    "panorama": "1371"
   },
   {
     "id": "w1371-monk",
     "group_id": "G1371",
-    "title": "僧人礼拜者",
-    "title_original": "Monk Worshipper",
+    "title": "捧供物的僧人",
+    "title_original": "Monk bearing offerings",
     "date": "约300年",
     "date_range": [
       280,
@@ -2130,27 +2145,30 @@
     "private_collection": null,
     "viewing_museum": "cma",
     "place": "hadda",
-    "place_relation": "哈达地区；具体原址未详",
+    "place_relation": "阿富汗哈达，可能出自 Tape Shotor 寺院。",
     "findspot_known": false,
     "photos": [
+      "eb-hadda-monk",
       "1371"
     ],
-    "photo": "1371",
+    "photo": "eb-hadda-monk",
     "labels": [
-      "1372",
-      "1373"
+      "eb-hadda-sign",
+      "eb-hadda-site"
     ],
     "sources": [
       "cma-1967.41"
     ],
-    "notes": [],
+    "notes": [
+      "剃发，袒右肩。双手一上一下，护着胸前的一团供物。",
+      "新展签先列僧人，再列居士。馆方逐件著录的编号是僧人 1967.41、居士 1967.40。"
+    ],
     "units": [
       "u13"
     ],
-    "photo_caption": "同框右侧：僧人礼拜者",
     "official_title": "Monk bearing offerings",
     "museum_map": "cma",
-    "catalogue_photo": "w1371-monk-crop"
+    "panorama": "1371"
   },
   {
     "id": "w1382-1",
@@ -2751,5 +2769,428 @@
     "visit_date": null,
     "package_id": "sama-06",
     "site_links": []
+  },
+  {
+    "id": "w-mfah-maitreya",
+    "group_id": "MFAH-90.439",
+    "title": "弥勒坐像浮雕",
+    "title_original": "Relief Panel with Buddha Maitreya",
+    "date": "约2—3世纪（展签）",
+    "date_range": [
+      100,
+      299
+    ],
+    "date_range_basis": "据馆藏或现场展签的约年与世纪范围筛选",
+    "material": "片岩",
+    "dimensions": "40.3 × 34 × 7.6 厘米",
+    "accession": "90.439",
+    "collection_museum": "mfah",
+    "private_collection": null,
+    "viewing_museum": "mfah",
+    "place": "gandhara",
+    "place_relation": "展签归于今巴基斯坦犍陀罗地区。",
+    "findspot_known": false,
+    "photos": [
+      "eb-maitreya"
+    ],
+    "photo": "eb-maitreya",
+    "labels": [
+      "eb-maitreya-sign"
+    ],
+    "sources": [
+      "mfah-90.439"
+    ],
+    "notes": [
+      "弥勒盘坐在莲座上，身后左右各坐一人。再往上看，楼栏后还有一排探身的人物。展签说这里的弥勒尚在天上，等待最后一次降生。馆藏页定为2世纪，材料列灰片岩与粉色砂岩。"
+    ],
+    "units": [],
+    "museum_map": "mfah"
+  },
+  {
+    "id": "w-mfah-patron",
+    "group_id": "MFAH-91.314",
+    "title": "灰泥供养人像",
+    "title_original": "Figure of a Buddhist Patron",
+    "date": "4世纪",
+    "date_range": [
+      300,
+      399
+    ],
+    "date_range_basis": "据馆藏或现场展签的约年与世纪范围筛选",
+    "material": "灰泥，残存红彩",
+    "dimensions": "22.8 × 16.6 × 7.6 厘米",
+    "accession": "91.314",
+    "collection_museum": "mfah",
+    "private_collection": null,
+    "viewing_museum": "mfah",
+    "place": "gandhara",
+    "place_relation": "展签标注巴基斯坦犍陀罗，馆藏页另列阿富汗贾拉拉巴德及印度，具体出土地未详。",
+    "findspot_known": false,
+    "photos": [
+      "eb-patron"
+    ],
+    "photo": "eb-patron",
+    "labels": [
+      "eb-patron-sign"
+    ],
+    "sources": [
+      "mfah-91.314"
+    ],
+    "notes": [
+      "顺着垂下的目光看到交叠的双手，腕边衣褶的内侧还有一小片红色。"
+    ],
+    "units": [],
+    "museum_map": "mfah"
+  },
+  {
+    "id": "w-mfah-yakshi",
+    "group_id": "MFAH-Yakshi",
+    "title": "夜叉女立像",
+    "title_original": "Standing Yakshi",
+    "date": "贵霜时期，2—3世纪",
+    "date_range": [
+      100,
+      299
+    ],
+    "date_range_basis": "据馆藏或现场展签的约年与世纪范围筛选",
+    "material": "红砂岩",
+    "dimensions": null,
+    "accession": null,
+    "collection_museum": null,
+    "private_collection": "私人收藏",
+    "viewing_museum": "mfah",
+    "place": "mathura",
+    "place_relation": "马图拉，同期雕刻参照。",
+    "findspot_known": false,
+    "photos": [
+      "eb-yakshi"
+    ],
+    "photo": "eb-yakshi",
+    "labels": [
+      "eb-yakshi-sign"
+    ],
+    "sources": [],
+    "notes": [
+      "她一手攀树，脚下伏着一个小人。腰带以下，薄裙只在身侧和脚踝处留下一道边。展签未注明原属哪一处建筑。"
+    ],
+    "units": [],
+    "museum_map": "mfah"
+  },
+  {
+    "id": "w-walters-2590",
+    "group_id": "Walters-25.90",
+    "title": "佛或耆那教胜者头像",
+    "title_original": "Head of Buddha or Jina",
+    "date": "约2世纪",
+    "date_range": [
+      100,
+      199
+    ],
+    "date_range_basis": "据馆藏或现场展签的约年与世纪范围筛选",
+    "material": "带斑点的粉红砂岩",
+    "dimensions": "27 × 23.3 × 19 厘米",
+    "accession": "25.90",
+    "collection_museum": "walters",
+    "private_collection": null,
+    "viewing_museum": "walters",
+    "place": "mathura",
+    "place_relation": "马图拉，佛教与耆那教造像参照。",
+    "findspot_known": false,
+    "photos": [
+      "eb-walters-head"
+    ],
+    "photo": "eb-walters-head",
+    "labels": [
+      "eb-walters-sign"
+    ],
+    "sources": [
+      "walters-25.90"
+    ],
+    "notes": [
+      "弯眉在鼻梁上方相接，长耳垂上没有耳饰。这些特征两种造像都有。头顶已残，难以判断原来有无肉髻，馆方保留了两种定名。"
+    ],
+    "units": [],
+    "museum_map": "walters"
+  },
+  {
+    "id": "w-oberlin-197471",
+    "group_id": "AMAM-1974.71",
+    "title": "灰泥佛首",
+    "title_original": "Head of a Buddha",
+    "date": "3—5世纪",
+    "date_range": [
+      200,
+      499
+    ],
+    "date_range_basis": "据馆藏或现场展签的约年与世纪范围筛选",
+    "material": "灰泥",
+    "dimensions": null,
+    "accession": "1974.71",
+    "collection_museum": "oberlin",
+    "private_collection": null,
+    "viewing_museum": "oberlin",
+    "place": "hadda",
+    "place_relation": "阿富汗犍陀罗地区，可能来自哈达。",
+    "findspot_known": false,
+    "photos": [
+      "eb-oberlin-head"
+    ],
+    "photo": "eb-oberlin-head",
+    "labels": [
+      "eb-oberlin-sign"
+    ],
+    "sources": [],
+    "notes": [
+      "额前的卷发排成几层小波浪，到了鬓角才收住。展签记为保罗·沃尔特（Paul F. Walter）赠。"
+    ],
+    "units": [],
+    "museum_map": "oberlin"
+  },
+  {
+    "id": "w-met-38599",
+    "group_id": "G1353",
+    "title": "鱼尾乐人纹横饰",
+    "title_original": "Architectural Frieze with Merman Playing Musical Instruments",
+    "date": "2—3世纪",
+    "date_range": [
+      100,
+      299
+    ],
+    "date_range_basis": "据馆藏或现场展签的约年与世纪范围筛选",
+    "material": "红砂岩",
+    "dimensions": "长 180.3，宽 22.9，高 12.7 厘米",
+    "accession": "1993.192a, b",
+    "collection_museum": "met",
+    "private_collection": null,
+    "viewing_museum": "met",
+    "place": "mathura",
+    "place_relation": "印度北方邦马图拉，建筑横饰。",
+    "findspot_known": false,
+    "photos": [
+      "1353"
+    ],
+    "photo": "1353",
+    "labels": [],
+    "sources": [
+      "met-38599"
+    ],
+    "notes": [
+      "一列乐人各自盘起两条鱼尾，手里的乐器却不同。中间有一道接缝，馆方将两段合为一件登记。"
+    ],
+    "units": [],
+    "museum_map": "met",
+    "frame": [
+      0,
+      28,
+      1702,
+      245
+    ],
+    "label_frame": [
+      426,
+      458,
+      188,
+      128
+    ],
+    "companion": "w1353"
+  },
+  {
+    "id": "w-met-38238",
+    "group_id": "Met-Andhra",
+    "title": "忉利天降下图塔鼓板",
+    "title_original": "Drum panel depicting a stupa with the Buddha’s descent from Trayastrimsa Heaven",
+    "date": "3世纪晚期",
+    "date_range": [
+      275,
+      299
+    ],
+    "date_range_basis": "据馆藏或现场展签的约年与世纪范围筛选",
+    "material": "石灰岩",
+    "dimensions": "121.9 × 75.6 × 17.1 厘米",
+    "accession": "28.31",
+    "collection_museum": "met",
+    "private_collection": null,
+    "viewing_museum": "met",
+    "place": "nagarjunakonda",
+    "place_relation": "龙树山第六号佛塔，塔鼓板。",
+    "findspot_known": true,
+    "photos": [
+      "eb-andhra"
+    ],
+    "photo": "eb-andhra",
+    "labels": [],
+    "sources": [
+      "met-38238"
+    ],
+    "notes": [
+      "塔鼓板上又刻了一座佛塔。门前的佛举起右手，两边有人跪迎。沿着中轴往上看，可以一直看到塔顶垂下的长带。"
+    ],
+    "units": [],
+    "museum_map": "met",
+    "frame": [
+      292,
+      238,
+      538,
+      705
+    ]
+  },
+  {
+    "id": "w-met-38239",
+    "group_id": "Met-Andhra",
+    "title": "逾城出家与魔王诱惑图塔鼓板",
+    "title_original": "Drum panel with scenes of the Great Departure and Temptation of the Buddha",
+    "date": "3世纪上半叶",
+    "date_range": [
+      200,
+      249
+    ],
+    "date_range_basis": "据馆藏或现场展签的约年与世纪范围筛选",
+    "material": "石灰岩",
+    "dimensions": "144.2 × 92.1 × 15.2 厘米",
+    "accession": "28.105",
+    "collection_museum": "met",
+    "private_collection": null,
+    "viewing_museum": "met",
+    "place": "nagarjunakonda",
+    "place_relation": "安得拉地区龙树山，塔鼓板。",
+    "findspot_known": true,
+    "photos": [
+      "eb-andhra"
+    ],
+    "photo": "eb-andhra",
+    "labels": [],
+    "sources": [
+      "met-38239"
+    ],
+    "notes": [
+      "从下往上读。下层，太子骑马离开王城，马蹄下有人伸手相托。上层，魔王的随从挤在佛陀身前。"
+    ],
+    "units": [],
+    "museum_map": "met",
+    "frame": [
+      801,
+      152,
+      592,
+      792
+    ]
+  },
+  {
+    "id": "w-met-38240",
+    "group_id": "Met-Andhra",
+    "title": "难陀皈依与受戒",
+    "title_original": "The Conversion and Ordination of Nanda",
+    "date": "3世纪",
+    "date_range": [
+      200,
+      299
+    ],
+    "date_range_basis": "据馆藏或现场展签的约年与世纪范围筛选",
+    "material": "石灰岩",
+    "dimensions": "27.9 × 227.3 × 17 厘米",
+    "accession": "30.29",
+    "collection_museum": "met",
+    "private_collection": null,
+    "viewing_museum": "met",
+    "place": "andhra",
+    "place_relation": "安得拉地区戈利（Goli）。",
+    "findspot_known": false,
+    "photos": [
+      "eb-andhra"
+    ],
+    "photo": "eb-andhra",
+    "labels": [],
+    "sources": [
+      "met-38240"
+    ],
+    "notes": [
+      "长板讲述佛陀的异母弟难陀出家的故事。横着看过去，几根细柱把人物分成几场，端坐说法的佛反复出现。"
+    ],
+    "units": [],
+    "museum_map": "met",
+    "frame": [
+      112,
+      929,
+      1439,
+      243
+    ]
+  },
+  {
+    "id": "w-met-75200",
+    "group_id": "Met-Andhra",
+    "title": "法轮柱浮雕",
+    "title_original": "Dharma-wheel pilaster (dharmacakrastambha)",
+    "date": "约3世纪初",
+    "date_range": [
+      200,
+      224
+    ],
+    "date_range_basis": "据馆藏或现场展签的约年与世纪范围筛选",
+    "material": "石灰岩",
+    "dimensions": "39.4 × 24.1 × 8.6 厘米",
+    "accession": "2008.503",
+    "collection_museum": "met",
+    "private_collection": null,
+    "viewing_museum": "met",
+    "place": "andhra",
+    "place_relation": "安得拉地区，可能来自克里希纳县 Ghantasala。",
+    "findspot_known": false,
+    "photos": [
+      "eb-andhra"
+    ],
+    "photo": "eb-andhra",
+    "labels": [],
+    "sources": [
+      "met-75200"
+    ],
+    "notes": [
+      "法轮下方，两只狮子伏在阶梯状柱头上。照片左缘只收进了这件浮雕的一部分。"
+    ],
+    "units": [],
+    "museum_map": "met",
+    "frame": [
+      0,
+      534,
+      202,
+      301
+    ]
+  },
+  {
+    "id": "w-met-38241",
+    "group_id": "Met-Andhra",
+    "title": "持拂龙族侍者",
+    "title_original": "Naga attendant holding a fly whisk",
+    "date": "约3世纪",
+    "date_range": [
+      200,
+      299
+    ],
+    "date_range_basis": "据馆藏或现场展签的约年与世纪范围筛选",
+    "material": "石灰岩",
+    "dimensions": "92.1 × 22.5 × 8.6 厘米",
+    "accession": "33.25",
+    "collection_museum": "met",
+    "private_collection": null,
+    "viewing_museum": "met",
+    "place": "andhra",
+    "place_relation": "安得拉地区，可能来自戈利（Goli）。",
+    "findspot_known": false,
+    "photos": [
+      "eb-andhra"
+    ],
+    "photo": "eb-andhra",
+    "labels": [],
+    "sources": [
+      "met-38241"
+    ],
+    "notes": [
+      "侍者举起持拂的右手。细看头顶，几条眼镜蛇张开颈部，围在发髻后面。"
+    ],
+    "units": [],
+    "museum_map": "met",
+    "frame": [
+      1499,
+      552,
+      203,
+      531
+    ]
   }
 ]

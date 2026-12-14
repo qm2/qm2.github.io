@@ -1079,54 +1079,6 @@
     "original": "images/originals/Image_20261101231741_1371_19.jpg",
     "sha256": "3d420a79ad705d46c66ab36085bcd4e7674d33fee6339f608a3a2e26de086442"
   },
-  "1372": {
-    "width": 1702,
-    "height": 1276,
-    "variants": [
-      {
-        "path": "images/1372-400.webp",
-        "width": 400,
-        "height": 300
-      },
-      {
-        "path": "images/1372-900.webp",
-        "width": 900,
-        "height": 675
-      },
-      {
-        "path": "images/1372-1600.webp",
-        "width": 1600,
-        "height": 1200
-      }
-    ],
-    "full": "images/1372-full.webp",
-    "original": "images/originals/Image_20261101231741_1372_19.jpg",
-    "sha256": "7279577fa1b230b29cb41672359a53498b1b70d5782e31985431c8e715a255d6"
-  },
-  "1373": {
-    "width": 1702,
-    "height": 1276,
-    "variants": [
-      {
-        "path": "images/1373-400.webp",
-        "width": 400,
-        "height": 300
-      },
-      {
-        "path": "images/1373-900.webp",
-        "width": 900,
-        "height": 675
-      },
-      {
-        "path": "images/1373-1600.webp",
-        "width": 1600,
-        "height": 1200
-      }
-    ],
-    "full": "images/1373-full.webp",
-    "original": "images/originals/Image_20261101231741_1373_19.jpg",
-    "sha256": "9ca2ed3c9a69627b89c78442f17ca8039b2558789da465fdcf526f75f7ddab69"
-  },
   "1376": {
     "width": 1280,
     "height": 1707,
@@ -3639,6 +3591,230 @@
     "full": "images/N08-full.webp",
     "original": "images/originals/49585e9774e1141fb995c4b819c14d15.jpg",
     "sha256": "7f27a6b1a6d0505566e1df48626c8efa9cfdbcd82757a49ef0e79cbc11ba56a7"
+  },
+  "eb-andhra": {
+    "width": 1702,
+    "height": 1276,
+    "variants": [
+      {
+        "path": "https://images.mertonmuseum.com/museum-notes/early-buddhist-art/images/dec26/eb-andhra-4977dfec57c4.webp",
+        "width": 1702,
+        "height": 1276
+      }
+    ],
+    "full": "https://images.mertonmuseum.com/museum-notes/early-buddhist-art/images/dec26/eb-andhra-4977dfec57c4.webp",
+    "original": "https://images.mertonmuseum.com/museum-notes/early-buddhist-art/images/dec26/eb-andhra-4977dfec57c4.webp",
+    "sha256": "4977dfec57c48b97fd41ca78edce350c11a982532fbc34f98fe0a2a57a2aee19"
+  },
+  "eb-hadda-buddha": {
+    "width": 960,
+    "height": 1280,
+    "variants": [
+      {
+        "path": "https://images.mertonmuseum.com/museum-notes/early-buddhist-art/images/eb-hadda-buddha-9636ee6a6217.webp",
+        "width": 960,
+        "height": 1280
+      }
+    ],
+    "full": "https://images.mertonmuseum.com/museum-notes/early-buddhist-art/images/eb-hadda-buddha-9636ee6a6217.webp",
+    "original": "https://images.mertonmuseum.com/museum-notes/early-buddhist-art/images/eb-hadda-buddha-9636ee6a6217.webp",
+    "sha256": "9636ee6a6217a4578d3d4a2d4d8f79a3dd0ae46867bede379c715a8db0c64ea4"
+  },
+  "eb-hadda-lay": {
+    "width": 1280,
+    "height": 1707,
+    "variants": [
+      {
+        "path": "https://images.mertonmuseum.com/museum-notes/early-buddhist-art/images/dec26/eb-hadda-lay-a6f5e1955e69.webp",
+        "width": 1280,
+        "height": 1707
+      }
+    ],
+    "full": "https://images.mertonmuseum.com/museum-notes/early-buddhist-art/images/dec26/eb-hadda-lay-a6f5e1955e69.webp",
+    "original": "https://images.mertonmuseum.com/museum-notes/early-buddhist-art/images/dec26/eb-hadda-lay-a6f5e1955e69.webp",
+    "sha256": "a6f5e1955e695fc3b0e5aa25041b356d82e38aefda92072012623c7f867ecfdb"
+  },
+  "eb-hadda-monk": {
+    "width": 1280,
+    "height": 1707,
+    "variants": [
+      {
+        "path": "https://images.mertonmuseum.com/museum-notes/early-buddhist-art/images/dec26/eb-hadda-monk-1ab08e698869.webp",
+        "width": 1280,
+        "height": 1707
+      }
+    ],
+    "full": "https://images.mertonmuseum.com/museum-notes/early-buddhist-art/images/dec26/eb-hadda-monk-1ab08e698869.webp",
+    "original": "https://images.mertonmuseum.com/museum-notes/early-buddhist-art/images/dec26/eb-hadda-monk-1ab08e698869.webp",
+    "sha256": "1ab08e698869287ce49cb515c51ed825a7b227e034d497c9927e23a3f2296812"
+  },
+  "eb-hadda-sign": {
+    "width": 1280,
+    "height": 1707,
+    "variants": [
+      {
+        "path": "https://images.mertonmuseum.com/museum-notes/early-buddhist-art/images/dec26/eb-hadda-sign-c5dc5d7f5088.webp",
+        "width": 1280,
+        "height": 1707
+      }
+    ],
+    "full": "https://images.mertonmuseum.com/museum-notes/early-buddhist-art/images/dec26/eb-hadda-sign-c5dc5d7f5088.webp",
+    "original": "https://images.mertonmuseum.com/museum-notes/early-buddhist-art/images/dec26/eb-hadda-sign-c5dc5d7f5088.webp",
+    "sha256": "c5dc5d7f50885004a51281c530a840c886f309752c55351d9298cbb8eb5818fc"
+  },
+  "eb-hadda-site": {
+    "width": 1707,
+    "height": 1280,
+    "variants": [
+      {
+        "path": "https://images.mertonmuseum.com/museum-notes/early-buddhist-art/images/dec26/eb-hadda-site-efdba0c833e0.webp",
+        "width": 1707,
+        "height": 1280
+      }
+    ],
+    "full": "https://images.mertonmuseum.com/museum-notes/early-buddhist-art/images/dec26/eb-hadda-site-efdba0c833e0.webp",
+    "original": "https://images.mertonmuseum.com/museum-notes/early-buddhist-art/images/dec26/eb-hadda-site-efdba0c833e0.webp",
+    "sha256": "efdba0c833e06a1e729c64cea09b49b18a0e89588c8b366c4698b1b1995e71f3"
+  },
+  "eb-maitreya": {
+    "width": 1280,
+    "height": 1707,
+    "variants": [
+      {
+        "path": "https://images.mertonmuseum.com/museum-notes/early-buddhist-art/images/dec26/eb-maitreya-2eba1b841df7.webp",
+        "width": 1280,
+        "height": 1707
+      }
+    ],
+    "full": "https://images.mertonmuseum.com/museum-notes/early-buddhist-art/images/dec26/eb-maitreya-2eba1b841df7.webp",
+    "original": "https://images.mertonmuseum.com/museum-notes/early-buddhist-art/images/dec26/eb-maitreya-2eba1b841df7.webp",
+    "sha256": "2eba1b841df78e44911fce959df7fe230741ba2b77ccffc30781b72b650b6d9e"
+  },
+  "eb-maitreya-sign": {
+    "width": 1280,
+    "height": 1707,
+    "variants": [
+      {
+        "path": "https://images.mertonmuseum.com/museum-notes/early-buddhist-art/images/dec26/eb-maitreya-sign-09acc11bad13.webp",
+        "width": 1280,
+        "height": 1707
+      }
+    ],
+    "full": "https://images.mertonmuseum.com/museum-notes/early-buddhist-art/images/dec26/eb-maitreya-sign-09acc11bad13.webp",
+    "original": "https://images.mertonmuseum.com/museum-notes/early-buddhist-art/images/dec26/eb-maitreya-sign-09acc11bad13.webp",
+    "sha256": "09acc11bad130d20e05d5d601258c327badd7125ae30a3d8a1631539fea09938"
+  },
+  "eb-oberlin-head": {
+    "width": 960,
+    "height": 1280,
+    "variants": [
+      {
+        "path": "https://images.mertonmuseum.com/museum-notes/early-buddhist-art/images/dec26/eb-oberlin-head-172a0940906f.webp",
+        "width": 960,
+        "height": 1280
+      }
+    ],
+    "full": "https://images.mertonmuseum.com/museum-notes/early-buddhist-art/images/dec26/eb-oberlin-head-172a0940906f.webp",
+    "original": "https://images.mertonmuseum.com/museum-notes/early-buddhist-art/images/dec26/eb-oberlin-head-172a0940906f.webp",
+    "sha256": "172a0940906f167230a27929db3587754248660993609dcb9f9c8756b1a8b105"
+  },
+  "eb-oberlin-sign": {
+    "width": 1280,
+    "height": 1707,
+    "variants": [
+      {
+        "path": "https://images.mertonmuseum.com/museum-notes/early-buddhist-art/images/dec26/eb-oberlin-sign-7aa6f7e0d719.webp",
+        "width": 1280,
+        "height": 1707
+      }
+    ],
+    "full": "https://images.mertonmuseum.com/museum-notes/early-buddhist-art/images/dec26/eb-oberlin-sign-7aa6f7e0d719.webp",
+    "original": "https://images.mertonmuseum.com/museum-notes/early-buddhist-art/images/dec26/eb-oberlin-sign-7aa6f7e0d719.webp",
+    "sha256": "7aa6f7e0d719520c4b64a6c01e475f552567e59f82cb6b0276f606fafc540432"
+  },
+  "eb-patron": {
+    "width": 1280,
+    "height": 1707,
+    "variants": [
+      {
+        "path": "https://images.mertonmuseum.com/museum-notes/early-buddhist-art/images/dec26/eb-patron-bbad357052eb.webp",
+        "width": 1280,
+        "height": 1707
+      }
+    ],
+    "full": "https://images.mertonmuseum.com/museum-notes/early-buddhist-art/images/dec26/eb-patron-bbad357052eb.webp",
+    "original": "https://images.mertonmuseum.com/museum-notes/early-buddhist-art/images/dec26/eb-patron-bbad357052eb.webp",
+    "sha256": "bbad357052eb2ca279821d01fb50e3812dcd2164ff9c178bf96e685440d2cace"
+  },
+  "eb-patron-sign": {
+    "width": 1280,
+    "height": 1707,
+    "variants": [
+      {
+        "path": "https://images.mertonmuseum.com/museum-notes/early-buddhist-art/images/dec26/eb-patron-sign-da8c607ba9a5.webp",
+        "width": 1280,
+        "height": 1707
+      }
+    ],
+    "full": "https://images.mertonmuseum.com/museum-notes/early-buddhist-art/images/dec26/eb-patron-sign-da8c607ba9a5.webp",
+    "original": "https://images.mertonmuseum.com/museum-notes/early-buddhist-art/images/dec26/eb-patron-sign-da8c607ba9a5.webp",
+    "sha256": "da8c607ba9a5cc7be9e40a13b73efabdc0b3fa2d0e420be0a333eb05f5842b7f"
+  },
+  "eb-walters-head": {
+    "width": 1280,
+    "height": 1707,
+    "variants": [
+      {
+        "path": "https://images.mertonmuseum.com/museum-notes/early-buddhist-art/images/dec26/eb-walters-head-97e7d125b204.webp",
+        "width": 1280,
+        "height": 1707
+      }
+    ],
+    "full": "https://images.mertonmuseum.com/museum-notes/early-buddhist-art/images/dec26/eb-walters-head-97e7d125b204.webp",
+    "original": "https://images.mertonmuseum.com/museum-notes/early-buddhist-art/images/dec26/eb-walters-head-97e7d125b204.webp",
+    "sha256": "97e7d125b20486d09a2d177a4d76a01cbeccce837fff07a3c7ff6a91ff19eece"
+  },
+  "eb-walters-sign": {
+    "width": 1280,
+    "height": 1707,
+    "variants": [
+      {
+        "path": "https://images.mertonmuseum.com/museum-notes/early-buddhist-art/images/dec26/eb-walters-sign-8e33145d43b4.webp",
+        "width": 1280,
+        "height": 1707
+      }
+    ],
+    "full": "https://images.mertonmuseum.com/museum-notes/early-buddhist-art/images/dec26/eb-walters-sign-8e33145d43b4.webp",
+    "original": "https://images.mertonmuseum.com/museum-notes/early-buddhist-art/images/dec26/eb-walters-sign-8e33145d43b4.webp",
+    "sha256": "8e33145d43b49e867197f416ba80eaf2c8ba97a3fd64dfe19b37cb98c9828806"
+  },
+  "eb-yakshi": {
+    "width": 1280,
+    "height": 1707,
+    "variants": [
+      {
+        "path": "https://images.mertonmuseum.com/museum-notes/early-buddhist-art/images/dec26/eb-yakshi-7df5a184bbb1.webp",
+        "width": 1280,
+        "height": 1707
+      }
+    ],
+    "full": "https://images.mertonmuseum.com/museum-notes/early-buddhist-art/images/dec26/eb-yakshi-7df5a184bbb1.webp",
+    "original": "https://images.mertonmuseum.com/museum-notes/early-buddhist-art/images/dec26/eb-yakshi-7df5a184bbb1.webp",
+    "sha256": "7df5a184bbb10b8ae6b8d03ebd6fb73348cc2a4d2a24741726e07100864ffbb0"
+  },
+  "eb-yakshi-sign": {
+    "width": 1702,
+    "height": 1276,
+    "variants": [
+      {
+        "path": "https://images.mertonmuseum.com/museum-notes/early-buddhist-art/images/eb-yakshi-sign-a3a31c4a7a95.webp",
+        "width": 1702,
+        "height": 1276
+      }
+    ],
+    "full": "https://images.mertonmuseum.com/museum-notes/early-buddhist-art/images/eb-yakshi-sign-a3a31c4a7a95.webp",
+    "original": "https://images.mertonmuseum.com/museum-notes/early-buddhist-art/images/eb-yakshi-sign-a3a31c4a7a95.webp",
+    "sha256": "a3a31c4a7a958690ab038244b41cfc57981173b0f2203fef9266ae57c887c80d"
   },
   "w1371-buddha-crop": {
     "width": 629,

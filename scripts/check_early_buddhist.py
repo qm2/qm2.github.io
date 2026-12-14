@@ -8,7 +8,7 @@ from museum_assets import sama_media
 ROOT=Path(__file__).resolve().parents[1];B=ROOT/'museum-notes/early-buddhist-art'
 read=lambda f:json.loads((B/'data'/f).read_text())
 works=read('works.json');by={w['id']:w for w in works};units=read('readings.json');photos=read('photos.json');geo=read('map.json');deriv=read('derivatives.json')
-assert len(works)==len(by)==76 and len(units)==18 and len(photos)==162
+assert len(works)==len(by)==87 and len(units)==18 and len(photos)==178
 assert len({w['id'] for w in works if w['accession']=='1979.6'})==1
 assert len({w['id'] for w in works if w['accession']=='45-15'})==1
 assert by['w1343']['photos']==['1343','1464']
@@ -23,7 +23,15 @@ assert [by['w1382-'+str(i)]['accession'] for i in range(1,4)]==['1930.328.1','19
 assert by['w1417']['accession']=='F1994.17' and by['w1405']['accession']=='25.266' and by['w1451']['accession']=='44-13'
 used={n for w in works for n in w['photos']+w['labels']}
 assert not used.intersection({'1347','1348','1438','1439','1453'})
+remote={p['asset_id']:p for p in photos if p.get('web_url')}
+assert len(remote)==16 and remote.keys()<=used
 for p in photos:
+ if p.get('web_url'):
+  assert p['web_url'].startswith('https://images.mertonmuseum.com/museum-notes/early-buddhist-art/images/')
+  assert p['sha256'][:12] in p['web_url']
+  m=deriv[p['asset_id']]
+  assert (p['sha256'],p['width'],p['height'],p['web_url'])==(m['sha256'],m['width'],m['height'],m['full'])
+  continue
  if p.get('remote_asset'):
   assert p['sha256']==sama_media()[p['remote_asset']]['sha256']; continue
  if p['asset_id'] in used:
@@ -32,7 +40,8 @@ for n,m in deriv.items():
  for v in m['variants']:
   assert v['width']<=m['width']
   if v['path'].startswith('https://'):
-   assert m==sama_media()[n]
+   if n in remote:assert v['path']==remote[n]['web_url']
+   else:assert m==sama_media()[n]
   else: assert Image.open(B/v['path']).size==(v['width'],v['height'])
 for w in works:
  assert w['date_range'] is None or w['date_range'][0]<=w['date_range'][1]
@@ -59,7 +68,24 @@ for f in rivers['features']:
   assert len(line)>1 and all(60<lon<92 and 9<lat<41 for lon,lat in line)
 home=(B/'index.html').read_text();preface=read('introduction.json')['preface']
 themes=read('display.json')
-assert [t['id'] for t in themes]==['gandhara','mathura','gupta','stupa']
+assert [t['id'] for t in themes]==['bronzes','gandhara','mathura','gupta','stupa']
+assert themes[0]['groups'][0]['works']==['w1361','w1424','w1451','wn07']
+assert by['w1353']['accession']=='2016.701'
+assert '单件裁切' not in home and '裁剪' not in home
+assert {w['accession'] for w in works if w['photo']=='eb-andhra'}=={'28.31','28.105','30.29','33.25','2008.503'}
+for key,acc in [('monk','1967.41'),('lay','1967.40'),('buddha','1967.39')]:
+ w=by['w1371-'+key]
+ assert w['accession']==acc and w['photo']=='eb-hadda-'+key
+for w in works:
+ if w.get('companion'):
+  other=by[w['companion']]
+  assert other['companion']==w['id'] and other['photo']==w['photo']
+ for key in ('frame','label_frame'):
+  if key not in w:continue
+  x,y,width,height=w[key];m=deriv[w['photo']]
+  assert 0<=x<x+width<=m['width'] and 0<=y<y+height<=m['height']
+  name='focus-'+w['id']+('-label' if key=='label_frame' else '')
+  assert home.count('data-focus="'+name+'"')==1 and m['full']+'#'+name in home
 ordered=[wid for t in themes for g in t['groups'] for wid in g['works']]
 assert len(ordered)==len(set(ordered)) and set(ordered)==set(by)
 assert ordered==re.findall(r'data-work="([^"]+)"',home)
@@ -104,4 +130,4 @@ assert not errors,errors[:30]
 assert len(list(B.rglob('index.html')))==19
 for path in [ROOT/'museum-notes/index.html',ROOT/'museum-notes/south-asian-art/index.html']:
  assert path.read_text().count('<!-- early-buddhist-')==1
-print('PASS: 76 canonical records; 18 readings; original hashes; crop provenance; temporal and geographic distinctions; all 19 pages and local links.')
+print('PASS: 87 canonical records; 18 readings; original hashes; crop provenance; temporal and geographic distinctions; all 19 pages and local links.')

@@ -12,6 +12,10 @@ def build():
  used={n for w in works for n in w['photos']+w['labels']};manifest={}
  for n in sorted(used):
   p=photo_by[n]
+  if p.get('web_url'):
+   url=p['web_url']
+   manifest[n]={'width':p['width'],'height':p['height'],'variants':[{'path':url,'width':p['width'],'height':p['height']}],'full':url,'original':url,'sha256':p['sha256']}
+   continue
   if p.get('remote_asset'):
    manifest[n]=sama_media()[p['remote_asset']];continue
   src=B/'images/originals'/p['original_filename'];im=ImageOps.exif_transpose(Image.open(src)).convert('RGB')
@@ -46,9 +50,20 @@ def build():
  def img(n,alt,pre='',high=False,paired=False):
   m=manifest[n];v=m['variants'];ss=', '.join(asset_url(pre,x['path'])+' '+str(x['width'])+'w' for x in {x['width']:x for x in v}.values())
   sizes='(max-width: 680px) calc(100vw - 40px), (max-width: 1200px) 44vw, 520px' if paired else '(max-width: 680px) calc(100vw - 40px), (max-width: 1100px) 80vw, 780px'
-  return f'<img src="{asset_url(pre,v[1]["path"])}" srcset="{ss}" sizes="{sizes}" width="{m["width"]}" height="{m["height"]}" alt="{e(alt)}" decoding="async" '+('fetchpriority="high"' if high else 'loading="lazy"')+'>'
+  return f'<img src="{asset_url(pre,v[min(1,len(v)-1)]["path"])}" srcset="{ss}" sizes="{sizes}" width="{m["width"]}" height="{m["height"]}" alt="{e(alt)}" decoding="async" '+('fetchpriority="high"' if high else 'loading="lazy"')+'>'
  def figure(n,cap,pre='',high=False,cls='',alt=None):
   m=manifest[n];return f'<figure class="eb-figure {cls}" style="--ratio:{m["width"]/m["height"]:.5f};--native:{m["width"]}px"><a data-photo href="{asset_url(pre,m["full"])}" data-original="{asset_url(pre,m["original"])}" data-caption="{e(cap)}">{img(n,alt or cap,pre,high,cls in ("eb-plate","eb-cover"))}</a><figcaption>{e(cap)}</figcaption></figure>'
+ def framed_image(w,alt,label=False):
+  m=manifest[w['photo']]
+  x,y,width,height=w['label_frame' if label else 'frame']
+  key='focus-'+w['id']+('-label' if label else '')
+  url=m['full']
+  svg=(f'<svg class="eb-frame" style="--zoom-width:{width*2}px" data-focus="{key}" role="img" aria-label="{e(alt)}" width="{width}" height="{height}" viewBox="0 0 {width} {height}">'
+       f'<svg x="0" y="0" width="{width}" height="{height}" viewBox="{x} {y} {width} {height}" overflow="hidden">'
+       f'<image href="{url}" width="{m["width"]}" height="{m["height"]}"/></svg></svg>')
+  link=f'<a data-photo href="{url}#{key}" data-original="{url}" data-caption="{e(alt)}">'
+  if label:return link+'现场展签 ↗</a><span hidden>'+svg+'</span>'
+  return f'<figure class="eb-figure eb-plate" style="--ratio:{width/height:.6f};--native:{width}px">'+link+svg+'</a><figcaption>'+e(alt)+'</figcaption></figure>'
  def shell(title,body,depth=0):
   pre='../'*depth;note='../'*(depth+1)
   version='' if depth else '?v='+hashlib.sha256((B/'early-buddhist.css').read_bytes()+(B/'early-buddhist.js').read_bytes()).hexdigest()[:10]
@@ -99,7 +114,7 @@ def build():
    country='<g class="eb-country"><text x="60" y="45">阿富汗</text><text x="145" y="215">巴基斯坦</text><text x="390" y="350">印度</text><text x="70" y="420">阿拉伯海</text><text x="560" y="430">孟加拉湾</text></g>'
   else:
    # City-level callouts prevent the East Coast and Texas museum points from overlapping.
-   pos={'guimet':(825,55),'carlos':(440,270),'dma':(300,220),'met':(650,115),'cma':(455,55),'nmaa':(620,190),'walters':(650,245),'mfah':(350,330),'sam':(190,30),'pam':(175,105),'nelson':(335,135),'kimbell':(210,295),'homa':(72,370),'noma':(510,365),'sama':(210,380)}
+   pos={'guimet':(825,55),'carlos':(440,270),'dma':(300,220),'met':(650,115),'cma':(455,55),'oberlin':(362,97),'nmaa':(620,190),'walters':(650,245),'mfah':(350,330),'sam':(190,30),'pam':(175,105),'nelson':(335,135),'kimbell':(210,295),'homa':(72,370),'noma':(510,365),'sama':(210,380)}
    for m in geo['museums']:
     if not any(w['museum_map']==m['id'] for w in works):continue
     x,y=xy(*m['coordinate']);lx,ly=pos.get(m['id'],(x,y))
@@ -137,14 +152,13 @@ def build():
  <p class="eb-range">公元前 2 世纪至公元 6 世纪 · {len(works)} 件亲见作品</p></header>
  <div class="eb-preface"><p class="eb-personal-preface">{e(preface[0])}</p>
  <details><summary>读完小序</summary>{''.join('<p class="eb-personal-preface">'+e(p)+'</p>' for p in preface[1:])}</details></div>
- <nav class="eb-themes" aria-label="四个专题">{theme_links()}</nav>
+ <nav class="eb-themes" aria-label="五个专题">{theme_links()}</nav>
  <nav class="eb-tools" aria-label="查阅"><a href="#catalogue">亲见总目录</a><a href="#readings">{len(units)} 篇细读</a><a href="#places">地域与馆藏地图</a></nav></div>
  {figure(cover['photo'],cover['caption'],high=True,cls='eb-cover',alt=cover['alt'])}</div>'''
  def work_card(w,look):
   wid=w['id']
   n=w.get('catalogue_photo',w['photo'])
-  cropped=' · 单件裁切' if w.get('catalogue_photo') else ''
-  cap=caption(w)+((' · '+w['photo_caption']) if w.get('photo_caption') else '')+cropped
+  cap=caption(w)+((' · '+w['photo_caption']) if w.get('photo_caption') else '')
   title=w['title']
   # The two torsos already name their production centres.
   place=places[w['place']]['name_zh']
@@ -154,15 +168,21 @@ def build():
   if wid=='wn07':date+='（笈多以后）'
   line=' · '.join(x for x in [place if place not in title else '',date,w['material']] if x)
   item=f'<article id="{wid}" class="eb-work" data-work="{wid}"'+(' data-highlight' if look else '')+'>'
-  item+=figure(n,cap,cls='eb-plate',alt=collection(w)+'《'+title+'》'+cropped)
-  item+=f'<div class="eb-caption"><h3>{e(title)}</h3><p class="eb-note">{e(line)}{e(cropped)}</p><p class="eb-note">{e(collection(w))}</p>'
+  item+=framed_image(w,cap) if w.get('frame') else figure(n,cap,cls='eb-plate',alt=collection(w)+'《'+title+'》')
+  item+=f'<div class="eb-caption"><h3>{e(title)}</h3><p class="eb-note">{e(line)}</p><p class="eb-note">{e(collection(w))}</p>'
   if look:item+=f'<p class="eb-look">{e(look)}</p>'
-  item+='<details><summary>作品资料与展签</summary>'+facts(w)
+  if w.get('companion'):
+   other=by[w['companion']]
+   item+=f'<a class="eb-essay" href="#{other["id"]}">同框 · {e(other["title"])} →</a>'
+  heading='作品资料与展签' if w['labels'] or 'label_frame' in w else '作品资料与来源'
+  item+=f'<details><summary>{heading}</summary>'+facts(w)
   links=[]
   def view_link(photo,label):
    return f'<a data-photo href="{manifest[photo]["full"]}" data-original="{manifest[photo]["original"]}" data-caption="{e(title)} · {label}">{label} ↗</a>'
-  if cropped:links.append(view_link(w['photo'],'同框全景'))
-  others=[a for a in w['photos'] if a!=w['photo']]
+  if 'label_frame' in w:links.append(framed_image(w,title+' · 现场展签',label=True))
+  panorama=w['photo'] if w.get('frame') or w.get('catalogue_photo') else w.get('panorama')
+  if panorama:links.append(view_link(panorama,'同框全景'))
+  others=[a for a in w['photos'] if a not in (w['photo'],panorama)]
   for label,images in [('另摄',others),('现场展签',w['labels'])]:
    for i,a in enumerate(images,1):links.append(view_link(a,label+(str(i) if len(images)>1 else '')))
   links.append(f'<a href="#place-{w["place"]}">地域地图</a>')
@@ -177,18 +197,25 @@ def build():
   body+=f'''<section class="eb-theme" id="{tid}" aria-labelledby="{tid}-title"><span id="{tid}-all" class="eb-anchor"></span>
    <header><div><p class="eyebrow">{e(t['en'].upper())}</p><h2 id="{tid}-title">{e(t['title'])}</h2></div><a href="#top">回到页首 ↑</a></header>
    <p class="eb-lead">{e(t['lead'])}</p>
-   <nav class="eb-views" aria-label="{e(t['title'])}分类"><a class="eb-interactive" href="#{tid}">精选</a>'''
-  for g in t['groups']:
-   if g.get('id'):body+=f'<a href="#{tid}-{g["id"]}">{e(g["title"])}<small>{len(g["works"])}</small></a>'
-  body+=f'<a class="eb-interactive" href="#{tid}-all">全部<small>{count}</small></a>'
-  if tid=='mathura':
-   body+=f'<a class="eb-related" href="#place-mathura">跨期看马图拉<small>{sum(w["place"]=="mathura" for w in works)}</small> ↘</a>'
-  body+='</nav>'
+'''
+  if tid=='bronzes':
+   body+='<span class="eb-anchor" id="gandhara-bronzes"></span>'
+  else:
+   body+=f'<nav class="eb-views" aria-label="{e(t["title"])}分类"><a class="eb-interactive" href="#{tid}">精选</a>'
+   for g in t['groups']:
+    if g.get('id'):body+=f'<a href="#{tid}-{g["id"]}">{e(g["title"])}<small>{len(g["works"])}</small></a>'
+   body+=f'<a class="eb-interactive" href="#{tid}-all">全部<small>{count}</small></a>'
+   if tid=='mathura':
+    body+=f'<a class="eb-related" href="#place-mathura">跨期看马图拉<small>{sum(w["place"]=="mathura" for w in works)}</small> ↘</a>'
+   if tid in ('gandhara','gupta'):
+    body+='<a class="eb-related" href="#bronzes">早期金铜佛 ↑</a>'
+   body+='</nav>'
   for g in t['groups']:
    body+='<div class="eb-group">'
    if g.get('id'):body+=f'<h3 id="{tid}-{g["id"]}" class="eb-subtitle">{g["title"]}</h3>'
    body+='<div class="eb-grid compare-group">'+''.join(work_card(by[wid],t['highlights'].get(wid)) for wid in g['works'])+'</div></div>'
-  body+=f'<nav class="eb-more eb-interactive" aria-label="{e(t["title"])}浏览"><a href="#{tid}-all">查看全部 {count} 件</a><a href="#{tid}">收起，回到精选 ↑</a></nav></section>'
+  if tid!='bronzes':body+=f'<nav class="eb-more eb-interactive" aria-label="{e(t["title"])}浏览"><a href="#{tid}-all">查看全部 {count} 件</a><a href="#{tid}">收起，回到精选 ↑</a></nav>'
+  body+='</section>'
  body+='</div>'
  # Keep the original essay sequence and bookmarks in a compact index.
  body+=f'<details id="readings" class="eb-index"><summary>细读与札记 <small>{len(units)} 篇</small></summary><div>'
@@ -238,17 +265,18 @@ def build():
    article+='<section class="eb-section"><h2>相互参看</h2><div class="eb-plates compare-group">'
    for n in others:
     w=next(by[wid] for wid in r['works'] if by[wid]['photo']==n);cap=caption(w)
-    if n=='1371':cap='佛坐像、在家礼拜者与僧人 · 克利夫兰 · 三件分别登记'
     article+=figure(n,cap,pre)
    article+='</div></section>'
   if r['id']=='u17':article+='<div class="eb-table"><table><caption>三件躯干的材料与残高</caption><thead><tr><th>馆藏号</th><th>归属</th><th>材料</th><th>残高</th></tr></thead><tbody><tr><td>45-15</td><td>马图拉</td><td>杂色红砂岩</td><td>114.94厘米</td></tr><tr><td>39-19</td><td>鹿野苑</td><td>浅黄色砂岩</td><td>86.36厘米</td></tr><tr><td>1943.278</td><td>鹿野苑</td><td>砂岩</td><td>76.2厘米</td></tr></tbody></table></div>'
   article+='<section id="object-records" class="eb-section"><h2>本篇作品</h2>'
   for wid in r['works']:
    w=by[wid];article+=f'<details id="{wid}"><summary>{e(w["title"])} · {e(w["accession"] or collection(w))}</summary>'+facts(w,pre)+f'<p><a href="../#{wid}">在完整目录中查看 →</a> · <a href="../#place-{w["place"]}">地域关系 →</a></p>'
-   alt=[n for n in w['photos'] if n!=w['photo']]
+   alt=[n for n in w['photos'] if n!=w['photo'] and n!=w.get('panorama')]
    if alt:article+='<div class="eb-plates">'+''.join(figure(n,w['title']+' · 同件另一张现场照片',pre) for n in alt)+'</div>'
    article+='</details>'
   article+='</section>'
+  for n in dict.fromkeys(by[wid]['panorama'] for wid in r['works'] if by[wid].get('panorama')):
+   article+='<details><summary>同框全景</summary>'+figure(n,'克利夫兰 · 佛坐像与两位供养人',pre)+'</details>'
   labels={}
   for wid in r['works']:
    for n in by[wid]['labels']:labels.setdefault(n,[]).append(wid)
@@ -257,7 +285,7 @@ def build():
   article+='<nav class="eb-next" aria-label="前后细读">'+(f'<a href="../{units[idx-1]["id"]}/">← {e(units[idx-1]["title"])}</a>' if idx else '<a href="../">← 专题首页</a>')+(f'<a href="../{units[idx+1]["id"]}/">{e(units[idx+1]["title"])} →</a>' if idx+1<len(units) else '<a href="../#catalogue">完整目录 →</a>')+'</nav>'
   dest=B/r['id'];dest.mkdir(exist_ok=True);(dest/'index.html').write_text(shell(r['title'],article,1))
  # Marker-controlled entrances survive full builds and repeated focused builds.
- entry='<a class="issue-link" href="../early-buddhist-art/"><img src="../early-buddhist-art/images/'+cover['photo']+'-900.webp" width="'+str(manifest[cover['photo']]['width'])+'" height="'+str(manifest[cover['photo']]['height'])+'" alt="'+e(cover['alt'])+'" loading="lazy" style="object-fit:contain"><div><p class="eyebrow">EARLY BUDDHIST ART</p><h2>早期佛教艺术</h2><p>犍陀罗、马图拉、鹿野苑与早期佛塔，四组亲见作品。</p><p class="issue-meta">'+str(len(works))+' 件作品 · '+str(len(units))+' 篇细读 · 地域与馆藏地图</p><span class="text-link">走进这一辑 →</span></div></a>'
+ entry='<a class="issue-link" href="../early-buddhist-art/"><img src="../early-buddhist-art/images/'+cover['photo']+'-900.webp" width="'+str(manifest[cover['photo']]['width'])+'" height="'+str(manifest[cover['photo']]['height'])+'" alt="'+e(cover['alt'])+'" loading="lazy" style="object-fit:contain"><div><p class="eyebrow">EARLY BUDDHIST ART</p><h2>早期佛教艺术</h2><p>早期金铜佛、犍陀罗、马图拉、鹿野苑与早期佛塔。</p><p class="issue-meta">'+str(len(works))+' 件作品 · '+str(len(units))+' 篇细读 · 地域与馆藏地图</p><span class="text-link">走进这一辑 →</span></div></a>'
  parent=ROOT/'museum-notes/south-asian-art/index.html';s=re.sub(r'<!-- early-buddhist-entry -->.*?<!-- /early-buddhist-entry -->','',parent.read_text(),flags=re.S);anchor='<a class="issue-link" href="../khajuraho/">';assert anchor in s;s=s.replace(anchor,'<!-- early-buddhist-entry -->'+entry+'<!-- /early-buddhist-entry -->'+anchor,1);s=s.replace('从一片神庙，走近不同的形象与信仰。','从佛塔到神庙，走近不同的形象与信仰。');parent.write_text(s)
  home=ROOT/'museum-notes/index.html';s=re.sub(r'<!-- early-buddhist-home -->.*?<!-- /early-buddhist-home -->','',home.read_text(),flags=re.S);anchor='<!-- khajuraho-home -->';assert anchor in s;home.write_text(s.replace(anchor,'<!-- early-buddhist-home -->'+entry.replace('href="../early-buddhist-art/"','href="early-buddhist-art/"').replace('src="../early-buddhist-art/','src="early-buddhist-art/')+'<!-- /early-buddhist-home -->'+anchor,1))
  print(f'Built early Buddhist art: {len(works)} object records, {len(units)} reading pages, {len(used)} used photographs; original archive remains separate.')

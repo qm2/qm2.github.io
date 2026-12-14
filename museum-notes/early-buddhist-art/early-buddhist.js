@@ -12,6 +12,17 @@
     window.addEventListener('hashchange', openHash);
     return;
   }
+  // Reuse the very same viewport for a card, the map and the shared photo viewer.
+  const frames = new Map($$('.eb-frame').map(el => [el.dataset.focus, el]));
+  const large = $('#large-photo');
+  if (large && frames.size) {
+    new MutationObserver(() => {
+      const frame = frames.get(new URL(large.src).hash.slice(1));
+      $('#photo-stage .eb-frame')?.remove();
+      large.hidden = !!frame;
+      if (frame) large.after(frame.cloneNode(true));
+    }).observe(large, {attributes:true, attributeFilter:['src']});
+  }
   const {works, map} = JSON.parse(data.textContent), by = Object.fromEntries(works.map(w => [w.id, w]));
   const places = Object.fromEntries(map.places.map(p => [p.id, p]));
   const museums = Object.fromEntries(map.museums.map(m => [m.id, m]));
@@ -27,6 +38,10 @@
     const description = layer === 'ancient' ? p.description : selected === 'unlocated' ? '这些作品的现场展出地点尚未确认；已知的私人收藏名称见各件说明。' : '城市级参考位置。私人收藏与馆藏的关系见各件说明；这里不表示作品的古代产地。';
     const ws = works.filter(w => (layer === 'ancient' ? matchesPlace(w, selected) : (w.museum_map || 'unlocated') === selected) && matchesDate(w, $('#eb-period').value) && (!$('#eb-featured').checked || w.units.length));
     $('#eb-map-result').innerHTML = `<h3>${esc(title)}<small>${esc(p?.name_en || p?.city || '')}</small></h3><p>${esc(description)}</p><p class="eb-note">${ws.length} 条作品记录</p>` + (ws.length ? ws.map(w => `<a class="eb-mini" href="#${w.id}"><img src="${esc(w.thumbnail)}" alt="${esc(w.title)}" loading="lazy" width="95" height="105"><span>${esc(w.title)}<small>${esc(w.date)}<br>${esc(w.collection_display)}<br>${esc(w.place_relation)}</small></span></a>`).join('') : '<p>这个年代范围内暂无对应作品。可切换“全部年代”继续浏览。</p>');
+    $$('#eb-map-result .eb-mini').forEach(link => {
+      const frame = frames.get('focus-' + link.hash.slice(1));
+      if (frame) link.querySelector('img').replaceWith(frame.cloneNode(true));
+    });
     $('#eb-map-result').scrollTop = 0;
     $$('[data-map-layer]').forEach(el => el.hidden = el.dataset.mapLayer !== layer);
     $$('[data-layer]').forEach(el => el.setAttribute('aria-pressed', String(el.dataset.layer === layer)));
@@ -76,7 +91,11 @@
   // Each object occurs once. The overview, group views and searchable directory
   // change the visibility of the same cards, including their open notes.
   const views = new Map();
-  themes.forEach(theme => theme.querySelectorAll('.eb-views a:not(.eb-related)').forEach(a => views.set(a.hash.slice(1), theme)));
+  for (const theme of themes) {
+    views.set(theme.id, theme);
+    views.set(theme.id + '-all', theme);
+    theme.querySelectorAll('.eb-views a:not(.eb-related)').forEach(a => views.set(a.hash.slice(1), theme));
+  }
   function showGallery(view, values = start) {
     const catalogue = view === 'catalogue';
     gallery.dataset.view = view;
@@ -116,6 +135,7 @@
   const state = () => ({view:gallery.dataset.view, filters:queryValues(), layer, selected, y:scrollY,
     period:$('#eb-period').value, featured:$('#eb-featured').checked, resultY:$('#eb-map-result').scrollTop});
   function go(key, saved) {
+    if (key === 'gandhara-bronzes') key = 'bronzes';
     let target = document.getElementById(key);
     if (!target) return;
     let view = saved?.view || gallery.dataset.view || 'collection';

@@ -219,7 +219,7 @@
       ],
       "parent": null,
       "kind": "historical_region",
-      "description": "阿马拉瓦蒂、龙树山和 Gummadidurru：相近材料与不同建筑来历。"
+      "description": "沿克里希纳河看阿马拉瓦蒂、龙树山、Gummadidurru 与戈利（Goli）的石灰岩雕刻。"
     }
   ],
   "museums": [
@@ -390,6 +390,17 @@
       ],
       "coordinate_precision": "institution_navigation",
       "verify_before_precise_pin": false
+    },
+    {
+      "id": "oberlin",
+      "name_zh": "欧柏林学院艾伦纪念美术馆",
+      "city": "Oberlin",
+      "coordinate_precision": "approximate_city_or_campus_anchor",
+      "verify_before_precise_pin": true,
+      "coordinate": [
+        -82.22,
+        41.29
+      ]
     }
   ],
   "periods": [
