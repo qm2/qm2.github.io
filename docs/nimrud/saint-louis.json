@@ -1,0 +1,37 @@
+{
+  "source": ["圣路易斯美术馆 · Relief with Winged Genie", "https://www.slam.org/collection/objects/32225/"],
+  "insert_after": "nelson-40-17",
+  "group": "room-l",
+  "work": {
+    "id": "slam-186-1925",
+    "title": "圣树前的有翼精灵",
+    "original_title": "Relief with Winged Genie",
+    "museum": "圣路易斯美术馆",
+    "viewing_city": "圣路易斯",
+    "accession": "186:1925",
+    "date": "公元前883—859年",
+    "material": "雪花石（Alabaster）",
+    "dimensions": "高151.1 × 宽89.5厘米",
+    "original_room": "尼姆鲁德西北宫 L 室，馆方未列具体壁板号",
+    "marker": "L 室",
+    "object_count": 1,
+    "visit_date": null,
+    "photo": null,
+    "label": null,
+    "look": "精灵面向左方，举起锥形器物。另一手提着的桶，紧挨圣树下垂的枝叶。",
+    "notes": [
+      {
+        "text": "顺着树梢看过去，楔形文字从叶片间延伸到人物面前，又越过羽翼。馆方把这棵树解释为程式化的椰枣树，将精灵的仪式与国王治下的丰饶联系起来。",
+        "sources": ["slam"]
+      },
+      {
+        "text": "馆方将这件浮雕的出土地记为尼姆鲁德西北宫 L 室。它与纳尔逊藏的 L-10 同室，两位精灵的朝向相反。现有记录还不足以确定它们在墙上是否相邻。",
+        "sources": ["slam", "nelson"]
+      },
+      {
+        "text": "据圣路易斯美术馆的来源记录，莱亚德发掘后，浮雕由一位英国军官收藏，后来传给他的儿子。1925 年，美术馆从伦敦 Spink & Son 购入。纳尔逊的 L-10 则曾藏于圣路易斯商业图书馆，1940 年才转入纳尔逊。",
+        "sources": ["slam", "nelson"]
+      }
+    ]
+  }
+}

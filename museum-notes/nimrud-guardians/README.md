@@ -29,3 +29,11 @@ Added `kimbell-pair` (AP 1981.04 a,b) and `vatican-14990`, keeping the four earl
 Kimbell's Room L attribution is kept distinct from Nelson's L-10. For Vatican Inv.14990, the photographed label's Room L and Basello's 2019 I-04 reconstruction are both retained. The room connections and notes distinguish direct observation, museum records and scholarly reconstruction. See `docs/nimrud/kimbell-vatican-research.md` for sources actually read and unresolved material/dimension/provenance questions.
 
 The local figure helper keeps each caption the same width as its complete photograph. Cloud lightboxes load the original JPEG, not a small preview. Museum reading links and entry-city lists derive from the work records. `museum_assets.responsive_attributes` accepts inline variants while preserving the earlier shared SAMA manifest behavior.
+
+## Room catalogue, 2026-12-14
+
+Build this topic with `python3 scripts/build_nimrud.py`, then run `python3 scripts/check_nimrud.py`. The build updates the two entrances in place. Shared image markup now comes from `painting_layout.py` so a topic rebuild does not regenerate Chinese paintings.
+
+The order of the three sections and of the photographs within each is defined by `rooms[].works` in `data/works.json`. Each work ID belongs to one section. The final pair compares eagle heads without claiming a shared original wall. The S wall detail opens the existing SAMA panel photograph (2388). Keep the six original anchors and the separation of venue and collection. The comparison selectors, locations and counts are derived from published records. New detail photographs can be added as `details` entries with `photo` and `caption`.
+
+The museum record for SLAM 186:1925 is staged separately in `docs/nimrud/saint-louis.json` pending the visit. The object is from Room L. Its museum gallery number is not a slab number. After reviewing the visit photographs and label, copy the reviewed work and source (key `slam`) into the catalogue, set photo and label keys, and insert the ID after Nelson in `room-l`. Keep the Kimbell pair together. Confirm the new counts and check the Nelson and SLAM comparison. Leave visit dates unknown unless established.

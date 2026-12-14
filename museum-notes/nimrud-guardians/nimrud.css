@@ -1,19 +1,127 @@
-.nimrud-hero{display:grid;grid-template-columns:1fr 1fr;gap:70px;align-items:center;padding-block:45px 70px}.nimrud-hero h1{font-size:clamp(38px,4.8vw,66px);letter-spacing:.04em}.nimrud-hero p{max-width:500px}.nimrud-links{display:flex;gap:22px;flex-wrap:wrap;font-size:13px;margin-top:30px;color:var(--accent)}.nimrud-hero figure,.nimrud-work figure,.nimrud-compare figure{margin:0}.nimrud-hero .photo-open,.nimrud-work .photo-open,.nimrud-compare .photo-open{display:block}.nimrud-hero figcaption,.nimrud-work figcaption,.nimrud-compare figcaption{font-size:12px;color:var(--muted);margin:12px 0 18px}.nimrud-work{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:55px;border-top:1px solid var(--line);padding-block:40px 55px}.nimrud-notes h3{font-size:30px}.nimrud-original{font-family:Georgia,serif;color:var(--muted);font-size:14px}.nimrud-notes dl>div{grid-template-columns:66px 1fr}.nimrud-notes>p:not(.source):not(.nimrud-original){line-height:2;font-size:15px;margin-top:24px}.nimrud-background,.nimrud-compare,.nimrud-sources{border-top:1px solid var(--line);padding-block:42px}.nimrud-background>p,.nimrud-background h3,.nimrud-sources>p{max-width:850px}.nimrud-background h3{margin-top:36px}.nimrud-comparison-images,.nimrud-questions{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:28px;margin-top:30px}.nimrud-questions h3{font-size:23px}.nimrud-questions p{font-size:14px}.nimrud-sources{font-size:13px}.nimrud-sources li{margin-bottom:10px;overflow-wrap:anywhere}.nimrud-notes,.nimrud-images{min-width:0}.source{overflow-wrap:anywhere}.nimrud-images details figure{max-width:100%}@media(max-width:800px){.nimrud-hero{gap:30px}.nimrud-work{gap:30px}}@media(max-width:650px){.nimrud-hero,.nimrud-work,.nimrud-comparison-images,.nimrud-questions{grid-template-columns:1fr}.nimrud-hero{padding-block:30px 45px}.nimrud-work{padding-block:28px 40px}.nimrud-hero h1{font-size:42px}.nimrud-notes h3{font-size:27px}.nimrud-background,.nimrud-compare,.nimrud-sources{padding-block:30px}.nimrud-questions{gap:16px}.nimrud-comparison-images{gap:22px}}
+/* Keep the chamber and the two photographs in one field of view. */
+.ng-page { max-width: 1080px; }
+.ng-intro, .ng-grid, .ng-compare {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  column-gap: clamp(28px, 5vw, 80px);
+}
+.ng-intro {
+  grid-template-columns: 1.2fr 1fr;
+  align-items: center;
+  padding-block: 38px 32px;
+}
+.ng-intro .eyebrow { margin: 0 0 9px; }
+.ng-intro h1 { font-size: clamp(32px, 3.6vw, 50px); letter-spacing: .04em; margin: 0; }
+.ng-intro p { margin: 0; font-size: 14px; }
+.ng-intro .eyebrow { font-size: 11px; }
+.ng-intro .ng-meta { font-size: 12px; margin-top: 9px; color: var(--muted); }
+.ng-page a { text-decoration: none; }
+.ng-page a:hover { color: var(--accent); text-decoration: underline; }
+#collection, .ng-nav, .ng-cities nav { display: flex; align-items: center; flex-wrap: wrap; }
+#collection { justify-content: space-between; border-block: 1px solid var(--line); }
+.ng-nav, .ng-cities nav { gap: 0 clamp(20px, 3vw, 42px); }
+.ng-nav a, .ng-cities a { padding: 12px 0; font-size: 13px; }
+.ng-nav a:nth-child(4) { color: var(--accent); }
+.ng-cities { position: relative; border: 0; }
+.ng-cities nav {
+  position: absolute;
+  z-index: 1;
+  right: 0;
+  width: max-content;
+  max-width: 90vw;
+  padding: 5px 20px;
+  background: var(--paper);
+  border: 1px solid var(--line);
+}
+.ng-page summary { align-items: center; font-size: 13px; }
+.ng-page summary span::after { content: '＋'; font: 17px var(--sans); }
+.ng-page details[open] > summary span::after { content: '−'; }
+.ng-group { padding-block: 36px 48px; }
+.ng-group + .ng-group { border-top: 1px solid var(--line); }
+.ng-group header { display: flex; align-items: baseline; justify-content: space-between; gap: 8px 26px; flex-wrap: wrap; margin-bottom: 22px; }
+.ng-group h2 { font-size: 25px; margin: 0; letter-spacing: .04em; }
+.ng-group h2 span { font-size: 18px; color: var(--accent); margin-right: 18px; padding-right: 18px; border-right: 1px solid var(--line); }
+.ng-group header p { margin: 0; font-size: 13px; color: var(--muted); }
+.ng-group header a, .ng-compare figcaption a { display: inline-block; color: var(--accent); text-decoration: underline; }
+.ng-grid { align-items: start; row-gap: 36px; }
+.nimrud-work { min-width: 0; }
+.nimrud-work:target .ng-place { color: var(--accent); }
+.ng-photo, .ng-compare figure > a {
+  --photo-height: min(52vw, 57vh, 600px);
+  height: var(--photo-height);
+  display: grid;
+  align-items: center;
+}
+.ng-photo a, .ng-label a, .ng-notes .photo-open { display: block; cursor: zoom-in; }
+.ng-compare .photo-open { cursor: zoom-in; }
 
-/* Keep the related palace panels large enough to compare. */
-@media(min-width:651px){.nimrud-comparison-images{grid-template-columns:repeat(2,minmax(0,1fr))}}
-/* A photograph and its caption share the same measured width. */
-.nimrud-hero .nimrud-figure,.nimrud-work .nimrud-figure,.nimrud-compare .nimrud-figure{width:min(100%,calc(65vh * var(--photo-ratio)));max-width:100%;margin-inline:auto}
-.nimrud-work-index{display:flex;flex-wrap:wrap;gap:10px 24px;font-size:14px;margin:20px 0 32px;color:var(--accent)}
-.nimrud-collection-note{font-size:14px;color:var(--muted);max-width:740px}
-.nimrud-rooms{border-top:1px solid var(--line);padding-block:42px}
-.nimrud-room-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:30px;margin-top:26px}
-.nimrud-room-grid h3{font-size:22px;line-height:1.5}
-.nimrud-room-grid p{font-size:14px;line-height:1.9}
-.nimrud-room-grid .source{font-size:12px}
-.nimrud-research{margin-top:24px;font-size:13px;line-height:1.9}
-.nimrud-research summary{cursor:pointer}
-.nimrud-research p{margin-top:18px}
-.nimrud-room-links{color:var(--accent)}
-.nimrud-work,.nimrud-rooms{scroll-margin-top:25px}
-@media(max-width:800px){.nimrud-room-grid{grid-template-columns:1fr;gap:20px}.nimrud-rooms{padding-block:30px}}
+.ng-caption { margin-top: 18px; }
+.ng-place { font-size: 12px; margin: 0 0 4px; color: var(--muted); }
+.ng-place span { color: var(--accent); letter-spacing: .05em; margin-right: 15px; }
+.ng-caption h3 { font-size: 23px; margin: 0; letter-spacing: .02em; }
+.ng-look { font-size: 14px; margin: 8px 0 16px; min-height: 3.7em; }
+.ng-english { margin-top: 0; font: 16px/1.5 Georgia, serif; color: var(--muted); }
+.ng-notes, .ng-reading { font-size: 14px; line-height: 1.95; }
+.ng-notes dl > div { grid-template-columns: 4em 1fr; }
+.ng-notes dl { border-bottom: 1px solid var(--line); padding-bottom: 9px; }
+.ng-notes h4 { margin: 24px 0 0; font-size: 15px; }
+.ng-notes .source, .ng-reading .source { font-size: 12px !important; }
+.ng-page .source a, .ng-reading li a { text-decoration: underline; overflow-wrap: anywhere; }
+.ng-label { border-bottom: 1px solid var(--line); color: var(--muted); font-size: 13px; }
+.ng-label a { margin-bottom: 18px; }
+.ng-reading { border-bottom: 1px solid var(--line); margin-bottom: 70px; }
+.ng-reading summary { font: 22px/1.5 var(--serif); padding-block: 20px; color: var(--ink); }
+.ng-reading summary:hover, .ng-reading details[open] > summary { color: var(--accent); }
+.ng-reading details[open] { padding-bottom: 24px; }
+.ng-reading p, .ng-reading ul { max-width: 54em; }
+.ng-reading h3 { margin-top: 30px; font-size: 18px; }
+.ng-reading li { margin: 6px 0; font-size: 13px; }
+.ng-reading b { color: var(--accent); font-weight: 500; padding-right: 16px; }
+.ng-compare select {
+  width: 100%;
+  max-width: 100%;
+  background: transparent;
+  font: inherit;
+  color: var(--ink);
+  text-overflow: ellipsis;
+  border: 1px solid var(--line);
+  padding: 9px;
+  margin-bottom: 18px;
+}
+.ng-compare figure { margin: 0; }
+.ng-compare figcaption, .ng-scale { font-size: 13px; color: var(--muted); margin: 14px 0; }
+@media (min-width: 701px) {
+  .ng-grid .nimrud-work:last-child:nth-child(odd) { grid-column: 1/-1; width: min(100%, 780px); justify-self: center; }
+  .ng-grid .nimrud-work:last-child:nth-child(odd) .ng-look { min-height: 0; }
+}
+@media (max-width: 960px) {
+  .ng-intro { grid-template-columns: 1fr; padding-block: 28px 24px; gap: 12px; }
+  .ng-nav, .ng-cities nav { column-gap: 20px; }
+}
+@media (max-width: 700px) {
+  .ng-grid { grid-template-columns: 1fr; row-gap: 32px; }
+  .ng-page .breadcrumbs { padding-top: 14px; }
+  .ng-intro .eyebrow { margin-bottom: 6px; }
+  .ng-nav a[href="#background"], .ng-nav a[href="#sources"] { display: none; }
+  .ng-intro h1 { font-size: clamp(25px, 7.6vw, 38px); }
+  .ng-intro { gap: 10px; padding-block: 15px; }
+  .ng-intro .ng-meta { font-size: 11px; margin-top: 5px; }
+  .ng-nav { gap: 0 clamp(14px, 5vw, 26px); }
+  .ng-nav a, .ng-cities a { padding: 9px 0; font-size: 12px; }
+  .ng-cities summary { font-size: 12px; padding: 8px 0; }
+  .ng-cities nav { width: calc(100vw - 36px); max-width: none; padding: 4px 14px; }
+  .ng-group { padding-block: 20px 36px; }
+  .ng-group header { margin-bottom: 15px; }
+  .ng-group h2 { font-size: 22px; }
+  .ng-group h2 span { font-size: 16px; padding-right: 12px; margin-right: 12px; }
+  .ng-photo { height: auto; --photo-height: 68vh; }
+  .ng-caption { margin-top: 13px; }
+  .ng-caption h3 { font-size: 21px; }
+  .ng-look { min-height: 0; }
+  .ng-compare { column-gap: 12px; }
+  .ng-compare select { font-size: 13px; padding: 10px 4px; }
+  .ng-compare figcaption { font-size: 12px; }
+  .ng-compare figure > a { --photo-height: 58vw; }
+  .ng-reading summary { font-size: 19px; padding-block: 16px; }
+}
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
