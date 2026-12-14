@@ -1,5 +1,5 @@
 {
-  "mode": "verify",
+  "mode": "publish",
   "images": [
     {
       "key": "museum-notes/r2-check/images/c90cff659645.webp",
@@ -9,5 +9,5 @@
       "blob": "7e7229eb635107465eabdb80b947cc21c080b28f"
     }
   ],
-  "batch_id": "verify-03"
+  "batch_id": "r2-live-smoke-01"
 }
