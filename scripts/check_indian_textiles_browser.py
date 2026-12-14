@@ -76,8 +76,10 @@ def check(page, width):
     assert visible() == featured and page.locator('#study-maa-dancers').is_visible()
     page.go_forward()
     assert page.locator('#study-maa-leaves').is_visible()
-    page.goto(URL + '#patola')
-    assert visible() == complete
+    for slug in ('kantha-leaves', 'patola'):
+        page.goto(URL + '#' + slug)
+        assert visible() == (featured if slug in featured else complete)
+        assert page.locator('#study-' + slug).is_visible()
     page.locator('#study-patola summary').click()
     for sign in page.locator('#study-patola .labels a').all():
         sign.click()
@@ -88,6 +90,8 @@ def check(page, width):
     assert page.locator('#study-patola').is_visible()
     assert page.locator('#patola').bounding_box()['y'] < 60
     fits()
+    page.goto(URL + '?view=all#patola')
+    assert visible() == complete and page.locator('#study-patola').is_visible()
     for slug in complete:
         item = public[slug]
         button = page.locator('#' + slug + ' button')
