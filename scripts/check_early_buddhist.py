@@ -68,8 +68,12 @@ for f in rivers['features']:
   assert len(line)>1 and all(60<lon<92 and 9<lat<41 for lon,lat in line)
 home=(B/'index.html').read_text();preface=read('introduction.json')['preface']
 themes=read('display.json')
-assert [t['id'] for t in themes]==['bronzes','gandhara','mathura','gupta','stupa']
-assert themes[0]['groups'][0]['works']==['w1361','w1424','w1451','wn07']
+assert [t['id'] for t in themes]==['gandhara','mathura','gupta','stupa','bronzes']
+galleries={t['id']:t for t in themes}
+for tid,ids in [('mathura',['w1458','w1397','w1327','w1454']),('stupa',['w1419','w1420','w1432','w1434'])]:
+ t=galleries[tid]
+ assert t['groups'][0]['works'][:4]==ids and set(t['highlights'])==set(ids)
+assert galleries['bronzes']['groups'][0]['works']==['w1361','w1424','w1451','wn07']
 assert by['w1353']['accession']=='2016.701'
 assert '单件裁切' not in home and '裁剪' not in home
 assert {w['accession'] for w in works if w['photo']=='eb-andhra'}=={'28.31','28.105','30.29','33.25','2008.503'}
@@ -94,6 +98,14 @@ for t in themes:
  members=[wid for g in t['groups'] for wid in g['works']]
  assert t['highlights'] and set(t['highlights'])<=set(members)
  assert all(t['highlights'].values())
+ for group in t['groups']:
+  seen_crop=False
+  for wid in group['works']:
+   w=by[wid]
+   cropped='frame' in w or 'source_photo' in deriv[w.get('catalogue_photo',w['photo'])]
+   assert not (cropped and wid in t['highlights']),wid
+   assert not seen_crop or cropped, f"Keep cropped views at the end of each group: {wid}"
+   seen_crop=cropped
  assert f'id="{t["id"]}-all"' in home
 assert set(re.findall(r'data-work="([^"]+)" data-highlight',home))=={wid for t in themes for wid in t['highlights']}
 assert all(f'id="reading-{u["id"]}"' in home for u in units)

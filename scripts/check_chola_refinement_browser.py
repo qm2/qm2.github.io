@@ -3,6 +3,7 @@ from pathlib import Path
 import sys,json
 D=Path(__file__).resolve().parents[1]/'museum-notes/chola-bronzes/data'
 gallery=json.loads((D/'gallery.json').read_text())
+media=json.loads((D/'media.json').read_text())
 by={w['id']:w for w in json.loads((D/'catalogue.json').read_text())}
 O=Path('/tmp/chola-refinement');O.mkdir(exist_ok=True)
 url=(sys.argv[1] if len(sys.argv)>1 else 'http://127.0.0.1:8765')+'/museum-notes/chola-bronzes/'
@@ -56,9 +57,12 @@ with sync_playwright() as p:
    key='c06' if slug=='nataraja' else 'c05'
    count=len(f['works'])+len(f['compare'])
    page.goto(url)
-   assert str(by[f['cover']]['photo']) in page.locator('.cb-portals a[href$="/'+slug+'/"] img').get_attribute('src')
+   photo=f.get('cover_photo',by[f['cover']]['photo'])
+   variants=media[str(photo)]['variants']
+   assert variants[0]['url']==page.locator('.cb-portals a[href$="/'+slug+'/"] img').get_attribute('src')
    page.locator('.cb-portals a[href$="/'+slug+'/"]').click()
    page.wait_for_url(url+slug+'/')
+   assert page.locator('#collection .cb-portrait img').first.get_attribute('src')==variants[min(1,len(variants)-1)]['url']
    assert units.count()==count
    for g in page.locator('.cb-gallery').all():
     assert g.evaluate("""(grid,n)=>{

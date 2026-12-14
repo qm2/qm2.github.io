@@ -66,6 +66,13 @@ for f in gallery['features']:
  assert len(set(ids))==len(ids) and set(ids)<=by.keys()
  assert all(by[k]['group']=='core' for k in f['works'])
  page=(BASE/f['slug']/'index.html').read_text()
+ cover=by[f['cover']]
+ photo=f.get('cover_photo',cover['photo'])
+ assert cover['id']==f['works'][0] and photo in cover['photos']
+ assert '<meta property="og:image" content="'+media[str(photo)]['variants'][-1]['url']+'">' in page
+ if f['slug']=='parvati':
+  assert 'c20' not in ids and '3352-' not in page and 'c14' in f['compare']
+  assert photo=='mfah-2007.1295-03'
  assert re.findall(r'<article class="object-card cb-work" id="([^"]+)"',page)==ids
  assert all(f'href="/museum-notes/chola-bronzes/{k}/"' in page for k in ids)
  assert 'chola-bronzes/'+f['slug']+'/' in (ROOT/'museum-notes/index.html').read_text()

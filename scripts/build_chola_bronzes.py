@@ -44,10 +44,14 @@ def build():
  theme_by_work={item['id']:theme['id'] for theme in themes for item in theme['items']}
  if sum(len(t['items']) for t in themes)!=len(works) or entries.keys()!=by.keys():
   raise ValueError("Each Chola work needs exactly one place in the catalogue")
+ def feature_photo(f):
+  return f.get('cover_photo',by[f['cover']]['photo'])
  for f in features:
   ids=f['works']+f['compare']
   if len(ids)!=len(set(ids)) or not set(ids)<=by.keys():
    raise ValueError(f"Duplicate or unknown work in {f['slug']}")
+  if f['cover'] not in f['works'] or feature_photo(f) not in by[f['cover']]['photos']:
+   raise ValueError(f"Invalid selection cover in {f['slug']}")
  displayed=[by[k] for k in entries]
  core=[w for w in works if w['group']=='core']
  revision=hashlib.sha256(b''.join(p.read_bytes() for p in sorted((BASE/'data').glob('*.json')) if p.name!='atlas-index.json')+(BASE/'chola.js').read_bytes()+(BASE/'chola.css').read_bytes()).hexdigest()[:10]
@@ -171,7 +175,7 @@ def build():
   b+=('<p class="cb-prose"><a href="'+URL+'guide/#buddhist-port">海港里的佛陀：南印度佛教背景</a></p>' if w['religion']=='佛教' else '')
   return b
 
- def gallery_card(key,number,eager=False,featured=False):
+ def gallery_card(key,number,eager=False,feature=None):
   entry=entries[key]
   w=by[key]
   title=entry.get('title',w['title'])
@@ -180,10 +184,11 @@ def build():
   if key=='c02':accession='费城 '+accession
   museum=place['label_zh'] if place['city'] in place['label_zh'] else place['city']+' · '+place['label_zh']
   label=w['date']+(' · '+GROUPS[w['group']] if w['group']!='core' else '')
-  if featured and height(w):label+=' · '+height(w)
-  note=w.get('ownership_note') if featured else None
+  if feature and height(w):label+=' · '+height(w)
+  note=w.get('ownership_note') if feature else None
+  photo=feature_photo(feature) if feature and key==feature['cover'] else w['photo']
   return f'''<article class="object-card cb-work" id="{key}" aria-labelledby="{key}-title">
-    <div class="cb-portrait">{fig(w,photo_only=True,eager=eager)}</div>
+    <div class="cb-portrait">{fig(w,photo,photo_only=True,eager=eager)}</div>
     <div class="object-body cb-intro">
       <div class="object-topline cb-topline"><span>{e(museum)}</span><a class="permalink" href="#{key}" aria-label="定位到{e(title)}，{e(museum)}">{number:02d}</a></div>
       <h3 id="{key}-title"><a href="{href(w)}">{e(title)}</a></h3>
@@ -194,14 +199,14 @@ def build():
     <a class="cb-read" href="{href(w)}" aria-label="详细资料 · {e(title)} · {e(museum)}">详细资料 <span aria-hidden="true">→</span></a>
   </article>'''
 
- def gallery_grid(ids,start=1,featured=False):
-  return '<div class="object-grid cb-gallery">'+'\n'.join(gallery_card(key,i,i==1,featured) for i,key in enumerate(ids,start))+'</div>'
+ def gallery_grid(ids,start=1,feature=None):
+  return '<div class="object-grid cb-gallery">'+'\n'.join(gallery_card(key,i,i==1,feature) for i,key in enumerate(ids,start))+'</div>'
 
  def feature_link(f):
   title=f['title']
   cover=by[f['cover']]
   name=cover['title']+' · '+mb[cover['viewing_museum_id']]['label_zh']
-  return f'<a href="{href(f["slug"])}">{image(cover["photo"],name,eager=True,small=True)}<span>{title}<small>{f["subtitle"]} →</small></span></a>'
+  return f'<a href="{href(f["slug"])}">{image(feature_photo(f),name,eager=True,small=True)}<span>{title}<small>{f["subtitle"]} →</small></span></a>'
 
  def feature_text(f):
   return f'<a href="{href(f["slug"])}">{f["title"]} →</a>'
@@ -237,16 +242,16 @@ def build():
   b=f'''<header class="cb-selection-heading">
    <div><p class="cb-translit" lang="sa-Latn">{f["name"]}</p><h1>{f["title"]}</h1><p class="cb-deck">{f["subtitle"]}</p></div>
    <div class="cb-selection-copy">{intro}<nav class="cb-localnav" aria-label="延伸阅读">{reading_links}</nav></div></header>'''
-  b+='<section id="collection" aria-label="'+f['subtitle']+'">'+gallery_grid(f['works'],featured=True)+'</section>'
+  b+='<section id="collection" aria-label="'+f['subtitle']+'">'+gallery_grid(f['works'],feature=f)+'</section>'
   if f['compare']:
-   b+='<section class="cb-group cb-continuation"><h2>'+f['comparison']+'</h2>'+gallery_grid(f['compare'],len(f['works'])+1,featured=True)+'</section>'
+   b+='<section class="cb-group cb-continuation"><h2>'+f['comparison']+'</h2>'+gallery_grid(f['compare'],len(f['works'])+1,feature=f)+'</section>'
   # The featured map covers the main selection, excluding the separate comparisons.
   stops={}
   for key in f['works']:stops.setdefault(by[key]['viewing_museum_id'],[]).append(key)
   links=''.join(f'<a data-stop="{mid}" href="#{keys[0]}">{e(mb[mid]["city"])} · {len(keys)}</a>' for mid,keys in stops.items())
   b+=f'<section class="cb-section cb-selected-map" id="map"><h2>亲见地图</h2>{mapbox(f["works"])}<nav class="cb-museum-buttons" aria-label="精选造像的观看地点">{links}</nav></section>'
   b+='<nav class="cb-sequence" aria-label="继续欣赏"><a href="'+URL+'#collection">← 朱罗青铜造像总图录</a>'+''.join(feature_text(other) for other in features if f!=other)+'</nav>'
-  write(f['slug'],f['title']+' · '+f['name'],b,by[f['cover']]['photo'],f['subtitle']+'。'+f['intro'][0])
+  write(f['slug'],f['title']+' · '+f['name'],b,feature_photo(f),f['subtitle']+'。'+f['intro'][0])
 
  for i,w in enumerate(displayed):
   r=readings[w['id']]

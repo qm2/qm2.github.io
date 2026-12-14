@@ -140,6 +140,6 @@
 .eb-mini .eb-frame{width:95px;height:105px}
 #photo-stage.is-zoomed .eb-frame{margin:auto;max-width:none;max-height:none;width:var(--zoom-width);height:auto}
 #photo-stage #large-photo[hidden]{display:none}
-#collection:not(.is-catalogue) :is(#w-met-38240,#w-met-38599,#w1395){grid-column:1/-1}
+#collection:not(.is-catalogue) :is(#w-met-38240,#w-met-38599,#w1353,#w1399){grid-column:1/-1}
 #collection:not(.is-catalogue) :is(#w-met-38240,#w-met-38599) .eb-caption{width:min(100%,680px)}
 @media(max-width:960px){.eb-mini .eb-frame{width:75px;height:90px}}

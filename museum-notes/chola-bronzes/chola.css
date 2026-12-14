@@ -102,6 +102,13 @@
 .cb-selection-heading .cb-deck,.cb-translit{margin:0}
 .cb-selection-copy p{max-width:35em}
 .cb-continuation h2{font-size:24px;margin:0 0 20px}
+@media(min-width:651px){
+  .cb-continuation #c14:only-child{grid-column:1/-1;display:grid;grid-template-columns:1.35fr 1fr;grid-template-rows:1fr auto auto 1fr;column-gap:5%}
+  .cb-continuation #c14:only-child .cb-portrait{grid-row:1/5;align-self:center}
+  .cb-continuation #c14:only-child .photo-link{height:auto}
+  .cb-continuation #c14:only-child .cb-intro{grid-area:2/2;margin-bottom:22px}
+  .cb-continuation #c14:only-child .cb-read{grid-area:3/2}
+}
 .cb-belongs{margin-top:26px}
 .cb-belongs+.cb-heading,.cb-transition+.cb-heading{padding-top:15px}
 .cb-transition{margin-top:12px}

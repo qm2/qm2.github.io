@@ -143,6 +143,10 @@ def build():
   visible=[wid for wid in members(theme) if wid in theme['highlights']]
   if not visible or set(visible)!=set(theme['highlights']):
    raise ValueError(f"Check featured works for {theme['id']}")
+  for wid in visible:
+   w=by[wid]
+   if w.get('frame') or manifest[w.get('catalogue_photo',w['photo'])].get('source_photo'):
+    raise ValueError(f"Choose a full photograph for {wid} in {theme['id']}")
  def theme_links():
   return ''.join(f'<a href="#{t["id"]}">{e(t["title"])}<small>{len(members(t))}</small></a>' for t in themes)
  preface=introduction['preface'].split('\n\n')
@@ -208,7 +212,7 @@ def build():
    if tid=='mathura':
     body+=f'<a class="eb-related" href="#place-mathura">跨期看马图拉<small>{sum(w["place"]=="mathura" for w in works)}</small> ↘</a>'
    if tid in ('gandhara','gupta'):
-    body+='<a class="eb-related" href="#bronzes">早期金铜佛 ↑</a>'
+    body+='<a class="eb-related" href="#bronzes">早期金铜佛 ↓</a>'
    body+='</nav>'
   for g in t['groups']:
    body+='<div class="eb-group">'
@@ -285,7 +289,7 @@ def build():
   article+='<nav class="eb-next" aria-label="前后细读">'+(f'<a href="../{units[idx-1]["id"]}/">← {e(units[idx-1]["title"])}</a>' if idx else '<a href="../">← 专题首页</a>')+(f'<a href="../{units[idx+1]["id"]}/">{e(units[idx+1]["title"])} →</a>' if idx+1<len(units) else '<a href="../#catalogue">完整目录 →</a>')+'</nav>'
   dest=B/r['id'];dest.mkdir(exist_ok=True);(dest/'index.html').write_text(shell(r['title'],article,1))
  # Marker-controlled entrances survive full builds and repeated focused builds.
- entry='<a class="issue-link" href="../early-buddhist-art/"><img src="../early-buddhist-art/images/'+cover['photo']+'-900.webp" width="'+str(manifest[cover['photo']]['width'])+'" height="'+str(manifest[cover['photo']]['height'])+'" alt="'+e(cover['alt'])+'" loading="lazy" style="object-fit:contain"><div><p class="eyebrow">EARLY BUDDHIST ART</p><h2>早期佛教艺术</h2><p>早期金铜佛、犍陀罗、马图拉、鹿野苑与早期佛塔。</p><p class="issue-meta">'+str(len(works))+' 件作品 · '+str(len(units))+' 篇细读 · 地域与馆藏地图</p><span class="text-link">走进这一辑 →</span></div></a>'
+ entry='<a class="issue-link" href="../early-buddhist-art/"><img src="../early-buddhist-art/images/'+cover['photo']+'-900.webp" width="'+str(manifest[cover['photo']]['width'])+'" height="'+str(manifest[cover['photo']]['height'])+'" alt="'+e(cover['alt'])+'" loading="lazy" style="object-fit:contain"><div><p class="eyebrow">EARLY BUDDHIST ART</p><h2>早期佛教艺术</h2><p>犍陀罗、马图拉、鹿野苑与笈多造像、早期佛塔与礼拜、早期金铜佛。</p><p class="issue-meta">'+str(len(works))+' 件作品 · '+str(len(units))+' 篇细读 · 地域与馆藏地图</p><span class="text-link">走进这一辑 →</span></div></a>'
  parent=ROOT/'museum-notes/south-asian-art/index.html';s=re.sub(r'<!-- early-buddhist-entry -->.*?<!-- /early-buddhist-entry -->','',parent.read_text(),flags=re.S);anchor='<a class="issue-link" href="../khajuraho/">';assert anchor in s;s=s.replace(anchor,'<!-- early-buddhist-entry -->'+entry+'<!-- /early-buddhist-entry -->'+anchor,1);s=s.replace('从一片神庙，走近不同的形象与信仰。','从佛塔到神庙，走近不同的形象与信仰。');parent.write_text(s)
  home=ROOT/'museum-notes/index.html';s=re.sub(r'<!-- early-buddhist-home -->.*?<!-- /early-buddhist-home -->','',home.read_text(),flags=re.S);anchor='<!-- khajuraho-home -->';assert anchor in s;home.write_text(s.replace(anchor,'<!-- early-buddhist-home -->'+entry.replace('href="../early-buddhist-art/"','href="early-buddhist-art/"').replace('src="../early-buddhist-art/','src="early-buddhist-art/')+'<!-- /early-buddhist-home -->'+anchor,1))
  print(f'Built early Buddhist art: {len(works)} object records, {len(units)} reading pages, {len(used)} used photographs; original archive remains separate.')
