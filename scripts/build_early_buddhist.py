@@ -1,7 +1,7 @@
 """Build the early Buddhist notebook from canonical data; no network or source archive required."""
 from pathlib import Path
 from html import escape as e
-import json,re
+import hashlib,json,re
 from PIL import Image,ImageOps
 from build_homer import LIGHTBOX
 from museum_assets import asset_url, sama_media
@@ -43,18 +43,17 @@ def build():
    return name+(' · 在'+museums[w['viewing_museum']]['name_zh']+'展出' if w['viewing_museum'] else ' · 展出机构未详')
   return museums[w['collection_museum']]['name_zh'] if w['collection_museum'] else '收藏机构未详'
  def caption(w,short=False):return w['title']+' · '+(w.get('date_short',w['date']) if short else w['date'])+' · '+w['material']+'｜'+collection(w)+((' · '+w['accession']) if w['accession'] else '')
- def img(n,alt,pre='',high=False,small=False):
+ def img(n,alt,pre='',high=False,paired=False):
   m=manifest[n];v=m['variants'];ss=', '.join(asset_url(pre,x['path'])+' '+str(x['width'])+'w' for x in {x['width']:x for x in v}.values())
-  sizes='(max-width: 680px) 43vw, 300px' if small else '(max-width: 680px) calc(100vw - 40px), (max-width: 1100px) 80vw, 780px'
-  return f'<img src="{asset_url(pre,v[0 if small else 1]["path"])}" srcset="{ss}" sizes="{sizes}" width="{m["width"]}" height="{m["height"]}" alt="{e(alt)}" decoding="async" '+('fetchpriority="high"' if high else 'loading="lazy"')+'>'
+  sizes='(max-width: 680px) calc(100vw - 40px), (max-width: 1200px) 44vw, 520px' if paired else '(max-width: 680px) calc(100vw - 40px), (max-width: 1100px) 80vw, 780px'
+  return f'<img src="{asset_url(pre,v[1]["path"])}" srcset="{ss}" sizes="{sizes}" width="{m["width"]}" height="{m["height"]}" alt="{e(alt)}" decoding="async" '+('fetchpriority="high"' if high else 'loading="lazy"')+'>'
  def figure(n,cap,pre='',high=False,cls='',alt=None):
-  m=manifest[n];return f'<figure class="eb-figure {cls}" style="--ratio:{m["width"]/m["height"]:.5f};--native:{m["width"]}px"><a data-photo href="{asset_url(pre,m["full"])}" data-original="{asset_url(pre,m["original"])}" data-caption="{e(cap)}">{img(n,alt or cap,pre,high)}</a><figcaption>{e(cap)}</figcaption></figure>'
- def mini(w,pre='',direct=False):
-  href=(pre+w['units'][0]+'/#'+w['id']) if w['units'] and not direct else pre+'#'+w['id']
-  return f'<a class="eb-mini" href="{href}">{img(w["photo"],w["title"],pre,small=True)}<span>{e(w["title"])}<small>{e(w["date"])}</small></span></a>'
+  m=manifest[n];return f'<figure class="eb-figure {cls}" style="--ratio:{m["width"]/m["height"]:.5f};--native:{m["width"]}px"><a data-photo href="{asset_url(pre,m["full"])}" data-original="{asset_url(pre,m["original"])}" data-caption="{e(cap)}">{img(n,alt or cap,pre,high,cls in ("eb-plate","eb-cover"))}</a><figcaption>{e(cap)}</figcaption></figure>'
  def shell(title,body,depth=0):
   pre='../'*depth;note='../'*(depth+1)
-  return f'''<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>{e(title)} | Merton</title><meta name="description" content="从佛塔栏楯到笈多造像，沿着亲见照片比较身体、衣纹、礼拜与佛传故事。"><link rel="stylesheet" href="{note}museum.css"><link rel="stylesheet" href="{note}caravaggio/caravaggio.css"><link rel="stylesheet" href="{pre}early-buddhist.css"><script src="{note}caravaggio/caravaggio.js" defer></script><script src="{pre}early-buddhist.js" defer></script></head><body class="eb-page" id="top"><a class="skip-link" href="#main">跳至正文</a><header class="site-header"><a class="signature" href="{note}">Merton</a><nav aria-label="主导航"><a href="{pre or './'}">早期佛教艺术</a><a href="{pre}#places">地域导览</a><a href="{pre}#catalogue">亲见目录</a></nav></header><main id="main" class="wrap">{body}</main><footer class="site-footer wrap"><a href="{note}south-asian-art/">← 南亚艺术</a><span>现场摄影与札记 / Merton</span><a href="#top">回到顶部 ↑</a></footer>{LIGHTBOX}</body></html>'''
+  version='' if depth else '?v='+hashlib.sha256((B/'early-buddhist.css').read_bytes()+(B/'early-buddhist.js').read_bytes()).hexdigest()[:10]
+  nav=('<a href="../">早期佛教艺术</a><a href="../#places">地域导览</a><a href="../#catalogue">亲见目录</a>' if depth else '<a href="#collection">作品精选</a><a href="#catalogue">总目录</a><a href="#readings">细读</a><a href="#places">地图</a>')
+  return f'''<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>{e(title)} | Merton</title><meta name="description" content="从佛塔栏楯到笈多造像，沿着亲见照片比较身体、衣纹、礼拜与佛传故事。"><link rel="stylesheet" href="{note}museum.css"><link rel="stylesheet" href="{note}caravaggio/caravaggio.css"><link rel="stylesheet" href="{pre}early-buddhist.css{version}"><script src="{note}caravaggio/caravaggio.js" defer></script><script src="{pre}early-buddhist.js{version}" defer></script></head><body class="eb-page" id="top"><a class="skip-link" href="#main">跳至正文</a><header class="site-header"><a class="signature" href="{note}">Merton</a><nav aria-label="主导航">{nav}</nav></header><main id="main" class="wrap">{body}</main><footer class="site-footer wrap"><a href="{note}south-asian-art/">← 南亚艺术</a><span>现场摄影与札记 / Merton</span><a href="#top">回到顶部 ↑</a></footer>{LIGHTBOX}</body></html>'''
  def refs(keys,pre='',labels=None):
   out='<section class="eb-sources"><h2>资料与来源</h2><ol>'
   for i,k in enumerate(keys):s=sources[k];out+=f'<li id="source-{k}"><a href="{e(s["url"])}">{e(s["title"])} ↗</a></li>'
@@ -108,7 +107,7 @@ def build():
    country=''
   return f'<svg viewBox="0 0 {ww} {hh}" role="group" aria-label="'+('古代地域参考地图' if mode=='ancient' else '现代馆藏与借展的城市参考地图')+f'"><defs><clipPath id="clip-{mode}"><rect width="{ww}" height="{hh}"/></clipPath></defs><g class="eb-land" clip-path="url(#clip-{mode})">'+''.join(paths)+'</g>'+river_html+country+'<g class="eb-map-pins">'+''.join(markers)+'</g></svg>'
  def place_matches(w,p):return w['place']==p or places[w['place']].get('parent')==p
- maphtml='<section id="places" class="eb-section"><p class="eyebrow">PLACES &amp; IMAGES</p><h2>从地域走近作品</h2><p class="eb-prose">同一个马图拉，既有贵霜时期的坐佛，也有笈多时期的立像。地图上的位置是阅读的起点；点选地域，再看材料、年代与作品之间的差别。</p><div class="eb-map-controls" hidden><div role="group" aria-label="地图图层"><button data-layer="ancient" aria-pressed="true">古代地域</button><button data-layer="modern" aria-pressed="false">今日馆藏／借展</button></div><label>年代 <select id="eb-period">'+''.join(f'<option value="{p["id"]}">{p["label"]}</option>' for p in geo['periods'])+'</select></label><label><input type="checkbox" id="eb-featured"> 只看正文作品</label></div><div class="eb-map-layout"><div><div data-map-layer="ancient" class="eb-map">'+svg('ancient')+'</div><div data-map-layer="modern" class="eb-map" hidden>'+svg('modern')+'</div><p class="eb-note">实点为遗址或城市参考位置，斜体区域名不代表精确出土地。现代国名与河道用于方位参照。<a href="#map-sources">Natural Earth · 地图资料 ↓</a></p><nav class="eb-place-buttons" aria-label="古代地域">'+''.join(f'<a href="#place-{p["id"]}" data-select-place="{p["id"]}">{p["name_zh"]}</a>' for p in geo['places'])+'</nav><nav class="eb-museum-buttons" aria-label="今日馆藏" hidden>'+''.join(f'<a href="#museum-{m["id"]}" data-select-museum="{m["id"]}">{m["name_zh"]}</a>' for m in geo['museums'])+'<a href="#museum-unlocated" data-select-museum="unlocated">私人收藏／地点未详</a></nav></div><div id="eb-map-result" class="eb-map-result" hidden aria-live="polite"></div></div><div class="eb-map-fallback"><details><summary>按地域查找作品</summary>'
+ maphtml='<section id="places" class="eb-section"><p class="eyebrow">PLACES &amp; IMAGES</p><h2>地域与馆藏地图</h2><div class="eb-map-controls" hidden><div role="group" aria-label="地图图层"><button data-layer="ancient" aria-pressed="true">古代地域</button><button data-layer="modern" aria-pressed="false">今日馆藏／借展</button></div><label>年代 <select id="eb-period">'+''.join(f'<option value="{p["id"]}">{p["label"]}</option>' for p in geo['periods'])+'</select></label><label><input type="checkbox" id="eb-featured"> 只看有细读的作品</label></div><div class="eb-map-layout"><div><div data-map-layer="ancient" class="eb-map">'+svg('ancient')+'</div><div data-map-layer="modern" class="eb-map" hidden>'+svg('modern')+'</div><p class="eb-note">实点为遗址或城市参考位置，斜体区域名不代表精确出土地。现代国名与河道用于方位参照。<a href="#map-sources">Natural Earth · 地图资料 ↓</a></p><nav class="eb-place-buttons" aria-label="古代地域">'+''.join(f'<a href="#place-{p["id"]}" data-select-place="{p["id"]}">{p["name_zh"]}</a>' for p in geo['places'])+'</nav><nav class="eb-museum-buttons" aria-label="今日馆藏" hidden>'+''.join(f'<a href="#museum-{m["id"]}" data-select-museum="{m["id"]}">{m["name_zh"]}</a>' for m in geo['museums'])+'<a href="#museum-unlocated" data-select-museum="unlocated">私人收藏／地点未详</a></nav></div><div id="eb-map-result" class="eb-map-result" hidden aria-live="polite"></div></div><div class="eb-map-fallback"><details><summary>按地域查找作品</summary>'
  for p in geo['places']:
   ws=[w for w in works if place_matches(w,p['id'])]
   maphtml+=f'<section id="place-{p["id"]}"><h3>{p["name_zh"]} <small>{p["name_en"]}</small></h3><p>{p["description"]}</p><ul>'+''.join(f'<li><a href="#{w["id"]}">{w["title"]}</a> · {w["date"]} · {collection(w)}</li>' for w in ws)+'</ul></section>'
@@ -118,31 +117,94 @@ def build():
   maphtml+=f'<section id="museum-{m["id"]}"><h3>{m["name_zh"]}</h3><ul>'+''.join(f'<li><a href="#{w["id"]}">{w["title"]}</a> · {collection(w)}</li>' for w in ws)+'</ul></section>'
  maphtml+='</details></div><p class="eb-note">年代按范围相交筛选；私人借展以实际展出馆定位，与永久馆藏分别标注。未确定的原址仍可从目录阅读。</p></section>'
  introduction=read('introduction.json');cover=introduction['cover']
- intro='<nav class="breadcrumbs" aria-label="当前位置"><a href="../">博物馆札记</a><span>/</span><a href="../south-asian-art/">南亚艺术</a></nav><header class="eb-heading"><p class="eyebrow">EARLY BUDDHIST ART</p><h1>早期佛教艺术</h1><p>从早期佛塔艺术到笈多及其余绪——我的亲见作品录</p></header>'+figure(cover['photo'],cover['caption'],high=True,cls='eb-hero',alt=cover['alt'])+'<div class="eb-intro">'+''.join('<p class="eb-personal-preface">'+e(p)+'</p>' for p in introduction['preface'].split('\n\n'))+'<p class="eb-scope">'+e(introduction['scope'])+'</p></div>'
- chapter_intros={'stupa':'沿着栏楯与佛塔，先看礼拜发生的地方。','images':'同是佛与菩萨，身体、袈裟和装束有不同的表达。','stories':'树、宫殿、山洞与人群，让石面上的故事继续展开。','late':'泥与灰泥构成面容，也把人物带入龛和塔的空间。','gupta':'马图拉与鹿野苑并看，再由铜像和供养铭文收束。'}
- nav='<nav class="eb-chapter-nav" aria-label="五章细读">'+''.join(f'<a href="#chapter-{c["id"]}"><small>0{i+1}</small><span>{e(c["title"])}</span></a>' for i,c in enumerate(chapters))+'</nav>'
- body=intro+maphtml+nav
- for i,c in enumerate(chapters):
-  body+=f'<section id="chapter-{c["id"]}" class="eb-section eb-chapter"><header><p class="eyebrow">CHAPTER 0{i+1}</p><h2>{e(c["title"])}</h2><p>{chapter_intros[c["id"]]}</p></header><div class="eb-readings">'
-  for j,r in enumerate(u for u in units if u['chapter']==c['id']):
-   w=by[r['works'][0]];large=r['id'] in ['u03','u04','u07','u09','u15','u17']
-   body+=f'<article class="eb-reading {"eb-wide" if large else ""}" id="reading-{r["id"]}"><a class="eb-reading-photo" href="{r["id"]}/">'+img(w['photo'],caption(w,short=True))+'</a><div><p class="eyebrow">'+r['id'][1:]+' / 细读</p><h3><a href="'+r['id']+'/">'+e(r['title'])+'</a></h3><p>'+e(r['teaser'])+'</p><p class="eb-note">'+e(w['title'])+' · '+e(w.get('date_short',w['date']))+'</p><a class="text-link" href="'+r['id']+'/">展开照片与札记 →</a></div></article>'
-  body+='</div><p class="eb-return"><a href="#places">回到地域导览 ↑</a></p></section>'
- body+='<section class="eb-section" id="catalogue"><p class="eyebrow">THE VIEWING RECORD</p><h2>完整亲见目录</h2><p class="eb-prose">'+str(len(works))+'条作品记录。多次拍摄合并，同框作品分别登记；一对手沿用馆方的成组编号。</p><details id="eb-catalogue"><summary>展开目录 · 按地域、年代或馆藏查找</summary><div class="eb-catalogue-controls" hidden><label>搜索 <input id="eb-search" type="search" placeholder="题名、材料、馆号"></label><label>地域 <select id="eb-region-filter"><option value="all">全部</option>'+''.join(f'<option value="{p["id"]}">{p["name_zh"]}</option>' for p in geo['places'])+'</select></label><label>馆藏／展出 <select id="eb-museum-filter"><option value="all">全部</option>'+''.join(f'<option value="{m["id"]}">{m["name_zh"]}</option>' for m in geo['museums'])+'<option value="unlocated">私人收藏／地点未详</option></select></label><label>年代 <select id="eb-date-filter">'+''.join(f'<option value="{p["id"]}">{p["label"]}</option>' for p in geo['periods'])+'<option value="unknown">年代未详</option></select></label><button id="eb-reset">重置</button><p id="eb-count" role="status"></p></div><div class="eb-catalogue-grid">'
- for w in works:
-  cap=caption(w)+((' · '+w['photo_caption']) if w.get('photo_caption') else '')
-  body+=f'<article class="eb-work" id="{w["id"]}" data-work="{w["id"]}">'+figure(w.get('catalogue_photo',w['photo']),cap+(' · 单件裁切' if w.get('catalogue_photo') else ''))+f'<h3>{e(w["title"])}</h3><p class="eb-note">{e(w["date"])} · {e(w["material"])}</p><p class="eb-note">{e(collection(w))}'+((' · '+e(w['accession'])) if w['accession'] else '')+'</p>'
-  if w['units']:body+='<p>'+ ' · '.join(f'<a href="{uid}/#{w["id"]}">细读 {uid[1:]} →</a>' for uid in w['units'])+'</p>'
-  body+=f'<button class="eb-map-work" data-focus-work="{w["id"]}" hidden>在地图中选中</button><span class="eb-map-status"></span><details><summary>作品资料与现场展签</summary>'+facts(w)
-  body+=(f'<p><a data-photo href="{manifest[w["photo"]]["full"]}" data-caption="同框现场全景 · {e(w["photo_caption"])}">同框完整照片 ↗</a></p>' if w.get('catalogue_photo') else '')
-  body+='<p class="eb-note">'+ ' · '.join(f'<a data-photo href="{manifest[n]["full"]}" data-caption="{e(w["title"])} · 现场展签">现场展签'+(str(i+1) if len(w['labels'])>1 else '')+' ↗</a>' for i,n in enumerate(w['labels']))+'</p></details></article>'
- body+='</div><p id="eb-empty" hidden>没有符合条件的作品。</p></details></section>'
+ themes=read('display.json')
+ readings={r['id']:r for r in units}
+ def members(theme):
+  return [wid for group in theme['groups'] for wid in group['works']]
+ order=[wid for theme in themes for wid in members(theme)]
+ if len(order)!=len(set(order)) or set(order)!=set(by):
+  raise ValueError('List every work exactly once in display.json')
+ for theme in themes:
+  visible=[wid for wid in members(theme) if wid in theme['highlights']]
+  if not visible or set(visible)!=set(theme['highlights']):
+   raise ValueError(f"Check featured works for {theme['id']}")
+ def theme_links():
+  return ''.join(f'<a href="#{t["id"]}">{e(t["title"])}<small>{len(members(t))}</small></a>' for t in themes)
+ preface=introduction['preface'].split('\n\n')
+ body='<nav class="breadcrumbs" aria-label="当前位置"><a href="../">博物馆札记</a><span>/</span><a href="../south-asian-art/">南亚艺术</a></nav>'
+ body+=f'''<div class="eb-hero">
+ <div><header><p class="eyebrow">EARLY BUDDHIST ART</p><h1>早期佛教艺术</h1>
+ <p class="eb-range">公元前 2 世纪至公元 6 世纪 · {len(works)} 件亲见作品</p></header>
+ <div class="eb-preface"><p class="eb-personal-preface">{e(preface[0])}</p>
+ <details><summary>读完小序</summary>{''.join('<p class="eb-personal-preface">'+e(p)+'</p>' for p in preface[1:])}</details></div>
+ <nav class="eb-themes" aria-label="四个专题">{theme_links()}</nav>
+ <nav class="eb-tools" aria-label="查阅"><a href="#catalogue">亲见总目录</a><a href="#readings">{len(units)} 篇细读</a><a href="#places">地域与馆藏地图</a></nav></div>
+ {figure(cover['photo'],cover['caption'],high=True,cls='eb-cover',alt=cover['alt'])}</div>'''
+ def work_card(w,look):
+  wid=w['id']
+  n=w.get('catalogue_photo',w['photo'])
+  cropped=' · 单件裁切' if w.get('catalogue_photo') else ''
+  cap=caption(w)+((' · '+w['photo_caption']) if w.get('photo_caption') else '')+cropped
+  title=w['title']
+  # The two torsos already name their production centres.
+  place=places[w['place']]['name_zh']
+  if w['place']=='hadda' and '可能' in w['place_relation']:place='可能与哈达有关'
+  if w['place']=='takht-i-bahi':place='犍陀罗'
+  date=w.get('date_short',w['date'])
+  if wid=='wn07':date+='（笈多以后）'
+  line=' · '.join(x for x in [place if place not in title else '',date,w['material']] if x)
+  item=f'<article id="{wid}" class="eb-work" data-work="{wid}"'+(' data-highlight' if look else '')+'>'
+  item+=figure(n,cap,cls='eb-plate',alt=collection(w)+'《'+title+'》'+cropped)
+  item+=f'<div class="eb-caption"><h3>{e(title)}</h3><p class="eb-note">{e(line)}{e(cropped)}</p><p class="eb-note">{e(collection(w))}</p>'
+  if look:item+=f'<p class="eb-look">{e(look)}</p>'
+  item+='<details><summary>作品资料与展签</summary>'+facts(w)
+  links=[]
+  def view_link(photo,label):
+   return f'<a data-photo href="{manifest[photo]["full"]}" data-original="{manifest[photo]["original"]}" data-caption="{e(title)} · {label}">{label} ↗</a>'
+  if cropped:links.append(view_link(w['photo'],'同框全景'))
+  others=[a for a in w['photos'] if a!=w['photo']]
+  for label,images in [('另摄',others),('现场展签',w['labels'])]:
+   for i,a in enumerate(images,1):links.append(view_link(a,label+(str(i) if len(images)>1 else '')))
+  links.append(f'<a href="#place-{w["place"]}">地域地图</a>')
+  item+='<p class="eb-evidence compare-group">'+''.join(links)+'</p>'
+  for uid in w['units']:item+=f'<a class="eb-essay" href="{uid}/">细读《{e(readings[uid]["title"])}》 →</a>'
+  return item+'</details></div></article>'
+ body+='<div id="collection"><section id="catalogue"><header id="eb-catalogue"><div><p class="eyebrow">CATALOGUE</p><h2>亲见总目录</h2></div><a class="eb-interactive" href="#collection">返回精选 ↑</a></header>'
+ body+='<div class="eb-catalogue-controls" hidden><label>搜索 <input id="eb-search" type="search" placeholder="题名、材料、馆藏号"></label><label>地域 <select id="eb-region-filter"><option value="all">全部</option>'+''.join(f'<option value="{p["id"]}">{p["name_zh"]}</option>' for p in geo['places'])+'</select></label><label>馆藏／展出 <select id="eb-museum-filter"><option value="all">全部</option>'+''.join(f'<option value="{m["id"]}">{m["name_zh"]}</option>' for m in geo['museums'])+'<option value="unlocated">私人收藏／地点未详</option></select></label><label>年代 <select id="eb-date-filter">'+''.join(f'<option value="{p["id"]}">{p["label"]}</option>' for p in geo['periods'])+'<option value="unknown">年代未详</option></select></label><button id="eb-reset">重置</button><p id="eb-count" role="status"></p></div><p id="eb-empty" hidden>没有符合条件的作品。</p></section>'
+ for t in themes:
+  tid=t['id']
+  count=len(members(t))
+  body+=f'''<section class="eb-theme" id="{tid}" aria-labelledby="{tid}-title"><span id="{tid}-all" class="eb-anchor"></span>
+   <header><div><p class="eyebrow">{e(t['en'].upper())}</p><h2 id="{tid}-title">{e(t['title'])}</h2></div><a href="#top">回到页首 ↑</a></header>
+   <p class="eb-lead">{e(t['lead'])}</p>
+   <nav class="eb-views" aria-label="{e(t['title'])}分类"><a class="eb-interactive" href="#{tid}">精选</a>'''
+  for g in t['groups']:
+   if g.get('id'):body+=f'<a href="#{tid}-{g["id"]}">{e(g["title"])}<small>{len(g["works"])}</small></a>'
+  body+=f'<a class="eb-interactive" href="#{tid}-all">全部<small>{count}</small></a>'
+  if tid=='mathura':
+   body+=f'<a class="eb-related" href="#place-mathura">跨期看马图拉<small>{sum(w["place"]=="mathura" for w in works)}</small> ↘</a>'
+  body+='</nav>'
+  for g in t['groups']:
+   body+='<div class="eb-group">'
+   if g.get('id'):body+=f'<h3 id="{tid}-{g["id"]}" class="eb-subtitle">{g["title"]}</h3>'
+   body+='<div class="eb-grid compare-group">'+''.join(work_card(by[wid],t['highlights'].get(wid)) for wid in g['works'])+'</div></div>'
+  body+=f'<nav class="eb-more eb-interactive" aria-label="{e(t["title"])}浏览"><a href="#{tid}-all">查看全部 {count} 件</a><a href="#{tid}">收起，回到精选 ↑</a></nav></section>'
+ body+='</div>'
+ # Keep the original essay sequence and bookmarks in a compact index.
+ body+=f'<details id="readings" class="eb-index"><summary>细读与札记 <small>{len(units)} 篇</small></summary><div>'
+ for c in chapters:
+  body+=f'<section id="chapter-{c["id"]}"><h3>{e(c["title"])}</h3>'
+  for uid in c['units']:
+   body+=f'<a id="reading-{uid}" href="{uid}/"><small>{uid[1:]}</small>{e(readings[uid]["title"])}</a>'
+  body+='</section>'
+ body+='</div></details>'+maphtml
  body+='<section class="eb-section" id="map-sources"><h2>地域与资料</h2><details><summary>地图的坐标与阅读方式</summary><p>遗址点表示地理参考，作品与它的关系仍以每条作品资料为准。哈达是寺院群；龙树山点位表示古代遗址区域，不能当作现代岛上博物馆内某件雕塑的出土坐标。Shahbaz Garhi 的具体点位暂不绘制，相关寺院关系保留在列表。</p><ul><li>底图：<a href="https://www.naturalearthdata.com/about/terms-of-use/">Natural Earth，公共领域陆地数据</a>，离线使用；不绘制古代政权边界。</li><li>河道：<a href="https://www.naturalearthdata.com/downloads/10m-physical-vectors/10m-rivers-lake-centerlines/">Natural Earth 1:10m Rivers + lake centerlines，5.0.0</a>，公共领域；选取印度河、恒河与克里希纳河，以0.02度容差简化。这里显示现代地理参照，不复原古代河道。</li><li>巴尔胡特：<a href="https://jatakastories.div.ed.ac.uk/artistic-sites/bharhut">爱丁堡大学 Jātaka Stories 遗址记录</a>。</li><li>马图拉、鹿野苑：Getty TGN <a href="https://www.getty.edu/vow/TGNFullDisplay?find=Mathura&place=&nation=&subjectid=7001569">7001569</a>、<a href="https://www.getty.edu/vow/TGNFullDisplay?find=Sarnath&place=&nation=&subjectid=7001588">7001588</a>的地域参考点。</li><li>阿马拉瓦蒂、Gummadidurru：<a href="https://ignca.gov.in/Asi_data/50352.pdf">Debala Mitra，《Buddhist Monuments》，第200、212页</a>刊载的分级坐标。</li><li>龙树山：<a href="https://www.museumsofindia.gov.in/repository/museum/nkm_hyd">印度考古调查局馆舍与遗址说明</a>；哈达：<a href="https://chre.ashmus.ox.ac.uk/hoard/18819">牛津 Ashmolean CHRE 地点参考</a>（取村镇位置，不用于推断雕像出土点）；塔克特依巴依：<a href="https://whc.unesco.org/en/list/140/maps/">UNESCO 遗产地图</a>。</li><li>今日馆藏图使用城市级近似位置；不表示作者的旅行先后，也不把私人收藏称为展出馆永久藏品。</li></ul></details><p>作品资料据现场展签及各篇链接的馆藏记录整理。照片均为 Merton 现场拍摄。</p></section>'
  # Chinese alternatives belong in the reference area, without lengthening every label.
  naming='<details id="place-names"><summary>地名与中文异译</summary><p>马图拉亦作秣菟罗，鹿野苑亦称萨尔纳特。两组写法可对照程金城《丝绸之路艺术史纲（下）》第23页及复旦大学的佛教艺术史讲座介绍；本辑沿用马图拉与鹿野苑。<a href="https://dflt.qdu.edu.cn/__local/5/13/81/653A67520AC2ED8DDBD5465361F_5065BE5C_16AF65.pdf">《东方论坛》论文 ↗</a> · <a href="https://clcrr.fudan.edu.cn/Data/View/214">复旦大学讲座介绍 ↗</a></p><p>阿马拉瓦蒂见于大英博物馆中文导览；巴尔胡特见于复旦大学的佛塔研究讲座纪要。龙树山与犍陀罗的写法见《紫禁城》所刊《犍陀罗艺术引介》，该文将 Amaravati 写作阿玛拉瓦蒂。<a href="https://britishmuseum.org.cn/G_33a.html">大英博物馆：阿马拉瓦蒂 ↗</a> · <a href="https://clcrr.fudan.edu.cn/Data/View/260">复旦大学：早期印度佛塔象征含义研究 ↗</a> · <a href="https://www.dpm.org.cn/Uploads/File/2023/05/08/u6458b201c3473.pdf">《犍陀罗艺术引介》，第30页 ↗</a></p><p>哈达、塔帕—卡兰采用吉美博物馆中文页面的译名；塔克特依巴依采用联合国教科文组织中文遗产条目的名称。Shahbaz Garhi、Gummadidurru、Mekhasanda、Dhanesar Khera 保留原文，以便与馆藏及考古记录对应。<a href="https://www.guimet.fr/zh-hans/nos-collections/afghanistan-pakistan/le-genie-aux-fleurs">吉美博物馆：持花精灵 ↗</a> · <a href="https://whc.unesco.org/zh/list/140">UNESCO：塔克特依巴依佛教遗址 ↗</a></p></details>'
  end=body.rfind('</section>');body=body[:end]+naming+body[end:]
  # Keep the serialised UI payload free from image bytes and editorial intake flags.
- payload={'works':[dict(w,collection_display=collection(w),thumbnail=manifest[w.get('catalogue_photo',w['photo'])]['variants'][0]['path']) for w in works],'map':geo}
+ payload={'works':[dict({k:w[k] for k in ('id','place','date','date_range','material','title','title_original','accession','place_relation','museum_map','units')},
+                         collection_display=collection(w),thumbnail=manifest[w.get('catalogue_photo',w['photo'])]['variants'][0]['path']) for w in map(by.get,order)],'map':geo}
  body+='<script type="application/json" id="eb-data">'+json.dumps(payload,ensure_ascii=False).replace('<','\\u003c')+'</script>'
  (B/'index.html').write_text(shell('早期佛教艺术',body))
  # Eighteen reading pages, all facts supplied by the same object records as the catalogue/map.
@@ -195,7 +257,7 @@ def build():
   article+='<nav class="eb-next" aria-label="前后细读">'+(f'<a href="../{units[idx-1]["id"]}/">← {e(units[idx-1]["title"])}</a>' if idx else '<a href="../">← 专题首页</a>')+(f'<a href="../{units[idx+1]["id"]}/">{e(units[idx+1]["title"])} →</a>' if idx+1<len(units) else '<a href="../#catalogue">完整目录 →</a>')+'</nav>'
   dest=B/r['id'];dest.mkdir(exist_ok=True);(dest/'index.html').write_text(shell(r['title'],article,1))
  # Marker-controlled entrances survive full builds and repeated focused builds.
- entry='<a class="issue-link" href="../early-buddhist-art/"><img src="../early-buddhist-art/images/'+cover['photo']+'-900.webp" width="'+str(manifest[cover['photo']]['width'])+'" height="'+str(manifest[cover['photo']]['height'])+'" alt="'+e(cover['alt'])+'" loading="lazy" style="object-fit:contain"><div><p class="eyebrow">EARLY BUDDHIST ART</p><h2>早期佛教艺术</h2><p>从早期佛塔艺术到笈多及其余绪，沿着身体、衣纹与礼拜重新看。</p><p class="issue-meta">五章 · 十八篇细读 · 地域与馆藏地图</p><span class="text-link">走进这一辑 →</span></div></a>'
+ entry='<a class="issue-link" href="../early-buddhist-art/"><img src="../early-buddhist-art/images/'+cover['photo']+'-900.webp" width="'+str(manifest[cover['photo']]['width'])+'" height="'+str(manifest[cover['photo']]['height'])+'" alt="'+e(cover['alt'])+'" loading="lazy" style="object-fit:contain"><div><p class="eyebrow">EARLY BUDDHIST ART</p><h2>早期佛教艺术</h2><p>犍陀罗、马图拉、鹿野苑与早期佛塔，四组亲见作品。</p><p class="issue-meta">'+str(len(works))+' 件作品 · '+str(len(units))+' 篇细读 · 地域与馆藏地图</p><span class="text-link">走进这一辑 →</span></div></a>'
  parent=ROOT/'museum-notes/south-asian-art/index.html';s=re.sub(r'<!-- early-buddhist-entry -->.*?<!-- /early-buddhist-entry -->','',parent.read_text(),flags=re.S);anchor='<a class="issue-link" href="../khajuraho/">';assert anchor in s;s=s.replace(anchor,'<!-- early-buddhist-entry -->'+entry+'<!-- /early-buddhist-entry -->'+anchor,1);s=s.replace('从一片神庙，走近不同的形象与信仰。','从佛塔到神庙，走近不同的形象与信仰。');parent.write_text(s)
  home=ROOT/'museum-notes/index.html';s=re.sub(r'<!-- early-buddhist-home -->.*?<!-- /early-buddhist-home -->','',home.read_text(),flags=re.S);anchor='<!-- khajuraho-home -->';assert anchor in s;home.write_text(s.replace(anchor,'<!-- early-buddhist-home -->'+entry.replace('href="../early-buddhist-art/"','href="early-buddhist-art/"').replace('src="../early-buddhist-art/','src="early-buddhist-art/')+'<!-- /early-buddhist-home -->'+anchor,1))
  print(f'Built early Buddhist art: {len(works)} object records, {len(units)} reading pages, {len(used)} used photographs; original archive remains separate.')

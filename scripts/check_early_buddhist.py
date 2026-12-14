@@ -58,6 +58,20 @@ for f in rivers['features']:
  for line in f['geometry']['coordinates']:
   assert len(line)>1 and all(60<lon<92 and 9<lat<41 for lon,lat in line)
 home=(B/'index.html').read_text();preface=read('introduction.json')['preface']
+themes=read('display.json')
+assert [t['id'] for t in themes]==['gandhara','mathura','gupta','stupa']
+ordered=[wid for t in themes for g in t['groups'] for wid in g['works']]
+assert len(ordered)==len(set(ordered)) and set(ordered)==set(by)
+assert ordered==re.findall(r'data-work="([^"]+)"',home)
+assert home.index('id="collection"') < home.index('id="readings"') < home.index('id="places"')
+for t in themes:
+ members=[wid for g in t['groups'] for wid in g['works']]
+ assert t['highlights'] and set(t['highlights'])<=set(members)
+ assert all(t['highlights'].values())
+ assert f'id="{t["id"]}-all"' in home
+assert set(re.findall(r'data-work="([^"]+)" data-highlight',home))=={wid for t in themes for wid in t['highlights']}
+assert all(f'id="reading-{u["id"]}"' in home for u in units)
+assert all(f'id="chapter-{c["id"]}"' in home for c in read('chapters.json'))
 for paragraph in preface.split('\n\n'):
  assert home.count(paragraph)==1 and home.index('eb-hero')<home.index(paragraph)<home.index('id="places"')
 for p in geo['places']:
