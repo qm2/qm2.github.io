@@ -22,6 +22,10 @@ def check(ok, message):
 
 def batch():
     data = json.loads((ROOT / "batch.json").read_text())
+    validate_batch(data)
+    return data
+
+def validate_batch(data):
     entries = data["images"]
     check(data["mode"] in ("verify", "publish"), "Invalid batch mode")
     check(1 <= len(entries) <= 200, "Invalid image count")
