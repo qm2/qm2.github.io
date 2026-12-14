@@ -1,13 +1,118 @@
 {
   "mode": "publish",
+  "batch_id": "1f3c2c41eeca4ae7ad1987fb447ec766",
   "images": [
     {
-      "key": "museum-notes/r2-check/images/c90cff659645.webp",
+      "key": "museum-notes/early-buddhist-art/images/eb-yakshi-sign-a3a31c4a7a95.webp",
+      "size": 80998,
+      "sha256": "a3a31c4a7a958690ab038244b41cfc57981173b0f2203fef9266ae57c887c80d",
       "content_type": "image/webp",
-      "size": 42,
-      "sha256": "c90cff659645a312a28804965f3dbc34061338f7234ff5d6ddb2c57e9eadec15",
-      "blob": "7e7229eb635107465eabdb80b947cc21c080b28f"
+      "blob": "9d49eeff8a27292f9437fa0fb2f135d6311d63df"
+    },
+    {
+      "key": "museum-notes/early-buddhist-art/images/eb-hadda-buddha-9636ee6a6217.webp",
+      "size": 37198,
+      "sha256": "9636ee6a6217a4578d3d4a2d4d8f79a3dd0ae46867bede379c715a8db0c64ea4",
+      "content_type": "image/webp",
+      "blob": "8f6d4b054312baa2898a405fa6dfe9756c4aaec3"
+    },
+    {
+      "key": "museum-notes/early-buddhist-art/images/eb-walters-head-97e7d125b204.webp",
+      "size": 86290,
+      "sha256": "97e7d125b20486d09a2d177a4d76a01cbeccce837fff07a3c7ff6a91ff19eece",
+      "content_type": "image/webp",
+      "blob": "c3168685f42de5c9133e61e4c5b10d7d62d61b69"
+    },
+    {
+      "key": "museum-notes/early-buddhist-art/images/eb-maitreya-sign-09acc11bad13.webp",
+      "size": 119256,
+      "sha256": "09acc11bad130d20e05d5d601258c327badd7125ae30a3d8a1631539fea09938",
+      "content_type": "image/webp",
+      "blob": "bb47cd7d8cd7f13e4b6015e3df4ea690d53859b5"
+    },
+    {
+      "key": "museum-notes/early-buddhist-art/images/eb-patron-sign-da8c607ba9a5.webp",
+      "size": 80038,
+      "sha256": "da8c607ba9a5cc7be9e40a13b73efabdc0b3fa2d0e420be0a333eb05f5842b7f",
+      "content_type": "image/webp",
+      "blob": "fe7301d0d2c05fb77497091347923a5416ad5754"
+    },
+    {
+      "key": "museum-notes/early-buddhist-art/images/eb-hadda-site-efdba0c833e0.webp",
+      "size": 73534,
+      "sha256": "efdba0c833e06a1e729c64cea09b49b18a0e89588c8b366c4698b1b1995e71f3",
+      "content_type": "image/webp",
+      "blob": "1ad587b82a0fb8ce2a94ef48d18a1fe44dac3c18"
+    },
+    {
+      "key": "museum-notes/early-buddhist-art/images/eb-hadda-sign-c5dc5d7f5088.webp",
+      "size": 85522,
+      "sha256": "c5dc5d7f50885004a51281c530a840c886f309752c55351d9298cbb8eb5818fc",
+      "content_type": "image/webp",
+      "blob": "8e35d466a0f102c5547f1b8f552f6cbb7431fdc9"
+    },
+    {
+      "key": "museum-notes/early-buddhist-art/images/eb-oberlin-sign-7aa6f7e0d719.webp",
+      "size": 114222,
+      "sha256": "7aa6f7e0d719520c4b64a6c01e475f552567e59f82cb6b0276f606fafc540432",
+      "content_type": "image/webp",
+      "blob": "c9be18447bcd509213ba5d9d7de2daf754dc9f86"
+    },
+    {
+      "key": "museum-notes/early-buddhist-art/images/eb-walters-sign-8e33145d43b4.webp",
+      "size": 97658,
+      "sha256": "8e33145d43b49e867197f416ba80eaf2c8ba97a3fd64dfe19b37cb98c9828806",
+      "content_type": "image/webp",
+      "blob": "236a795748a06892415454b012e717cd9b1c12fb"
+    },
+    {
+      "key": "museum-notes/early-buddhist-art/images/eb-hadda-lay-a6f5e1955e69.webp",
+      "size": 383836,
+      "sha256": "a6f5e1955e695fc3b0e5aa25041b356d82e38aefda92072012623c7f867ecfdb",
+      "content_type": "image/webp",
+      "blob": "e5c92cce44840ce0e66b9a14da040c745040e84f"
+    },
+    {
+      "key": "museum-notes/early-buddhist-art/images/eb-maitreya-2eba1b841df7.webp",
+      "size": 240356,
+      "sha256": "2eba1b841df78e44911fce959df7fe230741ba2b77ccffc30781b72b650b6d9e",
+      "content_type": "image/webp",
+      "blob": "e99e2a5f412e8c89b84468b00c0bbb8a41ed93ac"
+    },
+    {
+      "key": "museum-notes/early-buddhist-art/images/eb-hadda-monk-1ab08e698869.webp",
+      "size": 402992,
+      "sha256": "1ab08e698869287ce49cb515c51ed825a7b227e034d497c9927e23a3f2296812",
+      "content_type": "image/webp",
+      "blob": "9af5ad63d487f38edaf2549e942c8698fc1ee7dd"
+    },
+    {
+      "key": "museum-notes/early-buddhist-art/images/eb-oberlin-head-172a0940906f.webp",
+      "size": 56418,
+      "sha256": "172a0940906f167230a27929db3587754248660993609dcb9f9c8756b1a8b105",
+      "content_type": "image/webp",
+      "blob": "eb5fa79ba5137f923d0c7a9f0ad77045a8f58d8c"
+    },
+    {
+      "key": "museum-notes/early-buddhist-art/images/eb-patron-bbad357052eb.webp",
+      "size": 115976,
+      "sha256": "bbad357052eb2ca279821d01fb50e3812dcd2164ff9c178bf96e685440d2cace",
+      "content_type": "image/webp",
+      "blob": "10efbf6030b5ad57a5644dee33b6ef232a6ace60"
+    },
+    {
+      "key": "museum-notes/early-buddhist-art/images/eb-yakshi-7df5a184bbb1.webp",
+      "size": 114716,
+      "sha256": "7df5a184bbb10b8ae6b8d03ebd6fb73348cc2a4d2a24741726e07100864ffbb0",
+      "content_type": "image/webp",
+      "blob": "3895e22dafbba6adb1b23e7ec8cc3b324fd6cc5c"
+    },
+    {
+      "key": "museum-notes/early-buddhist-art/images/eb-andhra-4977dfec57c4.webp",
+      "size": 191938,
+      "sha256": "4977dfec57c48b97fd41ca78edce350c11a982532fbc34f98fe0a2a57a2aee19",
+      "content_type": "image/webp",
+      "blob": "6f8ee69267338a359d3db32f85697463a9c36138"
     }
-  ],
-  "batch_id": "r2-live-smoke-02"
+  ]
 }
