@@ -36,7 +36,8 @@ with sync_playwright() as p:
   page.locator('#ps-map-selection a[href="#w1510"]').click();page.wait_for_function("document.getElementById('w1510-details').open")
   assert page.url==BASE+'#w1510';page.go_back();assert page.url==BASE+'#map'
   page.goto(BASE.replace('pala-stone/','south-asian-art/'))
-  assert page.locator('.notebook-index > .issue-link').count()==4
+  for path in ['early-buddhist-art', 'khajuraho', 'pala-stone', 'chola-bronzes', 'indian-textiles']:
+   assert page.locator(f'.notebook-index > .issue-link:is([href="../{path}/"], :has(a[href="../{path}/"]))').count()==1
   for selector in ['', ' > img', ' > div']:
    boxes=[el.bounding_box() for el in page.locator('.notebook-index > .issue-link'+selector).all()]
    assert max(v['x'] for v in boxes)-min(v['x'] for v in boxes)<1

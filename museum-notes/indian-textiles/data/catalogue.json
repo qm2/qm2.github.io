@@ -1,0 +1,2082 @@
+{
+  "title": "布上繁华",
+  "subtitle": "印度织物",
+  "venue": "休斯顿美术馆",
+  "intro": "我在休斯顿美术馆看过一幅近七米长的宫廷帷幕。走近时，最吸引我的是画中人穿的布。后来再逛展厅，我开始留意一条腰带末端的花枝，一块裙布上合掌的小人，还有一卷每次只展开几米的故事。",
+  "featured": [
+    "ladies-of-the-court",
+    "cheriyal-scroll",
+    "maa-dancers",
+    "velvet",
+    "raslila",
+    "tent",
+    "pha-nung",
+    "patka",
+    "doshalla",
+    "kantha-leaves"
+  ],
+  "allOrder": [
+    "ladies-of-the-court",
+    "cheriyal-scroll",
+    "raslila",
+    "gopis",
+    "ramayana",
+    "murugan",
+    "maa-dancers",
+    "maa-leaves",
+    "maa-musician",
+    "pha-nung",
+    "thai-ceremonial",
+    "patola",
+    "palampore",
+    "dress-chintz",
+    "european-chintz",
+    "velvet",
+    "tent",
+    "patka",
+    "doshalla",
+    "palledar",
+    "moon",
+    "rumal",
+    "scarf",
+    "kantha-figures",
+    "kantha-whorls",
+    "kantha-leaves",
+    "pagadi",
+    "shela"
+  ],
+  "items": [
+    {
+      "id": "ladies-of-the-court",
+      "title": "宫廷仕女图",
+      "englishTitle": "Ladies of the Court",
+      "place": "印度，泰米尔纳德邦",
+      "date": "约1635年",
+      "medium": "棉布，手绘、媒染与防染",
+      "accession": "2025.965",
+      "credit": "Museum purchase funded by the Alfred C. Glassell, Jr. Accessions Endowment",
+      "caption": "近七米的连拱下，同一位男子一次次出现，手上的鸟和身上的衣料却换了。",
+      "paragraphs": [
+        "展柜前退后几步，先看到一整排拱廊。棉布上画着垂花和帷幔，画中的帷幔又从每一道拱顶落下。休斯顿美术馆推测，这块布本身也曾在南印度纳亚卡王宫里围隔空间。",
+        "沿着画面从左往右找，手托小鸟的立者、与女子相拥的男子、身披菱格织物的坐者，都有相似的侧脸。馆方认为他很可能是马杜赖的统治者蒂鲁马拉·纳亚卡（Tirumala Nayaka，1623至1659年在位）。展签还把这些花瓣形拱门和他在马杜赖的宫殿庭院放在一起比较。",
+        "我的视线常被上面那一小条白地吸引。有人在楼里拨弦，有人在亭中交谈，猴子就在屋顶上方的枝叶间穿行。试着遮住这一行楼阁，再看下面的王与侍从，画面一下子安静了许多。",
+        "再看衣服。白地缠枝花一路垂到脚踝，细条纹在膝头转了个弯，另一件衣料的红紫方格又与珠带交错。今天还能从这件手绘染布（kalamkari）里，看到当时人怎样把另一块布披在肩上、绕过腰间。"
+      ],
+      "photos": [
+        {
+          "seq": 1,
+          "role": "overview",
+          "alt": "宫廷仕女图 · 展柜全景",
+          "width": 1707,
+          "height": 1280,
+          "file": "001-overview",
+          "widths": [
+            480,
+            900,
+            1707
+          ]
+        },
+        {
+          "seq": 4,
+          "role": "left",
+          "alt": "宫廷仕女图 · 左段",
+          "width": 1707,
+          "height": 1280,
+          "file": "004-left",
+          "widths": [
+            480,
+            900,
+            1707
+          ]
+        },
+        {
+          "seq": 3,
+          "role": "middle",
+          "alt": "宫廷仕女图 · 中段",
+          "width": 1707,
+          "height": 1280,
+          "file": "003-middle",
+          "widths": [
+            480,
+            900,
+            1707
+          ]
+        },
+        {
+          "seq": 2,
+          "role": "right",
+          "alt": "宫廷仕女图 · 右段",
+          "width": 1707,
+          "height": 1280,
+          "file": "002-right",
+          "widths": [
+            480,
+            900,
+            1707
+          ]
+        },
+        {
+          "seq": 12,
+          "role": "scene",
+          "alt": "宫廷仕女图 · 立者与手上栖鸟",
+          "width": 1280,
+          "height": 1707,
+          "file": "012-scene",
+          "widths": [
+            480,
+            900,
+            1280
+          ]
+        },
+        {
+          "seq": 11,
+          "role": "scene",
+          "alt": "宫廷仕女图 · 相拥的两人",
+          "width": 1280,
+          "height": 1707,
+          "file": "011-scene",
+          "widths": [
+            480,
+            900,
+            1280
+          ]
+        },
+        {
+          "seq": 10,
+          "role": "scene",
+          "alt": "宫廷仕女图 · 持花立者，右侧有展柜竖框",
+          "width": 1280,
+          "height": 1707,
+          "file": "010-scene",
+          "widths": [
+            480,
+            900,
+            1280
+          ]
+        },
+        {
+          "seq": 5,
+          "role": "scene",
+          "alt": "宫廷仕女图 · 两人掌上各栖一鸟",
+          "width": 1280,
+          "height": 1707,
+          "file": "005-scene",
+          "widths": [
+            480,
+            900,
+            1280
+          ]
+        },
+        {
+          "seq": 6,
+          "role": "scene",
+          "alt": "宫廷仕女图 · 举臂相握",
+          "width": 1280,
+          "height": 1707,
+          "file": "006-scene",
+          "widths": [
+            480,
+            900,
+            1280
+          ]
+        },
+        {
+          "seq": 9,
+          "role": "scene",
+          "alt": "宫廷仕女图 · 手持器物的女子，展柜竖框遮挡局部",
+          "width": 1280,
+          "height": 1707,
+          "file": "009-scene",
+          "widths": [
+            480,
+            900,
+            1280
+          ]
+        },
+        {
+          "seq": 7,
+          "role": "scene",
+          "alt": "宫廷仕女图 · 绿鹦鹉与红衣人物",
+          "width": 1280,
+          "height": 1707,
+          "file": "007-scene",
+          "widths": [
+            480,
+            900,
+            1280
+          ]
+        },
+        {
+          "seq": 8,
+          "role": "scene",
+          "alt": "宫廷仕女图 · 持红鸟的坐者",
+          "width": 1280,
+          "height": 1707,
+          "file": "008-scene",
+          "widths": [
+            480,
+            900,
+            1280
+          ]
+        },
+        {
+          "seq": 13,
+          "role": "arcade",
+          "alt": "宫廷仕女图 · 树间的猴群与楼阁",
+          "width": 1702,
+          "height": 1276,
+          "file": "013-arcade",
+          "widths": [
+            480,
+            900,
+            1702
+          ]
+        },
+        {
+          "seq": 14,
+          "role": "arcade",
+          "alt": "宫廷仕女图 · 阁中交谈的两人",
+          "width": 1702,
+          "height": 1276,
+          "file": "014-arcade",
+          "widths": [
+            480,
+            900,
+            1702
+          ]
+        },
+        {
+          "seq": 15,
+          "role": "arcade",
+          "alt": "宫廷仕女图 · 蓝色人物与两侧侍者",
+          "width": 1702,
+          "height": 1276,
+          "file": "015-arcade",
+          "widths": [
+            480,
+            900,
+            1702
+          ]
+        },
+        {
+          "seq": 16,
+          "role": "arcade",
+          "alt": "宫廷仕女图 · 拱顶兽面",
+          "width": 1702,
+          "height": 1276,
+          "file": "016-arcade",
+          "widths": [
+            480,
+            900,
+            1702
+          ]
+        },
+        {
+          "seq": 17,
+          "role": "arcade",
+          "alt": "宫廷仕女图 · 手持弦乐器的小人",
+          "width": 1702,
+          "height": 1276,
+          "file": "017-arcade",
+          "widths": [
+            480,
+            900,
+            1702
+          ]
+        },
+        {
+          "seq": 18,
+          "role": "arcade",
+          "alt": "宫廷仕女图 · 檐上猴鸟与阁中人物",
+          "width": 1702,
+          "height": 1276,
+          "file": "018-arcade",
+          "widths": [
+            480,
+            900,
+            1702
+          ]
+        },
+        {
+          "seq": 19,
+          "role": "pattern",
+          "alt": "宫廷仕女图 · 花枝披巾与冠羽小鸟",
+          "width": 1280,
+          "height": 1707,
+          "file": "019-pattern",
+          "widths": [
+            480,
+            900,
+            1280
+          ]
+        },
+        {
+          "seq": 20,
+          "role": "pattern",
+          "alt": "宫廷仕女图 · 菱格衣纹与手镯",
+          "width": 1280,
+          "height": 1707,
+          "file": "020-pattern",
+          "widths": [
+            480,
+            900,
+            1280
+          ]
+        },
+        {
+          "seq": 21,
+          "role": "pattern",
+          "alt": "宫廷仕女图 · 团花与小方点",
+          "width": 1280,
+          "height": 1707,
+          "file": "021-pattern",
+          "widths": [
+            480,
+            900,
+            1280
+          ]
+        },
+        {
+          "seq": 22,
+          "role": "pattern",
+          "alt": "宫廷仕女图 · 红紫相间的几何花纹",
+          "width": 1280,
+          "height": 1707,
+          "file": "022-pattern",
+          "widths": [
+            480,
+            900,
+            1280
+          ]
+        },
+        {
+          "seq": 23,
+          "role": "pattern",
+          "alt": "宫廷仕女图 · 深色条纹的转折",
+          "width": 1280,
+          "height": 1707,
+          "file": "023-pattern",
+          "widths": [
+            480,
+            900,
+            1280
+          ]
+        },
+        {
+          "seq": 24,
+          "role": "pattern",
+          "alt": "宫廷仕女图 · 立者裙褶与细条纹",
+          "width": 1280,
+          "height": 1707,
+          "file": "024-pattern",
+          "widths": [
+            480,
+            900,
+            1280
+          ]
+        },
+        {
+          "seq": 25,
+          "role": "pattern",
+          "alt": "宫廷仕女图 · 红白折线纹",
+          "width": 1280,
+          "height": 1707,
+          "file": "025-pattern",
+          "widths": [
+            480,
+            900,
+            1280
+          ]
+        }
+      ],
+      "labels": [
+        {
+          "seq": 26,
+          "role": "label",
+          "alt": "宫廷仕女图 · 作品展签",
+          "width": 1280,
+          "height": 1707,
+          "file": "026-label",
+          "widths": [
+            480,
+            900,
+            1280
+          ]
+        }
+      ],
+      "cover": 5,
+      "size": "169.5 × 696.6 厘米",
+      "sections": [
+        [
+          "展柜与三段全貌",
+          [
+            1,
+            4,
+            3,
+            2
+          ]
+        ],
+        [
+          "拱廊下的人物",
+          [
+            12,
+            11,
+            10,
+            5,
+            6,
+            9,
+            7,
+            8
+          ]
+        ],
+        [
+          "楼阁之间",
+          [
+            18,
+            17,
+            16,
+            15,
+            14,
+            13
+          ]
+        ],
+        [
+          "画中衣料",
+          [
+            19,
+            20,
+            21,
+            22,
+            23,
+            24,
+            25
+          ]
+        ]
+      ],
+      "provenance": "据休斯顿美术馆藏历，18世纪中叶已在法国一户人家收藏。此后记录涉及巴黎的 Berdj 与 Zareh Achdjian、Galerie Achdjian、John and Evelyn Kossak Foundation 及 Entwistle Gallery，2025年由休斯顿美术馆购藏。",
+      "comparison": "纽约大都会艺术博物馆藏《蒂鲁马拉·纳亚卡出行图》（约1640至1650年，2022.439）也把这位君王置于长幅棉布上。一幅以行列铺开王者的仪仗，一幅把视线引入一间间相接的宫室。两件的关系可以从观看方式谈起，是否原属同一组仍须另证。",
+      "links": [
+        [
+          "休斯顿美术馆 · 馆藏记录与藏历",
+          "https://emuseum.mfah.org/objects/166754/ladies-of-the-court"
+        ],
+        [
+          "大都会艺术博物馆 · King Tirumala Nayaka in Procession",
+          "https://www.metmuseum.org/art/collection/search/854136"
+        ],
+        [
+          "皇家安大略博物馆 · 南印度宫廷帷幕研究讲座",
+          "https://www.rom.on.ca/learn/resources/scenes-south-indian-court-newly-discovered-group-17th-century-kalamkari-hangings"
+        ]
+      ],
+      "publish": true
+    },
+    {
+      "id": "cheriyal-scroll",
+      "title": "切里亚尔叙事长卷",
+      "englishTitle": "Scroll",
+      "place": "印度，安得拉邦（今特伦甘纳地区）",
+      "date": "18至19世纪",
+      "medium": "布本彩绘",
+      "accession": null,
+      "credit": "The Banoo and Jeevak Parpia Collection",
+      "caption": "上一次，象头神坐在右上角。这一次，同一位置涌来了一队排得整整齐齐的牛。",
+      "paragraphs": [
+        "切里亚尔（Cheriyal）画卷与讲唱相伴。讲述者逐段展示画面，听众跟着人物和手势，听熟悉的故事展开。在休斯顿，我在同一只展柜前，分两次看到了长卷的前两段。"
+      ],
+      "photos": [
+        {
+          "seq": 27,
+          "role": "first-overview",
+          "alt": "切里亚尔叙事长卷 · 首展段全景",
+          "width": 1707,
+          "height": 1280,
+          "file": "027-first-overview",
+          "widths": [
+            480,
+            900,
+            1707
+          ]
+        },
+        {
+          "seq": 28,
+          "role": "first-right",
+          "alt": "切里亚尔叙事长卷 · 首展段右部，象头神和卧于蛇床的毗湿奴",
+          "width": 1707,
+          "height": 1280,
+          "file": "028-first-right",
+          "widths": [
+            480,
+            900,
+            1707
+          ]
+        },
+        {
+          "seq": 29,
+          "role": "first-left",
+          "alt": "切里亚尔叙事长卷 · 首展段左部，众神与礼拜者",
+          "width": 1707,
+          "height": 1280,
+          "file": "029-first-left",
+          "widths": [
+            480,
+            900,
+            1707
+          ]
+        },
+        {
+          "seq": 31,
+          "role": "second-overview",
+          "alt": "切里亚尔叙事长卷 · 第二段全景",
+          "width": 1707,
+          "height": 1280,
+          "file": "031-second-overview",
+          "widths": [
+            480,
+            900,
+            1707
+          ]
+        },
+        {
+          "seq": 32,
+          "role": "second-right",
+          "alt": "切里亚尔叙事长卷 · 第二段右部，牛群与队列",
+          "width": 1707,
+          "height": 1280,
+          "file": "032-second-right",
+          "widths": [
+            480,
+            900,
+            1707
+          ]
+        },
+        {
+          "seq": 33,
+          "role": "second-middle",
+          "alt": "切里亚尔叙事长卷 · 第二段中部，白牛、会见和树下人物",
+          "width": 1707,
+          "height": 1280,
+          "file": "033-second-middle",
+          "widths": [
+            480,
+            900,
+            1707
+          ]
+        },
+        {
+          "seq": 34,
+          "role": "second-left",
+          "alt": "切里亚尔叙事长卷 · 第二段左部，祭拜与象、虎之间的英雄",
+          "width": 1702,
+          "height": 1276,
+          "file": "034-second-left",
+          "widths": [
+            480,
+            900,
+            1702
+          ]
+        }
+      ],
+      "labels": [
+        {
+          "seq": 30,
+          "role": "first-label",
+          "alt": "切里亚尔叙事长卷 · 首次所见展签",
+          "width": 1280,
+          "height": 1707,
+          "file": "030-first-label",
+          "widths": [
+            480,
+            900,
+            1280
+          ]
+        },
+        {
+          "seq": 35,
+          "role": "second-label",
+          "alt": "切里亚尔叙事长卷 · 第二段展签",
+          "width": 1280,
+          "height": 1707,
+          "file": "035-second-label",
+          "widths": [
+            480,
+            900,
+            1280
+          ]
+        }
+      ],
+      "cover": 32,
+      "sections": [
+        [
+          "初见 · 象头神开场",
+          [
+            27,
+            28,
+            29
+          ]
+        ],
+        [
+          "再访 · 牛群与英雄",
+          [
+            31,
+            32,
+            33,
+            34
+          ]
+        ]
+      ],
+      "rotations": [
+        {
+          "label": 30,
+          "credit": "The Banoo and Jeevak Parpia Collection, gift of Banoo and Jeevak Parpia",
+          "lengthAsPrinted": "over 30 feet",
+          "text": [
+            "从右上角的象头神伽内什开始，向左看，蓝身的毗湿奴倚在白蛇盘成的床上。蛇身一圈压着一圈，恰好托住了这一幕。第一张展签给出的读法是上层自右向左，下层折回，自左向右。"
+          ]
+        },
+        {
+          "label": 35,
+          "credit": "The Banoo and Jeevak Parpia Collection, promised gift of Banoo and Jeevak Parpia",
+          "lengthAsPrinted": "28-foot-long",
+          "ordinalAsPrinted": "second section",
+          "text": [
+            "这次的展签把故事指向《阇姆巴瓦特往世书》（Jambavat Purana）。当地传统中，这个故事为从事皮革手艺的马迪加（Madiga）社群讲唱。画面中两位库尔马鲁（Kurmalu）英雄的名字，展签拼作 Veernedu 和 Beerneedu。",
+            "右上角的牛群分成三排，白、深蓝、赭红相间。画家让它们一齐抬腿，身后的两排人也迈出同样的步子。顺着上层往左看，雅达瓦首领与库尔马鲁人会面，再往左，众人在竖立的剑前礼拜。",
+            "下层画到象与虎时，英雄的身量大得几乎撑满两道花边，象背上的人却小到要凑近才看得见。再往右，亭中人物跪坐在湿婆的林伽前。新展签把这一幕认作 Beerneedu 礼拜湿婆，军队在旁列队。"
+          ]
+        }
+      ],
+      "links": [
+        [
+          "Impart Encyclopedia of Art · Cheriyal Scroll Painting",
+          "https://imp-art.org/articles/cheriyal-scroll-painting/"
+        ]
+      ],
+      "publish": true
+    },
+    {
+      "id": "raslila",
+      "title": "月下圆舞图神龛挂布",
+      "englishTitle": "Raslila Pichwai",
+      "place": "印度，拉贾斯坦邦",
+      "date": "19世纪",
+      "medium": "棉布，颜料与金彩",
+      "accession": null,
+      "credit": "The Banoo and Jeevak Parpia Collection, promised gift of Banoo and Jeevak Parpia",
+      "caption": "一轮满月照着一圈舞者，蓝身的克里希纳在圆环里反复出现。",
+      "paragraphs": [
+        "沿舞圈找蓝色的人影。克里希纳化身为许多个自己，使每位牧牛女都觉得他只与自己共舞。画家把这一刻画在同一片夜色里。",
+        "退后一步，天上的圆月和地上的舞圈遥遥相对。再看上方的小车驾，连天上的神众也赶来观看。"
+      ],
+      "photos": [
+        {
+          "seq": 36,
+          "role": "view",
+          "alt": "月下圆舞图神龛挂布 · 月下舞圈全景",
+          "width": 1280,
+          "height": 1707,
+          "file": "036-view",
+          "widths": [
+            480,
+            900,
+            1280
+          ]
+        },
+        {
+          "seq": 37,
+          "role": "detail",
+          "alt": "月下圆舞图神龛挂布 · 克里希纳与牧牛女",
+          "width": 1280,
+          "height": 1707,
+          "file": "037-detail",
+          "widths": [
+            480,
+            900,
+            1280
+          ]
+        }
+      ],
+      "labels": [
+        {
+          "seq": 38,
+          "role": "label",
+          "alt": "月下圆舞图神龛挂布 · 作品展签",
+          "width": 1280,
+          "height": 1707,
+          "file": "038-label",
+          "widths": [
+            480,
+            900,
+            1280
+          ]
+        }
+      ],
+      "cover": 36,
+      "publish": true
+    },
+    {
+      "id": "pha-nung",
+      "title": "礼拜天人纹裙布残片（三件）",
+      "englishTitle": "Three Fragments of a Skirt Cloth (Pha nung)",
+      "place": "印度，科罗曼德尔海岸",
+      "date": "18世纪",
+      "medium": "彩绘棉布",
+      "accession": "2024.502.A–.C",
+      "credit": "The Banoo and Jeevak Parpia Collection, museum purchase funded by the Alfred C. Glassell, Jr. Accessions Endowment",
+      "caption": "一条条蜡防染留下的白线，勾出了合掌天人的冠饰与衣褶。",
+      "paragraphs": [
+        "暹罗宫廷曾派代表到印度监督这类裹裙布的订制。把竖幅与横段放在一起看，密排的人形和成行的纹带各有方向。",
+        "另一块为暹罗制作的仪式用布也出现了礼拜的天人。两件并看，便能分辨相近的图案怎样适应衣着和陈设。"
+      ],
+      "photos": [
+        {
+          "seq": 39,
+          "role": "overview",
+          "alt": "礼拜天人纹裙布残片（三件） · 三片同展",
+          "width": 1702,
+          "height": 1276,
+          "file": "039-overview",
+          "widths": [
+            480,
+            900,
+            1702
+          ]
+        },
+        {
+          "seq": 75,
+          "role": "view",
+          "alt": "礼拜天人纹裙布残片（三件） · 竖幅残片",
+          "width": 1280,
+          "height": 1707,
+          "file": "075-view",
+          "widths": [
+            480,
+            900,
+            1280
+          ]
+        },
+        {
+          "seq": 40,
+          "role": "detail",
+          "alt": "礼拜天人纹裙布残片（三件） · 右下残片",
+          "width": 1707,
+          "height": 1280,
+          "file": "040-detail",
+          "widths": [
+            480,
+            900,
+            1707
+          ]
+        },
+        {
+          "seq": 41,
+          "role": "detail",
+          "alt": "礼拜天人纹裙布残片（三件） · 竖幅残片，另一视角",
+          "width": 1280,
+          "height": 1707,
+          "file": "041-detail",
+          "widths": [
+            480,
+            900,
+            1280
+          ]
+        },
+        {
+          "seq": 42,
+          "role": "detail",
+          "alt": "礼拜天人纹裙布残片（三件） · 横幅纹带之一",
+          "width": 1702,
+          "height": 1276,
+          "file": "042-detail",
+          "widths": [
+            480,
+            900,
+            1702
+          ]
+        },
+        {
+          "seq": 43,
+          "role": "detail",
+          "alt": "礼拜天人纹裙布残片（三件） · 横幅纹带之二",
+          "width": 1702,
+          "height": 1276,
+          "file": "043-detail",
+          "widths": [
+            480,
+            900,
+            1702
+          ]
+        },
+        {
+          "seq": 44,
+          "role": "detail",
+          "alt": "礼拜天人纹裙布残片（三件） · 横幅纹带之三",
+          "width": 1702,
+          "height": 1276,
+          "file": "044-detail",
+          "widths": [
+            480,
+            900,
+            1702
+          ]
+        }
+      ],
+      "labels": [
+        {
+          "seq": 45,
+          "role": "label",
+          "alt": "礼拜天人纹裙布残片（三件） · 作品展签",
+          "width": 1280,
+          "height": 1707,
+          "file": "045-label",
+          "widths": [
+            480,
+            900,
+            1280
+          ]
+        }
+      ],
+      "market": "暹罗宫廷（今泰国）",
+      "related": [
+        "thai-ceremonial"
+      ],
+      "cover": 39,
+      "publish": true
+    },
+    {
+      "id": "dress-chintz",
+      "title": "郁金香与石竹纹衣料",
+      "englishTitle": "Length of Dress Fabric",
+      "place": "印度，科罗曼德尔海岸",
+      "date": "18世纪早期",
+      "medium": "彩绘棉布（chintz）",
+      "accession": null,
+      "credit": "The Banoo and Jeevak Parpia Collection, museum purchase funded by the Alfred C. Glassell, Jr. Accessions Endowment",
+      "caption": "郁金香与石竹沿着枝条舒展，绿叶里叠着两种颜色。",
+      "paragraphs": [
+        "展签提到，工匠用竹笔绘出花枝，在靛蓝上叠加姜黄得到绿色。相近的服饰也能在约1720至1730年的荷兰绘画和版画中见到，这块布可能是为荷兰顾客制作的。"
+      ],
+      "photos": [
+        {
+          "seq": 46,
+          "role": "view",
+          "alt": "郁金香与石竹纹衣料",
+          "width": 1280,
+          "height": 1707,
+          "file": "046-view",
+          "widths": [
+            480,
+            900,
+            1280
+          ]
+        }
+      ],
+      "labels": [
+        {
+          "seq": 47,
+          "role": "label",
+          "alt": "郁金香与石竹纹衣料 · 作品展签",
+          "width": 1280,
+          "height": 1707,
+          "file": "047-label",
+          "widths": [
+            480,
+            900,
+            1280
+          ]
+        }
+      ],
+      "market": "可能销往荷兰",
+      "cover": 46,
+      "publish": true
+    },
+    {
+      "id": "palampore",
+      "title": "花树纹挂布",
+      "englishTitle": "Wall Hanging (Palampore)",
+      "place": "印度，科罗曼德尔海岸",
+      "date": "18世纪",
+      "medium": "平纹棉布，手绘、媒染与防染",
+      "accession": null,
+      "credit": "The Banoo and Jeevak Parpia Collection, museum purchase funded by the Alfred C. Glassell, Jr. Accessions Endowment",
+      "caption": "从树根下的山石往上看，红紫花枝几乎铺满整幅棉布。",
+      "paragraphs": [
+        "这块挂布采集于斯里兰卡。展签把树下奇石与中国瓷器传播的图样联系起来。再把视线移到印度海岸和斯里兰卡，一棵花树串起了几处相距很远的地方。"
+      ],
+      "photos": [
+        {
+          "seq": 48,
+          "role": "view",
+          "alt": "花树纹挂布",
+          "width": 1280,
+          "height": 1707,
+          "file": "048-view",
+          "widths": [
+            480,
+            900,
+            1280
+          ]
+        }
+      ],
+      "labels": [
+        {
+          "seq": 49,
+          "role": "label",
+          "alt": "花树纹挂布 · 作品展签",
+          "width": 1280,
+          "height": 1707,
+          "file": "049-label",
+          "widths": [
+            480,
+            900,
+            1280
+          ]
+        }
+      ],
+      "cover": 48,
+      "publish": true
+    },
+    {
+      "id": "maa-musician",
+      "title": "女乐人纹仪式用布",
+      "englishTitle": "Ceremonial Cloth Panel (maa’) with Design of Female Musician",
+      "place": "印度，古吉拉特",
+      "date": "17世纪",
+      "medium": "棉布",
+      "accession": "2024.411",
+      "credit": "The Banoo and Jeevak Parpia Collection, museum purchase funded by the Alfred C. Glassell, Jr. Accessions Endowment",
+      "caption": "脚步向前，面庞却回转过来。",
+      "paragraphs": [
+        "这块仪式用布在苏拉威西岛的托拉查人中使用。展签还把乐人的姿态与印度耆那教寺庙中的侍从形象相比较。看她的脚、肩和脸朝向哪里，比单看衣饰更容易体会这种联系。"
+      ],
+      "photos": [
+        {
+          "seq": 50,
+          "role": "view",
+          "alt": "女乐人纹仪式用布",
+          "width": 1280,
+          "height": 1707,
+          "file": "050-view",
+          "widths": [
+            480,
+            900,
+            1280
+          ]
+        }
+      ],
+      "labels": [
+        {
+          "seq": 51,
+          "role": "label",
+          "alt": "女乐人纹仪式用布 · 作品展签",
+          "width": 1280,
+          "height": 1707,
+          "file": "051-label",
+          "widths": [
+            480,
+            900,
+            1280
+          ]
+        }
+      ],
+      "market": "印度尼西亚，苏拉威西岛托拉查人",
+      "cover": 50,
+      "publish": true
+    },
+    {
+      "id": "maa-leaves",
+      "title": "叶纹仪式用布",
+      "englishTitle": "Ceremonial Cloth Panel (maa’) with Design of Leaves",
+      "place": "印度，古吉拉特",
+      "date": "14至16世纪",
+      "medium": "棉布，木版印花与防染",
+      "accession": "2024.409",
+      "credit": "The Banoo and Jeevak Parpia Collection, museum purchase funded by the Alfred C. Glassell, Jr. Accessions Endowment",
+      "caption": "叶片反复排列，纤细的白藤从空隙里穿过。",
+      "paragraphs": [
+        "叶子的轮廓借木版反复印出，白色卷须靠防染保留下来。展签还提到埃及福斯塔特出土的相近纹样。同一种装饰语言，沿着印度洋向东也向西传播。"
+      ],
+      "photos": [
+        {
+          "seq": 52,
+          "role": "view",
+          "alt": "叶纹仪式用布",
+          "width": 1280,
+          "height": 1707,
+          "file": "052-view",
+          "widths": [
+            480,
+            900,
+            1280
+          ]
+        }
+      ],
+      "labels": [
+        {
+          "seq": 53,
+          "role": "label",
+          "alt": "叶纹仪式用布 · 作品展签",
+          "width": 1280,
+          "height": 1707,
+          "file": "053-label",
+          "widths": [
+            480,
+            900,
+            1280
+          ]
+        }
+      ],
+      "market": "印度尼西亚，苏拉威西岛托拉查人",
+      "cover": 52,
+      "publish": true
+    },
+    {
+      "id": "maa-dancers",
+      "title": "舞女纹仪式用布",
+      "englishTitle": "Ceremonial Cloth Panel (maa’)",
+      "place": "印度，古吉拉特",
+      "date": "13至14世纪",
+      "medium": "印花、彩绘棉布",
+      "accession": "2024.406",
+      "credit": "The Banoo and Jeevak Parpia Collection, museum purchase funded by the Alfred C. Glassell, Jr. Accessions Endowment",
+      "caption": "深蓝的底色上，舞者的手臂和衣摆依然清晰。",
+      "paragraphs": [
+        "这是这组照片中年代最早的一件。古吉拉特的棉布漂洋过海，成为苏拉威西岛托拉查人的仪式用布。",
+        "和叶纹、女乐人纹两件连起来看，几个世纪间，画面从成行的舞者变到一片叶、一位乐人。展签里的同一个词 maa’ 把它们系在一起。"
+      ],
+      "photos": [
+        {
+          "seq": 54,
+          "role": "view",
+          "alt": "舞女纹仪式用布",
+          "width": 1702,
+          "height": 1276,
+          "file": "054-view",
+          "widths": [
+            480,
+            900,
+            1702
+          ]
+        }
+      ],
+      "labels": [
+        {
+          "seq": 55,
+          "role": "label",
+          "alt": "舞女纹仪式用布 · 作品展签",
+          "width": 1280,
+          "height": 1707,
+          "file": "055-label",
+          "widths": [
+            480,
+            900,
+            1280
+          ]
+        }
+      ],
+      "market": "印度尼西亚，苏拉威西岛托拉查人",
+      "related": [
+        "maa-leaves",
+        "maa-musician"
+      ],
+      "cover": 54,
+      "publish": true
+    },
+    {
+      "id": "gopis",
+      "title": "树下牧牛女供奉挂布",
+      "englishTitle": "Devotional Hanging",
+      "place": "印度，特伦甘纳邦海得拉巴",
+      "date": "18世纪晚期",
+      "medium": "棉布，颜料与金彩",
+      "accession": "2024.757",
+      "credit": "The Banoo and Jeevak Parpia Collection, gift of Banoo and Jeevak Parpia in honor of Gary Tinterow",
+      "caption": "四位牧牛女站在树下，四头白牛排在脚边。",
+      "paragraphs": [
+        "把这件神龛挂布与《月下圆舞图》并看。那一幅让目光追着舞圈转动，这一幅却让人物静静站在伞盖般的迦昙婆树冠下。反复出现的白牛，把视线带回地面。"
+      ],
+      "photos": [
+        {
+          "seq": 56,
+          "role": "view",
+          "alt": "树下牧牛女供奉挂布",
+          "width": 1280,
+          "height": 1707,
+          "file": "056-view",
+          "widths": [
+            480,
+            900,
+            1280
+          ]
+        }
+      ],
+      "labels": [
+        {
+          "seq": 57,
+          "role": "label",
+          "alt": "树下牧牛女供奉挂布 · 作品展签",
+          "width": 1280,
+          "height": 1707,
+          "file": "057-label",
+          "widths": [
+            480,
+            900,
+            1280
+          ]
+        }
+      ],
+      "related": [
+        "raslila"
+      ],
+      "cover": 56,
+      "publish": true
+    },
+    {
+      "id": "tent",
+      "title": "花瓶纹帐帷",
+      "englishTitle": "Tent Hanging",
+      "place": "印度",
+      "date": "约17至18世纪",
+      "medium": "红色绗缝棉布，丝线刺绣",
+      "accession": "LNS 115 T a",
+      "credit": "The al-Sabah Collection, Dar al-Athar al-Islamiyyah, Kuwait",
+      "caption": "两座并排的花龛，把一堵宫墙绣在能随身带走的棉布上。",
+      "paragraphs": [
+        "莫卧儿宫廷出行时，可以借帐帷在驻地划出一间间屋子。沿花枝往下找，两组花瓶各自立在红地上，细密的边框为它们划出与建筑相似的秩序。",
+        "《宫廷仕女图》也让人从布面上看见宫室。那一幅以手绘连拱容纳人物，这一幅用丝线在绗缝棉布上绣出成对的花龛。"
+      ],
+      "photos": [
+        {
+          "seq": 58,
+          "role": "view",
+          "alt": "花瓶纹帐帷",
+          "width": 1280,
+          "height": 1707,
+          "file": "058-view",
+          "widths": [
+            480,
+            900,
+            1280
+          ]
+        }
+      ],
+      "labels": [
+        {
+          "seq": 59,
+          "role": "label",
+          "alt": "花瓶纹帐帷 · 作品展签",
+          "width": 1280,
+          "height": 1707,
+          "file": "059-label",
+          "widths": [
+            480,
+            900,
+            1280
+          ]
+        }
+      ],
+      "related": [
+        "ladies-of-the-court"
+      ],
+      "cover": 58,
+      "publish": true
+    },
+    {
+      "id": "kantha-figures",
+      "title": "象队与人物纹坎塔绣被",
+      "englishTitle": "Kantha Coverlet",
+      "place": "印度，孟加拉地区",
+      "date": "19世纪",
+      "medium": "棉布，棉线刺绣",
+      "accession": "2024.711",
+      "credit": "The Banoo and Jeevak Parpia Collection, gift of Banoo and Jeevak Parpia",
+      "caption": "从中央团花移到四周，象背上的人、狮子和孔雀渐渐显了出来。",
+      "paragraphs": [
+        "大象身上坐着英国人和驭象人，另一侧可以找到狮、鹿和孔雀。展签把团花两边人物的形貌与加尔各答的卡利伽特绘画联系起来。"
+      ],
+      "photos": [
+        {
+          "seq": 60,
+          "role": "view",
+          "alt": "象队与人物纹坎塔绣被",
+          "width": 1280,
+          "height": 1707,
+          "file": "060-view",
+          "widths": [
+            480,
+            900,
+            1280
+          ]
+        }
+      ],
+      "labels": [
+        {
+          "seq": 61,
+          "role": "label",
+          "alt": "象队与人物纹坎塔绣被 · 作品展签",
+          "width": 1280,
+          "height": 1707,
+          "file": "061-label",
+          "widths": [
+            480,
+            900,
+            1280
+          ]
+        }
+      ],
+      "cover": 60,
+      "publish": true
+    },
+    {
+      "id": "kantha-whorls",
+      "title": "旋纹坎塔绣布",
+      "englishTitle": "Kantha",
+      "place": "印度，孟加拉地区",
+      "date": "19世纪",
+      "medium": "棉布，棉线刺绣",
+      "accession": "2024.717",
+      "credit": "The Banoo and Jeevak Parpia Collection, gift of Banoo and Jeevak Parpia",
+      "caption": "中央团花的旋转，到了四周又变成许多小风车。",
+      "paragraphs": [
+        "远看，花纹像同一个图样排满了浅色布面。顺着上、下两道边饰寻找花链与鸟，再回头逐个看旋纹，便能发现每个小单元都有些变化。"
+      ],
+      "photos": [
+        {
+          "seq": 62,
+          "role": "view",
+          "alt": "旋纹坎塔绣布",
+          "width": 1280,
+          "height": 1707,
+          "file": "062-view",
+          "widths": [
+            480,
+            900,
+            1280
+          ]
+        }
+      ],
+      "labels": [
+        {
+          "seq": 63,
+          "role": "label",
+          "alt": "旋纹坎塔绣布 · 作品展签",
+          "width": 1280,
+          "height": 1707,
+          "file": "063-label",
+          "widths": [
+            480,
+            900,
+            1280
+          ]
+        }
+      ],
+      "cover": 62,
+      "publish": true
+    },
+    {
+      "id": "kantha-leaves",
+      "title": "彩叶纹坎塔绣布",
+      "englishTitle": "Kantha",
+      "place": "印度，孟加拉地区",
+      "date": "20世纪",
+      "medium": "棉布，棉线刺绣",
+      "accession": "2024.754",
+      "credit": "The Banoo and Jeevak Parpia Collection, gift of Banoo and Jeevak Parpia",
+      "caption": "围绕中央大花旋转的彩叶之间，藏着两个很小的人。",
+      "paragraphs": [
+        "绣者让细长的叶子一排排改变方向，像是中央花朵带动了整块布。人物几乎隐没在叶片里，找他们时，目光恰好把这一圈针线走了一遍。"
+      ],
+      "photos": [
+        {
+          "seq": 64,
+          "role": "view",
+          "alt": "彩叶纹坎塔绣布",
+          "width": 1707,
+          "height": 1280,
+          "file": "064-view",
+          "widths": [
+            480,
+            900,
+            1707
+          ]
+        }
+      ],
+      "labels": [
+        {
+          "seq": 65,
+          "role": "label",
+          "alt": "彩叶纹坎塔绣布 · 作品展签",
+          "width": 1280,
+          "height": 1707,
+          "file": "065-label",
+          "widths": [
+            480,
+            900,
+            1280
+          ]
+        }
+      ],
+      "related": [
+        "kantha-figures",
+        "kantha-whorls"
+      ],
+      "cover": 64,
+      "publish": true
+    },
+    {
+      "id": "pagadi",
+      "title": "派坦头巾",
+      "englishTitle": "Turban (Paithani pagadi)",
+      "place": "印度，马哈拉施特拉邦",
+      "date": "19世纪末或20世纪初",
+      "medium": "丝、棉",
+      "accession": "2025.792",
+      "credit": "Gift of Medha and Shashank Karve",
+      "caption": "织物盘成头巾后，金色的边缘一道道叠在额前。",
+      "paragraphs": [
+        "这顶头巾是经济学家 Dattatreya Gopal Karve 家传的旧物。捐赠人 Shashank Karve 是他的孙子。展签另附一张老照片，其中 S. V. Abhyankar 佩戴着同类头巾，可以看出它戴在头上的样子。"
+      ],
+      "photos": [
+        {
+          "seq": 66,
+          "role": "view",
+          "alt": "派坦头巾",
+          "width": 1280,
+          "height": 1707,
+          "file": "066-view",
+          "widths": [
+            480,
+            900,
+            1280
+          ]
+        }
+      ],
+      "labels": [
+        {
+          "seq": 67,
+          "role": "label",
+          "alt": "派坦头巾 · 作品展签",
+          "width": 1707,
+          "height": 1280,
+          "file": "067-label",
+          "widths": [
+            480,
+            900,
+            1707
+          ]
+        }
+      ],
+      "related": [
+        "shela"
+      ],
+      "cover": 66,
+      "publish": true
+    },
+    {
+      "id": "shela",
+      "title": "派坦披巾",
+      "englishTitle": "Stole (Paithani shela)",
+      "place": "印度，马哈拉施特拉邦",
+      "date": "19世纪末或20世纪初",
+      "medium": "丝、棉",
+      "accession": "2025.793",
+      "credit": "Gift of Medha and Shashank Karve",
+      "caption": "折起的一端将红、橙和金色的织纹叠在一起。",
+      "paragraphs": [
+        "把披巾折起来陈列，正好露出装饰最密的端部（pallu）。它由卡尔韦家族赠予 Medha，后来与同家族的头巾一同进入博物馆。"
+      ],
+      "photos": [
+        {
+          "seq": 68,
+          "role": "view",
+          "alt": "派坦披巾",
+          "width": 1707,
+          "height": 1280,
+          "file": "068-view",
+          "widths": [
+            480,
+            900,
+            1707
+          ]
+        }
+      ],
+      "labels": [
+        {
+          "seq": 69,
+          "role": "label",
+          "alt": "派坦披巾 · 作品展签",
+          "width": 1707,
+          "height": 1280,
+          "file": "069-label",
+          "widths": [
+            480,
+            900,
+            1707
+          ]
+        }
+      ],
+      "related": [
+        "pagadi"
+      ],
+      "cover": 68,
+      "publish": true
+    },
+    {
+      "id": "ramayana",
+      "title": "《罗摩衍那》战争图布画",
+      "englishTitle": "Ramayana Textile",
+      "place": "印度，科罗曼德尔海岸",
+      "date": "18世纪",
+      "medium": "棉布，手绘与媒染",
+      "accession": "2024.444",
+      "credit": "The Banoo and Jeevak Parpia Collection, museum purchase funded by the Alfred C. Glassell, Jr. Accessions Endowment",
+      "caption": "在两军之间，十首的罗波那格外醒目。",
+      "paragraphs": [
+        "局部里密集排列的面孔属于楞伽王罗波那。把视线拉回下方的整条横幅，再找罗摩、弟弟罗什曼那与哈奴曼率领的猴军，双方的阵势才逐渐清楚。",
+        "这件棉布为印度尼西亚市场制作。展签推测，它或许曾在讲述史诗时充当背景。"
+      ],
+      "photos": [
+        {
+          "seq": 71,
+          "role": "detail",
+          "alt": "《罗摩衍那》战争图布画 · 罗波那与交战众人",
+          "width": 1702,
+          "height": 1276,
+          "file": "071-detail",
+          "widths": [
+            480,
+            900,
+            1702
+          ]
+        },
+        {
+          "seq": 70,
+          "role": "context",
+          "alt": "《罗摩衍那》战争图布画 · 展墙合影，仅下方长幅为本件",
+          "width": 1702,
+          "height": 1276,
+          "file": "070-context",
+          "widths": [
+            480,
+            900,
+            1702
+          ]
+        }
+      ],
+      "labels": [
+        {
+          "seq": 72,
+          "role": "label",
+          "alt": "《罗摩衍那》战争图布画 · 作品展签",
+          "width": 1702,
+          "height": 1276,
+          "file": "072-label",
+          "widths": [
+            480,
+            900,
+            1702
+          ]
+        }
+      ],
+      "market": "印度尼西亚",
+      "related": [
+        "cheriyal-scroll"
+      ],
+      "cover": 71,
+      "publish": true
+    },
+    {
+      "id": "thai-ceremonial",
+      "title": "金箔天人纹仪式用布",
+      "englishTitle": "Ceremonial Textile",
+      "place": "印度，科罗曼德尔海岸",
+      "date": "18世纪",
+      "medium": "棉布，手绘、防染、媒染与金箔压印",
+      "accession": "2024.503",
+      "credit": "The Banoo and Jeevak Parpia Collection, museum purchase funded by the Alfred C. Glassell, Jr. Accessions Endowment",
+      "caption": "密排的礼拜天人一直延伸到边框，边上又出现了火焰形纹饰和动物。",
+      "paragraphs": [
+        "这块棉布是为暹罗市场制作的。中心与边框采用不同的排列节奏，金箔再添一层闪光。展签列出了铺地、悬挂或覆盖供桌等几种可能的宫廷用途。"
+      ],
+      "photos": [
+        {
+          "seq": 73,
+          "role": "view",
+          "alt": "金箔天人纹仪式用布",
+          "width": 1702,
+          "height": 1276,
+          "file": "073-view",
+          "widths": [
+            480,
+            900,
+            1702
+          ]
+        }
+      ],
+      "labels": [
+        {
+          "seq": 74,
+          "role": "label",
+          "alt": "金箔天人纹仪式用布 · 作品展签",
+          "width": 1702,
+          "height": 1276,
+          "file": "074-label",
+          "widths": [
+            480,
+            900,
+            1702
+          ]
+        }
+      ],
+      "market": "暹罗（今泰国）",
+      "related": [
+        "pha-nung"
+      ],
+      "cover": 73,
+      "publish": true
+    },
+    {
+      "id": "patola",
+      "title": "帕托拉双向絣染肩巾",
+      "englishTitle": "Patola",
+      "place": "印度，古吉拉特",
+      "date": "18世纪",
+      "medium": "丝，经纬双向絣染（double ikat）",
+      "accession": "2024.425",
+      "credit": "The Banoo and Jeevak Parpia Collection, museum purchase funded by the Alfred C. Glassell, Jr. Accessions Endowment",
+      "caption": "红色格网看似画在布上，花纹在经线和纬线织到一起前就已分别染好。",
+      "paragraphs": [
+        "经纬两组丝线都要按图案分段扎染，上机后再一根根对齐，交织处才显出完整花纹。看纹样边缘轻微的参差，便能想见对齐的难度。",
+        "这件在苏门答腊岛南部的楠榜采集，当地人把它用作肩巾（slendang）。同柜说明还提到，荷兰东印度公司在香料贸易中曾把帕托拉织物作为礼物送给当地首领。"
+      ],
+      "photos": [
+        {
+          "seq": 77,
+          "role": "detail",
+          "alt": "帕托拉双向絣染肩巾 · 红地格纹与端部，局部",
+          "width": 1280,
+          "height": 1707,
+          "file": "077-detail",
+          "widths": [
+            480,
+            900,
+            1280
+          ]
+        }
+      ],
+      "labels": [
+        {
+          "seq": 78,
+          "role": "label",
+          "alt": "帕托拉双向絣染肩巾 · 作品展签",
+          "width": 1707,
+          "height": 1280,
+          "file": "078-label",
+          "widths": [
+            480,
+            900,
+            1707
+          ]
+        },
+        {
+          "seq": 76,
+          "role": "context-label",
+          "alt": "帕托拉双向絣染肩巾 · 东南亚的帕托拉织物",
+          "width": 1707,
+          "height": 1280,
+          "file": "076-context-label",
+          "widths": [
+            480,
+            900,
+            1707
+          ]
+        }
+      ],
+      "market": "印度尼西亚，苏门答腊岛",
+      "cover": 77,
+      "publish": true
+    },
+    {
+      "id": "murugan",
+      "title": "骑孔雀的穆鲁甘神幡",
+      "englishTitle": "Banner",
+      "place": "斯里兰卡或印度泰米尔纳德邦",
+      "date": "19世纪",
+      "medium": "棉布，手绘与媒染",
+      "accession": "2024.493",
+      "credit": "The Banoo and Jeevak Parpia Collection, museum purchase funded by the Alfred C. Glassell, Jr. Accessions Endowment",
+      "caption": "中央的孔雀一下子点出了骑乘者的身份。",
+      "paragraphs": [
+        "穆鲁甘居中，两侧分别是湿婆与化身为罗摩的毗湿奴。神幡面向斯里兰卡市场。展签保留了海峡两岸的两种制作地可能。"
+      ],
+      "photos": [
+        {
+          "seq": 79,
+          "role": "view",
+          "alt": "骑孔雀的穆鲁甘神幡",
+          "width": 1702,
+          "height": 1276,
+          "file": "079-view",
+          "widths": [
+            480,
+            900,
+            1702
+          ]
+        }
+      ],
+      "labels": [
+        {
+          "seq": 80,
+          "role": "label",
+          "alt": "骑孔雀的穆鲁甘神幡 · 作品展签",
+          "width": 1702,
+          "height": 1276,
+          "file": "080-label",
+          "widths": [
+            480,
+            900,
+            1702
+          ]
+        }
+      ],
+      "market": "斯里兰卡",
+      "cover": 79,
+      "publish": true
+    },
+    {
+      "id": "european-chintz",
+      "title": "卷枝花卉纹印花棉布",
+      "englishTitle": "Chintz Panel",
+      "place": "印度，科罗曼德尔海岸",
+      "date": "约1730至1750年",
+      "medium": "棉布，手绘、防染与媒染",
+      "accession": "2024.471",
+      "credit": "The Banoo and Jeevak Parpia Collection, museum purchase funded by the Alfred C. Glassell, Jr. Accessions Endowment",
+      "caption": "大小不一的花朵沿弯折的枝干交错，几乎看不出从哪里开始重复。",
+      "paragraphs": [
+        "展签提示了两条图样来源。一条通向法国流行的奇异纹丝织物（bizarre silks），另一条通向瓷器上的花卉。两者在印度工匠笔下，成为销往欧洲的棉布纹样。"
+      ],
+      "photos": [
+        {
+          "seq": 81,
+          "role": "view",
+          "alt": "卷枝花卉纹印花棉布",
+          "width": 1280,
+          "height": 1707,
+          "file": "081-view",
+          "widths": [
+            480,
+            900,
+            1280
+          ]
+        }
+      ],
+      "labels": [
+        {
+          "seq": 82,
+          "role": "label",
+          "alt": "卷枝花卉纹印花棉布 · 作品展签",
+          "width": 1702,
+          "height": 1276,
+          "file": "082-label",
+          "widths": [
+            480,
+            900,
+            1702
+          ]
+        }
+      ],
+      "market": "欧洲",
+      "related": [
+        "dress-chintz",
+        "palampore"
+      ],
+      "cover": 81,
+      "publish": true
+    },
+    {
+      "id": "moon",
+      "title": "月纹披肩",
+      "englishTitle": "Moon Shawl (Chand-dar)",
+      "place": "印度，克什米尔",
+      "date": "19世纪初",
+      "medium": "山羊绒（pashm），双重互锁斜纹缂织（kani），拼接",
+      "accession": null,
+      "credit": "The Banoo and Jeevak Parpia Collection, promised gift of Banoo and Jeevak Parpia",
+      "caption": "浅色披肩的正中藏着一轮大月亮。",
+      "paragraphs": [
+        "先隔着一段距离看圆形中心，再走近看细小花纹如何填满四围。与端部布满大花、披在肩上的长披肩相比，这件方形织物要平展时，中央纹样才最醒目。"
+      ],
+      "photos": [
+        {
+          "seq": 83,
+          "role": "view",
+          "alt": "月纹披肩",
+          "width": 1280,
+          "height": 1707,
+          "file": "083-view",
+          "widths": [
+            480,
+            900,
+            1280
+          ]
+        }
+      ],
+      "labels": [
+        {
+          "seq": 84,
+          "role": "label",
+          "alt": "月纹披肩 · 作品展签",
+          "width": 1280,
+          "height": 1707,
+          "file": "084-label",
+          "widths": [
+            480,
+            900,
+            1280
+          ]
+        }
+      ],
+      "cover": 83,
+      "publish": true
+    },
+    {
+      "id": "rumal",
+      "title": "卷叶纹方披肩",
+      "englishTitle": "Square Shawl (Rumal)",
+      "place": "印度，克什米尔",
+      "date": "约1850至1870年",
+      "medium": "山羊绒（pashm），双重互锁斜纹缂织（kani），拼接与刺绣（amli）",
+      "accession": null,
+      "credit": "Private collection",
+      "caption": "四角的长卷叶朝向中央，把一整块方形织物带动起来。",
+      "paragraphs": [
+        "工匠分片织出复杂的花纹，再由善于缀合的 rafugar 拼接整幅，辅以刺绣。这样可以让几个人同时动工。循着弯曲的轮廓看过去，要分辨各片从哪里接上，反而很难。"
+      ],
+      "photos": [
+        {
+          "seq": 85,
+          "role": "view",
+          "alt": "卷叶纹方披肩",
+          "width": 1280,
+          "height": 1707,
+          "file": "085-view",
+          "widths": [
+            480,
+            900,
+            1280
+          ]
+        }
+      ],
+      "labels": [
+        {
+          "seq": 86,
+          "role": "label",
+          "alt": "卷叶纹方披肩 · 作品展签",
+          "width": 1280,
+          "height": 1707,
+          "file": "086-label",
+          "widths": [
+            480,
+            900,
+            1280
+          ]
+        }
+      ],
+      "related": [
+        "moon"
+      ],
+      "cover": 85,
+      "publish": true
+    },
+    {
+      "id": "patka",
+      "title": "花枝纹腰带残片",
+      "englishTitle": "Waist Sash (Patka) Fragment",
+      "place": "印度，莫卧儿时期",
+      "date": "17世纪早期",
+      "medium": "山羊绒（pashm），双重互锁斜纹缂织（kani）",
+      "accession": "LNS 59 T",
+      "credit": "The al-Sabah Collection, Dar al-Athar al-Islamiyyah, Kuwait",
+      "caption": "六枝橙红色的花在浅色地上各自站立。",
+      "paragraphs": [
+        "莫卧儿宫廷服饰中，腰带垂下的末端正是显示织工与佩戴者身份的地方。看这六枝花，下方只剩细细的茎，向上才渐渐展开。",
+        "再看约两个世纪后的克什米尔披肩，花、叶、芽已密密挤在一枚弯尖花纹里。把两件并排放着，空白处的差异格外明显。"
+      ],
+      "photos": [
+        {
+          "seq": 89,
+          "role": "view",
+          "alt": "花枝纹腰带残片",
+          "width": 1702,
+          "height": 1276,
+          "file": "089-view",
+          "widths": [
+            480,
+            900,
+            1702
+          ]
+        }
+      ],
+      "labels": [
+        {
+          "seq": 90,
+          "role": "label",
+          "alt": "花枝纹腰带残片 · 作品展签",
+          "width": 1702,
+          "height": 1276,
+          "file": "090-label",
+          "widths": [
+            480,
+            900,
+            1702
+          ]
+        }
+      ],
+      "related": [
+        "doshalla"
+      ],
+      "cover": 89,
+      "publish": true
+    },
+    {
+      "id": "doshalla",
+      "title": "双层合缝披肩",
+      "englishTitle": "Doshalla Shawl",
+      "place": "印度，克什米尔",
+      "date": "1805至1815年",
+      "medium": "山羊绒（pashm），双重互锁斜纹缂织（kani）",
+      "accession": "33.104",
+      "credit": "Gift of Miss Annette Finnigan",
+      "caption": "每一枚高大的弯尖花纹里面，都挤着一束细密的花。",
+      "paragraphs": [
+        "展柜中只露出披肩花饰最繁的一端，叫作 palla。细看每一枚弯尖纹（buta），花、芽与叶从一个带足的底座生出，向上收拢，尖端轻轻转向一侧。",
+        "Doshalla 按字面可解作“两条披肩”。工匠把两条相同的披肩背靠背缝在一起，两面都能披在外面。"
+      ],
+      "photos": [
+        {
+          "seq": 91,
+          "role": "overview",
+          "alt": "双层合缝披肩 · 展柜内折叠陈列的端部",
+          "width": 1707,
+          "height": 1280,
+          "file": "091-overview",
+          "widths": [
+            480,
+            900,
+            1707
+          ]
+        },
+        {
+          "seq": 92,
+          "role": "detail",
+          "alt": "双层合缝披肩 · 弯尖纹内的花束",
+          "width": 1702,
+          "height": 1276,
+          "file": "092-detail",
+          "widths": [
+            480,
+            900,
+            1702
+          ]
+        }
+      ],
+      "labels": [
+        {
+          "seq": 93,
+          "role": "label",
+          "alt": "双层合缝披肩 · 作品展签",
+          "width": 1702,
+          "height": 1276,
+          "file": "093-label",
+          "widths": [
+            480,
+            900,
+            1702
+          ]
+        }
+      ],
+      "size": "368.3 × 132.1 厘米",
+      "links": [
+        [
+          "休斯顿美术馆 · Long Shawl (Palledar)，33.104",
+          "https://emuseum.mfah.org/objects/44646/long-shawl-palledar"
+        ]
+      ],
+      "related": [
+        "patka",
+        "palledar"
+      ],
+      "cover": 91,
+      "publish": true
+    },
+    {
+      "id": "palledar",
+      "title": "红地长披肩",
+      "englishTitle": "Long Shawl (Palledar)",
+      "place": "印度，克什米尔",
+      "date": "1800年前后",
+      "medium": "山羊绒（pashm），双重互锁斜纹缂织（kani）",
+      "accession": "2026.1",
+      "credit": "Museum purchase funded by the Director’s Accessions Endowment",
+      "caption": "披在肩头才看得出，大片素红恰好把花边引向身侧。",
+      "paragraphs": [
+        "从背后看，大片红色沿肩背折成几道很深的弧线。最费工的花纹落到身体一侧，从肩头一直垂到裙边。和展柜中平放的披肩并看，就能理解工匠为什么把装饰集中在两端。",
+        "展签配了一幅约瑟芬皇后的肖像，红披肩从肩侧滑落，在白裙上横过一道红。克什米尔的织物流入西欧以前，早已销往伊朗、中亚和奥斯曼等地。"
+      ],
+      "photos": [
+        {
+          "seq": 94,
+          "role": "view",
+          "alt": "红地长披肩",
+          "width": 1280,
+          "height": 1707,
+          "file": "094-view",
+          "widths": [
+            480,
+            900,
+            1280
+          ]
+        }
+      ],
+      "labels": [
+        {
+          "seq": 95,
+          "role": "label",
+          "alt": "红地长披肩 · 作品展签",
+          "width": 1702,
+          "height": 1276,
+          "file": "095-label",
+          "widths": [
+            480,
+            900,
+            1702
+          ]
+        }
+      ],
+      "size": "275 × 134.5 厘米",
+      "datingNote": "现场展签为1805至1815年。馆藏网页题作 Palladar Shawl，年代为1795至1805年。",
+      "links": [
+        [
+          "休斯顿美术馆 · Palladar Shawl，2026.1",
+          "https://emuseum.mfah.org/objects/167974/palladar-shawl"
+        ]
+      ],
+      "related": [
+        "doshalla"
+      ],
+      "cover": 94,
+      "publish": true
+    },
+    {
+      "id": "scarf",
+      "title": "条纹花端围巾",
+      "englishTitle": "Scarf",
+      "place": "印度，克什米尔",
+      "date": "19世纪中晚期",
+      "medium": "山羊绒（pashm），双重互锁斜纹缂织（kani），拼接",
+      "accession": "33.112",
+      "credit": "Gift of Miss Annette Finnigan",
+      "caption": "细长的条纹延伸到织物末端，忽然变成两枚修长的弯尖花纹。",
+      "paragraphs": [
+        "展签还刊出围巾背面的商号标签，写着 Ganeshi Lall & Son。织物正面留下织工的图案，背面则保留了它进入商铺的线索。"
+      ],
+      "photos": [
+        {
+          "seq": 96,
+          "role": "view",
+          "alt": "条纹花端围巾",
+          "width": 1280,
+          "height": 1707,
+          "file": "096-view",
+          "widths": [
+            480,
+            900,
+            1280
+          ]
+        }
+      ],
+      "labels": [
+        {
+          "seq": 97,
+          "role": "label",
+          "alt": "条纹花端围巾 · 作品展签",
+          "width": 1707,
+          "height": 1280,
+          "file": "097-label",
+          "widths": [
+            480,
+            900,
+            1707
+          ]
+        }
+      ],
+      "links": [
+        [
+          "休斯顿美术馆 · Scarf",
+          "https://emuseum.mfah.org/objects/44655/scarf"
+        ]
+      ],
+      "cover": 96,
+      "publish": true
+    },
+    {
+      "id": "velvet",
+      "title": "红地花卉纹织金丝绒",
+      "englishTitle": "Velvet Panel",
+      "place": "印度，莫卧儿时期",
+      "date": "约1625年",
+      "medium": "丝绒，金属线绕芯纱织花",
+      "accession": "2023.108",
+      "credit": "Museum purchase funded by the 2023 Art of the Islamic Worlds Gala",
+      "caption": "羽叶围成尖拱形的格子，每一格都盛着一株花。",
+      "paragraphs": [
+        "看这块深红的丝绒，可以先沿着一条羽状叶带往上走。它与旁边的叶带相遇，围成一格，再分开去围下一格。格中可以找出石竹、莲花和鸢尾。",
+        "这件丝绒可能制于贾汉吉尔统治时期。展签列举了御座华盖、宫墙装饰和皇家帐幕等用途。若让它垂直悬下，绒面和金属线的反光会随着人的脚步改变。"
+      ],
+      "photos": [
+        {
+          "seq": 98,
+          "role": "view",
+          "alt": "红地花卉纹织金丝绒",
+          "width": 1280,
+          "height": 1707,
+          "file": "098-view",
+          "widths": [
+            480,
+            900,
+            1280
+          ]
+        }
+      ],
+      "labels": [
+        {
+          "seq": 99,
+          "role": "label",
+          "alt": "红地花卉纹织金丝绒 · 作品展签",
+          "width": 1280,
+          "height": 1707,
+          "file": "099-label",
+          "widths": [
+            480,
+            900,
+            1280
+          ]
+        }
+      ],
+      "size": "131.4 × 71.4 厘米",
+      "links": [
+        [
+          "休斯顿美术馆 · Velvet Panel",
+          "https://emuseum.mfah.org/objects/155959/velvet-panel"
+        ]
+      ],
+      "related": [
+        "tent",
+        "ladies-of-the-court"
+      ],
+      "cover": 98,
+      "publish": true
+    }
+  ]
+}

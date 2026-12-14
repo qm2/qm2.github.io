@@ -14,7 +14,8 @@ with sync_playwright() as p:
   page=browser.new_page(viewport={'width':width,'height':950});page.on('pageerror',lambda error:errors.append(str(error)))
   page.add_init_script("document.addEventListener('DOMContentLoaded',()=>{document.documentElement.style.scrollBehavior='auto'})")
   page.goto(BASE.replace('chola-bronzes/','south-asian-art/'))
-  assert page.locator('.notebook-index > .issue-link').count()==4
+  for path in ['early-buddhist-art', 'khajuraho', 'pala-stone', 'chola-bronzes', 'indian-textiles']:
+   assert page.locator(f'.notebook-index > .issue-link:is([href="../{path}/"], :has(a[href="../{path}/"]))').count()==1
   for sel in ['', ' > img', ' > div']:
    boxes=[el.bounding_box() for el in page.locator('.notebook-index > .issue-link'+sel).all()]
    assert max(v['x'] for v in boxes)-min(v['x'] for v in boxes)<1

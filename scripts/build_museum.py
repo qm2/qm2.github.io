@@ -200,5 +200,9 @@ build_egypt()
 from build_white_marble import build as build_white_marble
 build_white_marble()
 
+from build_paintings import frame as painting_frame
+from build_indian_textiles import build as build_indian_textiles
+build_indian_textiles(painting_frame)
+
 from build_sitemap import build as build_sitemap
 build_sitemap()
