@@ -1,272 +1,230 @@
 {
   "mode": "publish",
-  "batch_id": "ac1c3cb2538544bdb619978deb530531",
+  "batch_id": "033bf61a8217407c988efa100c9513f9",
   "images": [
     {
-      "key": "museum-notes/himalayan-art/images/dec26/h4556-c964fd506b8c.webp",
-      "size": 248008,
-      "sha256": "c964fd506b8cf0367a4ac1398581f39c22c12de2cb0a954270823b70e7bcc1f3",
+      "key": "museum-notes/himalayan-art/images/dec26/h4616-4f3ab95525e0.webp",
+      "size": 196490,
+      "sha256": "4f3ab95525e03ee6130c99e026ce3582808baa81f926fd69add84d59a3833605",
       "content_type": "image/webp",
-      "blob": "764cdd3b891f757676dc4d467d398663d8f74d07"
+      "blob": "73e6038dd8e111b23010108ba42ef73fa447713d"
     },
     {
-      "key": "museum-notes/pala-stone/images/dec26/h4558-aa5a0ab84cea.webp",
-      "size": 242014,
-      "sha256": "aa5a0ab84cea4390498ecb6e27d2c9300d1f6e974c799636d8ba5493f46d70c4",
+      "key": "museum-notes/himalayan-art/images/dec26/h4619-999c8f05bc77.webp",
+      "size": 231302,
+      "sha256": "999c8f05bc7721976b4918c728fa6e2c63a5ceff7ca6c824d1d6f61ae593f721",
       "content_type": "image/webp",
-      "blob": "5c77342fd74cdc9423999287ff9b51477e6d8f80"
+      "blob": "9d25c3fbffff88f61ad292134bc25ae719ce6398"
     },
     {
-      "key": "museum-notes/pala-stone/images/dec26/h4559-258bf1fa9d51.webp",
-      "size": 372490,
-      "sha256": "258bf1fa9d510ed7cf00e49670f6f6bd56fc1e3626211be440b2f948ce9e4cfc",
+      "key": "museum-notes/himalayan-art/images/dec26/h4621-4a7ca97d28c6.webp",
+      "size": 185840,
+      "sha256": "4a7ca97d28c6db913cb8e9133880926412a22d7bc203d6dc9f918f0280956e03",
       "content_type": "image/webp",
-      "blob": "fab927c5bed3fd69a4e4738df3a10d6ca68c32cd"
+      "blob": "fcdbc4ae1e47e065933b9e2f46b15f8f621c22b8"
     },
     {
-      "key": "museum-notes/pala-stone/images/dec26/h4560-8c8327b915dc.webp",
-      "size": 267274,
-      "sha256": "8c8327b915dc0935901853604ec7a714606c35471bee52da6d4d09e0ef5ba8c9",
+      "key": "museum-notes/himalayan-art/images/dec26/h4623-e455e7ff8086.webp",
+      "size": 91478,
+      "sha256": "e455e7ff8086b10c8cf33d05971a777306c4af770dd9d9f79069673653db2e42",
       "content_type": "image/webp",
-      "blob": "1f7e288b31c26378e432f6bf0c381db10cbfa2b9"
+      "blob": "484fc9c3b2bc091a572dc164e81fa3123bbcd955"
     },
     {
-      "key": "museum-notes/himalayan-art/images/dec26/h4562-7e8ab6a3ec0c.webp",
-      "size": 368034,
-      "sha256": "7e8ab6a3ec0c8496d101fb6f805832e18ac9ffbe0401ad8f423c1c2b46d1e47a",
+      "key": "museum-notes/himalayan-art/images/dec26/h4625-b223c510d75c.webp",
+      "size": 141032,
+      "sha256": "b223c510d75c8fd75370b99ad8fce091f1fe03cc5a7a4e69b41272dc070ca01b",
       "content_type": "image/webp",
-      "blob": "649a2450408242fced4f2bac226b81763d51f19d"
+      "blob": "76436a9b49ab4b1228e1107368a984bb81fb5a7a"
     },
     {
-      "key": "museum-notes/himalayan-art/images/dec26/h4564-7343aeb0c089.webp",
-      "size": 398474,
-      "sha256": "7343aeb0c0898b4ff8b683d45676c1285b958431ada7979ef6f4b9d2a3dd0296",
+      "key": "museum-notes/himalayan-art/images/dec26/h4626-0afc52e3a4d6.webp",
+      "size": 251500,
+      "sha256": "0afc52e3a4d6031c8b2dbf4b784b4e80f14f564152598c3772af827ce9c533be",
       "content_type": "image/webp",
-      "blob": "ca760b0d7842c198fe1a9e3e4e55774a5310cbca"
+      "blob": "2710dee26b06caceed8f3ac265bd1fa3dd7f06f6"
     },
     {
-      "key": "museum-notes/himalayan-art/images/dec26/h4565-4902d87ab082.webp",
-      "size": 622904,
-      "sha256": "4902d87ab082d73880dab5c2377866ad062a84b5f56dc7a88046b29ab0994b4b",
+      "key": "museum-notes/himalayan-art/images/dec26/h4627-bcc3611c0e21.webp",
+      "size": 111474,
+      "sha256": "bcc3611c0e216281afeb45b64931c7fd62613e8238df0307795512b3dab01230",
       "content_type": "image/webp",
-      "blob": "d38657b2af0c899bfdf893d62ecde839fb44af2b"
+      "blob": "b8e2b3f6f7f6f18935e69b5ab5cae1b34d2e9048"
     },
     {
-      "key": "museum-notes/himalayan-art/images/dec26/h4566-7b1897f744f1.webp",
-      "size": 594952,
-      "sha256": "7b1897f744f1292fb6cd973de253b3744603ddf8e3b76d0d0ed3828ea54bb154",
+      "key": "museum-notes/himalayan-art/images/dec26/h4628-417fadfce2c4.webp",
+      "size": 192348,
+      "sha256": "417fadfce2c4f99cbf3a0984364cbca12a00866633c9540c649621191be306e0",
       "content_type": "image/webp",
-      "blob": "324292cc81453ab3f0378770c538acdcc1353d22"
+      "blob": "232e649047d0c9556bb9a336867eb1bb3a9d5ef7"
     },
     {
-      "key": "museum-notes/himalayan-art/images/dec26/h4569-a96f38d19a4a.webp",
-      "size": 293798,
-      "sha256": "a96f38d19a4afb91614fcfff1eb3e4a78ab00b6b4adbf2f491a4ab351af2636f",
+      "key": "museum-notes/himalayan-art/images/dec26/h4630-223150540e87.webp",
+      "size": 383126,
+      "sha256": "223150540e87a8b84198a76ba42d517b9d196b33ae01788850601b035e7182f1",
       "content_type": "image/webp",
-      "blob": "7bc528e3ba77328f78030131be6ec13b700c77c9"
+      "blob": "a2a951cd02cf6eb353b06f859aff0cc755246a78"
     },
     {
-      "key": "museum-notes/himalayan-art/images/dec26/h4572-09addc7ccb05.webp",
-      "size": 144934,
-      "sha256": "09addc7ccb05c3cd19c40ed0aa3ddb47ab0d316790b9bacd1631432c3d33c5ad",
+      "key": "museum-notes/himalayan-art/images/dec26/h4633-fde79c09e158.webp",
+      "size": 335988,
+      "sha256": "fde79c09e158b08f9714554c82c5788dc08946ff4ade0f2b956707cbf2a29934",
       "content_type": "image/webp",
-      "blob": "213f173ade9a12a888e715e74b64848ba18c89e9"
+      "blob": "fa6e6f0cf781c19cdfac183bd46a26e148c41884"
     },
     {
-      "key": "museum-notes/himalayan-art/images/dec26/h4573-e669e4c43961.webp",
-      "size": 218812,
-      "sha256": "e669e4c439617de3f29f7d7c7021a67f4cc04bd4a754dce624efb876a4627c0c",
+      "key": "museum-notes/himalayan-art/images/dec26/h4634-e1f7caa66bba.webp",
+      "size": 351866,
+      "sha256": "e1f7caa66bba1ae8236bee28fa2768bcf1e3d273503f60e64ce271695caf88f3",
       "content_type": "image/webp",
-      "blob": "9754b5d638608ada5cd176bbf6c9a9c18d46f6b1"
+      "blob": "009710b7c8d0fb25369a251b5f7b810a562c038e"
     },
     {
-      "key": "museum-notes/himalayan-art/images/dec26/h4575-29d7b2915d52.webp",
-      "size": 375020,
-      "sha256": "29d7b2915d521d43564e9d5752dff12051f589e27e2278e6b7ceb3e2e3e7e536",
+      "key": "museum-notes/himalayan-art/images/dec26/h4636-bc3e0afbb780.webp",
+      "size": 157576,
+      "sha256": "bc3e0afbb7802c1214dbb50b1ac9bef2af87441e1750fc8f3c0a7c61b82aede0",
       "content_type": "image/webp",
-      "blob": "e7166bbd701e569307c9a7a4ca49740b992c06fe"
+      "blob": "bca464772bbe5ceeb5c23f8ca8f9f10667b425bc"
     },
     {
-      "key": "museum-notes/himalayan-art/images/dec26/h4577-12005338d62e.webp",
-      "size": 196586,
-      "sha256": "12005338d62e75623f0d1af44015d8bc7be8067f8895687702acac68c63f9984",
+      "key": "museum-notes/himalayan-art/images/dec26/h4638-98a3cff4f1a3.webp",
+      "size": 121704,
+      "sha256": "98a3cff4f1a35d8784f2490bf919986f06330ef0ff120e0ddbba55fafc571b89",
       "content_type": "image/webp",
-      "blob": "2214d7ea8119234a2046da029f05f127997e95cb"
+      "blob": "b734dbab6973936a168fa4469bdf98fb531a23be"
     },
     {
-      "key": "museum-notes/himalayan-art/images/dec26/h4578-29e5c92e1360.webp",
-      "size": 160502,
-      "sha256": "29e5c92e1360d5f24a94883eb7e4933fb14d26c8cd8137e037c8f95b51b7e4a7",
+      "key": "museum-notes/himalayan-art/images/dec26/h4639-623de14f43c9.webp",
+      "size": 231542,
+      "sha256": "623de14f43c9e3ff05f4e1ee0eb8f557975a690bf79d3c019274b696856c53be",
       "content_type": "image/webp",
-      "blob": "310ed8ad4cb255912d54079719db0afdc37127b2"
+      "blob": "14ec8f8603a9e4dc1f000e83bbfa1f2fd000a3f9"
     },
     {
-      "key": "museum-notes/himalayan-art/images/dec26/h4579-3e69682195a1.webp",
-      "size": 229338,
-      "sha256": "3e69682195a16a98cc4f8013ee2747dbedb2b9c3c556393c80211eead73e3891",
+      "key": "museum-notes/himalayan-art/images/dec26/h4641-fcd05d034587.webp",
+      "size": 281778,
+      "sha256": "fcd05d03458785b783b2133ab83771d1fa81630d3bf18e7a1e77801ab551dfa5",
       "content_type": "image/webp",
-      "blob": "05e96226aac168944b024f6f6487268f424d920d"
+      "blob": "de8949252c4c1d51c8c2e8748b64d3cd5a26326b"
     },
     {
-      "key": "museum-notes/himalayan-art/images/dec26/h4580-493c5b29be60.webp",
-      "size": 374032,
-      "sha256": "493c5b29be6033fa5e71da970be9207fd4ce40aa05ebe4486acc6c991b5c0940",
+      "key": "museum-notes/himalayan-art/images/dec26/h4643-9d81db6a2a49.webp",
+      "size": 199478,
+      "sha256": "9d81db6a2a49d56104e1909467c98c4367491f7fdea88cd8be4a88294b165106",
       "content_type": "image/webp",
-      "blob": "2d2c445dd9e88d53d8dcce9e1f699dcfad538854"
+      "blob": "a53fa29bc72a5edde03bd3ebd909e5781c90c79f"
     },
     {
-      "key": "museum-notes/himalayan-art/images/dec26/h4584-84ce186747a8.webp",
-      "size": 284008,
-      "sha256": "84ce186747a8b526746783a6b8952287ff958111cacaae692d78149d1a8cdb41",
+      "key": "museum-notes/himalayan-art/images/dec26/h4645-bd5e59c83f72.webp",
+      "size": 454810,
+      "sha256": "bd5e59c83f728261b9b8cc8764dbc5af5b0976681947845675784166cfe6435d",
       "content_type": "image/webp",
-      "blob": "16bdb80bb62fe7b00a9395ad1872fe6b42a68535"
+      "blob": "f48b407dae896b855ba981be1bad08c8826a14a8"
     },
     {
-      "key": "museum-notes/himalayan-art/images/dec26/h4585-11358835f0ba.webp",
-      "size": 348806,
-      "sha256": "11358835f0baaeb1b7a723d1dd1acef71ee7bddfe503c88bd0ab11df73ccb7fb",
+      "key": "museum-notes/himalayan-art/images/dec26/h4646-6bc02ae123f5.webp",
+      "size": 335104,
+      "sha256": "6bc02ae123f55f33cf5720e236c195a41e11c82350bef130be854155ab9e07c2",
       "content_type": "image/webp",
-      "blob": "6e09747243cf470fd79da2a356b22044f4fb7b75"
+      "blob": "af48abb4abeb6ccd620502a71f218fc99e797c62"
     },
     {
-      "key": "museum-notes/himalayan-art/images/dec26/h4586-908360236026.webp",
-      "size": 224502,
-      "sha256": "90836023602632f781763f61a2defd779e2527652684474575843739568b472f",
+      "key": "museum-notes/himalayan-art/images/dec26/h4647-0dfa33a83924.webp",
+      "size": 481000,
+      "sha256": "0dfa33a83924fda88832ff789dfae80ec43c73229525f9111779768e88f3fdc6",
       "content_type": "image/webp",
-      "blob": "abaf6a8f7486005e26caa76f3b96fcaefc994d12"
+      "blob": "ef830222e454caac8cd533b6aeb7a45e2350b657"
     },
     {
-      "key": "museum-notes/himalayan-art/images/dec26/h4588-e7864fbada87.webp",
-      "size": 235008,
-      "sha256": "e7864fbada870a6d05bba00de530df4101b3c842f3f49f5c55546385fc93c36b",
+      "key": "museum-notes/himalayan-art/images/dec26/h4648-29b3bb8a7568.webp",
+      "size": 480800,
+      "sha256": "29b3bb8a7568b102acbfe383ada2875ce6a9e828d1182a1abf1c0fe988ba73ee",
       "content_type": "image/webp",
-      "blob": "e035b698b915268b386b432bd890fd9f1640b570"
+      "blob": "e892f84564609c6530b5628dd9ffa1975843ccb0"
     },
     {
-      "key": "museum-notes/himalayan-art/images/dec26/h4589-0dbf25e8684e.webp",
-      "size": 217284,
-      "sha256": "0dbf25e8684ec57bebfec4775813ce89c9ab6188e588e685b24578d4c099984a",
+      "key": "museum-notes/himalayan-art/images/dec26/h4649-013f4f3eb4fa.webp",
+      "size": 298036,
+      "sha256": "013f4f3eb4fa797cff72fe89871154d3656d1b4250f6523e5f766a168d5a2d73",
       "content_type": "image/webp",
-      "blob": "263b7a2e5722dcbcfbcd328d639d570a536cc18b"
+      "blob": "83955f5d16cb8cef4273f29aa46849e1ee4c2b08"
     },
     {
-      "key": "museum-notes/pala-stone/images/dec26/h4591-a233cc9686de.webp",
-      "size": 133038,
-      "sha256": "a233cc9686de7e91cec1ad24fbee3b6216062445292bde4f3f73aff0f727674a",
+      "key": "museum-notes/himalayan-art/images/dec26/h4650-2e8d4d529275.webp",
+      "size": 316686,
+      "sha256": "2e8d4d529275edfca49d3c52e8bb6663bdbb9e25f09941eaf98b825c528a6047",
       "content_type": "image/webp",
-      "blob": "c30ad5755e29c6311decc2df7a4fcaaa1c876890"
+      "blob": "7ba869a3611746272d3d6b2ef759b1896678b406"
     },
     {
-      "key": "museum-notes/pala-stone/images/dec26/h4592-7d0e8026d073.webp",
-      "size": 117436,
-      "sha256": "7d0e8026d073d1acbad5170c3aa291863a650b2cac15b3300599d37624f226d6",
+      "key": "museum-notes/himalayan-art/images/dec26/h4652-d6fd9cca382c.webp",
+      "size": 579786,
+      "sha256": "d6fd9cca382c4412feef7a8519c4e29a555cd6d61c12ee8f7d9e706e55620884",
       "content_type": "image/webp",
-      "blob": "cd3b1deb4bd72722876be849528c92b9f7dea317"
+      "blob": "78b2029e0f1f69ab190d52dcbd4be218c724dc6e"
     },
     {
-      "key": "museum-notes/pala-stone/images/dec26/h4593-a507d1c92b56.webp",
-      "size": 182892,
-      "sha256": "a507d1c92b563163485f8c06b198955c2357a4654cdf2b1d2c99a008695a1a85",
+      "key": "museum-notes/himalayan-art/images/dec26/h4653-287360c6aa4c.webp",
+      "size": 566202,
+      "sha256": "287360c6aa4c13b7ccdc4027bbf4ea63b6d810d88a23c0a419815da98af41447",
       "content_type": "image/webp",
-      "blob": "6029d55a1259e0652d5d28d1d377820193cc0290"
+      "blob": "3d903657db4e2bfcff0b85a0e70cbcaa2a9b9ece"
     },
     {
-      "key": "museum-notes/himalayan-art/images/dec26/h4595-4f266c127c6c.webp",
-      "size": 294326,
-      "sha256": "4f266c127c6c2153096b99f5e7bddaea6bcf32389eeab2aa27dfbd0e47f7d0f0",
+      "key": "museum-notes/himalayan-art/images/dec26/h4654-5f0a7e36612d.webp",
+      "size": 534838,
+      "sha256": "5f0a7e36612da36dee39d0e189feebd14165279981c64d725fb9e26d62f245b7",
       "content_type": "image/webp",
-      "blob": "972798e1e0ece7768423262f478f5f3836b52ab3"
+      "blob": "8c357ee1b101f4933864d7fcf6b4c20c2f657373"
     },
     {
-      "key": "museum-notes/pala-stone/images/dec26/h4597-049200f6c104.webp",
-      "size": 313514,
-      "sha256": "049200f6c104b691dcf9e343c11848a9f2b9fe2869079528bc451f14199d497d",
+      "key": "museum-notes/himalayan-art/images/dec26/h4656-25605e5b4763.webp",
+      "size": 364532,
+      "sha256": "25605e5b4763f2e9665d3884c264c785430cccf9de425b6cd41aa68a84be57fb",
       "content_type": "image/webp",
-      "blob": "6896afaa85502b3d33882cd2487a05009b0cedd4"
+      "blob": "98ae19197d2b1486ca36f82f42295ec9035ba989"
     },
     {
-      "key": "museum-notes/pala-stone/images/dec26/h4599-b6e6d3323f3a.webp",
-      "size": 480070,
-      "sha256": "b6e6d3323f3a13e5b60095de924272513c8d0e68dbc09979a150d91ad97c5f24",
+      "key": "museum-notes/himalayan-art/images/dec26/h4657-747dd9c95704.webp",
+      "size": 661886,
+      "sha256": "747dd9c95704c52ec719f51b479e3743ef2c98d641abf24b742e53d315cfce3e",
       "content_type": "image/webp",
-      "blob": "3e01013f19ccbbbf8db32987f10abcb1f2144327"
+      "blob": "2e786c4477af4161c4afd3c125db89c78b712fd9"
     },
     {
-      "key": "museum-notes/himalayan-art/images/dec26/h4600-ecdf530155d5-v2.webp",
-      "size": 159870,
-      "sha256": "ecdf530155d57c5ad1dcb1970552df6a10e10105555f7a318f47b3892b32ce5f",
+      "key": "museum-notes/himalayan-art/images/dec26/h4658-634f94385d6d.webp",
+      "size": 787654,
+      "sha256": "634f94385d6d6e54a7090350f1f9aff5484a6db4d3056e3f7633be946fd2520b",
       "content_type": "image/webp",
-      "blob": "9033beef66539cdf400e0af501c3f7171e87a87f"
+      "blob": "851434fc7945360df95d930cffe5ea71c92833fd"
     },
     {
-      "key": "museum-notes/himalayan-art/images/dec26/h4602-29417fbf8481.webp",
-      "size": 185194,
-      "sha256": "29417fbf84815ecdbcca4eb5d55663ba6aa4233be8c9945c3af308849d7f20a5",
+      "key": "museum-notes/himalayan-art/images/dec26/h4659-c39a9b4defa9.webp",
+      "size": 715664,
+      "sha256": "c39a9b4defa9c03297d5e35cc686f9a3cdd9a3a81352b2477da9e31867406040",
       "content_type": "image/webp",
-      "blob": "31d8f9fe8649b97233e6ba7eee7c9fd60233def4"
+      "blob": "576025ee501e2b174cf03345358f69c2db606bd2"
     },
     {
-      "key": "museum-notes/himalayan-art/images/dec26/h4603-686b6389eaf7.webp",
-      "size": 281086,
-      "sha256": "686b6389eaf77a6d9e40f492593d762642dfcff4941fc15f12c7da5828f18fb6",
+      "key": "museum-notes/himalayan-art/images/dec26/h4660-cf049477ac3c.webp",
+      "size": 725540,
+      "sha256": "cf049477ac3c38f62c0901ad466e9805de6b11543a096af34be422da61e8edfa",
       "content_type": "image/webp",
-      "blob": "c131ec3df66b55f94b2d20ba8752c60a4b95e389"
+      "blob": "913116615a085dbaff5dba2815274252bf158f29"
     },
     {
-      "key": "museum-notes/himalayan-art/images/dec26/h4604-3655daea2fbe.webp",
-      "size": 225238,
-      "sha256": "3655daea2fbef30107d1d4277c817bb39ee3129dee3eabba23b4a60c1f03db8f",
+      "key": "museum-notes/himalayan-art/images/dec26/h4661-7761915e90fd.webp",
+      "size": 616844,
+      "sha256": "7761915e90fd7a94e59041bf5fdbe1fef5b97e38c53ee71e73f5a6f9489b52ac",
       "content_type": "image/webp",
-      "blob": "fb2e97f334b32cb1d0fcff2a2107d98d508dfe63"
+      "blob": "27ea0fc2d73b27b187cdf902f8a2c70c72e7073c"
     },
     {
-      "key": "museum-notes/himalayan-art/images/dec26/h4605-74eb127fef0d.webp",
-      "size": 257290,
-      "sha256": "74eb127fef0d5ff4264c6069cb17fb06048391c361e3133928de6e33f509d485",
+      "key": "museum-notes/himalayan-art/images/dec26/h4662-75e7b3ea1c9b.webp",
+      "size": 694386,
+      "sha256": "75e7b3ea1c9b3dc152da3bd5f1da2ec22e8158f2b0130a502ff64411b01ded03",
       "content_type": "image/webp",
-      "blob": "382b437bdd808ca7bc1610fe3af1a13a597bef81"
-    },
-    {
-      "key": "museum-notes/himalayan-art/images/dec26/h4607-d3fc66f9b53d.webp",
-      "size": 237732,
-      "sha256": "d3fc66f9b53df1021c18c5996e6cd7aa8c3f48a2bfc7c71e7565feaf70ea73ef",
-      "content_type": "image/webp",
-      "blob": "2a0dbd6f5bd49f04cabe4a272e4e249b46dc7adf"
-    },
-    {
-      "key": "museum-notes/himalayan-art/images/dec26/h4608-c3c12e6bb55b.webp",
-      "size": 201878,
-      "sha256": "c3c12e6bb55be96ddb72adcfe212df676158d1df8bcd4119c07d31104d7b6308",
-      "content_type": "image/webp",
-      "blob": "d238ca0755fdcfc6985b8e92f64f283f784e5228"
-    },
-    {
-      "key": "museum-notes/himalayan-art/images/dec26/h4609-9d8475b7f236.webp",
-      "size": 165616,
-      "sha256": "9d8475b7f2368a97f6816e6c7403f6e1bf27a00298a39e93f91f7284fb412c5a",
-      "content_type": "image/webp",
-      "blob": "a43854c1be3981bab63125826607e93ad57cf4b6"
-    },
-    {
-      "key": "museum-notes/himalayan-art/images/dec26/h4611-f1cf54dafe7b.webp",
-      "size": 119606,
-      "sha256": "f1cf54dafe7bfc7c96a44488c0d448f84233de225ef73bc586a5dc054627bdba",
-      "content_type": "image/webp",
-      "blob": "14cefa4f7b6c1ef04433c7cd6af42749a44bf1ac"
-    },
-    {
-      "key": "museum-notes/himalayan-art/images/dec26/h4613-82eda6c731aa.webp",
-      "size": 123886,
-      "sha256": "82eda6c731aa5a5d8ff565bc62df7eba86d7aff509c82634241f21679198b92a",
-      "content_type": "image/webp",
-      "blob": "7d399a27e3d8b9d35692314bf8d9cf948e5ed6df"
-    },
-    {
-      "key": "museum-notes/himalayan-art/images/dec26/h4615-02cdd4e7d503.webp",
-      "size": 110434,
-      "sha256": "02cdd4e7d503feb13249182bcd0bde895567a7723711dcd386951b5c81fb7584",
-      "content_type": "image/webp",
-      "blob": "d54ac099847865b20ab15394b8e3ab65dde6674c"
+      "blob": "845ec4d54fa18312dafa1f322171af97045f563e"
     }
   ]
 }
