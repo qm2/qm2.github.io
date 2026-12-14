@@ -1,0 +1,12 @@
+{
+  "mode": "verify",
+  "images": [
+    {
+      "key": "museum-notes/r2-check/images/c90cff659645.webp",
+      "content_type": "image/webp",
+      "size": 42,
+      "sha256": "c90cff659645a312a28804965f3dbc34061338f7234ff5d6ddb2c57e9eadec15",
+      "blob": "7e7229eb635107465eabdb80b947cc21c080b28f"
+    }
+  ]
+}
