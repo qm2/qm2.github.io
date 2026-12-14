@@ -72,8 +72,8 @@ def sources(item):
 
 
 def facts(item):
-    fields = [('原题', 'englishTitle'), ('材质', 'medium'), ('尺寸', 'size'), ('销地', 'market'),
-              ('编号', 'accession'), ('来源', 'credit')]
+    fields = [('原题', 'englishTitle'), ('年代', 'date'), ('材质', 'medium'), ('尺寸', 'size'),
+              ('销地', 'market'), ('编号', 'accession'), ('来源', 'credit')]
     rows = ''.join(f'<div><dt>{title}</dt><dd>{e(item[key])}</dd></div>' for title, key in fields if item.get(key))
     return f'<dl>{rows}</dl>' + prose([item['datingNote']] if item.get('datingNote') else [])
 

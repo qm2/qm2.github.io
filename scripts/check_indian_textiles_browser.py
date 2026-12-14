@@ -95,6 +95,8 @@ def check(page, width):
             button.click()
         panel = page.locator('#study-' + slug)
         assert panel.is_visible() and page.locator('.study:visible').count() == 1
+        date = panel.locator('dt:text-is("年代") + dd')
+        assert date.is_visible() and date.inner_text() == item['date'], slug
         if panel.locator('summary').count() and not panel.locator('details[open]').count():
             panel.locator('summary').click()
         files = panel.locator('.photo-open').evaluate_all('links=>links.map(a=>a.href.split("/").pop())')
