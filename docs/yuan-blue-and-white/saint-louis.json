@@ -1,0 +1,60 @@
+{
+  "pending": [
+    {
+      "section": "jars",
+      "insert_after": "sama-lion-jar",
+      "work": {
+        "id": "slam-lion-jar",
+        "title": "青花狮首耳罐",
+        "original_title": "Jar (guan) with Lion-Mask Handles",
+        "short": "圣路易斯 · 狮首罐",
+        "museum": "圣路易斯美术馆",
+        "accession": "67:2014",
+        "date": "元，14世纪早期至中期",
+        "material": "景德镇窑，瓷，釉下青花",
+        "dimensions": "高 39.5 厘米，另两向 35.6 × 32.4 厘米",
+        "size": "高 39.5 厘米",
+        "unit": "blue",
+        "observation": "正对狮首，能看见胡须分作两束，向两侧的云肩纹伸去。",
+        "paragraphs": [
+          {"text": "狮首夹在两个下垂的开光之间。往下看，一圈细密的边饰隔开了肩部的浅淡线条与腹部浓蓝的牡丹。", "sources": [0]}
+        ],
+        "note": "斯平克亚洲艺术收藏，由伊迪丝与 C. C. 约翰逊·斯平克夫妇遗赠。",
+        "sources": [["圣路易斯美术馆 · 狮首耳罐", "https://www.slam.org/collection/objects/44008/"]],
+        "note_sources": [0],
+        "visit_date": null,
+        "photo": null,
+        "width": null,
+        "height": null
+      }
+    },
+    {
+      "section": "meiping",
+      "insert_after": "richard-kan-meiping",
+      "work": {
+        "id": "slam-peony-lotus-meiping",
+        "title": "青花缠枝牡丹莲花纹梅瓶",
+        "original_title": "Prunus Vase (meiping) with Design of Peony and Lotus Scrolls",
+        "short": "圣路易斯 · 牡丹莲花梅瓶",
+        "museum": "圣路易斯美术馆",
+        "accession": "2:2000",
+        "date": "元，14世纪早期",
+        "material": "景德镇窑，瓷，釉下青花",
+        "dimensions": "高 42.5 厘米，宽 24.4 厘米",
+        "size": "高 42.5 厘米",
+        "unit": "blue",
+        "observation": "肩上的莲花排得很密。往下看，牡丹的枝叶在瓶腹舒展开来。",
+        "paragraphs": [
+          {"text": "瓶身从丰肩向下收窄。花枝走到近足处，横向的花带换成了细长的竖瓣。", "sources": [0]}
+        ],
+        "note": "2000 年，圣路易斯美术馆从纽约怀古堂（Kaikodo）购入。购藏款由伊迪丝·斯平克捐赠，以纪念她的丈夫。",
+        "sources": [["圣路易斯美术馆 · 牡丹莲花纹梅瓶", "https://www.slam.org/collection/objects/38711/"]],
+        "note_sources": [0],
+        "visit_date": null,
+        "photo": null,
+        "width": null,
+        "height": null
+      }
+    }
+  ]
+}
