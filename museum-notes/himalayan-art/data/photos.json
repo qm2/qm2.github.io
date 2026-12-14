@@ -5214,5 +5214,2945 @@
     "visit_id": null,
     "caption": "观音54.3098现场展签：材质、开眼与装藏说明",
     "remote_media": "h3955"
+  },
+  {
+    "photo_id": "h4405",
+    "sequence": 4405,
+    "path": "https://images.mertonmuseum.com/museum-notes/himalayan-art/images/dec26/h4405-8c1c1d352a9b.webp",
+    "sha256": "8c1c1d352a9b61de9e55783c6ecb6d8dbc01e5efad3b406ca2512cb5161031a4",
+    "width": 1280,
+    "height": 1707,
+    "bytes": 187280,
+    "roles": [
+      "detail"
+    ],
+    "work_ids": [
+      "w1546"
+    ],
+    "public_asset": true,
+    "thumbnail_path": "https://images.mertonmuseum.com/museum-notes/himalayan-art/images/dec26/h4405-8c1c1d352a9b.webp",
+    "default_use": "detail",
+    "caption": "曾由西藏王族僧人供奉的克什米尔佛 · 斜侧全身",
+    "remote_media": "h4405",
+    "do_not_publish": false
+  },
+  {
+    "photo_id": "h4410",
+    "sequence": 4410,
+    "path": "https://images.mertonmuseum.com/museum-notes/himalayan-art/images/dec26/h4410-9177e06464ce.webp",
+    "sha256": "9177e06464ce1b8e6fa32dbd6acf1c988292b37149bc61ada5ff7731ef322f6d",
+    "width": 1280,
+    "height": 1707,
+    "bytes": 167108,
+    "roles": [
+      "detail"
+    ],
+    "work_ids": [
+      "w1546"
+    ],
+    "public_asset": true,
+    "thumbnail_path": "https://images.mertonmuseum.com/museum-notes/himalayan-art/images/dec26/h4410-9177e06464ce.webp",
+    "default_use": "detail",
+    "caption": "曾由西藏王族僧人供奉的克什米尔佛 · 背光与右手侧影",
+    "remote_media": "h4410",
+    "do_not_publish": false
+  },
+  {
+    "photo_id": "h4411",
+    "sequence": 4411,
+    "path": "https://images.mertonmuseum.com/museum-notes/himalayan-art/images/dec26/h4411-50412986ef39.webp",
+    "sha256": "50412986ef3970133df25bd6bde3d702a77ae445043dc115d2e19ffe210b0e19",
+    "width": 1280,
+    "height": 1707,
+    "bytes": 184570,
+    "roles": [
+      "detail"
+    ],
+    "work_ids": [
+      "w1546"
+    ],
+    "public_asset": true,
+    "thumbnail_path": "https://images.mertonmuseum.com/museum-notes/himalayan-art/images/dec26/h4411-50412986ef39.webp",
+    "default_use": "detail",
+    "caption": "曾由西藏王族僧人供奉的克什米尔佛 · 面容与施无畏印",
+    "remote_media": "h4411",
+    "do_not_publish": false
+  },
+  {
+    "photo_id": "h4409",
+    "sequence": 4409,
+    "path": "https://images.mertonmuseum.com/museum-notes/himalayan-art/images/dec26/h4409-406e6380bb7c.webp",
+    "sha256": "406e6380bb7c94c3b6e2d2d9064d919904dd07986728a4bc8b9e4d7c72615b16",
+    "width": 1707,
+    "height": 1280,
+    "bytes": 358182,
+    "roles": [
+      "detail"
+    ],
+    "work_ids": [
+      "w1546"
+    ],
+    "public_asset": true,
+    "thumbnail_path": "https://images.mertonmuseum.com/museum-notes/himalayan-art/images/dec26/h4409-406e6380bb7c.webp",
+    "default_use": "detail",
+    "caption": "曾由西藏王族僧人供奉的克什米尔佛 · 莲座与座脚",
+    "remote_media": "h4409",
+    "do_not_publish": false
+  },
+  {
+    "photo_id": "h4413",
+    "sequence": 4413,
+    "path": "https://images.mertonmuseum.com/museum-notes/himalayan-art/images/dec26/h4413-033c5f7091d6.webp",
+    "sha256": "033c5f7091d64cd5a3c48af919ae7867dfac52935f6fb9c7929cde708166da63",
+    "width": 1280,
+    "height": 1707,
+    "bytes": 557424,
+    "roles": [
+      "artwork"
+    ],
+    "work_ids": [
+      "w1561"
+    ],
+    "public_asset": true,
+    "thumbnail_path": "https://images.mertonmuseum.com/museum-notes/himalayan-art/images/dec26/h4413-400-046b92ab5cb8.webp",
+    "default_use": "primary",
+    "caption": "乌玛女神",
+    "remote_media": "h4413",
+    "do_not_publish": false
+  },
+  {
+    "photo_id": "h4415",
+    "sequence": 4415,
+    "path": "https://images.mertonmuseum.com/museum-notes/himalayan-art/images/dec26/h4415-9104e6bc892a.webp",
+    "sha256": "9104e6bc892a671d3bb9a120a7d642fe72762c5f465eff85dab8c7733aca29e7",
+    "width": 1280,
+    "height": 1707,
+    "bytes": 586566,
+    "roles": [
+      "detail"
+    ],
+    "work_ids": [
+      "w1561"
+    ],
+    "public_asset": true,
+    "thumbnail_path": "https://images.mertonmuseum.com/museum-notes/himalayan-art/images/dec26/h4415-9104e6bc892a.webp",
+    "default_use": "detail",
+    "caption": "乌玛女神 · 侧面坐姿",
+    "remote_media": "h4415",
+    "do_not_publish": false
+  },
+  {
+    "photo_id": "h4417",
+    "sequence": 4417,
+    "path": "https://images.mertonmuseum.com/museum-notes/himalayan-art/images/dec26/h4417-705358d1bda9.webp",
+    "sha256": "705358d1bda9ccc1cb39a3bd65acb7e5c63978fca7e31214bb0a45a41ed41b3e",
+    "width": 1280,
+    "height": 1707,
+    "bytes": 358520,
+    "roles": [
+      "detail"
+    ],
+    "work_ids": [
+      "w1561"
+    ],
+    "public_asset": true,
+    "thumbnail_path": "https://images.mertonmuseum.com/museum-notes/himalayan-art/images/dec26/h4417-705358d1bda9.webp",
+    "default_use": "detail",
+    "caption": "乌玛女神 · 冠饰与项链",
+    "remote_media": "h4417",
+    "do_not_publish": false
+  },
+  {
+    "photo_id": "h4416",
+    "sequence": 4416,
+    "path": "https://images.mertonmuseum.com/museum-notes/himalayan-art/images/dec26/h4416-2a511310b15e.webp",
+    "sha256": "2a511310b15ef8cc5930f3210b08eb631d593e230368490e7f63f4d7863f2ec9",
+    "width": 1280,
+    "height": 1707,
+    "bytes": 495636,
+    "roles": [
+      "detail"
+    ],
+    "work_ids": [
+      "w1561"
+    ],
+    "public_asset": true,
+    "thumbnail_path": "https://images.mertonmuseum.com/museum-notes/himalayan-art/images/dec26/h4416-2a511310b15e.webp",
+    "default_use": "detail",
+    "caption": "乌玛女神 · 屈膝与足饰",
+    "remote_media": "h4416",
+    "do_not_publish": false
+  },
+  {
+    "photo_id": "h4426",
+    "sequence": 4426,
+    "path": "https://images.mertonmuseum.com/museum-notes/himalayan-art/images/dec26/h4426-f73c94458977.webp",
+    "sha256": "f73c9445897768c1c3a2cdcc32582f22dda0f77475049a68adb9ba1198f26958",
+    "width": 1280,
+    "height": 1707,
+    "bytes": 281986,
+    "roles": [
+      "artwork"
+    ],
+    "work_ids": [
+      "w4426"
+    ],
+    "public_asset": true,
+    "thumbnail_path": "https://images.mertonmuseum.com/museum-notes/himalayan-art/images/dec26/h4426-400-c87e5adae89a.webp",
+    "default_use": "primary",
+    "caption": "王室女供养人",
+    "remote_media": "h4426",
+    "do_not_publish": false
+  },
+  {
+    "photo_id": "h4437",
+    "sequence": 4437,
+    "path": "https://images.mertonmuseum.com/museum-notes/himalayan-art/images/dec26/h4437-ae7a4ab41c6e.webp",
+    "sha256": "ae7a4ab41c6e06c7f9c3cdc7e0a0be85a9aba6f3326f0b1d729c28ef37b13b8e",
+    "width": 1280,
+    "height": 1707,
+    "bytes": 267026,
+    "roles": [
+      "artwork"
+    ],
+    "work_ids": [
+      "w1558"
+    ],
+    "public_asset": true,
+    "thumbnail_path": "https://images.mertonmuseum.com/museum-notes/himalayan-art/images/dec26/h4437-400-1ac970f3c5d9.webp",
+    "default_use": "primary",
+    "caption": "却英多杰象牙观音",
+    "remote_media": "h4437",
+    "do_not_publish": false
+  },
+  {
+    "photo_id": "h4439",
+    "sequence": 4439,
+    "path": "https://images.mertonmuseum.com/museum-notes/himalayan-art/images/dec26/h4439-85af27c16a1b.webp",
+    "sha256": "85af27c16a1bf8aa143c2112bf51fe0cf13f68b4f43c9138c2c229d2cf6a18f5",
+    "width": 1280,
+    "height": 1707,
+    "bytes": 224706,
+    "roles": [
+      "detail"
+    ],
+    "work_ids": [
+      "w1558"
+    ],
+    "public_asset": true,
+    "thumbnail_path": "https://images.mertonmuseum.com/museum-notes/himalayan-art/images/dec26/h4439-85af27c16a1b.webp",
+    "default_use": "detail",
+    "caption": "却英多杰象牙观音 · 侧面的衣带与莲茎",
+    "remote_media": "h4439",
+    "do_not_publish": false
+  },
+  {
+    "photo_id": "h4440",
+    "sequence": 4440,
+    "path": "https://images.mertonmuseum.com/museum-notes/himalayan-art/images/dec26/h4440-a0dd523c30a8.webp",
+    "sha256": "a0dd523c30a881de97be69b019cda7c65a3c1dd52bfe947bab4e0dc61246a24f",
+    "width": 1280,
+    "height": 1707,
+    "bytes": 135342,
+    "roles": [
+      "detail"
+    ],
+    "work_ids": [
+      "w1558"
+    ],
+    "public_asset": true,
+    "thumbnail_path": "https://images.mertonmuseum.com/museum-notes/himalayan-art/images/dec26/h4440-a0dd523c30a8.webp",
+    "default_use": "detail",
+    "caption": "却英多杰象牙观音 · 发冠与面容",
+    "remote_media": "h4440",
+    "do_not_publish": false
+  },
+  {
+    "photo_id": "h4441",
+    "sequence": 4441,
+    "path": "https://images.mertonmuseum.com/museum-notes/himalayan-art/images/dec26/h4441-487df34fb525.webp",
+    "sha256": "487df34fb5258bc5341260e6800fa225491672c076c26d29c097d5fd2bd69ea0",
+    "width": 1280,
+    "height": 1707,
+    "bytes": 413666,
+    "roles": [
+      "detail"
+    ],
+    "work_ids": [
+      "w1558"
+    ],
+    "public_asset": true,
+    "thumbnail_path": "https://images.mertonmuseum.com/museum-notes/himalayan-art/images/dec26/h4441-487df34fb525.webp",
+    "default_use": "detail",
+    "caption": "却英多杰象牙观音 · 足下的小像",
+    "remote_media": "h4441",
+    "do_not_publish": false
+  },
+  {
+    "photo_id": "h4444",
+    "sequence": 4444,
+    "path": "https://images.mertonmuseum.com/museum-notes/himalayan-art/images/dec26/h4444-b937770c831c.webp",
+    "sha256": "b937770c831cf90e6e4c45ab131a281ea44c379d8a77d280a6a6cec0f03b510c",
+    "width": 1280,
+    "height": 1707,
+    "bytes": 366902,
+    "roles": [
+      "artwork"
+    ],
+    "work_ids": [
+      "w1563"
+    ],
+    "public_asset": true,
+    "thumbnail_path": "https://images.mertonmuseum.com/museum-notes/himalayan-art/images/dec26/h4444-400-bc91284ba770.webp",
+    "default_use": "primary",
+    "caption": "泥塑金刚亥母",
+    "remote_media": "h4444",
+    "do_not_publish": false
+  },
+  {
+    "photo_id": "h4445",
+    "sequence": 4445,
+    "path": "https://images.mertonmuseum.com/museum-notes/himalayan-art/images/dec26/h4445-b6f163724042.webp",
+    "sha256": "b6f1637240426dfd5272183ecf0c8fae83d709e2f7e589e1e34bf23c7a140cb0",
+    "width": 1280,
+    "height": 1707,
+    "bytes": 374222,
+    "roles": [
+      "detail"
+    ],
+    "work_ids": [
+      "w1563"
+    ],
+    "public_asset": true,
+    "thumbnail_path": "https://images.mertonmuseum.com/museum-notes/himalayan-art/images/dec26/h4445-b6f163724042.webp",
+    "default_use": "detail",
+    "caption": "泥塑金刚亥母 · 侧面舞姿",
+    "remote_media": "h4445",
+    "do_not_publish": false
+  },
+  {
+    "photo_id": "h4446",
+    "sequence": 4446,
+    "path": "https://images.mertonmuseum.com/museum-notes/himalayan-art/images/dec26/h4446-d7d5e882ed1e.webp",
+    "sha256": "d7d5e882ed1ec2bf49a1a68426c275f7fc84d2a99c3baccdbc2fa53eca081218",
+    "width": 1280,
+    "height": 1707,
+    "bytes": 308862,
+    "roles": [
+      "detail"
+    ],
+    "work_ids": [
+      "w1563"
+    ],
+    "public_asset": true,
+    "thumbnail_path": "https://images.mertonmuseum.com/museum-notes/himalayan-art/images/dec26/h4446-d7d5e882ed1e.webp",
+    "default_use": "detail",
+    "caption": "泥塑金刚亥母 · 扬起的右臂与面容",
+    "remote_media": "h4446",
+    "do_not_publish": false
+  },
+  {
+    "photo_id": "h4456",
+    "sequence": 4456,
+    "path": "https://images.mertonmuseum.com/museum-notes/himalayan-art/images/dec26/h4456-cb2183d6b5ac.webp",
+    "sha256": "cb2183d6b5ac64ceeabf4e3da308090e49e99d2059f4e214456b678267300446",
+    "width": 1280,
+    "height": 1707,
+    "bytes": 282532,
+    "roles": [
+      "artwork"
+    ],
+    "work_ids": [
+      "w1542"
+    ],
+    "public_asset": true,
+    "thumbnail_path": "https://images.mertonmuseum.com/museum-notes/himalayan-art/images/dec26/h4456-400-d18430cd3089.webp",
+    "default_use": "primary",
+    "caption": "彩绘木佛坐像",
+    "remote_media": "h4456",
+    "do_not_publish": false
+  },
+  {
+    "photo_id": "h4457",
+    "sequence": 4457,
+    "path": "https://images.mertonmuseum.com/museum-notes/himalayan-art/images/dec26/h4457-3f892a879cb3.webp",
+    "sha256": "3f892a879cb38737acacab2b5be169d373595ef19118fd28f7434220f1181602",
+    "width": 1280,
+    "height": 1707,
+    "bytes": 411762,
+    "roles": [
+      "detail"
+    ],
+    "work_ids": [
+      "w1542"
+    ],
+    "public_asset": true,
+    "thumbnail_path": "https://images.mertonmuseum.com/museum-notes/himalayan-art/images/dec26/h4457-3f892a879cb3.webp",
+    "default_use": "detail",
+    "caption": "彩绘木佛坐像 · 侧面衣褶",
+    "remote_media": "h4457",
+    "do_not_publish": false
+  },
+  {
+    "photo_id": "h4459",
+    "sequence": 4459,
+    "path": "https://images.mertonmuseum.com/museum-notes/himalayan-art/images/dec26/h4459-26cbcb5170e1.webp",
+    "sha256": "26cbcb5170e1c056fd93133d1945abae704e7874aa98b77f1cbdb895975d8faa",
+    "width": 1280,
+    "height": 1707,
+    "bytes": 359130,
+    "roles": [
+      "detail"
+    ],
+    "work_ids": [
+      "w1542"
+    ],
+    "public_asset": true,
+    "thumbnail_path": "https://images.mertonmuseum.com/museum-notes/himalayan-art/images/dec26/h4459-26cbcb5170e1.webp",
+    "default_use": "detail",
+    "caption": "彩绘木佛坐像 · 面部的残彩",
+    "remote_media": "h4459",
+    "do_not_publish": false
+  },
+  {
+    "photo_id": "h4461",
+    "sequence": 4461,
+    "path": "https://images.mertonmuseum.com/museum-notes/himalayan-art/images/dec26/h4461-8e9404dc7988.webp",
+    "sha256": "8e9404dc7988fe6855bbb9bd8cb69ae445e56d0a58ab117454ee9a46f9e543c1",
+    "width": 1280,
+    "height": 1707,
+    "bytes": 413690,
+    "roles": [
+      "artwork"
+    ],
+    "work_ids": [
+      "w4461"
+    ],
+    "public_asset": true,
+    "thumbnail_path": "https://images.mertonmuseum.com/museum-notes/himalayan-art/images/dec26/h4461-400-f37adefa94c1.webp",
+    "default_use": "primary",
+    "caption": "金刚护菩萨",
+    "remote_media": "h4461",
+    "do_not_publish": false
+  },
+  {
+    "photo_id": "h4462",
+    "sequence": 4462,
+    "path": "https://images.mertonmuseum.com/museum-notes/himalayan-art/images/dec26/h4462-778458643978.webp",
+    "sha256": "77845864397892b42149ed4c6fbaa5e42897a3305d60289fe3e73ba04b9c13af",
+    "width": 1280,
+    "height": 1707,
+    "bytes": 332290,
+    "roles": [
+      "detail"
+    ],
+    "work_ids": [
+      "w4461"
+    ],
+    "public_asset": true,
+    "thumbnail_path": "https://images.mertonmuseum.com/museum-notes/himalayan-art/images/dec26/h4462-778458643978.webp",
+    "default_use": "detail",
+    "caption": "金刚护菩萨 · 侧面与莲座",
+    "remote_media": "h4462",
+    "do_not_publish": false
+  },
+  {
+    "photo_id": "h4466",
+    "sequence": 4466,
+    "path": "https://images.mertonmuseum.com/museum-notes/himalayan-art/images/dec26/h4466-f14e71a32419.webp",
+    "sha256": "f14e71a324190e29d6fb7fedeeb4fdc86268d4914d77229f667a97bb3e9d70a6",
+    "width": 1280,
+    "height": 1707,
+    "bytes": 404714,
+    "roles": [
+      "detail"
+    ],
+    "work_ids": [
+      "w1540"
+    ],
+    "public_asset": true,
+    "thumbnail_path": "https://images.mertonmuseum.com/museum-notes/himalayan-art/images/dec26/h4466-f14e71a32419.webp",
+    "default_use": "detail",
+    "caption": "狮座宝冠佛 · 狮座与背侧",
+    "remote_media": "h4466",
+    "do_not_publish": false
+  },
+  {
+    "photo_id": "h4467",
+    "sequence": 4467,
+    "path": "https://images.mertonmuseum.com/museum-notes/himalayan-art/images/dec26/h4467-724a3bd146c1.webp",
+    "sha256": "724a3bd146c14304c0b26cf74080bf04cdcc7b452bbe5ee9b154258f8acb64a1",
+    "width": 1280,
+    "height": 1707,
+    "bytes": 311658,
+    "roles": [
+      "detail"
+    ],
+    "work_ids": [
+      "w1540"
+    ],
+    "public_asset": true,
+    "thumbnail_path": "https://images.mertonmuseum.com/museum-notes/himalayan-art/images/dec26/h4467-724a3bd146c1.webp",
+    "default_use": "detail",
+    "caption": "狮座宝冠佛 · 宝冠与上身",
+    "remote_media": "h4467",
+    "do_not_publish": false
+  },
+  {
+    "photo_id": "h4469",
+    "sequence": 4469,
+    "path": "https://images.mertonmuseum.com/museum-notes/himalayan-art/images/dec26/h4469-292d5e5026c3.webp",
+    "sha256": "292d5e5026c32a7838de38127037e0076990b036aac7277eef624fc7c97202a2",
+    "width": 1280,
+    "height": 1707,
+    "bytes": 355286,
+    "roles": [
+      "artwork"
+    ],
+    "work_ids": [
+      "w4469"
+    ],
+    "public_asset": true,
+    "thumbnail_path": "https://images.mertonmuseum.com/museum-notes/himalayan-art/images/dec26/h4469-400-eba855f5589a.webp",
+    "default_use": "primary",
+    "caption": "克什米尔观音坐像",
+    "remote_media": "h4469",
+    "do_not_publish": false
+  },
+  {
+    "photo_id": "h4471",
+    "sequence": 4471,
+    "path": "https://images.mertonmuseum.com/museum-notes/himalayan-art/images/dec26/h4471-6f78d30d667e.webp",
+    "sha256": "6f78d30d667e2657f18125adfe128b4651361898f4822d4d789d028969eb8486",
+    "width": 1280,
+    "height": 1707,
+    "bytes": 202458,
+    "roles": [
+      "artwork"
+    ],
+    "work_ids": [
+      "w1538"
+    ],
+    "public_asset": true,
+    "thumbnail_path": "https://images.mertonmuseum.com/museum-notes/himalayan-art/images/dec26/h4471-400-7d6dfb5ace63.webp",
+    "default_use": "primary",
+    "caption": "太阳神苏利耶",
+    "remote_media": "h4471",
+    "do_not_publish": false
+  },
+  {
+    "photo_id": "h4472",
+    "sequence": 4472,
+    "path": "https://images.mertonmuseum.com/museum-notes/himalayan-art/images/dec26/h4472-1c73bde2216f.webp",
+    "sha256": "1c73bde2216fcb540341430f1f53ca3474961de4ca6a8a57516e5944f98fc7da",
+    "width": 1280,
+    "height": 1707,
+    "bytes": 188972,
+    "roles": [
+      "detail"
+    ],
+    "work_ids": [
+      "w1538"
+    ],
+    "public_asset": true,
+    "thumbnail_path": "https://images.mertonmuseum.com/museum-notes/himalayan-art/images/dec26/h4472-1c73bde2216f.webp",
+    "default_use": "detail",
+    "caption": "太阳神苏利耶 · 长衣的侧面",
+    "remote_media": "h4472",
+    "do_not_publish": false
+  },
+  {
+    "photo_id": "h4474",
+    "sequence": 4474,
+    "path": "https://images.mertonmuseum.com/museum-notes/himalayan-art/images/dec26/h4474-f288621496c2.webp",
+    "sha256": "f288621496c29f3855d640aa1615574231d808bd5e7682f5486f30a374006260",
+    "width": 1280,
+    "height": 1707,
+    "bytes": 184048,
+    "roles": [
+      "detail"
+    ],
+    "work_ids": [
+      "w1538"
+    ],
+    "public_asset": true,
+    "thumbnail_path": "https://images.mertonmuseum.com/museum-notes/himalayan-art/images/dec26/h4474-f288621496c2.webp",
+    "default_use": "detail",
+    "caption": "太阳神苏利耶 · 高冠与双手",
+    "remote_media": "h4474",
+    "do_not_publish": false
+  },
+  {
+    "photo_id": "h4475",
+    "sequence": 4475,
+    "path": "https://images.mertonmuseum.com/museum-notes/himalayan-art/images/dec26/h4475-95bf5620eac9.webp",
+    "sha256": "95bf5620eac922ad8b25aa818dce3847cd04e0590ef095d529adef5b573cdde5",
+    "width": 1280,
+    "height": 1707,
+    "bytes": 269874,
+    "roles": [
+      "detail"
+    ],
+    "work_ids": [
+      "w1538"
+    ],
+    "public_asset": true,
+    "thumbnail_path": "https://images.mertonmuseum.com/museum-notes/himalayan-art/images/dec26/h4475-95bf5620eac9.webp",
+    "default_use": "detail",
+    "caption": "太阳神苏利耶 · 衣摆中央的刻纹",
+    "remote_media": "h4475",
+    "do_not_publish": false
+  },
+  {
+    "photo_id": "h4476",
+    "sequence": 4476,
+    "path": "https://images.mertonmuseum.com/museum-notes/himalayan-art/images/dec26/h4476-26ebc4f419f5.webp",
+    "sha256": "26ebc4f419f5e3264dcce93e4d2497214c5e14c6013de63bc71358e01c59a3f9",
+    "width": 1280,
+    "height": 1707,
+    "bytes": 438658,
+    "roles": [
+      "detail"
+    ],
+    "work_ids": [
+      "w1538"
+    ],
+    "public_asset": true,
+    "thumbnail_path": "https://images.mertonmuseum.com/museum-notes/himalayan-art/images/dec26/h4476-26ebc4f419f5.webp",
+    "default_use": "detail",
+    "caption": "太阳神苏利耶 · 衣缘与长靴",
+    "remote_media": "h4476",
+    "do_not_publish": false
+  },
+  {
+    "photo_id": "h4478",
+    "sequence": 4478,
+    "path": "https://images.mertonmuseum.com/museum-notes/himalayan-art/images/dec26/h4478-33f5cf91329d.webp",
+    "sha256": "33f5cf91329d2d6ff94807adbc96b0129c69a866dc3a10099cb826b794f5a6d9",
+    "width": 1280,
+    "height": 1707,
+    "bytes": 440054,
+    "roles": [
+      "artwork"
+    ],
+    "work_ids": [
+      "w1567"
+    ],
+    "public_asset": true,
+    "thumbnail_path": "https://images.mertonmuseum.com/museum-notes/himalayan-art/images/dec26/h4478-400-cb989a200169.webp",
+    "default_use": "primary",
+    "caption": "大成就者毗瓦巴",
+    "remote_media": "h4478",
+    "do_not_publish": false
+  },
+  {
+    "photo_id": "h4479",
+    "sequence": 4479,
+    "path": "https://images.mertonmuseum.com/museum-notes/himalayan-art/images/dec26/h4479-b29db7cb3b5d.webp",
+    "sha256": "b29db7cb3b5d8aaa0ab959aba575c76e9d703b4a86895d6f02fa764151ba1507",
+    "width": 1280,
+    "height": 1707,
+    "bytes": 465576,
+    "roles": [
+      "detail"
+    ],
+    "work_ids": [
+      "w1567"
+    ],
+    "public_asset": true,
+    "thumbnail_path": "https://images.mertonmuseum.com/museum-notes/himalayan-art/images/dec26/h4479-b29db7cb3b5d.webp",
+    "default_use": "detail",
+    "caption": "大成就者毗瓦巴 · 斜侧坐姿",
+    "remote_media": "h4479",
+    "do_not_publish": false
+  },
+  {
+    "photo_id": "h4480",
+    "sequence": 4480,
+    "path": "https://images.mertonmuseum.com/museum-notes/himalayan-art/images/dec26/h4480-139441ead946.webp",
+    "sha256": "139441ead946a1da7b7699437d7cdf1d8400743254d3c6897550f58b419f68cc",
+    "width": 1280,
+    "height": 1707,
+    "bytes": 434242,
+    "roles": [
+      "detail"
+    ],
+    "work_ids": [
+      "w1567"
+    ],
+    "public_asset": true,
+    "thumbnail_path": "https://images.mertonmuseum.com/museum-notes/himalayan-art/images/dec26/h4480-139441ead946.webp",
+    "default_use": "detail",
+    "caption": "大成就者毗瓦巴 · 面容与胸饰",
+    "remote_media": "h4480",
+    "do_not_publish": false
+  },
+  {
+    "photo_id": "h4481",
+    "sequence": 4481,
+    "path": "https://images.mertonmuseum.com/museum-notes/himalayan-art/images/dec26/h4481-b0de99899264.webp",
+    "sha256": "b0de99899264daab36335e2f05f977c2b627dedd4c5f2bdb49aab88a42745f49",
+    "width": 1276,
+    "height": 958,
+    "bytes": 192610,
+    "roles": [
+      "detail"
+    ],
+    "work_ids": [
+      "w1567"
+    ],
+    "public_asset": true,
+    "thumbnail_path": "https://images.mertonmuseum.com/museum-notes/himalayan-art/images/dec26/h4481-b0de99899264.webp",
+    "default_use": "detail",
+    "caption": "大成就者毗瓦巴 · 座上款识",
+    "remote_media": "h4481",
+    "do_not_publish": false
+  },
+  {
+    "photo_id": "h4483",
+    "sequence": 4483,
+    "path": "https://images.mertonmuseum.com/museum-notes/himalayan-art/images/dec26/h4483-fd5fed875a45-v2.webp",
+    "sha256": "fd5fed875a45f1fda5f500cbedd47b78da206c5792d021604961c75ffef14d0d",
+    "width": 1280,
+    "height": 1707,
+    "bytes": 393792,
+    "roles": [
+      "artwork"
+    ],
+    "work_ids": [
+      "w1574a"
+    ],
+    "public_asset": true,
+    "thumbnail_path": "https://images.mertonmuseum.com/museum-notes/himalayan-art/images/dec26/h4483-400-92ad202f8dcc.webp",
+    "default_use": "primary",
+    "caption": "帕木竹巴·多吉杰布肖像",
+    "remote_media": "h4483",
+    "do_not_publish": false
+  },
+  {
+    "photo_id": "h4484",
+    "sequence": 4484,
+    "path": "https://images.mertonmuseum.com/museum-notes/himalayan-art/images/dec26/h4484-89bfa9fbd38b.webp",
+    "sha256": "89bfa9fbd38b9f8da81dd921180aa1988c0dd2e25437c3f9b938865cc4577d52",
+    "width": 1280,
+    "height": 1707,
+    "bytes": 432588,
+    "roles": [
+      "detail"
+    ],
+    "work_ids": [
+      "w1574a"
+    ],
+    "public_asset": true,
+    "thumbnail_path": "https://images.mertonmuseum.com/museum-notes/himalayan-art/images/dec26/h4484-89bfa9fbd38b.webp",
+    "default_use": "detail",
+    "caption": "帕木竹巴·多吉杰布肖像 · 斜侧坐姿",
+    "remote_media": "h4484",
+    "do_not_publish": false
+  },
+  {
+    "photo_id": "h4485",
+    "sequence": 4485,
+    "path": "https://images.mertonmuseum.com/museum-notes/himalayan-art/images/dec26/h4485-547e484459da.webp",
+    "sha256": "547e484459da57e2c43e4dcc9d7d539482b36b7f997fbae94d43085f218214d2",
+    "width": 1280,
+    "height": 1707,
+    "bytes": 416476,
+    "roles": [
+      "detail"
+    ],
+    "work_ids": [
+      "w1574a"
+    ],
+    "public_asset": true,
+    "thumbnail_path": "https://images.mertonmuseum.com/museum-notes/himalayan-art/images/dec26/h4485-547e484459da.webp",
+    "default_use": "detail",
+    "caption": "帕木竹巴·多吉杰布肖像 · 面容与衣领",
+    "remote_media": "h4485",
+    "do_not_publish": false
+  },
+  {
+    "photo_id": "h4486",
+    "sequence": 4486,
+    "path": "https://images.mertonmuseum.com/museum-notes/himalayan-art/images/dec26/h4486-5aaeeee76272.webp",
+    "sha256": "5aaeeee76272ad8d31bc8c2189760ecfdc0279bd4e9fcaf431a50bb8606fe96e",
+    "width": 1702,
+    "height": 1276,
+    "bytes": 415350,
+    "roles": [
+      "detail"
+    ],
+    "work_ids": [
+      "w1574a"
+    ],
+    "public_asset": true,
+    "thumbnail_path": "https://images.mertonmuseum.com/museum-notes/himalayan-art/images/dec26/h4486-5aaeeee76272.webp",
+    "default_use": "detail",
+    "caption": "帕木竹巴·多吉杰布肖像 · 莲座正面",
+    "remote_media": "h4486",
+    "do_not_publish": false
+  },
+  {
+    "photo_id": "h4488",
+    "sequence": 4488,
+    "path": "https://images.mertonmuseum.com/museum-notes/himalayan-art/images/dec26/h4488-d26b28e38858.webp",
+    "sha256": "d26b28e38858410b1e88874978ed705234a2d17d5ddbff61e7759427c6a86d6d",
+    "width": 1280,
+    "height": 1707,
+    "bytes": 176984,
+    "roles": [
+      "artwork"
+    ],
+    "work_ids": [
+      "w4488"
+    ],
+    "public_asset": true,
+    "thumbnail_path": "https://images.mertonmuseum.com/museum-notes/himalayan-art/images/dec26/h4488-400-cf0ca664018f.webp",
+    "default_use": "primary",
+    "caption": "舞蹈象头神",
+    "remote_media": "h4488",
+    "do_not_publish": false
+  },
+  {
+    "photo_id": "h4492",
+    "sequence": 4492,
+    "path": "https://images.mertonmuseum.com/museum-notes/himalayan-art/images/dec26/h4492-adcc01365772.webp",
+    "sha256": "adcc013657723cb72a0d85710ded757bc6e1f99321dc1a4ae5497be11b43bb4f",
+    "width": 1280,
+    "height": 1707,
+    "bytes": 259290,
+    "roles": [
+      "detail"
+    ],
+    "work_ids": [
+      "w1599"
+    ],
+    "public_asset": true,
+    "thumbnail_path": "https://images.mertonmuseum.com/museum-notes/himalayan-art/images/dec26/h4492-adcc01365772.webp",
+    "default_use": "detail",
+    "caption": "身份未定的佛教神祇 · 侧面坐姿",
+    "remote_media": "h4492",
+    "do_not_publish": false
+  },
+  {
+    "photo_id": "h4493",
+    "sequence": 4493,
+    "path": "https://images.mertonmuseum.com/museum-notes/himalayan-art/images/dec26/h4493-6465f0081b4f.webp",
+    "sha256": "6465f0081b4f1f5cc7c47f6f708b8f183332e2024d24d088225d3e665cbec2f2",
+    "width": 1280,
+    "height": 1707,
+    "bytes": 288480,
+    "roles": [
+      "detail"
+    ],
+    "work_ids": [
+      "w1599"
+    ],
+    "public_asset": true,
+    "thumbnail_path": "https://images.mertonmuseum.com/museum-notes/himalayan-art/images/dec26/h4493-6465f0081b4f.webp",
+    "default_use": "detail",
+    "caption": "身份未定的佛教神祇 · 冠叶与面容",
+    "remote_media": "h4493",
+    "do_not_publish": false
+  },
+  {
+    "photo_id": "h4495",
+    "sequence": 4495,
+    "path": "https://images.mertonmuseum.com/museum-notes/himalayan-art/images/dec26/h4495-40ff5950be86.webp",
+    "sha256": "40ff5950be86df5daa2c371365bbb06ac4f2c34926fb23016573febb7cd1b6dc",
+    "width": 1280,
+    "height": 1707,
+    "bytes": 272484,
+    "roles": [
+      "artwork"
+    ],
+    "work_ids": [
+      "w1601"
+    ],
+    "public_asset": true,
+    "thumbnail_path": "https://images.mertonmuseum.com/museum-notes/himalayan-art/images/dec26/h4495-400-87dc810729e4.webp",
+    "default_use": "primary",
+    "caption": "金刚萨埵",
+    "remote_media": "h4495",
+    "do_not_publish": false
+  },
+  {
+    "photo_id": "h4496",
+    "sequence": 4496,
+    "path": "https://images.mertonmuseum.com/museum-notes/himalayan-art/images/dec26/h4496-4311b864a3ae.webp",
+    "sha256": "4311b864a3ae598984a37d713c1f1ca71f7d42df38b9cc5cb9cdef1556476986",
+    "width": 1280,
+    "height": 1707,
+    "bytes": 331294,
+    "roles": [
+      "detail"
+    ],
+    "work_ids": [
+      "w1601"
+    ],
+    "public_asset": true,
+    "thumbnail_path": "https://images.mertonmuseum.com/museum-notes/himalayan-art/images/dec26/h4496-4311b864a3ae.webp",
+    "default_use": "detail",
+    "caption": "金刚萨埵 · 双手与胸饰",
+    "remote_media": "h4496",
+    "do_not_publish": false
+  },
+  {
+    "photo_id": "h4497",
+    "sequence": 4497,
+    "path": "https://images.mertonmuseum.com/museum-notes/himalayan-art/images/dec26/h4497-c63a5f8f9275.webp",
+    "sha256": "c63a5f8f9275385e3bc0b8a58ee1c4f8dba9f41fab417bbb5fd87668da953307",
+    "width": 1280,
+    "height": 1707,
+    "bytes": 209656,
+    "roles": [
+      "detail"
+    ],
+    "work_ids": [
+      "w1601"
+    ],
+    "public_asset": true,
+    "thumbnail_path": "https://images.mertonmuseum.com/museum-notes/himalayan-art/images/dec26/h4497-c63a5f8f9275.webp",
+    "default_use": "detail",
+    "caption": "金刚萨埵 · 斜侧坐姿",
+    "remote_media": "h4497",
+    "do_not_publish": false
+  },
+  {
+    "photo_id": "h4499",
+    "sequence": 4499,
+    "path": "https://images.mertonmuseum.com/museum-notes/himalayan-art/images/dec26/h4499-8bebf307b271.webp",
+    "sha256": "8bebf307b27175ab07a29c7c0ad1d984319709c0ca151227aaf1e3dc6f3d385e",
+    "width": 1280,
+    "height": 1707,
+    "bytes": 250224,
+    "roles": [
+      "artwork"
+    ],
+    "work_ids": [
+      "w1597"
+    ],
+    "public_asset": true,
+    "thumbnail_path": "https://images.mertonmuseum.com/museum-notes/himalayan-art/images/dec26/h4499-400-081befbfb1bd.webp",
+    "default_use": "primary",
+    "caption": "弥勒与金属镶嵌",
+    "remote_media": "h4499",
+    "do_not_publish": false
+  },
+  {
+    "photo_id": "h4500",
+    "sequence": 4500,
+    "path": "https://images.mertonmuseum.com/museum-notes/himalayan-art/images/dec26/h4500-29538de41a51.webp",
+    "sha256": "29538de41a51e7ef181d6b780660a6fc0ac931af7f4aa1c203c2d4d3637d1c42",
+    "width": 1280,
+    "height": 1707,
+    "bytes": 212036,
+    "roles": [
+      "detail"
+    ],
+    "work_ids": [
+      "w1597"
+    ],
+    "public_asset": true,
+    "thumbnail_path": "https://images.mertonmuseum.com/museum-notes/himalayan-art/images/dec26/h4500-29538de41a51.webp",
+    "default_use": "detail",
+    "caption": "弥勒与金属镶嵌 · 斜侧坐姿",
+    "remote_media": "h4500",
+    "do_not_publish": false
+  },
+  {
+    "photo_id": "h4504",
+    "sequence": 4504,
+    "path": "https://images.mertonmuseum.com/museum-notes/himalayan-art/images/dec26/h4504-1109f701a0be.webp",
+    "sha256": "1109f701a0be40c6b760d5e695bf3b8b29caae8d20bbff66e669b39b2f204f27",
+    "width": 1280,
+    "height": 1707,
+    "bytes": 257440,
+    "roles": [
+      "detail"
+    ],
+    "work_ids": [
+      "w1589"
+    ],
+    "public_asset": true,
+    "thumbnail_path": "https://images.mertonmuseum.com/museum-notes/himalayan-art/images/dec26/h4504-1109f701a0be.webp",
+    "default_use": "detail",
+    "caption": "十一面观音：像内的经卷 · 十一面与合掌",
+    "remote_media": "h4504",
+    "do_not_publish": false
+  },
+  {
+    "photo_id": "h4506",
+    "sequence": 4506,
+    "path": "https://images.mertonmuseum.com/museum-notes/himalayan-art/images/dec26/h4506-7e217b3eccf0.webp",
+    "sha256": "7e217b3eccf0480dc68d983babfbf926e19b13f69bddf43d6f17575af8cb57ce",
+    "width": 1280,
+    "height": 1707,
+    "bytes": 336352,
+    "roles": [
+      "detail"
+    ],
+    "work_ids": [
+      "w1589"
+    ],
+    "public_asset": true,
+    "thumbnail_path": "https://images.mertonmuseum.com/museum-notes/himalayan-art/images/dec26/h4506-7e217b3eccf0.webp",
+    "default_use": "detail",
+    "caption": "十一面观音：像内的经卷 · 下裳与双足",
+    "remote_media": "h4506",
+    "do_not_publish": false
+  },
+  {
+    "photo_id": "h4507",
+    "sequence": 4507,
+    "path": "https://images.mertonmuseum.com/museum-notes/himalayan-art/images/dec26/h4507-a1261840a8ec.webp",
+    "sha256": "a1261840a8ec5d5376de1e30e14c6a01702e6af6eb318b32832860430a13b2bd",
+    "width": 1707,
+    "height": 1280,
+    "bytes": 268676,
+    "roles": [
+      "detail"
+    ],
+    "work_ids": [
+      "w1589"
+    ],
+    "public_asset": true,
+    "thumbnail_path": "https://images.mertonmuseum.com/museum-notes/himalayan-art/images/dec26/h4507-a1261840a8ec.webp",
+    "default_use": "detail",
+    "caption": "十一面观音：像内的经卷 · 莲座下缘",
+    "remote_media": "h4507",
+    "do_not_publish": false
+  },
+  {
+    "photo_id": "h4509",
+    "sequence": 4509,
+    "path": "https://images.mertonmuseum.com/museum-notes/himalayan-art/images/dec26/h4509-417eea2d1fda.webp",
+    "sha256": "417eea2d1fda278e19cd7f4ecb2b5eedc6bb01893f1f01367c868d98602ed1fc",
+    "width": 1280,
+    "height": 1707,
+    "bytes": 665212,
+    "roles": [
+      "artwork"
+    ],
+    "work_ids": [
+      "w4509"
+    ],
+    "public_asset": true,
+    "thumbnail_path": "https://images.mertonmuseum.com/museum-notes/himalayan-art/images/dec26/h4509-400-66a425b5772f.webp",
+    "default_use": "primary",
+    "caption": "铃尊者与洪水",
+    "remote_media": "h4509",
+    "do_not_publish": false
+  },
+  {
+    "photo_id": "h4510",
+    "sequence": 4510,
+    "path": "https://images.mertonmuseum.com/museum-notes/himalayan-art/images/dec26/h4510-bfbe1a04c203.webp",
+    "sha256": "bfbe1a04c203e408260ef6386ee085e7e6fff197458c127b35b63244ef523acf",
+    "width": 1280,
+    "height": 1707,
+    "bytes": 366348,
+    "roles": [
+      "detail"
+    ],
+    "work_ids": [
+      "w4509"
+    ],
+    "public_asset": true,
+    "thumbnail_path": "https://images.mertonmuseum.com/museum-notes/himalayan-art/images/dec26/h4510-bfbe1a04c203.webp",
+    "default_use": "detail",
+    "caption": "铃尊者与洪水 · 腾空的铃尊者与明妃",
+    "remote_media": "h4510",
+    "do_not_publish": false
+  },
+  {
+    "photo_id": "h4512",
+    "sequence": 4512,
+    "path": "https://images.mertonmuseum.com/museum-notes/himalayan-art/images/dec26/h4512-377c7e34ab9d.webp",
+    "sha256": "377c7e34ab9de8161f2e432ac5e40427a15156a6a0b6db47de7d4f2b26b17741",
+    "width": 1280,
+    "height": 1707,
+    "bytes": 229000,
+    "roles": [
+      "artwork"
+    ],
+    "work_ids": [
+      "w1585"
+    ],
+    "public_asset": true,
+    "thumbnail_path": "https://images.mertonmuseum.com/museum-notes/himalayan-art/images/dec26/h4512-400-24dda836e792.webp",
+    "default_use": "primary",
+    "caption": "怖畏湿婆木建筑斜撑",
+    "remote_media": "h4512",
+    "do_not_publish": false
+  },
+  {
+    "photo_id": "h4513",
+    "sequence": 4513,
+    "path": "https://images.mertonmuseum.com/museum-notes/himalayan-art/images/dec26/h4513-a967ef834376.webp",
+    "sha256": "a967ef834376e34fc7e6ecfb7e6f3f667aaa832b3e6dc766a4a66691e068028a",
+    "width": 1280,
+    "height": 1707,
+    "bytes": 367912,
+    "roles": [
+      "detail"
+    ],
+    "work_ids": [
+      "w1585"
+    ],
+    "public_asset": true,
+    "thumbnail_path": "https://images.mertonmuseum.com/museum-notes/himalayan-art/images/dec26/h4513-a967ef834376.webp",
+    "default_use": "detail",
+    "caption": "怖畏湿婆木建筑斜撑 · 面容与花鬘",
+    "remote_media": "h4513",
+    "do_not_publish": false
+  },
+  {
+    "photo_id": "h4514",
+    "sequence": 4514,
+    "path": "https://images.mertonmuseum.com/museum-notes/himalayan-art/images/dec26/h4514-e11d5ab6fa7f.webp",
+    "sha256": "e11d5ab6fa7fd48d40073c412d87cc7c274502898c4311c25621b75b30198794",
+    "width": 1280,
+    "height": 1707,
+    "bytes": 402200,
+    "roles": [
+      "detail"
+    ],
+    "work_ids": [
+      "w1585"
+    ],
+    "public_asset": true,
+    "thumbnail_path": "https://images.mertonmuseum.com/museum-notes/himalayan-art/images/dec26/h4514-e11d5ab6fa7f.webp",
+    "default_use": "detail",
+    "caption": "怖畏湿婆木建筑斜撑 · 侧面的手臂",
+    "remote_media": "h4514",
+    "do_not_publish": false
+  },
+  {
+    "photo_id": "h4520",
+    "sequence": 4520,
+    "path": "https://images.mertonmuseum.com/museum-notes/himalayan-art/images/dec26/h4520-d23231c6a2c0.webp",
+    "sha256": "d23231c6a2c02566b761ac94b787194d4f5cef7524f9ddbb1ebc79e0b6505807",
+    "width": 1280,
+    "height": 1707,
+    "bytes": 286892,
+    "roles": [
+      "detail"
+    ],
+    "work_ids": [
+      "w1587"
+    ],
+    "public_asset": true,
+    "thumbnail_path": "https://images.mertonmuseum.com/museum-notes/himalayan-art/images/dec26/h4520-d23231c6a2c0.webp",
+    "default_use": "detail",
+    "caption": "开光与装藏的观音立像 · 面容、胸饰与莲花",
+    "remote_media": "h4520",
+    "do_not_publish": false
+  },
+  {
+    "photo_id": "h4524",
+    "sequence": 4524,
+    "path": "https://images.mertonmuseum.com/museum-notes/himalayan-art/images/dec26/h4524-404d2bcfb18d.webp",
+    "sha256": "404d2bcfb18da6f119834340e484e1cbb8af87aef9bbeccfd52db0fb19b6a916",
+    "width": 1280,
+    "height": 1707,
+    "bytes": 193000,
+    "roles": [
+      "detail"
+    ],
+    "work_ids": [
+      "w1607"
+    ],
+    "public_asset": true,
+    "thumbnail_path": "https://images.mertonmuseum.com/museum-notes/himalayan-art/images/dec26/h4524-404d2bcfb18d.webp",
+    "default_use": "detail",
+    "caption": "大成就者札兰达拉巴 · 斜侧坐姿",
+    "remote_media": "h4524",
+    "do_not_publish": false
+  },
+  {
+    "photo_id": "h4526",
+    "sequence": 4526,
+    "path": "https://images.mertonmuseum.com/museum-notes/himalayan-art/images/dec26/h4526-ef2dde929b5b.webp",
+    "sha256": "ef2dde929b5b78f96a68b6d0c8afc3a4c3450394a18fa6cc105df0a8bb344423",
+    "width": 1280,
+    "height": 1707,
+    "bytes": 218742,
+    "roles": [
+      "artwork"
+    ],
+    "work_ids": [
+      "w4526"
+    ],
+    "public_asset": true,
+    "thumbnail_path": "https://images.mertonmuseum.com/museum-notes/himalayan-art/images/dec26/h4526-400-6f37b8adb0df.webp",
+    "default_use": "primary",
+    "caption": "木雕比丘坐像",
+    "remote_media": "h4526",
+    "do_not_publish": false
+  },
+  {
+    "photo_id": "h4527",
+    "sequence": 4527,
+    "path": "https://images.mertonmuseum.com/museum-notes/himalayan-art/images/dec26/h4527-304c1d9d37a1.webp",
+    "sha256": "304c1d9d37a16ca82863727082b7a7d54080ec55d90f04966fa2b82a88b51b85",
+    "width": 1280,
+    "height": 1707,
+    "bytes": 251802,
+    "roles": [
+      "detail"
+    ],
+    "work_ids": [
+      "w4526"
+    ],
+    "public_asset": true,
+    "thumbnail_path": "https://images.mertonmuseum.com/museum-notes/himalayan-art/images/dec26/h4527-304c1d9d37a1.webp",
+    "default_use": "detail",
+    "caption": "木雕比丘坐像 · 侧面的衣褶",
+    "remote_media": "h4527",
+    "do_not_publish": false
+  },
+  {
+    "photo_id": "h4529",
+    "sequence": 4529,
+    "path": "https://images.mertonmuseum.com/museum-notes/himalayan-art/images/dec26/h4529-dee0a729156e.webp",
+    "sha256": "dee0a729156e26317927fc2ecddb0646f2f97a732ce3e0d93ce7a0fbb3cce2c9",
+    "width": 1280,
+    "height": 1707,
+    "bytes": 300534,
+    "roles": [
+      "artwork"
+    ],
+    "work_ids": [
+      "w4529"
+    ],
+    "public_asset": true,
+    "thumbnail_path": "https://images.mertonmuseum.com/museum-notes/himalayan-art/images/dec26/h4529-400-d3e9ffa6d689.webp",
+    "default_use": "primary",
+    "caption": "南嘉扎巴桑布喇嘛像",
+    "remote_media": "h4529",
+    "do_not_publish": false
+  },
+  {
+    "photo_id": "h4530",
+    "sequence": 4530,
+    "path": "https://images.mertonmuseum.com/museum-notes/himalayan-art/images/dec26/h4530-b66d0e0138ff.webp",
+    "sha256": "b66d0e0138ff07e3a085c8f8254d36fbb626a5f8c9ea87abd5fe4d6fa958967c",
+    "width": 1702,
+    "height": 1276,
+    "bytes": 433760,
+    "roles": [
+      "detail"
+    ],
+    "work_ids": [
+      "w4529"
+    ],
+    "public_asset": true,
+    "thumbnail_path": "https://images.mertonmuseum.com/museum-notes/himalayan-art/images/dec26/h4530-b66d0e0138ff.webp",
+    "default_use": "detail",
+    "caption": "南嘉扎巴桑布喇嘛像 · 双层莲座",
+    "remote_media": "h4530",
+    "do_not_publish": false
+  },
+  {
+    "photo_id": "h4532",
+    "sequence": 4532,
+    "path": "https://images.mertonmuseum.com/museum-notes/himalayan-art/images/dec26/h4532-c6547ab7e820.webp",
+    "sha256": "c6547ab7e8203338f37521cb49bc0b1defc8ce6a548e66512d988712fd8a7f0e",
+    "width": 1280,
+    "height": 1707,
+    "bytes": 256624,
+    "roles": [
+      "artwork"
+    ],
+    "work_ids": [
+      "w1609"
+    ],
+    "public_asset": true,
+    "thumbnail_path": "https://images.mertonmuseum.com/museum-notes/himalayan-art/images/dec26/h4532-400-9a6f1feb1031.webp",
+    "default_use": "primary",
+    "caption": "苦行上师",
+    "remote_media": "h4532",
+    "do_not_publish": false
+  },
+  {
+    "photo_id": "h4533",
+    "sequence": 4533,
+    "path": "https://images.mertonmuseum.com/museum-notes/himalayan-art/images/dec26/h4533-744cada7cc07.webp",
+    "sha256": "744cada7cc07040e33626bc357f5988fa583c3ffc5732844dac28c3c6f056942",
+    "width": 1280,
+    "height": 1707,
+    "bytes": 230652,
+    "roles": [
+      "detail"
+    ],
+    "work_ids": [
+      "w1609"
+    ],
+    "public_asset": true,
+    "thumbnail_path": "https://images.mertonmuseum.com/museum-notes/himalayan-art/images/dec26/h4533-744cada7cc07.webp",
+    "default_use": "detail",
+    "caption": "苦行上师 · 斜侧坐姿",
+    "remote_media": "h4533",
+    "do_not_publish": false
+  },
+  {
+    "photo_id": "h4535",
+    "sequence": 4535,
+    "path": "https://images.mertonmuseum.com/museum-notes/himalayan-art/images/dec26/h4535-dc76bcea502a.webp",
+    "sha256": "dc76bcea502ada630adc7cb7ceaa89057b5b55584e857d99f469ec6046934f78",
+    "width": 1280,
+    "height": 1707,
+    "bytes": 575706,
+    "roles": [
+      "artwork"
+    ],
+    "work_ids": [
+      "w4535"
+    ],
+    "public_asset": true,
+    "thumbnail_path": "https://images.mertonmuseum.com/museum-notes/himalayan-art/images/dec26/h4535-400-e3cb8cb90eb2.webp",
+    "default_use": "primary",
+    "caption": "尸陀林主彩绘供柜",
+    "remote_media": "h4535",
+    "do_not_publish": false
+  },
+  {
+    "photo_id": "h4540",
+    "sequence": 4540,
+    "path": "https://images.mertonmuseum.com/museum-notes/himalayan-art/images/dec26/h4540-ba89dfe57212.webp",
+    "sha256": "ba89dfe572127959a2a0767a1a8ef8d80de706b07b70bbfb099dc99319540b0e",
+    "width": 1280,
+    "height": 1707,
+    "bytes": 180312,
+    "roles": [
+      "detail"
+    ],
+    "work_ids": [
+      "w1613"
+    ],
+    "public_asset": true,
+    "thumbnail_path": "https://images.mertonmuseum.com/museum-notes/himalayan-art/images/dec26/h4540-ba89dfe57212.webp",
+    "default_use": "detail",
+    "caption": "宝冠佛坐像 · 侧面与手印",
+    "remote_media": "h4540",
+    "do_not_publish": false
+  },
+  {
+    "photo_id": "h4541",
+    "sequence": 4541,
+    "path": "https://images.mertonmuseum.com/museum-notes/himalayan-art/images/dec26/h4541-fd9120a02d25.webp",
+    "sha256": "fd9120a02d2546acf10cdb8f1af4e139fb631ffaf69694d82eb5e8009c850eeb",
+    "width": 1280,
+    "height": 1707,
+    "bytes": 250462,
+    "roles": [
+      "detail"
+    ],
+    "work_ids": [
+      "w1613"
+    ],
+    "public_asset": true,
+    "thumbnail_path": "https://images.mertonmuseum.com/museum-notes/himalayan-art/images/dec26/h4541-fd9120a02d25.webp",
+    "default_use": "detail",
+    "caption": "宝冠佛坐像 · 宝冠与面容",
+    "remote_media": "h4541",
+    "do_not_publish": false
+  },
+  {
+    "photo_id": "h4544",
+    "sequence": 4544,
+    "path": "https://images.mertonmuseum.com/museum-notes/himalayan-art/images/dec26/h4544-29ed9b01b773.webp",
+    "sha256": "29ed9b01b7737c2e47214e3a04b24f72ce281fe72cfc8b831d10f61135717123",
+    "width": 1702,
+    "height": 1276,
+    "bytes": 354746,
+    "roles": [
+      "detail"
+    ],
+    "work_ids": [
+      "w1611"
+    ],
+    "public_asset": true,
+    "thumbnail_path": "https://images.mertonmuseum.com/museum-notes/himalayan-art/images/dec26/h4544-29ed9b01b773.webp",
+    "default_use": "detail",
+    "caption": "龙树：匝巴南杰造像 · 手印下的衣褶与座面",
+    "remote_media": "h4544",
+    "do_not_publish": false
+  },
+  {
+    "photo_id": "h4546",
+    "sequence": 4546,
+    "path": "https://images.mertonmuseum.com/museum-notes/himalayan-art/images/dec26/h4546-f7421271211a.webp",
+    "sha256": "f7421271211a7acce53717dab92d3fedc1c0c8958dd6d279434ae1769c660934",
+    "width": 1280,
+    "height": 1707,
+    "bytes": 236150,
+    "roles": [
+      "artwork"
+    ],
+    "work_ids": [
+      "w4546"
+    ],
+    "public_asset": true,
+    "thumbnail_path": "https://images.mertonmuseum.com/museum-notes/himalayan-art/images/dec26/h4546-400-23e15e8b6c64.webp",
+    "default_use": "primary",
+    "caption": "上师蒋巴噶玛达杰像",
+    "remote_media": "h4546",
+    "do_not_publish": false
+  },
+  {
+    "photo_id": "h4548",
+    "sequence": 4548,
+    "path": "https://images.mertonmuseum.com/museum-notes/himalayan-art/images/dec26/h4548-a1fe9855b33c.webp",
+    "sha256": "a1fe9855b33c0f167f3e5b1d560e48ec73f51623cf8de3d37d61184a8e36b960",
+    "width": 1280,
+    "height": 1707,
+    "bytes": 307142,
+    "roles": [
+      "artwork"
+    ],
+    "work_ids": [
+      "w4548"
+    ],
+    "public_asset": true,
+    "thumbnail_path": "https://images.mertonmuseum.com/museum-notes/himalayan-art/images/dec26/h4548-400-5327c6f195a8.webp",
+    "default_use": "primary",
+    "caption": "六臂持世佛母",
+    "remote_media": "h4548",
+    "do_not_publish": false
+  },
+  {
+    "photo_id": "h4549",
+    "sequence": 4549,
+    "path": "https://images.mertonmuseum.com/museum-notes/himalayan-art/images/dec26/h4549-2f636d1c8fda.webp",
+    "sha256": "2f636d1c8fdae035b33a9cc3d65b8342cac307f3ea938c638839c63f3bca908e",
+    "width": 1280,
+    "height": 1707,
+    "bytes": 335380,
+    "roles": [
+      "detail"
+    ],
+    "work_ids": [
+      "w4548"
+    ],
+    "public_asset": true,
+    "thumbnail_path": "https://images.mertonmuseum.com/museum-notes/himalayan-art/images/dec26/h4549-2f636d1c8fda.webp",
+    "default_use": "detail",
+    "caption": "六臂持世佛母 · 谷穗、宝瓶与冠饰",
+    "remote_media": "h4549",
+    "do_not_publish": false
+  },
+  {
+    "photo_id": "h4551",
+    "sequence": 4551,
+    "path": "https://images.mertonmuseum.com/museum-notes/himalayan-art/images/dec26/h4551-bfa915afbbdd.webp",
+    "sha256": "bfa915afbbddb339a6c60301e30165b8e3a574597a84c5bd44063b5d1faa9dc6",
+    "width": 1280,
+    "height": 1707,
+    "bytes": 255772,
+    "roles": [
+      "artwork"
+    ],
+    "work_ids": [
+      "w4551"
+    ],
+    "public_asset": true,
+    "thumbnail_path": "https://images.mertonmuseum.com/museum-notes/himalayan-art/images/dec26/h4551-400-5d022ba0561c.webp",
+    "default_use": "primary",
+    "caption": "高莲座四臂观音",
+    "remote_media": "h4551",
+    "do_not_publish": false
+  },
+  {
+    "photo_id": "h4552",
+    "sequence": 4552,
+    "path": "https://images.mertonmuseum.com/museum-notes/himalayan-art/images/dec26/h4552-2830c7acf2bd.webp",
+    "sha256": "2830c7acf2bda391adee41683356a2b5f136dba956de6075ed59bba5682501f6",
+    "width": 1280,
+    "height": 1707,
+    "bytes": 196410,
+    "roles": [
+      "detail"
+    ],
+    "work_ids": [
+      "w4551"
+    ],
+    "public_asset": true,
+    "thumbnail_path": "https://images.mertonmuseum.com/museum-notes/himalayan-art/images/dec26/h4552-2830c7acf2bd.webp",
+    "default_use": "detail",
+    "caption": "高莲座四臂观音 · 侧面与双层莲座",
+    "remote_media": "h4552",
+    "do_not_publish": false
+  },
+  {
+    "photo_id": "h4554",
+    "sequence": 4554,
+    "path": "https://images.mertonmuseum.com/museum-notes/himalayan-art/images/dec26/h4554-ce914f7c9dd2.webp",
+    "sha256": "ce914f7c9dd2ded828f37ed638882d54bd43e080406ca911358c033af30da184",
+    "width": 1280,
+    "height": 1707,
+    "bytes": 323216,
+    "roles": [
+      "artwork"
+    ],
+    "work_ids": [
+      "w4554"
+    ],
+    "public_asset": true,
+    "thumbnail_path": "https://images.mertonmuseum.com/museum-notes/himalayan-art/images/dec26/h4554-400-cb5fd4985873.webp",
+    "default_use": "primary",
+    "caption": "西尼泊尔度母",
+    "remote_media": "h4554",
+    "do_not_publish": false
+  },
+  {
+    "photo_id": "h4555",
+    "sequence": 4555,
+    "path": "https://images.mertonmuseum.com/museum-notes/himalayan-art/images/dec26/h4555-a163633a99b1.webp",
+    "sha256": "a163633a99b1afb3604c3fe6da0193c3569640c64065c9261f32fb7563bc4400",
+    "width": 1280,
+    "height": 1707,
+    "bytes": 252248,
+    "roles": [
+      "detail"
+    ],
+    "work_ids": [
+      "w4554"
+    ],
+    "public_asset": true,
+    "thumbnail_path": "https://images.mertonmuseum.com/museum-notes/himalayan-art/images/dec26/h4555-a163633a99b1.webp",
+    "default_use": "detail",
+    "caption": "西尼泊尔度母 · 侧面坐姿",
+    "remote_media": "h4555",
+    "do_not_publish": false
+  },
+  {
+    "photo_id": "h4556",
+    "sequence": 4556,
+    "path": "https://images.mertonmuseum.com/museum-notes/himalayan-art/images/dec26/h4556-c964fd506b8c.webp",
+    "sha256": "c964fd506b8cf0367a4ac1398581f39c22c12de2cb0a954270823b70e7bcc1f3",
+    "width": 1280,
+    "height": 1707,
+    "bytes": 248008,
+    "roles": [
+      "detail"
+    ],
+    "work_ids": [
+      "w4554"
+    ],
+    "public_asset": true,
+    "thumbnail_path": "https://images.mertonmuseum.com/museum-notes/himalayan-art/images/dec26/h4556-c964fd506b8c.webp",
+    "default_use": "detail",
+    "caption": "西尼泊尔度母 · 冠饰与耳饰",
+    "remote_media": "h4556",
+    "do_not_publish": false
+  },
+  {
+    "photo_id": "h4558",
+    "sequence": 4558,
+    "path": "https://images.mertonmuseum.com/museum-notes/pala-stone/images/dec26/h4558-aa5a0ab84cea.webp",
+    "sha256": "aa5a0ab84cea4390498ecb6e27d2c9300d1f6e974c799636d8ba5493f46d70c4",
+    "width": 1280,
+    "height": 1707,
+    "bytes": 242014,
+    "roles": [
+      "artwork"
+    ],
+    "work_ids": [
+      "w4558"
+    ],
+    "public_asset": true,
+    "thumbnail_path": "https://images.mertonmuseum.com/museum-notes/pala-stone/images/dec26/h4558-400-0493373fbfaa.webp",
+    "default_use": "primary",
+    "caption": "菩萨纹门框残件",
+    "remote_media": "h4558",
+    "do_not_publish": false
+  },
+  {
+    "photo_id": "h4559",
+    "sequence": 4559,
+    "path": "https://images.mertonmuseum.com/museum-notes/pala-stone/images/dec26/h4559-258bf1fa9d51.webp",
+    "sha256": "258bf1fa9d510ed7cf00e49670f6f6bd56fc1e3626211be440b2f948ce9e4cfc",
+    "width": 1280,
+    "height": 1707,
+    "bytes": 372490,
+    "roles": [
+      "detail"
+    ],
+    "work_ids": [
+      "w4558"
+    ],
+    "public_asset": true,
+    "thumbnail_path": "https://images.mertonmuseum.com/museum-notes/pala-stone/images/dec26/h4559-258bf1fa9d51.webp",
+    "default_use": "detail",
+    "caption": "菩萨纹门框残件 · 藤蔓中的圆框",
+    "remote_media": "h4559",
+    "do_not_publish": false
+  },
+  {
+    "photo_id": "h4560",
+    "sequence": 4560,
+    "path": "https://images.mertonmuseum.com/museum-notes/pala-stone/images/dec26/h4560-8c8327b915dc.webp",
+    "sha256": "8c8327b915dc0935901853604ec7a714606c35471bee52da6d4d09e0ef5ba8c9",
+    "width": 1280,
+    "height": 1707,
+    "bytes": 267274,
+    "roles": [
+      "detail"
+    ],
+    "work_ids": [
+      "w4558"
+    ],
+    "public_asset": true,
+    "thumbnail_path": "https://images.mertonmuseum.com/museum-notes/pala-stone/images/dec26/h4560-8c8327b915dc.webp",
+    "default_use": "detail",
+    "caption": "菩萨纹门框残件 · 圆框中的坐像",
+    "remote_media": "h4560",
+    "do_not_publish": false
+  },
+  {
+    "photo_id": "h4562",
+    "sequence": 4562,
+    "path": "https://images.mertonmuseum.com/museum-notes/himalayan-art/images/dec26/h4562-7e8ab6a3ec0c.webp",
+    "sha256": "7e8ab6a3ec0c8496d101fb6f805832e18ac9ffbe0401ad8f423c1c2b46d1e47a",
+    "width": 1280,
+    "height": 1707,
+    "bytes": 368034,
+    "roles": [
+      "artwork"
+    ],
+    "work_ids": [
+      "w4562"
+    ],
+    "public_asset": true,
+    "thumbnail_path": "https://images.mertonmuseum.com/museum-notes/himalayan-art/images/dec26/h4562-400-f32c1a8cd41a.webp",
+    "default_use": "primary",
+    "caption": "怖畏湿婆头像",
+    "remote_media": "h4562",
+    "do_not_publish": false
+  },
+  {
+    "photo_id": "h4564",
+    "sequence": 4564,
+    "path": "https://images.mertonmuseum.com/museum-notes/himalayan-art/images/dec26/h4564-7343aeb0c089.webp",
+    "sha256": "7343aeb0c0898b4ff8b683d45676c1285b958431ada7979ef6f4b9d2a3dd0296",
+    "width": 1280,
+    "height": 1707,
+    "bytes": 398474,
+    "roles": [
+      "artwork"
+    ],
+    "work_ids": [
+      "w4564"
+    ],
+    "public_asset": true,
+    "thumbnail_path": "https://images.mertonmuseum.com/museum-notes/himalayan-art/images/dec26/h4564-400-4612dd6caa3b.webp",
+    "default_use": "primary",
+    "caption": "大威德金刚与明妃唐卡",
+    "remote_media": "h4564",
+    "do_not_publish": false
+  },
+  {
+    "photo_id": "h4565",
+    "sequence": 4565,
+    "path": "https://images.mertonmuseum.com/museum-notes/himalayan-art/images/dec26/h4565-4902d87ab082.webp",
+    "sha256": "4902d87ab082d73880dab5c2377866ad062a84b5f56dc7a88046b29ab0994b4b",
+    "width": 1280,
+    "height": 1707,
+    "bytes": 622904,
+    "roles": [
+      "detail"
+    ],
+    "work_ids": [
+      "w4564"
+    ],
+    "public_asset": true,
+    "thumbnail_path": "https://images.mertonmuseum.com/museum-notes/himalayan-art/images/dec26/h4565-4902d87ab082.webp",
+    "default_use": "detail",
+    "caption": "大威德金刚与明妃唐卡 · 主尊与火焰",
+    "remote_media": "h4565",
+    "do_not_publish": false
+  },
+  {
+    "photo_id": "h4566",
+    "sequence": 4566,
+    "path": "https://images.mertonmuseum.com/museum-notes/himalayan-art/images/dec26/h4566-7b1897f744f1.webp",
+    "sha256": "7b1897f744f1292fb6cd973de253b3744603ddf8e3b76d0d0ed3828ea54bb154",
+    "width": 1280,
+    "height": 1707,
+    "bytes": 594952,
+    "roles": [
+      "detail"
+    ],
+    "work_ids": [
+      "w4564"
+    ],
+    "public_asset": true,
+    "thumbnail_path": "https://images.mertonmuseum.com/museum-notes/himalayan-art/images/dec26/h4566-7b1897f744f1.webp",
+    "default_use": "detail",
+    "caption": "大威德金刚与明妃唐卡 · 牛首与明妃",
+    "remote_media": "h4566",
+    "do_not_publish": false
+  },
+  {
+    "photo_id": "h4569",
+    "sequence": 4569,
+    "path": "https://images.mertonmuseum.com/museum-notes/himalayan-art/images/dec26/h4569-a96f38d19a4a.webp",
+    "sha256": "a96f38d19a4afb91614fcfff1eb3e4a78ab00b6b4adbf2f491a4ab351af2636f",
+    "width": 1280,
+    "height": 1707,
+    "bytes": 293798,
+    "roles": [
+      "detail"
+    ],
+    "work_ids": [
+      "w1603"
+    ],
+    "public_asset": true,
+    "thumbnail_path": "https://images.mertonmuseum.com/museum-notes/himalayan-art/images/dec26/h4569-a96f38d19a4a.webp",
+    "default_use": "detail",
+    "caption": "大黑天 · 斜侧坐姿",
+    "remote_media": "h4569",
+    "do_not_publish": false
+  },
+  {
+    "photo_id": "h4572",
+    "sequence": 4572,
+    "path": "https://images.mertonmuseum.com/museum-notes/himalayan-art/images/dec26/h4572-09addc7ccb05.webp",
+    "sha256": "09addc7ccb05c3cd19c40ed0aa3ddb47ab0d316790b9bacd1631432c3d33c5ad",
+    "width": 1280,
+    "height": 1707,
+    "bytes": 144934,
+    "roles": [
+      "artwork"
+    ],
+    "work_ids": [
+      "w1605"
+    ],
+    "public_asset": true,
+    "thumbnail_path": "https://images.mertonmuseum.com/museum-notes/himalayan-art/images/dec26/h4572-400-573d17feb57b.webp",
+    "default_use": "primary",
+    "caption": "狮面空行母",
+    "remote_media": "h4572",
+    "do_not_publish": false
+  },
+  {
+    "photo_id": "h4573",
+    "sequence": 4573,
+    "path": "https://images.mertonmuseum.com/museum-notes/himalayan-art/images/dec26/h4573-e669e4c43961.webp",
+    "sha256": "e669e4c439617de3f29f7d7c7021a67f4cc04bd4a754dce624efb876a4627c0c",
+    "width": 1280,
+    "height": 1707,
+    "bytes": 218812,
+    "roles": [
+      "detail"
+    ],
+    "work_ids": [
+      "w1605"
+    ],
+    "public_asset": true,
+    "thumbnail_path": "https://images.mertonmuseum.com/museum-notes/himalayan-art/images/dec26/h4573-e669e4c43961.webp",
+    "default_use": "detail",
+    "caption": "狮面空行母 · 侧面舞姿",
+    "remote_media": "h4573",
+    "do_not_publish": false
+  },
+  {
+    "photo_id": "h4575",
+    "sequence": 4575,
+    "path": "https://images.mertonmuseum.com/museum-notes/himalayan-art/images/dec26/h4575-29d7b2915d52.webp",
+    "sha256": "29d7b2915d521d43564e9d5752dff12051f589e27e2278e6b7ceb3e2e3e7e536",
+    "width": 1702,
+    "height": 1276,
+    "bytes": 375020,
+    "roles": [
+      "detail"
+    ],
+    "work_ids": [
+      "w1605"
+    ],
+    "public_asset": true,
+    "thumbnail_path": "https://images.mertonmuseum.com/museum-notes/himalayan-art/images/dec26/h4575-29d7b2915d52.webp",
+    "default_use": "detail",
+    "caption": "狮面空行母 · 足下与莲座",
+    "remote_media": "h4575",
+    "do_not_publish": false
+  },
+  {
+    "photo_id": "h4577",
+    "sequence": 4577,
+    "path": "https://images.mertonmuseum.com/museum-notes/himalayan-art/images/dec26/h4577-12005338d62e.webp",
+    "sha256": "12005338d62e75623f0d1af44015d8bc7be8067f8895687702acac68c63f9984",
+    "width": 1280,
+    "height": 1707,
+    "bytes": 196586,
+    "roles": [
+      "artwork"
+    ],
+    "work_ids": [
+      "w1617"
+    ],
+    "public_asset": true,
+    "thumbnail_path": "https://images.mertonmuseum.com/museum-notes/himalayan-art/images/dec26/h4577-400-4b362e2b2b2d.webp",
+    "default_use": "primary",
+    "caption": "泥塑金刚亥母",
+    "remote_media": "h4577",
+    "do_not_publish": false
+  },
+  {
+    "photo_id": "h4578",
+    "sequence": 4578,
+    "path": "https://images.mertonmuseum.com/museum-notes/himalayan-art/images/dec26/h4578-29e5c92e1360.webp",
+    "sha256": "29e5c92e1360d5f24a94883eb7e4933fb14d26c8cd8137e037c8f95b51b7e4a7",
+    "width": 1280,
+    "height": 1707,
+    "bytes": 160502,
+    "roles": [
+      "detail"
+    ],
+    "work_ids": [
+      "w1617"
+    ],
+    "public_asset": true,
+    "thumbnail_path": "https://images.mertonmuseum.com/museum-notes/himalayan-art/images/dec26/h4578-29e5c92e1360.webp",
+    "default_use": "detail",
+    "caption": "泥塑金刚亥母 · 斜侧舞姿",
+    "remote_media": "h4578",
+    "do_not_publish": false
+  },
+  {
+    "photo_id": "h4579",
+    "sequence": 4579,
+    "path": "https://images.mertonmuseum.com/museum-notes/himalayan-art/images/dec26/h4579-3e69682195a1.webp",
+    "sha256": "3e69682195a16a98cc4f8013ee2747dbedb2b9c3c556393c80211eead73e3891",
+    "width": 1280,
+    "height": 1707,
+    "bytes": 229338,
+    "roles": [
+      "detail"
+    ],
+    "work_ids": [
+      "w1617"
+    ],
+    "public_asset": true,
+    "thumbnail_path": "https://images.mertonmuseum.com/museum-notes/himalayan-art/images/dec26/h4579-3e69682195a1.webp",
+    "default_use": "detail",
+    "caption": "泥塑金刚亥母 · 冠饰与上身",
+    "remote_media": "h4579",
+    "do_not_publish": false
+  },
+  {
+    "photo_id": "h4580",
+    "sequence": 4580,
+    "path": "https://images.mertonmuseum.com/museum-notes/himalayan-art/images/dec26/h4580-493c5b29be60.webp",
+    "sha256": "493c5b29be6033fa5e71da970be9207fd4ce40aa05ebe4486acc6c991b5c0940",
+    "width": 1280,
+    "height": 1707,
+    "bytes": 374032,
+    "roles": [
+      "detail"
+    ],
+    "work_ids": [
+      "w1617"
+    ],
+    "public_asset": true,
+    "thumbnail_path": "https://images.mertonmuseum.com/museum-notes/himalayan-art/images/dec26/h4580-493c5b29be60.webp",
+    "default_use": "detail",
+    "caption": "泥塑金刚亥母 · 颈下垂落的头鬘",
+    "remote_media": "h4580",
+    "do_not_publish": false
+  },
+  {
+    "photo_id": "h4584",
+    "sequence": 4584,
+    "path": "https://images.mertonmuseum.com/museum-notes/himalayan-art/images/dec26/h4584-84ce186747a8.webp",
+    "sha256": "84ce186747a8b526746783a6b8952287ff958111cacaae692d78149d1a8cdb41",
+    "width": 1280,
+    "height": 1707,
+    "bytes": 284008,
+    "roles": [
+      "artwork"
+    ],
+    "work_ids": [
+      "w4584"
+    ],
+    "public_asset": true,
+    "thumbnail_path": "https://images.mertonmuseum.com/museum-notes/himalayan-art/images/dec26/h4584-400-d1cafa1a6ca7.webp",
+    "default_use": "primary",
+    "caption": "胜乐金刚与金刚亥母",
+    "remote_media": "h4584",
+    "do_not_publish": false
+  },
+  {
+    "photo_id": "h4585",
+    "sequence": 4585,
+    "path": "https://images.mertonmuseum.com/museum-notes/himalayan-art/images/dec26/h4585-11358835f0ba.webp",
+    "sha256": "11358835f0baaeb1b7a723d1dd1acef71ee7bddfe503c88bd0ab11df73ccb7fb",
+    "width": 1280,
+    "height": 1707,
+    "bytes": 348806,
+    "roles": [
+      "detail"
+    ],
+    "work_ids": [
+      "w4584"
+    ],
+    "public_asset": true,
+    "thumbnail_path": "https://images.mertonmuseum.com/museum-notes/himalayan-art/images/dec26/h4585-11358835f0ba.webp",
+    "default_use": "detail",
+    "caption": "胜乐金刚与金刚亥母 · 斜侧全貌",
+    "remote_media": "h4585",
+    "do_not_publish": false
+  },
+  {
+    "photo_id": "h4586",
+    "sequence": 4586,
+    "path": "https://images.mertonmuseum.com/museum-notes/himalayan-art/images/dec26/h4586-908360236026.webp",
+    "sha256": "90836023602632f781763f61a2defd779e2527652684474575843739568b472f",
+    "width": 1280,
+    "height": 1707,
+    "bytes": 224502,
+    "roles": [
+      "detail"
+    ],
+    "work_ids": [
+      "w4584"
+    ],
+    "public_asset": true,
+    "thumbnail_path": "https://images.mertonmuseum.com/museum-notes/himalayan-art/images/dec26/h4586-908360236026.webp",
+    "default_use": "detail",
+    "caption": "胜乐金刚与金刚亥母 · 背板与像身",
+    "remote_media": "h4586",
+    "do_not_publish": false
+  },
+  {
+    "photo_id": "h4588",
+    "sequence": 4588,
+    "path": "https://images.mertonmuseum.com/museum-notes/himalayan-art/images/dec26/h4588-e7864fbada87.webp",
+    "sha256": "e7864fbada870a6d05bba00de530df4101b3c842f3f49f5c55546385fc93c36b",
+    "width": 1280,
+    "height": 1707,
+    "bytes": 235008,
+    "roles": [
+      "artwork"
+    ],
+    "work_ids": [
+      "w4588"
+    ],
+    "public_asset": true,
+    "thumbnail_path": "https://images.mertonmuseum.com/museum-notes/himalayan-art/images/dec26/h4588-400-60368f08daf7.webp",
+    "default_use": "primary",
+    "caption": "度母坐像",
+    "remote_media": "h4588",
+    "do_not_publish": false
+  },
+  {
+    "photo_id": "h4589",
+    "sequence": 4589,
+    "path": "https://images.mertonmuseum.com/museum-notes/himalayan-art/images/dec26/h4589-0dbf25e8684e.webp",
+    "sha256": "0dbf25e8684ec57bebfec4775813ce89c9ab6188e588e685b24578d4c099984a",
+    "width": 1280,
+    "height": 1707,
+    "bytes": 217284,
+    "roles": [
+      "detail"
+    ],
+    "work_ids": [
+      "w4588"
+    ],
+    "public_asset": true,
+    "thumbnail_path": "https://images.mertonmuseum.com/museum-notes/himalayan-art/images/dec26/h4589-0dbf25e8684e.webp",
+    "default_use": "detail",
+    "caption": "度母坐像 · 斜侧坐姿",
+    "remote_media": "h4589",
+    "do_not_publish": false
+  },
+  {
+    "photo_id": "h4591",
+    "sequence": 4591,
+    "path": "https://images.mertonmuseum.com/museum-notes/pala-stone/images/dec26/h4591-a233cc9686de.webp",
+    "sha256": "a233cc9686de7e91cec1ad24fbee3b6216062445292bde4f3f73aff0f727674a",
+    "width": 1280,
+    "height": 1707,
+    "bytes": 133038,
+    "roles": [
+      "artwork"
+    ],
+    "work_ids": [
+      "w4591"
+    ],
+    "public_asset": true,
+    "thumbnail_path": "https://images.mertonmuseum.com/museum-notes/pala-stone/images/dec26/h4591-400-69d1777f9b61.webp",
+    "default_use": "primary",
+    "caption": "比哈尔弥勒坐像",
+    "remote_media": "h4591",
+    "do_not_publish": false
+  },
+  {
+    "photo_id": "h4592",
+    "sequence": 4592,
+    "path": "https://images.mertonmuseum.com/museum-notes/pala-stone/images/dec26/h4592-7d0e8026d073.webp",
+    "sha256": "7d0e8026d073d1acbad5170c3aa291863a650b2cac15b3300599d37624f226d6",
+    "width": 1280,
+    "height": 1707,
+    "bytes": 117436,
+    "roles": [
+      "detail"
+    ],
+    "work_ids": [
+      "w4591"
+    ],
+    "public_asset": true,
+    "thumbnail_path": "https://images.mertonmuseum.com/museum-notes/pala-stone/images/dec26/h4592-7d0e8026d073.webp",
+    "default_use": "detail",
+    "caption": "比哈尔弥勒坐像 · 背光与台座侧面",
+    "remote_media": "h4592",
+    "do_not_publish": false
+  },
+  {
+    "photo_id": "h4593",
+    "sequence": 4593,
+    "path": "https://images.mertonmuseum.com/museum-notes/pala-stone/images/dec26/h4593-a507d1c92b56.webp",
+    "sha256": "a507d1c92b563163485f8c06b198955c2357a4654cdf2b1d2c99a008695a1a85",
+    "width": 1280,
+    "height": 1707,
+    "bytes": 182892,
+    "roles": [
+      "detail"
+    ],
+    "work_ids": [
+      "w4591"
+    ],
+    "public_asset": true,
+    "thumbnail_path": "https://images.mertonmuseum.com/museum-notes/pala-stone/images/dec26/h4593-a507d1c92b56.webp",
+    "default_use": "detail",
+    "caption": "比哈尔弥勒坐像 · 下垂的腿与足下的莲花",
+    "remote_media": "h4593",
+    "do_not_publish": false
+  },
+  {
+    "photo_id": "h4595",
+    "sequence": 4595,
+    "path": "https://images.mertonmuseum.com/museum-notes/himalayan-art/images/dec26/h4595-4f266c127c6c.webp",
+    "sha256": "4f266c127c6c2153096b99f5e7bddaea6bcf32389eeab2aa27dfbd0e47f7d0f0",
+    "width": 1280,
+    "height": 1707,
+    "bytes": 294326,
+    "roles": [
+      "artwork"
+    ],
+    "work_ids": [
+      "w4595"
+    ],
+    "public_asset": true,
+    "thumbnail_path": "https://images.mertonmuseum.com/museum-notes/himalayan-art/images/dec26/h4595-400-55efa912b172.webp",
+    "default_use": "primary",
+    "caption": "触地印佛供养牌",
+    "remote_media": "h4595",
+    "do_not_publish": false
+  },
+  {
+    "photo_id": "h4600",
+    "sequence": 4600,
+    "path": "https://images.mertonmuseum.com/museum-notes/himalayan-art/images/dec26/h4600-ecdf530155d5-v2.webp",
+    "sha256": "ecdf530155d57c5ad1dcb1970552df6a10e10105555f7a318f47b3892b32ce5f",
+    "width": 1280,
+    "height": 1707,
+    "bytes": 159870,
+    "roles": [
+      "artwork"
+    ],
+    "work_ids": [
+      "w4600"
+    ],
+    "public_asset": true,
+    "thumbnail_path": "https://images.mertonmuseum.com/museum-notes/himalayan-art/images/dec26/h4600-400-7f2d846ce802.webp",
+    "default_use": "primary",
+    "caption": "阿閦佛坐像",
+    "remote_media": "h4600",
+    "do_not_publish": false
+  },
+  {
+    "photo_id": "h4602",
+    "sequence": 4602,
+    "path": "https://images.mertonmuseum.com/museum-notes/himalayan-art/images/dec26/h4602-29417fbf8481.webp",
+    "sha256": "29417fbf84815ecdbcca4eb5d55663ba6aa4233be8c9945c3af308849d7f20a5",
+    "width": 1280,
+    "height": 1707,
+    "bytes": 185194,
+    "roles": [
+      "detail"
+    ],
+    "work_ids": [
+      "w4600"
+    ],
+    "public_asset": true,
+    "thumbnail_path": "https://images.mertonmuseum.com/museum-notes/himalayan-art/images/dec26/h4602-29417fbf8481.webp",
+    "default_use": "detail",
+    "caption": "阿閦佛坐像 · 斜侧坐姿",
+    "remote_media": "h4602",
+    "do_not_publish": false
+  },
+  {
+    "photo_id": "h4603",
+    "sequence": 4603,
+    "path": "https://images.mertonmuseum.com/museum-notes/himalayan-art/images/dec26/h4603-686b6389eaf7.webp",
+    "sha256": "686b6389eaf77a6d9e40f492593d762642dfcff4941fc15f12c7da5828f18fb6",
+    "width": 1280,
+    "height": 1707,
+    "bytes": 281086,
+    "roles": [
+      "artwork"
+    ],
+    "work_ids": [
+      "w1619"
+    ],
+    "public_asset": true,
+    "thumbnail_path": "https://images.mertonmuseum.com/museum-notes/himalayan-art/images/dec26/h4603-400-a3926838c2e8.webp",
+    "default_use": "primary",
+    "caption": "时轮金刚与明妃",
+    "remote_media": "h4603",
+    "do_not_publish": false
+  },
+  {
+    "photo_id": "h4604",
+    "sequence": 4604,
+    "path": "https://images.mertonmuseum.com/museum-notes/himalayan-art/images/dec26/h4604-3655daea2fbe.webp",
+    "sha256": "3655daea2fbef30107d1d4277c817bb39ee3129dee3eabba23b4a60c1f03db8f",
+    "width": 1280,
+    "height": 1707,
+    "bytes": 225238,
+    "roles": [
+      "detail"
+    ],
+    "work_ids": [
+      "w1619"
+    ],
+    "public_asset": true,
+    "thumbnail_path": "https://images.mertonmuseum.com/museum-notes/himalayan-art/images/dec26/h4604-3655daea2fbe.webp",
+    "default_use": "detail",
+    "caption": "时轮金刚与明妃 · 侧面与手臂",
+    "remote_media": "h4604",
+    "do_not_publish": false
+  },
+  {
+    "photo_id": "h4605",
+    "sequence": 4605,
+    "path": "https://images.mertonmuseum.com/museum-notes/himalayan-art/images/dec26/h4605-74eb127fef0d.webp",
+    "sha256": "74eb127fef0d5ff4264c6069cb17fb06048391c361e3133928de6e33f509d485",
+    "width": 1280,
+    "height": 1707,
+    "bytes": 257290,
+    "roles": [
+      "detail"
+    ],
+    "work_ids": [
+      "w1619"
+    ],
+    "public_asset": true,
+    "thumbnail_path": "https://images.mertonmuseum.com/museum-notes/himalayan-art/images/dec26/h4605-74eb127fef0d.webp",
+    "default_use": "detail",
+    "caption": "时轮金刚与明妃 · 背面与发髻",
+    "remote_media": "h4605",
+    "do_not_publish": false
+  },
+  {
+    "photo_id": "h4607",
+    "sequence": 4607,
+    "path": "https://images.mertonmuseum.com/museum-notes/himalayan-art/images/dec26/h4607-d3fc66f9b53d.webp",
+    "sha256": "d3fc66f9b53df1021c18c5996e6cd7aa8c3f48a2bfc7c71e7565feaf70ea73ef",
+    "width": 1280,
+    "height": 1707,
+    "bytes": 237732,
+    "roles": [
+      "artwork"
+    ],
+    "work_ids": [
+      "w1621"
+    ],
+    "public_asset": true,
+    "thumbnail_path": "https://images.mertonmuseum.com/museum-notes/himalayan-art/images/dec26/h4607-400-ab0d3c7dfd2b.webp",
+    "default_use": "primary",
+    "caption": "喜金刚与无我佛母",
+    "remote_media": "h4607",
+    "do_not_publish": false
+  },
+  {
+    "photo_id": "h4608",
+    "sequence": 4608,
+    "path": "https://images.mertonmuseum.com/museum-notes/himalayan-art/images/dec26/h4608-c3c12e6bb55b.webp",
+    "sha256": "c3c12e6bb55be96ddb72adcfe212df676158d1df8bcd4119c07d31104d7b6308",
+    "width": 1280,
+    "height": 1707,
+    "bytes": 201878,
+    "roles": [
+      "detail"
+    ],
+    "work_ids": [
+      "w1621"
+    ],
+    "public_asset": true,
+    "thumbnail_path": "https://images.mertonmuseum.com/museum-notes/himalayan-art/images/dec26/h4608-c3c12e6bb55b.webp",
+    "default_use": "detail",
+    "caption": "喜金刚与无我佛母 · 背面与发髻",
+    "remote_media": "h4608",
+    "do_not_publish": false
+  },
+  {
+    "photo_id": "h4609",
+    "sequence": 4609,
+    "path": "https://images.mertonmuseum.com/museum-notes/himalayan-art/images/dec26/h4609-9d8475b7f236.webp",
+    "sha256": "9d8475b7f2368a97f6816e6c7403f6e1bf27a00298a39e93f91f7284fb412c5a",
+    "width": 1280,
+    "height": 1707,
+    "bytes": 165616,
+    "roles": [
+      "detail"
+    ],
+    "work_ids": [
+      "w1621"
+    ],
+    "public_asset": true,
+    "thumbnail_path": "https://images.mertonmuseum.com/museum-notes/himalayan-art/images/dec26/h4609-9d8475b7f236.webp",
+    "default_use": "detail",
+    "caption": "喜金刚与无我佛母 · 侧面的手臂",
+    "remote_media": "h4609",
+    "do_not_publish": false
+  },
+  {
+    "photo_id": "h4611",
+    "sequence": 4611,
+    "path": "https://images.mertonmuseum.com/museum-notes/himalayan-art/images/dec26/h4611-f1cf54dafe7b.webp",
+    "sha256": "f1cf54dafe7bfc7c96a44488c0d448f84233de225ef73bc586a5dc054627bdba",
+    "width": 1280,
+    "height": 1707,
+    "bytes": 119606,
+    "roles": [
+      "artwork"
+    ],
+    "work_ids": [
+      "w4611"
+    ],
+    "public_asset": true,
+    "thumbnail_path": "https://images.mertonmuseum.com/museum-notes/himalayan-art/images/dec26/h4611-400-3d317579638e.webp",
+    "default_use": "primary",
+    "caption": "金刚杵",
+    "remote_media": "h4611",
+    "do_not_publish": false
+  },
+  {
+    "photo_id": "h4613",
+    "sequence": 4613,
+    "path": "https://images.mertonmuseum.com/museum-notes/himalayan-art/images/dec26/h4613-82eda6c731aa.webp",
+    "sha256": "82eda6c731aa5a5d8ff565bc62df7eba86d7aff509c82634241f21679198b92a",
+    "width": 1280,
+    "height": 1707,
+    "bytes": 123886,
+    "roles": [
+      "artwork"
+    ],
+    "work_ids": [
+      "w4613"
+    ],
+    "public_asset": true,
+    "thumbnail_path": "https://images.mertonmuseum.com/museum-notes/himalayan-art/images/dec26/h4613-400-a7081ba6afbe.webp",
+    "default_use": "primary",
+    "caption": "金刚铃",
+    "remote_media": "h4613",
+    "do_not_publish": false
+  },
+  {
+    "photo_id": "h4615",
+    "sequence": 4615,
+    "path": "https://images.mertonmuseum.com/museum-notes/himalayan-art/images/dec26/h4615-02cdd4e7d503.webp",
+    "sha256": "02cdd4e7d503feb13249182bcd0bde895567a7723711dcd386951b5c81fb7584",
+    "width": 1280,
+    "height": 1707,
+    "bytes": 110434,
+    "roles": [
+      "artwork"
+    ],
+    "work_ids": [
+      "w4615"
+    ],
+    "public_asset": true,
+    "thumbnail_path": "https://images.mertonmuseum.com/museum-notes/himalayan-art/images/dec26/h4615-400-34d23cb3e03d.webp",
+    "default_use": "primary",
+    "caption": "护田神",
+    "remote_media": "h4615",
+    "do_not_publish": false
+  },
+  {
+    "photo_id": "h4616",
+    "sequence": 4616,
+    "path": "https://images.mertonmuseum.com/museum-notes/himalayan-art/images/dec26/h4616-4f3ab95525e0.webp",
+    "sha256": "4f3ab95525e03ee6130c99e026ce3582808baa81f926fd69add84d59a3833605",
+    "width": 1280,
+    "height": 1707,
+    "bytes": 196490,
+    "roles": [
+      "detail"
+    ],
+    "work_ids": [
+      "w4615"
+    ],
+    "public_asset": true,
+    "thumbnail_path": "https://images.mertonmuseum.com/museum-notes/himalayan-art/images/dec26/h4616-4f3ab95525e0.webp",
+    "default_use": "detail",
+    "caption": "护田神 · 坐骑与侧影",
+    "remote_media": "h4616",
+    "do_not_publish": false
+  },
+  {
+    "photo_id": "h4619",
+    "sequence": 4619,
+    "path": "https://images.mertonmuseum.com/museum-notes/himalayan-art/images/dec26/h4619-999c8f05bc77.webp",
+    "sha256": "999c8f05bc7721976b4918c728fa6e2c63a5ceff7ca6c824d1d6f61ae593f721",
+    "width": 1280,
+    "height": 1707,
+    "bytes": 231302,
+    "roles": [
+      "artwork"
+    ],
+    "work_ids": [
+      "w4619"
+    ],
+    "public_asset": true,
+    "thumbnail_path": "https://images.mertonmuseum.com/museum-notes/himalayan-art/images/dec26/h4619-400-a7f3f8397411.webp",
+    "default_use": "primary",
+    "caption": "仪式曲刀",
+    "remote_media": "h4619",
+    "do_not_publish": false
+  },
+  {
+    "photo_id": "h4621",
+    "sequence": 4621,
+    "path": "https://images.mertonmuseum.com/museum-notes/himalayan-art/images/dec26/h4621-4a7ca97d28c6.webp",
+    "sha256": "4a7ca97d28c6db913cb8e9133880926412a22d7bc203d6dc9f918f0280956e03",
+    "width": 1280,
+    "height": 1707,
+    "bytes": 185840,
+    "roles": [
+      "artwork"
+    ],
+    "work_ids": [
+      "w4621"
+    ],
+    "public_asset": true,
+    "thumbnail_path": "https://images.mertonmuseum.com/museum-notes/himalayan-art/images/dec26/h4621-400-08034e6e0fa2.webp",
+    "default_use": "primary",
+    "caption": "密教女尊",
+    "remote_media": "h4621",
+    "do_not_publish": false
+  },
+  {
+    "photo_id": "h4623",
+    "sequence": 4623,
+    "path": "https://images.mertonmuseum.com/museum-notes/himalayan-art/images/dec26/h4623-e455e7ff8086.webp",
+    "sha256": "e455e7ff8086b10c8cf33d05971a777306c4af770dd9d9f79069673653db2e42",
+    "width": 1280,
+    "height": 1707,
+    "bytes": 91478,
+    "roles": [
+      "artwork"
+    ],
+    "work_ids": [
+      "w4623"
+    ],
+    "public_asset": true,
+    "thumbnail_path": "https://images.mertonmuseum.com/museum-notes/himalayan-art/images/dec26/h4623-400-1e2822bcd4fc.webp",
+    "default_use": "primary",
+    "caption": "颅形供杯",
+    "remote_media": "h4623",
+    "do_not_publish": false
+  },
+  {
+    "photo_id": "h4625",
+    "sequence": 4625,
+    "path": "https://images.mertonmuseum.com/museum-notes/himalayan-art/images/dec26/h4625-b223c510d75c.webp",
+    "sha256": "b223c510d75c8fd75370b99ad8fce091f1fe03cc5a7a4e69b41272dc070ca01b",
+    "width": 1280,
+    "height": 1707,
+    "bytes": 141032,
+    "roles": [
+      "detail"
+    ],
+    "work_ids": [
+      "w4623"
+    ],
+    "public_asset": true,
+    "thumbnail_path": "https://images.mertonmuseum.com/museum-notes/himalayan-art/images/dec26/h4625-b223c510d75c.webp",
+    "default_use": "detail",
+    "caption": "颅形供杯 · 杯身铭文与器足",
+    "remote_media": "h4625",
+    "do_not_publish": false
+  },
+  {
+    "photo_id": "h4626",
+    "sequence": 4626,
+    "path": "https://images.mertonmuseum.com/museum-notes/himalayan-art/images/dec26/h4626-0afc52e3a4d6.webp",
+    "sha256": "0afc52e3a4d6031c8b2dbf4b784b4e80f14f564152598c3772af827ce9c533be",
+    "width": 1280,
+    "height": 1707,
+    "bytes": 251500,
+    "roles": [
+      "artwork"
+    ],
+    "work_ids": [
+      "w1593"
+    ],
+    "public_asset": true,
+    "thumbnail_path": "https://images.mertonmuseum.com/museum-notes/himalayan-art/images/dec26/h4626-400-c3380a9e1150.webp",
+    "default_use": "primary",
+    "caption": "仪式金刚橛与曲刀组合",
+    "remote_media": "h4626",
+    "do_not_publish": false
+  },
+  {
+    "photo_id": "h4627",
+    "sequence": 4627,
+    "path": "https://images.mertonmuseum.com/museum-notes/himalayan-art/images/dec26/h4627-bcc3611c0e21.webp",
+    "sha256": "bcc3611c0e216281afeb45b64931c7fd62613e8238df0307795512b3dab01230",
+    "width": 1280,
+    "height": 1707,
+    "bytes": 111474,
+    "roles": [
+      "detail"
+    ],
+    "work_ids": [
+      "w1593"
+    ],
+    "public_asset": true,
+    "thumbnail_path": "https://images.mertonmuseum.com/museum-notes/himalayan-art/images/dec26/h4627-bcc3611c0e21.webp",
+    "default_use": "detail",
+    "caption": "仪式金刚橛与曲刀组合 · 侧面",
+    "remote_media": "h4627",
+    "do_not_publish": false
+  },
+  {
+    "photo_id": "h4628",
+    "sequence": 4628,
+    "path": "https://images.mertonmuseum.com/museum-notes/himalayan-art/images/dec26/h4628-417fadfce2c4.webp",
+    "sha256": "417fadfce2c4f99cbf3a0984364cbca12a00866633c9540c649621191be306e0",
+    "width": 1280,
+    "height": 1707,
+    "bytes": 192348,
+    "roles": [
+      "detail"
+    ],
+    "work_ids": [
+      "w1593"
+    ],
+    "public_asset": true,
+    "thumbnail_path": "https://images.mertonmuseum.com/museum-notes/himalayan-art/images/dec26/h4628-417fadfce2c4.webp",
+    "default_use": "detail",
+    "caption": "仪式金刚橛与曲刀组合 · 另一面",
+    "remote_media": "h4628",
+    "do_not_publish": false
+  },
+  {
+    "photo_id": "h4630",
+    "sequence": 4630,
+    "path": "https://images.mertonmuseum.com/museum-notes/himalayan-art/images/dec26/h4630-223150540e87.webp",
+    "sha256": "223150540e87a8b84198a76ba42d517b9d196b33ae01788850601b035e7182f1",
+    "width": 1702,
+    "height": 1276,
+    "bytes": 383126,
+    "roles": [
+      "artwork"
+    ],
+    "work_ids": [
+      "w1594"
+    ],
+    "public_asset": true,
+    "thumbnail_path": "https://images.mertonmuseum.com/museum-notes/himalayan-art/images/dec26/h4630-400-97342d89f33d.webp",
+    "default_use": "primary",
+    "caption": "手持转经轮",
+    "remote_media": "h4630",
+    "do_not_publish": false
+  },
+  {
+    "photo_id": "h4633",
+    "sequence": 4633,
+    "path": "https://images.mertonmuseum.com/museum-notes/himalayan-art/images/dec26/h4633-fde79c09e158.webp",
+    "sha256": "fde79c09e158b08f9714554c82c5788dc08946ff4ade0f2b956707cbf2a29934",
+    "width": 1280,
+    "height": 1707,
+    "bytes": 335988,
+    "roles": [
+      "detail"
+    ],
+    "work_ids": [
+      "w1595"
+    ],
+    "public_asset": true,
+    "thumbnail_path": "https://images.mertonmuseum.com/museum-notes/himalayan-art/images/dec26/h4633-fde79c09e158.webp",
+    "default_use": "detail",
+    "caption": "银制仪式盒 · 侧面装饰",
+    "remote_media": "h4633",
+    "do_not_publish": false
+  },
+  {
+    "photo_id": "h4634",
+    "sequence": 4634,
+    "path": "https://images.mertonmuseum.com/museum-notes/himalayan-art/images/dec26/h4634-e1f7caa66bba.webp",
+    "sha256": "e1f7caa66bba1ae8236bee28fa2768bcf1e3d273503f60e64ce271695caf88f3",
+    "width": 1280,
+    "height": 1707,
+    "bytes": 351866,
+    "roles": [
+      "detail"
+    ],
+    "work_ids": [
+      "w1595"
+    ],
+    "public_asset": true,
+    "thumbnail_path": "https://images.mertonmuseum.com/museum-notes/himalayan-art/images/dec26/h4634-e1f7caa66bba.webp",
+    "default_use": "detail",
+    "caption": "银制仪式盒 · 端面装饰",
+    "remote_media": "h4634",
+    "do_not_publish": false
+  },
+  {
+    "photo_id": "h4636",
+    "sequence": 4636,
+    "path": "https://images.mertonmuseum.com/museum-notes/himalayan-art/images/dec26/h4636-bc3e0afbb780.webp",
+    "sha256": "bc3e0afbb7802c1214dbb50b1ac9bef2af87441e1750fc8f3c0a7c61b82aede0",
+    "width": 1280,
+    "height": 1707,
+    "bytes": 157576,
+    "roles": [
+      "artwork"
+    ],
+    "work_ids": [
+      "w4636"
+    ],
+    "public_asset": true,
+    "thumbnail_path": "https://images.mertonmuseum.com/museum-notes/himalayan-art/images/dec26/h4636-400-10c2b5fdf161.webp",
+    "default_use": "primary",
+    "caption": "仪式金刚橛",
+    "remote_media": "h4636",
+    "do_not_publish": false
+  },
+  {
+    "photo_id": "h4638",
+    "sequence": 4638,
+    "path": "https://images.mertonmuseum.com/museum-notes/himalayan-art/images/dec26/h4638-98a3cff4f1a3.webp",
+    "sha256": "98a3cff4f1a35d8784f2490bf919986f06330ef0ff120e0ddbba55fafc571b89",
+    "width": 1280,
+    "height": 1707,
+    "bytes": 121704,
+    "roles": [
+      "detail"
+    ],
+    "work_ids": [
+      "w4636"
+    ],
+    "public_asset": true,
+    "thumbnail_path": "https://images.mertonmuseum.com/museum-notes/himalayan-art/images/dec26/h4638-98a3cff4f1a3.webp",
+    "default_use": "detail",
+    "caption": "仪式金刚橛 · 另一面",
+    "remote_media": "h4638",
+    "do_not_publish": false
+  },
+  {
+    "photo_id": "h4639",
+    "sequence": 4639,
+    "path": "https://images.mertonmuseum.com/museum-notes/himalayan-art/images/dec26/h4639-623de14f43c9.webp",
+    "sha256": "623de14f43c9e3ff05f4e1ee0eb8f557975a690bf79d3c019274b696856c53be",
+    "width": 1280,
+    "height": 1707,
+    "bytes": 231542,
+    "roles": [
+      "artwork"
+    ],
+    "work_ids": [
+      "w4639"
+    ],
+    "public_asset": true,
+    "thumbnail_path": "https://images.mertonmuseum.com/museum-notes/himalayan-art/images/dec26/h4639-400-e7e382b51081-v2.webp",
+    "default_use": "primary",
+    "caption": "四臂六字观音",
+    "remote_media": "h4639",
+    "do_not_publish": false
+  },
+  {
+    "photo_id": "h4641",
+    "sequence": 4641,
+    "path": "https://images.mertonmuseum.com/museum-notes/himalayan-art/images/dec26/h4641-fcd05d034587.webp",
+    "sha256": "fcd05d03458785b783b2133ab83771d1fa81630d3bf18e7a1e77801ab551dfa5",
+    "width": 1280,
+    "height": 1707,
+    "bytes": 281778,
+    "roles": [
+      "artwork"
+    ],
+    "work_ids": [
+      "w4641"
+    ],
+    "public_asset": true,
+    "thumbnail_path": "https://images.mertonmuseum.com/museum-notes/himalayan-art/images/dec26/h4641-400-c6f801244f9c.webp",
+    "default_use": "primary",
+    "caption": "无量寿佛坐像",
+    "remote_media": "h4641",
+    "do_not_publish": false
+  },
+  {
+    "photo_id": "h4643",
+    "sequence": 4643,
+    "path": "https://images.mertonmuseum.com/museum-notes/himalayan-art/images/dec26/h4643-9d81db6a2a49.webp",
+    "sha256": "9d81db6a2a49d56104e1909467c98c4367491f7fdea88cd8be4a88294b165106",
+    "width": 1280,
+    "height": 1707,
+    "bytes": 199478,
+    "roles": [
+      "artwork"
+    ],
+    "work_ids": [
+      "w4643"
+    ],
+    "public_asset": true,
+    "thumbnail_path": "https://images.mertonmuseum.com/museum-notes/himalayan-art/images/dec26/h4643-400-4d53df89f330.webp",
+    "default_use": "primary",
+    "caption": "宗喀巴坐像",
+    "remote_media": "h4643",
+    "do_not_publish": false
+  },
+  {
+    "photo_id": "h4645",
+    "sequence": 4645,
+    "path": "https://images.mertonmuseum.com/museum-notes/himalayan-art/images/dec26/h4645-bd5e59c83f72.webp",
+    "sha256": "bd5e59c83f728261b9b8cc8764dbc5af5b0976681947845675784166cfe6435d",
+    "width": 1280,
+    "height": 1707,
+    "bytes": 454810,
+    "roles": [
+      "artwork"
+    ],
+    "work_ids": [
+      "w1536"
+    ],
+    "public_asset": true,
+    "thumbnail_path": "https://images.mertonmuseum.com/museum-notes/himalayan-art/images/dec26/h4645-400-c0197beba58d.webp",
+    "default_use": "primary",
+    "caption": "持兵器形喜金刚与无我佛母",
+    "remote_media": "h4645",
+    "do_not_publish": false
+  },
+  {
+    "photo_id": "h4646",
+    "sequence": 4646,
+    "path": "https://images.mertonmuseum.com/museum-notes/himalayan-art/images/dec26/h4646-6bc02ae123f5.webp",
+    "sha256": "6bc02ae123f55f33cf5720e236c195a41e11c82350bef130be854155ab9e07c2",
+    "width": 1702,
+    "height": 1276,
+    "bytes": 335104,
+    "roles": [
+      "detail"
+    ],
+    "work_ids": [
+      "w1536"
+    ],
+    "public_asset": true,
+    "thumbnail_path": "https://images.mertonmuseum.com/museum-notes/himalayan-art/images/dec26/h4646-6bc02ae123f5.webp",
+    "default_use": "detail",
+    "caption": "持兵器形喜金刚与无我佛母 · 座缘铭文之一",
+    "remote_media": "h4646",
+    "do_not_publish": false
+  },
+  {
+    "photo_id": "h4647",
+    "sequence": 4647,
+    "path": "https://images.mertonmuseum.com/museum-notes/himalayan-art/images/dec26/h4647-0dfa33a83924.webp",
+    "sha256": "0dfa33a83924fda88832ff789dfae80ec43c73229525f9111779768e88f3fdc6",
+    "width": 1702,
+    "height": 1276,
+    "bytes": 481000,
+    "roles": [
+      "detail"
+    ],
+    "work_ids": [
+      "w1536"
+    ],
+    "public_asset": true,
+    "thumbnail_path": "https://images.mertonmuseum.com/museum-notes/himalayan-art/images/dec26/h4647-0dfa33a83924.webp",
+    "default_use": "detail",
+    "caption": "持兵器形喜金刚与无我佛母 · 座缘铭文之二",
+    "remote_media": "h4647",
+    "do_not_publish": false
+  },
+  {
+    "photo_id": "h4648",
+    "sequence": 4648,
+    "path": "https://images.mertonmuseum.com/museum-notes/himalayan-art/images/dec26/h4648-29b3bb8a7568.webp",
+    "sha256": "29b3bb8a7568b102acbfe383ada2875ce6a9e828d1182a1abf1c0fe988ba73ee",
+    "width": 1702,
+    "height": 1276,
+    "bytes": 480800,
+    "roles": [
+      "detail"
+    ],
+    "work_ids": [
+      "w1536"
+    ],
+    "public_asset": true,
+    "thumbnail_path": "https://images.mertonmuseum.com/museum-notes/himalayan-art/images/dec26/h4648-29b3bb8a7568.webp",
+    "default_use": "detail",
+    "caption": "持兵器形喜金刚与无我佛母 · 座缘铭文之三",
+    "remote_media": "h4648",
+    "do_not_publish": false
+  },
+  {
+    "photo_id": "h4649",
+    "sequence": 4649,
+    "path": "https://images.mertonmuseum.com/museum-notes/himalayan-art/images/dec26/h4649-013f4f3eb4fa.webp",
+    "sha256": "013f4f3eb4fa797cff72fe89871154d3656d1b4250f6523e5f766a168d5a2d73",
+    "width": 1702,
+    "height": 1276,
+    "bytes": 298036,
+    "roles": [
+      "detail"
+    ],
+    "work_ids": [
+      "w1536"
+    ],
+    "public_asset": true,
+    "thumbnail_path": "https://images.mertonmuseum.com/museum-notes/himalayan-art/images/dec26/h4649-013f4f3eb4fa.webp",
+    "default_use": "detail",
+    "caption": "持兵器形喜金刚与无我佛母 · 座缘铭文之四",
+    "remote_media": "h4649",
+    "do_not_publish": false
+  },
+  {
+    "photo_id": "h4650",
+    "sequence": 4650,
+    "path": "https://images.mertonmuseum.com/museum-notes/himalayan-art/images/dec26/h4650-2e8d4d529275.webp",
+    "sha256": "2e8d4d529275edfca49d3c52e8bb6663bdbb9e25f09941eaf98b825c528a6047",
+    "width": 1280,
+    "height": 1707,
+    "bytes": 316686,
+    "roles": [
+      "detail"
+    ],
+    "work_ids": [
+      "w1536"
+    ],
+    "public_asset": true,
+    "thumbnail_path": "https://images.mertonmuseum.com/museum-notes/himalayan-art/images/dec26/h4650-2e8d4d529275.webp",
+    "default_use": "detail",
+    "caption": "持兵器形喜金刚与无我佛母 · 双身像侧面",
+    "remote_media": "h4650",
+    "do_not_publish": false
+  },
+  {
+    "photo_id": "h4652",
+    "sequence": 4652,
+    "path": "https://images.mertonmuseum.com/museum-notes/himalayan-art/images/dec26/h4652-d6fd9cca382c.webp",
+    "sha256": "d6fd9cca382c4412feef7a8519c4e29a555cd6d61c12ee8f7d9e706e55620884",
+    "width": 1280,
+    "height": 1707,
+    "bytes": 579786,
+    "roles": [
+      "artwork"
+    ],
+    "work_ids": [
+      "w4652"
+    ],
+    "public_asset": true,
+    "thumbnail_path": "https://images.mertonmuseum.com/museum-notes/himalayan-art/images/dec26/h4652-400-11ebf0562f34.webp",
+    "default_use": "primary",
+    "caption": "大威德金刚与明妃贴绣",
+    "remote_media": "h4652",
+    "do_not_publish": false
+  },
+  {
+    "photo_id": "h4653",
+    "sequence": 4653,
+    "path": "https://images.mertonmuseum.com/museum-notes/himalayan-art/images/dec26/h4653-287360c6aa4c.webp",
+    "sha256": "287360c6aa4c13b7ccdc4027bbf4ea63b6d810d88a23c0a419815da98af41447",
+    "width": 1280,
+    "height": 1707,
+    "bytes": 566202,
+    "roles": [
+      "detail"
+    ],
+    "work_ids": [
+      "w4652"
+    ],
+    "public_asset": true,
+    "thumbnail_path": "https://images.mertonmuseum.com/museum-notes/himalayan-art/images/dec26/h4653-287360c6aa4c.webp",
+    "default_use": "detail",
+    "caption": "大威德金刚与明妃贴绣 · 主尊与明妃",
+    "remote_media": "h4653",
+    "do_not_publish": false
+  },
+  {
+    "photo_id": "h4654",
+    "sequence": 4654,
+    "path": "https://images.mertonmuseum.com/museum-notes/himalayan-art/images/dec26/h4654-5f0a7e36612d.webp",
+    "sha256": "5f0a7e36612da36dee39d0e189feebd14165279981c64d725fb9e26d62f245b7",
+    "width": 1702,
+    "height": 1276,
+    "bytes": 534838,
+    "roles": [
+      "detail"
+    ],
+    "work_ids": [
+      "w4652"
+    ],
+    "public_asset": true,
+    "thumbnail_path": "https://images.mertonmuseum.com/museum-notes/himalayan-art/images/dec26/h4654-5f0a7e36612d.webp",
+    "default_use": "detail",
+    "caption": "大威德金刚与明妃贴绣 · 下方的阎魔",
+    "remote_media": "h4654",
+    "do_not_publish": false
+  },
+  {
+    "photo_id": "h4657",
+    "sequence": 4657,
+    "path": "https://images.mertonmuseum.com/museum-notes/himalayan-art/images/dec26/h4657-747dd9c95704.webp",
+    "sha256": "747dd9c95704c52ec719f51b479e3743ef2c98d641abf24b742e53d315cfce3e",
+    "width": 1280,
+    "height": 1707,
+    "bytes": 661886,
+    "roles": [
+      "artwork"
+    ],
+    "work_ids": [
+      "w4656"
+    ],
+    "public_asset": true,
+    "thumbnail_path": "https://images.mertonmuseum.com/museum-notes/himalayan-art/images/dec26/h4657-400-0b5204e2017a.webp",
+    "default_use": "primary",
+    "caption": "无我佛母二十三尊曼荼罗",
+    "remote_media": "h4657",
+    "do_not_publish": false
+  },
+  {
+    "photo_id": "h4656",
+    "sequence": 4656,
+    "path": "https://images.mertonmuseum.com/museum-notes/himalayan-art/images/dec26/h4656-25605e5b4763.webp",
+    "sha256": "25605e5b4763f2e9665d3884c264c785430cccf9de425b6cd41aa68a84be57fb",
+    "width": 1280,
+    "height": 1707,
+    "bytes": 364532,
+    "roles": [
+      "detail"
+    ],
+    "work_ids": [
+      "w4656"
+    ],
+    "public_asset": true,
+    "thumbnail_path": "https://images.mertonmuseum.com/museum-notes/himalayan-art/images/dec26/h4656-25605e5b4763.webp",
+    "default_use": "detail",
+    "caption": "无我佛母二十三尊曼荼罗 · 展框与全图",
+    "remote_media": "h4656",
+    "do_not_publish": false
+  },
+  {
+    "photo_id": "h4658",
+    "sequence": 4658,
+    "path": "https://images.mertonmuseum.com/museum-notes/himalayan-art/images/dec26/h4658-634f94385d6d.webp",
+    "sha256": "634f94385d6d6e54a7090350f1f9aff5484a6db4d3056e3f7633be946fd2520b",
+    "width": 1280,
+    "height": 1707,
+    "bytes": 787654,
+    "roles": [
+      "detail"
+    ],
+    "work_ids": [
+      "w4656"
+    ],
+    "public_asset": true,
+    "thumbnail_path": "https://images.mertonmuseum.com/museum-notes/himalayan-art/images/dec26/h4658-634f94385d6d.webp",
+    "default_use": "detail",
+    "caption": "无我佛母二十三尊曼荼罗 · 方城中央的无我佛母",
+    "remote_media": "h4658",
+    "do_not_publish": false
+  },
+  {
+    "photo_id": "h4659",
+    "sequence": 4659,
+    "path": "https://images.mertonmuseum.com/museum-notes/himalayan-art/images/dec26/h4659-c39a9b4defa9.webp",
+    "sha256": "c39a9b4defa9c03297d5e35cc686f9a3cdd9a3a81352b2477da9e31867406040",
+    "width": 1280,
+    "height": 1707,
+    "bytes": 715664,
+    "roles": [
+      "detail"
+    ],
+    "work_ids": [
+      "w4656"
+    ],
+    "public_asset": true,
+    "thumbnail_path": "https://images.mertonmuseum.com/museum-notes/himalayan-art/images/dec26/h4659-c39a9b4defa9.webp",
+    "default_use": "detail",
+    "caption": "无我佛母二十三尊曼荼罗 · 左上角",
+    "remote_media": "h4659",
+    "do_not_publish": false
+  },
+  {
+    "photo_id": "h4660",
+    "sequence": 4660,
+    "path": "https://images.mertonmuseum.com/museum-notes/himalayan-art/images/dec26/h4660-cf049477ac3c.webp",
+    "sha256": "cf049477ac3c38f62c0901ad466e9805de6b11543a096af34be422da61e8edfa",
+    "width": 1280,
+    "height": 1707,
+    "bytes": 725540,
+    "roles": [
+      "detail"
+    ],
+    "work_ids": [
+      "w4656"
+    ],
+    "public_asset": true,
+    "thumbnail_path": "https://images.mertonmuseum.com/museum-notes/himalayan-art/images/dec26/h4660-cf049477ac3c.webp",
+    "default_use": "detail",
+    "caption": "无我佛母二十三尊曼荼罗 · 右上角",
+    "remote_media": "h4660",
+    "do_not_publish": false
+  },
+  {
+    "photo_id": "h4661",
+    "sequence": 4661,
+    "path": "https://images.mertonmuseum.com/museum-notes/himalayan-art/images/dec26/h4661-7761915e90fd.webp",
+    "sha256": "7761915e90fd7a94e59041bf5fdbe1fef5b97e38c53ee71e73f5a6f9489b52ac",
+    "width": 1280,
+    "height": 1707,
+    "bytes": 616844,
+    "roles": [
+      "detail"
+    ],
+    "work_ids": [
+      "w4656"
+    ],
+    "public_asset": true,
+    "thumbnail_path": "https://images.mertonmuseum.com/museum-notes/himalayan-art/images/dec26/h4661-7761915e90fd.webp",
+    "default_use": "detail",
+    "caption": "无我佛母二十三尊曼荼罗 · 右下角",
+    "remote_media": "h4661",
+    "do_not_publish": false
+  },
+  {
+    "photo_id": "h4662",
+    "sequence": 4662,
+    "path": "https://images.mertonmuseum.com/museum-notes/himalayan-art/images/dec26/h4662-75e7b3ea1c9b.webp",
+    "sha256": "75e7b3ea1c9b3dc152da3bd5f1da2ec22e8158f2b0130a502ff64411b01ded03",
+    "width": 1280,
+    "height": 1707,
+    "bytes": 694386,
+    "roles": [
+      "detail"
+    ],
+    "work_ids": [
+      "w4656"
+    ],
+    "public_asset": true,
+    "thumbnail_path": "https://images.mertonmuseum.com/museum-notes/himalayan-art/images/dec26/h4662-75e7b3ea1c9b.webp",
+    "default_use": "detail",
+    "caption": "无我佛母二十三尊曼荼罗 · 左下角",
+    "remote_media": "h4662",
+    "do_not_publish": false
   }
 ]

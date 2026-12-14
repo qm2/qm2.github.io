@@ -25,7 +25,7 @@ with sync_playwright() as p:
     page.on('response',lambda r:bad.append(r.url) if r.status>=400 and r.url.startswith(url) else None)
     page.on('request',lambda r:requests.append(r.url))
     def home(query=''):
-        page.goto(url+query); page.wait_for_selector('.ha-filters:not([hidden])')
+        page.goto(url+query); page.wait_for_selector('.ha-filters:not([hidden])',state='attached')
     def decoded(selector):
         page.locator(selector).first.evaluate('(img)=>img.decode()')
     def screenshot(name):
@@ -38,15 +38,15 @@ with sync_playwright() as p:
         page.keyboard.press('Escape');expect(page.locator('#art-lightbox')).not_to_be_visible()
         expect(page.locator('body')).not_to_have_class('ha-page photo-open')
         expect(link).to_be_focused()
-    home();decoded('.ha-cover img');screenshot('desktop-cover');overflow()
-    assert page.locator('.ha-cover img').evaluate('(im)=>im.naturalWidth')>=400
+    home();decoded('.ha-lead-photo img');screenshot('desktop-cover');overflow()
+    assert page.locator('.ha-lead-photo img').evaluate('(im)=>im.naturalWidth')>=400
     assert not any('/originals/' in r for r in requests)
     initial_images={r for r in requests if '/images/' in r}
     assert len(initial_images)<40, len(initial_images)
-    assert not page.locator('#ha-catalogue').evaluate('(d)=>d.open')
-    lightbox(page.locator('.ha-cover [data-photo]'))
-    expect(page.locator('.ha-personal-text p')).to_have_count(3)
-    expect(page.locator('.ha-epigraph cite')).to_contain_text('曾缄译')
+    assert page.locator('.ha-record:visible').count()==0
+    page.locator('#preface>summary').click()
+    expect(page.locator('#preface .ha-prose p')).to_have_count(3)
+    expect(page.locator('.ha-front small a')).to_contain_text('曾缄译')
     page.locator('#preface').scroll_into_view_if_needed();screenshot('desktop-preface')
     published=[u for u in json.loads((BASE/'data/updates.json').read_text()) if u.get('public',False)]
     expect(page.locator('[data-update]')).to_have_count(min(3,len(published)))
@@ -66,7 +66,7 @@ with sync_playwright() as p:
     options=page.locator('#ha-region option').evaluate_all('(items)=>items.map(o=>o.value)')
     assert len(options)==len(set(options)) and 'eastern-tibet' not in options
     home('?region=eastern-tibet#places');expect(page.locator('#ha-region')).to_have_value('east-tibet')
-    page.locator('[data-reset]').first.click();expect(page.locator('#ha-place-label')).to_be_hidden()
+    page.locator('#places [data-reset]').first.click();expect(page.locator('#ha-place-label')).to_be_hidden()
     page.locator('#places').scroll_into_view_if_needed();screenshot('desktop-map')
     link=page.locator('nav [data-region="kashmir-tradition"]')
     link.focus();page.keyboard.press('Enter')
@@ -78,9 +78,9 @@ with sync_playwright() as p:
     selected=[w for w in expected if w['display_museum_id']==museum and (w['date_start'] is None or w['date_end'] is None or (w['date_start']<=1199 and w['date_end']>=800))]
     expect(page.locator('#ha-count')).to_contain_text(f'{len(selected)} /')
     page.go_back();expect(page.locator('#ha-period')).to_have_value('')
-    page.locator('[data-reset]').first.click();expect(page.locator('#ha-region')).to_have_value('')
+    page.locator('#places [data-reset]').first.click();expect(page.locator('#ha-region')).to_have_value('')
     page.fill('#ha-search','a-query-with-no-matches');expect(page.locator('#ha-count')).to_contain_text('0 /')
-    page.locator('[data-reset]').first.click();page.select_option('#ha-period','unknown')
+    page.locator('#places [data-reset]').first.click();page.select_option('#ha-period','unknown')
     unknown=sum(w['date_start'] is None or w['date_end'] is None for w in data['works'])
     expect(page.locator('#ha-count')).to_contain_text(f'{unknown} /')
     home('?work=w1526#places')
@@ -94,23 +94,21 @@ with sync_playwright() as p:
     expect(page.locator('[data-map="museums"] [data-museum="nmaa"]')).to_have_attribute('aria-current','true')
     home('?collection=rubin&view=collections#places');expect(page.locator('#ha-count')).to_contain_text('3 /')
     expect(page.locator('.ha-map-fold')).to_be_hidden()
-    page.locator('[data-reset]').first.click();page.locator('[data-view="museums"]').click()
+    page.locator('#places [data-reset]').first.click();page.locator('[data-view="museums"]').click()
     assert page.locator('[data-map="museums"] [data-museum="rubin"]').count()==0
     screenshot('desktop-museums')
-    page.locator('[data-reset]').first.click();page.locator('#ha-catalogue summary').click()
+    page.locator('#places [data-reset]').first.click();page.locator('#ritual>summary').click()
     expect(page.locator('#w1664')).to_be_visible();page.locator('#w1664 [data-focus]').click()
     expect(page.locator('#ha-map-status')).to_contain_text('旅行佛龛')
     for width in [390,360]:
-        page.set_viewport_size({'width':width,'height':844});home();decoded('.ha-cover img')
-        page.locator('.ha-cover figure').scroll_into_view_if_needed();screenshot(f'mobile-{width}-cover');overflow()
-        fig=page.locator('.ha-cover figure');image=fig.locator('img').bounding_box();cap=fig.locator('figcaption').bounding_box()
-        assert abs(image['x']-cap['x'])<2 and abs(image['width']-cap['width'])<2 and 0<=cap['y']-image['y']-image['height']<20
-        lightbox(fig.locator('[data-photo]'))
-        page.locator('#preface').scroll_into_view_if_needed();screenshot(f'mobile-{width}-preface');overflow()
-        assert page.locator('.ha-personal-text').bounding_box()['width'] <= width-30
+        page.set_viewport_size({'width':width,'height':844});home();decoded('.ha-lead-photo img')
+        page.locator('.ha-front').scroll_into_view_if_needed();screenshot(f'mobile-{width}-cover');overflow()
+        page.locator('#preface>summary').click();screenshot(f'mobile-{width}-preface');overflow()
+        assert page.locator('#preface .ha-prose').bounding_box()['width'] <= width-30
+        page.locator('#ha-explore>summary').click()
         page.select_option('#ha-region','tibet');page.select_option('#ha-place','ngor')
         page.locator('.ha-filters').scroll_into_view_if_needed();screenshot(f'mobile-{width}-hierarchy');overflow()
-        page.locator('[data-reset]').first.click()
+        page.locator('#places [data-reset]').first.click()
         page.locator('.ha-map-fold').scroll_into_view_if_needed();screenshot(f'mobile-{width}-map')
         page.locator('nav [data-region="kashmir-tradition"]').click();overflow()
         page.locator('#c1').scroll_into_view_if_needed();screenshot(f'mobile-{width}-chapter')
@@ -154,7 +152,7 @@ with sync_playwright() as p:
     # Expanded readings, parallel periods, and reciprocal object links.
     for width in [1440,390,360]:
         page.set_viewport_size({'width':width,'height':1000 if width==1440 else 844})
-        home();page.locator('#history-entry').scroll_into_view_if_needed();overflow()
+        home('#history-entry');page.locator('#history-entry').scroll_into_view_if_needed();overflow()
         screenshot(f'{width}-history-entry')
         page.locator('#history-entry h2 a').click()
         expect(page.locator('.ha-period')).to_have_count(8)
@@ -209,7 +207,8 @@ with sync_playwright() as p:
         expect(page.locator('#c3 [data-reading="u25"]')).to_have_class('ha-reading ha-featured ha-associated')
     plain=browser.new_context(java_script_enabled=False,viewport={'width':390,'height':844}).new_page()
     plain.goto(url);assert plain.locator('.ha-reading').count()==len(data['units'])
-    plain.locator('#ha-catalogue summary').click();assert plain.locator('.ha-record:visible').count()==len(data['works'])
+    for summary in plain.locator('.ha-shelf>summary').all():summary.click()
+    assert plain.locator('.ha-record:visible').count()==len(data['works'])
     plain.goto(url+'history/');plain.locator('#nepal-malla summary').click()
     expect(plain.locator('#nepal-malla .ha-history-works')).to_be_visible()
     assert not errors, errors

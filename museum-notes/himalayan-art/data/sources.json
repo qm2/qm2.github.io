@@ -1514,5 +1514,155 @@
     "kind": "museum_record",
     "checked_on": "2026-12-08",
     "primary": true
+  },
+  {
+    "source_id": "R4426",
+    "url": "https://www.clevelandart.org/art/1978.89",
+    "title": "克利夫兰美术馆 · Royal Female Donor（1978.89）"
+  },
+  {
+    "source_id": "R4461",
+    "url": "https://www.clevelandart.org/art/1989.363",
+    "title": "克利夫兰美术馆 · Bodhisattva Vajraraksha（1989.363）"
+  },
+  {
+    "source_id": "R4469",
+    "url": "https://www.clevelandart.org/art/1971.20",
+    "title": "克利夫兰美术馆 · Seated Avalokiteshvara（1971.20）"
+  },
+  {
+    "source_id": "R4488",
+    "url": "https://art.thewalters.org/object/54.3011/",
+    "title": "沃尔特斯艺术博物馆 · Dancing Ganesha（54.3011）"
+  },
+  {
+    "source_id": "R4509",
+    "url": "https://art.thewalters.org/object/35.303/",
+    "title": "沃尔特斯艺术博物馆 · Mahasiddha Ghantapa and the Great Flood（35.303）"
+  },
+  {
+    "source_id": "R4526",
+    "url": "https://art.thewalters.org/object/61.360/",
+    "title": "沃尔特斯艺术博物馆 · Buddhist Monk（61.360）"
+  },
+  {
+    "source_id": "R4529",
+    "url": "https://art.thewalters.org/object/54.3096/",
+    "title": "沃尔特斯艺术博物馆 · Lama Namgyal Dragpa Zangpo（54.3096）"
+  },
+  {
+    "source_id": "R4546",
+    "url": "https://art.thewalters.org/object/54.3095/",
+    "title": "沃尔特斯艺术博物馆 · Teacher Jampa Karma Dargyay（54.3095）"
+  },
+  {
+    "source_id": "R4639",
+    "url": "https://art.thewalters.org/object/54.3100/",
+    "title": "沃尔特斯艺术博物馆 · Multi-Armed Avalokiteshvara（54.3100）"
+  },
+  {
+    "source_id": "R4554",
+    "url": "https://art.thewalters.org/object/54.3012/",
+    "title": "沃尔特斯艺术博物馆 · Tara（54.3012）"
+  },
+  {
+    "source_id": "R4558",
+    "url": "https://art.thewalters.org/object/25.264/",
+    "title": "沃尔特斯艺术博物馆 · Doorjamb with Bodhisattvas（25.264）"
+  },
+  {
+    "source_id": "R4562",
+    "url": "https://art.thewalters.org/object/61.359/",
+    "title": "沃尔特斯艺术博物馆 · Head of Bhairava（61.359）"
+  },
+  {
+    "source_id": "R4564",
+    "url": "https://art.thewalters.org/object/35.293/",
+    "title": "沃尔特斯艺术博物馆 · Vajrabhairava with Vajravetali（35.293）"
+  },
+  {
+    "source_id": "R4584",
+    "url": "https://art.thewalters.org/object/25.269/",
+    "title": "沃尔特斯艺术博物馆 · Chakrasamvara Embracing Vajravarahi（25.269）"
+  },
+  {
+    "source_id": "R4595",
+    "url": "https://art.thewalters.org/object/54.3075/",
+    "title": "沃尔特斯艺术博物馆 · Buddhist Votive Tablet（54.3075）"
+  },
+  {
+    "source_id": "R4600",
+    "url": "https://art.thewalters.org/object/54.3094/",
+    "title": "沃尔特斯艺术博物馆 · Buddha Akshobhya（54.3094）"
+  },
+  {
+    "source_id": "R4611",
+    "url": "https://art.thewalters.org/object/54.3104/",
+    "title": "沃尔特斯艺术博物馆 · Vajra（54.3104）"
+  },
+  {
+    "source_id": "R4613",
+    "url": "https://art.thewalters.org/object/54.3105/",
+    "title": "沃尔特斯艺术博物馆 · Ritual Bell（54.3105）"
+  },
+  {
+    "source_id": "R4615",
+    "url": "https://art.thewalters.org/object/54.3091/",
+    "title": "沃尔特斯艺术博物馆 · Protector Deity Kshetrapala（54.3091）"
+  },
+  {
+    "source_id": "R4619",
+    "url": "https://art.thewalters.org/object/54.3106/",
+    "title": "沃尔特斯艺术博物馆 · Curved Ritual Knife（54.3106）"
+  },
+  {
+    "source_id": "R4623",
+    "url": "https://art.thewalters.org/object/54.3107/",
+    "title": "沃尔特斯艺术博物馆 · Vessel in the Form of a Skull Cup（54.3107）"
+  },
+  {
+    "source_id": "R4636",
+    "url": "https://art.thewalters.org/object/52.311/",
+    "title": "沃尔特斯艺术博物馆 · Ritual Dagger（52.311）"
+  },
+  {
+    "source_id": "R4641",
+    "url": "https://art.thewalters.org/object/54.1637/",
+    "title": "沃尔特斯艺术博物馆 · Amitayus（54.1637）"
+  },
+  {
+    "source_id": "R4643",
+    "url": "https://art.thewalters.org/object/54.2606/",
+    "title": "沃尔特斯艺术博物馆 · Seated Tsong-kha-pa（54.2606）"
+  },
+  {
+    "source_id": "R4652",
+    "url": "https://www.clevelandart.org/art/1918.548",
+    "title": "克利夫兰美术馆 · Yamantaka Vajrabhairava and Consort Vajravetali（1918.548）"
+  },
+  {
+    "source_id": "R4656",
+    "url": "https://www.clevelandart.org/art/1993.4",
+    "title": "克利夫兰美术馆 · Twenty-three Deity Nairatma Mandala（1993.4）"
+  },
+  {
+    "source_id": "R4551",
+    "url": "https://art.thewalters.org/object/54.3010/",
+    "title": "沃尔特斯艺术博物馆 · Bodhisattva Avalokiteshvara（54.3010）"
+  },
+  {
+    "source_id": "R1593",
+    "title": "沃尔特斯艺术博物馆 · 51.1448",
+    "url": "https://art.thewalters.org/object/51.1448/"
+  },
+  {
+    "source_id": "R1594",
+    "title": "沃尔特斯艺术博物馆 · 57.2285",
+    "url": "https://art.thewalters.org/object/57.2285/"
+  },
+  {
+    "source_id": "R1595",
+    "title": "沃尔特斯艺术博物馆 · 57.2299",
+    "url": "https://art.thewalters.org/object/57.2299/"
   }
 ]

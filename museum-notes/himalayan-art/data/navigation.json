@@ -1,6 +1,7 @@
 {
   "works": [
     {
+      "shelf": "ritual",
       "work_id": "w1474",
       "title_zh": "六品佛楼佛像组合",
       "title_en": "Set of Buddhist Sculptures in a Building of Six Classes of Sutra and Tantra",
@@ -26,45 +27,15 @@
         "c6"
       ],
       "collection": "故宫博物院藏",
-      "search": "六品佛楼佛像组合 Set of Buddhist Sculptures in a Building of Six Classes of Sutra and Tantra  鎏金铜合金 故宫博物院藏 故宫博物院藏",
+      "search": "六品佛楼佛像组合 Set of Buddhist Sculptures in a Building of Six Classes of Sutra and Tantra  鎏金铜合金 故宫博物院藏 故宫博物院藏  北京清宫",
       "material": "金属",
-      "theme": "佛",
+      "theme": "器物与供养",
       "reading_unit_ids": [
         "u23"
       ]
     },
     {
-      "work_id": "w1476",
-      "title_zh": "佛自忉利天降下",
-      "title_en": "Buddha Descending from the Trayastrimsha Heaven",
-      "date_start": 800,
-      "date_end": 899,
-      "date_label": "9世纪",
-      "region_ids": [
-        "pala-bihar"
-      ],
-      "display_museum_id": "mfah",
-      "collection_museum_id": null,
-      "map_enabled": true,
-      "map_associations": [
-        {
-          "place_id": "pala-bihar",
-          "relationship": "regional_attribution",
-          "certainty": "regional_only"
-        }
-      ],
-      "primary_photo": "h1476",
-      "thumbnail_path": "images/h1476-400.webp",
-      "chapter_ids": [
-        "c2"
-      ],
-      "collection": "私人收藏 · 在休斯顿美术馆展出",
-      "search": "佛自忉利天降下 Buddha Descending from the Trayastrimsha Heaven  黑石 私人收藏 休斯顿美术馆",
-      "material": "石",
-      "theme": "佛",
-      "reading_unit_ids": []
-    },
-    {
+      "shelf": "painting",
       "work_id": "w1478",
       "title_zh": "金刚萨埵与明妃",
       "title_en": "Vajrasattva and Consort",
@@ -90,7 +61,7 @@
         "c5"
       ],
       "collection": "吉美博物馆",
-      "search": "金刚萨埵与明妃 Vajrasattva and Consort MA 1089 布本胶彩 吉美博物馆 吉美博物馆",
+      "search": "金刚萨埵与明妃 Vajrasattva and Consort MA 1089 布本胶彩 吉美博物馆 吉美博物馆  西藏中部",
       "material": "绘画与织物",
       "theme": "本尊与护法",
       "reading_unit_ids": [
@@ -98,6 +69,7 @@
       ]
     },
     {
+      "shelf": "ritual",
       "work_id": "w1480",
       "title_zh": "湿婆怖畏面具",
       "title_en": "Mask of Shiva Bhairava",
@@ -123,14 +95,15 @@
         "c3"
       ],
       "collection": "吉美博物馆",
-      "search": "湿婆怖畏面具 Mask of Shiva Bhairava MA 5941 彩绘金属仪式面具 吉美博物馆 吉美博物馆",
+      "search": "湿婆怖畏面具 Mask of Shiva Bhairava MA 5941 彩绘金属仪式面具 吉美博物馆 吉美博物馆  尼泊尔／加德满都山谷传统",
       "material": "其他／未详",
-      "theme": "印度教诸神",
+      "theme": "器物与供养",
       "reading_unit_ids": [
         "u11"
       ]
     },
     {
+      "shelf": "nepal",
       "work_id": "w1482a",
       "title_zh": "降伏水牛魔的难近母",
       "title_en": "Durga Mahishasuramardini",
@@ -156,12 +129,13 @@
         "c3"
       ],
       "collection": "吉美博物馆",
-      "search": "降伏水牛魔的难近母 Durga Mahishasuramardini MA 13004 鎏金錾揲铜 吉美博物馆 吉美博物馆",
+      "search": "降伏水牛魔的难近母 Durga Mahishasuramardini MA 13004 鎏金錾揲铜 吉美博物馆 吉美博物馆  尼泊尔／加德满都山谷传统",
       "material": "金属",
       "theme": "印度教诸神",
       "reading_unit_ids": []
     },
     {
+      "shelf": "nepal",
       "work_id": "w1482b",
       "title_zh": "吉祥天—那罗延合体像",
       "title_en": "Lakshminarayana",
@@ -187,12 +161,13 @@
         "c3"
       ],
       "collection": "吉美博物馆",
-      "search": "吉祥天—那罗延合体像 Lakshminarayana MA 12161 鎏金铜嵌宝石 吉美博物馆 吉美博物馆",
+      "search": "吉祥天—那罗延合体像 Lakshminarayana MA 12161 鎏金铜嵌宝石 吉美博物馆 吉美博物馆  尼泊尔／加德满都山谷传统",
       "material": "金属",
       "theme": "其他尊神与人物",
       "reading_unit_ids": []
     },
     {
+      "shelf": "ritual",
       "work_id": "w1484",
       "title_zh": "纪年1145年的仪式法冠",
       "title_en": "Ritual Crown",
@@ -218,7 +193,7 @@
         "c3"
       ],
       "collection": "吉美博物馆",
-      "search": "纪年1145年的仪式法冠 Ritual Crown MA 4929 鎏金铜嵌青金石、石榴石、绿松石及有色玻璃 吉美博物馆 吉美博物馆",
+      "search": "纪年1145年的仪式法冠 Ritual Crown MA 4929 鎏金铜嵌青金石、石榴石、绿松石及有色玻璃 吉美博物馆 吉美博物馆  尼泊尔／加德满都山谷传统",
       "material": "金属",
       "theme": "器物与供养",
       "reading_unit_ids": [
@@ -226,37 +201,7 @@
       ]
     },
     {
-      "work_id": "w1488",
-      "title_zh": "释迦牟尼降魔成道",
-      "title_en": "Shakyamuni Buddha’s Defeat of Mara",
-      "date_start": 900,
-      "date_end": 999,
-      "date_label": "10世纪",
-      "region_ids": [
-        "pala-india"
-      ],
-      "display_museum_id": "carlos",
-      "collection_museum_id": "carlos",
-      "map_enabled": true,
-      "map_associations": [
-        {
-          "place_id": "pala-india",
-          "relationship": "regional_attribution",
-          "certainty": "regional_only"
-        }
-      ],
-      "primary_photo": "h1488",
-      "thumbnail_path": "images/h1488-400.webp",
-      "chapter_ids": [
-        "c2"
-      ],
-      "collection": "迈克尔·C·卡洛斯博物馆",
-      "search": "释迦牟尼降魔成道 Shakyamuni Buddha’s Defeat of Mara 2001.001.007 黑石 迈克尔·C·卡洛斯博物馆 迈克尔·C·卡洛斯博物馆",
-      "material": "石",
-      "theme": "其他尊神与人物",
-      "reading_unit_ids": []
-    },
-    {
+      "shelf": "tibet",
       "work_id": "w1490",
       "title_zh": "释迦牟尼坐像",
       "title_en": "Shakyamuni Buddha",
@@ -282,12 +227,13 @@
         "c5"
       ],
       "collection": "迈克尔·C·卡洛斯博物馆",
-      "search": "释迦牟尼坐像 Shakyamuni Buddha 2002.035.001 鎏金青铜、颜料 迈克尔·C·卡洛斯博物馆 迈克尔·C·卡洛斯博物馆",
+      "search": "释迦牟尼坐像 Shakyamuni Buddha 2002.035.001 鎏金青铜、颜料 迈克尔·C·卡洛斯博物馆 迈克尔·C·卡洛斯博物馆  西藏：具体地区未定",
       "material": "金属",
       "theme": "其他尊神与人物",
       "reading_unit_ids": []
     },
     {
+      "shelf": "tibet",
       "work_id": "w1492a",
       "title_zh": "小型释迦牟尼坐像",
       "title_en": "Buddha Shakyamuni Shrine Statue",
@@ -313,12 +259,13 @@
         "c5"
       ],
       "collection": "迈克尔·C·卡洛斯博物馆",
-      "search": "小型释迦牟尼坐像 Buddha Shakyamuni Shrine Statue 2001.001.002 青铜嵌铜 迈克尔·C·卡洛斯博物馆 迈克尔·C·卡洛斯博物馆",
+      "search": "小型释迦牟尼坐像 Buddha Shakyamuni Shrine Statue 2001.001.002 青铜嵌铜 迈克尔·C·卡洛斯博物馆 迈克尔·C·卡洛斯博物馆  西藏：具体地区未定",
       "material": "金属",
       "theme": "其他尊神与人物",
       "reading_unit_ids": []
     },
     {
+      "shelf": "tibet",
       "work_id": "w1492b",
       "title_zh": "小型弥勒坐像",
       "title_en": "Maitreya Shrine Statue",
@@ -344,12 +291,13 @@
         "c5"
       ],
       "collection": "迈克尔·C·卡洛斯博物馆",
-      "search": "小型弥勒坐像 Maitreya Shrine Statue 2001.001.001 青铜、银、嵌铜及颜料 迈克尔·C·卡洛斯博物馆 迈克尔·C·卡洛斯博物馆",
+      "search": "小型弥勒坐像 Maitreya Shrine Statue 2001.001.001 青铜、银、嵌铜及颜料 迈克尔·C·卡洛斯博物馆 迈克尔·C·卡洛斯博物馆  西藏：具体地区未定",
       "material": "金属",
       "theme": "其他尊神与人物",
       "reading_unit_ids": []
     },
     {
+      "shelf": "tibet",
       "work_id": "w1494",
       "title_zh": "吉祥天母：丹萨替纪念塔构件",
       "title_en": "Palden Lhamo",
@@ -375,7 +323,7 @@
         "c4"
       ],
       "collection": "迈克尔·C·卡洛斯博物馆",
-      "search": "吉祥天母：丹萨替纪念塔构件 Palden Lhamo 2001.019.001 鎏金铜合金嵌半宝石 迈克尔·C·卡洛斯博物馆 迈克尔·C·卡洛斯博物馆",
+      "search": "吉祥天母：丹萨替纪念塔构件 Palden Lhamo 2001.019.001 鎏金铜合金嵌半宝石 迈克尔·C·卡洛斯博物馆 迈克尔·C·卡洛斯博物馆  丹萨替相关地区",
       "material": "金属",
       "theme": "其他尊神与人物",
       "reading_unit_ids": [
@@ -383,6 +331,7 @@
       ]
     },
     {
+      "shelf": "tibet",
       "work_id": "w1496",
       "title_zh": "弥勒坐像",
       "title_en": "Maitreya",
@@ -408,12 +357,13 @@
         "c5"
       ],
       "collection": "达拉斯艺术博物馆",
-      "search": "弥勒坐像 Maitreya PG.2007.31 鎏金青铜，宝石与珐琅镶嵌 达拉斯艺术博物馆 达拉斯艺术博物馆",
+      "search": "弥勒坐像 Maitreya PG.2007.31 鎏金青铜，宝石与珐琅镶嵌 达拉斯艺术博物馆 达拉斯艺术博物馆  西藏：具体地区未定",
       "material": "金属",
       "theme": "其他尊神与人物",
       "reading_unit_ids": []
     },
     {
+      "shelf": "tibet",
       "work_id": "w1498",
       "title_zh": "文殊菩萨坐像",
       "title_en": "Manjushri",
@@ -439,12 +389,13 @@
         "c5"
       ],
       "collection": "达拉斯艺术博物馆",
-      "search": "文殊菩萨坐像 Manjushri 1955.19 鎏金青铜、半宝石 达拉斯艺术博物馆 达拉斯艺术博物馆",
+      "search": "文殊菩萨坐像 Manjushri 1955.19 鎏金青铜、半宝石 达拉斯艺术博物馆 达拉斯艺术博物馆  西藏：具体地区未定",
       "material": "金属",
       "theme": "文殊",
       "reading_unit_ids": []
     },
     {
+      "shelf": "tibet",
       "work_id": "w1500",
       "title_zh": "绿度母",
       "title_en": "Green Tara",
@@ -470,12 +421,13 @@
         "c5"
       ],
       "collection": "达拉斯艺术博物馆",
-      "search": "绿度母 Green Tara 2005.28 鎏金铜合金、绿松石 达拉斯艺术博物馆 达拉斯艺术博物馆",
+      "search": "绿度母 Green Tara 2005.28 鎏金铜合金、绿松石 达拉斯艺术博物馆 达拉斯艺术博物馆  西藏：具体地区未定",
       "material": "金属",
       "theme": "其他尊神与人物",
       "reading_unit_ids": []
     },
     {
+      "shelf": "painting",
       "work_id": "w1502",
       "title_zh": "喜金刚唐卡",
       "title_en": "Thangka with Hevajra",
@@ -501,12 +453,13 @@
         "c5"
       ],
       "collection": "达拉斯艺术博物馆",
-      "search": "喜金刚唐卡 Thangka with Hevajra 2002.13 布本胶彩 达拉斯艺术博物馆 达拉斯艺术博物馆",
+      "search": "喜金刚唐卡 Thangka with Hevajra 2002.13 布本胶彩 达拉斯艺术博物馆 达拉斯艺术博物馆  西藏：具体地区未定",
       "material": "绘画与织物",
       "theme": "绘画与传承",
       "reading_unit_ids": []
     },
     {
+      "shelf": "ritual",
       "work_id": "w1504",
       "title_zh": "佛塔",
       "title_en": "Stupa",
@@ -532,12 +485,13 @@
         "c5"
       ],
       "collection": "达拉斯艺术博物馆",
-      "search": "佛塔 Stupa 2001.263 青铜及微量其他金属 达拉斯艺术博物馆 达拉斯艺术博物馆",
+      "search": "佛塔 Stupa 2001.263 青铜及微量其他金属 达拉斯艺术博物馆 达拉斯艺术博物馆  西藏：具体地区未定",
       "material": "金属",
       "theme": "器物与供养",
       "reading_unit_ids": []
     },
     {
+      "shelf": "northwest",
       "work_id": "w1506",
       "title_zh": "佛与二菩萨禅定像",
       "title_en": "Meditating Buddha Attended by Two Bodhisattvas",
@@ -563,7 +517,7 @@
         "c1"
       ],
       "collection": "纽约大都会艺术博物馆",
-      "search": "佛与二菩萨禅定像 Meditating Buddha Attended by Two Bodhisattvas 1995.570.2 大理石 纽约大都会艺术博物馆 纽约大都会艺术博物馆",
+      "search": "佛与二菩萨禅定像 Meditating Buddha Attended by Two Bodhisattvas 1995.570.2 大理石 纽约大都会艺术博物馆 纽约大都会艺术博物馆  斯瓦特河谷",
       "material": "石",
       "theme": "佛",
       "reading_unit_ids": [
@@ -571,72 +525,7 @@
       ]
     },
     {
-      "work_id": "w1508",
-      "title_zh": "佛初转法轮：有雕刻者署名的石像",
-      "title_en": "Buddha Preaching the First Sermon at Sarnath",
-      "date_start": 1000,
-      "date_end": 1099,
-      "date_label": "11世纪",
-      "region_ids": [
-        "nalanda"
-      ],
-      "display_museum_id": "met",
-      "collection_museum_id": "met",
-      "map_enabled": true,
-      "map_associations": [
-        {
-          "place_id": "nalanda",
-          "relationship": "regional_attribution",
-          "certainty": "regional_only"
-        }
-      ],
-      "primary_photo": "h1508",
-      "thumbnail_path": "images/h1508-400.webp",
-      "chapter_ids": [
-        "c2"
-      ],
-      "collection": "纽约大都会艺术博物馆",
-      "search": "佛初转法轮：有雕刻者署名的石像 Buddha Preaching the First Sermon at Sarnath 20.43 黑石 纽约大都会艺术博物馆 纽约大都会艺术博物馆",
-      "material": "石",
-      "theme": "佛",
-      "reading_unit_ids": [
-        "u05"
-      ]
-    },
-    {
-      "work_id": "w1510",
-      "title_zh": "世间自在观音",
-      "title_en": "Bodhisattva Lokanatha Avalokiteshvara",
-      "date_start": 1075,
-      "date_end": 1125,
-      "date_label": "约1100年",
-      "region_ids": [
-        "pala-bihar"
-      ],
-      "display_museum_id": "met",
-      "collection_museum_id": null,
-      "map_enabled": true,
-      "map_associations": [
-        {
-          "place_id": "pala-bihar",
-          "relationship": "regional_attribution",
-          "certainty": "regional_only"
-        }
-      ],
-      "primary_photo": "h1518",
-      "thumbnail_path": "images/h1518-400.webp",
-      "chapter_ids": [
-        "c2"
-      ],
-      "collection": "私人收藏 · 在纽约大都会艺术博物馆展出",
-      "search": "世间自在观音 Bodhisattva Lokanatha Avalokiteshvara  黑色绿泥石 私人收藏 纽约大都会艺术博物馆",
-      "material": "泥塑",
-      "theme": "观音",
-      "reading_unit_ids": [
-        "u07"
-      ]
-    },
-    {
+      "shelf": "court",
       "work_id": "w1512",
       "title_zh": "永乐款释迦牟尼坐像",
       "title_en": "Seated Buddha",
@@ -662,12 +551,13 @@
         "c6"
       ],
       "collection": "大英博物馆 · 在纽约大都会艺术博物馆展出",
-      "search": "永乐款释迦牟尼坐像 Seated Buddha 1908,0420.4 鎏金铜合金；佛身及莲座为黄铜铸造，方台与背光另用铜板制作 大英博物馆 纽约大都会艺术博物馆（借展）",
+      "search": "永乐款释迦牟尼坐像 Seated Buddha 1908,0420.4 鎏金铜合金；佛身及莲座为黄铜铸造，方台与背光另用铜板制作 大英博物馆 纽约大都会艺术博物馆（借展）  中国宫廷：具体工坊未定",
       "material": "金属",
       "theme": "其他尊神与人物",
       "reading_unit_ids": []
     },
     {
+      "shelf": "court",
       "work_id": "w1516",
       "title_zh": "宣德款孔雀明王",
       "title_en": "Mahamayuri on Peacock",
@@ -693,12 +583,13 @@
         "c6"
       ],
       "collection": "柏林民族学博物馆 · 在纽约大都会艺术博物馆展出",
-      "search": "宣德款孔雀明王 Mahamayuri on Peacock I D 31831 鎏金铜合金 柏林民族学博物馆 纽约大都会艺术博物馆（借展）",
+      "search": "宣德款孔雀明王 Mahamayuri on Peacock I D 31831 鎏金铜合金 柏林民族学博物馆 纽约大都会艺术博物馆（借展）  中国宫廷：具体工坊未定",
       "material": "金属",
       "theme": "其他尊神与人物",
       "reading_unit_ids": []
     },
     {
+      "shelf": "northwest",
       "work_id": "w1520",
       "title_zh": "王后供养的施愿佛",
       "title_en": "Enthroned Buddha Granting Boons",
@@ -724,7 +615,7 @@
         "c1"
       ],
       "collection": "纽约大都会艺术博物馆",
-      "search": "王后供养的施愿佛 Enthroned Buddha Granting Boons 2011.19 鎏金黄铜嵌银与铜 纽约大都会艺术博物馆 纽约大都会艺术博物馆",
+      "search": "王后供养的施愿佛 Enthroned Buddha Granting Boons 2011.19 鎏金黄铜嵌银与铜 纽约大都会艺术博物馆 纽约大都会艺术博物馆  吉尔吉特",
       "material": "金属",
       "theme": "佛",
       "reading_unit_ids": [
@@ -732,72 +623,7 @@
       ]
     },
     {
-      "work_id": "w1522",
-      "title_zh": "那烂陀文殊",
-      "title_en": "Manjushri",
-      "date_start": 800,
-      "date_end": 850,
-      "date_label": "9世纪早期",
-      "region_ids": [
-        "nalanda"
-      ],
-      "display_museum_id": "nelson",
-      "collection_museum_id": "nelson",
-      "map_enabled": true,
-      "map_associations": [
-        {
-          "place_id": "nalanda",
-          "relationship": "regional_attribution",
-          "certainty": "regional_only"
-        }
-      ],
-      "primary_photo": "h1668",
-      "thumbnail_path": "images/h1668-400.webp",
-      "chapter_ids": [
-        "c2"
-      ],
-      "collection": "纳尔逊—阿特金斯艺术博物馆",
-      "search": "那烂陀文殊 Manjushri 75-32/4 青铜 纳尔逊—阿特金斯艺术博物馆 纳尔逊—阿特金斯艺术博物馆",
-      "material": "金属",
-      "theme": "文殊",
-      "reading_unit_ids": [
-        "u06"
-      ]
-    },
-    {
-      "work_id": "w1524",
-      "title_zh": "持莲观音：长老供养铭文",
-      "title_en": "Padmapani Avalokiteshvara",
-      "date_start": 800,
-      "date_end": 899,
-      "date_label": "9世纪",
-      "region_ids": [
-        "nalanda"
-      ],
-      "display_museum_id": "nelson",
-      "collection_museum_id": "nelson",
-      "map_enabled": true,
-      "map_associations": [
-        {
-          "place_id": "nalanda",
-          "relationship": "regional_attribution",
-          "certainty": "regional_only"
-        }
-      ],
-      "primary_photo": "h1524",
-      "thumbnail_path": "images/h1524-400.webp",
-      "chapter_ids": [
-        "c2"
-      ],
-      "collection": "纳尔逊—阿特金斯艺术博物馆",
-      "search": "持莲观音：长老供养铭文 Padmapani Avalokiteshvara 54-73 青铜，残留鎏金 纳尔逊—阿特金斯艺术博物馆 纳尔逊—阿特金斯艺术博物馆",
-      "material": "金属",
-      "theme": "观音",
-      "reading_unit_ids": [
-        "u06"
-      ]
-    },
-    {
+      "shelf": "northwest",
       "work_id": "w1526",
       "title_zh": "弥勒：斯瓦特、吉尔吉特或克什米尔",
       "title_en": "Bodhisattva Maitreya",
@@ -835,7 +661,7 @@
         "c1"
       ],
       "collection": "纳尔逊—阿特金斯艺术博物馆",
-      "search": "弥勒：斯瓦特、吉尔吉特或克什米尔 Bodhisattva Maitreya 66-22 黄铜嵌银，残彩 纳尔逊—阿特金斯艺术博物馆 纳尔逊—阿特金斯艺术博物馆",
+      "search": "弥勒：斯瓦特、吉尔吉特或克什米尔 Bodhisattva Maitreya 66-22 黄铜嵌银，残彩 纳尔逊—阿特金斯艺术博物馆 纳尔逊—阿特金斯艺术博物馆  斯瓦特河谷 吉尔吉特 克什米尔",
       "material": "金属",
       "theme": "其他尊神与人物",
       "reading_unit_ids": [
@@ -843,6 +669,7 @@
       ]
     },
     {
+      "shelf": "northwest",
       "work_id": "w1528",
       "title_zh": "克什米尔佛立像",
       "title_en": "Standing Buddha",
@@ -868,12 +695,13 @@
         "c1"
       ],
       "collection": "纳尔逊—阿特金斯艺术博物馆",
-      "search": "克什米尔佛立像 Standing Buddha 51-55 青铜嵌银 纳尔逊—阿特金斯艺术博物馆 纳尔逊—阿特金斯艺术博物馆",
+      "search": "克什米尔佛立像 Standing Buddha 51-55 青铜嵌银 纳尔逊—阿特金斯艺术博物馆 纳尔逊—阿特金斯艺术博物馆  克什米尔",
       "material": "金属",
       "theme": "佛",
       "reading_unit_ids": []
     },
     {
+      "shelf": "northwest",
       "work_id": "w1530",
       "title_zh": "克什米尔持莲观音",
       "title_en": "Padmapani Avalokiteshvara",
@@ -899,12 +727,13 @@
         "c1"
       ],
       "collection": "纳尔逊—阿特金斯艺术博物馆",
-      "search": "克什米尔持莲观音 Padmapani Avalokiteshvara 54-74 青铜 纳尔逊—阿特金斯艺术博物馆 纳尔逊—阿特金斯艺术博物馆",
+      "search": "克什米尔持莲观音 Padmapani Avalokiteshvara 54-74 青铜 纳尔逊—阿特金斯艺术博物馆 纳尔逊—阿特金斯艺术博物馆  克什米尔",
       "material": "金属",
       "theme": "观音",
       "reading_unit_ids": []
     },
     {
+      "shelf": "nepal",
       "work_id": "w1532",
       "title_zh": "触地印佛坐像",
       "title_en": "Buddha Calling the Earth to Witness",
@@ -930,12 +759,13 @@
         "c3"
       ],
       "collection": "休斯顿美术馆",
-      "search": "触地印佛坐像 Buddha Calling the Earth to Witness 2018.128 鎏金青铜 休斯顿美术馆 休斯顿美术馆",
+      "search": "触地印佛坐像 Buddha Calling the Earth to Witness 2018.128 鎏金青铜 休斯顿美术馆 休斯顿美术馆  尼泊尔／加德满都山谷传统",
       "material": "金属",
       "theme": "佛",
       "reading_unit_ids": []
     },
     {
+      "shelf": "ritual",
       "work_id": "w1534",
       "title_zh": "噶当式佛塔",
       "title_en": "Stupa in the Kadampa Style",
@@ -961,7 +791,7 @@
         "c6"
       ],
       "collection": "休斯顿美术馆",
-      "search": "噶当式佛塔 Stupa in the Kadampa Style 2017.248 铜合金 休斯顿美术馆 休斯顿美术馆",
+      "search": "噶当式佛塔 Stupa in the Kadampa Style 2017.248 铜合金 休斯顿美术馆 休斯顿美术馆  西藏：具体地区未定",
       "material": "金属",
       "theme": "器物与供养",
       "reading_unit_ids": [
@@ -969,6 +799,7 @@
       ]
     },
     {
+      "shelf": "nepal",
       "work_id": "w1536",
       "title_zh": "持兵器形喜金刚与无我佛母",
       "title_en": "Hevajra in Weapon-Bearing Form",
@@ -988,13 +819,13 @@
           "certainty": "regional_only"
         }
       ],
-      "primary_photo": "h1536",
-      "thumbnail_path": "images/h1536-400.webp",
+      "primary_photo": "h4645",
+      "thumbnail_path": "https://images.mertonmuseum.com/museum-notes/himalayan-art/images/dec26/h4645-400-c0197beba58d.webp",
       "chapter_ids": [
         "c5"
       ],
       "collection": "休斯顿美术馆",
-      "search": "持兵器形喜金刚与无我佛母 Hevajra in Weapon-Bearing Form 2009.554 鎏金铜，带彩 休斯顿美术馆 休斯顿美术馆",
+      "search": "持兵器形喜金刚与无我佛母 Hevajra in Weapon-Bearing Form 2009.554 鎏金铜，带彩 休斯顿美术馆 休斯顿美术馆  尼泊尔／加德满都山谷传统",
       "material": "金属",
       "theme": "本尊与护法",
       "reading_unit_ids": [
@@ -1002,6 +833,7 @@
       ]
     },
     {
+      "shelf": "northwest",
       "work_id": "w1538",
       "title_zh": "太阳神苏利耶",
       "title_en": "Surya, the Sun God",
@@ -1021,18 +853,19 @@
           "certainty": "regional_only"
         }
       ],
-      "primary_photo": "h1538",
-      "thumbnail_path": "images/h1538-400.webp",
+      "primary_photo": "h4471",
+      "thumbnail_path": "https://images.mertonmuseum.com/museum-notes/himalayan-art/images/dec26/h4471-400-7d6dfb5ace63.webp",
       "chapter_ids": [
         "c1"
       ],
       "collection": "克利夫兰美术馆",
-      "search": "太阳神苏利耶 Surya, the Sun God 1965.557 黄铜，眼嵌银、唇嵌铜 克利夫兰美术馆 克利夫兰美术馆",
+      "search": "太阳神苏利耶 Surya, the Sun God 1965.557 黄铜，眼嵌银、唇嵌铜 克利夫兰美术馆 克利夫兰美术馆  克什米尔",
       "material": "金属",
       "theme": "印度教诸神",
       "reading_unit_ids": []
     },
     {
+      "shelf": "northwest",
       "work_id": "w1540",
       "title_zh": "狮座宝冠佛",
       "title_en": "Crowned Buddha Seated on a Lion Throne",
@@ -1058,7 +891,7 @@
         "c1"
       ],
       "collection": "克利夫兰美术馆",
-      "search": "狮座宝冠佛 Crowned Buddha Seated on a Lion Throne 1989.367 黄铜 克利夫兰美术馆 克利夫兰美术馆",
+      "search": "狮座宝冠佛 Crowned Buddha Seated on a Lion Throne 1989.367 黄铜 克利夫兰美术馆 克利夫兰美术馆  克什米尔",
       "material": "金属",
       "theme": "佛",
       "reading_unit_ids": [
@@ -1066,6 +899,7 @@
       ]
     },
     {
+      "shelf": "west",
       "work_id": "w1542",
       "title_zh": "彩绘木佛坐像",
       "title_en": "Seated Buddha",
@@ -1085,13 +919,13 @@
           "certainty": "regional_only"
         }
       ],
-      "primary_photo": "h1542",
-      "thumbnail_path": "images/h1542-400.webp",
+      "primary_photo": "h4456",
+      "thumbnail_path": "https://images.mertonmuseum.com/museum-notes/himalayan-art/images/dec26/h4456-400-d18430cd3089.webp",
       "chapter_ids": [
         "c4"
       ],
       "collection": "克利夫兰美术馆",
-      "search": "彩绘木佛坐像 Seated Buddha 1986.6 彩绘木 克利夫兰美术馆 克利夫兰美术馆",
+      "search": "彩绘木佛坐像 Seated Buddha 1986.6 彩绘木 克利夫兰美术馆 克利夫兰美术馆  西喜马拉雅：拉达克／拉胡尔等",
       "material": "木",
       "theme": "佛",
       "reading_unit_ids": [
@@ -1099,6 +933,7 @@
       ]
     },
     {
+      "shelf": "west",
       "work_id": "w1544",
       "title_zh": "十一面观音",
       "title_en": "Eleven-Headed Avalokiteshvara",
@@ -1124,12 +959,13 @@
         "c1"
       ],
       "collection": "克利夫兰美术馆",
-      "search": "十一面观音 Eleven-Headed Avalokiteshvara 1975.101 鎏金铜合金嵌银与铜 克利夫兰美术馆 克利夫兰美术馆",
+      "search": "十一面观音 Eleven-Headed Avalokiteshvara 1975.101 鎏金铜合金嵌银与铜 克利夫兰美术馆 克利夫兰美术馆  西喜马拉雅：拉达克／拉胡尔等",
       "material": "金属",
       "theme": "观音",
       "reading_unit_ids": []
     },
     {
+      "shelf": "northwest",
       "work_id": "w1546",
       "title_zh": "曾由西藏王族僧人供奉的克什米尔佛",
       "title_en": "Standing Buddha",
@@ -1155,7 +991,7 @@
         "c1"
       ],
       "collection": "克利夫兰美术馆",
-      "search": "曾由西藏王族僧人供奉的克什米尔佛 Standing Buddha 1966.30 黄铜嵌银与铜 克利夫兰美术馆 克利夫兰美术馆",
+      "search": "曾由西藏王族僧人供奉的克什米尔佛 Standing Buddha 1966.30 黄铜嵌银与铜 克利夫兰美术馆 克利夫兰美术馆  克什米尔",
       "material": "金属",
       "theme": "佛",
       "reading_unit_ids": [
@@ -1163,6 +999,7 @@
       ]
     },
     {
+      "shelf": "painting",
       "work_id": "w1548",
       "title_zh": "托林寺说法佛灌顶小画",
       "title_en": "Votive Initiation Card with Preaching Shakyamuni",
@@ -1188,7 +1025,7 @@
         "c4"
       ],
       "collection": "克利夫兰美术馆",
-      "search": "托林寺说法佛灌顶小画 Votive Initiation Card with Preaching Shakyamuni 2000.67 纸本胶彩、墨、金 克利夫兰美术馆 克利夫兰美术馆",
+      "search": "托林寺说法佛灌顶小画 Votive Initiation Card with Preaching Shakyamuni 2000.67 纸本胶彩、墨、金 克利夫兰美术馆 克利夫兰美术馆  托林寺相关地区",
       "material": "绘画与织物",
       "theme": "佛",
       "reading_unit_ids": [
@@ -1196,6 +1033,7 @@
       ]
     },
     {
+      "shelf": "painting",
       "work_id": "w1550",
       "title_zh": "金刚持、无我佛母与毗瓦巴、甘诃",
       "title_en": "Vajradhara, Nairatmya, Virupa and Kanha",
@@ -1221,7 +1059,7 @@
         "c4"
       ],
       "collection": "克利夫兰美术馆",
-      "search": "金刚持、无我佛母与毗瓦巴、甘诃 Vajradhara, Nairatmya, Virupa and Kanha 1960.206 棉布胶彩与金 克利夫兰美术馆 克利夫兰美术馆",
+      "search": "金刚持、无我佛母与毗瓦巴、甘诃 Vajradhara, Nairatmya, Virupa and Kanha 1960.206 棉布胶彩与金 克利夫兰美术馆 克利夫兰美术馆  后藏／俄尔寺传统",
       "material": "绘画与织物",
       "theme": "本尊与护法",
       "reading_unit_ids": [
@@ -1229,6 +1067,7 @@
       ]
     },
     {
+      "shelf": "nepal",
       "work_id": "w1552",
       "title_zh": "四臂文殊",
       "title_en": "Bodhisattva of Wisdom Manjushri",
@@ -1254,7 +1093,7 @@
         "c3"
       ],
       "collection": "克利夫兰美术馆",
-      "search": "四臂文殊 Bodhisattva of Wisdom Manjushri 1964.370 鎏金青铜、宝石与半宝石、胶彩、冷金 克利夫兰美术馆 克利夫兰美术馆",
+      "search": "四臂文殊 Bodhisattva of Wisdom Manjushri 1964.370 鎏金青铜、宝石与半宝石、胶彩、冷金 克利夫兰美术馆 克利夫兰美术馆  尼泊尔／加德满都山谷传统",
       "material": "金属",
       "theme": "文殊",
       "reading_unit_ids": [
@@ -1262,6 +1101,7 @@
       ]
     },
     {
+      "shelf": "ritual",
       "work_id": "w1554",
       "title_zh": "克什米尔象牙苦修佛龛",
       "title_en": "Fasting Buddha",
@@ -1287,7 +1127,7 @@
         "c1"
       ],
       "collection": "克利夫兰美术馆",
-      "search": "克什米尔象牙苦修佛龛 Fasting Buddha 1986.70 象牙 克利夫兰美术馆 克利夫兰美术馆",
+      "search": "克什米尔象牙苦修佛龛 Fasting Buddha 1986.70 象牙 克利夫兰美术馆 克利夫兰美术馆  克什米尔",
       "material": "象牙",
       "theme": "器物与供养",
       "reading_unit_ids": [
@@ -1295,6 +1135,7 @@
       ]
     },
     {
+      "shelf": "ritual",
       "work_id": "w1556",
       "title_zh": "克什米尔象牙魔军扰佛龛",
       "title_en": "Temptation of Buddha by the Evil Forces of Mara",
@@ -1320,7 +1161,7 @@
         "c1"
       ],
       "collection": "克利夫兰美术馆",
-      "search": "克什米尔象牙魔军扰佛龛 Temptation of Buddha by the Evil Forces of Mara 1971.18 象牙，残留金彩 克利夫兰美术馆 克利夫兰美术馆",
+      "search": "克什米尔象牙魔军扰佛龛 Temptation of Buddha by the Evil Forces of Mara 1971.18 象牙，残留金彩 克利夫兰美术馆 克利夫兰美术馆  克什米尔",
       "material": "象牙",
       "theme": "器物与供养",
       "reading_unit_ids": [
@@ -1328,6 +1169,7 @@
       ]
     },
     {
+      "shelf": "tibet",
       "work_id": "w1558",
       "title_zh": "却英多杰象牙观音",
       "title_en": "Avalokiteshvara by Choying Dorje",
@@ -1353,13 +1195,13 @@
           "certainty": "proposed"
         }
       ],
-      "primary_photo": "h1558",
-      "thumbnail_path": "images/h1558-400.webp",
+      "primary_photo": "h4437",
+      "thumbnail_path": "https://images.mertonmuseum.com/museum-notes/himalayan-art/images/dec26/h4437-400-1ac970f3c5d9.webp",
       "chapter_ids": [
         "c5"
       ],
       "collection": "克利夫兰美术馆",
-      "search": "却英多杰象牙观音 Avalokiteshvara by Choying Dorje 1968.280 象牙 克利夫兰美术馆 克利夫兰美术馆",
+      "search": "却英多杰象牙观音 Avalokiteshvara by Choying Dorje 1968.280 象牙 克利夫兰美术馆 克利夫兰美术馆  云南 西藏：具体地区未定",
       "material": "象牙",
       "theme": "观音",
       "reading_unit_ids": [
@@ -1367,6 +1209,7 @@
       ]
     },
     {
+      "shelf": "nepal",
       "work_id": "w1561",
       "title_zh": "乌玛女神",
       "title_en": "Goddess Uma",
@@ -1386,13 +1229,13 @@
           "certainty": "regional_only"
         }
       ],
-      "primary_photo": "h1561",
-      "thumbnail_path": "images/h1561-400.webp",
+      "primary_photo": "h4413",
+      "thumbnail_path": "https://images.mertonmuseum.com/museum-notes/himalayan-art/images/dec26/h4413-400-046b92ab5cb8.webp",
       "chapter_ids": [
         "c3"
       ],
       "collection": "克利夫兰美术馆",
-      "search": "乌玛女神 Goddess Uma 1982.49 鎏金铜合金嵌半宝石 克利夫兰美术馆 克利夫兰美术馆",
+      "search": "乌玛女神 Goddess Uma 1982.49 鎏金铜合金嵌半宝石 克利夫兰美术馆 克利夫兰美术馆  尼泊尔／加德满都山谷传统",
       "material": "金属",
       "theme": "印度教诸神",
       "reading_unit_ids": [
@@ -1400,6 +1243,7 @@
       ]
     },
     {
+      "shelf": "nepal",
       "work_id": "w1563",
       "title_zh": "泥塑金刚亥母",
       "title_en": "Goddess Vajravarahi",
@@ -1419,13 +1263,13 @@
           "certainty": "regional_only"
         }
       ],
-      "primary_photo": "h1563",
-      "thumbnail_path": "images/h1563-400.webp",
+      "primary_photo": "h4444",
+      "thumbnail_path": "https://images.mertonmuseum.com/museum-notes/himalayan-art/images/dec26/h4444-400-bc91284ba770.webp",
       "chapter_ids": [
         "c5"
       ],
       "collection": "克利夫兰美术馆",
-      "search": "泥塑金刚亥母 Goddess Vajravarahi 1964.103 未烧制泥、彩绘，铁、绳与木支撑 克利夫兰美术馆 克利夫兰美术馆",
+      "search": "泥塑金刚亥母 Goddess Vajravarahi 1964.103 未烧制泥、彩绘，铁、绳与木支撑 克利夫兰美术馆 克利夫兰美术馆  尼泊尔／加德满都山谷传统",
       "material": "泥塑",
       "theme": "本尊与护法",
       "reading_unit_ids": [
@@ -1433,6 +1277,7 @@
       ]
     },
     {
+      "shelf": "nepal",
       "work_id": "w1565",
       "title_zh": "文殊菩萨立像",
       "title_en": "Bodhisattva of Wisdom Manjushri",
@@ -1458,12 +1303,13 @@
         "c3"
       ],
       "collection": "克利夫兰美术馆",
-      "search": "文殊菩萨立像 Bodhisattva of Wisdom Manjushri 1956.8 鎏金铜 克利夫兰美术馆 克利夫兰美术馆",
+      "search": "文殊菩萨立像 Bodhisattva of Wisdom Manjushri 1956.8 鎏金铜 克利夫兰美术馆 克利夫兰美术馆  尼泊尔／加德满都山谷传统",
       "material": "金属",
       "theme": "文殊",
       "reading_unit_ids": []
     },
     {
+      "shelf": "court",
       "work_id": "w1567",
       "title_zh": "大成就者毗瓦巴",
       "title_en": "Mahasiddha Virupa",
@@ -1483,13 +1329,13 @@
           "certainty": "regional_only"
         }
       ],
-      "primary_photo": "h1567",
-      "thumbnail_path": "images/h1567-400.webp",
+      "primary_photo": "h4478",
+      "thumbnail_path": "https://images.mertonmuseum.com/museum-notes/himalayan-art/images/dec26/h4478-400-cb989a200169.webp",
       "chapter_ids": [
         "c6"
       ],
       "collection": "克利夫兰美术馆",
-      "search": "大成就者毗瓦巴 Mahasiddha Virupa 1972.96 鎏金铜合金、银、嵌石与彩绘 克利夫兰美术馆 克利夫兰美术馆",
+      "search": "大成就者毗瓦巴 Mahasiddha Virupa 1972.96 鎏金铜合金、银、嵌石与彩绘 克利夫兰美术馆 克利夫兰美术馆  中国宫廷：具体工坊未定",
       "material": "金属",
       "theme": "其他尊神与人物",
       "reading_unit_ids": [
@@ -1497,6 +1343,7 @@
       ]
     },
     {
+      "shelf": "tibet",
       "work_id": "w1569",
       "title_zh": "喜金刚与明妃",
       "title_en": "Hevajra and Consort",
@@ -1522,12 +1369,13 @@
         "c5"
       ],
       "collection": "克利夫兰美术馆",
-      "search": "喜金刚与明妃 Hevajra and Consort 1969.120 鎏金铜合金嵌半宝石 克利夫兰美术馆 克利夫兰美术馆",
+      "search": "喜金刚与明妃 Hevajra and Consort 1969.120 鎏金铜合金嵌半宝石 克利夫兰美术馆 克利夫兰美术馆  西藏：具体地区未定",
       "material": "金属",
       "theme": "本尊与护法",
       "reading_unit_ids": []
     },
     {
+      "shelf": "ritual",
       "work_id": "w1571",
       "title_zh": "永乐宫廷仪式斧与钺刀",
       "title_en": "Ritual Axe and Flaying Knife",
@@ -1553,7 +1401,7 @@
         "c6"
       ],
       "collection": "克利夫兰美术馆",
-      "search": "永乐宫廷仪式斧与钺刀 Ritual Axe and Flaying Knife 1978.9.1; 1978.9.3 铁合金嵌金、银 克利夫兰美术馆 克利夫兰美术馆",
+      "search": "永乐宫廷仪式斧与钺刀 Ritual Axe and Flaying Knife 1978.9.1; 1978.9.3 铁合金嵌金、银 克利夫兰美术馆 克利夫兰美术馆  中国宫廷：具体工坊未定",
       "material": "金属",
       "theme": "器物与供养",
       "reading_unit_ids": [
@@ -1561,6 +1409,7 @@
       ]
     },
     {
+      "shelf": "ritual",
       "work_id": "w1572",
       "title_zh": "永乐宫廷香炉",
       "title_en": "Incense Burner",
@@ -1586,12 +1435,13 @@
         "c6"
       ],
       "collection": "克利夫兰美术馆",
-      "search": "永乐宫廷香炉 Incense Burner 1983.154 铁嵌金与银 克利夫兰美术馆 克利夫兰美术馆",
+      "search": "永乐宫廷香炉 Incense Burner 1983.154 铁嵌金与银 克利夫兰美术馆 克利夫兰美术馆  中国宫廷：具体工坊未定",
       "material": "金属",
-      "theme": "其他尊神与人物",
+      "theme": "器物与供养",
       "reading_unit_ids": []
     },
     {
+      "shelf": "tibet",
       "work_id": "w1574a",
       "title_zh": "帕木竹巴·多吉杰布肖像",
       "title_en": "Portrait of Phagmo Drupa Dorje Gyalpo",
@@ -1611,13 +1461,13 @@
           "certainty": "regional_only"
         }
       ],
-      "primary_photo": "h1574",
-      "thumbnail_path": "images/h1574-400.webp",
+      "primary_photo": "h4483",
+      "thumbnail_path": "https://images.mertonmuseum.com/museum-notes/himalayan-art/images/dec26/h4483-400-92ad202f8dcc.webp",
       "chapter_ids": [
         "c4"
       ],
       "collection": "克利夫兰美术馆",
-      "search": "帕木竹巴·多吉杰布肖像 Portrait of Phagmo Drupa Dorje Gyalpo 1993.160 鎏金铜合金，金银铜与宝石镶嵌 克利夫兰美术馆 克利夫兰美术馆",
+      "search": "帕木竹巴·多吉杰布肖像 Portrait of Phagmo Drupa Dorje Gyalpo 1993.160 鎏金铜合金，金银铜与宝石镶嵌 克利夫兰美术馆 克利夫兰美术馆  西藏中部",
       "material": "金属",
       "theme": "绘画与传承",
       "reading_unit_ids": [
@@ -1625,6 +1475,7 @@
       ]
     },
     {
+      "shelf": "ritual",
       "work_id": "w1574b",
       "title_zh": "丹萨替背向双面人物支柱一对",
       "title_en": "Supports with Addorsed Figures",
@@ -1650,14 +1501,15 @@
         "c4"
       ],
       "collection": "克利夫兰美术馆",
-      "search": "丹萨替背向双面人物支柱一对 Supports with Addorsed Figures 2011.144.1–2 鎏金铜合金 克利夫兰美术馆 克利夫兰美术馆",
+      "search": "丹萨替背向双面人物支柱一对 Supports with Addorsed Figures 2011.144.1–2 鎏金铜合金 克利夫兰美术馆 克利夫兰美术馆  丹萨替相关地区",
       "material": "金属",
-      "theme": "其他尊神与人物",
+      "theme": "器物与供养",
       "reading_unit_ids": [
         "u16"
       ]
     },
     {
+      "shelf": "ritual",
       "work_id": "w1577",
       "title_zh": "便携木佛龛",
       "title_en": "Portable Shrine",
@@ -1684,7 +1536,7 @@
         "c6"
       ],
       "collection": "克利夫兰美术馆",
-      "search": "便携木佛龛 Portable Shrine 1968.214 木、矿物颜料、金属 克利夫兰美术馆 克利夫兰美术馆",
+      "search": "便携木佛龛 Portable Shrine 1968.214 木、矿物颜料、金属 克利夫兰美术馆 克利夫兰美术馆  西藏：具体地区未定",
       "material": "木",
       "theme": "器物与供养",
       "reading_unit_ids": [
@@ -1693,70 +1545,7 @@
       ]
     },
     {
-      "work_id": "w1579",
-      "title_zh": "特特拉万触地印佛",
-      "title_en": "Buddha Calling on Earth to Witness",
-      "date_start": 800,
-      "date_end": 899,
-      "date_label": "9世纪",
-      "region_ids": [
-        "tetravan"
-      ],
-      "display_museum_id": "cleveland",
-      "collection_museum_id": "cleveland",
-      "map_enabled": true,
-      "map_associations": [
-        {
-          "place_id": "tetravan",
-          "relationship": "regional_attribution",
-          "certainty": "regional_only"
-        }
-      ],
-      "primary_photo": "h1579",
-      "thumbnail_path": "images/h1579-400.webp",
-      "chapter_ids": [
-        "c2"
-      ],
-      "collection": "克利夫兰美术馆",
-      "search": "特特拉万触地印佛 Buddha Calling on Earth to Witness 1935.146 绿泥石片岩 克利夫兰美术馆 克利夫兰美术馆",
-      "material": "泥塑",
-      "theme": "佛",
-      "reading_unit_ids": []
-    },
-    {
-      "work_id": "w1581",
-      "title_zh": "库基哈尔不动佛",
-      "title_en": "Akshobhya, Buddha of the East",
-      "date_start": 875,
-      "date_end": 899,
-      "date_label": "9世纪晚期",
-      "region_ids": [
-        "kurkihar"
-      ],
-      "display_museum_id": "cleveland",
-      "collection_museum_id": "cleveland",
-      "map_enabled": true,
-      "map_associations": [
-        {
-          "place_id": "kurkihar",
-          "relationship": "regional_attribution",
-          "certainty": "regional_only"
-        }
-      ],
-      "primary_photo": "h1581",
-      "thumbnail_path": "images/h1581-400.webp",
-      "chapter_ids": [
-        "c2"
-      ],
-      "collection": "克利夫兰美术馆",
-      "search": "库基哈尔不动佛 Akshobhya, Buddha of the East 1970.10 青铜嵌银与铜 克利夫兰美术馆 克利夫兰美术馆",
-      "material": "金属",
-      "theme": "佛",
-      "reading_unit_ids": [
-        "u08"
-      ]
-    },
-    {
+      "shelf": "ritual",
       "work_id": "w1583",
       "title_zh": "尼泊尔佛坛",
       "title_en": "Altar",
@@ -1782,7 +1571,7 @@
         "c6"
       ],
       "collection": "旧金山亚洲艺术博物馆",
-      "search": "尼泊尔佛坛 Altar 10709.1a–c 木、铜、绿松石、象牙、青金石、珊瑚 旧金山亚洲艺术博物馆 旧金山亚洲艺术博物馆",
+      "search": "尼泊尔佛坛 Altar 10709.1a–c 木、铜、绿松石、象牙、青金石、珊瑚 旧金山亚洲艺术博物馆 旧金山亚洲艺术博物馆  尼泊尔／加德满都山谷传统",
       "material": "象牙",
       "theme": "器物与供养",
       "reading_unit_ids": [
@@ -1790,6 +1579,7 @@
       ]
     },
     {
+      "shelf": "ritual",
       "work_id": "w1585",
       "title_zh": "怖畏湿婆木建筑斜撑",
       "title_en": "Strut with Bhairava",
@@ -1809,20 +1599,21 @@
           "certainty": "regional_only"
         }
       ],
-      "primary_photo": "h1585",
-      "thumbnail_path": "images/h1585-400.webp",
+      "primary_photo": "h4512",
+      "thumbnail_path": "https://images.mertonmuseum.com/museum-notes/himalayan-art/images/dec26/h4512-400-24dda836e792.webp",
       "chapter_ids": [
         "c3"
       ],
       "collection": "沃尔特斯艺术博物馆",
-      "search": "怖畏湿婆木建筑斜撑 Strut with Bhairava 25.271 木 沃尔特斯艺术博物馆 沃尔特斯艺术博物馆",
+      "search": "怖畏湿婆木建筑斜撑 Strut with Bhairava 25.271 木 沃尔特斯艺术博物馆 沃尔特斯艺术博物馆  尼泊尔／加德满都山谷传统",
       "material": "木",
-      "theme": "印度教诸神",
+      "theme": "器物与供养",
       "reading_unit_ids": [
         "u11"
       ]
     },
     {
+      "shelf": "tibet",
       "work_id": "w1587",
       "title_zh": "开光与装藏的观音立像",
       "title_en": "Bodhisattva Avalokiteshvara",
@@ -1848,7 +1639,7 @@
         "c6"
       ],
       "collection": "沃尔特斯艺术博物馆",
-      "search": "开光与装藏的观音立像 Bodhisattva Avalokiteshvara 54.3098 鎏金铜，残存彩绘与半宝石镶嵌 沃尔特斯艺术博物馆 沃尔特斯艺术博物馆",
+      "search": "开光与装藏的观音立像 Bodhisattva Avalokiteshvara 54.3098 鎏金铜，残存彩绘与半宝石镶嵌 沃尔特斯艺术博物馆 沃尔特斯艺术博物馆  西藏中部",
       "material": "金属",
       "theme": "观音",
       "reading_unit_ids": [
@@ -1856,6 +1647,7 @@
       ]
     },
     {
+      "shelf": "tibet",
       "work_id": "w1589",
       "title_zh": "十一面观音：像内的经卷",
       "title_en": "Eleven-Headed Avalokiteshvara",
@@ -1881,7 +1673,7 @@
         "c6"
       ],
       "collection": "沃尔特斯艺术博物馆",
-      "search": "十一面观音：像内的经卷 Eleven-Headed Avalokiteshvara 54.3087 银、鎏金银与鎏金铜 沃尔特斯艺术博物馆 沃尔特斯艺术博物馆",
+      "search": "十一面观音：像内的经卷 Eleven-Headed Avalokiteshvara 54.3087 银、鎏金银与鎏金铜 沃尔特斯艺术博物馆 沃尔特斯艺术博物馆  西藏：具体地区未定",
       "material": "金属",
       "theme": "观音",
       "reading_unit_ids": [
@@ -1889,6 +1681,7 @@
       ]
     },
     {
+      "shelf": "painting",
       "work_id": "w1591",
       "title_zh": "印度教三女神与仪式图",
       "title_en": "Hindu Goddesses",
@@ -1914,12 +1707,13 @@
         "c3"
       ],
       "collection": "沃尔特斯艺术博物馆",
-      "search": "印度教三女神与仪式图 Hindu Goddesses 2024.30.4 布本胶彩 沃尔特斯艺术博物馆 沃尔特斯艺术博物馆",
+      "search": "印度教三女神与仪式图 Hindu Goddesses 2024.30.4 布本胶彩 沃尔特斯艺术博物馆 沃尔特斯艺术博物馆  尼泊尔／加德满都山谷传统",
       "material": "绘画与织物",
       "theme": "器物与供养",
       "reading_unit_ids": []
     },
     {
+      "shelf": "ritual",
       "work_id": "w1593",
       "title_zh": "仪式金刚橛与曲刀组合",
       "title_en": "Ritual Dagger and Curved Knife",
@@ -1939,18 +1733,19 @@
           "certainty": "regional_only"
         }
       ],
-      "primary_photo": "h1593",
-      "thumbnail_path": "images/h1593-400.webp",
+      "primary_photo": "h4626",
+      "thumbnail_path": "https://images.mertonmuseum.com/museum-notes/himalayan-art/images/dec26/h4626-400-c3380a9e1150.webp",
       "chapter_ids": [
         "c5"
       ],
       "collection": "沃尔特斯艺术博物馆",
-      "search": "仪式金刚橛与曲刀组合 Ritual Dagger and Curved Knife  鎏金铜合金 沃尔特斯艺术博物馆 沃尔特斯艺术博物馆",
+      "search": "仪式金刚橛与曲刀组合 Ritual Dagger and Curved Knife 51.1448 鎏金铜合金 沃尔特斯艺术博物馆 沃尔特斯艺术博物馆  西藏：具体地区未定",
       "material": "金属",
       "theme": "器物与供养",
       "reading_unit_ids": []
     },
     {
+      "shelf": "ritual",
       "work_id": "w1594",
       "title_zh": "手持转经轮",
       "title_en": "Portable Prayer Wheel",
@@ -1968,26 +1763,27 @@
         {
           "place_id": "tibet-broad",
           "relationship": "candidate_origin",
-          "certainty": "proposed"
+          "certainty": "candidate"
         },
         {
           "place_id": "mongolia",
           "relationship": "candidate_origin",
-          "certainty": "proposed"
+          "certainty": "candidate"
         }
       ],
-      "primary_photo": "h1594",
-      "thumbnail_path": "images/h1594-400.webp",
+      "primary_photo": "h4630",
+      "thumbnail_path": "https://images.mertonmuseum.com/museum-notes/himalayan-art/images/dec26/h4630-400-97342d89f33d.webp",
       "chapter_ids": [
         "c5"
       ],
       "collection": "沃尔特斯艺术博物馆",
-      "search": "手持转经轮 Portable Prayer Wheel 57.1448 银、玉、红宝石、绿松石及半宝石 沃尔特斯艺术博物馆 沃尔特斯艺术博物馆",
+      "search": "手持转经轮 Portable Prayer Wheel 57.2285 银、绿色翡翠、红宝石或尖晶石、绿松石等 沃尔特斯艺术博物馆 沃尔特斯艺术博物馆 西藏或蒙古 西藏：具体地区未定 蒙古地区",
       "material": "金属",
       "theme": "器物与供养",
       "reading_unit_ids": []
     },
     {
+      "shelf": "ritual",
       "work_id": "w1595",
       "title_zh": "银制仪式盒",
       "title_en": "Ritual Box",
@@ -2013,12 +1809,13 @@
         "c5"
       ],
       "collection": "沃尔特斯艺术博物馆",
-      "search": "银制仪式盒 Ritual Box  银，局部金饰 沃尔特斯艺术博物馆 沃尔特斯艺术博物馆",
+      "search": "银制仪式盒 Ritual Box 57.2299 鎏金银与绿松石 沃尔特斯艺术博物馆 沃尔特斯艺术博物馆  西藏：具体地区未定",
       "material": "金属",
       "theme": "器物与供养",
       "reading_unit_ids": []
     },
     {
+      "shelf": "tibet",
       "work_id": "w1597",
       "title_zh": "弥勒与金属镶嵌",
       "title_en": "Bodhisattva Maitreya",
@@ -2038,18 +1835,19 @@
           "certainty": "regional_only"
         }
       ],
-      "primary_photo": "h1597",
-      "thumbnail_path": "images/h1597-400.webp",
+      "primary_photo": "h4499",
+      "thumbnail_path": "https://images.mertonmuseum.com/museum-notes/himalayan-art/images/dec26/h4499-400-081befbfb1bd.webp",
       "chapter_ids": [
         "c5"
       ],
       "collection": "沃尔特斯艺术博物馆",
-      "search": "弥勒与金属镶嵌 Bodhisattva Maitreya 54.3090 黄铜嵌铜与银 沃尔特斯艺术博物馆 沃尔特斯艺术博物馆",
+      "search": "弥勒与金属镶嵌 Bodhisattva Maitreya 54.3090 黄铜嵌铜与银 沃尔特斯艺术博物馆 沃尔特斯艺术博物馆  后藏",
       "material": "金属",
       "theme": "其他尊神与人物",
       "reading_unit_ids": []
     },
     {
+      "shelf": "nepal",
       "work_id": "w1599",
       "title_zh": "身份未定的佛教神祇",
       "title_en": "Buddhist Deity",
@@ -2060,7 +1858,7 @@
         "kathmandu-valley"
       ],
       "display_museum_id": "walters",
-      "collection_museum_id": "walters",
+      "collection_museum_id": null,
       "map_enabled": true,
       "map_associations": [
         {
@@ -2074,13 +1872,14 @@
       "chapter_ids": [
         "c3"
       ],
-      "collection": "沃尔特斯艺术博物馆",
-      "search": "身份未定的佛教神祇 Buddhist Deity F.190 鎏金铜合金、残彩及半宝石 沃尔特斯艺术博物馆 沃尔特斯艺术博物馆",
+      "collection": "约翰与贝尔特·福特承诺捐赠 · 在沃尔特斯艺术博物馆展出",
+      "search": "身份未定的佛教神祇 Buddhist Deity F.190 鎏金铜合金、残彩及半宝石 约翰与贝尔特·福特承诺捐赠 沃尔特斯艺术博物馆  尼泊尔／加德满都山谷传统",
       "material": "金属",
       "theme": "佛",
       "reading_unit_ids": []
     },
     {
+      "shelf": "west",
       "work_id": "w1601",
       "title_zh": "金刚萨埵",
       "title_en": "Buddha Vajrasattva",
@@ -2106,18 +1905,19 @@
           "certainty": "proposed"
         }
       ],
-      "primary_photo": "h1601",
-      "thumbnail_path": "images/h1601-400.webp",
+      "primary_photo": "h4495",
+      "thumbnail_path": "https://images.mertonmuseum.com/museum-notes/himalayan-art/images/dec26/h4495-400-87dc810729e4.webp",
       "chapter_ids": [
         "c1"
       ],
       "collection": "沃尔特斯艺术博物馆",
-      "search": "金刚萨埵 Buddha Vajrasattva 54.3097 黄铜嵌铜 沃尔特斯艺术博物馆 沃尔特斯艺术博物馆",
+      "search": "金刚萨埵 Buddha Vajrasattva 54.3097 黄铜嵌铜 沃尔特斯艺术博物馆 沃尔特斯艺术博物馆  西喜马拉雅：拉达克／拉胡尔等 西藏：具体地区未定",
       "material": "金属",
       "theme": "本尊与护法",
       "reading_unit_ids": []
     },
     {
+      "shelf": "tibet",
       "work_id": "w1603",
       "title_zh": "大黑天",
       "title_en": "Mahakala",
@@ -2143,12 +1943,13 @@
         "c5"
       ],
       "collection": "沃尔特斯艺术博物馆",
-      "search": "大黑天 Mahakala 54.3099 鎏金铜合金、彩及半宝石 沃尔特斯艺术博物馆 沃尔特斯艺术博物馆",
+      "search": "大黑天 Mahakala 54.3099 鎏金铜合金、彩及半宝石 沃尔特斯艺术博物馆 沃尔特斯艺术博物馆  后藏",
       "material": "金属",
       "theme": "本尊与护法",
       "reading_unit_ids": []
     },
     {
+      "shelf": "court",
       "work_id": "w1605",
       "title_zh": "狮面空行母",
       "title_en": "Simhavaktra",
@@ -2168,18 +1969,19 @@
           "certainty": "regional_only"
         }
       ],
-      "primary_photo": "h1605",
-      "thumbnail_path": "images/h1605-400.webp",
+      "primary_photo": "h4572",
+      "thumbnail_path": "https://images.mertonmuseum.com/museum-notes/himalayan-art/images/dec26/h4572-400-573d17feb57b.webp",
       "chapter_ids": [
         "c6"
       ],
       "collection": "沃尔特斯艺术博物馆",
-      "search": "狮面空行母 Simhavaktra 54.3085A–B 鎏金铜合金、彩及半宝石 沃尔特斯艺术博物馆 沃尔特斯艺术博物馆",
+      "search": "狮面空行母 Simhavaktra 54.3085A–B 鎏金铜合金、彩及半宝石 沃尔特斯艺术博物馆 沃尔特斯艺术博物馆  中国宫廷：具体工坊未定",
       "material": "金属",
       "theme": "本尊与护法",
       "reading_unit_ids": []
     },
     {
+      "shelf": "tibet",
       "work_id": "w1607",
       "title_zh": "大成就者札兰达拉巴",
       "title_en": "Mahasiddha Jalandharapa",
@@ -2205,12 +2007,13 @@
         "c5"
       ],
       "collection": "沃尔特斯艺术博物馆",
-      "search": "大成就者札兰达拉巴 Mahasiddha Jalandharapa 54.3102 鎏金铜合金、彩及半宝石 沃尔特斯艺术博物馆 沃尔特斯艺术博物馆",
+      "search": "大成就者札兰达拉巴 Mahasiddha Jalandharapa 54.3102 鎏金铜合金、彩及半宝石 沃尔特斯艺术博物馆 沃尔特斯艺术博物馆  西藏：具体地区未定",
       "material": "金属",
       "theme": "其他尊神与人物",
       "reading_unit_ids": []
     },
     {
+      "shelf": "tibet",
       "work_id": "w1609",
       "title_zh": "苦行上师",
       "title_en": "Ascetic Master",
@@ -2230,18 +2033,19 @@
           "certainty": "regional_only"
         }
       ],
-      "primary_photo": "h1609",
-      "thumbnail_path": "images/h1609-400.webp",
+      "primary_photo": "h4532",
+      "thumbnail_path": "https://images.mertonmuseum.com/museum-notes/himalayan-art/images/dec26/h4532-400-9a6f1feb1031.webp",
       "chapter_ids": [
         "c5"
       ],
       "collection": "沃尔特斯艺术博物馆",
-      "search": "苦行上师 Ascetic Master 54.3009 铜合金嵌铜与银 沃尔特斯艺术博物馆 沃尔特斯艺术博物馆",
+      "search": "苦行上师 Ascetic Master 54.3009 铜合金嵌铜与银 沃尔特斯艺术博物馆 沃尔特斯艺术博物馆  西藏：具体地区未定",
       "material": "金属",
       "theme": "其他尊神与人物",
       "reading_unit_ids": []
     },
     {
+      "shelf": "tibet",
       "work_id": "w1611",
       "title_zh": "龙树：匝巴南杰造像",
       "title_en": "Nagarjuna by Tsapa Namgyal",
@@ -2267,7 +2071,7 @@
         "c5"
       ],
       "collection": "沃尔特斯艺术博物馆",
-      "search": "龙树：匝巴南杰造像 Nagarjuna by Tsapa Namgyal 54.3008 鎏金铜合金、彩 沃尔特斯艺术博物馆 沃尔特斯艺术博物馆",
+      "search": "龙树：匝巴南杰造像 Nagarjuna by Tsapa Namgyal 54.3008 鎏金铜合金、彩 沃尔特斯艺术博物馆 沃尔特斯艺术博物馆  西藏中部",
       "material": "金属",
       "theme": "其他尊神与人物",
       "reading_unit_ids": [
@@ -2275,6 +2079,7 @@
       ]
     },
     {
+      "shelf": "tibet",
       "work_id": "w1613",
       "title_zh": "宝冠佛坐像",
       "title_en": "Crowned Buddha",
@@ -2300,12 +2105,13 @@
         "c5"
       ],
       "collection": "沃尔特斯艺术博物馆",
-      "search": "宝冠佛坐像 Crowned Buddha 54.3082 铜合金，残留鎏金与彩 沃尔特斯艺术博物馆 沃尔特斯艺术博物馆",
+      "search": "宝冠佛坐像 Crowned Buddha 54.3082 铜合金，残留鎏金与彩 沃尔特斯艺术博物馆 沃尔特斯艺术博物馆  西藏：具体地区未定",
       "material": "金属",
       "theme": "佛",
       "reading_unit_ids": []
     },
     {
+      "shelf": "painting",
       "work_id": "w1615",
       "title_zh": "普巴金刚与明妃刺绣",
       "title_en": "Vajrakila with Consort",
@@ -2331,12 +2137,13 @@
         "c6"
       ],
       "collection": "沃尔特斯艺术博物馆",
-      "search": "普巴金刚与明妃刺绣 Vajrakila with Consort 2024.30.1 丝织物刺绣 沃尔特斯艺术博物馆 沃尔特斯艺术博物馆",
+      "search": "普巴金刚与明妃刺绣 Vajrakila with Consort 2024.30.1 丝织物刺绣 沃尔特斯艺术博物馆 沃尔特斯艺术博物馆  中国宫廷：具体工坊未定",
       "material": "绘画与织物",
       "theme": "本尊与护法",
       "reading_unit_ids": []
     },
     {
+      "shelf": "nepal",
       "work_id": "w1617",
       "title_zh": "泥塑金刚亥母",
       "title_en": "Vajravarahi",
@@ -2356,13 +2163,13 @@
           "certainty": "regional_only"
         }
       ],
-      "primary_photo": "h1617",
-      "thumbnail_path": "images/h1617-400.webp",
+      "primary_photo": "h4577",
+      "thumbnail_path": "https://images.mertonmuseum.com/museum-notes/himalayan-art/images/dec26/h4577-400-4b362e2b2b2d.webp",
       "chapter_ids": [
         "c5"
       ],
       "collection": "沃尔特斯艺术博物馆",
-      "search": "泥塑金刚亥母 Vajravarahi 25.270 未烧制泥、金属骨架、彩绘、反绘玻璃与金属箔 沃尔特斯艺术博物馆 沃尔特斯艺术博物馆",
+      "search": "泥塑金刚亥母 Vajravarahi 25.270 未烧制泥、金属骨架、彩绘、反绘玻璃与金属箔 沃尔特斯艺术博物馆 沃尔特斯艺术博物馆  尼泊尔／加德满都山谷传统",
       "material": "泥塑",
       "theme": "本尊与护法",
       "reading_unit_ids": [
@@ -2370,6 +2177,7 @@
       ]
     },
     {
+      "shelf": "tibet",
       "work_id": "w1619",
       "title_zh": "时轮金刚与明妃",
       "title_en": "Kalachakra and Vishvamata",
@@ -2395,13 +2203,13 @@
           "certainty": "proposed"
         }
       ],
-      "primary_photo": "h1619",
-      "thumbnail_path": "images/h1619-400.webp",
+      "primary_photo": "h4603",
+      "thumbnail_path": "https://images.mertonmuseum.com/museum-notes/himalayan-art/images/dec26/h4603-400-a3926838c2e8.webp",
       "chapter_ids": [
         "c5"
       ],
       "collection": "沃尔特斯艺术博物馆",
-      "search": "时轮金刚与明妃 Kalachakra and Vishvamata 54.3103 鎏金铜合金、残彩 沃尔特斯艺术博物馆 沃尔特斯艺术博物馆",
+      "search": "时轮金刚与明妃 Kalachakra and Vishvamata 54.3103 鎏金铜合金、残彩 沃尔特斯艺术博物馆 沃尔特斯艺术博物馆  西藏东部 中国宫廷：具体工坊未定",
       "material": "金属",
       "theme": "本尊与护法",
       "reading_unit_ids": [
@@ -2409,6 +2217,7 @@
       ]
     },
     {
+      "shelf": "tibet",
       "work_id": "w1621",
       "title_zh": "喜金刚与无我佛母",
       "title_en": "Hevajra and Nairatmya",
@@ -2428,13 +2237,13 @@
           "certainty": "regional_only"
         }
       ],
-      "primary_photo": "h1621",
-      "thumbnail_path": "images/h1621-400.webp",
+      "primary_photo": "h4607",
+      "thumbnail_path": "https://images.mertonmuseum.com/museum-notes/himalayan-art/images/dec26/h4607-400-ab0d3c7dfd2b.webp",
       "chapter_ids": [
         "c5"
       ],
       "collection": "沃尔特斯艺术博物馆",
-      "search": "喜金刚与无我佛母 Hevajra and Nairatmya 54.3101 鎏金铜合金、彩与半宝石 沃尔特斯艺术博物馆 沃尔特斯艺术博物馆",
+      "search": "喜金刚与无我佛母 Hevajra and Nairatmya 54.3101 鎏金铜合金、彩与半宝石 沃尔特斯艺术博物馆 沃尔特斯艺术博物馆  西藏：具体地区未定",
       "material": "金属",
       "theme": "本尊与护法",
       "reading_unit_ids": [
@@ -2442,6 +2251,7 @@
       ]
     },
     {
+      "shelf": "painting",
       "work_id": "w1623",
       "title_zh": "俄尔寺大威德金刚曼荼罗",
       "title_en": "Mandala of Vajrabhairava",
@@ -2467,7 +2277,7 @@
         "c4"
       ],
       "collection": "Rubin Museum of Himalayan Art藏 · 在西雅图亚洲艺术博物馆／SAM展出",
-      "search": "俄尔寺大威德金刚曼荼罗 Mandala of Vajrabhairava C2005.16.40 布本彩绘 Rubin Museum of Himalayan Art藏 西雅图亚洲艺术博物馆／SAM",
+      "search": "俄尔寺大威德金刚曼荼罗 Mandala of Vajrabhairava C2005.16.40 布本彩绘 Rubin Museum of Himalayan Art藏 西雅图亚洲艺术博物馆／SAM  后藏／俄尔寺传统",
       "material": "绘画与织物",
       "theme": "绘画与传承",
       "reading_unit_ids": [
@@ -2475,6 +2285,7 @@
       ]
     },
     {
+      "shelf": "nepal",
       "work_id": "w1629",
       "title_zh": "十一面六臂观音",
       "title_en": "Ekadashamukha Avalokiteshvara",
@@ -2500,12 +2311,13 @@
         "c3"
       ],
       "collection": "西雅图亚洲艺术博物馆／SAM",
-      "search": "十一面六臂观音 Ekadashamukha Avalokiteshvara 70.30 鎏金青铜 西雅图亚洲艺术博物馆／SAM 西雅图亚洲艺术博物馆／SAM",
+      "search": "十一面六臂观音 Ekadashamukha Avalokiteshvara 70.30 鎏金青铜 西雅图亚洲艺术博物馆／SAM 西雅图亚洲艺术博物馆／SAM  尼泊尔／加德满都山谷传统",
       "material": "金属",
       "theme": "观音",
       "reading_unit_ids": []
     },
     {
+      "shelf": "tibet",
       "work_id": "w1631",
       "title_zh": "摄召金刚亥母：丹萨替构件",
       "title_en": "Vashya-Vajravarahi",
@@ -2531,7 +2343,7 @@
         "c4"
       ],
       "collection": "西雅图亚洲艺术博物馆／SAM",
-      "search": "摄召金刚亥母：丹萨替构件 Vashya-Vajravarahi 70.2 鎏金铜合金嵌半宝石 西雅图亚洲艺术博物馆／SAM 西雅图亚洲艺术博物馆／SAM",
+      "search": "摄召金刚亥母：丹萨替构件 Vashya-Vajravarahi 70.2 鎏金铜合金嵌半宝石 西雅图亚洲艺术博物馆／SAM 西雅图亚洲艺术博物馆／SAM  丹萨替相关地区",
       "material": "金属",
       "theme": "本尊与护法",
       "reading_unit_ids": [
@@ -2539,6 +2351,7 @@
       ]
     },
     {
+      "shelf": "tibet",
       "work_id": "w1633",
       "title_zh": "施愿印文殊",
       "title_en": "Bodhisattva Manjushri in Varada Mudra",
@@ -2564,12 +2377,13 @@
         "c5"
       ],
       "collection": "西雅图亚洲艺术博物馆／SAM",
-      "search": "施愿印文殊 Bodhisattva Manjushri in Varada Mudra 70.62 铜合金嵌银与绿松石 西雅图亚洲艺术博物馆／SAM 西雅图亚洲艺术博物馆／SAM",
+      "search": "施愿印文殊 Bodhisattva Manjushri in Varada Mudra 70.62 铜合金嵌银与绿松石 西雅图亚洲艺术博物馆／SAM 西雅图亚洲艺术博物馆／SAM  西藏中部",
       "material": "金属",
       "theme": "文殊",
       "reading_unit_ids": []
     },
     {
+      "shelf": "court",
       "work_id": "w1635",
       "title_zh": "明初触地印佛",
       "title_en": "Buddha Shakyamuni in Bhumisparsha Mudra",
@@ -2595,12 +2409,13 @@
         "c6"
       ],
       "collection": "西雅图亚洲艺术博物馆／SAM",
-      "search": "明初触地印佛 Buddha Shakyamuni in Bhumisparsha Mudra  铜合金、黑漆、嵌金与银 西雅图亚洲艺术博物馆／SAM 西雅图亚洲艺术博物馆／SAM",
+      "search": "明初触地印佛 Buddha Shakyamuni in Bhumisparsha Mudra  铜合金、黑漆、嵌金与银 西雅图亚洲艺术博物馆／SAM 西雅图亚洲艺术博物馆／SAM  中国宫廷：具体工坊未定",
       "material": "金属",
       "theme": "佛",
       "reading_unit_ids": []
     },
     {
+      "shelf": "northwest",
       "work_id": "w1637",
       "title_zh": "说法印佛坐像",
       "title_en": "Buddha Shakyamuni in Dharmachakra Mudra",
@@ -2626,12 +2441,13 @@
         "c1"
       ],
       "collection": "西雅图亚洲艺术博物馆／SAM",
-      "search": "说法印佛坐像 Buddha Shakyamuni in Dharmachakra Mudra 74.70 铜合金嵌银与铜 西雅图亚洲艺术博物馆／SAM 西雅图亚洲艺术博物馆／SAM",
+      "search": "说法印佛坐像 Buddha Shakyamuni in Dharmachakra Mudra 74.70 铜合金嵌银与铜 西雅图亚洲艺术博物馆／SAM 西雅图亚洲艺术博物馆／SAM  克什米尔",
       "material": "金属",
       "theme": "佛",
       "reading_unit_ids": []
     },
     {
+      "shelf": "nepal",
       "work_id": "w1639",
       "title_zh": "因陀罗",
       "title_en": "Indra, Lord of Storms",
@@ -2657,7 +2473,7 @@
         "c3"
       ],
       "collection": "西雅图亚洲艺术博物馆／SAM",
-      "search": "因陀罗 Indra, Lord of Storms 51.101 铜合金、半宝石 西雅图亚洲艺术博物馆／SAM 西雅图亚洲艺术博物馆／SAM",
+      "search": "因陀罗 Indra, Lord of Storms 51.101 铜合金、半宝石 西雅图亚洲艺术博物馆／SAM 西雅图亚洲艺术博物馆／SAM  尼泊尔／加德满都山谷传统",
       "material": "金属",
       "theme": "印度教诸神",
       "reading_unit_ids": [
@@ -2665,6 +2481,7 @@
       ]
     },
     {
+      "shelf": "painting",
       "work_id": "w1641",
       "title_zh": "俄尔寺堪布桑杰僧格肖像",
       "title_en": "Ngor Abbot Sanggye Sengge as Lineal Guru",
@@ -2690,7 +2507,7 @@
         "c4"
       ],
       "collection": "Rubin Museum of Himalayan Art藏 · 在西雅图亚洲艺术博物馆／SAM展出",
-      "search": "俄尔寺堪布桑杰僧格肖像 Ngor Abbot Sanggye Sengge as Lineal Guru F1996.26.1 布本彩绘 Rubin Museum of Himalayan Art藏 西雅图亚洲艺术博物馆／SAM",
+      "search": "俄尔寺堪布桑杰僧格肖像 Ngor Abbot Sanggye Sengge as Lineal Guru F1996.26.1 布本彩绘 Rubin Museum of Himalayan Art藏 西雅图亚洲艺术博物馆／SAM  后藏／俄尔寺传统",
       "material": "绘画与织物",
       "theme": "绘画与传承",
       "reading_unit_ids": [
@@ -2698,6 +2515,7 @@
       ]
     },
     {
+      "shelf": "court",
       "work_id": "w1643",
       "title_zh": "宣德赐款观音",
       "title_en": "Bodhisattva Avalokiteshvara",
@@ -2723,7 +2541,7 @@
         "c6"
       ],
       "collection": "西雅图亚洲艺术博物馆／SAM",
-      "search": "宣德赐款观音 Bodhisattva Avalokiteshvara 59.59 鎏金铜合金，红、蓝颜料 西雅图亚洲艺术博物馆／SAM 西雅图亚洲艺术博物馆／SAM",
+      "search": "宣德赐款观音 Bodhisattva Avalokiteshvara 59.59 鎏金铜合金，红、蓝颜料 西雅图亚洲艺术博物馆／SAM 西雅图亚洲艺术博物馆／SAM  中国宫廷：具体工坊未定",
       "material": "金属",
       "theme": "观音",
       "reading_unit_ids": [
@@ -2731,6 +2549,7 @@
       ]
     },
     {
+      "shelf": "painting",
       "work_id": "w1645",
       "title_zh": "宝生佛、忿怒尊与中阴诸尊",
       "title_en": "Ratnasambhava, Ratna Heruka and Deities of the Bardo",
@@ -2756,12 +2575,13 @@
         "c5"
       ],
       "collection": "Rubin Museum of Himalayan Art藏 · 在西雅图亚洲艺术博物馆／SAM展出",
-      "search": "宝生佛、忿怒尊与中阴诸尊 Ratnasambhava, Ratna Heruka and Deities of the Bardo C2006.66.417 布本彩绘 Rubin Museum of Himalayan Art藏 西雅图亚洲艺术博物馆／SAM",
+      "search": "宝生佛、忿怒尊与中阴诸尊 Ratnasambhava, Ratna Heruka and Deities of the Bardo C2006.66.417 布本彩绘 Rubin Museum of Himalayan Art藏 西雅图亚洲艺术博物馆／SAM  西藏：具体地区未定",
       "material": "绘画与织物",
       "theme": "佛",
       "reading_unit_ids": []
     },
     {
+      "shelf": "ritual",
       "work_id": "w1647",
       "title_zh": "新娘项链塔约",
       "title_en": "Tayo Bridal Necklace",
@@ -2787,7 +2607,7 @@
         "c3"
       ],
       "collection": "西雅图亚洲艺术博物馆／SAM",
-      "search": "新娘项链塔约 Tayo Bridal Necklace  鎏金黄铜嵌多种宝石、珊瑚与珍珠，天鹅绒 西雅图亚洲艺术博物馆／SAM 西雅图亚洲艺术博物馆／SAM",
+      "search": "新娘项链塔约 Tayo Bridal Necklace  鎏金黄铜嵌多种宝石、珊瑚与珍珠，天鹅绒 西雅图亚洲艺术博物馆／SAM 西雅图亚洲艺术博物馆／SAM  尼泊尔／加德满都山谷传统",
       "material": "金属",
       "theme": "器物与供养",
       "reading_unit_ids": [
@@ -2795,70 +2615,7 @@
       ]
     },
     {
-      "work_id": "w1649",
-      "title_zh": "降魔成道佛",
-      "title_en": "Buddha Shakyamuni Triumphing over Mara",
-      "date_start": 825,
-      "date_end": 875,
-      "date_label": "约9世纪中叶",
-      "region_ids": [
-        "kurkihar"
-      ],
-      "display_museum_id": "seattle",
-      "collection_museum_id": "seattle",
-      "map_enabled": true,
-      "map_associations": [
-        {
-          "place_id": "kurkihar",
-          "relationship": "regional_attribution",
-          "certainty": "regional_only"
-        }
-      ],
-      "primary_photo": "h1649",
-      "thumbnail_path": "images/h1649-400.webp",
-      "chapter_ids": [
-        "c2"
-      ],
-      "collection": "西雅图亚洲艺术博物馆／SAM",
-      "search": "降魔成道佛 Buddha Shakyamuni Triumphing over Mara 39.35 黑石 西雅图亚洲艺术博物馆／SAM 西雅图亚洲艺术博物馆／SAM",
-      "material": "石",
-      "theme": "佛",
-      "reading_unit_ids": []
-    },
-    {
-      "work_id": "w1651",
-      "title_zh": "佛教宇宙供养结构残部",
-      "title_en": "Partial Votive Structure with the Buddhist Cosmos",
-      "date_start": 850,
-      "date_end": 900,
-      "date_label": "约850—900年",
-      "region_ids": [
-        "pala-bengal"
-      ],
-      "display_museum_id": "seattle",
-      "collection_museum_id": "seattle",
-      "map_enabled": true,
-      "map_associations": [
-        {
-          "place_id": "pala-bengal",
-          "relationship": "regional_attribution",
-          "certainty": "regional_only"
-        }
-      ],
-      "primary_photo": "h1651",
-      "thumbnail_path": "images/h1651-400.webp",
-      "chapter_ids": [
-        "c2"
-      ],
-      "collection": "西雅图亚洲艺术博物馆／SAM",
-      "search": "佛教宇宙供养结构残部 Partial Votive Structure with the Buddhist Cosmos 48.166 象牙 西雅图亚洲艺术博物馆／SAM 西雅图亚洲艺术博物馆／SAM",
-      "material": "象牙",
-      "theme": "佛",
-      "reading_unit_ids": [
-        "u08"
-      ]
-    },
-    {
+      "shelf": "west",
       "work_id": "w1653",
       "title_zh": "触地印释迦牟尼",
       "title_en": "Buddha Shakyamuni in Bhumisparsha Mudra",
@@ -2890,12 +2647,13 @@
         "c5"
       ],
       "collection": "西雅图亚洲艺术博物馆／SAM",
-      "search": "触地印释迦牟尼 Buddha Shakyamuni in Bhumisparsha Mudra 69.144 铜合金 西雅图亚洲艺术博物馆／SAM 西雅图亚洲艺术博物馆／SAM",
+      "search": "触地印释迦牟尼 Buddha Shakyamuni in Bhumisparsha Mudra 69.144 铜合金 西雅图亚洲艺术博物馆／SAM 西雅图亚洲艺术博物馆／SAM  西藏西部 西藏中部",
       "material": "金属",
       "theme": "其他尊神与人物",
       "reading_unit_ids": []
     },
     {
+      "shelf": "ritual",
       "work_id": "w1660",
       "title_zh": "噶当式供养佛塔",
       "title_en": "Kadampa Votive Stupa",
@@ -2921,43 +2679,13 @@
         "c5"
       ],
       "collection": "波特兰艺术博物馆",
-      "search": "噶当式供养佛塔 Kadampa Votive Stupa 2011.71 青铜 波特兰艺术博物馆 波特兰艺术博物馆",
+      "search": "噶当式供养佛塔 Kadampa Votive Stupa 2011.71 青铜 波特兰艺术博物馆 波特兰艺术博物馆  西藏：具体地区未定",
       "material": "金属",
       "theme": "器物与供养",
       "reading_unit_ids": []
     },
     {
-      "work_id": "w1662",
-      "title_zh": "帕拉佛坐像",
-      "title_en": "Seated Buddha",
-      "date_start": 800,
-      "date_end": 999,
-      "date_label": "9—10世纪",
-      "region_ids": [
-        "pala-bihar"
-      ],
-      "display_museum_id": "nelson",
-      "collection_museum_id": "nelson",
-      "map_enabled": true,
-      "map_associations": [
-        {
-          "place_id": "pala-bihar",
-          "relationship": "regional_attribution",
-          "certainty": "regional_only"
-        }
-      ],
-      "primary_photo": "h1662",
-      "thumbnail_path": "images/h1662-400.webp",
-      "chapter_ids": [
-        "c2"
-      ],
-      "collection": "纳尔逊—阿特金斯艺术博物馆",
-      "search": "帕拉佛坐像 Seated Buddha 31-63 片岩 纳尔逊—阿特金斯艺术博物馆 纳尔逊—阿特金斯艺术博物馆",
-      "material": "其他／未详",
-      "theme": "佛",
-      "reading_unit_ids": []
-    },
-    {
+      "shelf": "ritual",
       "work_id": "w1664",
       "title_zh": "毗卢遮那与八大菩萨旅行佛龛",
       "title_en": "Traveling Shrine with Vairocana and Eight Bodhisattvas",
@@ -2989,7 +2717,7 @@
         "c1"
       ],
       "collection": "纳尔逊—阿特金斯艺术博物馆",
-      "search": "毗卢遮那与八大菩萨旅行佛龛 Traveling Shrine with Vairocana and Eight Bodhisattvas 44-18 木，残彩与金 纳尔逊—阿特金斯艺术博物馆 纳尔逊—阿特金斯艺术博物馆",
+      "search": "毗卢遮那与八大菩萨旅行佛龛 Traveling Shrine with Vairocana and Eight Bodhisattvas 44-18 木，残彩与金 纳尔逊—阿特金斯艺术博物馆 纳尔逊—阿特金斯艺术博物馆  克什米尔 高昌／吐鲁番候选地区",
       "material": "木",
       "theme": "器物与供养",
       "reading_unit_ids": [
@@ -2997,6 +2725,7 @@
       ]
     },
     {
+      "shelf": "northwest",
       "work_id": "w1674",
       "title_zh": "至上婆苏提婆—那罗延与化身",
       "title_en": "Para Vasudeva-Narayana with Vyuhas",
@@ -3022,12 +2751,13 @@
         "c1"
       ],
       "collection": "纳尔逊—阿特金斯艺术博物馆",
-      "search": "至上婆苏提婆—那罗延与化身 Para Vasudeva-Narayana with Vyuhas  黄铜嵌铜与银 纳尔逊—阿特金斯艺术博物馆 纳尔逊—阿特金斯艺术博物馆",
+      "search": "至上婆苏提婆—那罗延与化身 Para Vasudeva-Narayana with Vyuhas  黄铜嵌铜与银 纳尔逊—阿特金斯艺术博物馆 纳尔逊—阿特金斯艺术博物馆  克什米尔",
       "material": "金属",
       "theme": "印度教诸神",
       "reading_unit_ids": []
     },
     {
+      "shelf": "west",
       "work_id": "w1677",
       "title_zh": "从高处降下的观音",
       "title_en": "Avalokiteshvara, the Lord Who Comes Down from on High",
@@ -3053,12 +2783,13 @@
         "c5"
       ],
       "collection": "史密森尼国立亚洲艺术博物馆",
-      "search": "从高处降下的观音 Avalokiteshvara, the Lord Who Comes Down from on High F2001.2a–d 黄铜合金嵌铜与锡，彩蜡、残金与颜料 史密森尼国立亚洲艺术博物馆 史密森尼国立亚洲艺术博物馆",
+      "search": "从高处降下的观音 Avalokiteshvara, the Lord Who Comes Down from on High F2001.2a–d 黄铜合金嵌铜与锡，彩蜡、残金与颜料 史密森尼国立亚洲艺术博物馆 史密森尼国立亚洲艺术博物馆  古格／阿里",
       "material": "金属",
       "theme": "观音",
       "reading_unit_ids": []
     },
     {
+      "shelf": "nepal",
       "work_id": "w1679",
       "title_zh": "白观音：不空羂索观音",
       "title_en": "White Avalokiteshvara (Amoghapasha Lokeshvara)",
@@ -3084,7 +2815,7 @@
         "c3"
       ],
       "collection": "史密森尼国立亚洲艺术博物馆",
-      "search": "白观音：不空羂索观音 White Avalokiteshvara (Amoghapasha Lokeshvara) F2000.5 彩绘木 史密森尼国立亚洲艺术博物馆 史密森尼国立亚洲艺术博物馆",
+      "search": "白观音：不空羂索观音 White Avalokiteshvara (Amoghapasha Lokeshvara) F2000.5 彩绘木 史密森尼国立亚洲艺术博物馆 史密森尼国立亚洲艺术博物馆  尼泊尔／加德满都山谷传统",
       "material": "木",
       "theme": "观音",
       "reading_unit_ids": [
@@ -3092,6 +2823,7 @@
       ]
     },
     {
+      "shelf": "tibet",
       "work_id": "w1681",
       "title_zh": "触地印佛坐像",
       "title_en": "The Buddha (Awakened One)",
@@ -3117,12 +2849,13 @@
         "c5"
       ],
       "collection": "史密森尼国立亚洲艺术博物馆",
-      "search": "触地印佛坐像 The Buddha (Awakened One)  鎏金黄铜与彩 史密森尼国立亚洲艺术博物馆 史密森尼国立亚洲艺术博物馆",
+      "search": "触地印佛坐像 The Buddha (Awakened One)  鎏金黄铜与彩 史密森尼国立亚洲艺术博物馆 史密森尼国立亚洲艺术博物馆  西藏中部",
       "material": "金属",
       "theme": "佛",
       "reading_unit_ids": []
     },
     {
+      "shelf": "nepal",
       "work_id": "w1683",
       "title_zh": "持世佛母：纪年1082年",
       "title_en": "Vasudhara, Bearer of Gems",
@@ -3148,7 +2881,7 @@
         "c3"
       ],
       "collection": "史密森尼国立亚洲艺术博物馆",
-      "search": "持世佛母：纪年1082年 Vasudhara, Bearer of Gems S2012.2 鎏金铜、半宝石、朱砂痕迹 史密森尼国立亚洲艺术博物馆 史密森尼国立亚洲艺术博物馆",
+      "search": "持世佛母：纪年1082年 Vasudhara, Bearer of Gems S2012.2 鎏金铜、半宝石、朱砂痕迹 史密森尼国立亚洲艺术博物馆 史密森尼国立亚洲艺术博物馆  尼泊尔／加德满都山谷传统",
       "material": "金属",
       "theme": "佛",
       "reading_unit_ids": [
@@ -3156,6 +2889,7 @@
       ]
     },
     {
+      "shelf": "ritual",
       "work_id": "w1685",
       "title_zh": "甘珠尔经板：传承人物",
       "title_en": "Cover for a Volume of the Kanjur",
@@ -3181,7 +2915,7 @@
         "c6"
       ],
       "collection": "史密森尼国立亚洲艺术博物馆",
-      "search": "甘珠尔经板：传承人物 Cover for a Volume of the Kanjur S2004.8 木、金与残彩 史密森尼国立亚洲艺术博物馆 史密森尼国立亚洲艺术博物馆",
+      "search": "甘珠尔经板：传承人物 Cover for a Volume of the Kanjur S2004.8 木、金与残彩 史密森尼国立亚洲艺术博物馆 史密森尼国立亚洲艺术博物馆  西藏：具体地区未定",
       "material": "木",
       "theme": "器物与供养",
       "reading_unit_ids": [
@@ -3189,6 +2923,7 @@
       ]
     },
     {
+      "shelf": "ritual",
       "work_id": "w1687",
       "title_zh": "六字观音经板",
       "title_en": "Book Cover with Shadakshari Avalokiteshvara",
@@ -3214,14 +2949,15 @@
         "c6"
       ],
       "collection": "史密森尼国立亚洲艺术博物馆",
-      "search": "六字观音经板 Book Cover with Shadakshari Avalokiteshvara S2023.4.1 木、金与彩 史密森尼国立亚洲艺术博物馆 史密森尼国立亚洲艺术博物馆",
+      "search": "六字观音经板 Book Cover with Shadakshari Avalokiteshvara S2023.4.1 木、金与彩 史密森尼国立亚洲艺术博物馆 史密森尼国立亚洲艺术博物馆  西藏：具体地区未定",
       "material": "木",
-      "theme": "观音",
+      "theme": "器物与供养",
       "reading_unit_ids": [
         "u22"
       ]
     },
     {
+      "shelf": "ritual",
       "work_id": "w1689",
       "title_zh": "藏传佛教佛堂陈设",
       "title_en": "Tibetan Buddhist Shrine Room Installation",
@@ -3247,14 +2983,15 @@
         "c6"
       ],
       "collection": "史密森尼国立亚洲艺术博物馆 · Alice S. Kandell收藏",
-      "search": "藏传佛教佛堂陈设 Tibetan Buddhist Shrine Room Installation  多种材料的组合陈设 史密森尼国立亚洲艺术博物馆 · Alice S. Kandell收藏 史密森尼国立亚洲艺术博物馆（华盛顿）",
+      "search": "藏传佛教佛堂陈设 Tibetan Buddhist Shrine Room Installation  多种材料的组合陈设 史密森尼国立亚洲艺术博物馆 · Alice S. Kandell收藏 史密森尼国立亚洲艺术博物馆（华盛顿）  西藏：具体地区未定",
       "material": "其他／未详",
-      "theme": "佛",
+      "theme": "器物与供养",
       "reading_unit_ids": [
         "u24"
       ]
     },
     {
+      "shelf": "painting",
       "work_id": "w1692",
       "title_zh": "金刚鬘四曼荼罗",
       "title_en": "Four Mandalas of the Vajravali Series",
@@ -3280,7 +3017,7 @@
         "c4"
       ],
       "collection": "金贝尔艺术博物馆",
-      "search": "金刚鬘四曼荼罗 Four Mandalas of the Vajravali Series AP 2000.01 棉布彩绘 金贝尔艺术博物馆 金贝尔艺术博物馆",
+      "search": "金刚鬘四曼荼罗 Four Mandalas of the Vajravali Series AP 2000.01 棉布彩绘 金贝尔艺术博物馆 金贝尔艺术博物馆  后藏／俄尔寺传统",
       "material": "绘画与织物",
       "theme": "绘画与传承",
       "reading_unit_ids": [
@@ -3288,39 +3025,7 @@
       ]
     },
     {
-      "work_id": "w1698",
-      "title_zh": "空行观音",
-      "title_en": "Bodhisattva Khasarpana Lokeshvara",
-      "date_start": 1000,
-      "date_end": 1199,
-      "date_label": "11—12世纪",
-      "region_ids": [
-        "pala-bengal"
-      ],
-      "display_museum_id": "kimbell",
-      "collection_museum_id": "kimbell",
-      "map_enabled": true,
-      "map_associations": [
-        {
-          "place_id": "pala-bengal",
-          "relationship": "regional_attribution",
-          "certainty": "regional_only"
-        }
-      ],
-      "primary_photo": "h1698",
-      "thumbnail_path": "images/h1698-400.webp",
-      "chapter_ids": [
-        "c2"
-      ],
-      "collection": "金贝尔艺术博物馆",
-      "search": "空行观音 Bodhisattva Khasarpana Lokeshvara AP 1970.13 灰色片岩 金贝尔艺术博物馆 金贝尔艺术博物馆",
-      "material": "其他／未详",
-      "theme": "观音",
-      "reading_unit_ids": [
-        "u07"
-      ]
-    },
-    {
+      "shelf": "nepal",
       "work_id": "w1700",
       "title_zh": "尼泊尔释迦牟尼立像",
       "title_en": "Standing Buddha Shakyamuni",
@@ -3346,14 +3051,15 @@
         "c3"
       ],
       "collection": "金贝尔艺术博物馆",
-      "search": "尼泊尔释迦牟尼立像 Standing Buddha Shakyamuni AP 1979.01 鎏金铜 金贝尔艺术博物馆 金贝尔艺术博物馆",
+      "search": "尼泊尔释迦牟尼立像 Standing Buddha Shakyamuni AP 1979.01 鎏金铜 金贝尔艺术博物馆 金贝尔艺术博物馆  尼泊尔／加德满都山谷传统",
       "material": "金属",
-      "theme": "其他尊神与人物",
+      "theme": "佛",
       "reading_unit_ids": [
         "u09"
       ]
     },
     {
+      "shelf": "tibet",
       "work_id": "w1705",
       "title_zh": "五方佛之一，可能为阿閦佛",
       "title_en": "One of the Five Wisdom Buddhas, Possibly Akshobhya",
@@ -3379,7 +3085,7 @@
         "c6"
       ],
       "collection": "虚舟收藏（The Xuzhou Collection of Buddhist Art） · 在休斯顿美术馆展出",
-      "search": "五方佛之一，可能为阿閦佛 One of the Five Wisdom Buddhas, Possibly Akshobhya  鎏金铜 虚舟收藏（The Xuzhou Collection of Buddhist Art） 休斯顿美术馆",
+      "search": "五方佛之一，可能为阿閦佛 One of the Five Wisdom Buddhas, Possibly Akshobhya  鎏金铜 虚舟收藏（The Xuzhou Collection of Buddhist Art） 休斯顿美术馆  西藏：具体地区未定",
       "material": "金属",
       "theme": "佛",
       "reading_unit_ids": [
@@ -3387,37 +3093,7 @@
       ]
     },
     {
-      "work_id": "w1709",
-      "title_zh": "触地印佛",
-      "title_en": "Buddha Calling the Earth to Witness",
-      "date_start": 900,
-      "date_end": 1099,
-      "date_label": "10—11世纪",
-      "region_ids": [
-        "pala-india"
-      ],
-      "display_museum_id": "mfah",
-      "collection_museum_id": null,
-      "map_enabled": true,
-      "map_associations": [
-        {
-          "place_id": "pala-india",
-          "relationship": "regional_attribution",
-          "certainty": "regional_only"
-        }
-      ],
-      "primary_photo": "h1709",
-      "thumbnail_path": "images/h1709-400.webp",
-      "chapter_ids": [
-        "c2"
-      ],
-      "collection": "虚舟收藏（The Xuzhou Collection of Buddhist Art） · 在休斯顿美术馆展出",
-      "search": "触地印佛 Buddha Calling the Earth to Witness  青铜嵌银 虚舟收藏（The Xuzhou Collection of Buddhist Art） 休斯顿美术馆",
-      "material": "金属",
-      "theme": "佛",
-      "reading_unit_ids": []
-    },
-    {
+      "shelf": "tibet",
       "work_id": "w1711",
       "title_zh": "银镶衣缝的佛坐像",
       "title_en": "Seated Buddha",
@@ -3443,12 +3119,13 @@
         "c5"
       ],
       "collection": "虚舟收藏（The Xuzhou Collection of Buddhist Art） · 在休斯顿美术馆展出",
-      "search": "银镶衣缝的佛坐像 Seated Buddha  鎏金青铜嵌银 虚舟收藏（The Xuzhou Collection of Buddhist Art） 休斯顿美术馆",
+      "search": "银镶衣缝的佛坐像 Seated Buddha  鎏金青铜嵌银 虚舟收藏（The Xuzhou Collection of Buddhist Art） 休斯顿美术馆  西藏：具体地区未定",
       "material": "金属",
       "theme": "佛",
       "reading_unit_ids": []
     },
     {
+      "shelf": "northwest",
       "work_id": "w1713",
       "title_zh": "垂足说法佛",
       "title_en": "Buddha Enthroned",
@@ -3474,12 +3151,13 @@
         "c1"
       ],
       "collection": "虚舟收藏（The Xuzhou Collection of Buddhist Art） · 在休斯顿美术馆展出",
-      "search": "垂足说法佛 Buddha Enthroned  铜合金嵌银 虚舟收藏（The Xuzhou Collection of Buddhist Art） 休斯顿美术馆",
+      "search": "垂足说法佛 Buddha Enthroned  铜合金嵌银 虚舟收藏（The Xuzhou Collection of Buddhist Art） 休斯顿美术馆  广义克什米尔",
       "material": "金属",
       "theme": "佛",
       "reading_unit_ids": []
     },
     {
+      "shelf": "northwest",
       "work_id": "w1715",
       "title_zh": "斯瓦特持莲观音",
       "title_en": "Lotus-Bearing Avalokiteshvara",
@@ -3505,7 +3183,7 @@
         "c1"
       ],
       "collection": "虚舟收藏（The Xuzhou Collection of Buddhist Art） · 在休斯顿美术馆展出",
-      "search": "斯瓦特持莲观音 Lotus-Bearing Avalokiteshvara  铜合金嵌银 虚舟收藏（The Xuzhou Collection of Buddhist Art） 休斯顿美术馆",
+      "search": "斯瓦特持莲观音 Lotus-Bearing Avalokiteshvara  铜合金嵌银 虚舟收藏（The Xuzhou Collection of Buddhist Art） 休斯顿美术馆  斯瓦特河谷",
       "material": "金属",
       "theme": "观音",
       "reading_unit_ids": [
@@ -3513,6 +3191,7 @@
       ]
     },
     {
+      "shelf": "tibet",
       "work_id": "w1719",
       "title_zh": "随从形亥母",
       "title_en": "Anucara Varahi",
@@ -3538,12 +3217,13 @@
         "c5"
       ],
       "collection": "虚舟收藏（The Xuzhou Collection of Buddhist Art） · 在休斯顿美术馆展出",
-      "search": "随从形亥母 Anucara Varahi  铜合金嵌银、颜料 虚舟收藏（The Xuzhou Collection of Buddhist Art） 休斯顿美术馆",
+      "search": "随从形亥母 Anucara Varahi  铜合金嵌银、颜料 虚舟收藏（The Xuzhou Collection of Buddhist Art） 休斯顿美术馆  西藏：具体地区未定",
       "material": "金属",
       "theme": "本尊与护法",
       "reading_unit_ids": []
     },
     {
+      "shelf": "tibet",
       "work_id": "w1721",
       "title_zh": "降魔触地印佛",
       "title_en": "Buddha Maravijaya",
@@ -3569,12 +3249,13 @@
         "c5"
       ],
       "collection": "虚舟收藏（The Xuzhou Collection of Buddhist Art） · 在休斯顿美术馆展出",
-      "search": "降魔触地印佛 Buddha Maravijaya  铜合金嵌铜与银、颜料 虚舟收藏（The Xuzhou Collection of Buddhist Art） 休斯顿美术馆",
+      "search": "降魔触地印佛 Buddha Maravijaya  铜合金嵌铜与银、颜料 虚舟收藏（The Xuzhou Collection of Buddhist Art） 休斯顿美术馆  西藏：具体地区未定",
       "material": "金属",
       "theme": "佛",
       "reading_unit_ids": []
     },
     {
+      "shelf": "nepal",
       "work_id": "w1723",
       "title_zh": "尼泊尔持莲观音",
       "title_en": "Padmapani Avalokiteshvara",
@@ -3600,12 +3281,13 @@
         "c3"
       ],
       "collection": "虚舟收藏（The Xuzhou Collection of Buddhist Art） · 在休斯顿美术馆展出",
-      "search": "尼泊尔持莲观音 Padmapani Avalokiteshvara  鎏金铜、颜料 虚舟收藏（The Xuzhou Collection of Buddhist Art） 休斯顿美术馆",
+      "search": "尼泊尔持莲观音 Padmapani Avalokiteshvara  鎏金铜、颜料 虚舟收藏（The Xuzhou Collection of Buddhist Art） 休斯顿美术馆  尼泊尔／加德满都山谷传统",
       "material": "金属",
       "theme": "观音",
       "reading_unit_ids": []
     },
     {
+      "shelf": "nepal",
       "work_id": "w1725",
       "title_zh": "文殊童子",
       "title_en": "Bodhisattva Manjushri Kumara",
@@ -3631,12 +3313,13 @@
         "c3"
       ],
       "collection": "虚舟收藏（The Xuzhou Collection of Buddhist Art） · 在休斯顿美术馆展出",
-      "search": "文殊童子 Bodhisattva Manjushri Kumara  局部鎏金银 虚舟收藏（The Xuzhou Collection of Buddhist Art） 休斯顿美术馆",
+      "search": "文殊童子 Bodhisattva Manjushri Kumara  局部鎏金银 虚舟收藏（The Xuzhou Collection of Buddhist Art） 休斯顿美术馆  尼泊尔／加德满都山谷传统",
       "material": "金属",
       "theme": "文殊",
       "reading_unit_ids": []
     },
     {
+      "shelf": "nepal",
       "work_id": "sama-07",
       "title_zh": "尼泊尔毗湿奴立像",
       "title_en": "Vishnu",
@@ -3662,43 +3345,13 @@
         "c3"
       ],
       "collection": "圣安东尼奥美术馆",
-      "search": "尼泊尔毗湿奴立像 Vishnu 2010.7.1 鎏金铜 圣安东尼奥美术馆 圣安东尼奥美术馆",
+      "search": "尼泊尔毗湿奴立像 Vishnu 2010.7.1 鎏金铜 圣安东尼奥美术馆 圣安东尼奥美术馆  尼泊尔：具体地区未定",
       "material": "金属",
       "theme": "印度教诸神",
       "reading_unit_ids": []
     },
     {
-      "work_id": "sama-08",
-      "title_zh": "佛传八大事碑",
-      "title_en": "Stele with Eight Great Events from the Life of the Buddha",
-      "date_start": 900,
-      "date_end": 999,
-      "date_label": "约10世纪",
-      "region_ids": [
-        "pala-bihar"
-      ],
-      "display_museum_id": "sama",
-      "collection_museum_id": null,
-      "map_enabled": true,
-      "map_associations": [
-        {
-          "place_id": "pala-bihar",
-          "relationship": "regional_attribution",
-          "certainty": "regional_only"
-        }
-      ],
-      "primary_photo": "s2410",
-      "thumbnail_path": "https://images.mertonmuseum.com/museum-notes/sama-2026/2410-400.webp",
-      "chapter_ids": [
-        "c2"
-      ],
-      "collection": "Rose Marie and John L. Hendry, III · 在圣安东尼奥美术馆展出",
-      "search": "佛传八大事碑 Stele with Eight Great Events from the Life of the Buddha L.2019.4.1 片岩 Rose Marie and John L. Hendry, III 圣安东尼奥美术馆",
-      "material": "其他／未详",
-      "theme": "佛",
-      "reading_unit_ids": []
-    },
-    {
+      "shelf": "tibet",
       "work_id": "sama-09",
       "title_zh": "Phuntsho Sherab上师像",
       "title_en": "Lama Phuntsho Sherab",
@@ -3724,12 +3377,13 @@
         "c4"
       ],
       "collection": "圣安东尼奥美术馆",
-      "search": "Phuntsho Sherab上师像 Lama Phuntsho Sherab 2004.7.1 鎏金铜，半宝石镶嵌 圣安东尼奥美术馆 圣安东尼奥美术馆",
+      "search": "Phuntsho Sherab上师像 Lama Phuntsho Sherab 2004.7.1 鎏金铜，半宝石镶嵌 圣安东尼奥美术馆 圣安东尼奥美术馆  西藏：具体地区未定",
       "material": "金属",
       "theme": "其他尊神与人物",
       "reading_unit_ids": []
     },
     {
+      "shelf": "tibet",
       "work_id": "sama-10",
       "title_zh": "忿怒金刚手",
       "title_en": "Vajrapani",
@@ -3755,12 +3409,13 @@
         "c5"
       ],
       "collection": "圣安东尼奥美术馆",
-      "search": "忿怒金刚手 Vajrapani 2004.6 铸造铜合金 圣安东尼奥美术馆 圣安东尼奥美术馆",
+      "search": "忿怒金刚手 Vajrapani 2004.6 铸造铜合金 圣安东尼奥美术馆 圣安东尼奥美术馆  西藏：具体地区未定",
       "material": "金属",
       "theme": "本尊与护法",
       "reading_unit_ids": []
     },
     {
+      "shelf": "painting",
       "work_id": "sama-11",
       "title_zh": "阿弥陀佛极乐净土图",
       "title_en": "Amitabha Buddha in Sukhavati Paradise",
@@ -3786,12 +3441,13 @@
         "c5"
       ],
       "collection": "圣安东尼奥美术馆",
-      "search": "阿弥陀佛极乐净土图 Amitabha Buddha in Sukhavati Paradise 2010.8 棉布本设色、金彩，挂轴 圣安东尼奥美术馆 圣安东尼奥美术馆",
+      "search": "阿弥陀佛极乐净土图 Amitabha Buddha in Sukhavati Paradise 2010.8 棉布本设色、金彩，挂轴 圣安东尼奥美术馆 圣安东尼奥美术馆  西藏：具体地区未定",
       "material": "绘画与织物",
       "theme": "佛",
       "reading_unit_ids": []
     },
     {
+      "shelf": "painting",
       "work_id": "sama-12",
       "title_zh": "多闻天王唐卡",
       "title_en": "Vaishravana",
@@ -3817,12 +3473,13 @@
         "c5"
       ],
       "collection": "圣安东尼奥美术馆",
-      "search": "多闻天王唐卡 Vaishravana 2010.30 棉布本墨、设色、金彩 圣安东尼奥美术馆 圣安东尼奥美术馆",
+      "search": "多闻天王唐卡 Vaishravana 2010.30 棉布本墨、设色、金彩 圣安东尼奥美术馆 圣安东尼奥美术馆  西藏：具体地区未定",
       "material": "绘画与织物",
       "theme": "绘画与传承",
       "reading_unit_ids": []
     },
     {
+      "shelf": "painting",
       "work_id": "sama-13",
       "title_zh": "无量寿佛唐卡",
       "title_en": "Amitayus Buddha Thangka",
@@ -3848,12 +3505,13 @@
         "c5"
       ],
       "collection": "圣安东尼奥美术馆",
-      "search": "无量寿佛唐卡 Amitayus Buddha Thangka 2003.17 棉布本设色 圣安东尼奥美术馆 圣安东尼奥美术馆",
+      "search": "无量寿佛唐卡 Amitayus Buddha Thangka 2003.17 棉布本设色 圣安东尼奥美术馆 圣安东尼奥美术馆  西藏：具体地区未定",
       "material": "绘画与织物",
       "theme": "绘画与传承",
       "reading_unit_ids": []
     },
     {
+      "shelf": "ritual",
       "work_id": "sama-14",
       "title_zh": "丹萨替地区舞蹈女尊构件",
       "title_en": "Dancing Buddhist Goddesses",
@@ -3879,12 +3537,13 @@
         "c4"
       ],
       "collection": "Rose Marie and John L. Hendry, III · 在圣安东尼奥美术馆展出",
-      "search": "丹萨替地区舞蹈女尊构件 Dancing Buddhist Goddesses L.2019.4.4 建筑装饰板，鎏金铜 Rose Marie and John L. Hendry, III 圣安东尼奥美术馆",
+      "search": "丹萨替地区舞蹈女尊构件 Dancing Buddhist Goddesses L.2019.4.4 建筑装饰板，鎏金铜 Rose Marie and John L. Hendry, III 圣安东尼奥美术馆  丹萨替相关地区",
       "material": "金属",
-      "theme": "其他尊神与人物",
+      "theme": "器物与供养",
       "reading_unit_ids": []
     },
     {
+      "shelf": "painting",
       "work_id": "sama-15",
       "title_zh": "宗喀巴肖像唐卡",
       "title_en": "Portrait of Je Tsong Khapa",
@@ -3910,12 +3569,13 @@
         "c4"
       ],
       "collection": "圣安东尼奥美术馆",
-      "search": "宗喀巴肖像唐卡 Portrait of Je Tsong Khapa 2004.16 棉布本设色、金彩 圣安东尼奥美术馆 圣安东尼奥美术馆",
+      "search": "宗喀巴肖像唐卡 Portrait of Je Tsong Khapa 2004.16 棉布本设色、金彩 圣安东尼奥美术馆 圣安东尼奥美术馆  西藏：具体地区未定",
       "material": "绘画与织物",
       "theme": "绘画与传承",
       "reading_unit_ids": []
     },
     {
+      "shelf": "tibet",
       "work_id": "sama-16",
       "title_zh": "弥勒菩萨立像",
       "title_en": "Maitreya, or the Buddha of the Future",
@@ -3947,12 +3607,13 @@
         "c3"
       ],
       "collection": "圣安东尼奥美术馆",
-      "search": "弥勒菩萨立像 Maitreya, or the Buddha of the Future 2005.17 鎏金铜 圣安东尼奥美术馆 圣安东尼奥美术馆",
+      "search": "弥勒菩萨立像 Maitreya, or the Buddha of the Future 2005.17 鎏金铜 圣安东尼奥美术馆 圣安东尼奥美术馆  西藏：具体地区未定 尼泊尔：具体地区未定",
       "material": "金属",
       "theme": "其他尊神与人物",
       "reading_unit_ids": []
     },
     {
+      "shelf": "ritual",
       "work_id": "sama-17",
       "title_zh": "藏式佛龛背饰",
       "title_en": "Buddhist Tibetan Throneback, Torana",
@@ -3978,12 +3639,13 @@
         "c6"
       ],
       "collection": "Rose Marie and John L. Hendry（展牌） · 在圣安东尼奥美术馆展出",
-      "search": "藏式佛龛背饰 Buddhist Tibetan Throneback, Torana L.2011.9 铜，颜料与金 Rose Marie and John L. Hendry（展牌） 圣安东尼奥美术馆",
+      "search": "藏式佛龛背饰 Buddhist Tibetan Throneback, Torana L.2011.9 铜，颜料与金 Rose Marie and John L. Hendry（展牌） 圣安东尼奥美术馆  西藏：具体地区未定",
       "material": "金属",
       "theme": "器物与供养",
       "reading_unit_ids": []
     },
     {
+      "shelf": "court",
       "work_id": "sama-18",
       "title_zh": "汉藏风格宝冠佛坐像",
       "title_en": "Crowned Buddha",
@@ -4009,12 +3671,13 @@
         "c6"
       ],
       "collection": "圣安东尼奥美术馆",
-      "search": "汉藏风格宝冠佛坐像 Crowned Buddha 2004.20.4 局部鎏金铜 圣安东尼奥美术馆 圣安东尼奥美术馆",
+      "search": "汉藏风格宝冠佛坐像 Crowned Buddha 2004.20.4 局部鎏金铜 圣安东尼奥美术馆 圣安东尼奥美术馆  汉藏艺术联系（制作地未定）",
       "material": "金属",
       "theme": "佛",
       "reading_unit_ids": []
     },
     {
+      "shelf": "tibet",
       "work_id": "sama-19",
       "title_zh": "乌金林巴像（依展牌题名）",
       "title_en": "Ugyan Lingpa",
@@ -4040,12 +3703,13 @@
         "c4"
       ],
       "collection": "圣安东尼奥美术馆",
-      "search": "乌金林巴像（依展牌题名） Ugyan Lingpa 2004.7.2 鎏金铜 圣安东尼奥美术馆 圣安东尼奥美术馆",
+      "search": "乌金林巴像（依展牌题名） Ugyan Lingpa 2004.7.2 鎏金铜 圣安东尼奥美术馆 圣安东尼奥美术馆  西藏：具体地区未定",
       "material": "金属",
       "theme": "其他尊神与人物",
       "reading_unit_ids": []
     },
     {
+      "shelf": "ritual",
       "work_id": "sama-20",
       "title_zh": "藏文佛经经板",
       "title_en": "Buddhist Sutra Cover",
@@ -4071,12 +3735,13 @@
         "c6"
       ],
       "collection": "Rose Marie and John L. Hendry, III · 在圣安东尼奥美术馆展出",
-      "search": "藏文佛经经板 Buddhist Sutra Cover L.2005.2.2 木，红漆及刻金装饰（依展牌） Rose Marie and John L. Hendry, III 圣安东尼奥美术馆",
+      "search": "藏文佛经经板 Buddhist Sutra Cover L.2005.2.2 木，红漆及刻金装饰（依展牌） Rose Marie and John L. Hendry, III 圣安东尼奥美术馆  西藏：具体地区未定",
       "material": "木",
       "theme": "器物与供养",
       "reading_unit_ids": []
     },
     {
+      "shelf": "tibet",
       "work_id": "sama-21",
       "title_zh": "文殊菩萨坐像",
       "title_en": "Manjushri, Bodhisattva of Wisdom",
@@ -4102,12 +3767,13 @@
         "c3"
       ],
       "collection": "圣安东尼奥美术馆",
-      "search": "文殊菩萨坐像 Manjushri, Bodhisattva of Wisdom 2002.20 铜，冷金与颜料 圣安东尼奥美术馆 圣安东尼奥美术馆",
+      "search": "文殊菩萨坐像 Manjushri, Bodhisattva of Wisdom 2002.20 铜，冷金与颜料 圣安东尼奥美术馆 圣安东尼奥美术馆  西藏：具体地区未定",
       "material": "金属",
       "theme": "文殊",
       "reading_unit_ids": []
     },
     {
+      "shelf": "tibet",
       "work_id": "sama-22",
       "title_zh": "第五世达赖喇嘛像",
       "title_en": "Lobsang Gyatsho (1617–1682): The Fifth Dalai Lama",
@@ -4133,12 +3799,13 @@
         "c4"
       ],
       "collection": "圣安东尼奥美术馆",
-      "search": "第五世达赖喇嘛像 Lobsang Gyatsho (1617–1682): The Fifth Dalai Lama 2005.1.100 鎏金铜 圣安东尼奥美术馆 圣安东尼奥美术馆",
+      "search": "第五世达赖喇嘛像 Lobsang Gyatsho (1617–1682): The Fifth Dalai Lama 2005.1.100 鎏金铜 圣安东尼奥美术馆 圣安东尼奥美术馆  西藏：具体地区未定",
       "material": "金属",
       "theme": "其他尊神与人物",
       "reading_unit_ids": []
     },
     {
+      "shelf": "ritual",
       "work_id": "sama-23",
       "title_zh": "小型佛塔",
       "title_en": "Stupa Model, Chorten",
@@ -4164,12 +3831,13 @@
         "c6"
       ],
       "collection": "圣安东尼奥美术馆",
-      "search": "小型佛塔 Stupa Model, Chorten 2005.21.7 黄铜 圣安东尼奥美术馆 圣安东尼奥美术馆",
+      "search": "小型佛塔 Stupa Model, Chorten 2005.21.7 黄铜 圣安东尼奥美术馆 圣安东尼奥美术馆  西藏：具体地区未定",
       "material": "金属",
       "theme": "器物与供养",
       "reading_unit_ids": []
     },
     {
+      "shelf": "ritual",
       "work_id": "sama-24",
       "title_zh": "琥珀护法纹嘎乌",
       "title_en": "Gau",
@@ -4195,12 +3863,13 @@
         "c6"
       ],
       "collection": "圣安东尼奥美术馆",
-      "search": "琥珀护法纹嘎乌 Gau 2004.30 琥珀、银及半宝石 圣安东尼奥美术馆 圣安东尼奥美术馆",
+      "search": "琥珀护法纹嘎乌 Gau 2004.30 琥珀、银及半宝石 圣安东尼奥美术馆 圣安东尼奥美术馆  西藏：具体地区未定",
       "material": "金属",
-      "theme": "其他尊神与人物",
+      "theme": "器物与供养",
       "reading_unit_ids": []
     },
     {
+      "shelf": "ritual",
       "work_id": "sama-25",
       "title_zh": "金银铜嘎乌",
       "title_en": "Gau",
@@ -4226,12 +3895,13 @@
         "c6"
       ],
       "collection": "Niles Chumney · 在圣安东尼奥美术馆展出",
-      "search": "金银铜嘎乌 Gau L.2003.14 铜、银与金 Niles Chumney 圣安东尼奥美术馆",
+      "search": "金银铜嘎乌 Gau L.2003.14 铜、银与金 Niles Chumney 圣安东尼奥美术馆  西藏：具体地区未定",
       "material": "金属",
-      "theme": "其他尊神与人物",
+      "theme": "器物与供养",
       "reading_unit_ids": []
     },
     {
+      "shelf": "west",
       "work_id": "w3913",
       "title_zh": "持莲观音",
       "title_en": "Padmapani Lokesvara (Avalokitesvara as Lotus Holder)",
@@ -4257,12 +3927,13 @@
         "c5"
       ],
       "collection": "奥伯林学院艾伦纪念艺术博物馆",
-      "search": "持莲观音 Padmapani Lokesvara (Avalokitesvara as Lotus Holder) 1973.26 青铜 奥伯林学院艾伦纪念艺术博物馆 艾伦纪念艺术博物馆",
+      "search": "持莲观音 Padmapani Lokesvara (Avalokitesvara as Lotus Holder) 1973.26 青铜 奥伯林学院艾伦纪念艺术博物馆 艾伦纪念艺术博物馆  古格／阿里",
       "material": "金属",
       "theme": "观音",
       "reading_unit_ids": []
     },
     {
+      "shelf": "nepal",
       "work_id": "w3919",
       "title_zh": "持莲观音",
       "title_en": "Padmapani Lokesvara (Avalokitesvara as Lotus Holder)",
@@ -4288,7 +3959,925 @@
         "c3"
       ],
       "collection": "奥伯林学院艾伦纪念艺术博物馆",
-      "search": "持莲观音 Padmapani Lokesvara (Avalokitesvara as Lotus Holder) 1974.22 鎏金金属（铜？），宝石镶嵌 奥伯林学院艾伦纪念艺术博物馆 艾伦纪念艺术博物馆",
+      "search": "持莲观音 Padmapani Lokesvara (Avalokitesvara as Lotus Holder) 1974.22 鎏金金属（铜？），宝石镶嵌 奥伯林学院艾伦纪念艺术博物馆 艾伦纪念艺术博物馆  尼泊尔／加德满都山谷传统",
+      "material": "金属",
+      "theme": "观音",
+      "reading_unit_ids": []
+    },
+    {
+      "shelf": "nepal",
+      "work_id": "w4426",
+      "title_zh": "王室女供养人",
+      "title_en": "Royal Female Donor",
+      "date_start": 1500,
+      "date_end": 1500,
+      "date_label": "约1500年",
+      "region_ids": [
+        "nepal-broad"
+      ],
+      "display_museum_id": "cleveland",
+      "collection_museum_id": "cleveland",
+      "map_enabled": true,
+      "map_associations": [
+        {
+          "place_id": "nepal-broad",
+          "relationship": "regional_attribution",
+          "certainty": "regional_only"
+        }
+      ],
+      "primary_photo": "h4426",
+      "thumbnail_path": "https://images.mertonmuseum.com/museum-notes/himalayan-art/images/dec26/h4426-400-c87e5adae89a.webp",
+      "chapter_ids": [],
+      "collection": "克利夫兰美术馆",
+      "search": "王室女供养人 Royal Female Donor 1978.89 青铜 克利夫兰美术馆 克利夫兰美术馆 尼泊尔 尼泊尔：具体地区未定",
+      "material": "金属",
+      "theme": "其他尊神与人物",
+      "reading_unit_ids": []
+    },
+    {
+      "shelf": "west",
+      "work_id": "w4461",
+      "title_zh": "金刚护菩萨",
+      "title_en": "Bodhisattva Vajraraksha",
+      "date_start": 1000,
+      "date_end": 1099,
+      "date_label": "约11世纪",
+      "region_ids": [
+        "western-tibet"
+      ],
+      "display_museum_id": "cleveland",
+      "collection_museum_id": "cleveland",
+      "map_enabled": true,
+      "map_associations": [
+        {
+          "place_id": "western-tibet",
+          "relationship": "regional_attribution",
+          "certainty": "regional_only"
+        }
+      ],
+      "primary_photo": "h4461",
+      "thumbnail_path": "https://images.mertonmuseum.com/museum-notes/himalayan-art/images/dec26/h4461-400-f37adefa94c1.webp",
+      "chapter_ids": [],
+      "collection": "克利夫兰美术馆",
+      "search": "金刚护菩萨 Bodhisattva Vajraraksha 1989.363 银 克利夫兰美术馆 克利夫兰美术馆 西藏西部 西藏西部",
+      "material": "金属",
+      "theme": "本尊与护法",
+      "reading_unit_ids": []
+    },
+    {
+      "shelf": "northwest",
+      "work_id": "w4469",
+      "title_zh": "克什米尔观音坐像",
+      "title_en": "Seated Avalokiteshvara",
+      "date_start": 700,
+      "date_end": 799,
+      "date_label": "8世纪",
+      "region_ids": [
+        "kashmir"
+      ],
+      "display_museum_id": "cleveland",
+      "collection_museum_id": "cleveland",
+      "map_enabled": true,
+      "map_associations": [
+        {
+          "place_id": "kashmir",
+          "relationship": "regional_attribution",
+          "certainty": "regional_only"
+        }
+      ],
+      "primary_photo": "h4469",
+      "thumbnail_path": "https://images.mertonmuseum.com/museum-notes/himalayan-art/images/dec26/h4469-400-eba855f5589a.webp",
+      "chapter_ids": [],
+      "collection": "克利夫兰美术馆",
+      "search": "克什米尔观音坐像 Seated Avalokiteshvara 1971.20 青铜覆银 克利夫兰美术馆 克利夫兰美术馆 克什米尔 克什米尔",
+      "material": "金属",
+      "theme": "观音",
+      "reading_unit_ids": []
+    },
+    {
+      "shelf": "nepal",
+      "work_id": "w4488",
+      "title_zh": "舞蹈象头神",
+      "title_en": "Dancing Ganesha",
+      "date_start": 1400,
+      "date_end": 1599,
+      "date_label": "15—16世纪",
+      "region_ids": [
+        "nepal-broad"
+      ],
+      "display_museum_id": "walters",
+      "collection_museum_id": "walters",
+      "map_enabled": true,
+      "map_associations": [
+        {
+          "place_id": "nepal-broad",
+          "relationship": "regional_attribution",
+          "certainty": "regional_only"
+        }
+      ],
+      "primary_photo": "h4488",
+      "thumbnail_path": "https://images.mertonmuseum.com/museum-notes/himalayan-art/images/dec26/h4488-400-cf0ca664018f.webp",
+      "chapter_ids": [],
+      "collection": "沃尔特斯艺术博物馆",
+      "search": "舞蹈象头神 Dancing Ganesha 54.3011 鎏金铜合金 沃尔特斯艺术博物馆 沃尔特斯艺术博物馆 尼泊尔 尼泊尔：具体地区未定",
+      "material": "金属",
+      "theme": "其他尊神与人物",
+      "reading_unit_ids": []
+    },
+    {
+      "shelf": "painting",
+      "work_id": "w4509",
+      "title_zh": "铃尊者与洪水",
+      "title_en": "Mahasiddha Ghantapa and the Great Flood",
+      "date_start": 1700,
+      "date_end": 1799,
+      "date_label": "18世纪",
+      "region_ids": [
+        "eastern-tibet"
+      ],
+      "display_museum_id": "walters",
+      "collection_museum_id": "walters",
+      "map_enabled": true,
+      "map_associations": [
+        {
+          "place_id": "eastern-tibet",
+          "relationship": "regional_attribution",
+          "certainty": "regional_only"
+        }
+      ],
+      "primary_photo": "h4509",
+      "thumbnail_path": "https://images.mertonmuseum.com/museum-notes/himalayan-art/images/dec26/h4509-400-66a425b5772f.webp",
+      "chapter_ids": [],
+      "collection": "沃尔特斯艺术博物馆",
+      "search": "铃尊者与洪水 Mahasiddha Ghantapa and the Great Flood 35.303 棉布不透明水彩 沃尔特斯艺术博物馆 沃尔特斯艺术博物馆 西藏康区 西藏东部",
+      "material": "绘画与织物",
+      "theme": "其他尊神与人物",
+      "reading_unit_ids": []
+    },
+    {
+      "shelf": "tibet",
+      "work_id": "w4526",
+      "title_zh": "木雕比丘坐像",
+      "title_en": "Buddhist Monk",
+      "date_start": 1400,
+      "date_end": 1499,
+      "date_label": "15世纪",
+      "region_ids": [
+        "tibet-broad"
+      ],
+      "display_museum_id": "walters",
+      "collection_museum_id": "walters",
+      "map_enabled": true,
+      "map_associations": [
+        {
+          "place_id": "tibet-broad",
+          "relationship": "regional_attribution",
+          "certainty": "regional_only"
+        }
+      ],
+      "primary_photo": "h4526",
+      "thumbnail_path": "https://images.mertonmuseum.com/museum-notes/himalayan-art/images/dec26/h4526-400-6f37b8adb0df.webp",
+      "chapter_ids": [],
+      "collection": "沃尔特斯艺术博物馆",
+      "search": "木雕比丘坐像 Buddhist Monk 61.360 木，黑彩与金彩 沃尔特斯艺术博物馆 沃尔特斯艺术博物馆 西藏 西藏：具体地区未定",
+      "material": "木",
+      "theme": "其他尊神与人物",
+      "reading_unit_ids": []
+    },
+    {
+      "shelf": "tibet",
+      "work_id": "w4529",
+      "title_zh": "南嘉扎巴桑布喇嘛像",
+      "title_en": "Lama Namgyal Dragpa Zangpo",
+      "date_start": 1400,
+      "date_end": 1499,
+      "date_label": "15世纪",
+      "region_ids": [
+        "tibet-broad"
+      ],
+      "display_museum_id": "walters",
+      "collection_museum_id": "walters",
+      "map_enabled": true,
+      "map_associations": [
+        {
+          "place_id": "tibet-broad",
+          "relationship": "regional_attribution",
+          "certainty": "regional_only"
+        }
+      ],
+      "primary_photo": "h4529",
+      "thumbnail_path": "https://images.mertonmuseum.com/museum-notes/himalayan-art/images/dec26/h4529-400-d3e9ffa6d689.webp",
+      "chapter_ids": [],
+      "collection": "沃尔特斯艺术博物馆",
+      "search": "南嘉扎巴桑布喇嘛像 Lama Namgyal Dragpa Zangpo 54.3096 鎏金铜合金，残留树脂 沃尔特斯艺术博物馆 沃尔特斯艺术博物馆 西藏 西藏：具体地区未定",
+      "material": "金属",
+      "theme": "其他尊神与人物",
+      "reading_unit_ids": []
+    },
+    {
+      "shelf": "ritual",
+      "work_id": "w4535",
+      "title_zh": "尸陀林主彩绘供柜",
+      "title_en": "Cabinet with Chitipati",
+      "date_start": 1800,
+      "date_end": 1899,
+      "date_label": "19世纪",
+      "region_ids": [
+        "tibet-broad"
+      ],
+      "display_museum_id": "walters",
+      "collection_museum_id": null,
+      "map_enabled": true,
+      "map_associations": [
+        {
+          "place_id": "tibet-broad",
+          "relationship": "regional_attribution",
+          "certainty": "regional_only"
+        }
+      ],
+      "primary_photo": "h4535",
+      "thumbnail_path": "https://images.mertonmuseum.com/museum-notes/himalayan-art/images/dec26/h4535-400-e3cb8cb90eb2.webp",
+      "chapter_ids": [],
+      "collection": "约翰与贝尔特·福特承诺捐赠 · 在沃尔特斯艺术博物馆展出",
+      "search": "尸陀林主彩绘供柜 Cabinet with Chitipati F.198 木、皮革、颜料及金饰 约翰与贝尔特·福特承诺捐赠 沃尔特斯艺术博物馆 西藏 西藏：具体地区未定",
+      "material": "木",
+      "theme": "器物与供养",
+      "reading_unit_ids": []
+    },
+    {
+      "shelf": "tibet",
+      "work_id": "w4546",
+      "title_zh": "上师蒋巴噶玛达杰像",
+      "title_en": "Teacher Jampa Karma Dargyay",
+      "date_start": 1500,
+      "date_end": 1599,
+      "date_label": "约16世纪",
+      "region_ids": [
+        "tibet-broad"
+      ],
+      "display_museum_id": "walters",
+      "collection_museum_id": "walters",
+      "map_enabled": true,
+      "map_associations": [
+        {
+          "place_id": "tibet-broad",
+          "relationship": "regional_attribution",
+          "certainty": "regional_only"
+        }
+      ],
+      "primary_photo": "h4546",
+      "thumbnail_path": "https://images.mertonmuseum.com/museum-notes/himalayan-art/images/dec26/h4546-400-23e15e8b6c64.webp",
+      "chapter_ids": [],
+      "collection": "沃尔特斯艺术博物馆",
+      "search": "上师蒋巴噶玛达杰像 Teacher Jampa Karma Dargyay 54.3095 青铜嵌银与铜 沃尔特斯艺术博物馆 沃尔特斯艺术博物馆 西藏 西藏：具体地区未定",
+      "material": "金属",
+      "theme": "其他尊神与人物",
+      "reading_unit_ids": []
+    },
+    {
+      "shelf": "tibet",
+      "work_id": "w4639",
+      "title_zh": "四臂六字观音",
+      "title_en": "Multi-Armed Avalokiteshvara",
+      "date_start": 1500,
+      "date_end": 1625,
+      "date_label": "16世纪至17世纪初",
+      "region_ids": [
+        "tibet-broad"
+      ],
+      "display_museum_id": "walters",
+      "collection_museum_id": "walters",
+      "map_enabled": true,
+      "map_associations": [
+        {
+          "place_id": "tibet-broad",
+          "relationship": "regional_attribution",
+          "certainty": "regional_only"
+        }
+      ],
+      "primary_photo": "h4639",
+      "thumbnail_path": "https://images.mertonmuseum.com/museum-notes/himalayan-art/images/dec26/h4639-400-e7e382b51081-v2.webp",
+      "chapter_ids": [],
+      "collection": "沃尔特斯艺术博物馆",
+      "search": "四臂六字观音 Multi-Armed Avalokiteshvara 54.3100 鎏金铜合金、彩绘与半宝石 沃尔特斯艺术博物馆 沃尔特斯艺术博物馆 西藏 西藏：具体地区未定",
+      "material": "金属",
+      "theme": "观音",
+      "reading_unit_ids": []
+    },
+    {
+      "shelf": "nepal",
+      "work_id": "w4548",
+      "title_zh": "六臂持世佛母",
+      "title_en": "Vasudhara",
+      "date_start": 1500,
+      "date_end": 1599,
+      "date_label": "16世纪",
+      "region_ids": [
+        "nepal-broad"
+      ],
+      "display_museum_id": "walters",
+      "collection_museum_id": null,
+      "map_enabled": true,
+      "map_associations": [
+        {
+          "place_id": "nepal-broad",
+          "relationship": "regional_attribution",
+          "certainty": "regional_only"
+        }
+      ],
+      "primary_photo": "h4548",
+      "thumbnail_path": "https://images.mertonmuseum.com/museum-notes/himalayan-art/images/dec26/h4548-400-5327c6f195a8.webp",
+      "chapter_ids": [],
+      "collection": "约翰与贝尔特·福特承诺捐赠 · 在沃尔特斯艺术博物馆展出",
+      "search": "六臂持世佛母 Vasudhara F.156 鎏金铜合金，残留彩绘 约翰与贝尔特·福特承诺捐赠 沃尔特斯艺术博物馆 尼泊尔 尼泊尔：具体地区未定",
+      "material": "金属",
+      "theme": "佛",
+      "reading_unit_ids": []
+    },
+    {
+      "shelf": "nepal",
+      "work_id": "w4554",
+      "title_zh": "西尼泊尔度母",
+      "title_en": "Tara",
+      "date_start": 1300,
+      "date_end": 1300,
+      "date_label": "约1300年",
+      "region_ids": [
+        "nepal-broad"
+      ],
+      "display_museum_id": "walters",
+      "collection_museum_id": "walters",
+      "map_enabled": true,
+      "map_associations": [
+        {
+          "place_id": "nepal-broad",
+          "relationship": "regional_attribution",
+          "certainty": "regional_only"
+        }
+      ],
+      "primary_photo": "h4554",
+      "thumbnail_path": "https://images.mertonmuseum.com/museum-notes/himalayan-art/images/dec26/h4554-400-cb5fd4985873.webp",
+      "chapter_ids": [],
+      "collection": "沃尔特斯艺术博物馆",
+      "search": "西尼泊尔度母 Tara 54.3012 鎏金铜合金、绿松石与残彩 沃尔特斯艺术博物馆 沃尔特斯艺术博物馆 尼泊尔西部 尼泊尔：具体地区未定",
+      "material": "金属",
+      "theme": "其他尊神与人物",
+      "reading_unit_ids": []
+    },
+    {
+      "shelf": "ritual",
+      "work_id": "w4562",
+      "title_zh": "怖畏湿婆头像",
+      "title_en": "Head of Bhairava",
+      "date_start": 1375,
+      "date_end": 1499,
+      "date_label": "14世纪末至15世纪",
+      "region_ids": [
+        "nepal-broad"
+      ],
+      "display_museum_id": "walters",
+      "collection_museum_id": "walters",
+      "map_enabled": true,
+      "map_associations": [
+        {
+          "place_id": "nepal-broad",
+          "relationship": "regional_attribution",
+          "certainty": "regional_only"
+        }
+      ],
+      "primary_photo": "h4562",
+      "thumbnail_path": "https://images.mertonmuseum.com/museum-notes/himalayan-art/images/dec26/h4562-400-f32c1a8cd41a.webp",
+      "chapter_ids": [],
+      "collection": "沃尔特斯艺术博物馆",
+      "search": "怖畏湿婆头像 Head of Bhairava 61.359 彩绘木雕 沃尔特斯艺术博物馆 沃尔特斯艺术博物馆 尼泊尔 尼泊尔：具体地区未定",
+      "material": "木",
+      "theme": "器物与供养",
+      "reading_unit_ids": []
+    },
+    {
+      "shelf": "painting",
+      "work_id": "w4564",
+      "title_zh": "大威德金刚与明妃唐卡",
+      "title_en": "Vajrabhairava with Vajravetali",
+      "date_start": 1700,
+      "date_end": 1799,
+      "date_label": "18世纪",
+      "region_ids": [
+        "tibet-broad"
+      ],
+      "display_museum_id": "walters",
+      "collection_museum_id": "walters",
+      "map_enabled": true,
+      "map_associations": [
+        {
+          "place_id": "tibet-broad",
+          "relationship": "regional_attribution",
+          "certainty": "regional_only"
+        }
+      ],
+      "primary_photo": "h4564",
+      "thumbnail_path": "https://images.mertonmuseum.com/museum-notes/himalayan-art/images/dec26/h4564-400-4612dd6caa3b.webp",
+      "chapter_ids": [],
+      "collection": "沃尔特斯艺术博物馆",
+      "search": "大威德金刚与明妃唐卡 Vajrabhairava with Vajravetali 35.293 棉布不透明水彩 沃尔特斯艺术博物馆 沃尔特斯艺术博物馆 西藏 西藏：具体地区未定",
+      "material": "绘画与织物",
+      "theme": "绘画与传承",
+      "reading_unit_ids": []
+    },
+    {
+      "shelf": "tibet",
+      "work_id": "w4584",
+      "title_zh": "胜乐金刚与金刚亥母",
+      "title_en": "Chakrasamvara Embracing Vajravarahi",
+      "date_start": 1000,
+      "date_end": 1099,
+      "date_label": "11世纪",
+      "region_ids": [
+        "tibet-broad",
+        "pala-bihar"
+      ],
+      "display_museum_id": "walters",
+      "collection_museum_id": "walters",
+      "map_enabled": true,
+      "map_associations": [
+        {
+          "place_id": "tibet-broad",
+          "relationship": "candidate_origin",
+          "certainty": "candidate"
+        },
+        {
+          "place_id": "pala-bihar",
+          "relationship": "candidate_origin",
+          "certainty": "candidate"
+        }
+      ],
+      "primary_photo": "h4584",
+      "thumbnail_path": "https://images.mertonmuseum.com/museum-notes/himalayan-art/images/dec26/h4584-400-d1cafa1a6ca7.webp",
+      "chapter_ids": [],
+      "collection": "沃尔特斯艺术博物馆",
+      "search": "胜乐金刚与金刚亥母 Chakrasamvara Embracing Vajravarahi 25.269 千枚岩，局部鎏金 沃尔特斯艺术博物馆 沃尔特斯艺术博物馆 西藏或印度比哈尔 西藏：具体地区未定 帕拉比哈尔",
+      "material": "其他／未详",
+      "theme": "本尊与护法",
+      "reading_unit_ids": []
+    },
+    {
+      "shelf": "nepal",
+      "work_id": "w4588",
+      "title_zh": "度母坐像",
+      "title_en": "Tara",
+      "date_start": 1000,
+      "date_end": 1099,
+      "date_label": "11世纪",
+      "region_ids": [
+        "kathmandu-valley"
+      ],
+      "display_museum_id": "walters",
+      "collection_museum_id": null,
+      "map_enabled": true,
+      "map_associations": [
+        {
+          "place_id": "kathmandu-valley",
+          "relationship": "regional_attribution",
+          "certainty": "regional_only"
+        }
+      ],
+      "primary_photo": "h4588",
+      "thumbnail_path": "https://images.mertonmuseum.com/museum-notes/himalayan-art/images/dec26/h4588-400-60368f08daf7.webp",
+      "chapter_ids": [],
+      "collection": "约翰与贝尔特·福特承诺捐赠 · 在沃尔特斯艺术博物馆展出",
+      "search": "度母坐像 Tara F.158 鎏金铜合金 约翰与贝尔特·福特承诺捐赠 沃尔特斯艺术博物馆 尼泊尔加德满都山谷 尼泊尔／加德满都山谷传统",
+      "material": "金属",
+      "theme": "其他尊神与人物",
+      "reading_unit_ids": []
+    },
+    {
+      "shelf": "ritual",
+      "work_id": "w4595",
+      "title_zh": "触地印佛供养牌",
+      "title_en": "Buddhist Votive Tablet",
+      "date_start": 1000,
+      "date_end": 1099,
+      "date_label": "11世纪",
+      "region_ids": [
+        "pala-bihar",
+        "tibet-broad"
+      ],
+      "display_museum_id": "walters",
+      "collection_museum_id": "walters",
+      "map_enabled": true,
+      "map_associations": [
+        {
+          "place_id": "pala-bihar",
+          "relationship": "candidate_origin",
+          "certainty": "candidate"
+        },
+        {
+          "place_id": "tibet-broad",
+          "relationship": "candidate_origin",
+          "certainty": "candidate"
+        }
+      ],
+      "primary_photo": "h4595",
+      "thumbnail_path": "https://images.mertonmuseum.com/museum-notes/himalayan-art/images/dec26/h4595-400-55efa912b172.webp",
+      "chapter_ids": [],
+      "collection": "沃尔特斯艺术博物馆",
+      "search": "触地印佛供养牌 Buddhist Votive Tablet 54.3075 铜合金 沃尔特斯艺术博物馆 沃尔特斯艺术博物馆 印度比哈尔或西藏 帕拉比哈尔 西藏：具体地区未定",
+      "material": "金属",
+      "theme": "器物与供养",
+      "reading_unit_ids": []
+    },
+    {
+      "shelf": "tibet",
+      "work_id": "w4600",
+      "title_zh": "阿閦佛坐像",
+      "title_en": "Buddha Akshobhya",
+      "date_start": 1200,
+      "date_end": 1200,
+      "date_label": "约1200年",
+      "region_ids": [
+        "tibet-broad"
+      ],
+      "display_museum_id": "walters",
+      "collection_museum_id": "walters",
+      "map_enabled": true,
+      "map_associations": [
+        {
+          "place_id": "tibet-broad",
+          "relationship": "regional_attribution",
+          "certainty": "regional_only"
+        }
+      ],
+      "primary_photo": "h4600",
+      "thumbnail_path": "https://images.mertonmuseum.com/museum-notes/himalayan-art/images/dec26/h4600-400-7f2d846ce802.webp",
+      "chapter_ids": [],
+      "collection": "沃尔特斯艺术博物馆",
+      "search": "阿閦佛坐像 Buddha Akshobhya 54.3094 铜合金、彩绘与绿松石 沃尔特斯艺术博物馆 沃尔特斯艺术博物馆 西藏 西藏：具体地区未定",
+      "material": "金属",
+      "theme": "佛",
+      "reading_unit_ids": []
+    },
+    {
+      "shelf": "ritual",
+      "work_id": "w4611",
+      "title_zh": "金刚杵",
+      "title_en": "Vajra",
+      "date_start": 1600,
+      "date_end": 1799,
+      "date_label": "17—18世纪",
+      "region_ids": [
+        "tibet-broad"
+      ],
+      "display_museum_id": "walters",
+      "collection_museum_id": "walters",
+      "map_enabled": true,
+      "map_associations": [
+        {
+          "place_id": "tibet-broad",
+          "relationship": "regional_attribution",
+          "certainty": "regional_only"
+        }
+      ],
+      "primary_photo": "h4611",
+      "thumbnail_path": "https://images.mertonmuseum.com/museum-notes/himalayan-art/images/dec26/h4611-400-3d317579638e.webp",
+      "chapter_ids": [],
+      "collection": "沃尔特斯艺术博物馆",
+      "search": "金刚杵 Vajra 54.3104 铜合金与铁 沃尔特斯艺术博物馆 沃尔特斯艺术博物馆 西藏 西藏：具体地区未定",
+      "material": "金属",
+      "theme": "器物与供养",
+      "reading_unit_ids": []
+    },
+    {
+      "shelf": "ritual",
+      "work_id": "w4613",
+      "title_zh": "金刚铃",
+      "title_en": "Ritual Bell",
+      "date_start": 1600,
+      "date_end": 1799,
+      "date_label": "17—18世纪",
+      "region_ids": [
+        "tibet-broad"
+      ],
+      "display_museum_id": "walters",
+      "collection_museum_id": "walters",
+      "map_enabled": true,
+      "map_associations": [
+        {
+          "place_id": "tibet-broad",
+          "relationship": "regional_attribution",
+          "certainty": "regional_only"
+        }
+      ],
+      "primary_photo": "h4613",
+      "thumbnail_path": "https://images.mertonmuseum.com/museum-notes/himalayan-art/images/dec26/h4613-400-a7081ba6afbe.webp",
+      "chapter_ids": [],
+      "collection": "沃尔特斯艺术博物馆",
+      "search": "金刚铃 Ritual Bell 54.3105 铜合金、铁、皮革、丝与玻璃 沃尔特斯艺术博物馆 沃尔特斯艺术博物馆 西藏 西藏：具体地区未定",
+      "material": "金属",
+      "theme": "器物与供养",
+      "reading_unit_ids": []
+    },
+    {
+      "shelf": "tibet",
+      "work_id": "w4615",
+      "title_zh": "护田神",
+      "title_en": "Protector Deity Kshetrapala",
+      "date_start": 1400,
+      "date_end": 1499,
+      "date_label": "15世纪",
+      "region_ids": [
+        "tibet-broad"
+      ],
+      "display_museum_id": "walters",
+      "collection_museum_id": "walters",
+      "map_enabled": true,
+      "map_associations": [
+        {
+          "place_id": "tibet-broad",
+          "relationship": "regional_attribution",
+          "certainty": "regional_only"
+        }
+      ],
+      "primary_photo": "h4615",
+      "thumbnail_path": "https://images.mertonmuseum.com/museum-notes/himalayan-art/images/dec26/h4615-400-34d23cb3e03d.webp",
+      "chapter_ids": [],
+      "collection": "沃尔特斯艺术博物馆",
+      "search": "护田神 Protector Deity Kshetrapala 54.3091 鎏金铜合金，残留彩绘 沃尔特斯艺术博物馆 沃尔特斯艺术博物馆 西藏 西藏：具体地区未定",
+      "material": "金属",
+      "theme": "其他尊神与人物",
+      "reading_unit_ids": []
+    },
+    {
+      "shelf": "ritual",
+      "work_id": "w4619",
+      "title_zh": "仪式曲刀",
+      "title_en": "Curved Ritual Knife",
+      "date_start": 1600,
+      "date_end": 1799,
+      "date_label": "17—18世纪",
+      "region_ids": [
+        "tibet-broad"
+      ],
+      "display_museum_id": "walters",
+      "collection_museum_id": "walters",
+      "map_enabled": true,
+      "map_associations": [
+        {
+          "place_id": "tibet-broad",
+          "relationship": "regional_attribution",
+          "certainty": "regional_only"
+        }
+      ],
+      "primary_photo": "h4619",
+      "thumbnail_path": "https://images.mertonmuseum.com/museum-notes/himalayan-art/images/dec26/h4619-400-a7f3f8397411.webp",
+      "chapter_ids": [],
+      "collection": "沃尔特斯艺术博物馆",
+      "search": "仪式曲刀 Curved Ritual Knife 54.3106 鎏金铜合金与铁 沃尔特斯艺术博物馆 沃尔特斯艺术博物馆 西藏 西藏：具体地区未定",
+      "material": "金属",
+      "theme": "器物与供养",
+      "reading_unit_ids": []
+    },
+    {
+      "shelf": "nepal",
+      "work_id": "w4621",
+      "title_zh": "密教女尊",
+      "title_en": "Tantric Goddess",
+      "date_start": 1300,
+      "date_end": 1399,
+      "date_label": "14世纪",
+      "region_ids": [
+        "nepal-broad"
+      ],
+      "display_museum_id": "walters",
+      "collection_museum_id": null,
+      "map_enabled": true,
+      "map_associations": [
+        {
+          "place_id": "nepal-broad",
+          "relationship": "regional_attribution",
+          "certainty": "regional_only"
+        }
+      ],
+      "primary_photo": "h4621",
+      "thumbnail_path": "https://images.mertonmuseum.com/museum-notes/himalayan-art/images/dec26/h4621-400-08034e6e0fa2.webp",
+      "chapter_ids": [],
+      "collection": "约翰与贝尔特·福特承诺捐赠 · 在沃尔特斯艺术博物馆展出",
+      "search": "密教女尊 Tantric Goddess F.179 铜合金，残留鎏金与彩绘 约翰与贝尔特·福特承诺捐赠 沃尔特斯艺术博物馆 尼泊尔 尼泊尔：具体地区未定",
+      "material": "金属",
+      "theme": "其他尊神与人物",
+      "reading_unit_ids": []
+    },
+    {
+      "shelf": "ritual",
+      "work_id": "w4623",
+      "title_zh": "颅形供杯",
+      "title_en": "Vessel in the Form of a Skull Cup",
+      "date_start": 1404,
+      "date_end": 1404,
+      "date_label": "1404年",
+      "region_ids": [
+        "nepal-broad"
+      ],
+      "display_museum_id": "walters",
+      "collection_museum_id": "walters",
+      "map_enabled": true,
+      "map_associations": [
+        {
+          "place_id": "nepal-broad",
+          "relationship": "regional_attribution",
+          "certainty": "regional_only"
+        }
+      ],
+      "primary_photo": "h4623",
+      "thumbnail_path": "https://images.mertonmuseum.com/museum-notes/himalayan-art/images/dec26/h4623-400-1e2822bcd4fc.webp",
+      "chapter_ids": [],
+      "collection": "沃尔特斯艺术博物馆",
+      "search": "颅形供杯 Vessel in the Form of a Skull Cup 54.3107 铜合金 沃尔特斯艺术博物馆 沃尔特斯艺术博物馆 尼泊尔 尼泊尔：具体地区未定",
+      "material": "金属",
+      "theme": "器物与供养",
+      "reading_unit_ids": []
+    },
+    {
+      "shelf": "ritual",
+      "work_id": "w4636",
+      "title_zh": "仪式金刚橛",
+      "title_en": "Ritual Dagger",
+      "date_start": 1500,
+      "date_end": 1599,
+      "date_label": "16世纪",
+      "region_ids": [
+        "tibet-broad"
+      ],
+      "display_museum_id": "walters",
+      "collection_museum_id": "walters",
+      "map_enabled": true,
+      "map_associations": [
+        {
+          "place_id": "tibet-broad",
+          "relationship": "regional_attribution",
+          "certainty": "regional_only"
+        }
+      ],
+      "primary_photo": "h4636",
+      "thumbnail_path": "https://images.mertonmuseum.com/museum-notes/himalayan-art/images/dec26/h4636-400-10c2b5fdf161.webp",
+      "chapter_ids": [],
+      "collection": "沃尔特斯艺术博物馆",
+      "search": "仪式金刚橛 Ritual Dagger 52.311 钢、银、金与铜 沃尔特斯艺术博物馆 沃尔特斯艺术博物馆 西藏 西藏：具体地区未定",
+      "material": "金属",
+      "theme": "器物与供养",
+      "reading_unit_ids": []
+    },
+    {
+      "shelf": "court",
+      "work_id": "w4641",
+      "title_zh": "无量寿佛坐像",
+      "title_en": "Amitayus",
+      "date_start": 1700,
+      "date_end": 1799,
+      "date_label": "18世纪",
+      "region_ids": [
+        "china-court"
+      ],
+      "display_museum_id": "walters",
+      "collection_museum_id": "walters",
+      "map_enabled": true,
+      "map_associations": [
+        {
+          "place_id": "china-court",
+          "relationship": "regional_attribution",
+          "certainty": "regional_only"
+        }
+      ],
+      "primary_photo": "h4641",
+      "thumbnail_path": "https://images.mertonmuseum.com/museum-notes/himalayan-art/images/dec26/h4641-400-c6f801244f9c.webp",
+      "chapter_ids": [],
+      "collection": "沃尔特斯艺术博物馆",
+      "search": "无量寿佛坐像 Amitayus 54.1637 鎏金铜合金、青金石、绿松石、珊瑚、彩绘与树脂 沃尔特斯艺术博物馆 沃尔特斯艺术博物馆 中国 中国宫廷：具体工坊未定",
+      "material": "金属",
+      "theme": "佛",
+      "reading_unit_ids": []
+    },
+    {
+      "shelf": "tibet",
+      "work_id": "w4643",
+      "title_zh": "宗喀巴坐像",
+      "title_en": "Seated Tsong-kha-pa",
+      "date_start": 1700,
+      "date_end": 1799,
+      "date_label": "18世纪",
+      "region_ids": [
+        "tibet-broad"
+      ],
+      "display_museum_id": "walters",
+      "collection_museum_id": "walters",
+      "map_enabled": true,
+      "map_associations": [
+        {
+          "place_id": "tibet-broad",
+          "relationship": "regional_attribution",
+          "certainty": "regional_only"
+        }
+      ],
+      "primary_photo": "h4643",
+      "thumbnail_path": "https://images.mertonmuseum.com/museum-notes/himalayan-art/images/dec26/h4643-400-4d53df89f330.webp",
+      "chapter_ids": [],
+      "collection": "沃尔特斯艺术博物馆",
+      "search": "宗喀巴坐像 Seated Tsong-kha-pa 54.2606 鎏金铜合金 沃尔特斯艺术博物馆 沃尔特斯艺术博物馆 西藏 西藏：具体地区未定",
+      "material": "金属",
+      "theme": "其他尊神与人物",
+      "reading_unit_ids": []
+    },
+    {
+      "shelf": "painting",
+      "work_id": "w4652",
+      "title_zh": "大威德金刚与明妃贴绣",
+      "title_en": "Yamantaka Vajrabhairava and Consort Vajravetali",
+      "date_start": 1700,
+      "date_end": 1799,
+      "date_label": "18世纪",
+      "region_ids": [
+        "sino-tibetan-style"
+      ],
+      "display_museum_id": "cleveland",
+      "collection_museum_id": "cleveland",
+      "map_enabled": true,
+      "map_associations": [
+        {
+          "place_id": "sino-tibetan-style",
+          "relationship": "regional_attribution",
+          "certainty": "regional_only"
+        }
+      ],
+      "primary_photo": "h4652",
+      "thumbnail_path": "https://images.mertonmuseum.com/museum-notes/himalayan-art/images/dec26/h4652-400-11ebf0562f34.webp",
+      "chapter_ids": [],
+      "collection": "克利夫兰美术馆",
+      "search": "大威德金刚与明妃贴绣 Yamantaka Vajrabhairava and Consort Vajravetali 1918.548 丝绸贴绣、纸、金属线、毛发与墨 克利夫兰美术馆 克利夫兰美术馆 中国东南部，为西藏施主制作 汉藏艺术联系（制作地未定）",
+      "material": "绘画与织物",
+      "theme": "本尊与护法",
+      "reading_unit_ids": []
+    },
+    {
+      "shelf": "painting",
+      "work_id": "w4656",
+      "title_zh": "无我佛母二十三尊曼荼罗",
+      "title_en": "Twenty-three Deity Nairatma Mandala",
+      "date_start": 1375,
+      "date_end": 1375,
+      "date_label": "约1375年",
+      "region_ids": [
+        "central-tibet"
+      ],
+      "display_museum_id": "cleveland",
+      "collection_museum_id": "cleveland",
+      "map_enabled": true,
+      "map_associations": [
+        {
+          "place_id": "central-tibet",
+          "relationship": "regional_attribution",
+          "certainty": "regional_only"
+        }
+      ],
+      "primary_photo": "h4657",
+      "thumbnail_path": "https://images.mertonmuseum.com/museum-notes/himalayan-art/images/dec26/h4657-400-0b5204e2017a.webp",
+      "chapter_ids": [],
+      "collection": "克利夫兰美术馆",
+      "search": "无我佛母二十三尊曼荼罗 Twenty-three Deity Nairatma Mandala 1993.4 布本胶彩、墨与金 克利夫兰美术馆 克利夫兰美术馆 西藏中部 西藏中部",
+      "material": "绘画与织物",
+      "theme": "绘画与传承",
+      "reading_unit_ids": []
+    },
+    {
+      "shelf": "nepal",
+      "work_id": "w4551",
+      "title_zh": "高莲座四臂观音",
+      "title_en": "Bodhisattva Avalokiteshvara",
+      "date_start": 1300,
+      "date_end": 1300,
+      "date_label": "约1300年",
+      "region_ids": [
+        "nepal-broad",
+        "tibet-broad"
+      ],
+      "display_museum_id": "walters",
+      "collection_museum_id": "walters",
+      "map_enabled": true,
+      "map_associations": [
+        {
+          "place_id": "nepal-broad",
+          "relationship": "candidate_origin",
+          "certainty": "candidate"
+        },
+        {
+          "place_id": "tibet-broad",
+          "relationship": "candidate_origin",
+          "certainty": "candidate"
+        }
+      ],
+      "primary_photo": "h4551",
+      "thumbnail_path": "https://images.mertonmuseum.com/museum-notes/himalayan-art/images/dec26/h4551-400-5d022ba0561c.webp",
+      "chapter_ids": [],
+      "collection": "沃尔特斯艺术博物馆",
+      "search": "高莲座四臂观音 Bodhisattva Avalokiteshvara 54.3010 鎏金青铜，带彩 沃尔特斯艺术博物馆 沃尔特斯艺术博物馆 尼泊尔或西藏 尼泊尔：具体地区未定 西藏：具体地区未定",
       "material": "金属",
       "theme": "观音",
       "reading_unit_ids": []
@@ -4296,6 +4885,22 @@
   ],
   "external_works": {
     "w1486": "../yongle-xuande/#w1486",
+    "w1476": "../pala-stone/#w1476",
+    "w1488": "../pala-stone/#w1488",
+    "w1508": "../pala-stone/#w1508",
+    "w1510": "../pala-stone/#w1510",
+    "w1522": "../pala-stone/#w1522",
+    "w1524": "../pala-stone/#w1524",
+    "w1579": "../pala-stone/#w1579",
+    "w1581": "../pala-stone/#w1581",
+    "w1649": "../pala-stone/#w1649",
+    "w1651": "../pala-stone/#w1651",
+    "w1662": "../pala-stone/#w1662",
+    "w1698": "../pala-stone/#w1698",
+    "w1709": "../pala-stone/#w1709",
+    "sama-08": "../pala-stone/#sama-08",
+    "w4558": "../pala-stone/#w4558",
+    "w4591": "../pala-stone/#w4591",
     "w1514": "../yongle-xuande/#w1486"
   },
   "units": [

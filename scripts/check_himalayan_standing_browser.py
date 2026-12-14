@@ -24,16 +24,17 @@ with sync_playwright() as p:
   assert page.locator('#large-photo').get_attribute('src').endswith(href.lstrip('../')) or page.locator('#large-photo').get_attribute('src')==href
   page.locator('#zoom-toggle').click();expect(page.locator('#zoom-toggle')).to_have_attribute('aria-pressed','true');page.keyboard.press('Escape');expect(page.locator('#art-lightbox')).to_be_hidden();expect(link).to_be_focused()
  for width in [1440,820,390]:
-  page.set_viewport_size({'width':width,'height':1000 if width>650 else 844});page.goto(url+'bronzes/',wait_until='networkidle');decode('.hb-cover img');overflow();shot(f'new-{width}-hero')
-  expect(page.locator('.hb-grid .hb-work')).to_have_count(len(selection['main']));expect(page.locator('.hb-grid .hb-work')).to_have_count(8)
-  assert not page.locator('#w1530').count();assert not page.locator('#places').count()
-  page.locator('#collection').scroll_into_view_if_needed();decode('.hb-grid img');page.wait_for_timeout(200);shot(f'new-{width}-collection');overflow()
-  for im in page.locator('.hb-grid img').all():
-   r=im.evaluate('(im)=>({w:im.clientWidth,h:im.clientHeight,nw:im.naturalWidth,nh:im.naturalHeight,fit:getComputedStyle(im).objectFit})')
-   assert r['nw']>0 and abs(r['w']/r['h']-r['nw']/r['nh'])<.02,r
-  light(page.locator('#w1544 [data-photo]'))
-  page.locator('#w1705').scroll_into_view_if_needed();shot(f'new-{width}-xuzhou');page.locator('#w1552').scroll_into_view_if_needed();shot(f'new-{width}-manjushri');overflow()
-  page.locator('#complete-collection').scroll_into_view_if_needed();overflow()
+  page.set_viewport_size({'width':width,'height':1000 if width>650 else 844})
+  page.goto(url+'bronzes/');page.wait_for_url('**/#pick-sculpture')
+  decode('#pick-sculpture img')
+  assert page.locator('#pick-sculpture article:visible').count()==12
+  assert all(page.locator('#pick-sculpture [data-choice="'+row['work_id']+'"]').count() for row in selection['main'])
+  for mode,n in [('mixed',6),('painting',8),('ritual',6),('sculpture',12)]:
+   page.locator('[data-select='+mode+']').click()
+   expect(page.locator('.ha-pick-set:visible article')).to_have_count(n)
+   assert page.locator('.ha-pick-set:visible img').evaluate_all('els=>els.every(el=>getComputedStyle(el).objectFit==="contain")')
+   overflow()
+  shot(f'new-{width}-collection')
   for wid in ['w3913','w3919','w1544','w1565','w1587','w1552']:
    page.goto(url+wid+'/');decode('main > .ha-figure img');overflow()
    page.locator('#labels summary').click();decode('#labels img');light(page.locator('#labels [data-photo]').first)
@@ -41,7 +42,7 @@ with sync_playwright() as p:
    if wid in ['w3913','w1587','w1552']:
     page.locator('.ha-details').scroll_into_view_if_needed();shot(f'{wid}-{width}-details')
   # Large results in each map mode, then back/reset and an intersection.
-  def home(query):page.goto(url+query);page.wait_for_selector('.ha-filters:not([hidden])')
+  def home(query):page.goto(url+query);page.wait_for_selector('.ha-filters:not([hidden])',state='attached')
   for query,expected in [
    ('?region=nepal#places',[w for w in nav['works'] if any(r in ['kathmandu-valley','nepal-broad'] for r in w['region_ids'])]),
    ('?museum=cleveland#places',[w for w in nav['works'] if w['display_museum_id']=='cleveland']),
@@ -53,20 +54,22 @@ with sync_playwright() as p:
    if query.startswith('?museum'):page.locator('#ha-map-result').scroll_into_view_if_needed();shot(f'map-{width}-expanded')
    page.select_option('#ha-museum','oberlin');expect(page.locator('#ha-show-all')).to_have_attribute('aria-expanded','false')
    page.go_back();expect(page.locator('#ha-matches > a')).to_have_count(8)
-   page.locator('[data-reset]').first.click();expect(page.locator('#ha-map-result')).to_be_hidden();overflow()
+   page.locator('#places [data-reset]').first.click();expect(page.locator('#ha-map-result')).to_be_hidden();overflow()
   for query in ['?museum=oberlin&view=museums#places','?collection=oberlin&view=collections#places']:
    home(query);expect(page.locator('#ha-matches > a')).to_have_count(2);expect(page.locator('#ha-show-all')).to_be_hidden()
    assert set(page.locator('#ha-matches > a').evaluate_all('xs=>xs.map(x=>x.getAttribute("href"))'))=={'w3913/','w3919/'}
   for region,wid in [('guge','w3913'),('kathmandu-valley','w3919')]:
    home('?region='+region+'&museum=oberlin#places');expect(page.locator('#ha-matches > a')).to_have_count(1);expect(page.locator('#ha-matches > a')).to_have_attribute('href',wid+'/')
   home('?work=w1705#places');expect(page.locator('#ha-count')).to_contain_text('1 /');assert not next(w for w in nav['works'] if w['work_id']=='w1705')['collection_museum_id']
-  home('');page.locator('#topic-studies').scroll_into_view_if_needed();decode('#topic-studies img');shot(f'topic-entrance-{width}');overflow()
-  page.locator('#topic-studies a[href="bronzes/"]').click();assert page.url.endswith('/bronzes/')
+  home('');page.locator('[data-select=sculpture]').click()
   for row in selection['main']:
-   link=page.locator('#'+row['work_id']+' .hb-detail-link');href=link.get_attribute('href');link.click();assert page.url.endswith(href.lstrip('../'));page.go_back();assert '/bronzes/' in page.url
+   href=row['work_id']+'/'
+   link=page.locator('#pick-sculpture a[href="'+href+'"]')
+   link.click();page.wait_for_url('**/'+href)
+   page.locator('a[href="../#pick-sculpture"]').click();page.wait_for_url('**/#pick-sculpture')
   page.goto(url+'u25/');assert 'h3940' in page.locator('main > .ha-figure img').get_attribute('src');overflow()
  for old in ['favorites','bodhisattvas']:
   assert page.request.get(url+old+'/').status==404,old
  assert not errors,errors;assert not bad,bad
  b.close()
-server.shutdown();print('PASS: desktop/tablet/390px, eight equal works, labels/original zoom/focus, all map modes and complete result sets, filter reset/back, Oberlin linked regions, stable objects, retired URLs return 404; no console or image errors.')
+server.shutdown();print('PASS: desktop/tablet/390px, three selections and legacy links, labels/original zoom/focus, all map modes and complete result sets, filter reset/back, Oberlin linked regions, stable objects, retired URLs return 404; no console or image errors.')

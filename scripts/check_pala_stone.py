@@ -52,14 +52,21 @@ def main():
  assert not bad,bad
  module=load('research-modules')['large-pala-guanyin']
  home=(BASE/'index.html').read_text()
- assert home.count('class="ps-work"')==23 and home.count('class="ps-work-details"')==23
+ authority=json.loads((ROOT/'museum-notes/himalayan-art/data/works.json').read_text())
+ migrated=[w for w in authority if w.get('catalogue_home')=='pala-stone' and w['work_id'] not in by]
+ assert len(migrated)==7 and sum(w['pala_category']=='bronzes' for w in migrated)==5
+ assert 'id="bronzes"' in home and all('id="'+w['work_id']+'"' in home for w in migrated)
+ assert home.count('class="ps-work"')==30 and home.count('class="ps-work-details"')==30
+ assert all(item['url'] in home and item['url'] in (BASE/'p3308/index.html').read_text() for item in load('revisit').values())
  assert load('display')['comparison_only']==['p3288']
  assert 'id="p3288"' not in home and 'id="p3288"' not in (BASE/'atlas/index.html').read_text()
  assert 'id="p3310"' in home and 'id="p3276"' in home
  assert '/pala-stone/p3288/' in (BASE/'compare/index.html').read_text()
  assert 'id="record"' in (BASE/'p3288/index.html').read_text()
  order=load('display')['order'];assert order[:6]==['w1510','w1698','w1579','w1649','w1488','w1662']
- assert order==[w['id'] for w in load('atlas-index')]==re.findall(r'<article class="ps-work" id="([^"]+)"',home)
+ assert order==[w['id'] for w in load('atlas-index')][:len(order)]
+ assert set(w['id'] for w in load('atlas-index'))==set(order)|{w['work_id'] for w in migrated}
+ assert [w['id'] for w in load('atlas-index')]==re.findall(r'<article class="ps-work" id="([^"]+)"',home)
  assert [by[k]['religion'] for k in order]==['佛教']*15+['印度教']*8
  assert set(order)==set(by)-{'p3288'}
  assert 'ps-chapter"' not in home and '从五条线索进入' not in home
@@ -104,7 +111,7 @@ def main():
  for place in load('history-places'):
   assert set(place['works'])<=set(by) and place['source'] in sources and place['coordinate_source'] in sources
  timeline=Page((BASE/'guide/index.html').read_text())
- assert (BASE/'guide/index.html').read_text().count('data-time-work=')==24
- print(f'PASS {len(pages)} pages, 23 gallery works + 1 historical comparison, 48 mapped source photos, 12 venues, 9 shared identities; all internal links and source anchors.')
+ assert (BASE/'guide/index.html').read_text().count('data-time-work=')==len(by)+len(migrated)
+ print(f'PASS {len(pages)} pages, 30 gallery works + 1 historical comparison, 48 stone source photos, 12 venues, 16 shared identities; all internal links and source anchors.')
  print('Museum counts:',Counter(w['viewing_museum_id'] for w in load('atlas-index')))
 if __name__=='__main__':main()

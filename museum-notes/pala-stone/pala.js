@@ -15,7 +15,7 @@
     for(let p=el;p;p=p.parentElement)if(p.tagName==='DETAILS')p.open=true;
     requestAnimationFrame(()=>el.scrollIntoView({block:'start'}));
   }
-  addEventListener('hashchange',openHash);if(location.hash)setTimeout(openHash,100);
+  addEventListener('hashchange',openHash);if(location.hash)openHash();
   // Native details work without scripting; deep links also reveal their contents.
   document.addEventListener('click',event=>{
     const a=event.target.closest('a[href]');if(!a||event.ctrlKey||event.metaKey||event.shiftKey||event.altKey)return;

@@ -57,6 +57,43 @@
   window.addEventListener('popstate',()=>{clearTimeout(timer);fromURL();});fromURL();
  }
  if(!$('#places'))return;
+ const pick = mode => {
+  const current=document.getElementById('pick-'+mode);
+  if(!current)return;
+  $$('.ha-pick-set').forEach(p=>p.hidden=p!==current);
+  $$('[data-select]').forEach(a=>{
+   if(a.dataset.select===mode)a.setAttribute('aria-current','true');
+   else a.removeAttribute('aria-current');
+  });
+ };
+ function revealSelection(){
+  const id=location.hash.slice(1);
+  if(id.startsWith('pick-')){
+   pick(id.slice(5));
+   $('#highlights').scrollIntoView({block:'start'});
+   return;
+  }
+  if(id==='highlights'||!id)pick('mixed');
+  const target=document.getElementById(id);
+  if(!target)return;
+  if(id==='catalogue')$('#ha-catalogue').open=true;
+  let el=target,changed=false;
+  while(el){
+   if(el.tagName==='DETAILS'&&!el.open){el.open=true;changed=true;}
+   el=el.parentElement;
+  }
+  if(changed)requestAnimationFrame(()=>target.scrollIntoView({block:'start'}));
+ }
+ pick('mixed');
+ $$('[data-select]').forEach(a=>a.addEventListener('click',e=>{
+  if(e.ctrlKey||e.metaKey||e.altKey||e.shiftKey)return;
+  e.preventDefault();
+  if(a.hash!==location.hash)history.pushState(null,'',a.hash);
+  pick(a.dataset.select);
+ }));
+ window.addEventListener('hashchange',revealSelection);
+ revealSelection();
+
  const script=document.currentScript || [...document.scripts].find(s=>s.src&&new URL(s.src).pathname.endsWith('/himalayan.js'));
  const dataURL=new URL('data/navigation.json',script.src);
  dataURL.search=new URL(script.src).search;
@@ -138,15 +175,34 @@
    const readings=data.units.filter(u=>u.works.some(k=>ids.has(k)));
    $('#ha-readings-result').innerHTML=readings.length?'<p>相关细读</p>'+readings.map(u=>`<a href="${es(u.id)}/">${es(u.title)} →</a>`).join(''):'';
    $$('.ha-record').forEach(el=>el.hidden=!ids.has(el.dataset.work));$('#ha-empty').hidden=selected.length!==0;
+   const quick=$('#ha-quick');
+   if(quick.value!==(state.q||''))quick.value=state.q||'';
+   const counter=$('#ha-hitcount');
+   counter.hidden=!active;
+   counter.textContent=selected.length+' / '+ws.length+' 条记录';
+   $$('.ha-subset').forEach(block=>block.hidden=!block.querySelector('.ha-record:not([hidden])'));
+   $$('.ha-shelf').forEach(shelf=>{
+    const count=shelf.querySelectorAll('.ha-record:not([hidden])').length;
+    shelf.hidden=count===0;
+    shelf.querySelector('summary small').textContent=count;
+    if(active && count && !state.work) shelf.open=true;
+    else if(!active && shelf.dataset.filtered==='1')shelf.open=false;
+    shelf.dataset.filtered=active?'1':'0';
+   });
+   const statues=$('#statues');
+   statues.hidden=!statues.querySelector('.ha-shelf:not([hidden])');
+   statues.querySelector('h3 small').textContent=statues.querySelectorAll('.ha-record:not([hidden])').length;
+   $('.ha-other').hidden=!$('.ha-other .ha-shelf:not([hidden])');
+
    $$('.ha-reading').forEach(el=>el.classList.toggle('ha-associated',active&&readings.some(u=>u.id===el.dataset.reading)));
   }
-  $$('.ha-controls,.ha-filters,.ha-map-work').forEach(el=>el.hidden=false);
+  $$('.ha-controls,.ha-filters,.ha-map-work,.ha-tools').forEach(el=>el.hidden=false);
   document.addEventListener('click',ev=>{
    const target=ev.target.closest('[data-region],[data-museum],[data-collection],[data-focus],[data-view],[data-reset]');if(!target)return;
    ev.preventDefault();
    if(target.hasAttribute('data-reset')){clearTimeout(timer);state={view:'regions'};writeURL();render();return;}
    if(target.dataset.view){change({view:target.dataset.view});return;}
-   if(target.dataset.focus){state={view:'regions',work:target.dataset.focus};if(groups.some(g=>g.extension&&g.members.some(p=>wb.get(state.work).region_ids.includes(p))))state.ext='1';writeURL();render();$('#places').scrollIntoView();return;}
+   if(target.dataset.focus){$('#ha-explore').open=true;state={view:'regions',work:target.dataset.focus};if(groups.some(g=>g.extension&&g.members.some(p=>wb.get(state.work).region_ids.includes(p))))state.ext='1';writeURL();render();$('#places').scrollIntoView();return;}
    if(target.dataset.region){change({region:target.dataset.region,work:'',view:'regions'});return;}
    if(target.dataset.museum){change({museum:target.dataset.museum,collection:'',work:'',view:'museums'});return;}
    if(target.dataset.collection)change({collection:target.dataset.collection,museum:'',work:'',view:'collections'});
@@ -157,10 +213,15 @@
   $('#ha-place').addEventListener('change',ev=>change({region:ev.target.value || parentGroup(state.region)?.id || '',work:'',view:'regions'}));
   for(const k of ['museum','period','material','theme'])$('#ha-'+k).addEventListener('change',ev=>change({[k]:ev.target.value,work:''}));
   $('#ha-search').addEventListener('input',ev=>{clearTimeout(timer);const q=ev.target.value;timer=setTimeout(()=>change({q,work:''}),180);});
+  $('#ha-quick').addEventListener('input',ev=>{
+   clearTimeout(timer);const q=ev.target.value;
+   timer=setTimeout(()=>{state={view:'regions',q};writeURL();render();},130);
+  });
   $('#ha-show-all').addEventListener('click',()=>{expanded=!expanded;render();if(!expanded)$('#ha-map-result').scrollIntoView({block:'start'});});
   $('#ha-open-catalogue').addEventListener('click',()=>$('#ha-catalogue').open=true);
-  const revealHash=()=>{if(location.hash&&$(location.hash)?.classList.contains('ha-record'))$('#ha-catalogue').open=true;};
+  const revealHash=()=>{if(document.getElementById(location.hash.slice(1))?.classList.contains('ha-record'))revealSelection();};
   window.addEventListener('popstate',()=>{clearTimeout(timer);fromURL();render();revealHash();});window.addEventListener('hashchange',revealHash);
   fromURL();render();revealHash();
+  if(location.hash==='#places')$('#places').scrollIntoView({block:'start'});
  }
 })();

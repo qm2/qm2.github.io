@@ -23,7 +23,7 @@ assert read('work_aliases')['w1514']=='w1486'
 assert not {'h1487','h1515','h1625','h1626','h1627','h1628','h1717','h1718'} & pb.keys()
 assert set(p.stem for p in (BASE/'images/originals').glob('*')) == {p['photo_id'] for p in photos if not p.get('remote_asset') and not p.get('remote_media')}
 assert all(not p['do_not_publish'] and p['public_asset'] for p in photos)
-allowed = {n for w in works for n in w['art_photos'] + w['detail_photos'] + w.get('public_label_photos',[]) + [w['primary_photo']]}
+allowed = {n for w in works for n in w['art_photos'] + w['detail_photos'] + w.get('retired_photos',[]) + w.get('public_label_photos',[]) + [w['primary_photo']]}
 assert allowed == pb.keys(), 'Only mapped artwork photos may be published'
 sources = {s['source_id'] for s in read('sources')}
 crops={c['crop_id']:c for c in read('photo_crops')}
@@ -52,7 +52,12 @@ for p in photos:
     if p.get('remote_media'):
         m=read('standing_media')[p['remote_media']]
         assert m['sha256']==p['sha256'] and m['original']==p['path']
-        assert [v['width'] for v in m['variants']]==sorted({min(x,p['width']) for x in [400,900,1600]})
+        if '/images/dec26/' in p['path']:
+            widths=[v['width'] for v in m['variants']]
+            assert widths==([400,p['width']] if p['default_use']=='primary' else [p['width']])
+            assert all(v['path'].startswith('https://images.mertonmuseum.com/') for v in m['variants'])
+            assert p['sha256'][:12] in p['path']
+        else:assert [v['width'] for v in m['variants']]==sorted({min(x,p['width']) for x in [400,900,1600]})
         assert all(abs(v['height']/v['width']-p['height']/p['width'])<.005 for v in m['variants'])
         continue
     if p.get('remote_asset'):
@@ -94,7 +99,20 @@ assert len(wb['w1692']['detail_photos']) == 4
 intro=read('introduction')
 home=(BASE/'index.html').read_text()
 assert all(p in home for p in intro['paragraphs']) and len(intro['paragraphs'])==3
-assert home.index('class="ha-cover"') < home.index('id="preface"') < home.index('id="places"')
+assert home.index('class="ha-front"') < home.index('id="highlights"') < home.index('id="catalogue"') < home.index('id="places"')
+shelves={w['work_id']:w['shelf'] for w in works if 'shelf' in w}
+assert len(shelves)==home.count('class="ha-record"')
+assert set(shelves)=={w['work_id'] for w in read('navigation')['works']}
+for w in works:
+    if w.get('catalogue_home')=='pala-stone':
+        assert w['work_id'] not in shelves
+        assert read('navigation')['external_works'][w['work_id']]=='../pala-stone/#'+w['work_id']
+    assert not set(w.get('retired_photos',[])).intersection(w['default_gallery_photos'])
+picks=read('selections')
+assert 10<=len(picks['sculpture'])<=15 and 5<=len(picks['painting'])<=10
+assert set(picks['mixed'])<=set(picks['sculpture']+picks['painting']+picks['ritual'])
+assert all(k in shelves for group in picks.values() for k in group)
+assert 'bronzes/' not in home and '#pick-sculpture' in (BASE/'bronzes/index.html').read_text()
 assert '曾缄译《六世达赖情歌六十六首》其一节选' in home
 assert '夏嘎巴' not in home
 assert ('id="recent-notes"' in home)==any(u.get('public',False) for u in read('updates'))
@@ -154,7 +172,7 @@ with tempfile.TemporaryDirectory(prefix='himalayan-growth-') as tmp:
     for n,d in [('works',ws),('photos',ps),('museums',museums),('places',places),('visits',fixture_visits),('updates',fixture_updates)]: save(n,d)
     build(fixture, integrate=False)
     nav=json.loads((fixture/'data/navigation.json').read_text()); html=(fixture/'index.html').read_text()
-    assert len(nav['works']) == sum(w.get('himalayan_default_inclusion',True) for w in works)+1
+    assert len(nav['works']) == len(shelves)+1
     assert any(g['id']=='test-region' for g in nav['groups'])
     assert 'data-museum="test-museum"' in html and 'data-region="test-region"' in html
     assert 'test-revisit.jpg' in (fixture/ws[0]['work_id']/'index.html').read_text()

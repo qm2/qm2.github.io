@@ -1,5 +1,29 @@
 [
   {
+    "update_id": "cleveland-mandala",
+    "published_on": "2026-12-14",
+    "kind": "new",
+    "work_id": "w4656",
+    "summary": "从方城中央的无我佛母，看到外圈的八处尸陀林。",
+    "public": true
+  },
+  {
+    "update_id": "walters-six-syllables",
+    "published_on": "2026-12-14",
+    "kind": "new",
+    "work_id": "w4639",
+    "summary": "同馆的两尊四臂观音，一尊高坐在双层莲台上，另一尊在冠饰和裙边嵌了绿松石色的宝石。",
+    "public": true
+  },
+  {
+    "update_id": "cleveland-phagmo-drupa",
+    "published_on": "2026-12-14",
+    "kind": "revisit",
+    "work_id": "w1574a",
+    "summary": "从同柜合影走近帕木竹巴，补看面容、衣领与莲座。",
+    "public": true
+  },
+  {
     "update_id": "manjushri-deep-reading",
     "published_on": "2026-11-03",
     "kind": "research",

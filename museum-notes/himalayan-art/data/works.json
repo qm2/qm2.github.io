@@ -77,7 +77,8 @@
     "thumbnail_path": "images/h1474-400.webp",
     "reader_notes": [
       "故宫博物院收藏；本次照片的实际展出机构尚未确认。"
-    ]
+    ],
+    "shelf": "ritual"
   },
   {
     "work_id": "w1476",
@@ -152,7 +153,9 @@
     "reader_notes": [
       "作者在休斯顿美术馆Living with the Gods展览中观看。"
     ],
-    "material_evidence_url": "https://images.mertonmuseum.com/museum-notes/pala-stone/originals/Image_20261123140251_3269_19.jpg"
+    "material_evidence_url": "https://images.mertonmuseum.com/museum-notes/pala-stone/originals/Image_20261123140251_3269_19.jpg",
+    "catalogue_home": "pala-stone",
+    "pala_category": "stone"
   },
   {
     "work_id": "w1478",
@@ -224,7 +227,8 @@
     "image_alt_zh": "金刚萨埵与明妃 · 13世纪上半叶 · Merton现场摄影",
     "primary_path": "images/originals/h1478.jpg",
     "thumbnail_path": "images/h1478-400.webp",
-    "reader_notes": []
+    "reader_notes": [],
+    "shelf": "painting"
   },
   {
     "work_id": "w1480",
@@ -296,7 +300,8 @@
     "image_alt_zh": "湿婆怖畏面具 · 16世纪末—17世纪初 · Merton现场摄影",
     "primary_path": "images/originals/h1480.jpg",
     "thumbnail_path": "images/h1480-400.webp",
-    "reader_notes": []
+    "reader_notes": [],
+    "shelf": "ritual"
   },
   {
     "work_id": "w1482a",
@@ -368,7 +373,8 @@
     "thumbnail_path": "images/h1482-400.webp",
     "reader_notes": [
       "照片中后方带圆形背光的大像；前方另有吉祥天—那罗延合体像。"
-    ]
+    ],
+    "shelf": "nepal"
   },
   {
     "work_id": "w1482b",
@@ -440,7 +446,8 @@
     "thumbnail_path": "images/h1482-400.webp",
     "reader_notes": [
       "照片中前方的小像；后方另有降伏水牛魔的难近母。"
-    ]
+    ],
+    "shelf": "nepal"
   },
   {
     "work_id": "w1484",
@@ -519,7 +526,8 @@
     "reader_notes": [
       "镶嵌材料依现场法文展签与官网法文页；英文页末项作水晶。铭文与仪式用途详见细读。"
     ],
-    "dimensions_display": "27.2 × 21.5 × 21.5厘米"
+    "dimensions_display": "27.2 × 21.5 × 21.5厘米",
+    "shelf": "ritual"
   },
   {
     "work_id": "w1488",
@@ -589,7 +597,9 @@
     "image_alt_zh": "释迦牟尼降魔成道 · 10世纪 · Merton现场摄影",
     "primary_path": "images/originals/h1488.jpg",
     "thumbnail_path": "images/h1488-400.webp",
-    "reader_notes": []
+    "reader_notes": [],
+    "catalogue_home": "pala-stone",
+    "pala_category": "stone"
   },
   {
     "work_id": "w1490",
@@ -659,7 +669,8 @@
     "image_alt_zh": "释迦牟尼坐像 · 约13—14世纪 · Merton现场摄影",
     "primary_path": "images/originals/h1490.jpg",
     "thumbnail_path": "images/h1490-400.webp",
-    "reader_notes": []
+    "reader_notes": [],
+    "shelf": "tibet"
   },
   {
     "work_id": "w1492a",
@@ -731,7 +742,8 @@
     "thumbnail_path": "images/h1492-400.webp",
     "reader_notes": [
       "同框左侧坐像。"
-    ]
+    ],
+    "shelf": "tibet"
   },
   {
     "work_id": "w1492b",
@@ -803,7 +815,8 @@
     "thumbnail_path": "images/h1492-400.webp",
     "reader_notes": [
       "同框右侧坐像。"
-    ]
+    ],
+    "shelf": "tibet"
   },
   {
     "work_id": "w1494",
@@ -887,7 +900,8 @@
     ],
     "reader_notes": [
       "馆方认定为丹萨替纪念塔构件，断为15世纪。Estournel提出约1386年、第四座大型塔第六层北侧的归属，具体原位仍属研究重建。"
-    ]
+    ],
+    "shelf": "tibet"
   },
   {
     "work_id": "w1496",
@@ -961,7 +975,8 @@
     "thumbnail_path": "images/h1496-400.webp",
     "reader_notes": [
       "展签注明为David T. Owsley拟遗赠，PG.2007.31。"
-    ]
+    ],
+    "shelf": "tibet"
   },
   {
     "work_id": "w1498",
@@ -1031,7 +1046,8 @@
     "image_alt_zh": "文殊菩萨坐像 · 18—19世纪 · Merton现场摄影",
     "primary_path": "images/originals/h1498.jpg",
     "thumbnail_path": "images/h1498-400.webp",
-    "reader_notes": []
+    "reader_notes": [],
+    "shelf": "tibet"
   },
   {
     "work_id": "w1500",
@@ -1103,7 +1119,8 @@
     "image_alt_zh": "绿度母 · 18世纪 · Merton现场摄影",
     "primary_path": "images/originals/h1500.jpg",
     "thumbnail_path": "images/h1500-400.webp",
-    "reader_notes": []
+    "reader_notes": [],
+    "shelf": "tibet"
   },
   {
     "work_id": "w1502",
@@ -1173,7 +1190,8 @@
     "image_alt_zh": "喜金刚唐卡 · 18世纪 · Merton现场摄影",
     "primary_path": "images/originals/h1502.jpg",
     "thumbnail_path": "images/h1502-400.webp",
-    "reader_notes": []
+    "reader_notes": [],
+    "shelf": "painting"
   },
   {
     "work_id": "w1504",
@@ -1243,7 +1261,8 @@
     "image_alt_zh": "佛塔 · 12—14世纪 · Merton现场摄影",
     "primary_path": "images/originals/h1504.jpg",
     "thumbnail_path": "images/h1504-400.webp",
-    "reader_notes": []
+    "reader_notes": [],
+    "shelf": "ritual"
   },
   {
     "work_id": "w1506",
@@ -1317,7 +1336,8 @@
     "image_alt_zh": "佛与二菩萨禅定像 · 7—8世纪 · Merton现场摄影",
     "primary_path": "images/originals/h1506.jpg",
     "thumbnail_path": "images/h1506-400.webp",
-    "reader_notes": []
+    "reader_notes": [],
+    "shelf": "northwest"
   },
   {
     "work_id": "w1508",
@@ -1391,7 +1411,9 @@
     "image_alt_zh": "佛初转法轮：有雕刻者署名的石像 · 11世纪 · Merton现场摄影",
     "primary_path": "images/originals/h1508.jpg",
     "thumbnail_path": "images/h1508-400.webp",
-    "reader_notes": []
+    "reader_notes": [],
+    "catalogue_home": "pala-stone",
+    "pala_category": "stone"
   },
   {
     "work_id": "w1510",
@@ -1497,7 +1519,9 @@
         "label": "重点精读：一尊观音的百年旅程",
         "href": "/museum-notes/pala-stone/w1510/"
       }
-    ]
+    ],
+    "catalogue_home": "pala-stone",
+    "pala_category": "stone"
   },
   {
     "work_id": "w1512",
@@ -1581,7 +1605,8 @@
         "href": "../../yongle-xuande/#w1512",
         "label": "永宣宫廷造像 · 作品细读"
       }
-    ]
+    ],
+    "shelf": "court"
   },
   {
     "work_id": "w1516",
@@ -1664,7 +1689,8 @@
         "href": "../../yongle-xuande/#w1516",
         "label": "永宣宫廷造像 · 作品细读"
       }
-    ]
+    ],
+    "shelf": "court"
   },
   {
     "work_id": "w1520",
@@ -1738,7 +1764,9 @@
     "image_alt_zh": "王后供养的施愿佛 · 约600年 · Merton现场摄影",
     "primary_path": "images/originals/h1520.jpg",
     "thumbnail_path": "images/h1520-400.webp",
-    "reader_notes": []
+    "reader_notes": [],
+    "shelf": "northwest",
+    "pick_region": "吉尔吉特"
   },
   {
     "work_id": "w1522",
@@ -1816,7 +1844,9 @@
     "image_alt_zh": "那烂陀文殊 · 9世纪早期 · Merton现场摄影",
     "primary_path": "images/originals/h1668.jpg",
     "thumbnail_path": "images/h1668-400.webp",
-    "reader_notes": []
+    "reader_notes": [],
+    "catalogue_home": "pala-stone",
+    "pala_category": "bronzes"
   },
   {
     "work_id": "w1524",
@@ -1896,7 +1926,9 @@
     "image_alt_zh": "持莲观音：长老供养铭文 · 9世纪 · Merton现场摄影",
     "primary_path": "images/originals/h1524.jpg",
     "thumbnail_path": "images/h1524-400.webp",
-    "reader_notes": []
+    "reader_notes": [],
+    "catalogue_home": "pala-stone",
+    "pala_category": "bronzes"
   },
   {
     "work_id": "w1526",
@@ -1992,7 +2024,8 @@
     "thumbnail_path": "images/h1526-400.webp",
     "reader_notes": [
       "现场展签并列斯瓦特、吉尔吉特或克什米尔；馆方在线记录强调克什米尔风格，具体制作地点仍未确定。"
-    ]
+    ],
+    "shelf": "northwest"
   },
   {
     "work_id": "w1528",
@@ -2066,7 +2099,8 @@
     "image_alt_zh": "克什米尔佛立像 · 9—10世纪 · Merton现场摄影",
     "primary_path": "images/originals/h1528.jpg",
     "thumbnail_path": "images/h1528-400.webp",
-    "reader_notes": []
+    "reader_notes": [],
+    "shelf": "northwest"
   },
   {
     "work_id": "w1530",
@@ -2142,7 +2176,8 @@
     "image_alt_zh": "克什米尔持莲观音 · 10世纪 · Merton现场摄影",
     "primary_path": "images/originals/h1530.jpg",
     "thumbnail_path": "images/h1530-400.webp",
-    "reader_notes": []
+    "reader_notes": [],
+    "shelf": "northwest"
   },
   {
     "work_id": "w1532",
@@ -2212,7 +2247,8 @@
     "image_alt_zh": "触地印佛坐像 · 18世纪 · Merton现场摄影",
     "primary_path": "images/originals/h1532.jpg",
     "thumbnail_path": "images/h1532-400.webp",
-    "reader_notes": []
+    "reader_notes": [],
+    "shelf": "nepal"
   },
   {
     "work_id": "w1534",
@@ -2284,7 +2320,8 @@
     "image_alt_zh": "噶当式佛塔 · 13世纪 · Merton现场摄影",
     "primary_path": "images/originals/h1534.jpg",
     "thumbnail_path": "images/h1534-400.webp",
-    "reader_notes": []
+    "reader_notes": [],
+    "shelf": "ritual"
   },
   {
     "work_id": "w1536",
@@ -2297,14 +2334,25 @@
       "kathmandu-valley"
     ],
     "accession": "2009.554",
-    "primary_photo": "h1536",
+    "primary_photo": "h4645",
     "art_photos": [
-      "h1536"
+      "h4645",
+      "h4646",
+      "h4647",
+      "h4648",
+      "h4649",
+      "h4650"
     ],
     "label_photos": [
       "h1537"
     ],
-    "detail_photos": [],
+    "detail_photos": [
+      "h4646",
+      "h4647",
+      "h4648",
+      "h4649",
+      "h4650"
+    ],
     "tier": "focus",
     "scope": "himalayan",
     "religious_context": "Buddhist",
@@ -2350,15 +2398,30 @@
     "museum_label": "休斯顿美术馆",
     "has_shared_frame": false,
     "default_gallery_photos": [
-      "h1536"
+      "h4645",
+      "h4646",
+      "h4647",
+      "h4648",
+      "h4649",
+      "h4650"
     ],
     "alternate_photos": [],
     "object_type": "sculpture",
     "map_enabled": true,
     "image_alt_zh": "持兵器形喜金刚与无我佛母 · 约1531年 · Merton现场摄影",
-    "primary_path": "images/originals/h1536.jpg",
-    "thumbnail_path": "images/h1536-400.webp",
-    "reader_notes": []
+    "primary_path": "https://images.mertonmuseum.com/museum-notes/himalayan-art/images/dec26/h4645-bd5e59c83f72.webp",
+    "thumbnail_path": "https://images.mertonmuseum.com/museum-notes/himalayan-art/images/dec26/h4645-400-c0197beba58d.webp",
+    "reader_notes": [],
+    "site_links": [
+      {
+        "href": "../w1621/",
+        "label": "对看 · 喜金刚与无我佛母"
+      }
+    ],
+    "retired_photos": [
+      "h1536"
+    ],
+    "shelf": "nepal"
   },
   {
     "work_id": "w1538",
@@ -2371,14 +2434,23 @@
       "kashmir"
     ],
     "accession": "1965.557",
-    "primary_photo": "h1538",
+    "primary_photo": "h4471",
     "art_photos": [
-      "h1538"
+      "h4471",
+      "h4472",
+      "h4474",
+      "h4475",
+      "h4476"
     ],
     "label_photos": [
       "h1539"
     ],
-    "detail_photos": [],
+    "detail_photos": [
+      "h4472",
+      "h4474",
+      "h4475",
+      "h4476"
+    ],
     "tier": "catalogue",
     "scope": "himalayan",
     "religious_context": "Hindu",
@@ -2422,15 +2494,23 @@
     "museum_label": "克利夫兰美术馆",
     "has_shared_frame": false,
     "default_gallery_photos": [
-      "h1538"
+      "h4471",
+      "h4472",
+      "h4474",
+      "h4475",
+      "h4476"
     ],
     "alternate_photos": [],
     "object_type": "sculpture",
     "map_enabled": true,
     "image_alt_zh": "太阳神苏利耶 · 8世纪早期 · Merton现场摄影",
-    "primary_path": "images/originals/h1538.jpg",
-    "thumbnail_path": "images/h1538-400.webp",
-    "reader_notes": []
+    "primary_path": "https://images.mertonmuseum.com/museum-notes/himalayan-art/images/dec26/h4471-6f78d30d667e.webp",
+    "thumbnail_path": "https://images.mertonmuseum.com/museum-notes/himalayan-art/images/dec26/h4471-400-7d6dfb5ace63.webp",
+    "reader_notes": [],
+    "retired_photos": [
+      "h1538"
+    ],
+    "shelf": "northwest"
   },
   {
     "work_id": "w1540",
@@ -2445,12 +2525,17 @@
     "accession": "1989.367",
     "primary_photo": "h1540",
     "art_photos": [
-      "h1540"
+      "h1540",
+      "h4466",
+      "h4467"
     ],
     "label_photos": [
       "h1541"
     ],
-    "detail_photos": [],
+    "detail_photos": [
+      "h4466",
+      "h4467"
+    ],
     "tier": "comparison",
     "scope": "himalayan",
     "religious_context": "Buddhist",
@@ -2496,7 +2581,9 @@
     "museum_label": "克利夫兰美术馆",
     "has_shared_frame": false,
     "default_gallery_photos": [
-      "h1540"
+      "h1540",
+      "h4466",
+      "h4467"
     ],
     "alternate_photos": [],
     "object_type": "sculpture",
@@ -2504,7 +2591,8 @@
     "image_alt_zh": "狮座宝冠佛 · 8世纪 · Merton现场摄影",
     "primary_path": "images/originals/h1540.jpg",
     "thumbnail_path": "images/h1540-400.webp",
-    "reader_notes": []
+    "reader_notes": [],
+    "shelf": "northwest"
   },
   {
     "work_id": "w1542",
@@ -2517,14 +2605,19 @@
       "western-himalaya"
     ],
     "accession": "1986.6",
-    "primary_photo": "h1542",
+    "primary_photo": "h4456",
     "art_photos": [
-      "h1542"
+      "h4456",
+      "h4457",
+      "h4459"
     ],
     "label_photos": [
       "h1543"
     ],
-    "detail_photos": [],
+    "detail_photos": [
+      "h4457",
+      "h4459"
+    ],
     "tier": "comparison",
     "scope": "himalayan",
     "religious_context": "Buddhist",
@@ -2570,15 +2663,21 @@
     "museum_label": "克利夫兰美术馆",
     "has_shared_frame": false,
     "default_gallery_photos": [
-      "h1542"
+      "h4456",
+      "h4457",
+      "h4459"
     ],
     "alternate_photos": [],
     "object_type": "sculpture",
     "map_enabled": true,
     "image_alt_zh": "彩绘木佛坐像 · 11世纪 · Merton现场摄影",
-    "primary_path": "images/originals/h1542.jpg",
-    "thumbnail_path": "images/h1542-400.webp",
-    "reader_notes": []
+    "primary_path": "https://images.mertonmuseum.com/museum-notes/himalayan-art/images/dec26/h4456-cb2183d6b5ac.webp",
+    "thumbnail_path": "https://images.mertonmuseum.com/museum-notes/himalayan-art/images/dec26/h4456-400-d18430cd3089.webp",
+    "reader_notes": [],
+    "retired_photos": [
+      "h1542"
+    ],
+    "shelf": "west"
   },
   {
     "work_id": "w1544",
@@ -2679,7 +2778,7 @@
     "primary_path": "https://images.mertonmuseum.com/museum-notes/himalayan-art/standing/originals/h3932.jpg",
     "thumbnail_path": "https://images.mertonmuseum.com/museum-notes/himalayan-art/standing/previews/h3932-400.webp",
     "reader_notes": [
-      "现行馆录与此次重拍的展签均记约1000年；此前现场旧签记11世纪中期。"
+      "馆方现行著录为约1000年，另有现场展签标为11世纪中期。"
     ],
     "public_label_photos": [
       "h3939"
@@ -2701,7 +2800,15 @@
         ]
       }
     ],
-    "height_cm": 39.4
+    "height_cm": 39.4,
+    "site_links": [
+      {
+        "href": "../w4461/",
+        "label": "对看 · 金刚护菩萨"
+      }
+    ],
+    "shelf": "west",
+    "pick_region": "西藏西部"
   },
   {
     "work_id": "w1546",
@@ -2716,12 +2823,21 @@
     "accession": "1966.30",
     "primary_photo": "h1546",
     "art_photos": [
-      "h1546"
+      "h1546",
+      "h4405",
+      "h4410",
+      "h4411",
+      "h4409"
     ],
     "label_photos": [
       "h1547"
     ],
-    "detail_photos": [],
+    "detail_photos": [
+      "h4405",
+      "h4410",
+      "h4411",
+      "h4409"
+    ],
     "tier": "focus",
     "scope": "himalayan",
     "religious_context": "Buddhist",
@@ -2767,7 +2883,11 @@
     "museum_label": "克利夫兰美术馆",
     "has_shared_frame": false,
     "default_gallery_photos": [
-      "h1546"
+      "h1546",
+      "h4405",
+      "h4410",
+      "h4411",
+      "h4409"
     ],
     "alternate_photos": [],
     "object_type": "sculpture",
@@ -2775,7 +2895,14 @@
     "image_alt_zh": "曾由西藏王族僧人供奉的克什米尔佛 · 约900年 · Merton现场摄影",
     "primary_path": "images/originals/h1546.jpg",
     "thumbnail_path": "images/h1546-400.webp",
-    "reader_notes": []
+    "reader_notes": [],
+    "site_links": [
+      {
+        "href": "../w4469/",
+        "label": "对看 · 克什米尔观音坐像"
+      }
+    ],
+    "shelf": "northwest"
   },
   {
     "work_id": "w1548",
@@ -2849,7 +2976,8 @@
     "image_alt_zh": "托林寺说法佛灌顶小画 · 11世纪 · Merton现场摄影",
     "primary_path": "images/originals/h1548.jpg",
     "thumbnail_path": "images/h1548-400.webp",
-    "reader_notes": []
+    "reader_notes": [],
+    "shelf": "painting"
   },
   {
     "work_id": "w1550",
@@ -2923,7 +3051,8 @@
     "image_alt_zh": "金刚持、无我佛母与毗瓦巴、甘诃 · 约1450年 · Merton现场摄影",
     "primary_path": "images/originals/h1550.jpg",
     "thumbnail_path": "images/h1550-400.webp",
-    "reader_notes": []
+    "reader_notes": [],
+    "shelf": "painting"
   },
   {
     "work_id": "w1552",
@@ -3024,7 +3153,8 @@
     "public_label_photos": [
       "h3948"
     ],
-    "height_cm": 78.1
+    "height_cm": 78.1,
+    "shelf": "nepal"
   },
   {
     "work_id": "w1554",
@@ -3098,7 +3228,8 @@
     "image_alt_zh": "克什米尔象牙苦修佛龛 · 8世纪 · Merton现场摄影",
     "primary_path": "images/originals/h1554.jpg",
     "thumbnail_path": "images/h1554-400.webp",
-    "reader_notes": []
+    "reader_notes": [],
+    "shelf": "ritual"
   },
   {
     "work_id": "w1556",
@@ -3172,7 +3303,8 @@
     "image_alt_zh": "克什米尔象牙魔军扰佛龛 · 8世纪 · Merton现场摄影",
     "primary_path": "images/originals/h1556.jpg",
     "thumbnail_path": "images/h1556-400.webp",
-    "reader_notes": []
+    "reader_notes": [],
+    "shelf": "ritual"
   },
   {
     "work_id": "w1558",
@@ -3186,15 +3318,22 @@
       "tibet-broad"
     ],
     "accession": "1968.280",
-    "primary_photo": "h1558",
+    "primary_photo": "h4437",
     "art_photos": [
-      "h1558"
+      "h4437",
+      "h4439",
+      "h4440",
+      "h4441"
     ],
     "label_photos": [
       "h1559",
       "h1560"
     ],
-    "detail_photos": [],
+    "detail_photos": [
+      "h4439",
+      "h4440",
+      "h4441"
+    ],
     "tier": "focus",
     "scope": "himalayan",
     "religious_context": "Buddhist",
@@ -3248,17 +3387,24 @@
     "museum_label": "克利夫兰美术馆",
     "has_shared_frame": false,
     "default_gallery_photos": [
-      "h1558"
+      "h4437",
+      "h4439",
+      "h4440",
+      "h4441"
     ],
     "alternate_photos": [],
     "object_type": "sculpture",
     "map_enabled": true,
     "image_alt_zh": "却英多杰象牙观音 · 1647—1648年或1658年 · Merton现场摄影",
-    "primary_path": "images/originals/h1558.jpg",
-    "thumbnail_path": "images/h1558-400.webp",
+    "primary_path": "https://images.mertonmuseum.com/museum-notes/himalayan-art/images/dec26/h4437-ae7a4ab41c6e.webp",
+    "thumbnail_path": "https://images.mertonmuseum.com/museum-notes/himalayan-art/images/dec26/h4437-400-1ac970f3c5d9.webp",
     "reader_notes": [
       "馆方保留1647—1648年或1658年两种断代；云南或西藏的制作地点解释，与作者的流亡经历有关。"
-    ]
+    ],
+    "retired_photos": [
+      "h1558"
+    ],
+    "shelf": "tibet"
   },
   {
     "work_id": "w1561",
@@ -3271,14 +3417,21 @@
       "kathmandu-valley"
     ],
     "accession": "1982.49",
-    "primary_photo": "h1561",
+    "primary_photo": "h4413",
     "art_photos": [
-      "h1561"
+      "h4413",
+      "h4415",
+      "h4417",
+      "h4416"
     ],
     "label_photos": [
       "h1562"
     ],
-    "detail_photos": [],
+    "detail_photos": [
+      "h4415",
+      "h4417",
+      "h4416"
+    ],
     "tier": "comparison",
     "scope": "himalayan",
     "religious_context": "Hindu",
@@ -3324,15 +3477,22 @@
     "museum_label": "克利夫兰美术馆",
     "has_shared_frame": false,
     "default_gallery_photos": [
-      "h1561"
+      "h4413",
+      "h4415",
+      "h4417",
+      "h4416"
     ],
     "alternate_photos": [],
     "object_type": "sculpture",
     "map_enabled": true,
     "image_alt_zh": "乌玛女神 · 11世纪 · Merton现场摄影",
-    "primary_path": "images/originals/h1561.jpg",
-    "thumbnail_path": "images/h1561-400.webp",
-    "reader_notes": []
+    "primary_path": "https://images.mertonmuseum.com/museum-notes/himalayan-art/images/dec26/h4413-033c5f7091d6.webp",
+    "thumbnail_path": "https://images.mertonmuseum.com/museum-notes/himalayan-art/images/dec26/h4413-400-046b92ab5cb8.webp",
+    "reader_notes": [],
+    "retired_photos": [
+      "h1561"
+    ],
+    "shelf": "nepal"
   },
   {
     "work_id": "w1563",
@@ -3345,14 +3505,19 @@
       "kathmandu-valley"
     ],
     "accession": "1964.103",
-    "primary_photo": "h1563",
+    "primary_photo": "h4444",
     "art_photos": [
-      "h1563"
+      "h4444",
+      "h4445",
+      "h4446"
     ],
     "label_photos": [
       "h1564"
     ],
-    "detail_photos": [],
+    "detail_photos": [
+      "h4445",
+      "h4446"
+    ],
     "tier": "focus",
     "scope": "himalayan",
     "religious_context": "Buddhist",
@@ -3407,17 +3572,23 @@
     "museum_label": "克利夫兰美术馆",
     "has_shared_frame": false,
     "default_gallery_photos": [
-      "h1563"
+      "h4444",
+      "h4445",
+      "h4446"
     ],
     "alternate_photos": [],
     "object_type": "sculpture",
     "map_enabled": true,
     "image_alt_zh": "泥塑金刚亥母 · 约1040—1310年（馆方现行断代） · Merton现场摄影",
-    "primary_path": "images/originals/h1563.jpg",
-    "thumbnail_path": "images/h1563-400.webp",
+    "primary_path": "https://images.mertonmuseum.com/museum-notes/himalayan-art/images/dec26/h4444-b937770c831c.webp",
+    "thumbnail_path": "https://images.mertonmuseum.com/museum-notes/himalayan-art/images/dec26/h4444-400-bc91284ba770.webp",
     "reader_notes": [
-      "现行馆录断代约1040—1310年；现场旧签标为15世纪。"
-    ]
+      "此次展签仍标为15世纪。此处年代沿用馆方现行著录。"
+    ],
+    "retired_photos": [
+      "h1563"
+    ],
+    "shelf": "nepal"
   },
   {
     "work_id": "w1565",
@@ -3536,7 +3707,8 @@
         ]
       }
     ],
-    "height_cm": 42.4
+    "height_cm": 42.4,
+    "shelf": "nepal"
   },
   {
     "work_id": "w1567",
@@ -3549,14 +3721,21 @@
       "china-court"
     ],
     "accession": "1972.96",
-    "primary_photo": "h1567",
+    "primary_photo": "h4478",
     "art_photos": [
-      "h1567"
+      "h4478",
+      "h4479",
+      "h4480",
+      "h4481"
     ],
     "label_photos": [
       "h1568"
     ],
-    "detail_photos": [],
+    "detail_photos": [
+      "h4479",
+      "h4480",
+      "h4481"
+    ],
     "tier": "comparison",
     "scope": "himalayan",
     "religious_context": "Buddhist",
@@ -3602,14 +3781,17 @@
     "museum_label": "克利夫兰美术馆",
     "has_shared_frame": false,
     "default_gallery_photos": [
-      "h1567"
+      "h4478",
+      "h4479",
+      "h4480",
+      "h4481"
     ],
     "alternate_photos": [],
     "object_type": "sculpture",
     "map_enabled": true,
     "image_alt_zh": "大成就者毗瓦巴 · 明永乐时期，1403—1424年 · Merton现场摄影",
-    "primary_path": "images/originals/h1567.jpg",
-    "thumbnail_path": "images/h1567-400.webp",
+    "primary_path": "https://images.mertonmuseum.com/museum-notes/himalayan-art/images/dec26/h4478-33f5cf91329d.webp",
+    "thumbnail_path": "https://images.mertonmuseum.com/museum-notes/himalayan-art/images/dec26/h4478-400-cb989a200169.webp",
     "reader_notes": [],
     "dimensions_display": "高43.6厘米",
     "physical_object_count": 1,
@@ -3618,7 +3800,11 @@
         "href": "../../yongle-xuande/#w1567",
         "label": "永宣宫廷造像 · 作品细读"
       }
-    ]
+    ],
+    "retired_photos": [
+      "h1567"
+    ],
+    "shelf": "court"
   },
   {
     "work_id": "w1569",
@@ -3690,7 +3876,8 @@
     "image_alt_zh": "喜金刚与明妃 · 17世纪 · Merton现场摄影",
     "primary_path": "images/originals/h1569.jpg",
     "thumbnail_path": "images/h1569-400.webp",
-    "reader_notes": []
+    "reader_notes": [],
+    "shelf": "tibet"
   },
   {
     "work_id": "w1571",
@@ -3773,7 +3960,8 @@
         "label": "永宣宫廷造像 · 作品细读"
       }
     ],
-    "dimensions_display": "斧全高40.4厘米；钺刀全高17.4厘米"
+    "dimensions_display": "斧全高40.4厘米；钺刀全高17.4厘米",
+    "shelf": "ritual"
   },
   {
     "work_id": "w1572",
@@ -3853,7 +4041,8 @@
         "label": "永宣宫廷造像 · 作品细读"
       }
     ],
-    "dimensions_display": "16.5 × 15.2厘米（馆录未另标高、宽）"
+    "dimensions_display": "16.5 × 15.2厘米（馆录未另标高、宽）",
+    "shelf": "ritual"
   },
   {
     "work_id": "w1574a",
@@ -3866,14 +4055,21 @@
       "central-tibet"
     ],
     "accession": "1993.160",
-    "primary_photo": "h1574",
+    "primary_photo": "h4483",
     "art_photos": [
-      "h1574"
+      "h4483",
+      "h4484",
+      "h4485",
+      "h4486"
     ],
     "label_photos": [
       "h1575"
     ],
-    "detail_photos": [],
+    "detail_photos": [
+      "h4484",
+      "h4485",
+      "h4486"
+    ],
     "tier": "comparison",
     "scope": "himalayan",
     "religious_context": "Buddhist",
@@ -3920,25 +4116,36 @@
     "display_museum_id": "cleveland",
     "collection_label": "克利夫兰美术馆",
     "museum_label": "克利夫兰美术馆",
-    "has_shared_frame": true,
+    "has_shared_frame": false,
     "default_gallery_photos": [
-      "h1574"
+      "h4483",
+      "h4484",
+      "h4485",
+      "h4486"
     ],
     "alternate_photos": [],
     "object_type": "sculpture",
     "map_enabled": true,
     "image_alt_zh": "帕木竹巴·多吉杰布肖像 · 13世纪 · Merton现场摄影",
-    "primary_path": "images/originals/h1574.jpg",
-    "thumbnail_path": "images/h1574-400.webp",
+    "primary_path": "https://images.mertonmuseum.com/museum-notes/himalayan-art/images/dec26/h4483-fd5fed875a45-v2.webp",
+    "thumbnail_path": "https://images.mertonmuseum.com/museum-notes/himalayan-art/images/dec26/h4483-400-92ad202f8dcc.webp",
     "site_links": [
       {
         "href": "/museum-notes/densatil/#founder-title",
         "label": "丹萨替的创寺者"
+      },
+      {
+        "href": "../w1574b/",
+        "label": "同柜的双面人物支柱"
       }
     ],
     "reader_notes": [
-      "照片中央为创寺者肖像；两侧为另列的一对承托柱。肖像表现丹萨替创寺者，馆方未据此确认它原属丹萨替寺。"
-    ]
+      "帕木竹巴是丹萨替寺的创寺者。这尊肖像原属何处，馆方尚未确认。"
+    ],
+    "retired_photos": [
+      "h1574"
+    ],
+    "shelf": "tibet"
   },
   {
     "work_id": "w1574b",
@@ -4032,7 +4239,8 @@
     ],
     "reader_notes": [
       "照片左右为一对承托柱，中央肖像另列。现场展签定为1360—1430年；已核对的单件馆录2011.144.1现标15世纪。"
-    ]
+    ],
+    "shelf": "ritual"
   },
   {
     "work_id": "w1577",
@@ -4108,7 +4316,8 @@
     "image_alt_zh": "便携木佛龛 · 约1500年 · Merton现场摄影",
     "primary_path": "images/originals/h1577.jpg",
     "thumbnail_path": "images/h1577-400.webp",
-    "reader_notes": []
+    "reader_notes": [],
+    "shelf": "ritual"
   },
   {
     "work_id": "w1579",
@@ -4180,7 +4389,9 @@
     "image_alt_zh": "特特拉万触地印佛 · 9世纪 · Merton现场摄影",
     "primary_path": "images/originals/h1579.jpg",
     "thumbnail_path": "images/h1579-400.webp",
-    "reader_notes": []
+    "reader_notes": [],
+    "catalogue_home": "pala-stone",
+    "pala_category": "stone"
   },
   {
     "work_id": "w1581",
@@ -4254,7 +4465,9 @@
     "image_alt_zh": "库基哈尔不动佛 · 9世纪晚期 · Merton现场摄影",
     "primary_path": "images/originals/h1581.jpg",
     "thumbnail_path": "images/h1581-400.webp",
-    "reader_notes": []
+    "reader_notes": [],
+    "catalogue_home": "pala-stone",
+    "pala_category": "bronzes"
   },
   {
     "work_id": "w1583",
@@ -4330,7 +4543,8 @@
     "thumbnail_path": "images/h1583-400.webp",
     "reader_notes": [
       "现场展签记Christensen Fund赠品、2001年；馆属按拍摄记录归于旧金山亚洲艺术博物馆，单件官方记录仍待补证。"
-    ]
+    ],
+    "shelf": "ritual"
   },
   {
     "work_id": "w1585",
@@ -4343,14 +4557,19 @@
       "kathmandu-valley"
     ],
     "accession": "25.271",
-    "primary_photo": "h1585",
+    "primary_photo": "h4512",
     "art_photos": [
-      "h1585"
+      "h4512",
+      "h4513",
+      "h4514"
     ],
     "label_photos": [
       "h1586"
     ],
-    "detail_photos": [],
+    "detail_photos": [
+      "h4513",
+      "h4514"
+    ],
     "tier": "comparison",
     "scope": "himalayan",
     "religious_context": "Hindu",
@@ -4394,15 +4613,21 @@
     "museum_label": "沃尔特斯艺术博物馆",
     "has_shared_frame": false,
     "default_gallery_photos": [
-      "h1585"
+      "h4512",
+      "h4513",
+      "h4514"
     ],
     "alternate_photos": [],
     "object_type": "architectural_component",
     "map_enabled": true,
     "image_alt_zh": "怖畏湿婆木建筑斜撑 · 约1700年 · Merton现场摄影",
-    "primary_path": "images/originals/h1585.jpg",
-    "thumbnail_path": "images/h1585-400.webp",
-    "reader_notes": []
+    "primary_path": "https://images.mertonmuseum.com/museum-notes/himalayan-art/images/dec26/h4512-377c7e34ab9d.webp",
+    "thumbnail_path": "https://images.mertonmuseum.com/museum-notes/himalayan-art/images/dec26/h4512-400-24dda836e792.webp",
+    "reader_notes": [],
+    "retired_photos": [
+      "h1585"
+    ],
+    "shelf": "ritual"
   },
   {
     "work_id": "w1587",
@@ -4423,7 +4648,8 @@
       "h3952",
       "h3953",
       "h3954",
-      "h1587"
+      "h1587",
+      "h4520"
     ],
     "label_photos": [
       "h1588",
@@ -4431,7 +4657,8 @@
     ],
     "detail_photos": [
       "h3951",
-      "h3954"
+      "h3954",
+      "h4520"
     ],
     "tier": "focus",
     "scope": "himalayan",
@@ -4480,7 +4707,8 @@
     "default_gallery_photos": [
       "h3949",
       "h3951",
-      "h3954"
+      "h3954",
+      "h4520"
     ],
     "alternate_photos": [
       "h3950",
@@ -4525,7 +4753,8 @@
         ]
       }
     ],
-    "height_cm": 38.7
+    "height_cm": 38.7,
+    "shelf": "tibet"
   },
   {
     "work_id": "w1589",
@@ -4540,12 +4769,19 @@
     "accession": "54.3087",
     "primary_photo": "h1589",
     "art_photos": [
-      "h1589"
+      "h1589",
+      "h4504",
+      "h4506",
+      "h4507"
     ],
     "label_photos": [
       "h1590"
     ],
-    "detail_photos": [],
+    "detail_photos": [
+      "h4504",
+      "h4506",
+      "h4507"
+    ],
     "tier": "comparison",
     "scope": "himalayan",
     "religious_context": "Buddhist",
@@ -4589,7 +4825,10 @@
     "museum_label": "沃尔特斯艺术博物馆",
     "has_shared_frame": false,
     "default_gallery_photos": [
-      "h1589"
+      "h1589",
+      "h4504",
+      "h4506",
+      "h4507"
     ],
     "alternate_photos": [],
     "object_type": "sculpture",
@@ -4597,7 +4836,8 @@
     "image_alt_zh": "十一面观音：像内的经卷 · 约1800年 · Merton现场摄影",
     "primary_path": "images/originals/h1589.jpg",
     "thumbnail_path": "images/h1589-400.webp",
-    "reader_notes": []
+    "reader_notes": [],
+    "shelf": "tibet"
   },
   {
     "work_id": "w1591",
@@ -4662,12 +4902,13 @@
       "h1591"
     ],
     "alternate_photos": [],
-    "object_type": "sculpture",
+    "object_type": "painting",
     "map_enabled": true,
     "image_alt_zh": "印度教三女神与仪式图 · 约1800年 · Merton现场摄影",
     "primary_path": "images/originals/h1591.jpg",
     "thumbnail_path": "images/h1591-400.webp",
-    "reader_notes": []
+    "reader_notes": [],
+    "shelf": "painting"
   },
   {
     "work_id": "w1593",
@@ -4679,22 +4920,29 @@
     "region_ids": [
       "tibet-broad"
     ],
-    "accession": null,
-    "primary_photo": "h1593",
+    "accession": "51.1448",
+    "primary_photo": "h4626",
     "art_photos": [
-      "h1593"
+      "h4626",
+      "h4627",
+      "h4628"
     ],
     "label_photos": [
       "h1594"
     ],
-    "detail_photos": [],
+    "detail_photos": [
+      "h4627",
+      "h4628"
+    ],
     "tier": "catalogue",
     "scope": "himalayan",
     "religious_context": "Buddhist",
     "editorial_notes": "原图反光严重，刀橛在柜后；仅目录／研究候选，不用作章节主图。",
     "metadata_basis": "photographed_label",
     "verification_status": "photo_label_checked",
-    "source_ids": [],
+    "source_ids": [
+      "R1593"
+    ],
     "uncertainties": [
       "I17"
     ],
@@ -4729,17 +4977,23 @@
     "display_museum_id": "walters",
     "collection_label": "沃尔特斯艺术博物馆",
     "museum_label": "沃尔特斯艺术博物馆",
-    "has_shared_frame": true,
+    "has_shared_frame": false,
     "default_gallery_photos": [
-      "h1593"
+      "h4626",
+      "h4627",
+      "h4628"
     ],
     "alternate_photos": [],
     "object_type": "ritual_object",
     "map_enabled": true,
     "image_alt_zh": "仪式金刚橛与曲刀组合 · 15世纪 · Merton现场摄影",
-    "primary_path": "images/originals/h1593.jpg",
-    "thumbnail_path": "images/h1593-400.webp",
-    "reader_notes": []
+    "primary_path": "https://images.mertonmuseum.com/museum-notes/himalayan-art/images/dec26/h4626-0afc52e3a4d6.webp",
+    "thumbnail_path": "https://images.mertonmuseum.com/museum-notes/himalayan-art/images/dec26/h4626-400-c3380a9e1150.webp",
+    "reader_notes": [],
+    "retired_photos": [
+      "h1593"
+    ],
+    "shelf": "ritual"
   },
   {
     "work_id": "w1594",
@@ -4752,11 +5006,10 @@
       "tibet-broad",
       "mongolia"
     ],
-    "accession": "57.1448",
-    "primary_photo": "h1594",
+    "accession": "57.2285",
+    "primary_photo": "h4630",
     "art_photos": [
-      "h1594",
-      "h1593"
+      "h4630"
     ],
     "label_photos": [
       "h1594"
@@ -4768,7 +5021,9 @@
     "editorial_notes": "主要可用图是展签连同局部，作品全貌偏小；允许文字目录而非强制铺满大图。",
     "metadata_basis": "photographed_label",
     "verification_status": "photo_label_checked",
-    "source_ids": [],
+    "source_ids": [
+      "R1594"
+    ],
     "uncertainties": [],
     "input_group_id": "walters",
     "public": true,
@@ -4776,7 +5031,7 @@
     "label_source_ids": [
       "L_h1594"
     ],
-    "materials_display": "银、玉、红宝石、绿松石及半宝石",
+    "materials_display": "银、绿色翡翠、红宝石或尖晶石、绿松石等",
     "material_status": "photographed_label_checked",
     "reading_unit_ids": [],
     "chapter_ids": [
@@ -4794,33 +5049,35 @@
       {
         "place_id": "tibet-broad",
         "relationship": "candidate_origin",
-        "certainty": "proposed"
+        "certainty": "candidate"
       },
       {
         "place_id": "mongolia",
         "relationship": "candidate_origin",
-        "certainty": "proposed"
+        "certainty": "candidate"
       }
     ],
     "collection_museum_id": "walters",
     "display_museum_id": "walters",
     "collection_label": "沃尔特斯艺术博物馆",
     "museum_label": "沃尔特斯艺术博物馆",
-    "has_shared_frame": true,
+    "has_shared_frame": false,
     "default_gallery_photos": [
-      "h1594"
+      "h4630"
     ],
-    "alternate_photos": [
-      "h1593"
-    ],
+    "alternate_photos": [],
     "object_type": "ritual_object",
     "map_enabled": true,
     "image_alt_zh": "手持转经轮 · 17—18世纪 · Merton现场摄影",
-    "primary_path": "images/originals/h1594.jpg",
-    "thumbnail_path": "images/h1594-400.webp",
-    "reader_notes": [
-      "照片上方为转经轮局部，同柜还有其他法器。"
-    ]
+    "primary_path": "https://images.mertonmuseum.com/museum-notes/himalayan-art/images/dec26/h4630-223150540e87.webp",
+    "thumbnail_path": "https://images.mertonmuseum.com/museum-notes/himalayan-art/images/dec26/h4630-400-97342d89f33d.webp",
+    "reader_notes": [],
+    "region_display": "西藏或蒙古",
+    "retired_photos": [
+      "h1594",
+      "h1593"
+    ],
+    "shelf": "ritual"
   },
   {
     "work_id": "w1595",
@@ -4832,23 +5089,29 @@
     "region_ids": [
       "tibet-broad"
     ],
-    "accession": null,
+    "accession": "57.2299",
     "primary_photo": "h1595",
     "art_photos": [
       "h1595",
-      "h1593"
+      "h4633",
+      "h4634"
     ],
     "label_photos": [
       "h1596"
     ],
-    "detail_photos": [],
+    "detail_photos": [
+      "h4633",
+      "h4634"
+    ],
     "tier": "catalogue",
     "scope": "himalayan",
     "religious_context": "Buddhist",
     "editorial_notes": "錾花和不同贴金工艺；主图1595。",
     "metadata_basis": "photographed_label",
     "verification_status": "photo_label_checked",
-    "source_ids": [],
+    "source_ids": [
+      "R1595"
+    ],
     "uncertainties": [],
     "input_group_id": "walters",
     "public": true,
@@ -4856,7 +5119,7 @@
     "label_source_ids": [
       "L_h1596"
     ],
-    "materials_display": "银，局部金饰",
+    "materials_display": "鎏金银与绿松石",
     "material_status": "reviewed",
     "reading_unit_ids": [],
     "chapter_ids": [
@@ -4881,19 +5144,23 @@
     "display_museum_id": "walters",
     "collection_label": "沃尔特斯艺术博物馆",
     "museum_label": "沃尔特斯艺术博物馆",
-    "has_shared_frame": true,
+    "has_shared_frame": false,
     "default_gallery_photos": [
-      "h1595"
+      "h1595",
+      "h4633",
+      "h4634"
     ],
-    "alternate_photos": [
-      "h1593"
-    ],
+    "alternate_photos": [],
     "object_type": "ritual_object",
     "map_enabled": true,
     "image_alt_zh": "银制仪式盒 · 18世纪 · Merton现场摄影",
     "primary_path": "images/originals/h1595.jpg",
     "thumbnail_path": "images/h1595-400.webp",
-    "reader_notes": []
+    "reader_notes": [],
+    "retired_photos": [
+      "h1593"
+    ],
+    "shelf": "ritual"
   },
   {
     "work_id": "w1597",
@@ -4906,14 +5173,17 @@
       "tsang"
     ],
     "accession": "54.3090",
-    "primary_photo": "h1597",
+    "primary_photo": "h4499",
     "art_photos": [
-      "h1597"
+      "h4499",
+      "h4500"
     ],
     "label_photos": [
       "h1598"
     ],
-    "detail_photos": [],
+    "detail_photos": [
+      "h4500"
+    ],
     "tier": "catalogue",
     "scope": "himalayan",
     "religious_context": "Buddhist",
@@ -4955,15 +5225,20 @@
     "museum_label": "沃尔特斯艺术博物馆",
     "has_shared_frame": false,
     "default_gallery_photos": [
-      "h1597"
+      "h4499",
+      "h4500"
     ],
     "alternate_photos": [],
     "object_type": "sculpture",
     "map_enabled": true,
     "image_alt_zh": "弥勒与金属镶嵌 · 约1500年 · Merton现场摄影",
-    "primary_path": "images/originals/h1597.jpg",
-    "thumbnail_path": "images/h1597-400.webp",
-    "reader_notes": []
+    "primary_path": "https://images.mertonmuseum.com/museum-notes/himalayan-art/images/dec26/h4499-8bebf307b271.webp",
+    "thumbnail_path": "https://images.mertonmuseum.com/museum-notes/himalayan-art/images/dec26/h4499-400-081befbfb1bd.webp",
+    "reader_notes": [],
+    "retired_photos": [
+      "h1597"
+    ],
+    "shelf": "tibet"
   },
   {
     "work_id": "w1599",
@@ -4978,12 +5253,17 @@
     "accession": "F.190",
     "primary_photo": "h1599",
     "art_photos": [
-      "h1599"
+      "h1599",
+      "h4492",
+      "h4493"
     ],
     "label_photos": [
       "h1600"
     ],
-    "detail_photos": [],
+    "detail_photos": [
+      "h4492",
+      "h4493"
+    ],
     "tier": "catalogue",
     "scope": "himalayan",
     "religious_context": "Buddhist",
@@ -5021,13 +5301,15 @@
         "certainty": "regional_only"
       }
     ],
-    "collection_museum_id": "walters",
+    "collection_museum_id": null,
     "display_museum_id": "walters",
-    "collection_label": "沃尔特斯艺术博物馆",
+    "collection_label": "约翰与贝尔特·福特承诺捐赠",
     "museum_label": "沃尔特斯艺术博物馆",
     "has_shared_frame": false,
     "default_gallery_photos": [
-      "h1599"
+      "h1599",
+      "h4492",
+      "h4493"
     ],
     "alternate_photos": [],
     "object_type": "sculpture",
@@ -5037,7 +5319,8 @@
     "thumbnail_path": "images/h1599-400.webp",
     "reader_notes": [
       "展签题名为Buddhist Deity，注明John与Berthe Ford允诺赠藏，具体尊名未定。"
-    ]
+    ],
+    "shelf": "nepal"
   },
   {
     "work_id": "w1601",
@@ -5051,14 +5334,19 @@
       "tibet-broad"
     ],
     "accession": "54.3097",
-    "primary_photo": "h1601",
+    "primary_photo": "h4495",
     "art_photos": [
-      "h1601"
+      "h4495",
+      "h4496",
+      "h4497"
     ],
     "label_photos": [
       "h1602"
     ],
-    "detail_photos": [],
+    "detail_photos": [
+      "h4496",
+      "h4497"
+    ],
     "tier": "catalogue",
     "scope": "himalayan",
     "religious_context": "Buddhist",
@@ -5108,15 +5396,21 @@
     "museum_label": "沃尔特斯艺术博物馆",
     "has_shared_frame": false,
     "default_gallery_photos": [
-      "h1601"
+      "h4495",
+      "h4496",
+      "h4497"
     ],
     "alternate_photos": [],
     "object_type": "sculpture",
     "map_enabled": true,
     "image_alt_zh": "金刚萨埵 · 13世纪 · Merton现场摄影",
-    "primary_path": "images/originals/h1601.jpg",
-    "thumbnail_path": "images/h1601-400.webp",
-    "reader_notes": []
+    "primary_path": "https://images.mertonmuseum.com/museum-notes/himalayan-art/images/dec26/h4495-40ff5950be86.webp",
+    "thumbnail_path": "https://images.mertonmuseum.com/museum-notes/himalayan-art/images/dec26/h4495-400-87dc810729e4.webp",
+    "reader_notes": [],
+    "retired_photos": [
+      "h1601"
+    ],
+    "shelf": "west"
   },
   {
     "work_id": "w1603",
@@ -5131,12 +5425,15 @@
     "accession": "54.3099",
     "primary_photo": "h1603",
     "art_photos": [
-      "h1603"
+      "h1603",
+      "h4569"
     ],
     "label_photos": [
       "h1604"
     ],
-    "detail_photos": [],
+    "detail_photos": [
+      "h4569"
+    ],
     "tier": "catalogue",
     "scope": "himalayan",
     "religious_context": "Buddhist",
@@ -5180,7 +5477,8 @@
     "museum_label": "沃尔特斯艺术博物馆",
     "has_shared_frame": false,
     "default_gallery_photos": [
-      "h1603"
+      "h1603",
+      "h4569"
     ],
     "alternate_photos": [],
     "object_type": "sculpture",
@@ -5188,7 +5486,8 @@
     "image_alt_zh": "大黑天 · 15世纪 · Merton现场摄影",
     "primary_path": "images/originals/h1603.jpg",
     "thumbnail_path": "images/h1603-400.webp",
-    "reader_notes": []
+    "reader_notes": [],
+    "shelf": "tibet"
   },
   {
     "work_id": "w1605",
@@ -5201,14 +5500,19 @@
       "china-court"
     ],
     "accession": "54.3085A–B",
-    "primary_photo": "h1605",
+    "primary_photo": "h4572",
     "art_photos": [
-      "h1605"
+      "h4572",
+      "h4573",
+      "h4575"
     ],
     "label_photos": [
       "h1606"
     ],
-    "detail_photos": [],
+    "detail_photos": [
+      "h4573",
+      "h4575"
+    ],
     "tier": "catalogue",
     "scope": "himalayan",
     "religious_context": "Buddhist",
@@ -5250,15 +5554,21 @@
     "museum_label": "沃尔特斯艺术博物馆",
     "has_shared_frame": false,
     "default_gallery_photos": [
-      "h1605"
+      "h4572",
+      "h4573",
+      "h4575"
     ],
     "alternate_photos": [],
     "object_type": "sculpture",
     "map_enabled": true,
     "image_alt_zh": "狮面空行母 · 18世纪 · Merton现场摄影",
-    "primary_path": "images/originals/h1605.jpg",
-    "thumbnail_path": "images/h1605-400.webp",
-    "reader_notes": []
+    "primary_path": "https://images.mertonmuseum.com/museum-notes/himalayan-art/images/dec26/h4572-09addc7ccb05.webp",
+    "thumbnail_path": "https://images.mertonmuseum.com/museum-notes/himalayan-art/images/dec26/h4572-400-573d17feb57b.webp",
+    "reader_notes": [],
+    "retired_photos": [
+      "h1605"
+    ],
+    "shelf": "court"
   },
   {
     "work_id": "w1607",
@@ -5273,12 +5583,15 @@
     "accession": "54.3102",
     "primary_photo": "h1607",
     "art_photos": [
-      "h1607"
+      "h1607",
+      "h4524"
     ],
     "label_photos": [
       "h1608"
     ],
-    "detail_photos": [],
+    "detail_photos": [
+      "h4524"
+    ],
     "tier": "catalogue",
     "scope": "himalayan",
     "religious_context": "Buddhist",
@@ -5320,7 +5633,8 @@
     "museum_label": "沃尔特斯艺术博物馆",
     "has_shared_frame": false,
     "default_gallery_photos": [
-      "h1607"
+      "h1607",
+      "h4524"
     ],
     "alternate_photos": [],
     "object_type": "sculpture",
@@ -5328,7 +5642,8 @@
     "image_alt_zh": "大成就者札兰达拉巴 · 15世纪 · Merton现场摄影",
     "primary_path": "images/originals/h1607.jpg",
     "thumbnail_path": "images/h1607-400.webp",
-    "reader_notes": []
+    "reader_notes": [],
+    "shelf": "tibet"
   },
   {
     "work_id": "w1609",
@@ -5341,14 +5656,17 @@
       "tibet-broad"
     ],
     "accession": "54.3009",
-    "primary_photo": "h1609",
+    "primary_photo": "h4532",
     "art_photos": [
-      "h1609"
+      "h4532",
+      "h4533"
     ],
     "label_photos": [
       "h1610"
     ],
-    "detail_photos": [],
+    "detail_photos": [
+      "h4533"
+    ],
     "tier": "catalogue",
     "scope": "himalayan",
     "religious_context": "Buddhist",
@@ -5390,15 +5708,20 @@
     "museum_label": "沃尔特斯艺术博物馆",
     "has_shared_frame": false,
     "default_gallery_photos": [
-      "h1609"
+      "h4532",
+      "h4533"
     ],
     "alternate_photos": [],
     "object_type": "sculpture",
     "map_enabled": true,
     "image_alt_zh": "苦行上师 · 16世纪 · Merton现场摄影",
-    "primary_path": "images/originals/h1609.jpg",
-    "thumbnail_path": "images/h1609-400.webp",
-    "reader_notes": []
+    "primary_path": "https://images.mertonmuseum.com/museum-notes/himalayan-art/images/dec26/h4532-c6547ab7e820.webp",
+    "thumbnail_path": "https://images.mertonmuseum.com/museum-notes/himalayan-art/images/dec26/h4532-400-9a6f1feb1031.webp",
+    "reader_notes": [],
+    "retired_photos": [
+      "h1609"
+    ],
+    "shelf": "tibet"
   },
   {
     "work_id": "w1611",
@@ -5413,12 +5736,15 @@
     "accession": "54.3008",
     "primary_photo": "h1611",
     "art_photos": [
-      "h1611"
+      "h1611",
+      "h4544"
     ],
     "label_photos": [
       "h1612"
     ],
-    "detail_photos": [],
+    "detail_photos": [
+      "h4544"
+    ],
     "tier": "comparison",
     "scope": "himalayan",
     "religious_context": "Buddhist",
@@ -5462,7 +5788,8 @@
     "museum_label": "沃尔特斯艺术博物馆",
     "has_shared_frame": false,
     "default_gallery_photos": [
-      "h1611"
+      "h1611",
+      "h4544"
     ],
     "alternate_photos": [],
     "object_type": "sculpture",
@@ -5470,7 +5797,8 @@
     "image_alt_zh": "龙树：匝巴南杰造像 · 17世纪 · Merton现场摄影",
     "primary_path": "images/originals/h1611.jpg",
     "thumbnail_path": "images/h1611-400.webp",
-    "reader_notes": []
+    "reader_notes": [],
+    "shelf": "tibet"
   },
   {
     "work_id": "w1613",
@@ -5485,12 +5813,17 @@
     "accession": "54.3082",
     "primary_photo": "h1613",
     "art_photos": [
-      "h1613"
+      "h1613",
+      "h4540",
+      "h4541"
     ],
     "label_photos": [
       "h1614"
     ],
-    "detail_photos": [],
+    "detail_photos": [
+      "h4540",
+      "h4541"
+    ],
     "tier": "catalogue",
     "scope": "himalayan",
     "religious_context": "Buddhist",
@@ -5532,7 +5865,9 @@
     "museum_label": "沃尔特斯艺术博物馆",
     "has_shared_frame": false,
     "default_gallery_photos": [
-      "h1613"
+      "h1613",
+      "h4540",
+      "h4541"
     ],
     "alternate_photos": [],
     "object_type": "sculpture",
@@ -5540,7 +5875,8 @@
     "image_alt_zh": "宝冠佛坐像 · 11—12世纪 · Merton现场摄影",
     "primary_path": "images/originals/h1613.jpg",
     "thumbnail_path": "images/h1613-400.webp",
-    "reader_notes": []
+    "reader_notes": [],
+    "shelf": "tibet"
   },
   {
     "work_id": "w1615",
@@ -5614,7 +5950,8 @@
     "thumbnail_path": "images/h1615-400.webp",
     "reader_notes": [
       "馆方认为原用途尚不清楚，可能属于衣饰；现为刺绣残片。"
-    ]
+    ],
+    "shelf": "painting"
   },
   {
     "work_id": "w1617",
@@ -5627,14 +5964,21 @@
       "kathmandu-valley"
     ],
     "accession": "25.270",
-    "primary_photo": "h1617",
+    "primary_photo": "h4577",
     "art_photos": [
-      "h1617"
+      "h4577",
+      "h4578",
+      "h4579",
+      "h4580"
     ],
     "label_photos": [
       "h1618"
     ],
-    "detail_photos": [],
+    "detail_photos": [
+      "h4578",
+      "h4579",
+      "h4580"
+    ],
     "tier": "comparison",
     "scope": "himalayan",
     "religious_context": "Buddhist",
@@ -5680,15 +6024,22 @@
     "museum_label": "沃尔特斯艺术博物馆",
     "has_shared_frame": false,
     "default_gallery_photos": [
-      "h1617"
+      "h4577",
+      "h4578",
+      "h4579",
+      "h4580"
     ],
     "alternate_photos": [],
     "object_type": "sculpture",
     "map_enabled": true,
     "image_alt_zh": "泥塑金刚亥母 · 15世纪 · Merton现场摄影",
-    "primary_path": "images/originals/h1617.jpg",
-    "thumbnail_path": "images/h1617-400.webp",
-    "reader_notes": []
+    "primary_path": "https://images.mertonmuseum.com/museum-notes/himalayan-art/images/dec26/h4577-12005338d62e.webp",
+    "thumbnail_path": "https://images.mertonmuseum.com/museum-notes/himalayan-art/images/dec26/h4577-400-4b362e2b2b2d.webp",
+    "reader_notes": [],
+    "retired_photos": [
+      "h1617"
+    ],
+    "shelf": "nepal"
   },
   {
     "work_id": "w1619",
@@ -5702,14 +6053,19 @@
       "china-court"
     ],
     "accession": "54.3103",
-    "primary_photo": "h1619",
+    "primary_photo": "h4603",
     "art_photos": [
-      "h1619"
+      "h4603",
+      "h4604",
+      "h4605"
     ],
     "label_photos": [
       "h1620"
     ],
-    "detail_photos": [],
+    "detail_photos": [
+      "h4604",
+      "h4605"
+    ],
     "tier": "comparison",
     "scope": "himalayan",
     "religious_context": "Buddhist",
@@ -5760,15 +6116,21 @@
     "museum_label": "沃尔特斯艺术博物馆",
     "has_shared_frame": false,
     "default_gallery_photos": [
-      "h1619"
+      "h4603",
+      "h4604",
+      "h4605"
     ],
     "alternate_photos": [],
     "object_type": "sculpture",
     "map_enabled": true,
     "image_alt_zh": "时轮金刚与明妃 · 约1500年 · Merton现场摄影",
-    "primary_path": "images/originals/h1619.jpg",
-    "thumbnail_path": "images/h1619-400.webp",
-    "reader_notes": []
+    "primary_path": "https://images.mertonmuseum.com/museum-notes/himalayan-art/images/dec26/h4603-686b6389eaf7.webp",
+    "thumbnail_path": "https://images.mertonmuseum.com/museum-notes/himalayan-art/images/dec26/h4603-400-a3926838c2e8.webp",
+    "reader_notes": [],
+    "retired_photos": [
+      "h1619"
+    ],
+    "shelf": "tibet"
   },
   {
     "work_id": "w1621",
@@ -5781,14 +6143,19 @@
       "tibet-broad"
     ],
     "accession": "54.3101",
-    "primary_photo": "h1621",
+    "primary_photo": "h4607",
     "art_photos": [
-      "h1621"
+      "h4607",
+      "h4608",
+      "h4609"
     ],
     "label_photos": [
       "h1622"
     ],
-    "detail_photos": [],
+    "detail_photos": [
+      "h4608",
+      "h4609"
+    ],
     "tier": "comparison",
     "scope": "himalayan",
     "religious_context": "Buddhist",
@@ -5834,15 +6201,31 @@
     "museum_label": "沃尔特斯艺术博物馆",
     "has_shared_frame": false,
     "default_gallery_photos": [
-      "h1621"
+      "h4607",
+      "h4608",
+      "h4609"
     ],
     "alternate_photos": [],
     "object_type": "sculpture",
     "map_enabled": true,
     "image_alt_zh": "喜金刚与无我佛母 · 14世纪末—15世纪 · Merton现场摄影",
-    "primary_path": "images/originals/h1621.jpg",
-    "thumbnail_path": "images/h1621-400.webp",
-    "reader_notes": []
+    "primary_path": "https://images.mertonmuseum.com/museum-notes/himalayan-art/images/dec26/h4607-d3fc66f9b53d.webp",
+    "thumbnail_path": "https://images.mertonmuseum.com/museum-notes/himalayan-art/images/dec26/h4607-400-ab0d3c7dfd2b.webp",
+    "reader_notes": [],
+    "site_links": [
+      {
+        "href": "../w4656/",
+        "label": "对看 · 无我佛母二十三尊曼荼罗"
+      },
+      {
+        "href": "../w1536/",
+        "label": "对看 · 持兵器形喜金刚与无我佛母"
+      }
+    ],
+    "retired_photos": [
+      "h1621"
+    ],
+    "shelf": "tibet"
   },
   {
     "work_id": "w1623",
@@ -5919,7 +6302,8 @@
     "thumbnail_path": "images/h1623-400.webp",
     "reader_notes": [
       "鲁宾收藏，照片摄于西雅图借展现场。"
-    ]
+    ],
+    "shelf": "painting"
   },
   {
     "work_id": "w1629",
@@ -5989,7 +6373,8 @@
     "image_alt_zh": "十一面六臂观音 · 13—18世纪 · Merton现场摄影",
     "primary_path": "images/originals/h1629.jpg",
     "thumbnail_path": "images/h1629-400.webp",
-    "reader_notes": []
+    "reader_notes": [],
+    "shelf": "nepal"
   },
   {
     "work_id": "w1631",
@@ -6074,7 +6459,8 @@
     ],
     "reader_notes": [
       "馆方将本件联系到丹萨替的大型舍利塔或其他祠龛。Estournel另提出约1360年、第二座大型塔上层的归属；与馆方14世纪末—15世纪初的断代有别。"
-    ]
+    ],
+    "shelf": "tibet"
   },
   {
     "work_id": "w1633",
@@ -6150,7 +6536,8 @@
     "image_alt_zh": "施愿印文殊 · 13世纪末—14世纪 · Merton现场摄影",
     "primary_path": "images/originals/h1633.jpg",
     "thumbnail_path": "images/h1633-400.webp",
-    "reader_notes": []
+    "reader_notes": [],
+    "shelf": "tibet"
   },
   {
     "work_id": "w1635",
@@ -6220,7 +6607,8 @@
     "image_alt_zh": "明初触地印佛 · 14—15世纪 · Merton现场摄影",
     "primary_path": "images/originals/h1635.jpg",
     "thumbnail_path": "images/h1635-400.webp",
-    "reader_notes": []
+    "reader_notes": [],
+    "shelf": "court"
   },
   {
     "work_id": "w1637",
@@ -6290,7 +6678,8 @@
     "image_alt_zh": "说法印佛坐像 · 8世纪末—9世纪初 · Merton现场摄影",
     "primary_path": "images/originals/h1637.jpg",
     "thumbnail_path": "images/h1637-400.webp",
-    "reader_notes": []
+    "reader_notes": [],
+    "shelf": "northwest"
   },
   {
     "work_id": "w1639",
@@ -6362,7 +6751,8 @@
     "image_alt_zh": "因陀罗 · 约14世纪 · Merton现场摄影",
     "primary_path": "images/originals/h1639.jpg",
     "thumbnail_path": "images/h1639-400.webp",
-    "reader_notes": []
+    "reader_notes": [],
+    "shelf": "nepal"
   },
   {
     "work_id": "w1641",
@@ -6438,7 +6828,8 @@
     "thumbnail_path": "images/h1641-400.webp",
     "reader_notes": [
       "鲁宾收藏，照片摄于西雅图借展现场。"
-    ]
+    ],
+    "shelf": "painting"
   },
   {
     "work_id": "w1643",
@@ -6531,7 +6922,8 @@
         "href": "../../yongle-xuande/#w1643",
         "label": "永宣宫廷造像 · 作品细读"
       }
-    ]
+    ],
+    "shelf": "court"
   },
   {
     "work_id": "w1645",
@@ -6606,7 +6998,8 @@
     "thumbnail_path": "images/h1645-400.webp",
     "reader_notes": [
       "鲁宾收藏，照片摄于西雅图借展现场。"
-    ]
+    ],
+    "shelf": "painting"
   },
   {
     "work_id": "w1647",
@@ -6680,7 +7073,8 @@
     "thumbnail_path": "images/h1647-400.webp",
     "reader_notes": [
       "照片左侧为塔约项链，右侧圆盒为同柜陈列。"
-    ]
+    ],
+    "shelf": "ritual"
   },
   {
     "work_id": "w1649",
@@ -6750,7 +7144,9 @@
     "image_alt_zh": "降魔成道佛 · 约9世纪中叶 · Merton现场摄影",
     "primary_path": "images/originals/h1649.jpg",
     "thumbnail_path": "images/h1649-400.webp",
-    "reader_notes": []
+    "reader_notes": [],
+    "catalogue_home": "pala-stone",
+    "pala_category": "stone"
   },
   {
     "work_id": "w1651",
@@ -6826,7 +7222,9 @@
     "thumbnail_path": "images/h1651-400.webp",
     "reader_notes": [
       "象牙供养结构的上部已失，原来的顶部形制尚未确定。"
-    ]
+    ],
+    "catalogue_home": "pala-stone",
+    "pala_category": "ivory"
   },
   {
     "work_id": "w1653",
@@ -6902,7 +7300,8 @@
     "image_alt_zh": "触地印释迦牟尼 · 14世纪 · Merton现场摄影",
     "primary_path": "images/originals/h1653.jpg",
     "thumbnail_path": "images/h1653-400.webp",
-    "reader_notes": []
+    "reader_notes": [],
+    "shelf": "west"
   },
   {
     "work_id": "w1660",
@@ -6978,7 +7377,8 @@
     "thumbnail_path": "images/h1660-400.webp",
     "reader_notes": [
       "馆藏号2011.71据现场展签，单件官方记录尚待补充。"
-    ]
+    ],
+    "shelf": "ritual"
   },
   {
     "work_id": "w1662",
@@ -7048,7 +7448,9 @@
     "image_alt_zh": "帕拉佛坐像 · 9—10世纪 · Merton现场摄影",
     "primary_path": "images/originals/h1662.jpg",
     "thumbnail_path": "images/h1662-400.webp",
-    "reader_notes": []
+    "reader_notes": [],
+    "catalogue_home": "pala-stone",
+    "pala_category": "stone"
   },
   {
     "work_id": "w1664",
@@ -7135,7 +7537,8 @@
     "reader_notes": [
       "现场展签列克什米尔或高昌；现行馆录的文化栏为Chinese。克什米尔风格与具体产地是两个问题，这里保留两处候选归属。"
     ],
-    "dimensions_display": "展开：31.75 × 35.88 × 6.67厘米（据纳尔逊馆录）"
+    "dimensions_display": "展开：31.75 × 35.88 × 6.67厘米（据纳尔逊馆录）",
+    "shelf": "ritual"
   },
   {
     "work_id": "w1674",
@@ -7205,7 +7608,8 @@
     "image_alt_zh": "至上婆苏提婆—那罗延与化身 · 9世纪 · Merton现场摄影",
     "primary_path": "images/originals/h1674.jpg",
     "thumbnail_path": "images/h1674-400.webp",
-    "reader_notes": []
+    "reader_notes": [],
+    "shelf": "northwest"
   },
   {
     "work_id": "w1677",
@@ -7307,7 +7711,9 @@
         ]
       }
     ],
-    "height_cm": 82.3
+    "height_cm": 82.3,
+    "shelf": "west",
+    "pick_region": "古格"
   },
   {
     "work_id": "w1679",
@@ -7381,7 +7787,8 @@
     "image_alt_zh": "白观音：不空羂索观音 · 14世纪 · Merton现场摄影",
     "primary_path": "images/originals/h1679.jpg",
     "thumbnail_path": "images/h1679-400.webp",
-    "reader_notes": []
+    "reader_notes": [],
+    "shelf": "nepal"
   },
   {
     "work_id": "w1681",
@@ -7451,7 +7858,8 @@
     "image_alt_zh": "触地印佛坐像 · 14世纪 · Merton现场摄影",
     "primary_path": "images/originals/h1681.jpg",
     "thumbnail_path": "images/h1681-400.webp",
-    "reader_notes": []
+    "reader_notes": [],
+    "shelf": "tibet"
   },
   {
     "work_id": "w1683",
@@ -7525,7 +7933,14 @@
     "image_alt_zh": "持世佛母：纪年1082年 · 1082年冬 · Merton现场摄影",
     "primary_path": "images/originals/h1683.jpg",
     "thumbnail_path": "images/h1683-400.webp",
-    "reader_notes": []
+    "reader_notes": [],
+    "site_links": [
+      {
+        "href": "../w4548/",
+        "label": "对看 · 六臂持世佛母"
+      }
+    ],
+    "shelf": "nepal"
   },
   {
     "work_id": "w1685",
@@ -7597,7 +8012,8 @@
     "image_alt_zh": "甘珠尔经板：传承人物 · 18世纪 · Merton现场摄影",
     "primary_path": "images/originals/h1685.jpg",
     "thumbnail_path": "images/h1685-400.webp",
-    "reader_notes": []
+    "reader_notes": [],
+    "shelf": "ritual"
   },
   {
     "work_id": "w1687",
@@ -7669,7 +8085,8 @@
     "image_alt_zh": "六字观音经板 · 约18世纪或更早 · Merton现场摄影",
     "primary_path": "images/originals/h1687.jpg",
     "thumbnail_path": "images/h1687-400.webp",
-    "reader_notes": []
+    "reader_notes": [],
+    "shelf": "ritual"
   },
   {
     "work_id": "w1689",
@@ -7747,7 +8164,8 @@
     "reader_notes": [
       "三张照片摄于华盛顿史密森尼国立亚洲艺术博物馆，记录Alice S. Kandell收藏佛堂的正面与两侧陈设。"
     ],
-    "viewing_basis": "user_confirmed_Washington_NMAA"
+    "viewing_basis": "user_confirmed_Washington_NMAA",
+    "shelf": "ritual"
   },
   {
     "work_id": "w1692",
@@ -7831,7 +8249,14 @@
     "primary_path": "images/originals/h1692.jpg",
     "thumbnail_path": "images/h1692-400.webp",
     "reader_notes": [],
-    "dimensions_display": "88.9 × 73.7厘米"
+    "dimensions_display": "88.9 × 73.7厘米",
+    "site_links": [
+      {
+        "href": "../w4656/",
+        "label": "对看 · 无我佛母二十三尊曼荼罗"
+      }
+    ],
+    "shelf": "painting"
   },
   {
     "work_id": "w1698",
@@ -7905,7 +8330,9 @@
     "image_alt_zh": "空行观音 · 11—12世纪 · Merton现场摄影",
     "primary_path": "images/originals/h1698.jpg",
     "thumbnail_path": "images/h1698-400.webp",
-    "reader_notes": []
+    "reader_notes": [],
+    "catalogue_home": "pala-stone",
+    "pala_category": "stone"
   },
   {
     "work_id": "w1700",
@@ -7986,7 +8413,8 @@
     "image_alt_zh": "尼泊尔释迦牟尼立像 · 7世纪 · Merton现场摄影",
     "primary_path": "images/originals/h1700.jpg",
     "thumbnail_path": "images/h1700-400.webp",
-    "reader_notes": []
+    "reader_notes": [],
+    "shelf": "nepal"
   },
   {
     "work_id": "w1705",
@@ -8072,7 +8500,8 @@
     "reader_notes": [],
     "catalogue_intro": "高冠、项链与正直站姿，使这尊佛与许多菩萨像有了相近的外观。它已失去原有双手，身份辨认还须借助相近立像；绕到背后，敞开的像身让铸造与损伤的历史显露出来。",
     "height_cm": 123,
-    "dimensions_display": "123 × 45.7 × 27.9厘米（据收藏图录，详见虚舟作品页）"
+    "dimensions_display": "123 × 45.7 × 27.9厘米（据收藏图录，详见虚舟作品页）",
+    "shelf": "tibet"
   },
   {
     "work_id": "w1709",
@@ -8148,7 +8577,9 @@
         "label": "虚舟收藏中的同一件作品"
       }
     ],
-    "reader_notes": []
+    "reader_notes": [],
+    "catalogue_home": "pala-stone",
+    "pala_category": "bronzes"
   },
   {
     "work_id": "w1711",
@@ -8224,7 +8655,8 @@
         "label": "虚舟收藏中的同一件作品"
       }
     ],
-    "reader_notes": []
+    "reader_notes": [],
+    "shelf": "tibet"
   },
   {
     "work_id": "w1713",
@@ -8300,7 +8732,8 @@
         "label": "虚舟收藏中的同一件作品"
       }
     ],
-    "reader_notes": []
+    "reader_notes": [],
+    "shelf": "northwest"
   },
   {
     "work_id": "w1715",
@@ -8378,7 +8811,8 @@
         "label": "虚舟收藏中的同一件作品"
       }
     ],
-    "reader_notes": []
+    "reader_notes": [],
+    "shelf": "northwest"
   },
   {
     "work_id": "w1719",
@@ -8454,7 +8888,8 @@
         "label": "虚舟收藏中的同一件作品"
       }
     ],
-    "reader_notes": []
+    "reader_notes": [],
+    "shelf": "tibet"
   },
   {
     "work_id": "w1721",
@@ -8530,7 +8965,8 @@
         "label": "虚舟收藏中的同一件作品"
       }
     ],
-    "reader_notes": []
+    "reader_notes": [],
+    "shelf": "tibet"
   },
   {
     "work_id": "w1723",
@@ -8606,7 +9042,8 @@
         "label": "虚舟收藏中的同一件作品"
       }
     ],
-    "reader_notes": []
+    "reader_notes": [],
+    "shelf": "nepal"
   },
   {
     "work_id": "w1725",
@@ -8686,7 +9123,8 @@
     ],
     "reader_notes": [
       "现场展签的题名与说明段内容不符；本页采用题名、地区与年代，不据该段辨认手印或尊神。"
-    ]
+    ],
+    "shelf": "nepal"
   },
   {
     "work_id": "w1486",
@@ -8861,7 +9299,8 @@
     "public_label_photos": [
       "s2409"
     ],
-    "site_links": []
+    "site_links": [],
+    "shelf": "nepal"
   },
   {
     "work_id": "sama-08",
@@ -8976,7 +9415,9 @@
           }
         ]
       }
-    ]
+    ],
+    "catalogue_home": "pala-stone",
+    "pala_category": "stone"
   },
   {
     "work_id": "sama-09",
@@ -9091,7 +9532,8 @@
           }
         ]
       }
-    ]
+    ],
+    "shelf": "tibet"
   },
   {
     "work_id": "sama-10",
@@ -9179,7 +9621,8 @@
     "public_label_photos": [
       "s2420"
     ],
-    "site_links": []
+    "site_links": [],
+    "shelf": "tibet"
   },
   {
     "work_id": "sama-11",
@@ -9267,7 +9710,8 @@
     "public_label_photos": [
       "s2424"
     ],
-    "site_links": []
+    "site_links": [],
+    "shelf": "painting"
   },
   {
     "work_id": "sama-12",
@@ -9355,7 +9799,8 @@
     "public_label_photos": [
       "s2428"
     ],
-    "site_links": []
+    "site_links": [],
+    "shelf": "painting"
   },
   {
     "work_id": "sama-13",
@@ -9436,7 +9881,8 @@
     "public_label_photos": [
       "s2430"
     ],
-    "site_links": []
+    "site_links": [],
+    "shelf": "painting"
   },
   {
     "work_id": "sama-14",
@@ -9546,7 +9992,8 @@
           }
         ]
       }
-    ]
+    ],
+    "shelf": "ritual"
   },
   {
     "work_id": "sama-15",
@@ -9628,7 +10075,8 @@
     "public_label_photos": [
       "s2434"
     ],
-    "site_links": []
+    "site_links": [],
+    "shelf": "painting"
   },
   {
     "work_id": "sama-16",
@@ -9726,7 +10174,8 @@
         "href": "/museum-notes/himalayan-art/sama-17/",
         "label": "同柜陈列的佛龛背饰"
       }
-    ]
+    ],
+    "shelf": "tibet"
   },
   {
     "work_id": "sama-17",
@@ -9814,7 +10263,8 @@
         "href": "/museum-notes/himalayan-art/sama-16/",
         "label": "同柜陈列的弥勒立像"
       }
-    ]
+    ],
+    "shelf": "ritual"
   },
   {
     "work_id": "sama-18",
@@ -9899,7 +10349,8 @@
     "public_label_photos": [
       "s2440"
     ],
-    "site_links": []
+    "site_links": [],
+    "shelf": "court"
   },
   {
     "work_id": "sama-19",
@@ -9980,7 +10431,8 @@
     "public_label_photos": [
       "s2442"
     ],
-    "site_links": []
+    "site_links": [],
+    "shelf": "tibet"
   },
   {
     "work_id": "sama-20",
@@ -10061,7 +10513,8 @@
     "public_label_photos": [
       "s2444"
     ],
-    "site_links": []
+    "site_links": [],
+    "shelf": "ritual"
   },
   {
     "work_id": "sama-21",
@@ -10142,7 +10595,8 @@
     "public_label_photos": [
       "s2446"
     ],
-    "site_links": []
+    "site_links": [],
+    "shelf": "tibet"
   },
   {
     "work_id": "sama-22",
@@ -10223,7 +10677,8 @@
     "public_label_photos": [
       "s2448"
     ],
-    "site_links": []
+    "site_links": [],
+    "shelf": "tibet"
   },
   {
     "work_id": "sama-23",
@@ -10304,7 +10759,8 @@
     "public_label_photos": [
       "s2450"
     ],
-    "site_links": []
+    "site_links": [],
+    "shelf": "ritual"
   },
   {
     "work_id": "sama-24",
@@ -10387,7 +10843,8 @@
     "public_label_photos": [
       "s2452"
     ],
-    "site_links": []
+    "site_links": [],
+    "shelf": "ritual"
   },
   {
     "work_id": "sama-25",
@@ -10468,7 +10925,8 @@
     "public_label_photos": [
       "s2454"
     ],
-    "site_links": []
+    "site_links": [],
+    "shelf": "ritual"
   },
   {
     "work_id": "w3913",
@@ -10573,7 +11031,9 @@
         ]
       }
     ],
-    "height_cm": 45.5
+    "height_cm": 45.5,
+    "shelf": "west",
+    "pick_region": "古格风格"
   },
   {
     "work_id": "w3919",
@@ -10680,6 +11140,2020 @@
         ]
       }
     ],
-    "height_cm": 74.2
+    "height_cm": 74.2,
+    "shelf": "nepal",
+    "pick_region": "尼泊尔"
+  },
+  {
+    "work_id": "w4426",
+    "title_zh": "王室女供养人",
+    "title_en": "Royal Female Donor",
+    "date_label": "约1500年",
+    "date_start": 1500,
+    "date_end": 1500,
+    "region_ids": [
+      "nepal-broad"
+    ],
+    "region_display": "尼泊尔",
+    "accession": "1978.89",
+    "art_photos": [
+      "h4426"
+    ],
+    "detail_photos": [],
+    "label_photos": [],
+    "tier": "catalogue",
+    "scope": "himalayan",
+    "metadata_basis": "photographed_label",
+    "verification_status": "photo_label_checked",
+    "source_ids": [
+      "R4426"
+    ],
+    "public": true,
+    "materials_display": "青铜",
+    "reading_unit_ids": [],
+    "chapter_ids": [],
+    "map_associations": [
+      {
+        "place_id": "nepal-broad",
+        "relationship": "regional_attribution",
+        "certainty": "regional_only"
+      }
+    ],
+    "collection_museum_id": "cleveland",
+    "display_museum_id": "cleveland",
+    "collection_label": "克利夫兰美术馆",
+    "museum_label": "克利夫兰美术馆",
+    "has_shared_frame": false,
+    "object_type": "sculpture",
+    "map_enabled": true,
+    "image_alt_zh": "王室女供养人 · 约1500年 · Merton现场摄影",
+    "reader_notes": [],
+    "catalogue_paragraphs": [
+      "一手持灯，脚下踏着莲花。展签推测，她可能出资造了一组雕像，其中也包括自己。"
+    ],
+    "primary_photo": "h4426",
+    "default_gallery_photos": [
+      "h4426"
+    ],
+    "alternate_photos": [],
+    "primary_path": "https://images.mertonmuseum.com/museum-notes/himalayan-art/images/dec26/h4426-f73c94458977.webp",
+    "thumbnail_path": "https://images.mertonmuseum.com/museum-notes/himalayan-art/images/dec26/h4426-400-c87e5adae89a.webp",
+    "shelf": "nepal"
+  },
+  {
+    "work_id": "w4461",
+    "title_zh": "金刚护菩萨",
+    "title_en": "Bodhisattva Vajraraksha",
+    "date_label": "约11世纪",
+    "date_start": 1000,
+    "date_end": 1099,
+    "region_ids": [
+      "western-tibet"
+    ],
+    "region_display": "西藏西部",
+    "accession": "1989.363",
+    "art_photos": [
+      "h4461",
+      "h4462"
+    ],
+    "detail_photos": [
+      "h4462"
+    ],
+    "label_photos": [],
+    "tier": "catalogue",
+    "scope": "himalayan",
+    "metadata_basis": "photographed_label",
+    "verification_status": "photo_label_checked",
+    "source_ids": [
+      "R4461"
+    ],
+    "public": true,
+    "materials_display": "银",
+    "reading_unit_ids": [],
+    "chapter_ids": [],
+    "map_associations": [
+      {
+        "place_id": "western-tibet",
+        "relationship": "regional_attribution",
+        "certainty": "regional_only"
+      }
+    ],
+    "collection_museum_id": "cleveland",
+    "display_museum_id": "cleveland",
+    "collection_label": "克利夫兰美术馆",
+    "museum_label": "克利夫兰美术馆",
+    "has_shared_frame": false,
+    "object_type": "sculpture",
+    "map_enabled": true,
+    "image_alt_zh": "金刚护菩萨 · 约11世纪 · Merton现场摄影",
+    "reader_notes": [],
+    "catalogue_paragraphs": [
+      "双臂在胸前交叉。按展签，这件银像原属一组金刚界曼荼罗尊像。"
+    ],
+    "site_links": [
+      {
+        "href": "../w1544/",
+        "label": "对看 · 十一面观音"
+      }
+    ],
+    "primary_photo": "h4461",
+    "default_gallery_photos": [
+      "h4461",
+      "h4462"
+    ],
+    "alternate_photos": [],
+    "primary_path": "https://images.mertonmuseum.com/museum-notes/himalayan-art/images/dec26/h4461-8e9404dc7988.webp",
+    "thumbnail_path": "https://images.mertonmuseum.com/museum-notes/himalayan-art/images/dec26/h4461-400-f37adefa94c1.webp",
+    "shelf": "west"
+  },
+  {
+    "work_id": "w4469",
+    "title_zh": "克什米尔观音坐像",
+    "title_en": "Seated Avalokiteshvara",
+    "date_label": "8世纪",
+    "date_start": 700,
+    "date_end": 799,
+    "region_ids": [
+      "kashmir"
+    ],
+    "region_display": "克什米尔",
+    "accession": "1971.20",
+    "art_photos": [
+      "h4469"
+    ],
+    "detail_photos": [],
+    "label_photos": [],
+    "tier": "catalogue",
+    "scope": "himalayan",
+    "metadata_basis": "photographed_label",
+    "verification_status": "photo_label_checked",
+    "source_ids": [
+      "R4469"
+    ],
+    "public": true,
+    "materials_display": "青铜覆银",
+    "reading_unit_ids": [],
+    "chapter_ids": [],
+    "map_associations": [
+      {
+        "place_id": "kashmir",
+        "relationship": "regional_attribution",
+        "certainty": "regional_only"
+      }
+    ],
+    "collection_museum_id": "cleveland",
+    "display_museum_id": "cleveland",
+    "collection_label": "克利夫兰美术馆",
+    "museum_label": "克利夫兰美术馆",
+    "has_shared_frame": false,
+    "object_type": "sculpture",
+    "map_enabled": true,
+    "image_alt_zh": "克什米尔观音坐像 · 8世纪 · Merton现场摄影",
+    "reader_notes": [],
+    "catalogue_paragraphs": [
+      "莲座下还刻出一小片山岩。右掌朝外施愿，冠中有一尊极小的阿弥陀佛。"
+    ],
+    "site_links": [
+      {
+        "href": "../w1546/",
+        "label": "对看 · 曾由西藏王族僧人供奉的克什米尔佛"
+      }
+    ],
+    "primary_photo": "h4469",
+    "default_gallery_photos": [
+      "h4469"
+    ],
+    "alternate_photos": [],
+    "primary_path": "https://images.mertonmuseum.com/museum-notes/himalayan-art/images/dec26/h4469-292d5e5026c3.webp",
+    "thumbnail_path": "https://images.mertonmuseum.com/museum-notes/himalayan-art/images/dec26/h4469-400-eba855f5589a.webp",
+    "shelf": "northwest"
+  },
+  {
+    "work_id": "w4488",
+    "title_zh": "舞蹈象头神",
+    "title_en": "Dancing Ganesha",
+    "date_label": "15—16世纪",
+    "date_start": 1400,
+    "date_end": 1599,
+    "region_ids": [
+      "nepal-broad"
+    ],
+    "region_display": "尼泊尔",
+    "accession": "54.3011",
+    "art_photos": [
+      "h4488"
+    ],
+    "detail_photos": [],
+    "label_photos": [],
+    "tier": "catalogue",
+    "scope": "himalayan",
+    "metadata_basis": "photographed_label",
+    "verification_status": "photo_label_checked",
+    "source_ids": [
+      "R4488"
+    ],
+    "public": true,
+    "materials_display": "鎏金铜合金",
+    "reading_unit_ids": [],
+    "chapter_ids": [],
+    "map_associations": [
+      {
+        "place_id": "nepal-broad",
+        "relationship": "regional_attribution",
+        "certainty": "regional_only"
+      }
+    ],
+    "collection_museum_id": "walters",
+    "display_museum_id": "walters",
+    "collection_label": "沃尔特斯艺术博物馆",
+    "museum_label": "沃尔特斯艺术博物馆",
+    "has_shared_frame": false,
+    "object_type": "sculpture",
+    "map_enabled": true,
+    "image_alt_zh": "舞蹈象头神 · 15—16世纪 · Merton现场摄影",
+    "reader_notes": [],
+    "catalogue_paragraphs": [
+      "象鼻弯进左手捧着的甜食碗里。腰上盘着的蛇，恰好也弯成一道相似的曲线。"
+    ],
+    "primary_photo": "h4488",
+    "default_gallery_photos": [
+      "h4488"
+    ],
+    "alternate_photos": [],
+    "primary_path": "https://images.mertonmuseum.com/museum-notes/himalayan-art/images/dec26/h4488-d26b28e38858.webp",
+    "thumbnail_path": "https://images.mertonmuseum.com/museum-notes/himalayan-art/images/dec26/h4488-400-cf0ca664018f.webp",
+    "shelf": "nepal"
+  },
+  {
+    "work_id": "w4509",
+    "title_zh": "铃尊者与洪水",
+    "title_en": "Mahasiddha Ghantapa and the Great Flood",
+    "date_label": "18世纪",
+    "date_start": 1700,
+    "date_end": 1799,
+    "region_ids": [
+      "eastern-tibet"
+    ],
+    "region_display": "西藏康区",
+    "accession": "35.303",
+    "art_photos": [
+      "h4509",
+      "h4510"
+    ],
+    "detail_photos": [
+      "h4510"
+    ],
+    "label_photos": [],
+    "tier": "catalogue",
+    "scope": "himalayan",
+    "metadata_basis": "photographed_label",
+    "verification_status": "photo_label_checked",
+    "source_ids": [
+      "R4509"
+    ],
+    "public": true,
+    "materials_display": "棉布不透明水彩",
+    "reading_unit_ids": [],
+    "chapter_ids": [],
+    "map_associations": [
+      {
+        "place_id": "eastern-tibet",
+        "relationship": "regional_attribution",
+        "certainty": "regional_only"
+      }
+    ],
+    "collection_museum_id": "walters",
+    "display_museum_id": "walters",
+    "collection_label": "沃尔特斯艺术博物馆",
+    "museum_label": "沃尔特斯艺术博物馆",
+    "has_shared_frame": false,
+    "object_type": "painting",
+    "map_enabled": true,
+    "image_alt_zh": "铃尊者与洪水 · 18世纪 · Merton现场摄影",
+    "reader_notes": [],
+    "catalogue_paragraphs": [
+      "画面上方，铃尊者与明妃腾空而起。顺着蓝色水瓶倾出的洪水望向右下角，白身观音举手止住了水势。"
+    ],
+    "site_links": [
+      {
+        "href": "../w4613/",
+        "label": "对看 · 金刚铃"
+      }
+    ],
+    "primary_photo": "h4509",
+    "default_gallery_photos": [
+      "h4509",
+      "h4510"
+    ],
+    "alternate_photos": [],
+    "primary_path": "https://images.mertonmuseum.com/museum-notes/himalayan-art/images/dec26/h4509-417eea2d1fda.webp",
+    "thumbnail_path": "https://images.mertonmuseum.com/museum-notes/himalayan-art/images/dec26/h4509-400-66a425b5772f.webp",
+    "shelf": "painting"
+  },
+  {
+    "work_id": "w4526",
+    "title_zh": "木雕比丘坐像",
+    "title_en": "Buddhist Monk",
+    "date_label": "15世纪",
+    "date_start": 1400,
+    "date_end": 1499,
+    "region_ids": [
+      "tibet-broad"
+    ],
+    "region_display": "西藏",
+    "accession": "61.360",
+    "art_photos": [
+      "h4526",
+      "h4527"
+    ],
+    "detail_photos": [
+      "h4527"
+    ],
+    "label_photos": [],
+    "tier": "catalogue",
+    "scope": "himalayan",
+    "metadata_basis": "photographed_label",
+    "verification_status": "photo_label_checked",
+    "source_ids": [
+      "R4526"
+    ],
+    "public": true,
+    "materials_display": "木，黑彩与金彩",
+    "reading_unit_ids": [],
+    "chapter_ids": [],
+    "map_associations": [
+      {
+        "place_id": "tibet-broad",
+        "relationship": "regional_attribution",
+        "certainty": "regional_only"
+      }
+    ],
+    "collection_museum_id": "walters",
+    "display_museum_id": "walters",
+    "collection_label": "沃尔特斯艺术博物馆",
+    "museum_label": "沃尔特斯艺术博物馆",
+    "has_shared_frame": false,
+    "object_type": "sculpture",
+    "map_enabled": true,
+    "image_alt_zh": "木雕比丘坐像 · 15世纪 · Merton现场摄影",
+    "reader_notes": [],
+    "catalogue_paragraphs": [
+      "深色的身体与金色衣缘几乎融为一体。侧面能看清右手垂至膝边，衣褶绕着手腕折回。"
+    ],
+    "primary_photo": "h4526",
+    "default_gallery_photos": [
+      "h4526",
+      "h4527"
+    ],
+    "alternate_photos": [],
+    "primary_path": "https://images.mertonmuseum.com/museum-notes/himalayan-art/images/dec26/h4526-ef2dde929b5b.webp",
+    "thumbnail_path": "https://images.mertonmuseum.com/museum-notes/himalayan-art/images/dec26/h4526-400-6f37b8adb0df.webp",
+    "shelf": "tibet"
+  },
+  {
+    "work_id": "w4529",
+    "title_zh": "南嘉扎巴桑布喇嘛像",
+    "title_en": "Lama Namgyal Dragpa Zangpo",
+    "date_label": "15世纪",
+    "date_start": 1400,
+    "date_end": 1499,
+    "region_ids": [
+      "tibet-broad"
+    ],
+    "region_display": "西藏",
+    "accession": "54.3096",
+    "art_photos": [
+      "h4529",
+      "h4530"
+    ],
+    "detail_photos": [
+      "h4530"
+    ],
+    "label_photos": [],
+    "tier": "catalogue",
+    "scope": "himalayan",
+    "metadata_basis": "photographed_label",
+    "verification_status": "photo_label_checked",
+    "source_ids": [
+      "R4529"
+    ],
+    "public": true,
+    "materials_display": "鎏金铜合金，残留树脂",
+    "reading_unit_ids": [],
+    "chapter_ids": [],
+    "map_associations": [
+      {
+        "place_id": "tibet-broad",
+        "relationship": "regional_attribution",
+        "certainty": "regional_only"
+      }
+    ],
+    "collection_museum_id": "walters",
+    "display_museum_id": "walters",
+    "collection_label": "沃尔特斯艺术博物馆",
+    "museum_label": "沃尔特斯艺术博物馆",
+    "has_shared_frame": false,
+    "object_type": "sculpture",
+    "map_enabled": true,
+    "image_alt_zh": "南嘉扎巴桑布喇嘛像 · 15世纪 · Merton现场摄影",
+    "reader_notes": [],
+    "catalogue_paragraphs": [
+      "袈裟的边缘斜过胸口，往下是两层相对的莲瓣。花瓣宽厚，瓣尖微微翘起。"
+    ],
+    "primary_photo": "h4529",
+    "default_gallery_photos": [
+      "h4529",
+      "h4530"
+    ],
+    "alternate_photos": [],
+    "primary_path": "https://images.mertonmuseum.com/museum-notes/himalayan-art/images/dec26/h4529-dee0a729156e.webp",
+    "thumbnail_path": "https://images.mertonmuseum.com/museum-notes/himalayan-art/images/dec26/h4529-400-d3e9ffa6d689.webp",
+    "shelf": "tibet"
+  },
+  {
+    "work_id": "w4535",
+    "title_zh": "尸陀林主彩绘供柜",
+    "title_en": "Cabinet with Chitipati",
+    "date_label": "19世纪",
+    "date_start": 1800,
+    "date_end": 1899,
+    "region_ids": [
+      "tibet-broad"
+    ],
+    "region_display": "西藏",
+    "accession": "F.198",
+    "art_photos": [
+      "h4535"
+    ],
+    "detail_photos": [],
+    "label_photos": [],
+    "tier": "catalogue",
+    "scope": "himalayan",
+    "metadata_basis": "photographed_label",
+    "verification_status": "photo_label_checked",
+    "source_ids": [],
+    "public": true,
+    "materials_display": "木、皮革、颜料及金饰",
+    "reading_unit_ids": [],
+    "chapter_ids": [],
+    "map_associations": [
+      {
+        "place_id": "tibet-broad",
+        "relationship": "regional_attribution",
+        "certainty": "regional_only"
+      }
+    ],
+    "collection_museum_id": null,
+    "display_museum_id": "walters",
+    "collection_label": "约翰与贝尔特·福特承诺捐赠",
+    "museum_label": "沃尔特斯艺术博物馆",
+    "has_shared_frame": false,
+    "object_type": "ritual_object",
+    "map_enabled": true,
+    "image_alt_zh": "尸陀林主彩绘供柜 · 19世纪 · Merton现场摄影",
+    "reader_notes": [],
+    "catalogue_paragraphs": [
+      "柜门上两具骷髅相对起舞。展签提到，柜子打开后本身也可能充当供龛。"
+    ],
+    "primary_photo": "h4535",
+    "default_gallery_photos": [
+      "h4535"
+    ],
+    "alternate_photos": [],
+    "primary_path": "https://images.mertonmuseum.com/museum-notes/himalayan-art/images/dec26/h4535-dc76bcea502a.webp",
+    "thumbnail_path": "https://images.mertonmuseum.com/museum-notes/himalayan-art/images/dec26/h4535-400-e3cb8cb90eb2.webp",
+    "shelf": "ritual"
+  },
+  {
+    "work_id": "w4546",
+    "title_zh": "上师蒋巴噶玛达杰像",
+    "title_en": "Teacher Jampa Karma Dargyay",
+    "date_label": "约16世纪",
+    "date_start": 1500,
+    "date_end": 1599,
+    "region_ids": [
+      "tibet-broad"
+    ],
+    "region_display": "西藏",
+    "accession": "54.3095",
+    "art_photos": [
+      "h4546"
+    ],
+    "detail_photos": [],
+    "label_photos": [],
+    "tier": "catalogue",
+    "scope": "himalayan",
+    "metadata_basis": "photographed_label",
+    "verification_status": "photo_label_checked",
+    "source_ids": [
+      "R4546"
+    ],
+    "public": true,
+    "materials_display": "青铜嵌银与铜",
+    "reading_unit_ids": [],
+    "chapter_ids": [],
+    "map_associations": [
+      {
+        "place_id": "tibet-broad",
+        "relationship": "regional_attribution",
+        "certainty": "regional_only"
+      }
+    ],
+    "collection_museum_id": "walters",
+    "display_museum_id": "walters",
+    "collection_label": "沃尔特斯艺术博物馆",
+    "museum_label": "沃尔特斯艺术博物馆",
+    "has_shared_frame": false,
+    "object_type": "sculpture",
+    "map_enabled": true,
+    "image_alt_zh": "上师蒋巴噶玛达杰像 · 约16世纪 · Merton现场摄影",
+    "reader_notes": [],
+    "catalogue_paragraphs": [
+      "帽檐在额头上留下一道阴影。右手在胸前，左掌摊开，平放在膝间。"
+    ],
+    "primary_photo": "h4546",
+    "default_gallery_photos": [
+      "h4546"
+    ],
+    "alternate_photos": [],
+    "primary_path": "https://images.mertonmuseum.com/museum-notes/himalayan-art/images/dec26/h4546-f7421271211a.webp",
+    "thumbnail_path": "https://images.mertonmuseum.com/museum-notes/himalayan-art/images/dec26/h4546-400-23e15e8b6c64.webp",
+    "shelf": "tibet"
+  },
+  {
+    "work_id": "w4639",
+    "title_zh": "四臂六字观音",
+    "title_en": "Multi-Armed Avalokiteshvara",
+    "date_label": "16世纪至17世纪初",
+    "date_start": 1500,
+    "date_end": 1625,
+    "region_ids": [
+      "tibet-broad"
+    ],
+    "region_display": "西藏",
+    "accession": "54.3100",
+    "art_photos": [
+      "h4639"
+    ],
+    "detail_photos": [],
+    "label_photos": [],
+    "tier": "catalogue",
+    "scope": "himalayan",
+    "metadata_basis": "photographed_label",
+    "verification_status": "photo_label_checked",
+    "source_ids": [
+      "R4639"
+    ],
+    "public": true,
+    "materials_display": "鎏金铜合金、彩绘与半宝石",
+    "reading_unit_ids": [],
+    "chapter_ids": [],
+    "map_associations": [
+      {
+        "place_id": "tibet-broad",
+        "relationship": "regional_attribution",
+        "certainty": "regional_only"
+      }
+    ],
+    "collection_museum_id": "walters",
+    "display_museum_id": "walters",
+    "collection_label": "沃尔特斯艺术博物馆",
+    "museum_label": "沃尔特斯艺术博物馆",
+    "has_shared_frame": false,
+    "object_type": "sculpture",
+    "map_enabled": true,
+    "image_alt_zh": "四臂六字观音 · 16世纪至17世纪初 · Merton现场摄影",
+    "reader_notes": [
+      "另一版展签题为《观音菩萨》，年代写作16世纪末或17世纪。两版馆藏号均为54.3100。"
+    ],
+    "catalogue_paragraphs": [
+      "前两手合于胸口，后两臂从肩旁展开。展签以合掌和莲花辨认六字观音，后方右手原持的念珠已经不见了。"
+    ],
+    "dimensions_display": "高18.6厘米，宽11厘米，深9厘米",
+    "site_links": [
+      {
+        "href": "../w4551/",
+        "label": "对看 · 高莲座四臂观音"
+      }
+    ],
+    "primary_photo": "h4639",
+    "default_gallery_photos": [
+      "h4639"
+    ],
+    "alternate_photos": [],
+    "primary_path": "https://images.mertonmuseum.com/museum-notes/himalayan-art/images/dec26/h4639-623de14f43c9.webp",
+    "thumbnail_path": "https://images.mertonmuseum.com/museum-notes/himalayan-art/images/dec26/h4639-400-e7e382b51081-v2.webp",
+    "shelf": "tibet"
+  },
+  {
+    "work_id": "w4548",
+    "title_zh": "六臂持世佛母",
+    "title_en": "Vasudhara",
+    "date_label": "16世纪",
+    "date_start": 1500,
+    "date_end": 1599,
+    "region_ids": [
+      "nepal-broad"
+    ],
+    "region_display": "尼泊尔",
+    "accession": "F.156",
+    "art_photos": [
+      "h4548",
+      "h4549"
+    ],
+    "detail_photos": [
+      "h4549"
+    ],
+    "label_photos": [],
+    "tier": "catalogue",
+    "scope": "himalayan",
+    "metadata_basis": "photographed_label",
+    "verification_status": "photo_label_checked",
+    "source_ids": [],
+    "public": true,
+    "materials_display": "鎏金铜合金，残留彩绘",
+    "reading_unit_ids": [],
+    "chapter_ids": [],
+    "map_associations": [
+      {
+        "place_id": "nepal-broad",
+        "relationship": "regional_attribution",
+        "certainty": "regional_only"
+      }
+    ],
+    "collection_museum_id": null,
+    "display_museum_id": "walters",
+    "collection_label": "约翰与贝尔特·福特承诺捐赠",
+    "museum_label": "沃尔特斯艺术博物馆",
+    "has_shared_frame": false,
+    "object_type": "sculpture",
+    "map_enabled": true,
+    "image_alt_zh": "六臂持世佛母 · 16世纪 · Merton现场摄影",
+    "reader_notes": [],
+    "catalogue_paragraphs": [
+      "六只手分成三层。沿着观者右边从下往上看，宝瓶、谷穗和经书排在一侧，分别呼应财富、收成与智慧。"
+    ],
+    "site_links": [
+      {
+        "href": "../w1683/",
+        "label": "对看 · 持世佛母：纪年1082年"
+      }
+    ],
+    "primary_photo": "h4548",
+    "default_gallery_photos": [
+      "h4548",
+      "h4549"
+    ],
+    "alternate_photos": [],
+    "primary_path": "https://images.mertonmuseum.com/museum-notes/himalayan-art/images/dec26/h4548-a1fe9855b33c.webp",
+    "thumbnail_path": "https://images.mertonmuseum.com/museum-notes/himalayan-art/images/dec26/h4548-400-5327c6f195a8.webp",
+    "shelf": "nepal"
+  },
+  {
+    "work_id": "w4554",
+    "title_zh": "西尼泊尔度母",
+    "title_en": "Tara",
+    "date_label": "约1300年",
+    "date_start": 1300,
+    "date_end": 1300,
+    "region_ids": [
+      "nepal-broad"
+    ],
+    "region_display": "尼泊尔西部",
+    "accession": "54.3012",
+    "art_photos": [
+      "h4554",
+      "h4555",
+      "h4556"
+    ],
+    "detail_photos": [
+      "h4555",
+      "h4556"
+    ],
+    "label_photos": [],
+    "tier": "catalogue",
+    "scope": "himalayan",
+    "metadata_basis": "photographed_label",
+    "verification_status": "photo_label_checked",
+    "source_ids": [
+      "R4554"
+    ],
+    "public": true,
+    "materials_display": "鎏金铜合金、绿松石与残彩",
+    "reading_unit_ids": [],
+    "chapter_ids": [],
+    "map_associations": [
+      {
+        "place_id": "nepal-broad",
+        "relationship": "regional_attribution",
+        "certainty": "regional_only"
+      }
+    ],
+    "collection_museum_id": "walters",
+    "display_museum_id": "walters",
+    "collection_label": "沃尔特斯艺术博物馆",
+    "museum_label": "沃尔特斯艺术博物馆",
+    "has_shared_frame": false,
+    "object_type": "sculpture",
+    "map_enabled": true,
+    "image_alt_zh": "西尼泊尔度母 · 约1300年 · Merton现场摄影",
+    "reader_notes": [],
+    "catalogue_paragraphs": [
+      "右腿从座上垂下，右手沿着膝盖向外伸。转到侧面，冠叶、耳饰和肩上的莲花分出了前后。"
+    ],
+    "site_links": [
+      {
+        "href": "../w4588/",
+        "label": "对看 · 度母坐像"
+      }
+    ],
+    "primary_photo": "h4554",
+    "default_gallery_photos": [
+      "h4554",
+      "h4555",
+      "h4556"
+    ],
+    "alternate_photos": [],
+    "primary_path": "https://images.mertonmuseum.com/museum-notes/himalayan-art/images/dec26/h4554-ce914f7c9dd2.webp",
+    "thumbnail_path": "https://images.mertonmuseum.com/museum-notes/himalayan-art/images/dec26/h4554-400-cb5fd4985873.webp",
+    "shelf": "nepal"
+  },
+  {
+    "work_id": "w4558",
+    "title_zh": "菩萨纹门框残件",
+    "title_en": "Doorjamb with Bodhisattvas",
+    "date_label": "12世纪",
+    "date_start": 1100,
+    "date_end": 1199,
+    "region_ids": [
+      "pala-india"
+    ],
+    "region_display": "比哈尔或孟加拉",
+    "accession": "25.264",
+    "art_photos": [
+      "h4558",
+      "h4559",
+      "h4560"
+    ],
+    "detail_photos": [
+      "h4559",
+      "h4560"
+    ],
+    "label_photos": [],
+    "tier": "catalogue",
+    "scope": "pala",
+    "metadata_basis": "photographed_label",
+    "verification_status": "photo_label_checked",
+    "source_ids": [
+      "R4558"
+    ],
+    "public": true,
+    "materials_display": "片岩",
+    "reading_unit_ids": [],
+    "chapter_ids": [],
+    "map_associations": [
+      {
+        "place_id": "pala-india",
+        "relationship": "regional_attribution",
+        "certainty": "regional_only"
+      }
+    ],
+    "collection_museum_id": "walters",
+    "display_museum_id": "walters",
+    "collection_label": "沃尔特斯艺术博物馆",
+    "museum_label": "沃尔特斯艺术博物馆",
+    "has_shared_frame": false,
+    "object_type": "sculpture",
+    "map_enabled": true,
+    "image_alt_zh": "菩萨纹门框残件 · 12世纪 · Merton现场摄影",
+    "reader_notes": [],
+    "catalogue_paragraphs": [
+      "一条藤蔓盘出五个圆框，里面坐着一位上师与四位菩萨。展签推测，这方石雕可能原在寺内佛龛的入口一侧。"
+    ],
+    "primary_photo": "h4558",
+    "default_gallery_photos": [
+      "h4558",
+      "h4559",
+      "h4560"
+    ],
+    "alternate_photos": [],
+    "primary_path": "https://images.mertonmuseum.com/museum-notes/pala-stone/images/dec26/h4558-aa5a0ab84cea.webp",
+    "thumbnail_path": "https://images.mertonmuseum.com/museum-notes/pala-stone/images/dec26/h4558-400-0493373fbfaa.webp",
+    "catalogue_home": "pala-stone",
+    "pala_category": "stone"
+  },
+  {
+    "work_id": "w4562",
+    "title_zh": "怖畏湿婆头像",
+    "title_en": "Head of Bhairava",
+    "date_label": "14世纪末至15世纪",
+    "date_start": 1375,
+    "date_end": 1499,
+    "region_ids": [
+      "nepal-broad"
+    ],
+    "region_display": "尼泊尔",
+    "accession": "61.359",
+    "art_photos": [
+      "h4562"
+    ],
+    "detail_photos": [],
+    "label_photos": [],
+    "tier": "catalogue",
+    "scope": "himalayan",
+    "metadata_basis": "photographed_label",
+    "verification_status": "photo_label_checked",
+    "source_ids": [
+      "R4562"
+    ],
+    "public": true,
+    "materials_display": "彩绘木雕",
+    "reading_unit_ids": [],
+    "chapter_ids": [],
+    "map_associations": [
+      {
+        "place_id": "nepal-broad",
+        "relationship": "regional_attribution",
+        "certainty": "regional_only"
+      }
+    ],
+    "collection_museum_id": "walters",
+    "display_museum_id": "walters",
+    "collection_label": "沃尔特斯艺术博物馆",
+    "museum_label": "沃尔特斯艺术博物馆",
+    "has_shared_frame": false,
+    "object_type": "ritual_object",
+    "map_enabled": true,
+    "image_alt_zh": "怖畏湿婆头像 · 14世纪末至15世纪 · Merton现场摄影",
+    "reader_notes": [],
+    "catalogue_paragraphs": [
+      "口部的小孔曾接一根细管。按馆方说明，因陀罗节期间，信众可从这样的神像口中饮用祝圣过的米酒。"
+    ],
+    "primary_photo": "h4562",
+    "default_gallery_photos": [
+      "h4562"
+    ],
+    "alternate_photos": [],
+    "primary_path": "https://images.mertonmuseum.com/museum-notes/himalayan-art/images/dec26/h4562-7e8ab6a3ec0c.webp",
+    "thumbnail_path": "https://images.mertonmuseum.com/museum-notes/himalayan-art/images/dec26/h4562-400-f32c1a8cd41a.webp",
+    "shelf": "ritual"
+  },
+  {
+    "work_id": "w4564",
+    "title_zh": "大威德金刚与明妃唐卡",
+    "title_en": "Vajrabhairava with Vajravetali",
+    "date_label": "18世纪",
+    "date_start": 1700,
+    "date_end": 1799,
+    "region_ids": [
+      "tibet-broad"
+    ],
+    "region_display": "西藏",
+    "accession": "35.293",
+    "art_photos": [
+      "h4564",
+      "h4565",
+      "h4566"
+    ],
+    "detail_photos": [
+      "h4565",
+      "h4566"
+    ],
+    "label_photos": [],
+    "tier": "catalogue",
+    "scope": "himalayan",
+    "metadata_basis": "photographed_label",
+    "verification_status": "photo_label_checked",
+    "source_ids": [
+      "R4564"
+    ],
+    "public": true,
+    "materials_display": "棉布不透明水彩",
+    "reading_unit_ids": [],
+    "chapter_ids": [],
+    "map_associations": [
+      {
+        "place_id": "tibet-broad",
+        "relationship": "regional_attribution",
+        "certainty": "regional_only"
+      }
+    ],
+    "collection_museum_id": "walters",
+    "display_museum_id": "walters",
+    "collection_label": "沃尔特斯艺术博物馆",
+    "museum_label": "沃尔特斯艺术博物馆",
+    "has_shared_frame": false,
+    "object_type": "painting",
+    "map_enabled": true,
+    "image_alt_zh": "大威德金刚与明妃唐卡 · 18世纪 · Merton现场摄影",
+    "reader_notes": [],
+    "catalogue_paragraphs": [
+      "牛首居中，深蓝色的手臂向两边铺开。与克利夫兰的同题贴绣对看，尤其能看出火焰外缘的差别。"
+    ],
+    "site_links": [
+      {
+        "href": "../w4652/",
+        "label": "对看 · 大威德金刚与明妃贴绣"
+      }
+    ],
+    "primary_photo": "h4564",
+    "default_gallery_photos": [
+      "h4564",
+      "h4565",
+      "h4566"
+    ],
+    "alternate_photos": [],
+    "primary_path": "https://images.mertonmuseum.com/museum-notes/himalayan-art/images/dec26/h4564-7343aeb0c089.webp",
+    "thumbnail_path": "https://images.mertonmuseum.com/museum-notes/himalayan-art/images/dec26/h4564-400-4612dd6caa3b.webp",
+    "shelf": "painting"
+  },
+  {
+    "work_id": "w4584",
+    "title_zh": "胜乐金刚与金刚亥母",
+    "title_en": "Chakrasamvara Embracing Vajravarahi",
+    "date_label": "11世纪",
+    "date_start": 1000,
+    "date_end": 1099,
+    "region_ids": [
+      "tibet-broad",
+      "pala-bihar"
+    ],
+    "region_display": "西藏或印度比哈尔",
+    "accession": "25.269",
+    "art_photos": [
+      "h4584",
+      "h4585",
+      "h4586"
+    ],
+    "detail_photos": [
+      "h4585",
+      "h4586"
+    ],
+    "label_photos": [],
+    "tier": "catalogue",
+    "scope": "himalayan",
+    "metadata_basis": "photographed_label",
+    "verification_status": "photo_label_checked",
+    "source_ids": [
+      "R4584"
+    ],
+    "public": true,
+    "materials_display": "千枚岩，局部鎏金",
+    "reading_unit_ids": [],
+    "chapter_ids": [],
+    "map_associations": [
+      {
+        "place_id": "tibet-broad",
+        "relationship": "candidate_origin",
+        "certainty": "candidate"
+      },
+      {
+        "place_id": "pala-bihar",
+        "relationship": "candidate_origin",
+        "certainty": "candidate"
+      }
+    ],
+    "collection_museum_id": "walters",
+    "display_museum_id": "walters",
+    "collection_label": "沃尔特斯艺术博物馆",
+    "museum_label": "沃尔特斯艺术博物馆",
+    "has_shared_frame": false,
+    "object_type": "sculpture",
+    "map_enabled": true,
+    "image_alt_zh": "胜乐金刚与金刚亥母 · 11世纪 · Merton现场摄影",
+    "reader_notes": [],
+    "catalogue_paragraphs": [
+      "两尊相拥的身体向上提起。侧面看，背板与像身之间的空隙几乎贯通。展签并列西藏与比哈尔两种归属。"
+    ],
+    "site_links": [
+      {
+        "href": "../w4623/",
+        "label": "对看 · 颅形供杯"
+      }
+    ],
+    "primary_photo": "h4584",
+    "default_gallery_photos": [
+      "h4584",
+      "h4585",
+      "h4586"
+    ],
+    "alternate_photos": [],
+    "primary_path": "https://images.mertonmuseum.com/museum-notes/himalayan-art/images/dec26/h4584-84ce186747a8.webp",
+    "thumbnail_path": "https://images.mertonmuseum.com/museum-notes/himalayan-art/images/dec26/h4584-400-d1cafa1a6ca7.webp",
+    "shelf": "tibet"
+  },
+  {
+    "work_id": "w4588",
+    "title_zh": "度母坐像",
+    "title_en": "Tara",
+    "date_label": "11世纪",
+    "date_start": 1000,
+    "date_end": 1099,
+    "region_ids": [
+      "kathmandu-valley"
+    ],
+    "region_display": "尼泊尔加德满都山谷",
+    "accession": "F.158",
+    "art_photos": [
+      "h4588",
+      "h4589"
+    ],
+    "detail_photos": [
+      "h4589"
+    ],
+    "label_photos": [],
+    "tier": "catalogue",
+    "scope": "himalayan",
+    "metadata_basis": "photographed_label",
+    "verification_status": "photo_label_checked",
+    "source_ids": [],
+    "public": true,
+    "materials_display": "鎏金铜合金",
+    "reading_unit_ids": [],
+    "chapter_ids": [],
+    "map_associations": [
+      {
+        "place_id": "kathmandu-valley",
+        "relationship": "regional_attribution",
+        "certainty": "regional_only"
+      }
+    ],
+    "collection_museum_id": null,
+    "display_museum_id": "walters",
+    "collection_label": "约翰与贝尔特·福特承诺捐赠",
+    "museum_label": "沃尔特斯艺术博物馆",
+    "has_shared_frame": false,
+    "object_type": "sculpture",
+    "map_enabled": true,
+    "image_alt_zh": "度母坐像 · 11世纪 · Merton现场摄影",
+    "reader_notes": [],
+    "catalogue_paragraphs": [
+      "右手在胸前结说法印，另一侧的莲花沿着肩头升起。可以与西尼泊尔约1300年的度母对看。"
+    ],
+    "site_links": [
+      {
+        "href": "../w4554/",
+        "label": "对看 · 西尼泊尔度母"
+      }
+    ],
+    "primary_photo": "h4588",
+    "default_gallery_photos": [
+      "h4588",
+      "h4589"
+    ],
+    "alternate_photos": [],
+    "primary_path": "https://images.mertonmuseum.com/museum-notes/himalayan-art/images/dec26/h4588-e7864fbada87.webp",
+    "thumbnail_path": "https://images.mertonmuseum.com/museum-notes/himalayan-art/images/dec26/h4588-400-60368f08daf7.webp",
+    "shelf": "nepal"
+  },
+  {
+    "work_id": "w4591",
+    "title_zh": "比哈尔弥勒坐像",
+    "title_en": "Bodhisattva Maitreya",
+    "date_label": "12世纪",
+    "date_start": 1100,
+    "date_end": 1199,
+    "region_ids": [
+      "pala-bihar"
+    ],
+    "region_display": "印度比哈尔",
+    "accession": "54.3080A–B",
+    "art_photos": [
+      "h4591",
+      "h4592",
+      "h4593"
+    ],
+    "detail_photos": [
+      "h4592",
+      "h4593"
+    ],
+    "label_photos": [],
+    "tier": "catalogue",
+    "scope": "pala",
+    "metadata_basis": "photographed_label",
+    "verification_status": "photo_label_checked",
+    "source_ids": [],
+    "public": true,
+    "materials_display": "铜合金嵌银与铜",
+    "reading_unit_ids": [],
+    "chapter_ids": [],
+    "map_associations": [
+      {
+        "place_id": "pala-bihar",
+        "relationship": "regional_attribution",
+        "certainty": "regional_only"
+      }
+    ],
+    "collection_museum_id": "walters",
+    "display_museum_id": "walters",
+    "collection_label": "沃尔特斯艺术博物馆",
+    "museum_label": "沃尔特斯艺术博物馆",
+    "has_shared_frame": false,
+    "object_type": "sculpture",
+    "map_enabled": true,
+    "image_alt_zh": "比哈尔弥勒坐像 · 12世纪 · Merton现场摄影",
+    "reader_notes": [],
+    "catalogue_paragraphs": [
+      "侧面看，背光、坐垫与台座各自向外挑出。再回到正面，目光很容易落在台座前的小像上。"
+    ],
+    "primary_photo": "h4591",
+    "default_gallery_photos": [
+      "h4591",
+      "h4592",
+      "h4593"
+    ],
+    "alternate_photos": [],
+    "primary_path": "https://images.mertonmuseum.com/museum-notes/pala-stone/images/dec26/h4591-a233cc9686de.webp",
+    "thumbnail_path": "https://images.mertonmuseum.com/museum-notes/pala-stone/images/dec26/h4591-400-69d1777f9b61.webp",
+    "catalogue_home": "pala-stone",
+    "pala_category": "bronzes"
+  },
+  {
+    "work_id": "w4595",
+    "title_zh": "触地印佛供养牌",
+    "title_en": "Buddhist Votive Tablet",
+    "date_label": "11世纪",
+    "date_start": 1000,
+    "date_end": 1099,
+    "region_ids": [
+      "pala-bihar",
+      "tibet-broad"
+    ],
+    "region_display": "印度比哈尔或西藏",
+    "accession": "54.3075",
+    "art_photos": [
+      "h4595"
+    ],
+    "detail_photos": [],
+    "label_photos": [],
+    "tier": "catalogue",
+    "scope": "himalayan",
+    "metadata_basis": "photographed_label",
+    "verification_status": "photo_label_checked",
+    "source_ids": [
+      "R4595"
+    ],
+    "public": true,
+    "materials_display": "铜合金",
+    "reading_unit_ids": [],
+    "chapter_ids": [],
+    "map_associations": [
+      {
+        "place_id": "pala-bihar",
+        "relationship": "candidate_origin",
+        "certainty": "candidate"
+      },
+      {
+        "place_id": "tibet-broad",
+        "relationship": "candidate_origin",
+        "certainty": "candidate"
+      }
+    ],
+    "collection_museum_id": "walters",
+    "display_museum_id": "walters",
+    "collection_label": "沃尔特斯艺术博物馆",
+    "museum_label": "沃尔特斯艺术博物馆",
+    "has_shared_frame": false,
+    "object_type": "ritual_object",
+    "map_enabled": true,
+    "image_alt_zh": "触地印佛供养牌 · 11世纪 · Merton现场摄影",
+    "reader_notes": [],
+    "catalogue_paragraphs": [
+      "正中释迦牟尼垂手触地，两旁各立一位菩萨。展签同时列出比哈尔与西藏，制作地尚难确定。"
+    ],
+    "primary_photo": "h4595",
+    "default_gallery_photos": [
+      "h4595"
+    ],
+    "alternate_photos": [],
+    "primary_path": "https://images.mertonmuseum.com/museum-notes/himalayan-art/images/dec26/h4595-4f266c127c6c.webp",
+    "thumbnail_path": "https://images.mertonmuseum.com/museum-notes/himalayan-art/images/dec26/h4595-400-55efa912b172.webp",
+    "shelf": "ritual"
+  },
+  {
+    "work_id": "w4600",
+    "title_zh": "阿閦佛坐像",
+    "title_en": "Buddha Akshobhya",
+    "date_label": "约1200年",
+    "date_start": 1200,
+    "date_end": 1200,
+    "region_ids": [
+      "tibet-broad"
+    ],
+    "region_display": "西藏",
+    "accession": "54.3094",
+    "art_photos": [
+      "h4600",
+      "h4602"
+    ],
+    "detail_photos": [
+      "h4602"
+    ],
+    "label_photos": [],
+    "tier": "catalogue",
+    "scope": "himalayan",
+    "metadata_basis": "photographed_label",
+    "verification_status": "photo_label_checked",
+    "source_ids": [
+      "R4600"
+    ],
+    "public": true,
+    "materials_display": "铜合金、彩绘与绿松石",
+    "reading_unit_ids": [],
+    "chapter_ids": [],
+    "map_associations": [
+      {
+        "place_id": "tibet-broad",
+        "relationship": "regional_attribution",
+        "certainty": "regional_only"
+      }
+    ],
+    "collection_museum_id": "walters",
+    "display_museum_id": "walters",
+    "collection_label": "沃尔特斯艺术博物馆",
+    "museum_label": "沃尔特斯艺术博物馆",
+    "has_shared_frame": false,
+    "object_type": "sculpture",
+    "map_enabled": true,
+    "image_alt_zh": "阿閦佛坐像 · 约1200年 · Merton现场摄影",
+    "reader_notes": [],
+    "catalogue_paragraphs": [
+      "从肩头到膝盖，袈裟只以很薄的一道边线交代。右手指尖落在莲座上缘。"
+    ],
+    "primary_photo": "h4600",
+    "default_gallery_photos": [
+      "h4600",
+      "h4602"
+    ],
+    "alternate_photos": [],
+    "primary_path": "https://images.mertonmuseum.com/museum-notes/himalayan-art/images/dec26/h4600-ecdf530155d5-v2.webp",
+    "thumbnail_path": "https://images.mertonmuseum.com/museum-notes/himalayan-art/images/dec26/h4600-400-7f2d846ce802.webp",
+    "shelf": "tibet"
+  },
+  {
+    "work_id": "w4611",
+    "title_zh": "金刚杵",
+    "title_en": "Vajra",
+    "date_label": "17—18世纪",
+    "date_start": 1600,
+    "date_end": 1799,
+    "region_ids": [
+      "tibet-broad"
+    ],
+    "region_display": "西藏",
+    "accession": "54.3104",
+    "art_photos": [
+      "h4611"
+    ],
+    "detail_photos": [],
+    "label_photos": [],
+    "tier": "catalogue",
+    "scope": "himalayan",
+    "metadata_basis": "photographed_label",
+    "verification_status": "photo_label_checked",
+    "source_ids": [
+      "R4611"
+    ],
+    "public": true,
+    "materials_display": "铜合金与铁",
+    "reading_unit_ids": [],
+    "chapter_ids": [],
+    "map_associations": [
+      {
+        "place_id": "tibet-broad",
+        "relationship": "regional_attribution",
+        "certainty": "regional_only"
+      }
+    ],
+    "collection_museum_id": "walters",
+    "display_museum_id": "walters",
+    "collection_label": "沃尔特斯艺术博物馆",
+    "museum_label": "沃尔特斯艺术博物馆",
+    "has_shared_frame": false,
+    "object_type": "ritual_object",
+    "map_enabled": true,
+    "image_alt_zh": "金刚杵 · 17—18世纪 · Merton现场摄影",
+    "reader_notes": [],
+    "catalogue_paragraphs": [
+      "两端的弧线向内收束，中段留出握柄。与同柜的金刚铃放在一起，能看出铃柄上相同的形状。"
+    ],
+    "site_links": [
+      {
+        "href": "../w4613/",
+        "label": "对看 · 金刚铃"
+      }
+    ],
+    "primary_photo": "h4611",
+    "default_gallery_photos": [
+      "h4611"
+    ],
+    "alternate_photos": [],
+    "primary_path": "https://images.mertonmuseum.com/museum-notes/himalayan-art/images/dec26/h4611-f1cf54dafe7b.webp",
+    "thumbnail_path": "https://images.mertonmuseum.com/museum-notes/himalayan-art/images/dec26/h4611-400-3d317579638e.webp",
+    "shelf": "ritual"
+  },
+  {
+    "work_id": "w4613",
+    "title_zh": "金刚铃",
+    "title_en": "Ritual Bell",
+    "date_label": "17—18世纪",
+    "date_start": 1600,
+    "date_end": 1799,
+    "region_ids": [
+      "tibet-broad"
+    ],
+    "region_display": "西藏",
+    "accession": "54.3105",
+    "art_photos": [
+      "h4613"
+    ],
+    "detail_photos": [],
+    "label_photos": [],
+    "tier": "catalogue",
+    "scope": "himalayan",
+    "metadata_basis": "photographed_label",
+    "verification_status": "photo_label_checked",
+    "source_ids": [
+      "R4613"
+    ],
+    "public": true,
+    "materials_display": "铜合金、铁、皮革、丝与玻璃",
+    "reading_unit_ids": [],
+    "chapter_ids": [],
+    "map_associations": [
+      {
+        "place_id": "tibet-broad",
+        "relationship": "regional_attribution",
+        "certainty": "regional_only"
+      }
+    ],
+    "collection_museum_id": "walters",
+    "display_museum_id": "walters",
+    "collection_label": "沃尔特斯艺术博物馆",
+    "museum_label": "沃尔特斯艺术博物馆",
+    "has_shared_frame": false,
+    "object_type": "ritual_object",
+    "map_enabled": true,
+    "image_alt_zh": "金刚铃 · 17—18世纪 · Merton现场摄影",
+    "reader_notes": [],
+    "catalogue_paragraphs": [
+      "从铃口向上看，一圈圈纹样越收越窄，最上方的柄做成半截金刚杵的形状。"
+    ],
+    "site_links": [
+      {
+        "href": "../w4611/",
+        "label": "对看 · 金刚杵"
+      },
+      {
+        "href": "../w4509/",
+        "label": "对看 · 铃尊者与洪水"
+      }
+    ],
+    "primary_photo": "h4613",
+    "default_gallery_photos": [
+      "h4613"
+    ],
+    "alternate_photos": [],
+    "primary_path": "https://images.mertonmuseum.com/museum-notes/himalayan-art/images/dec26/h4613-82eda6c731aa.webp",
+    "thumbnail_path": "https://images.mertonmuseum.com/museum-notes/himalayan-art/images/dec26/h4613-400-a7081ba6afbe.webp",
+    "shelf": "ritual"
+  },
+  {
+    "work_id": "w4615",
+    "title_zh": "护田神",
+    "title_en": "Protector Deity Kshetrapala",
+    "date_label": "15世纪",
+    "date_start": 1400,
+    "date_end": 1499,
+    "region_ids": [
+      "tibet-broad"
+    ],
+    "region_display": "西藏",
+    "accession": "54.3091",
+    "art_photos": [
+      "h4615",
+      "h4616"
+    ],
+    "detail_photos": [
+      "h4616"
+    ],
+    "label_photos": [],
+    "tier": "catalogue",
+    "scope": "himalayan",
+    "metadata_basis": "photographed_label",
+    "verification_status": "photo_label_checked",
+    "source_ids": [
+      "R4615"
+    ],
+    "public": true,
+    "materials_display": "鎏金铜合金，残留彩绘",
+    "reading_unit_ids": [],
+    "chapter_ids": [],
+    "map_associations": [
+      {
+        "place_id": "tibet-broad",
+        "relationship": "regional_attribution",
+        "certainty": "regional_only"
+      }
+    ],
+    "collection_museum_id": "walters",
+    "display_museum_id": "walters",
+    "collection_label": "沃尔特斯艺术博物馆",
+    "museum_label": "沃尔特斯艺术博物馆",
+    "has_shared_frame": false,
+    "object_type": "sculpture",
+    "map_enabled": true,
+    "image_alt_zh": "护田神 · 15世纪 · Merton现场摄影",
+    "reader_notes": [],
+    "catalogue_paragraphs": [
+      "从正面看，坐骑的头几乎盖住了下半身。转到侧面才看清，护田神骑的是一头熊。"
+    ],
+    "primary_photo": "h4615",
+    "default_gallery_photos": [
+      "h4615",
+      "h4616"
+    ],
+    "alternate_photos": [],
+    "primary_path": "https://images.mertonmuseum.com/museum-notes/himalayan-art/images/dec26/h4615-02cdd4e7d503.webp",
+    "thumbnail_path": "https://images.mertonmuseum.com/museum-notes/himalayan-art/images/dec26/h4615-400-34d23cb3e03d.webp",
+    "shelf": "tibet"
+  },
+  {
+    "work_id": "w4619",
+    "title_zh": "仪式曲刀",
+    "title_en": "Curved Ritual Knife",
+    "date_label": "17—18世纪",
+    "date_start": 1600,
+    "date_end": 1799,
+    "region_ids": [
+      "tibet-broad"
+    ],
+    "region_display": "西藏",
+    "accession": "54.3106",
+    "art_photos": [
+      "h4619"
+    ],
+    "detail_photos": [],
+    "label_photos": [],
+    "tier": "catalogue",
+    "scope": "himalayan",
+    "metadata_basis": "photographed_label",
+    "verification_status": "photo_label_checked",
+    "source_ids": [
+      "R4619"
+    ],
+    "public": true,
+    "materials_display": "鎏金铜合金与铁",
+    "reading_unit_ids": [],
+    "chapter_ids": [],
+    "map_associations": [
+      {
+        "place_id": "tibet-broad",
+        "relationship": "regional_attribution",
+        "certainty": "regional_only"
+      }
+    ],
+    "collection_museum_id": "walters",
+    "display_museum_id": "walters",
+    "collection_label": "沃尔特斯艺术博物馆",
+    "museum_label": "沃尔特斯艺术博物馆",
+    "has_shared_frame": false,
+    "object_type": "ritual_object",
+    "map_enabled": true,
+    "image_alt_zh": "仪式曲刀 · 17—18世纪 · Merton现场摄影",
+    "reader_notes": [],
+    "catalogue_paragraphs": [
+      "金色的卷叶纹沿着弧面铺开。顺着上缘看去，两边的装饰收在中央的金刚杵形柄下。"
+    ],
+    "primary_photo": "h4619",
+    "default_gallery_photos": [
+      "h4619"
+    ],
+    "alternate_photos": [],
+    "primary_path": "https://images.mertonmuseum.com/museum-notes/himalayan-art/images/dec26/h4619-999c8f05bc77.webp",
+    "thumbnail_path": "https://images.mertonmuseum.com/museum-notes/himalayan-art/images/dec26/h4619-400-a7f3f8397411.webp",
+    "shelf": "ritual"
+  },
+  {
+    "work_id": "w4621",
+    "title_zh": "密教女尊",
+    "title_en": "Tantric Goddess",
+    "date_label": "14世纪",
+    "date_start": 1300,
+    "date_end": 1399,
+    "region_ids": [
+      "nepal-broad"
+    ],
+    "region_display": "尼泊尔",
+    "accession": "F.179",
+    "art_photos": [
+      "h4621"
+    ],
+    "detail_photos": [],
+    "label_photos": [],
+    "tier": "catalogue",
+    "scope": "himalayan",
+    "metadata_basis": "photographed_label",
+    "verification_status": "photo_label_checked",
+    "source_ids": [],
+    "public": true,
+    "materials_display": "铜合金，残留鎏金与彩绘",
+    "reading_unit_ids": [],
+    "chapter_ids": [],
+    "map_associations": [
+      {
+        "place_id": "nepal-broad",
+        "relationship": "regional_attribution",
+        "certainty": "regional_only"
+      }
+    ],
+    "collection_museum_id": null,
+    "display_museum_id": "walters",
+    "collection_label": "约翰与贝尔特·福特承诺捐赠",
+    "museum_label": "沃尔特斯艺术博物馆",
+    "has_shared_frame": false,
+    "object_type": "sculpture",
+    "map_enabled": true,
+    "image_alt_zh": "密教女尊 · 14世纪 · Merton现场摄影",
+    "reader_notes": [],
+    "catalogue_paragraphs": [
+      "女尊一腿盘起，一腿下垂。展签保留了宽泛的题名，具体尊名尚未确定。"
+    ],
+    "primary_photo": "h4621",
+    "default_gallery_photos": [
+      "h4621"
+    ],
+    "alternate_photos": [],
+    "primary_path": "https://images.mertonmuseum.com/museum-notes/himalayan-art/images/dec26/h4621-4a7ca97d28c6.webp",
+    "thumbnail_path": "https://images.mertonmuseum.com/museum-notes/himalayan-art/images/dec26/h4621-400-08034e6e0fa2.webp",
+    "shelf": "nepal"
+  },
+  {
+    "work_id": "w4623",
+    "title_zh": "颅形供杯",
+    "title_en": "Vessel in the Form of a Skull Cup",
+    "date_label": "1404年",
+    "date_start": 1404,
+    "date_end": 1404,
+    "region_ids": [
+      "nepal-broad"
+    ],
+    "region_display": "尼泊尔",
+    "accession": "54.3107",
+    "art_photos": [
+      "h4623",
+      "h4625"
+    ],
+    "detail_photos": [
+      "h4625"
+    ],
+    "label_photos": [],
+    "tier": "catalogue",
+    "scope": "himalayan",
+    "metadata_basis": "photographed_label",
+    "verification_status": "photo_label_checked",
+    "source_ids": [
+      "R4623"
+    ],
+    "public": true,
+    "materials_display": "铜合金",
+    "reading_unit_ids": [],
+    "chapter_ids": [],
+    "map_associations": [
+      {
+        "place_id": "nepal-broad",
+        "relationship": "regional_attribution",
+        "certainty": "regional_only"
+      }
+    ],
+    "collection_museum_id": "walters",
+    "display_museum_id": "walters",
+    "collection_label": "沃尔特斯艺术博物馆",
+    "museum_label": "沃尔特斯艺术博物馆",
+    "has_shared_frame": false,
+    "object_type": "ritual_object",
+    "map_enabled": true,
+    "image_alt_zh": "颅形供杯 · 1404年 · Merton现场摄影",
+    "reader_notes": [],
+    "catalogue_paragraphs": [
+      "杯口有三颗小头像，底下又有三只骷髅形足。展签释读杯身铭文，记尼泊尔历524年为供奉胜乐金刚而开光。"
+    ],
+    "site_links": [
+      {
+        "href": "../w4584/",
+        "label": "对看 · 胜乐金刚与金刚亥母"
+      }
+    ],
+    "primary_photo": "h4623",
+    "default_gallery_photos": [
+      "h4623",
+      "h4625"
+    ],
+    "alternate_photos": [],
+    "primary_path": "https://images.mertonmuseum.com/museum-notes/himalayan-art/images/dec26/h4623-e455e7ff8086.webp",
+    "thumbnail_path": "https://images.mertonmuseum.com/museum-notes/himalayan-art/images/dec26/h4623-400-1e2822bcd4fc.webp",
+    "shelf": "ritual"
+  },
+  {
+    "work_id": "w4636",
+    "title_zh": "仪式金刚橛",
+    "title_en": "Ritual Dagger",
+    "date_label": "16世纪",
+    "date_start": 1500,
+    "date_end": 1599,
+    "region_ids": [
+      "tibet-broad"
+    ],
+    "region_display": "西藏",
+    "accession": "52.311",
+    "art_photos": [
+      "h4636",
+      "h4638"
+    ],
+    "detail_photos": [
+      "h4638"
+    ],
+    "label_photos": [],
+    "tier": "catalogue",
+    "scope": "himalayan",
+    "metadata_basis": "photographed_label",
+    "verification_status": "photo_label_checked",
+    "source_ids": [
+      "R4636"
+    ],
+    "public": true,
+    "materials_display": "钢、银、金与铜",
+    "reading_unit_ids": [],
+    "chapter_ids": [],
+    "map_associations": [
+      {
+        "place_id": "tibet-broad",
+        "relationship": "regional_attribution",
+        "certainty": "regional_only"
+      }
+    ],
+    "collection_museum_id": "walters",
+    "display_museum_id": "walters",
+    "collection_label": "沃尔特斯艺术博物馆",
+    "museum_label": "沃尔特斯艺术博物馆",
+    "has_shared_frame": false,
+    "object_type": "ritual_object",
+    "map_enabled": true,
+    "image_alt_zh": "仪式金刚橛 · 16世纪 · Merton现场摄影",
+    "reader_notes": [],
+    "catalogue_paragraphs": [
+      "银色中段的纹饰上下相对，金色的面孔和下方的深色部分在展柜里格外分明。"
+    ],
+    "primary_photo": "h4636",
+    "default_gallery_photos": [
+      "h4636",
+      "h4638"
+    ],
+    "alternate_photos": [],
+    "primary_path": "https://images.mertonmuseum.com/museum-notes/himalayan-art/images/dec26/h4636-bc3e0afbb780.webp",
+    "thumbnail_path": "https://images.mertonmuseum.com/museum-notes/himalayan-art/images/dec26/h4636-400-10c2b5fdf161.webp",
+    "shelf": "ritual"
+  },
+  {
+    "work_id": "w4641",
+    "title_zh": "无量寿佛坐像",
+    "title_en": "Amitayus",
+    "date_label": "18世纪",
+    "date_start": 1700,
+    "date_end": 1799,
+    "region_ids": [
+      "china-court"
+    ],
+    "region_display": "中国",
+    "accession": "54.1637",
+    "art_photos": [
+      "h4641"
+    ],
+    "detail_photos": [],
+    "label_photos": [],
+    "tier": "catalogue",
+    "scope": "himalayan",
+    "metadata_basis": "photographed_label",
+    "verification_status": "photo_label_checked",
+    "source_ids": [
+      "R4641"
+    ],
+    "public": true,
+    "materials_display": "鎏金铜合金、青金石、绿松石、珊瑚、彩绘与树脂",
+    "reading_unit_ids": [],
+    "chapter_ids": [],
+    "map_associations": [
+      {
+        "place_id": "china-court",
+        "relationship": "regional_attribution",
+        "certainty": "regional_only"
+      }
+    ],
+    "collection_museum_id": "walters",
+    "display_museum_id": "walters",
+    "collection_label": "沃尔特斯艺术博物馆",
+    "museum_label": "沃尔特斯艺术博物馆",
+    "has_shared_frame": false,
+    "object_type": "sculpture",
+    "map_enabled": true,
+    "image_alt_zh": "无量寿佛坐像 · 18世纪 · Merton现场摄影",
+    "reader_notes": [
+      "展签另列可能使用月光石。"
+    ],
+    "catalogue_paragraphs": [
+      "双手在腹前捧着宝瓶。宝冠上密布的蓝绿嵌饰，一直延续到肩头和胸前。"
+    ],
+    "primary_photo": "h4641",
+    "default_gallery_photos": [
+      "h4641"
+    ],
+    "alternate_photos": [],
+    "primary_path": "https://images.mertonmuseum.com/museum-notes/himalayan-art/images/dec26/h4641-fcd05d034587.webp",
+    "thumbnail_path": "https://images.mertonmuseum.com/museum-notes/himalayan-art/images/dec26/h4641-400-c6f801244f9c.webp",
+    "shelf": "court"
+  },
+  {
+    "work_id": "w4643",
+    "title_zh": "宗喀巴坐像",
+    "title_en": "Seated Tsong-kha-pa",
+    "date_label": "18世纪",
+    "date_start": 1700,
+    "date_end": 1799,
+    "region_ids": [
+      "tibet-broad"
+    ],
+    "region_display": "西藏",
+    "accession": "54.2606",
+    "art_photos": [
+      "h4643"
+    ],
+    "detail_photos": [],
+    "label_photos": [],
+    "tier": "catalogue",
+    "scope": "himalayan",
+    "metadata_basis": "photographed_label",
+    "verification_status": "photo_label_checked",
+    "source_ids": [
+      "R4643"
+    ],
+    "public": true,
+    "materials_display": "鎏金铜合金",
+    "reading_unit_ids": [],
+    "chapter_ids": [],
+    "map_associations": [
+      {
+        "place_id": "tibet-broad",
+        "relationship": "regional_attribution",
+        "certainty": "regional_only"
+      }
+    ],
+    "collection_museum_id": "walters",
+    "display_museum_id": "walters",
+    "collection_label": "沃尔特斯艺术博物馆",
+    "museum_label": "沃尔特斯艺术博物馆",
+    "has_shared_frame": false,
+    "object_type": "sculpture",
+    "map_enabled": true,
+    "image_alt_zh": "宗喀巴坐像 · 18世纪 · Merton现场摄影",
+    "reader_notes": [],
+    "catalogue_paragraphs": [
+      "双手在胸前相对，两枝莲花从手边向肩头升起。尖帽的轮廓把视线引回面部。"
+    ],
+    "primary_photo": "h4643",
+    "default_gallery_photos": [
+      "h4643"
+    ],
+    "alternate_photos": [],
+    "primary_path": "https://images.mertonmuseum.com/museum-notes/himalayan-art/images/dec26/h4643-9d81db6a2a49.webp",
+    "thumbnail_path": "https://images.mertonmuseum.com/museum-notes/himalayan-art/images/dec26/h4643-400-4d53df89f330.webp",
+    "shelf": "tibet"
+  },
+  {
+    "work_id": "w4652",
+    "title_zh": "大威德金刚与明妃贴绣",
+    "title_en": "Yamantaka Vajrabhairava and Consort Vajravetali",
+    "date_label": "18世纪",
+    "date_start": 1700,
+    "date_end": 1799,
+    "region_ids": [
+      "sino-tibetan-style"
+    ],
+    "region_display": "中国东南部，为西藏施主制作",
+    "accession": "1918.548",
+    "art_photos": [
+      "h4652",
+      "h4653",
+      "h4654"
+    ],
+    "detail_photos": [
+      "h4653",
+      "h4654"
+    ],
+    "label_photos": [],
+    "tier": "catalogue",
+    "scope": "himalayan",
+    "metadata_basis": "photographed_label",
+    "verification_status": "photo_label_checked",
+    "source_ids": [
+      "R4652"
+    ],
+    "public": true,
+    "materials_display": "丝绸贴绣、纸、金属线、毛发与墨",
+    "reading_unit_ids": [],
+    "chapter_ids": [],
+    "map_associations": [
+      {
+        "place_id": "sino-tibetan-style",
+        "relationship": "regional_attribution",
+        "certainty": "regional_only"
+      }
+    ],
+    "collection_museum_id": "cleveland",
+    "display_museum_id": "cleveland",
+    "collection_label": "克利夫兰美术馆",
+    "museum_label": "克利夫兰美术馆",
+    "has_shared_frame": false,
+    "object_type": "painting",
+    "map_enabled": true,
+    "image_alt_zh": "大威德金刚与明妃贴绣 · 18世纪 · Merton现场摄影",
+    "reader_notes": [],
+    "catalogue_paragraphs": [
+      "沿着深蓝色的手臂往外看，金色火焰铺满了上半幅。主尊脚下另有一尊蓝身阎魔，近照里能看出衣纹由丝片层层叠成。"
+    ],
+    "site_links": [
+      {
+        "href": "../w4564/",
+        "label": "对看 · 大威德金刚与明妃唐卡"
+      }
+    ],
+    "primary_photo": "h4652",
+    "default_gallery_photos": [
+      "h4652",
+      "h4653",
+      "h4654"
+    ],
+    "alternate_photos": [],
+    "primary_path": "https://images.mertonmuseum.com/museum-notes/himalayan-art/images/dec26/h4652-d6fd9cca382c.webp",
+    "thumbnail_path": "https://images.mertonmuseum.com/museum-notes/himalayan-art/images/dec26/h4652-400-11ebf0562f34.webp",
+    "shelf": "painting"
+  },
+  {
+    "work_id": "w4656",
+    "title_zh": "无我佛母二十三尊曼荼罗",
+    "title_en": "Twenty-three Deity Nairatma Mandala",
+    "date_label": "约1375年",
+    "date_start": 1375,
+    "date_end": 1375,
+    "region_ids": [
+      "central-tibet"
+    ],
+    "region_display": "西藏中部",
+    "accession": "1993.4",
+    "art_photos": [
+      "h4657",
+      "h4656",
+      "h4658",
+      "h4659",
+      "h4660",
+      "h4661",
+      "h4662"
+    ],
+    "detail_photos": [
+      "h4656",
+      "h4658",
+      "h4659",
+      "h4660",
+      "h4661",
+      "h4662"
+    ],
+    "label_photos": [],
+    "tier": "catalogue",
+    "scope": "himalayan",
+    "metadata_basis": "photographed_label",
+    "verification_status": "photo_label_checked",
+    "source_ids": [
+      "R4656"
+    ],
+    "public": true,
+    "materials_display": "布本胶彩、墨与金",
+    "reading_unit_ids": [],
+    "chapter_ids": [],
+    "map_associations": [
+      {
+        "place_id": "central-tibet",
+        "relationship": "regional_attribution",
+        "certainty": "regional_only"
+      }
+    ],
+    "collection_museum_id": "cleveland",
+    "display_museum_id": "cleveland",
+    "collection_label": "克利夫兰美术馆",
+    "museum_label": "克利夫兰美术馆",
+    "has_shared_frame": false,
+    "object_type": "painting",
+    "map_enabled": true,
+    "image_alt_zh": "无我佛母二十三尊曼荼罗 · 约1375年 · Merton现场摄影",
+    "reader_notes": [],
+    "catalogue_paragraphs": [
+      "无我佛母在方城中央起舞。把目光移向圆轮最外一圈，宫殿外是八处尸陀林。四角的近照里还能逐一辨认树木、火焰和散在其间的人物。"
+    ],
+    "site_links": [
+      {
+        "href": "../w1621/",
+        "label": "对看 · 喜金刚与无我佛母"
+      },
+      {
+        "href": "../w1692/",
+        "label": "对看 · 金刚鬘四曼荼罗"
+      }
+    ],
+    "primary_photo": "h4657",
+    "default_gallery_photos": [
+      "h4657",
+      "h4656",
+      "h4658",
+      "h4659",
+      "h4660",
+      "h4661",
+      "h4662"
+    ],
+    "alternate_photos": [],
+    "primary_path": "https://images.mertonmuseum.com/museum-notes/himalayan-art/images/dec26/h4657-747dd9c95704.webp",
+    "thumbnail_path": "https://images.mertonmuseum.com/museum-notes/himalayan-art/images/dec26/h4657-400-0b5204e2017a.webp",
+    "shelf": "painting",
+    "pick_region": "西藏中部"
+  },
+  {
+    "work_id": "w4551",
+    "title_zh": "高莲座四臂观音",
+    "title_en": "Bodhisattva Avalokiteshvara",
+    "date_label": "约1300年",
+    "date_start": 1300,
+    "date_end": 1300,
+    "region_ids": [
+      "nepal-broad",
+      "tibet-broad"
+    ],
+    "region_display": "尼泊尔或西藏",
+    "accession": "54.3010",
+    "art_photos": [
+      "h4551",
+      "h4552"
+    ],
+    "detail_photos": [
+      "h4552"
+    ],
+    "label_photos": [],
+    "tier": "catalogue",
+    "scope": "himalayan",
+    "metadata_basis": "museum_record",
+    "verification_status": "museum_record_checked",
+    "source_ids": [
+      "R4551"
+    ],
+    "public": true,
+    "materials_display": "鎏金青铜，带彩",
+    "reading_unit_ids": [],
+    "chapter_ids": [],
+    "map_associations": [
+      {
+        "place_id": "nepal-broad",
+        "relationship": "candidate_origin",
+        "certainty": "candidate"
+      },
+      {
+        "place_id": "tibet-broad",
+        "relationship": "candidate_origin",
+        "certainty": "candidate"
+      }
+    ],
+    "collection_museum_id": "walters",
+    "display_museum_id": "walters",
+    "collection_label": "沃尔特斯艺术博物馆",
+    "museum_label": "沃尔特斯艺术博物馆",
+    "has_shared_frame": false,
+    "object_type": "sculpture",
+    "map_enabled": true,
+    "image_alt_zh": "高莲座四臂观音 · 约1300年 · Merton现场摄影",
+    "reader_notes": [],
+    "catalogue_paragraphs": [
+      "双手在胸前合掌，另一只手托着一朵小莲花。高高的双层莲台几乎占了像高的三分之一。"
+    ],
+    "site_links": [
+      {
+        "href": "../w4639/",
+        "label": "对看 · 四臂六字观音"
+      }
+    ],
+    "primary_photo": "h4551",
+    "default_gallery_photos": [
+      "h4551",
+      "h4552"
+    ],
+    "alternate_photos": [],
+    "primary_path": "https://images.mertonmuseum.com/museum-notes/himalayan-art/images/dec26/h4551-bfa915afbbdd.webp",
+    "thumbnail_path": "https://images.mertonmuseum.com/museum-notes/himalayan-art/images/dec26/h4551-400-5d022ba0561c.webp",
+    "shelf": "nepal",
+    "dimensions_display": "高8.26厘米，宽6.03厘米，深5.08厘米"
   }
 ]
