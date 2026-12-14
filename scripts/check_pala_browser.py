@@ -63,6 +63,21 @@ with sync_playwright() as p:
   page.goto(BASE+'p3308/');page.locator('a[data-photo]').first.click();assert page.locator('#art-lightbox').is_visible();page.locator('#large-photo').evaluate('(i)=>i.decode()');page.locator('#zoom-toggle').click();assert page.locator('#zoom-toggle').get_attribute('aria-pressed')=='true';page.locator('#zoom-toggle').click();page.locator('#photo-next').click();assert '局部' in page.locator('#lightbox-caption').inner_text();page.keyboard.press('Escape');assert not page.locator('#art-lightbox').is_visible()
   page.locator('#record summary').click();page.locator('#record a[data-photo]').click();page.locator('#large-photo').evaluate('(i)=>i.decode()');page.keyboard.press('Escape')
   page.goto(BASE+'atlas/');page.wait_for_selector('[data-map-box]:not([hidden])');assert page.locator('[data-record-id]:visible').count()==30
+  # An atlas link opens its matching bronze without a separate reading page.
+  page.locator('[data-record-id="w4591"] a.ps-card').click()
+  page.wait_for_selector('#w4591-details[open] .ps-facts')
+  assert page.url==BASE+'#w4591' and 'Sadhurakshita' in page.locator('#w4591-details').inner_text()
+  page.locator('#w4591 .ps-bronze-views a[data-photo]').last.click()
+  page.locator('#large-photo').evaluate('(i)=>i.decode()')
+  assert 'h4593' in page.locator('#large-photo').get_attribute('src')
+  page.keyboard.press('Escape')
+  page.locator('#w4591 .ps-close-reading').click()
+  for wid in ['w1522','w1524','w1581','w1709','w4591']:
+   article=page.locator('#'+wid)
+   article.locator('.ps-work-details>summary').click()
+   assert article.locator('.ps-facts').is_visible() and page.url==BASE+'#w4591'
+   article.locator('.ps-close-reading').click()
+  page.goto(BASE+'atlas/');page.wait_for_selector('[data-map-box]:not([hidden])')
   page.locator('#ps-search').fill('25.263');page.wait_for_function("document.querySelector('#ps-result-count').textContent.startsWith('当前1件')");assert page.locator('[data-record-id]:visible').count()==1
   page.locator('button[type=reset]').click();page.wait_for_function("document.querySelector('#ps-result-count').textContent.startsWith('当前30件')")
   page.locator('#ps-museum').select_option('mfah');assert page.locator('[data-record-id]:visible').count()==5

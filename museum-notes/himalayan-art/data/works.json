@@ -527,7 +527,9 @@
       "镶嵌材料依现场法文展签与官网法文页；英文页末项作水晶。铭文与仪式用途详见细读。"
     ],
     "dimensions_display": "27.2 × 21.5 × 21.5厘米",
-    "shelf": "ritual"
+    "shelf": "ritual",
+    "pick_region": "尼泊尔",
+    "catalogue_intro": "九片花饰中，五片各有一尊坐佛，冠顶立着一枚金刚杵。冠带背面的尼瓦尔文铭文记下了委托人、他主持仪式的寺院和制作法冠的僧人工匠，还把制作时间明确到了1145年。据吉美博物馆介绍，这是西方博物馆所藏同类法冠中年代最早、记录最详的几件之一。"
   },
   {
     "work_id": "w1488",
@@ -1606,7 +1608,10 @@
         "label": "永宣宫廷造像 · 作品细读"
       }
     ],
-    "shelf": "court"
+    "shelf": "court",
+    "pick_region": "明代宫廷",
+    "pick_note": "佛身和莲座一体铸成，方台与背光很可能是后配的。",
+    "pick_credit": "大英博物馆藏 · 大都会借展"
   },
   {
     "work_id": "w1516",
@@ -1690,7 +1695,10 @@
         "label": "永宣宫廷造像 · 作品细读"
       }
     ],
-    "shelf": "court"
+    "shelf": "court",
+    "pick_region": "明代宫廷",
+    "pick_note": "孔雀张开双翼，三面六臂的明王端坐在扇形的尾羽前。",
+    "pick_credit": "柏林民族学博物馆藏 · 大都会借展"
   },
   {
     "work_id": "w1520",
@@ -1789,13 +1797,15 @@
       "h1523"
     ],
     "detail_photos": [],
-    "tier": "comparison",
+    "tier": "catalogue",
     "scope": "himalayan",
     "religious_context": "Buddhist",
     "editorial_notes": "重复拍摄合并；展签75-32/4不可误读成75-33/4。",
     "metadata_basis": "photographed_label",
     "verification_status": "photo_label_checked",
-    "source_ids": [],
+    "source_ids": [
+      "R1522"
+    ],
     "uncertainties": [],
     "primary_selection_reason": "1668主体较大，面容与胸部层次较易辨；1522保留较宽周围空间。",
     "input_group_id": "nelson",
@@ -1807,9 +1817,7 @@
     ],
     "materials_display": "青铜",
     "material_status": "photographed_label_checked",
-    "reading_unit_ids": [
-      "u06"
-    ],
+    "reading_unit_ids": [],
     "chapter_ids": [
       "c2"
     ],
@@ -1846,7 +1854,8 @@
     "thumbnail_path": "images/h1668-400.webp",
     "reader_notes": [],
     "catalogue_home": "pala-stone",
-    "pala_category": "bronzes"
+    "pala_category": "bronzes",
+    "dimensions_display": "20.64 × 11.43 × 7.62 厘米"
   },
   {
     "work_id": "w1524",
@@ -1869,7 +1878,7 @@
       "h1525"
     ],
     "detail_photos": [],
-    "tier": "focus",
+    "tier": "catalogue",
     "scope": "himalayan",
     "religious_context": "Buddhist",
     "editorial_notes": "供养者Divakarasoma；重复拍摄合并。",
@@ -1889,9 +1898,7 @@
     ],
     "materials_display": "青铜，残留鎏金",
     "material_status": "reviewed",
-    "reading_unit_ids": [
-      "u06"
-    ],
+    "reading_unit_ids": [],
     "chapter_ids": [
       "c2"
     ],
@@ -1928,7 +1935,8 @@
     "thumbnail_path": "images/h1524-400.webp",
     "reader_notes": [],
     "catalogue_home": "pala-stone",
-    "pala_category": "bronzes"
+    "pala_category": "bronzes",
+    "dimensions_display": "15.88 × 9.21 厘米"
   },
   {
     "work_id": "w1526",
@@ -2421,7 +2429,9 @@
     "retired_photos": [
       "h1536"
     ],
-    "shelf": "nepal"
+    "shelf": "nepal",
+    "pick_region": "尼泊尔",
+    "pick_note": "两人相拥起舞。顺着脚下的莲座看，座缘上还刻着铭文。"
   },
   {
     "work_id": "w1538",
@@ -2808,7 +2818,8 @@
       }
     ],
     "shelf": "west",
-    "pick_region": "西藏西部"
+    "pick_region": "西藏西部",
+    "pick_note": "十一张面孔神情各异，细看每一顶冠里还坐着一尊小佛。"
   },
   {
     "work_id": "w1546",
@@ -2902,7 +2913,9 @@
         "label": "对看 · 克什米尔观音坐像"
       }
     ],
-    "shelf": "northwest"
+    "shelf": "northwest",
+    "pick_region": "克什米尔",
+    "pick_note": "左手拈起衣角，一足微微探出莲座。"
   },
   {
     "work_id": "w1548",
@@ -3154,7 +3167,9 @@
       "h3948"
     ],
     "height_cm": 78.1,
-    "shelf": "nepal"
+    "shelf": "nepal",
+    "pick_note": "四臂向外舒展，低垂的双眼却像在看微微蜷起的脚趾。",
+    "pick_region": "尼泊尔"
   },
   {
     "work_id": "w1554",
@@ -3708,7 +3723,8 @@
       }
     ],
     "height_cm": 42.4,
-    "shelf": "nepal"
+    "shelf": "nepal",
+    "pick_note": "左肩莲花上横放着经书，是这尊文殊最容易记住的线索。"
   },
   {
     "work_id": "w1567",
@@ -4145,7 +4161,9 @@
     "retired_photos": [
       "h1574"
     ],
-    "shelf": "tibet"
+    "shelf": "tibet",
+    "pick_region": "西藏中部",
+    "pick_note": "上师微微含笑，右手垂过膝头，指尖触到座面。"
   },
   {
     "work_id": "w1574b",
@@ -4412,14 +4430,15 @@
       "h1582"
     ],
     "detail_photos": [],
-    "tier": "comparison",
+    "tier": "catalogue",
     "scope": "himalayan",
     "religious_context": "Buddhist",
-    "editorial_notes": "底座交杵是重要细节；与其他触地印像并看，手印不能单独决定尊名。",
+    "editorial_notes": "馆方指出座面前方有一枚双端金刚杵。结合手势与馆方定名阅读。",
     "metadata_basis": "photographed_label",
     "verification_status": "official_record_checked",
     "source_ids": [
-      "S19"
+      "S19",
+      "R1581"
     ],
     "uncertainties": [],
     "input_group_id": "cleveland",
@@ -4430,9 +4449,7 @@
     ],
     "materials_display": "青铜嵌银与铜",
     "material_status": "reviewed",
-    "reading_unit_ids": [
-      "u08"
-    ],
+    "reading_unit_ids": [],
     "chapter_ids": [
       "c2"
     ],
@@ -4467,7 +4484,8 @@
     "thumbnail_path": "images/h1581-400.webp",
     "reader_notes": [],
     "catalogue_home": "pala-stone",
-    "pala_category": "bronzes"
+    "pala_category": "bronzes",
+    "dimensions_display": "38.8 × 26.3 厘米"
   },
   {
     "work_id": "w1583",
@@ -4754,7 +4772,8 @@
       }
     ],
     "height_cm": 38.7,
-    "shelf": "tibet"
+    "shelf": "tibet",
+    "pick_note": "肩侧的莲花与冠饰上的镶嵌，值得放大细看。"
   },
   {
     "work_id": "w1589",
@@ -7185,9 +7204,7 @@
     ],
     "materials_display": "象牙",
     "material_status": "reviewed",
-    "reading_unit_ids": [
-      "u08"
-    ],
+    "reading_unit_ids": [],
     "chapter_ids": [
       "c2"
     ],
@@ -7224,7 +7241,10 @@
       "象牙供养结构的上部已失，原来的顶部形制尚未确定。"
     ],
     "catalogue_home": "pala-stone",
-    "pala_category": "ivory"
+    "pala_category": "ivory",
+    "catalogue_paragraphs": [
+      "这件象牙雕刻四面都有人物，上方还排着一列列小佛。绕着它看，原本在建筑上分层排列的形象，在一小块象牙上也有了各自的位置。整个结构只留下这一段，顶部原貌尚不清楚。"
+    ]
   },
   {
     "work_id": "w1653",
@@ -7713,7 +7733,8 @@
     ],
     "height_cm": 82.3,
     "shelf": "west",
-    "pick_region": "古格"
+    "pick_region": "古格",
+    "pick_note": "花环垂到膝前，衣上的红黑纹样贴着双腿展开。"
   },
   {
     "work_id": "w1679",
@@ -7940,7 +7961,9 @@
         "label": "对看 · 六臂持世佛母"
       }
     ],
-    "shelf": "nepal"
+    "shelf": "nepal",
+    "pick_region": "尼泊尔",
+    "pick_note": "六臂间有谷穗，也有经书。铭文记下了一对供养夫妇的名字。"
   },
   {
     "work_id": "w1685",
@@ -8256,7 +8279,8 @@
         "label": "对看 · 无我佛母二十三尊曼荼罗"
       }
     ],
-    "shelf": "painting"
+    "shelf": "painting",
+    "pick_region": "后藏"
   },
   {
     "work_id": "w1698",
@@ -8414,7 +8438,10 @@
     "primary_path": "images/originals/h1700.jpg",
     "thumbnail_path": "images/h1700-400.webp",
     "reader_notes": [],
-    "shelf": "nepal"
+    "shelf": "nepal",
+    "pick_region": "尼泊尔 · 李查维时期",
+    "pick_note": "放大手部近照，可以看见掌心的轮相。",
+    "catalogue_intro": "这尊立佛作于尼泊尔李查维时期。右手垂下，左手举到肩头。把正面和背面的照片放在一起看，能沿着薄薄的衣褶，追到袈裟绕过肩背的地方。"
   },
   {
     "work_id": "w1705",
@@ -8501,7 +8528,10 @@
     "catalogue_intro": "高冠、项链与正直站姿，使这尊佛与许多菩萨像有了相近的外观。它已失去原有双手，身份辨认还须借助相近立像；绕到背后，敞开的像身让铸造与损伤的历史显露出来。",
     "height_cm": 123,
     "dimensions_display": "123 × 45.7 × 27.9厘米（据收藏图录，详见虚舟作品页）",
-    "shelf": "tibet"
+    "shelf": "tibet",
+    "pick_note": "眼前的双手是后补的，凭现在的手印还不能确定是哪一尊佛。",
+    "pick_region": "西藏",
+    "pick_credit": "虚舟收藏 · 休斯顿美术馆展出"
   },
   {
     "work_id": "w1709",
@@ -11033,7 +11063,8 @@
     ],
     "height_cm": 45.5,
     "shelf": "west",
-    "pick_region": "古格风格"
+    "pick_region": "古格风格",
+    "pick_note": "抬起的右掌与左肩的莲花相对，冠中还坐着一尊小佛。"
   },
   {
     "work_id": "w3919",
@@ -11142,7 +11173,8 @@
     ],
     "height_cm": 74.2,
     "shelf": "nepal",
-    "pick_region": "尼泊尔"
+    "pick_region": "尼泊尔",
+    "pick_note": "肩、腰、膝，三处转折让身体像在舞动。"
   },
   {
     "work_id": "w4426",
@@ -12232,7 +12264,9 @@
     "scope": "pala",
     "metadata_basis": "photographed_label",
     "verification_status": "photo_label_checked",
-    "source_ids": [],
+    "source_ids": [
+      "R4591"
+    ],
     "public": true,
     "materials_display": "铜合金嵌银与铜",
     "reading_unit_ids": [],
@@ -12266,7 +12300,8 @@
     "primary_path": "https://images.mertonmuseum.com/museum-notes/pala-stone/images/dec26/h4591-a233cc9686de.webp",
     "thumbnail_path": "https://images.mertonmuseum.com/museum-notes/pala-stone/images/dec26/h4591-400-69d1777f9b61.webp",
     "catalogue_home": "pala-stone",
-    "pala_category": "bronzes"
+    "pala_category": "bronzes",
+    "dimensions_display": "通高 18.5 厘米，宽 14.1 厘米，深 8.2 厘米"
   },
   {
     "work_id": "w4595",

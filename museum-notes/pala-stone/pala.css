@@ -112,3 +112,9 @@
 @media(max-width:460px){
 .ps-gallery-page .ps-hero .ps-index{display:grid;grid-template-columns:max-content max-content;column-gap:26px;row-gap:0}
 }
+.ps-bronze-views{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin:22px 0 28px}
+.ps-bronze-views .ps-figure{margin:0;max-width:100%}
+.ps-bronze-views .ps-figure:only-child{grid-column:1/-1;width:min(72%,290px);justify-self:center}
+.ps-bronze-views .ps-figure img{display:block;object-fit:contain;width:100%;height:auto}
+.ps-bronze-views .ps-figure figcaption{font-size:12px;line-height:1.65;margin-top:8px}
+@media(max-width:420px){.ps-bronze-views{gap:10px}.ps-bronze-views .ps-figure:only-child{width:90%}}

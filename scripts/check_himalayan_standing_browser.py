@@ -3,7 +3,7 @@ import functools,http.server,json,threading
 from pathlib import Path
 from playwright.sync_api import sync_playwright,expect
 ROOT=Path(__file__).resolve().parents[1];BASE=ROOT/'museum-notes/himalayan-art'
-selection=json.loads((BASE/'data/favorites.json').read_text());nav=json.loads((BASE/'data/navigation.json').read_text())
+selection=json.loads((BASE/'data/selections.json').read_text());nav=json.loads((BASE/'data/navigation.json').read_text())
 class Quiet(http.server.SimpleHTTPRequestHandler):
  def log_message(self,*args):pass
  def copyfile(self,*args):
@@ -27,11 +27,12 @@ with sync_playwright() as p:
   page.set_viewport_size({'width':width,'height':1000 if width>650 else 844})
   page.goto(url+'bronzes/');page.wait_for_url('**/#pick-sculpture')
   decode('#pick-sculpture img')
-  assert page.locator('#pick-sculpture article:visible').count()==12
-  assert all(page.locator('#pick-sculpture [data-choice="'+row['work_id']+'"]').count() for row in selection['main'])
-  for mode,n in [('mixed',6),('painting',8),('ritual',6),('sculpture',12)]:
+  for mode in ['mixed','painting','ritual','sculpture']:
    page.locator('[data-select='+mode+']').click()
-   expect(page.locator('.ha-pick-set:visible article')).to_have_count(n)
+   cards=page.locator('.ha-pick-set:visible article')
+   expect(cards).to_have_count(len(selection[mode]))
+   assert cards.evaluate_all('els=>els.map(e=>e.dataset.choice)')==selection[mode]
+   assert cards.locator('a').evaluate_all('els=>els.map(e=>e.getAttribute("href"))')==[wid+'/' for wid in selection[mode]]
    assert page.locator('.ha-pick-set:visible img').evaluate_all('els=>els.every(el=>getComputedStyle(el).objectFit==="contain")')
    overflow()
   shot(f'new-{width}-collection')
@@ -62,8 +63,8 @@ with sync_playwright() as p:
    home('?region='+region+'&museum=oberlin#places');expect(page.locator('#ha-matches > a')).to_have_count(1);expect(page.locator('#ha-matches > a')).to_have_attribute('href',wid+'/')
   home('?work=w1705#places');expect(page.locator('#ha-count')).to_contain_text('1 /');assert not next(w for w in nav['works'] if w['work_id']=='w1705')['collection_museum_id']
   home('');page.locator('[data-select=sculpture]').click()
-  for row in selection['main']:
-   href=row['work_id']+'/'
+  for wid in selection['sculpture']:
+   href=wid+'/'
    link=page.locator('#pick-sculpture a[href="'+href+'"]')
    link.click();page.wait_for_url('**/'+href)
    page.locator('a[href="../#pick-sculpture"]').click();page.wait_for_url('**/#pick-sculpture')

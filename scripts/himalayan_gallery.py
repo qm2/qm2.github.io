@@ -8,11 +8,12 @@ SHELVES = [('northwest','斯瓦特、吉尔吉特与克什米尔'),
 LABELS = dict(mixed='三类合看', sculpture='造像', painting='唐卡与织绣', ritual='佛龛、法器与供养')
 SHORT = dict(w1546='克什米尔佛立像',w1587='观音立像',w1705='五方佛之一',w1677='古格观音',
              w1536='喜金刚与无我佛母',w1550='金刚持与无我佛母',w1554='象牙苦修佛龛',w1556='象牙魔军扰佛龛',
-             w1484='仪式法冠',w1664='毗卢遮那旅行佛龛',w4656='无我佛母二十三尊曼荼罗')
+             w1484='仪式法冠',w1683='持世佛母',w1700='释迦牟尼立像',w1574a='帕木竹巴肖像',
+             w1664='毗卢遮那旅行佛龛',w4656='无我佛母二十三尊曼荼罗')
 def category(w):
     return w['shelf'] if w['shelf'] in ('painting','ritual') else 'sculpture'
 
-def opening(by, works, selections, introduction, places, img, old):
+def opening(by, works, selections, introduction, places, img):
     poem=introduction['epigraph']
     body='<nav class="breadcrumbs"><a href="../">博物馆札记</a><span>/</span><span>喜马拉雅艺术</span></nav>'
     body+='<section class="ha-front"><div><p class="eyebrow">HIMALAYAN ART</p><h1>喜马拉雅艺术</h1>'
@@ -23,7 +24,6 @@ def opening(by, works, selections, introduction, places, img, old):
     for mode,label in LABELS.items():
         body+=f'<a href="#pick-{mode}" data-select="{mode}">{label}<small>{len(selections[mode])}</small></a>'
     body+='</nav></div>'
-    look={row['work_id']:row['look'] for row in old['main']}
     for mode,label in LABELS.items():
         seq=selections[mode]
         assert len(set(seq))==len(seq)
@@ -31,12 +31,16 @@ def opening(by, works, selections, introduction, places, img, old):
         body+=f'<section class="ha-pick-set" id="pick-{mode}" aria-label="{label}精选"><div class="ha-pick-grid">'
         for k in seq:
             w=by[k]; title=SHORT.get(k,w['title_zh'])
+            if mode=='mixed' and k=='w4656':title='无我佛母曼荼罗'
             location=w.get('pick_region') or w.get('region_display') or places[w['region_ids'][0]]['label_zh']
             body+=f'<article data-choice="{k}"><a href="{k}/">'+img(w['primary_photo'],w['image_alt_zh'],small=True)+f'<h3>{e(title)}</h3></a>'
-            body+=f'<p>{e(location)} · {e(w["date_label"].split("（")[0])}</p>'
+            date=w['date_label'].split('（')[0]
+            if w['shelf']=='court' and '时期，' in date:
+                date=date.split('时期，',1)[1]
+            body+=f'<p>{e(location)} · {e(date)}</p>'
             if mode!='mixed':
-                body+=f'<p>{e(w["museum_label"])}</p>'
-                if k in look:body+=f'<p class="ha-detail-hint">{e(look[k])}</p>'
+                body+=f'<p>{e(w.get("pick_credit") or w["museum_label"])}</p>'
+                if w.get("pick_note"):body+=f'<p class="ha-detail-hint">{e(w["pick_note"])}</p>'
             body+='</article>'
         count=sum(mode=='mixed' or category(w)==mode for w in works)
         target=dict(mixed='catalogue',sculpture='statues',painting='painting',ritual='ritual')[mode]

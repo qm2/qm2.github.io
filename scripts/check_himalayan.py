@@ -39,12 +39,18 @@ for c in crops.values():
     expected=BytesIO();original.crop(c['box']).save(expected,'WEBP',quality=91,method=5)
     assert target.read_bytes()==expected.getvalue(), 'Crop must be an unretouched derivative of the identified original'
 assert {p.stem for p in (BASE/'images/details').glob('*')}==crops.keys()
+inline_pala={w['work_id'] for w in works if w.get('catalogue_home')=='pala-stone' and w.get('pala_category')=='bronzes'}
+unit_ids={u['unit_id'] for u in units}
+assert not {'u06','u08'} & unit_ids
+assert all(not (BASE/u/'index.html').exists() for u in ['u06','u08'])
+assert {u for c in read('chapters') for u in c['unit_ids']}==unit_ids
 for w in works:
+    assert set(w['reading_unit_ids']) <= unit_ids
     assert all(s in sources for s in w['source_ids'])
     if w['primary_path'].startswith('https://'):
         assert w['primary_path'].startswith('https://images.mertonmuseum.com/') and w['thumbnail_path'].startswith('https://images.mertonmuseum.com/')
     else: assert (BASE/w['primary_path']).is_file() and (BASE/w['thumbnail_path']).is_file()
-    assert (BASE/w['work_id']/'index.html').is_file()
+    assert (BASE/w['work_id']/'index.html').is_file()==(w['work_id'] not in inline_pala)
 for u in units:
     assert all(w in wb for w in u['work_ids'])
     assert (BASE/u['unit_id']/'index.html').is_file()
@@ -176,7 +182,7 @@ with tempfile.TemporaryDirectory(prefix='himalayan-growth-') as tmp:
     assert any(g['id']=='test-region' for g in nav['groups'])
     assert 'data-museum="test-museum"' in html and 'data-region="test-region"' in html
     assert 'test-revisit.jpg' in (fixture/ws[0]['work_id']/'index.html').read_text()
-    assert all((fixture/w['work_id']/'index.html').exists() for w in works)
+    assert all((fixture/w['work_id']/'index.html').exists()==(w['work_id'] not in inline_pala) for w in works)
     assert (fixture/'test-new-work/index.html').exists()
     assert 'data-update="test-update"' in html and '#visit-test-visit' in html
     record=(fixture/ws[0]['work_id']/'index.html').read_text()

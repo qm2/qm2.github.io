@@ -17,13 +17,14 @@ def build(base=BASE, integrate=True):
     dump=lambda n,d:(base/'data'/f'{n}.json').write_text(json.dumps(d,ensure_ascii=False,indent=2)+'\n')
     records=read('works'); works=[w for w in records if w.get('himalayan_default_inclusion',True) and w.get('catalogue_home')!='pala-stone']
     by={w['work_id']:w for w in records}; units=read('reading_units'); ub={u['unit_id']:u for u in units}
-    aliases=read('work_aliases'); topic_links=read('topic_links'); standing=read('favorites'); remote_media=read('standing_media')
+    aliases=read('work_aliases'); topic_links=read('topic_links'); remote_media=read('standing_media')
     chapters=read('chapters'); places=read('places'); pb={p['place_id']:p for p in places}; museums=read('museums'); mb={m['museum_id']:m for m in museums}
     sources={s['source_id']:s for s in read('sources')}; photos=read('photos'); caps=read('photo_captions')
     introduction=read('introduction'); visits=read('visits'); updates=read('updates'); history=read('history'); crops=read('photo_crops')
     learning=read('learning')
     selections=read('selections')
     pala={w['work_id']:w for w in records if w.get('catalogue_home')=='pala-stone'}
+    inline_pala={k for k,w in pala.items() if w.get("pala_category")=="bronzes"}
     assert len({w['work_id'] for w in works})==len(works)
     assert not set(pala).intersection(k for seq in selections.values() for k in seq)
     history_nodes=[n for track in history['tracks'] for n in track['nodes']]
@@ -106,7 +107,9 @@ def build(base=BASE, integrate=True):
     def links(w):return '<p class="ha-note">'+' · '.join(f'<a href="{e(a["href"])}">{e(a["label"])} →</a>' for a in w.get('site_links',[]))+'</p>' if w.get('site_links') else ''
     def notes(w):return ''.join('<p class="ha-note">'+e(t)+'</p>' for t in w['reader_notes'])
     def mini(w,pre='../'):
-        return f'<a class="ha-mini" href="{pre}{w["work_id"]}/">{img(w["primary_photo"],w["image_alt_zh"],pre,small=True)}<span>{e(w["title_zh"])}<small>{e(w["date_label"])}</small></span></a>'
+        wid=w['work_id']
+        target='/museum-notes/pala-stone/#'+wid if wid in inline_pala else pre+wid+'/'
+        return f'<a class="ha-mini" href="{target}">{img(w["primary_photo"],w["image_alt_zh"],pre,small=True)}<span>{e(w["title_zh"])}<small>{e(w["date_label"])}</small></span></a>'
     def paragraphs(paras, ids):
         out=''
         for p in paras:
@@ -146,6 +149,7 @@ def build(base=BASE, integrate=True):
     pala_ids={w['canonical_ref']['work_id'] for w in json.loads(pala_path.read_text()) if w.get('canonical_ref')} if pala_path.exists() else set()
     # Individual records: unchanged original photographs and compact label-based facts.
     for w in records:
+        if w["work_id"] in inline_pala:continue
         wid=w['work_id'];photo=w['primary_photo'];body=f'<nav class="breadcrumbs"><a href="../">喜马拉雅艺术</a><span>/</span><a href="../#catalogue">亲见目录</a></nav><header class="ha-heading"><p class="eyebrow">OBJECT NOTE</p><h1>{e(w["title_zh"])}</h1><p>{e(w["date_label"])}</p></header>'
         if not w.get('himalayan_default_inclusion',True):
             body=body.replace('<a href="../">喜马拉雅艺术</a><span>/</span><a href="../#catalogue">亲见目录</a>','<a href="../../chinese-buddhist-art/">中国佛教艺术</a><span>/</span><a href="../../yongle-xuande/">永宣宫廷造像</a>')
@@ -329,7 +333,7 @@ def build(base=BASE, integrate=True):
             maphtml+=f'<a href="?{("museum" if mode=="museums" else "collection")}=unknown#places" data-{("museum" if mode=="museums" else "collection")}="unknown">'+('展出地点未详' if mode=='museums' else '私人收藏／机构未详')+'</a>'
         maphtml+='</nav>'
     maphtml+='</div><p id="ha-map-status" class="ha-note" role="status"></p><div class="ha-filters" hidden><label>搜索<input id="ha-search" type="search" placeholder="题名、馆名、馆藏号"></label>'+select('region','大区域',[(g['id'],g.get('filter_label',g['label'])) for g in groups])+'<label id="ha-place-label" hidden>相关地区／寺院<select id="ha-place" aria-describedby="ha-map-status"><option value="">全部关联地点</option></select></label>'+select('museum','观看机构',[(m['museum_id'],m['label_zh']) for m in museums if any(w.get('display_museum_id')==m['museum_id'] for w in works)]+[('unknown','地点未详')])+select('period','年代',[('0,799','9世纪以前'),('800,1199','9—12世纪'),('1200,1499','13—15世纪'),('1500,2099','16世纪以后'),('unknown','年代未详')])+select('material','材料',[(v,v) for v in sorted({c['material'] for c in client})])+select('theme','题材',[(v,v) for v in sorted({c['theme'] for c in client})])+'<label class="ha-checkbox"><input id="ha-unknown" type="checkbox" checked> 包含年代未定</label><button type="button" data-reset>清除筛选</button></div><div id="ha-map-result" hidden><p id="ha-count" role="status"></p><div id="ha-matches" class="ha-mini-grid"></div><div class="ha-results-more"><p id="ha-visible-count" aria-live="polite"></p><button id="ha-show-all" type="button" aria-controls="ha-matches" aria-expanded="false" hidden>展开全部作品</button></div><div id="ha-readings-result"></div><p><a href="#catalogue" id="ha-open-catalogue">查看全部筛选结果 ↓</a></p></div><noscript><p>可通过下方章节与完整目录阅读全部作品；地图中的地区名称提供地理参照。</p></noscript></section>'
-    body=opening(by,works,selections,introduction,pb,img,standing)
+    body=opening(by,works,selections,introduction,pb,img)
     body+=catalogue(works,selections,img,collection)
     body+='<details class="ha-fold" id="preface"><summary>缘起</summary><div class="ha-prose">'+''.join('<p>'+e(p)+'</p>' for p in introduction['paragraphs'])+'</div></details>'
     body+='<details class="ha-fold" id="ha-explore"><summary>地域与博物馆 · 地图检索</summary>'+maphtml+'</details>'

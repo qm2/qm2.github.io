@@ -56,6 +56,17 @@ def main():
  migrated=[w for w in authority if w.get('catalogue_home')=='pala-stone' and w['work_id'] not in by]
  assert len(migrated)==7 and sum(w['pala_category']=='bronzes' for w in migrated)==5
  assert 'id="bronzes"' in home and all('id="'+w['work_id']+'"' in home for w in migrated)
+ bronzes=load('bronzes')
+ assert set(bronzes)=={w['work_id'] for w in migrated if w['pala_category']=='bronzes'}
+ urls={w['id']:w['url'] for w in load('atlas-index')}
+ for k,info in bronzes.items():
+  block=home.split(f'<article class="ps-work" id="{k}"',1)[1].split('</article>',1)[0]
+  assert info['lead'] in block and all('<h3>'+s[0]+'</h3>' in block for s in info['sections'])
+  assert f'id="{k}-record"' in block and 'class="ps-facts"' in block
+  assert urls[k]=='/museum-notes/pala-stone/#'+k
+  assert not re.search(r'href="[^"]*/himalayan-art/(?:u|w)\d+/',block)
+  assert block.count('data-photo ')==1+len(info['photos'])+int('label' in info)
+ assert '读这组作品的札记' not in home
  assert home.count('class="ps-work"')==30 and home.count('class="ps-work-details"')==30
  assert all(item['url'] in home and item['url'] in (BASE/'p3308/index.html').read_text() for item in load('revisit').values())
  assert load('display')['comparison_only']==['p3288']

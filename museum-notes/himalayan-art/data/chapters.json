@@ -18,10 +18,12 @@
     "intro_zh": "帕拉时代东印度的石雕与金属像，为理解尼泊尔、西藏的视觉传统提供了重要参照。",
     "unit_ids": [
       "u05",
-      "u06",
-      "u07",
-      "u08"
-    ]
+      "u07"
+    ],
+    "topic_link": {
+      "href": "../pala-stone/#bronzes",
+      "label": "帕拉青铜造像"
+    }
   },
   {
     "chapter_id": "c3",

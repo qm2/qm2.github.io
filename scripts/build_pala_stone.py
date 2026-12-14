@@ -36,6 +36,8 @@ def build():
     shared=json.loads((ha/'works.json').read_text())
     photos=json.loads((ha/'derivatives.json').read_text())
     places={p['place_id']:p['label_zh'] for p in json.loads((ha/'places.json').read_text())}
+    bronzes=load('bronzes')
+    ha_sources={s['source_id']:s for s in json.loads((ha/'sources.json').read_text())}
     additions=[]
     for item in shared:
         if item.get('catalogue_home')!='pala-stone' or item['work_id'] in by:continue
@@ -46,7 +48,14 @@ def build():
             viewing_museum_id=item['display_museum_id'],collection=item['collection_label'],accession=item.get('accession'),
             religion='佛教',group='core' if item['pala_category']!='ivory' else 'related',section=item['pala_category'],
             intro=''.join(item.get('catalogue_paragraphs',[]) or item.get('reader_notes',[])),
-            readings=item['reading_unit_ids'],url='/museum-notes/himalayan-art/'+k+'/'))
+            dimensions=item.get('dimensions_display'),
+            url=URL+'#'+k if item['pala_category']=='bronzes' else '/museum-notes/himalayan-art/'+k+'/'))
+    assert set(bronzes)=={w['id'] for w in additions if w['section']=='bronzes'}
+    for item in shared:
+        k=item['work_id']
+        if k in bronzes:
+            assert set(bronzes[k]['sources'])==set(item['source_ids'])
+            assert set(item['art_photos'])-{item['primary_photo']}=={n for n in bronzes[k]['photos'] if n.startswith('h')}
     additions.sort(key=lambda a:(['bronzes','stone','ivory'].index(a['section']),a['date_start']))
     works=stone+additions
     assert len({w['id'] for w in works})==len(works)
@@ -61,9 +70,21 @@ def build():
     revision=hashlib.sha256(b''.join(p.read_bytes() for p in sorted((BASE/'data').glob('*.json')) if p.name!='atlas-index.json')+(BASE/'pala.js').read_bytes()+(BASE/'pala.css').read_bytes()).hexdigest()[:10]
     def ha_url(path):
         return path if path.startswith('https://') else '/museum-notes/himalayan-art/'+path
-    for w in additions:
-        item=photos[w['photo']]
-        media[w['photo']]={'width':item['width'],'height':item['height'],'original_url':ha_url(item['original']),
+    # Bronze views reuse the original photo manifests, including the Houston revisit.
+    views={w['photo'] for w in additions}
+    for note in bronzes.values():
+        views.update(note['photos'])
+        if note.get('label'):views.add(note['label'])
+    xz=json.loads((BASE.parent/'xuzhou/data/photos.json').read_text())
+    for n in views:
+        if n.isdigit():
+            frame=xz[n]
+            assert frame['object_id']=='x04'
+            variants=[dict(url='/museum-notes/xuzhou/images/'+v['file'],width=v['width']) for v in frame['variants']]
+            media[n]=dict(width=frame['width'],height=frame['height'],original_url=variants[-1]['url'],variants=variants)
+            continue
+        item=photos[n]
+        media[n]={'width':item['width'],'height':item['height'],'original_url':ha_url(item['original']),
             'variants':[dict(url=ha_url(v['path']),width=v['width'],height=v['height']) for v in item['variants']]}
     for n,p in load('revisit').items():
         media[n]=dict(p,variants=[p],original_url=p['url'])
@@ -80,6 +101,26 @@ def build():
     def fig(w,n=None,cap=None,eager=False):
         n=n or w['photo'];cap=cap or w['title']+' · '+w['date'];txt=cap+'｜Merton摄于'+mb[w['viewing_museum_id']]['label_zh']
         return f'<figure class="ps-figure"><a data-photo href="{media[str(n)]["original_url"]}" data-caption="{e(txt)}">{image(n,txt,eager)}</a><figcaption>{e(txt)}</figcaption></figure>'
+    def bronze_reading(w):
+        k=w['id']
+        note=bronzes[k]
+        b='<div class="ps-prose"><p class="ps-lead">'+e(note['lead'])+'</p>'
+        for i,(title,*paras) in enumerate(note['sections']):
+            b+='<h3>'+e(title)+'</h3>'+''.join('<p>'+e(t)+'</p>' for t in paras)
+            if i==0 and note['photos']:
+                b+='<div class="ps-bronze-views">'+''.join(fig(w,n,t) for n,t in note['photos'].items())+'</div>'
+        fields=[('英文题名',w['title_en']),('年代',w['date']),('地域',w['region']),('材料',w['medium']),
+                ('尺寸',w['dimensions']),('收藏',note.get('credit',w['collection'])),('馆藏号',w.get('accession')),
+                ('亲见地点',mb[w['viewing_museum_id']]['label_zh'])]
+        b+=f'<h3 id="{k}-record">作品资料</h3><dl class="ps-facts">'+''.join(
+            f'<div><dt>{e(key)}</dt><dd>{e(value)}</dd></div>' for key,value in fields if value)+'</dl>'
+        if note.get('accession_note'):b+='<p class="ps-caption">'+e(note['accession_note'])+'</p>'
+        links=[f'<a href="{e(ha_sources[ref]["url"])}">{e(label)} ↗</a>' for ref,label in note['sources'].items()]
+        if note.get('label'):
+            full=media[note['label']]['original_url']
+            links.append(f'<a data-photo href="{e(full)}" data-caption="{e(w["title"])} · 休斯顿美术馆现场展签 · Merton摄">查看现场展签</a>')
+        if links:b+='<p class="ps-caption">'+' · '.join(links)+'</p>'
+        return b+'</div>'
     def detail_fig(d):
         v=d['variants'];cap=d['caption']+' 原片局部 · Merton摄';full=media[str(d['photo'])]['original_url']
         return f'<figure class="ps-detail"><a data-photo href="{v[-1]["url"]}" data-caption="{e(cap)}"><img src="{v[0]["url"]}" srcset="'+', '.join(f'{i["url"]} {i["width"]}w' for i in v)+f'" sizes="(max-width:650px) 88vw, 350px" width="{d["width"]}" height="{d["height"]}" loading="lazy" alt="{e(cap)}"></a><figcaption>{e(cap)} <a data-photo href="{full}" data-caption="{e(by[d["work"]]["title"])} · 完整原片">查看完整原片</a></figcaption></figure>'
@@ -201,13 +242,17 @@ def build():
             k=w['id']
             title=e(w['title']);museum=e(mb[w['viewing_museum_id']]['label_zh'])
             cap=e(w['title']+' · '+w['date']+'｜Merton摄于')+museum
-            b+=f'<article class="ps-work" id="{k}"><a class="ps-work-photo" data-photo href="{media[w["photo"]]["original_url"]}" data-caption="{cap}">'+image(w['photo'],cap)+'</a>'
-            b+=f'<div class="ps-work-body"><p class="ps-work-topline"><span>亲见 · {museum}</span><a href="#{k}">{number:02}</a></p><h2>{title}</h2><p class="ps-work-date">{e(w["date"])} · {e(w["region"])}</p><p class="ps-work-hint">{e(w["medium"])}</p>'
-            b+=f'<details class="ps-work-details" id="{k}-details"><summary>详细资料<span class="ps-disclosure" aria-hidden="true"></span></summary><div class="ps-work-research"><div class="ps-prose" id="{k}-record">'
-            b+=f'<p>{e(w["title_en"])}</p><p>{e(w["collection"])}　{e(w.get("accession") or "")}</p>'
-            if w['intro']:b+=f'<p>{e(w["intro"])}</p>'
-            for unit in w['readings']:b+=f'<p><a href="/museum-notes/himalayan-art/{unit}/">读这组作品的札记 →</a></p>'
-            b+=f'<p><a href="{href(w)}">单件照片与资料 →</a></p></div><button class="ps-close-reading" type="button" hidden>收起详细资料 ↑</button></div></details></div></article>'
+            hint=bronzes[k]['hint'] if bronze else w['medium']
+            b+=f'<article class="ps-work" id="{k}" aria-labelledby="{k}-title"><a class="ps-work-photo" data-photo href="{media[w["photo"]]["original_url"]}" data-caption="{cap}">'+image(w['photo'],cap)+'</a>'
+            b+=f'<div class="ps-work-body"><p class="ps-work-topline"><span>亲见 · {museum}</span><a href="#{k}" aria-label="{title}的固定链接">{number:02}</a></p><h2 id="{k}-title">{title}</h2><p class="ps-work-date">{e(w["date"])} · {e(w["region"])}</p><p class="ps-work-hint">{e(hint)}</p>'
+            b+=f'<details class="ps-work-details" id="{k}-details"><summary>详细资料<span class="ps-disclosure" aria-hidden="true"></span></summary><div class="ps-work-research">'
+            if bronze:
+                b+=bronze_reading(w)
+            else:
+                b+=f'<div class="ps-prose" id="{k}-record"><p>{e(w["title_en"])}</p><p>{e(w["collection"])}　{e(w.get("accession") or "")}</p>'
+                if w['intro']:b+=f'<p>{e(w["intro"])}</p>'
+                b+=f'<p><a href="{href(w)}">单件照片与资料 →</a></p></div>'
+            b+='<button class="ps-close-reading" type="button" hidden>收起详细资料 ↑</button></div></details></div></article>'
         b+='</div></section>'
     b+='</section>'
     b+=f'<section class="ps-section" id="map"><div class="ps-section-heading"><div><p class="eyebrow">WHERE I SAW THEM</p><h2>在{len(museums)}家博物馆相遇</h2></div><a href="atlas/">地图与筛选 →</a></div>'+mapbox(True)+museum_buttons+'</section>'

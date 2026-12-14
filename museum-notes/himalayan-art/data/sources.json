@@ -58,10 +58,9 @@
     "work_ids": [
       "w1524"
     ],
-    "claims": "54-73，9世纪，青铜残留鎏金。供养者名来自用户展签。",
+    "claims": "馆方释读座铭，供养人为长老 Divakarasoma。核对尺寸、材料、1954年入藏记录和展览史。",
     "kind": "museum_record",
-    "checked_on": "2026-11-03",
-    "retrieval_ref": "turn60search2",
+    "checked_on": "2026-12-14",
     "primary": true
   },
   {
@@ -240,10 +239,9 @@
     "work_ids": [
       "w1581"
     ],
-    "claims": "9世纪晚期，库基哈尔，青铜嵌银与铜；底座金刚杵。",
+    "claims": "库基哈尔，9世纪晚期。核对尺寸、眼唇镶嵌、金刚杵及狮子座。",
     "kind": "museum_record",
-    "checked_on": "2026-11-03",
-    "retrieval_ref": "turn58view3",
+    "checked_on": "2026-12-14",
     "primary": true
   },
   {
@@ -1664,5 +1662,41 @@
     "source_id": "R1595",
     "title": "沃尔特斯艺术博物馆 · 57.2299",
     "url": "https://art.thewalters.org/object/57.2299/"
+  },
+  {
+    "source_id": "R1522",
+    "title": "纳尔逊—阿特金斯艺术博物馆 · Manjushri（75-32/4）",
+    "url": "https://art.nelson-atkins.org/objects/27791/manjushri",
+    "claims": "年代、尺寸、说法手势、莲花、递藏与展览记录。",
+    "work_ids": [
+      "w1522"
+    ],
+    "kind": "museum_record",
+    "primary": true,
+    "checked_on": "2026-12-14"
+  },
+  {
+    "source_id": "R4591",
+    "title": "沃尔特斯艺术博物馆 · Bodhisattva Maitreya（54.3080）",
+    "url": "https://art.thewalters.org/object/54.3080/",
+    "claims": "铭文、镶嵌、尺寸、捐赠记录及收藏史。",
+    "work_ids": [
+      "w4591"
+    ],
+    "kind": "museum_record",
+    "primary": true,
+    "checked_on": "2026-12-14"
+  },
+  {
+    "source_id": "R1581",
+    "title": "克利夫兰美术馆 · 不动佛完整记录（1970.10）",
+    "url": "https://www.clevelandart.org/print/art/1970.10",
+    "claims": "购藏及著录。",
+    "work_ids": [
+      "w1581"
+    ],
+    "kind": "museum_record",
+    "primary": true,
+    "checked_on": "2026-12-14"
   }
 ]
