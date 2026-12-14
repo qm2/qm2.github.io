@@ -13,7 +13,7 @@ ROOT = Path(__file__).resolve().parent
 DOMAIN = "https://images.mertonmuseum.com/"
 API = "https://api.github.com/repos/qm2/qm2.github.io/git/blobs/"
 MIME = {"webp": "image/webp", "jpg": "image/jpeg", "jpeg": "image/jpeg", "png": "image/png"}
-KEY = re.compile(r"museum-notes/[a-z0-9][a-z0-9-]{0,70}/(?:images|originals|details)/(?:[A-Za-z0-9_-]+/){0,3}[A-Za-z0-9_-][A-Za-z0-9_.-]{0,140}\.(webp|jpe?g|png)", re.I)
+KEY = re.compile(r"museum-notes/[a-z0-9][a-z0-9-]{0,70}/(?:(?:images|originals|details)/(?:[A-Za-z0-9_-]+/){0,3}|(?=[^/]+\.webp$))[A-Za-z0-9_-][A-Za-z0-9_.-]{0,140}\.(webp|jpe?g|png)", re.I)
 MAX_SIZE = 20 * 1024 * 1024
 
 def check(ok, message):
