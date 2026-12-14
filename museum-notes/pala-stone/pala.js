@@ -2,7 +2,13 @@
   'use strict';
   const root='/museum-notes/pala-stone/';
   function openHash(){
-    let el;try{el=document.getElementById(decodeURIComponent(location.hash.slice(1)));}catch{return;}
+    let key;try{key=decodeURIComponent(location.hash.slice(1));}catch{return;}
+    // Keep old gallery and atlas bookmarks for the comparison-only Cleveland sculpture.
+    if(/^p3288(?:-title|-record|-details)?$/.test(key) && document.getElementById('ps-map')){
+      location.replace(root+'p3288/'+(key.endsWith('-record')?'#record':''));
+      return;
+    }
+    let el=document.getElementById(key);
     if(!el)return;
     if(el.dataset.workTarget)el=document.getElementById(el.dataset.workTarget)||el;
     if(el.matches('.ps-work'))el.querySelector('.ps-work-details').open=true;

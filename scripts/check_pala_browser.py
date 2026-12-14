@@ -12,7 +12,16 @@ with sync_playwright() as p:
   # The photo-led homepage keeps the complete research in native, independent disclosures.
   page.goto(BASE)
   assert page.locator('.ps-work').evaluate_all('(els)=>els.slice(0,6).map(e=>e.id)')==['w1510','w1698','w1579','w1649','w1488','w1662']
-  assert page.locator('.ps-work-details').count()==24 and page.locator('.ps-work-details[open]').count()==0
+  assert page.locator('.ps-work-details').count()==23 and page.locator('.ps-work-details[open]').count()==0
+  assert page.locator('#buddhist .ps-work').count()==15 and page.locator('#hindu .ps-work').count()==8
+  page.locator('.ps-index a[href="#hindu"]').click()
+  assert page.url==BASE+'#hindu'
+  page.locator('#hindu a[href="#buddhist"]').click()
+  assert page.url==BASE+'#buddhist'
+  page.goto(BASE+'#p3288-record')
+  page.wait_for_url(BASE+'p3288/#record')
+  page.wait_for_function("document.getElementById('record').open")
+  page.goto(BASE)
   for wid in ['w1510','w1698']:
    page.locator(f'#{wid} .ps-work-photo img').evaluate('(i)=>i.decode()')
   a=page.locator('#w1510 .ps-work-photo').bounding_box();b=page.locator('#w1698 .ps-work-photo').bounding_box()
@@ -48,28 +57,28 @@ with sync_playwright() as p:
    r=page.goto(BASE+slug,wait_until='domcontentloaded');assert r.status==200,(slug,r.status)
    assert not page.evaluate('document.documentElement.scrollWidth>innerWidth+1'),(width,slug)
    if page.locator('main img').count():
-    im=page.locator('main img').first;im.evaluate('(i)=>i.decode()');assert im.evaluate('(i)=>i.naturalWidth>0')
+    im=page.locator('main img').first;im.scroll_into_view_if_needed();im.evaluate("(i)=>{i.loading='eager';return i.decode()}");assert im.evaluate('(i)=>i.naturalWidth>0')
    if slug in ['','p3280/','p3308/']:
     page.screenshot(path=str(OUT/f'{slug.strip("/") or "home"}-{width}.png'))
   page.goto(BASE+'p3308/');page.locator('a[data-photo]').first.click();assert page.locator('#art-lightbox').is_visible();page.locator('#large-photo').evaluate('(i)=>i.decode()');page.locator('#zoom-toggle').click();assert page.locator('#zoom-toggle').get_attribute('aria-pressed')=='true';page.locator('#zoom-toggle').click();page.locator('#photo-next').click();assert '局部' in page.locator('#lightbox-caption').inner_text();page.keyboard.press('Escape');assert not page.locator('#art-lightbox').is_visible()
   page.locator('#record summary').click();page.locator('#record a[data-photo]').click();page.locator('#large-photo').evaluate('(i)=>i.decode()');page.keyboard.press('Escape')
-  page.goto(BASE+'atlas/');page.wait_for_selector('[data-map-box]:not([hidden])');assert page.locator('[data-record-id]:visible').count()==24
+  page.goto(BASE+'atlas/');page.wait_for_selector('[data-map-box]:not([hidden])');assert page.locator('[data-record-id]:visible').count()==23
   page.locator('#ps-search').fill('25.263');page.wait_for_function("document.querySelector('#ps-result-count').textContent.startsWith('当前1件')");assert page.locator('[data-record-id]:visible').count()==1
-  page.locator('button[type=reset]').click();page.wait_for_function("document.querySelector('#ps-result-count').textContent.startsWith('当前24件')")
+  page.locator('button[type=reset]').click();page.wait_for_function("document.querySelector('#ps-result-count').textContent.startsWith('当前23件')")
   page.locator('#ps-museum').select_option('mfah');assert page.locator('[data-record-id]:visible').count()==4
   page.locator('#ps-religion').select_option('印度教');assert page.locator('[data-record-id]:visible').count()==1
   page.go_back();assert page.locator('[data-record-id]:visible').count()==4;assert page.locator('#ps-religion').input_value()==''
-  page.reload();assert page.locator('#ps-museum').input_value()=='mfah';page.wait_for_selector('[data-map-box]:not([hidden])')
-  page.locator('button[type=reset]').click();page.wait_for_function("document.querySelector('#ps-result-count').textContent.startsWith('当前24件')")
-  page.locator('#ps-sort').select_option('date');assert page.locator('[data-record-id]').first.get_attribute('data-record-id')=='p3288'
+  page.reload();page.wait_for_selector('[data-map-box]:not([hidden])');assert page.locator('#ps-museum').input_value()=='mfah'
+  page.locator('button[type=reset]').click();page.wait_for_function("document.querySelector('#ps-result-count').textContent.startsWith('当前23件')")
+  page.locator('#ps-sort').select_option('date');assert page.locator('[data-record-id]').first.get_attribute('data-record-id')=='p3276'
   page.locator('[data-map=hawaii]').click();assert page.locator('#ps-map [role=button]').count()==1;page.locator('#ps-map [role=button]').focus();page.keyboard.press('Enter');assert page.locator('#ps-museum').input_value()=='honolulu';assert page.locator('[data-record-id]:visible').count()==1
-  page.locator('button[type=reset]').click();page.wait_for_function("document.querySelector('#ps-result-count').textContent.startsWith('当前24件')")
+  page.locator('button[type=reset]').click();page.wait_for_function("document.querySelector('#ps-result-count').textContent.startsWith('当前23件')")
   page.locator('[data-map=mainland]').click();page.locator('[data-map-box]').scroll_into_view_if_needed();page.screenshot(path=str(OUT/f'map-{width}.png'))
   # A grouped marker can be expanded by keyboard to resolve nearby museums.
   clusters=page.locator('#ps-map [data-cluster]:not([data-museum])')
   if clusters.count():clusters.first.focus();page.keyboard.press('Enter');assert page.locator('#ps-map [data-museum]').count()>=1
   page.goto(BASE+'sources/#O3308');page.wait_for_function("document.getElementById('O3308').open");assert page.locator('#O3308').is_visible()
-  page.goto(BASE+'p3294/');im=page.locator('.ps-full img');im.evaluate('(i)=>i.decode()');box=im.bounding_box();cap=page.locator('.ps-full figcaption').bounding_box();assert abs(box['x']-cap['x'])<2 and abs(box['width']-cap['width'])<2;assert 0<=cap['y']-(box['y']+box['height'])<20
+  page.goto(BASE+'p3294/');im=page.locator('.ps-full img');im.evaluate("(i)=>{i.loading='eager';return i.decode()}");box=im.bounding_box();cap=page.locator('.ps-full figcaption').bounding_box();assert abs(box['x']-cap['x'])<2 and abs(box['width']-cap['width'])<2;assert 0<=cap['y']-(box['y']+box['height'])<20
   page.goto(BASE+'guide/#place-nalanda');page.wait_for_function("document.getElementById('place-nalanda').open")
   page.locator('.ps-history-map a').first.focus();page.keyboard.press('Enter');page.wait_for_function("document.querySelector('.ps-place').open")
   page.locator('[data-time="印度教"]').click();assert 0<page.locator('[data-time-work]:visible').count()<24
@@ -99,7 +108,7 @@ with sync_playwright() as p:
   page.goto(BASE+'w1698/');page.locator('.ps-detail a[data-photo]').first.click();page.locator('#large-photo').evaluate('(i)=>i.decode()');assert '局部' in page.locator('#lightbox-caption').inner_text();page.keyboard.press('Escape')
   page.locator('.ps-detail figcaption a').first.click();page.locator('#large-photo').evaluate('(i)=>i.decode()');assert 'originals/' in page.locator('#large-photo').get_attribute('src');page.keyboard.press('Escape')
   page.goto(BASE+'w1510/#boston');page.locator('.ps-research-comparison').scroll_into_view_if_needed()
-  for im in page.locator('.ps-research-comparison img').all():im.evaluate('(i)=>i.decode()')
+  for im in page.locator('.ps-research-comparison img').all():im.evaluate("(i)=>{i.loading='eager';return i.decode()}")
   for f in page.locator('.ps-research-comparison figure').all():
    box=f.locator('img').bounding_box();cap=f.locator('figcaption').bounding_box()
    assert abs(box['x']-cap['x'])<2 and abs(box['width']-cap['width'])<2
@@ -116,6 +125,6 @@ with sync_playwright() as p:
   page.goto(BASE+'compare/#lokanatha');assert page.locator('#lokanatha .ps-figure').count()==2
   page.goto(BASE+'atlas/');page.locator('#ps-search').fill('22.381');page.wait_for_function("document.querySelector('#ps-result-count').textContent.startsWith('当前1件')");assert page.locator('[data-record-id]:visible').get_attribute('data-record-id')=='w1510'
   print('PASS',width,'layouts, map/cluster, filter/back/reload, sort, original/label lightbox, captions and sources',flush=True);page.close()
- ctx=browser.new_context(java_script_enabled=False,viewport={'width':390,'height':844});page=ctx.new_page();page.goto(BASE);assert page.locator('.ps-work').count()==24;page.locator('#w1510-details>summary').click();assert page.locator('#w1510-details').evaluate('(el)=>el.open');assert page.locator('#w1510 .ps-prose').first.is_visible();page.goto(BASE+'atlas/');assert page.locator('[data-record-id]').count()==24;assert page.locator('.ps-museum-buttons a').count()==12;ctx.close()
- page=browser.new_page();page.route('**/ne_110m_land.geojson',lambda route:route.abort());page.goto(BASE+'atlas/');page.wait_for_selector('#ps-filters:not([hidden])');assert page.locator('[data-record-id]').count()==24;assert page.locator('.ps-museum-buttons a').count()==12;page.close()
+ ctx=browser.new_context(java_script_enabled=False,viewport={'width':390,'height':844});page=ctx.new_page();page.goto(BASE);assert page.locator('.ps-work').count()==23;page.locator('#w1510-details>summary').click();assert page.locator('#w1510-details').evaluate('(el)=>el.open');assert page.locator('#w1510 .ps-prose').first.is_visible();page.goto(BASE+'atlas/');assert page.locator('[data-record-id]').count()==23;assert page.locator('.ps-museum-buttons a').count()==12;ctx.close()
+ page=browser.new_page();page.route('**/ne_110m_land.geojson',lambda route:route.abort());page.goto(BASE+'atlas/');page.wait_for_selector('#ps-filters:not([hidden])');assert page.locator('[data-record-id]').count()==23;assert page.locator('.ps-museum-buttons a').count()==12;page.close()
  assert not errors,errors;browser.close();print('PASS fallback without JS/basemap; no browser exceptions.')

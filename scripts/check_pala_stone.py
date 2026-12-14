@@ -3,7 +3,7 @@ from pathlib import Path
 from html.parser import HTMLParser
 from urllib.parse import urlsplit,unquote
 from collections import Counter
-import json,sys,hashlib
+import json,sys,hashlib,re
 from PIL import Image
 from build_pala_stone import resolve,BASE,ROOT
 class Page(HTMLParser):
@@ -52,15 +52,23 @@ def main():
  assert not bad,bad
  module=load('research-modules')['large-pala-guanyin']
  home=(BASE/'index.html').read_text()
- assert home.count('class="ps-work"')==24 and home.count('class="ps-work-details"')==24
+ assert home.count('class="ps-work"')==23 and home.count('class="ps-work-details"')==23
+ assert load('display')['comparison_only']==['p3288']
+ assert 'id="p3288"' not in home and 'id="p3288"' not in (BASE/'atlas/index.html').read_text()
+ assert 'id="p3310"' in home and 'id="p3276"' in home
+ assert '/pala-stone/p3288/' in (BASE/'compare/index.html').read_text()
+ assert 'id="record"' in (BASE/'p3288/index.html').read_text()
  order=load('display')['order'];assert order[:6]==['w1510','w1698','w1579','w1649','w1488','w1662']
- assert [w['id'] for w in works]==order==[w['id'] for w in load('atlas-index')]
+ assert order==[w['id'] for w in load('atlas-index')]==re.findall(r'<article class="ps-work" id="([^"]+)"',home)
+ assert [by[k]['religion'] for k in order]==['佛教']*15+['印度教']*8
+ assert set(order)==set(by)-{'p3288'}
  assert 'ps-chapter"' not in home and '从五条线索进入' not in home
  assert 'id="map"' in home and 'id="reading"' in home
  # Each old chapter deep link still has a destination; every work retains its label and research.
  assert all(f'id="{ch["id"]}"' in home for ch in load('chapters'))
  from html import escape
- for w in works:
+ for k in order:
+  w=by[k]
   assert f'id="{w["id"]}-record"' in home and media[str(w['label'])]['original_url'] in home
   assert all('<h3>'+escape(s['title'])+'</h3>' in home for s in load('readings')[w['id']]['sections'])
   assert all('/sources/#'+k in home for k in w['source_ids'])
@@ -97,6 +105,6 @@ def main():
   assert set(place['works'])<=set(by) and place['source'] in sources and place['coordinate_source'] in sources
  timeline=Page((BASE/'guide/index.html').read_text())
  assert (BASE/'guide/index.html').read_text().count('data-time-work=')==24
- print(f'PASS {len(pages)} pages, 24 works, 48 mapped source photos, 12 venues, 9 shared identities; all internal links and source anchors.')
- print('Museum counts:',Counter(w['viewing_museum_id'] for w in works))
+ print(f'PASS {len(pages)} pages, 23 gallery works + 1 historical comparison, 48 mapped source photos, 12 venues, 9 shared identities; all internal links and source anchors.')
+ print('Museum counts:',Counter(w['viewing_museum_id'] for w in load('atlas-index')))
 if __name__=='__main__':main()
