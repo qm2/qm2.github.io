@@ -71,19 +71,26 @@ with sync_playwright() as p:
  page.goto(base+'coffins/guide/#intermediate',wait_until='networkidle');assert page.locator('#intermediate').get_attribute('open') is not None
  assert page.locator('#intermediate summary strong').evaluate('e=>getComputedStyle(e).transform')=='none'
  page.goto(base+'coffins/old-kingdom-mummy/',wait_until='networkidle')
- assert not page.locator('a[data-photo="3851"]').is_visible()
- page.locator('.eg-sensitive summary').click()
  assert page.locator('a[data-photo="3851"]').is_visible()
  page.locator('a[data-photo="3851"] img').scroll_into_view_if_needed()
  page.wait_for_function("document.querySelector('a[data-photo=\"3851\"] img').naturalWidth>0", timeout=30000)
- page.screenshot(path=str(OUT/'390-old-kingdom-expanded.png'),full_page=True)
+ page.screenshot(path=str(OUT/'390-old-kingdom-inline.png'),full_page=True)
  page.locator('a[data-photo="3851"]').click();assert '/full/3851.jpg' in page.locator('#large-photo').get_attribute('src');page.keyboard.press('Escape')
  page.goto(base+'coffins/atlas/#E07',wait_until='networkidle')
  assert page.locator('#E07').get_attribute('open') is not None
- assert not page.locator('#E07 a[data-photo="3851"]').is_visible()
+ assert page.locator('#E07 .eg-overview a[data-photo="3851"]').is_visible()
+ for wid in ['E10','E12','E13']:
+  assert page.locator(f'#{wid} summary img').is_visible()
  page.locator('#E07 .eg-note summary').last.click()
  page.locator('#E07 a[data-photo="3852"]').click();assert '/full/3852.jpg' in page.locator('#large-photo').get_attribute('src');page.keyboard.press('Escape')
-  # All disclosure text, labels and image wrappers stay upright in both states.
+ page.goto(base+'coffins/#wood',wait_until='domcontentloaded')
+ for wid in ['E07','E12','E13']:
+  assert page.locator(f'#{wid} summary img').is_visible()
+ page.locator('#E21 .eg-card-copy').click()
+ assert page.locator('#E21 a[data-photo="3894"]').is_visible()
+ page.locator('#masks').click()
+ assert page.locator('#E10 summary img').is_visible()
+ # All disclosure text, labels and image wrappers stay upright in both states.
  for route in ['coffins/guide/','coffins/atlas/','coffins/beliefs/','coffins/types/','coffins/sites/']:
   page.goto(base+route,wait_until='networkidle')
   for opened in [True,False]:

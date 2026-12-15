@@ -25,7 +25,7 @@ Browser test (Python Playwright, Chromium, automatic loopback HTTP server):
 python3 scripts/check_egypt_browser.py
 ```
 
-Screenshots and browser results default to `/tmp/egypt-browser-qa`, outside the repository. Tests cover 1440/820/390/320px layouts, the museum map links, filters/history/reset, chronological short steps, deep links, fullscreen photos/labels, and opt-in human-remains photography.
+Screenshots and browser results default to `/tmp/egypt-browser-qa`, outside the repository. Tests cover 1440/820/390/320px layouts, the museum map links, filters/history/reset, chronological short steps, deep links, fullscreen photos/labels, and inline mummy photographs.
 
 ## Selection and Houston additions
 
@@ -43,7 +43,7 @@ Main additional readings checked: museum entries for Meret-it-es, Tabakenkhonsu,
 
 Names without an established Chinese equivalent remain in English. Differing older labels/current catalogue dates are retained in notes. Where catalogue access was blocked, supplied research and the photographed label are identified as the basis. No visit dates are inferred from filenames; no hieroglyphic inscriptions are newly deciphered from photographs.
 
-All human-remains object photos (E07/E10/E12/E13) are behind an explicit native disclosure. Photo 3894 includes a different mummy in the distant background and is separately gated; it is not a cover. Closed decorated cartonnage is presented as funerary artwork. Share previews use Meret-it-es rather than human remains.
+E07, E10, E12 and E13 use the normal thumbnail and inline photo viewer. Photo 3894 is part of the E21 gallery. Keep descriptive metadata for these photographs. The Old Kingdom article retains the Meret-it-es share preview.
 
 ## Adding future visits
 

@@ -16,10 +16,9 @@ def build():
   return f'<img src="{v["url"]}" srcset="{", ".join(v["url"]+" "+str(v["width"])+"w" for v in vs)}" sizes="(max-width:650px) 90vw, {"420px" if small else "850px"}" width="{m["width"]}" height="{m["height"]}" alt="{e(m["caption"]+" · Merton现场摄影")}" loading="{"eager" if hero else "lazy"}" {"fetchpriority=high" if hero else ""} decoding="async">'
  def photo(pid,caption=None,hero=False):
   m=photos[pid];cap=caption or m['caption'];maxw=min(960,round(690*m['width']/m['height']),m['width'])
-  html=f'<figure class="eg-photo" style="--image-width:{maxw}px"><a href="{m["original_url"]}" data-photo="{pid}" data-caption="{e(cap+" · Merton现场摄影")}" aria-label="放大：{e(cap)}">{image(pid,hero)}</a><figcaption>{e(cap)}<span>Merton 现场摄影</span></figcaption></figure>'
-  return '<details class="eg-note eg-sensitive"><summary>另一侧的外棺（背景含人类遗存）</summary>'+html+'</details>' if m.get('background_remains') else html
+  return f'<figure class="eg-photo" style="--image-width:{maxw}px"><a href="{m["original_url"]}" data-photo="{pid}" data-caption="{e(cap+" · Merton现场摄影")}" aria-label="放大：{e(cap)}">{image(pid,hero)}</a><figcaption>{e(cap)}<span>Merton 现场摄影</span></figcaption></figure>'
  def card(w):
-  visual='<span class="eg-text-thumb">葬具与身体<br><small>照片在资料中主动展开</small></span>' if w['sensitive'] else image(w['main'],small=True)
+  visual=image(w['main'],small=True)
   return f'<a class="eg-mini" href="{URL}atlas/#{w["id"]}"><span class="eg-mini-image">{visual}</span><strong>{e(w["title"])}</strong><small>{e(w["date"])}<br>{e(M[w["museum_id"]]["name"])}</small></a>'
  def cards(ids):return '<div class="eg-cards">'+''.join(card(W[i]) for i in ids)+'</div>'
  gallery=ed['gallery']
@@ -31,14 +30,11 @@ def build():
   pictures=list(dict.fromkeys([cover,w['main']]+w['extras']))
   search=' '.join([wid,w['title'],w['english'],w['date'],w['origin'],w['accession'],w['material'],w['owner'],m['name'],m['english'],m['city'],w['text'],w['type'],'MFAH' if m['id']=='mfah' else m['id']])
   kind='地中海对照 · 西顿' if wid=='E02' else w['type']
-  if w['sensitive']:
-   thumb='<span class="eg-text-thumb">葬具与身体<small>含人类遗存，照片另行展开</small></span>'
-  else:
-   # A photograph opens the viewer. The rest of the summary opens the record.
-   thumb=f'<a href="{photos[cover]["original_url"]}" data-photo="{cover}" data-caption="{e(photos[cover]["caption"])} · Merton现场摄影" aria-label="放大{e(w["title"])}">{image(cover,hero,small=True)}</a>'
+  # A photograph opens the viewer. The rest of the summary opens the record.
+  thumb=f'<a href="{photos[cover]["original_url"]}" data-photo="{cover}" data-caption="{e(photos[cover]["caption"])} · Merton现场摄影" aria-label="放大{e(w["title"])}">{image(cover,hero,small=True)}</a>'
   label=gallery['short_titles'].get(wid,w['title'])
   title=e(label) if label==w['title'] else f'<span class="eg-closed">{e(label)}</span><span class="eg-open">{e(w["title"])}</span>'
-  count=sum(not photos[pid].get('background_remains') for pid in pictures)
+  count=len(pictures)
   views=f' · {count} 张照片' if count>1 else ''
   width=' eg-wide' if home and wid in gallery['wide'] else ''
   html=f'''<details class="eg-object compare-group{width}" id="{wid}" data-search="{e(search)}" data-museum="{m['id']}" data-period="{w['period']}" data-type="{w['type']}">
@@ -46,7 +42,7 @@ def build():
 <span>{e(w["date"])}</span><span>{m["name"]}</span>
 <span class="eg-expand"><span class="eg-closed">作品资料{'与展签' if w['labels'] else ''}{views} ＋</span><span class="eg-open">收起资料 −</span></span></span></summary>'''
   # When open, put the cover in the viewer group with the other views.
-  primary='' if w['sensitive'] else photo(cover)
+  primary=photo(cover)
   html+=f'<div class="eg-object-body"><div class="eg-overview">{primary}<div><p class="eg-small">{e(w["english"])}</p><p>{e(w["text"])}</p><dl>'
   fields=[('形制',kind),('材料',w['material']),('收藏',w['owner'])]
   if w['owner']!=m['name']:fields.append(('观看地点',m['name']+'，'+m['city']))
@@ -56,10 +52,9 @@ def build():
   html+=ref([wid]+(['nesykhonsu'] if wid=='E23' else []))
   if not w['source']:html+='<p class="eg-small">资料据现场展签。</p>'
   html+='</div></div>'
-  more=pictures if w['sensitive'] else pictures[1:]
+  more=pictures[1:]
   if more:
-   group='<div class="eg-object-photos">'+''.join(photo(pid) for pid in more)+'</div>'
-   html+=('<details class="eg-note eg-sensitive"><summary>查看现场照片（含人类遗存）</summary>'+group+'</details>') if w['sensitive'] else group
+   html+='<div class="eg-object-photos">'+''.join(photo(pid) for pid in more)+'</div>'
   if w['labels']:
    html+='<details class="eg-note"><summary>现场展签 · '+str(len(w['labels']))+' 张</summary><div class="eg-labels compare-group">'+''.join(photo(pid) for pid in w['labels'])+'</div></details>'
   links=[(r['slug']+'/',r['title']) for r in ed['readings'] if wid in r['works']]
@@ -81,7 +76,6 @@ def build():
   if k=='p':return '<p>'+e(b['text'])+ref(b.get('refs',[]))+'</p>'
   if k=='h':return '<h2>'+e(b['text'])+'</h2>'
   if k=='photo':return photo(b['photo'],b.get('caption'))
-  if k=='sensitive-photo':return '<details class="eg-note eg-sensitive eg-photo-prompt"><summary><strong>展开现场实物照片</strong><span>埃默里古王国木乃伊 · 含人类遗存 · 可点击放大</span></summary>'+photo(b['photo'])+'</details>'
   if k=='triple':return '<div class="eg-triple compare-group">'+''.join(photo(i,c) for i,c in zip(b['photos'],b['captions']))+'</div><p class="eg-small">三张照片各按自然比例显示，未作等比例尺寸换算。</p>'
   if k=='pair':return '<div class="eg-pair compare-group">'+''.join(photo(i,c) for i,c in zip(b['photos'],b['captions']))+'</div>'
   if k=='works':return cards(b['ids'])
@@ -121,7 +115,7 @@ def build():
  body+='</section>'+guide_nav(URL)+source_notes();write('coffins','永恒的居所｜Houses of Eternity',body)
  # Substantial readings with canonical object links and reciprocal navigation.
  for r in ed['readings']:
-  body=f'<nav class="eg-breadcrumb"><a href="{URL}">永恒的居所</a> / 重点精读</nav>'+heading(r['title'],r['subtitle'])+('' if r.get('sensitive') else photo(r['photo'],hero=True))+'<article class="eg-article">'+''.join(block(b) for b in r['blocks'])+'</article>'
+  body=f'<nav class="eg-breadcrumb"><a href="{URL}">永恒的居所</a> / 重点精读</nav>'+heading(r['title'],r['subtitle'])+photo(r['photo'],hero=True)+'<article class="eg-article">'+''.join(block(b) for b in r['blocks'])+'</article>'
   body+='<section class="eg-section"><h2>作品资料与现场展签</h2>'+cards(r['works'])+'</section>'+f'<nav class="eg-next"><a href="{URL}#chapters">← 回到专题细读</a><a href="{URL}guide/">认识这些宗教图像 →</a></nav>'
   write('coffins/'+r['slug'],r['title']+'｜永恒的居所',body,'3880' if r.get('sensitive') else r['photo'])
  # Shared data drives historical, typological, religious and geographical routes.

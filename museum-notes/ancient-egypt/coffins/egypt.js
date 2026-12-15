@@ -92,7 +92,6 @@
   const records=[...scope.querySelectorAll('.eg-knowledge')],count=input.parentElement.nextElementSibling;
   input.addEventListener('input',()=>{const terms=input.value.trim().toLocaleLowerCase().split(/\s+/).filter(Boolean);let total=0;records.forEach(el=>{el.hidden=!terms.every(t=>el.dataset.search.toLocaleLowerCase().includes(t));if(!el.hidden)total++;});count.textContent=terms.length?`${total} / ${records.length} 条相关内容`:'';});
  });
- document.querySelectorAll('.eg-sensitive').forEach(el=>el.addEventListener('toggle',()=>{if(el.open)el.querySelectorAll('img').forEach(im=>im.loading='eager');}));
  // Plain object links navigate normally; only an actual local fragment reveals a detail.
  window.addEventListener('hashchange',revealHash);
  window.addEventListener('popstate',()=>{restore();revealHash();});

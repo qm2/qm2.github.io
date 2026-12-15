@@ -9,7 +9,7 @@ class Element(dict):
   super().__init__(attrs);self.tag=tag;self.parent=parent
  def find_parent(self,tag,class_=None):
   node=self.parent
-  while node:
+  while node is not None:
    if node.tag==tag and (class_ is None or class_ in node.get('class','').split()):return node
    node=node.parent
   return None
@@ -64,7 +64,6 @@ for w in works:
  if w['id'] in gallery['picks']:
   cover=gallery['covers'].get(w['id'],w['main'])
   assert cover in [w['main']]+w['extras']
-  assert not w['sensitive'] and not photos[cover].get('background_remains')
   assert photos[cover]['kind']=='personal'
 assert set(gallery['picks'])<=set(ids)
 # Relations drive shared learning pages; reject orphaned or duplicate IDs.
@@ -113,11 +112,16 @@ for r in editorial['readings']:
  assert set(r['works'])<=set(ids)
  assert (TOPIC/r['slug']/'index.html').exists()
  s=soup(TOPIC/r['slug']/'index.html')
- if r.get('sensitive'):
-  for a in s.select('a[data-photo="3851"]'):assert a.find_parent('details',class_='eg-sensitive')
+ assert s.select(f'a[data-photo="{r["photo"]}"]'),r['slug']
 for path in pages:
- for a in soup(path).select('a[data-photo]'):
-  img=photos[a['data-photo']]
-  if img['sensitive'] or img.get('background_remains'):
-   assert a.find_parent('details',class_='eg-sensitive'),(path,a['data-photo'])
-print(f'PASS: {len(works)} records, {len(used)} source photos, {len(museums)} museums, {len(pages)} pages, {links} local links; source/photo ownership and opt-in guards.')
+ assert not any(text in path.read_text() for text in ['eg-sensitive','eg-text-thumb','含人类遗存','照片另行展开']),path
+for path in [TOPIC/'index.html',TOPIC/'atlas/index.html']:
+ doc=soup(path)
+ for w in works:
+  wid=w['id']
+  cover=gallery['covers'].get(wid,w['main'])
+  pictures=[a for a in doc.select('a[data-photo]') if a.find_parent('details',class_='eg-object') is doc.find(wid)]
+  assert any(a.find_parent('summary') is not None and a['data-photo']==cover for a in pictures),wid
+  for pid in [w['main']]+w['extras']:
+   assert any(a['data-photo']==pid and a.find_parent('summary') is None and a.find_parent('details') is doc.find(wid) for a in pictures),(wid,pid)
+print(f'PASS: {len(works)} records, {len(used)} source photos, {len(museums)} museums, {len(pages)} pages, {links} local links; source/photo ownership and inline photography.')

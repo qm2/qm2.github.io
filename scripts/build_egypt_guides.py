@@ -44,7 +44,7 @@ def build_guides(top, url, works, ed, photo, card, cards, ref, write, heading):
  # Types with quiet photographic contact index.
  body=heading('棺椁的形制','先认轮廓与材料，再读年代和名字','FORM / MATERIAL / LOOKING')+p('形制是观看的起点，不是单凭外观断代的口诀。同一种材料能服务于不同用途，嵌套则描述多件葬具之间的关系。')+search('查找类型、材料或年代')
  for x in k['types']:
-  visual=photo(W[x['works'][0]]['main']) if x['works'] and not W[x['works'][0]]['sensitive'] else ''
+  visual=photo(W[x['works'][0]]['main']) if x['works'] else ''
   content=f'<div class="eg-inset"><div>{visual}</div><div><p class="eg-small">{x["material"]}</p>{p(x["text"])}{ref(x["refs"])}</div></div>'+related(x['works'])
   body+=detail(x['id'],x['title'],x['date'],content)
  body+='<section class="eg-section eg-prose"><h2>在展柜前，按这个顺序看</h2><ol><li>先绕着确认头端、足端、棺盖与棺底。</li><li>看完整轮廓，再看材料接缝与表面处理。</li><li>把人物、神祇、文字和原来的身体位置联系起来。</li><li>拍下全貌、可见内侧、喜欢的局部及完整展牌。</li></ol><p>一个颜色、一种发式，都不足以代替馆藏记录。观察与查证可以来回进行。</p></section>'
