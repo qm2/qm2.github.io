@@ -86,5 +86,13 @@
     "city": "圣安东尼奥",
     "longitude": -98.482,
     "latitude": 29.438
+  },
+  {
+    "id": "mfah",
+    "name": "休斯顿美术馆",
+    "english": "The Museum of Fine Arts, Houston",
+    "city": "休斯顿",
+    "longitude": -95.39,
+    "latitude": 29.725
   }
 ]

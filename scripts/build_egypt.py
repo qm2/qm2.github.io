@@ -4,7 +4,7 @@ from html import escape as e
 from collections import Counter
 import json,re,math
 from build_homer import LIGHTBOX
-from build_egypt_guides import build_guides, guide_nav, learning_entry
+from build_egypt_guides import build_guides, guide_nav
 ROOT=Path(__file__).resolve().parents[1];BASE=ROOT/'museum-notes/ancient-egypt';TOPIC=BASE/'coffins';URL='/museum-notes/ancient-egypt/coffins/'
 def build():
  load=lambda n:json.loads((TOPIC/'data'/f'{n}.json').read_text())
@@ -16,14 +16,62 @@ def build():
   return f'<img src="{v["url"]}" srcset="{", ".join(v["url"]+" "+str(v["width"])+"w" for v in vs)}" sizes="(max-width:650px) 90vw, {"420px" if small else "850px"}" width="{m["width"]}" height="{m["height"]}" alt="{e(m["caption"]+" · Merton现场摄影")}" loading="{"eager" if hero else "lazy"}" {"fetchpriority=high" if hero else ""} decoding="async">'
  def photo(pid,caption=None,hero=False):
   m=photos[pid];cap=caption or m['caption'];maxw=min(960,round(690*m['width']/m['height']),m['width'])
-  html=f'<figure class="eg-photo" style="--image-width:{maxw}px"><a href="{m["original_url"]}" data-photo="{pid}" data-caption="{e(cap+" · Merton现场摄影")}" aria-label="放大：{e(cap)}">{image(pid,hero)}</a><figcaption>{e(cap)}<span>Merton现场摄影 · 点击查看完整照片</span></figcaption></figure>'
+  html=f'<figure class="eg-photo" style="--image-width:{maxw}px"><a href="{m["original_url"]}" data-photo="{pid}" data-caption="{e(cap+" · Merton现场摄影")}" aria-label="放大：{e(cap)}">{image(pid,hero)}</a><figcaption>{e(cap)}<span>Merton 现场摄影</span></figcaption></figure>'
   return '<details class="eg-note eg-sensitive"><summary>另一侧的外棺（背景含人类遗存）</summary>'+html+'</details>' if m.get('background_remains') else html
  def card(w):
   visual='<span class="eg-text-thumb">葬具与身体<br><small>照片在资料中主动展开</small></span>' if w['sensitive'] else image(w['main'],small=True)
   return f'<a class="eg-mini" href="{URL}atlas/#{w["id"]}"><span class="eg-mini-image">{visual}</span><strong>{e(w["title"])}</strong><small>{e(w["date"])}<br>{e(M[w["museum_id"]]["name"])}</small></a>'
  def cards(ids):return '<div class="eg-cards">'+''.join(card(W[i]) for i in ids)+'</div>'
+ gallery=ed['gallery']
+ knowledge=load('knowledge')
+ titles={x['id']:x['title'] for x in knowledge['types']+knowledge['sites']}
+ def object_card(w,home=False,hero=False):
+  wid=w['id'];m=M[w['museum_id']]
+  cover=gallery['covers'].get(wid,w['main'])
+  pictures=list(dict.fromkeys([cover,w['main']]+w['extras']))
+  search=' '.join([wid,w['title'],w['english'],w['date'],w['origin'],w['accession'],w['material'],w['owner'],m['name'],m['english'],m['city'],w['text'],w['type'],'MFAH' if m['id']=='mfah' else m['id']])
+  kind='地中海对照 · 西顿' if wid=='E02' else w['type']
+  if w['sensitive']:
+   thumb='<span class="eg-text-thumb">葬具与身体<small>含人类遗存，照片另行展开</small></span>'
+  else:
+   # A photograph opens the viewer. The rest of the summary opens the record.
+   thumb=f'<a href="{photos[cover]["original_url"]}" data-photo="{cover}" data-caption="{e(photos[cover]["caption"])} · Merton现场摄影" aria-label="放大{e(w["title"])}">{image(cover,hero,small=True)}</a>'
+  label=gallery['short_titles'].get(wid,w['title'])
+  title=e(label) if label==w['title'] else f'<span class="eg-closed">{e(label)}</span><span class="eg-open">{e(w["title"])}</span>'
+  count=sum(not photos[pid].get('background_remains') for pid in pictures)
+  views=f' · {count} 张照片' if count>1 else ''
+  width=' eg-wide' if home and wid in gallery['wide'] else ''
+  html=f'''<details class="eg-object compare-group{width}" id="{wid}" data-search="{e(search)}" data-museum="{m['id']}" data-period="{w['period']}" data-type="{w['type']}">
+<summary><span class="eg-cover">{thumb}</span><span class="eg-card-copy">{('<small>地中海对照 · 西顿</small>' if wid=='E02' else '')}<strong>{title}</strong>
+<span>{e(w["date"])}</span><span>{m["name"]}</span>
+<span class="eg-expand"><span class="eg-closed">作品资料{'与展签' if w['labels'] else ''}{views} ＋</span><span class="eg-open">收起资料 −</span></span></span></summary>'''
+  # When open, put the cover in the viewer group with the other views.
+  primary='' if w['sensitive'] else photo(cover)
+  html+=f'<div class="eg-object-body"><div class="eg-overview">{primary}<div><p class="eg-small">{e(w["english"])}</p><p>{e(w["text"])}</p><dl>'
+  fields=[('形制',kind),('材料',w['material']),('收藏',w['owner'])]
+  if w['owner']!=m['name']:fields.append(('观看地点',m['name']+'，'+m['city']))
+  fields.extend([('编号',w['accession']),('地点',w['origin'])])
+  html+=''.join(f'<dt>{dt}</dt><dd>{e(dd)}</dd>' for dt,dd in fields if dd)+'</dl>'
+  if w['note']:html+='<p class="eg-small">'+e(w['note'])+'</p>'
+  html+=ref([wid]+(['nesykhonsu'] if wid=='E23' else []))
+  if not w['source']:html+='<p class="eg-small">资料据现场展签。</p>'
+  html+='</div></div>'
+  more=pictures if w['sensitive'] else pictures[1:]
+  if more:
+   group='<div class="eg-object-photos">'+''.join(photo(pid) for pid in more)+'</div>'
+   html+=('<details class="eg-note eg-sensitive"><summary>查看现场照片（含人类遗存）</summary>'+group+'</details>') if w['sensitive'] else group
+  if w['labels']:
+   html+='<details class="eg-note"><summary>现场展签 · '+str(len(w['labels']))+' 张</summary><div class="eg-labels compare-group">'+''.join(photo(pid) for pid in w['labels'])+'</div></details>'
+  links=[(r['slug']+'/',r['title']) for r in ed['readings'] if wid in r['works']]
+  links.extend(('types/#'+i,titles[i]) for i in w['type_ids'])
+  links.extend(('sites/#'+x['id'],titles[x['id']]) for x in w['site_links'])
+  if home:links.append(('atlas/#'+wid,'图录原条目'))
+  html+='<nav class="eg-related" aria-label="相关条目">'+''.join(f'<a href="{URL}{path}">{e(title)} ↗</a>' for path,title in links)+'</nav>'
+  return html+'</div></details>'
  def page(title,body,canonical,og='3880'):
-  return f'''<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>{e(title)} · 博物馆札记 | Merton</title><meta name="description" content="通过亲见的古埃及葬具，理解身体、名字与通往来世的图像。"><link rel="canonical" href="https://qm2.github.io{canonical}"><meta property="og:title" content="{e(title)}"><meta property="og:image" content="{photos[og]['variants'][-1]['url']}"><link rel="stylesheet" href="/museum-notes/museum.css"><link rel="stylesheet" href="/museum-notes/caravaggio/caravaggio.css"><link rel="stylesheet" href="{URL}egypt.css"><script src="/museum-notes/caravaggio/caravaggio.js" defer></script><script src="{URL}egypt.js" defer></script></head><body class="eg-page" id="top"><a class="skip-link" href="#main">跳至正文</a><header class="site-header"><a class="signature" href="/museum-notes/">Merton</a><nav aria-label="古埃及艺术导览"><a href="/museum-notes/ancient-egypt/">古埃及艺术</a><a href="{URL}">永恒的居所</a><a href="{URL}guide/">历史与图像</a><a href="{URL}atlas/">所见图录与地图</a></nav></header><main class="wrap" id="main">{guide_nav(URL)}{body}</main><footer class="site-footer wrap"><a href="/museum-notes/">← 博物馆札记</a><span>现场摄影与札记 / Merton</span><a href="#top">回到顶部 ↑</a></footer>{LIGHTBOX}</body></html>'''
+  learning=guide_nav(URL) if canonical.split('/')[-2] in {'types','guide','sites','beliefs','research'} else ''
+
+  return f'''<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>{e(title)} · 博物馆札记 | Merton</title><meta name="description" content="通过亲见的古埃及葬具，理解身体、名字与通往来世的图像。"><link rel="canonical" href="https://qm2.github.io{canonical}"><meta property="og:title" content="{e(title)}"><meta property="og:image" content="{photos[og]['variants'][-1]['url']}"><link rel="stylesheet" href="/museum-notes/museum.css"><link rel="stylesheet" href="/museum-notes/caravaggio/caravaggio.css"><link rel="stylesheet" href="{URL}egypt.css"><script src="/museum-notes/caravaggio/caravaggio.js" defer></script><script src="{URL}egypt.js" defer></script></head><body class="eg-page" id="top"><a class="skip-link" href="#main">跳至正文</a><header class="site-header"><a class="signature" href="/museum-notes/">Merton</a><nav aria-label="古埃及艺术导览"><a href="/museum-notes/ancient-egypt/">古埃及艺术</a><a href="{URL}">棺椁精选</a><a href="{URL}atlas/">完整图录</a><a href="{URL}#chapters">专题细读</a></nav></header><main class="wrap" id="main">{learning}{body}</main><footer class="site-footer wrap"><a href="/museum-notes/">← 博物馆札记</a><span>现场摄影与札记 / Merton</span><a href="#top">回到顶部 ↑</a></footer>{LIGHTBOX}</body></html>'''
  def write(route,title,body,og='3880'):
   path=BASE/route;path.mkdir(parents=True,exist_ok=True);(path/'index.html').write_text(page(title,body,'/museum-notes/ancient-egypt/'+(route+'/' if route else ''),og))
  def heading(title,sub='',eye='HOUSES OF ETERNITY'):
@@ -42,29 +90,39 @@ def build():
   if k=='layers':return '<ol class="eg-layers">'+''.join('<li><h3>'+e(t)+'</h3><p>'+e(x)+'</p></li>' for t,x in b['items'])+'</ol>'
   raise ValueError(k)
  def source_notes():
-  return '<details class="eg-note" id="sources"><summary>资料与照片</summary><p>作品与展签均为Merton现场摄影。对象资料以展签、馆方档案和随照片整理的研究为基础；不同年代记录在各件资料中保留。图像解释注明馆方依据，未从照片自行释读古代文字。</p><p>照片保留现场光线与反光，网页使用裁去部分环境的展示图，点击可查看完整画面。人物姓名没有可靠通行中文译名时，保留原文。</p><p>历史背景主要参考大都会《古埃及艺术》教育读本相关段落、中王国专题与UCL年代框架；分期边界随研究体系略有差异，作品自身年代仍依逐件记录。</p>'+ref(['belief','middle','chronology'])+'<p>Meret-it-es保护研究：Garland、Bernstein与Rogers，2015，102—113页。这里列作继续阅读，不作为已经通读的技术依据。</p></details>'
+  return '<details class="eg-note" id="sources"><summary>资料与照片</summary><p>作品与展签由 Merton 在各馆拍摄。年代参照展签与馆方档案，差异见各件说明。图像解释注明馆方依据，未从照片自行释读古代文字。</p><p>照片保留展厅里的光线与反光。人物姓名没有可靠通行中文译名时，保留原文。</p><p>历史背景主要参考大都会《古埃及艺术》教育读本相关段落、中王国专题与UCL年代框架；分期边界随研究体系略有差异，作品自身年代仍依逐件记录。</p>'+ref(['belief','middle','chronology'])+'<p>Meret-it-es保护研究：Garland、Bernstein与Rogers，2015，102—113页。这里列作继续阅读，不作为已经通读的技术依据。</p></details>'
  # Expandable parent entrance, with one actual chapter and no empty placeholders.
- intro=''.join('<p>'+e(p)+'</p>' for p in ed['intro'])
- parent=heading('古埃及艺术','从亲见的文物，走近身体、信仰与时间','ANCIENT EGYPTIAN ART')+f'<div class="eg-parent-feature"><div>{photo("3880",hero=True)}</div><div><p class="eyebrow">第一篇 / HOUSES OF ETERNITY</p><h2>永恒的居所</h2><p class="eg-deck">古埃及棺椁与通往来世的艺术</p><div class="eg-prose">{intro}</div><a class="eg-read" href="coffins/">从这里开始阅读 →</a><p class="eg-small">{len(works)}条作品与组合记录 · {len(museums)}家亲见博物馆</p><p><a href="coffins/guide/">历史与宗教图像</a> · <a href="coffins/atlas/">地图、年代与图录</a></p></div></div>'
+ intro='<p>'+e(gallery['intro'])+'</p>'
+ parent=heading('古埃及艺术','从亲见的文物，走近身体、信仰与时间','ANCIENT EGYPTIAN ART')+f'<div class="eg-parent-feature"><div>{photo("3880",hero=True)}</div><div><p class="eyebrow">第一篇 / HOUSES OF ETERNITY</p><h2>永恒的居所</h2><p class="eg-deck">古埃及棺椁与通往来世的艺术</p><div class="eg-prose">{intro}</div><a class="eg-read" href="coffins/">看棺椁精选 →</a><p class="eg-small">{len(works)}条作品与组合记录 · {len(museums)}家亲见博物馆</p><p><a href="coffins/guide/">历史与宗教图像</a> · <a href="coffins/atlas/">完整图录与地图</a></p></div></div>'
  write('','古埃及艺术',parent)
- # Narrative homepage.
- body=f'<section class="eg-opening"><div><p class="eyebrow">ANCIENT EGYPTIAN ART / 01</p><h1>永恒的居所<span>Houses of Eternity</span></h1><p class="eg-deck">古埃及棺椁与通往来世的艺术</p><div class="eg-prose">{intro}</div><p class="eg-small">{len(works)}条作品与组合记录 · {len(museums)}家博物馆</p><a class="eg-read" href="#chapters">沿七个段落慢慢看 ↓</a></div>{photo("3880","Meret-it-es内棺 · 约公元前380—250年 · 纳尔逊—阿特金斯美术馆",True)}</section>'
- body+='<nav class="eg-section-nav" id="chapters" aria-label="七章阅读目录">'+''.join(f'<a href="#{c["id"]}"><span>{c["number"]}</span>{c["title"]}</a>' for c in ed['chapters'])+'</nav>'
- body+=learning_entry(URL)
- body+=f'<aside class="eg-early-entry"><p class="eyebrow">更早的起点 / OLD KINGDOM</p><h2>侧卧四千年</h2><p>在埃默里，一具古王国木乃伊仍保留着侧卧的姿态。先从亚麻布与棺底看起，再走近后面的彩绘棺。</p><a class="eg-read" href="old-kingdom-mummy/">身体怎样被保存，又怎样被重新支撑 →</a></aside>'
+ # The same records power both the selection and the complete catalogue.
+ body=heading('永恒的居所',e(gallery['intro']),'古埃及棺椁艺术 &nbsp; / &nbsp; HOUSES OF ETERNITY')
+ picks=gallery['picks']
+ groups=[dict(id='picks',title='个人精选',works=picks)]+gallery['groups']
+ body+='<nav class="eg-switch" aria-label="按形制看作品" id="collection">'
+ for group in groups:
+  ids=group['works']
+  body+=f'<a id="{group["id"]}" href="#{group["id"]}" data-works="{" ".join(ids)}" hidden>{group["title"]} <small>{len(ids)}</small></a>'
+ body+=f'<a class="eg-all" href="atlas/">完整图录 · {len(works)} →</a></nav>'
+ body+='<div class="eg-catalogue eg-selection" aria-label="亲见作品">'
+ for i,wid in enumerate(dict.fromkeys(wid for g in groups for wid in g['works'])):
+  body+=object_card(W[wid],True,i<3)
+ body+=f'</div><div class="eg-after"><a href="#collection">回到分类 ↑</a><a href="atlas/?museum=mfah#catalogue">休斯顿美术馆 · {counts["mfah"]} 条</a><a href="atlas/">完整图录 · {len(works)} 条 →</a></div>'
+ body+='<section class="eg-study" id="chapters"><h2>专题细读</h2>'
+ body+='<a class="eg-early" href="old-kingdom-mummy/">侧卧四千年 · 古王国的亚麻布与棺底 ↗</a>'
  for c in ed['chapters']:
   after='<p>'+c['after']+'</p>' if c['after'] else ''
-  readlink=f"<a class='eg-read' href='{c['reading']}/'>进入重点精读 →</a>" if c['reading'] else ''
-  body+=f'<section class="eg-chapter" id="{c["id"]}"><header><p class="eyebrow">{c["number"]} / {c["subtitle"]}</p><h2>{c["title"]}</h2></header><div class="eg-chapter-lead">{photo(c["photo"])}<div class="eg-prose"><p>{c["intro"]}</p>{after}{ref(c["works"][:2])}{readlink}</div></div>'
-
+  reading=next((r for r in ed['readings'] if r['slug']==c['reading']),None)
+  readlink=f'<a class="eg-read" href="{reading["slug"]}/">细读 · {reading["title"]} →</a>' if reading else ''
+  body+=f'<details class="eg-essay" id="{c["id"]}"><summary>{c["title"]}<span class="eg-toggle" aria-hidden="true">＋</span></summary><div class="eg-chapter-lead">{photo(c["photo"])}<div class="eg-prose"><p>{c["intro"]}</p>{after}{ref(c["works"][:2])}{readlink}</div></div>'
   if c['id']=='cosmos':body+=f'<details class="eg-note"><summary>一口棺，也可能有两位使用者</summary><div class="eg-inset">{photo("3855")}<p>Tanakhtnettahat曾在卡纳克阿蒙神庙歌唱。后来，配套棺底上的名字被改为Ta-Aset。棺盖上的精细图像保留下来，棺底的文字却指向另一段使用史。{ref(["E09","reuse"])}</p></div></details>'
   if c['id']=='materials':body+=f'<div class="eg-pair compare-group">{photo("3837","Sedem：托勒密时期的木棺，保持人形与祷文。")}{photo("3902","克利夫兰复合材料外壳：金色脸庞、古老神祇与凉鞋。")}</div>'
-  body+= '<details class="eg-note"><summary>这一章的作品资料与展签</summary>'+cards(c['works'])+'</details></section>'
- body+=source_notes();write('coffins','永恒的居所｜Houses of Eternity',body)
+  body+= '<details class="eg-note"><summary>这一章的作品资料与展签</summary>'+cards(c['works'])+'</details></details>'
+ body+='</section>'+guide_nav(URL)+source_notes();write('coffins','永恒的居所｜Houses of Eternity',body)
  # Substantial readings with canonical object links and reciprocal navigation.
  for r in ed['readings']:
   body=f'<nav class="eg-breadcrumb"><a href="{URL}">永恒的居所</a> / 重点精读</nav>'+heading(r['title'],r['subtitle'])+('' if r.get('sensitive') else photo(r['photo'],hero=True))+'<article class="eg-article">'+''.join(block(b) for b in r['blocks'])+'</article>'
-  body+='<section class="eg-section"><h2>作品资料与现场展签</h2>'+cards(r['works'])+'</section>'+f'<nav class="eg-next"><a href="{URL}">← 返回七章阅读</a><a href="{URL}guide/">认识这些宗教图像 →</a></nav>'
+  body+='<section class="eg-section"><h2>作品资料与现场展签</h2>'+cards(r['works'])+'</section>'+f'<nav class="eg-next"><a href="{URL}#chapters">← 回到专题细读</a><a href="{URL}guide/">认识这些宗教图像 →</a></nav>'
   write('coffins/'+r['slug'],r['title']+'｜永恒的居所',body,'3880' if r.get('sensitive') else r['photo'])
  # Shared data drives historical, typological, religious and geographical routes.
  build_guides(TOPIC,URL,works,ed,photo,card,cards,ref,write,heading)
@@ -84,39 +142,31 @@ def build():
   for j,m in enumerate(museums,1):
    if m['id'] not in ids:continue
    x,y=xy(m['longitude'],m['latitude'])
+   if m['city']=='休斯顿':
+    dx,dy=(15,12) if m['id']=='hmns' else (-4,-22)
+    markers+=f'<line x1="{x}" y1="{y}" x2="{x+dx}" y2="{y+dy}" stroke="currentColor"/>'
+    x+=dx;y+=dy
    markers+=f'<a href="?museum={m["id"]}#catalogue" data-museum="{m["id"]}" aria-label="{m["city"]}，{m["name"]}，{counts[m["id"]]}条记录"><circle class="eg-map-hit" cx="{x}" cy="{y}" r="15"/><circle cx="{x}" cy="{y}" r="9"/><text x="{x}" y="{y+3.5}" text-anchor="middle">{j}</text><title>{m["name"]}</title></a>'
   return f'<figure class="eg-map"><figcaption>{title}</figcaption><svg viewBox="0 0 {width:.1f} {height:.1f}" role="group" aria-label="{title}观看博物馆地图"><g class="eg-land">{"".join(paths)}</g><g class="eg-markers">{markers}</g></svg></figure>'
- body=heading('所见图录','博物馆地图 · 沿年代重看 · 作品与展签','ATLAS / TIMELINE / CATALOGUE')+f'<p class="eg-prose">{len(works)}条作品与组合记录，连接{len(museums)}家亲见博物馆。成套葬具与同柜组合各按一条记录浏览；点开作品可看照片、展签与具体收藏信息。</p>'
- body+='<section id="map" class="eg-map-section"><h2>相遇在这些展厅</h2><p class="eg-small">圆点表示实际观看的博物馆，非古代出土地。两幅地图尺度不同；选择馆名，查看对应作品。</p><div class="eg-map-pair">'+map_svg([-105,24,-68,45],[m['id'] for m in museums if m['longitude']<0 and m['longitude']<-60],'美国 · 九家博物馆')+map_svg([-7,37,20,54],['louvre','vatican'],'欧洲 · 巴黎与梵蒂冈')+'</div><div class="eg-museum-list">'
+ body=heading('棺椁图录',f'{len(museums)} 家博物馆 · {len(works)} 条记录，含一组西顿石棺对照','HOUSES OF ETERNITY &nbsp; / &nbsp; CATALOGUE')
+ body+='<details id="map" class="eg-fold"><summary>观看地图<span class="eg-toggle" aria-hidden="true">＋</span></summary><p class="eg-small">圆点标出观看地点。选择馆名可查看作品，两幅地图尺度不同。</p><div class="eg-map-pair">'+map_svg([-105,24,-68,45],[m['id'] for m in museums if m['longitude']<0 and m['longitude']<-60],'美国')+map_svg([-7,37,20,54],['louvre','vatican'],'欧洲 · 巴黎与梵蒂冈')+'</div><div class="eg-museum-list">'
  for j,m in enumerate(museums,1):body+=f'<a data-museum="{m["id"]}" href="?museum={m["id"]}#catalogue"><span>{j:02d} · {m["city"]}</span>{m["name"]}<small>{counts[m["id"]]}条记录</small></a>'
- body+='</div><p class="eg-small">底图：<a href="https://www.naturalearthdata.com/about/terms-of-use/">Natural Earth，公有领域</a>；博物馆坐标仅用于定位。</p></section>'
- body+='<section class="eg-section" id="years"><div class="eg-section-head"><div><h2>沿年代重看</h2><p class="eg-small">按年代范围的起点排序；卡片等宽，不代表年代长短。</p></div><div class="eg-stepper"><button id="eg-prev" aria-label="向前看两条">← 前一点</button><button id="eg-next" aria-label="向后看两条">后一点 →</button></div></div><div class="eg-ribbon" tabindex="0" role="region" aria-label="年代作品，可左右滑动或用上方按钮">'
+ body+='</div><p class="eg-small">底图：<a href="https://www.naturalearthdata.com/about/terms-of-use/">Natural Earth，公有领域</a>；休斯顿两馆以引线分开标示。</p></details>'
+ body+='<details class="eg-fold" id="years"><summary>按年代浏览<span class="eg-toggle" aria-hidden="true">＋</span></summary><div class="eg-section-head"><div><p class="eg-small">按年代范围的起点排序，卡片等宽。</p></div><div class="eg-stepper"><button id="eg-prev" aria-label="向前看两条">← 前一点</button><button id="eg-next" aria-label="向后看两条">后一点 →</button></div></div><div class="eg-ribbon" tabindex="0" role="region" aria-label="年代作品，可左右滑动或用上方按钮">'
  for w in sorted(works,key=lambda w:w['start']):
   body+=f'<div class="eg-time-card" data-work="{w["id"]}" data-museum="{w["museum_id"]}" data-period="{w["period"]}">{card(w)}</div>'
- body+='</div></section><section class="eg-section" id="catalogue"><h2>每一件，慢慢看</h2><form class="eg-filters" role="search"><label>名称、编号或地点<input id="eg-search" type="search" placeholder="例如：Meret、萨卡拉、灰泥"></label><label>观看博物馆<select id="eg-museum"><option value="all">全部博物馆</option>'+''.join(f'<option value="{m["id"]}">{m["city"]} · {m["name"]}</option>' for m in museums)+'</select></label><label>时期<select id="eg-period"><option value="all">全部时期</option>'
+ body+='</div></details><section id="catalogue" aria-label="筛选与图录"><form class="eg-filters" role="search"><label>名称、编号或地点<input id="eg-search" type="search" placeholder="例如：Meret、萨卡拉、灰泥"></label><label>观看博物馆<select id="eg-museum"><option value="all">全部博物馆</option>'+''.join(f'<option value="{m["id"]}">{m["city"]} · {m["name"]}</option>' for m in museums)+'</select></label><label>时期<select id="eg-period"><option value="all">全部时期</option>'
  periodnames={'old':'古王国','middle':'中王国','intermediate':'第三中间期／第25王朝','late':'晚期','late-ptolemaic':'晚期至托勒密','ptolemaic':'托勒密时期','transition':'托勒密至罗马','roman':'罗马时期','comparison':'地中海对照'}
- body+=''.join(f'<option value="{k}">{v}</option>' for k,v in periodnames.items())+'</select></label><label>形制与材料<select id="eg-type"><option value="all">全部类型</option>'+''.join(f'<option>{e(t)}</option>' for t in sorted(set(w['type'] for w in works)))+'</select></label><button type="reset">清除筛选</button></form><p id="eg-count" aria-live="polite">全部记录</p><p id="eg-empty" hidden>没有符合条件的作品。试试减少一个筛选条件。</p><div class="eg-catalogue">'
- for w in works:
-  search=' '.join([w['id'],w['title'],w['english'],w['date'],w['origin'],w['accession'],w['material'],M[w['museum_id']]['name'],M[w['museum_id']]['city']]);m=M[w['museum_id']]
-  thumb='<span class="eg-text-thumb">葬具与身体<small>图片在详情中主动展开</small></span>' if w['sensitive'] else image(w['main'],small=True)
-  body+=f'<details class="eg-object" id="{w["id"]}" data-search="{e(search)}" data-museum="{w["museum_id"]}" data-period="{w["period"]}" data-type="{w["type"]}"><summary><span class="eg-cover">{thumb}</span><span class="eg-card-copy"><small>{w["type"]}</small><strong>{w["title"]}</strong><span>{w["date"]}</span><span>{m["name"]}</span><small>{w["accession"]}</small><span class="eg-expand">展开资料与照片 ＋</span></span></summary><div class="eg-object-body"><p class="eg-small">{w["english"]}</p><p>{w["text"]}</p><dl>'
-  for dt,dd in [('年代',w['date']),('材料',w['material']),('收藏',w['owner']),('亲见地点',m['name']+'，'+m['city']),('编号',w['accession']),('古代地点',w['origin'])]:body+=f'<dt>{dt}</dt><dd>{dd}</dd>'
-  body+='</dl>'
-  if w.get('type_ids') or w.get('site_links'):
-   knowledge=load('knowledge'); titles={x['id']:x['title'] for x in knowledge['types']+knowledge['sites']}
-   body+='<nav class="eg-pills" aria-label="相关背景">'+''.join(f'<a href="../types/#{i}">{titles[i]}</a>' for i in w.get('type_ids',[]))+''.join(f'<a href="../sites/#{x["id"]}">{titles[x["id"]]}</a>' for x in w.get('site_links',[]))+'</nav>'
-  if w['note']:body+='<p class="eg-small">'+w['note']+'</p>'
-  body+=ref([w['id']]+(['nesykhonsu'] if w['id']=='E23' else []))
-  if not w['source']:body+='<p class="eg-small">基本资料据下方现场展签。</p>'
-  readinglinks=[r for r in ed['readings'] if w['id'] in r['works']]
-  if readinglinks:body+='<p>'+''.join(f'<a class="eg-read" href="../{r["slug"]}/">精读：{r["title"]} →</a>' for r in readinglinks)+'</p>'
-  group='<div class="compare-group eg-object-photos">'+''.join(photo(pid) for pid in [w['main']]+w['extras'])+'</div>'
-  body+=('<details class="eg-note eg-sensitive"><summary>查看现场照片（含人类遗存）</summary>'+group+'</details>') if w['sensitive'] else group
-  if w['labels']:body+='<details class="eg-note"><summary>现场展签 · '+str(len(w['labels']))+'张</summary><div class="eg-labels compare-group">'+''.join(photo(pid) for pid in w['labels'])+'</div></details>'
-  body+=f'<p class="eg-small"><a href="../guide/">历史与图像</a> · <a href="#map">回到观看地图</a></p></div></details>'
+ body+=''.join(f'<option value="{k}">{v}</option>' for k,v in periodnames.items())+'</select></label><label>材料与类型<select id="eg-type"><option value="all">全部类型</option>'+''.join(f'<option>{e(t)}</option>' for t in sorted(set(w['type'] for w in works)))+'</select></label><button type="reset">清除筛选</button></form><p id="eg-count" aria-live="polite">全部记录</p><p id="eg-empty" hidden>没有符合条件的作品。试试减少一个筛选条件。</p><div class="eg-catalogue">'
+ body+=''.join(object_card(w) for w in sorted(works,key=lambda w:(w['period']=='comparison',w['start'])))
  body+='</div></section>'+source_notes();write('coffins/atlas','所见图录与地图｜永恒的居所',body)
- home=ROOT/'museum-notes/index.html';s=home.read_text();s=re.sub(r'<!-- ancient-egypt-entry -->.*?<!-- /ancient-egypt-entry -->','',s,flags=re.S)
- entry=f'''<!-- ancient-egypt-entry --><a class="issue-link" href="ancient-egypt/"><img src="{photos['3880']['variants'][0]['url']}" width="{photos['3880']['width']}" height="{photos['3880']['height']}" loading="lazy" style="object-fit:contain" alt="Meret-it-es金色面容的内棺，纳尔逊美术馆，Merton摄"><div><p class="eyebrow">ANCIENT EGYPTIAN ART</p><h2>古埃及艺术<br>永恒的居所</h2><p>从木箱上的双眼，走到与我们对视的面容。以亲见葬具理解身体、名字与通往来世的图像。</p><p class="issue-meta">七章阅读 · 七篇重点精读<br>历史与宗教图像 / 所见地图与图录</p><span class="text-link">进入古埃及艺术 →</span></div></a><!-- /ancient-egypt-entry -->'''
- anchor='</section>\n<section class="future-collections"';assert anchor in s;home.write_text(s.replace(anchor,entry+anchor,1))
+ home=ROOT/'museum-notes/index.html';s=home.read_text();pattern=r'<!-- ancient-egypt-entry -->.*?<!-- /ancient-egypt-entry -->'
+ entry=f'''<!-- ancient-egypt-entry --><a class="issue-link" href="ancient-egypt/"><img src="{photos['3880']['variants'][0]['url']}" width="{photos['3880']['width']}" height="{photos['3880']['height']}" loading="lazy" style="object-fit:contain" alt="Meret-it-es金色面容的内棺，纳尔逊美术馆，Merton摄"><div><p class="eyebrow">ANCIENT EGYPTIAN ART</p><h2>古埃及艺术<br>永恒的居所</h2><p>从木箱上的双眼，走到与我们对视的面容。</p><p class="issue-meta">个人精选 · {len(works)} 条图录 · {len(museums)} 家博物馆<br>观看地图 / 专题细读</p><span class="text-link">进入古埃及艺术 →</span></div></a><!-- /ancient-egypt-entry -->'''
+ anchor='</section>\n<section class="future-collections"'
+ if re.search(pattern,s,re.S):s=re.sub(pattern,lambda _:entry,s,count=1,flags=re.S)
+ else:
+  assert anchor in s
+  s=s.replace(anchor,entry+anchor,1)
+ home.write_text(s)
  print(f'Egypt: {len(works)} records, {len(museums)} museums, 7 readings; 15 pages and homepage entry built.')
 if __name__=='__main__':build()

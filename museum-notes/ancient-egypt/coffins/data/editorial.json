@@ -31,7 +31,8 @@
       "works": [
         "E09",
         "E23",
-        "E26"
+        "E26",
+        "E29"
       ],
       "reading": "yellow-coffins",
       "after": "有些棺还经历了再次使用。Tanakhtnettahat的棺底留下擦除与改写姓名的证据，而今天被称为Mery的女性，名字来自现代展示，并非新发现的古代题记。棺上的身份与身体的身份，需要分别倾听。"
@@ -93,7 +94,9 @@
         "E14",
         "E24",
         "E27",
-        "E28"
+        "E28",
+        "E30",
+        "E31"
       ],
       "reading": null,
       "after": "圣安东尼奥同柜的几组饰片很可能属于不同木乃伊；不能按今日的排列把它们看作原套。与此同时，Asetirdis仍选择了石棺。新材料的使用，并非旧传统的整齐退场。"
@@ -108,7 +111,10 @@
       "works": [
         "E22",
         "E19",
-        "E05"
+        "E05",
+        "E32",
+        "E33",
+        "E34"
       ],
       "reading": "lady-of-the-vatican",
       "after": "梵蒂冈的女士裹尸布把这次观看收束到一个全身形象：不是只有脸被记住，衣服、脚步和身边的故事，也成为永恒居所的一部分。"
@@ -1105,6 +1111,113 @@
     "mummification-new": {
       "label": "UCL｜新王国防腐技术",
       "url": "https://www.ucl.ac.uk/museums-static/digitalegypt/mummy/nk.html"
+    },
+    "E29": {
+      "label": "休斯顿美术馆馆藏记录",
+      "url": "https://emuseum.mfah.org/objects/49617/coffin-of-pediosiris"
+    },
+    "E30": {
+      "label": "休斯顿美术馆馆藏记录",
+      "url": "https://emuseum.mfah.org/objects/93962/painted-wooden-coffin-of-the-sacred-ibis-of-thoth"
+    },
+    "E31": {
+      "label": "休斯顿美术馆馆藏记录",
+      "url": "https://emuseum.mfah.org/objects/44427/mummy-mask"
+    },
+    "E32": {
+      "label": "休斯顿美术馆馆藏记录",
+      "url": "https://emuseum.mfah.org/objects/96231/mummy-portrait-of-a-young-woman"
+    },
+    "E33": {
+      "label": "威尔逊旧藏展览图版（2013，PDF）",
+      "url": "https://static1.squarespace.com/static/542599bfe4b0e138199410f5/t/543d70a8e4b0c0d37f4fceb0/1413312680176/MFAH_Gifts%2Bfrom%2Bthe%2BPast_Isabel%2BBrown%2BWilson_Exhibition%2BNotice.pdf"
+    },
+    "E34": {
+      "label": "休斯顿美术馆馆藏记录",
+      "url": "https://emuseum.mfah.org/objects/96958/mummy-mask-of-a-young-woman"
     }
+  },
+  "gallery": {
+    "intro": "从木棺一侧画着的双眼，到薄木板上女孩的目光，相隔近两千年。",
+    "picks": [
+      "E21",
+      "E23",
+      "E29",
+      "E06",
+      "E30",
+      "E17",
+      "E31",
+      "E34",
+      "E22",
+      "E33",
+      "E19"
+    ],
+    "short_titles": {
+      "E23": "彩绘棺盖与棺底"
+    },
+    "covers": {
+      "E21": "3880"
+    },
+    "groups": [
+      {
+        "id": "wood",
+        "title": "木棺与套棺",
+        "works": [
+          "E06",
+          "E25",
+          "E16",
+          "E23",
+          "E09",
+          "E18",
+          "E15",
+          "E21",
+          "E29",
+          "E01",
+          "E28",
+          "E30",
+          "E07",
+          "E12",
+          "E13"
+        ]
+      },
+      {
+        "id": "stonework",
+        "title": "石棺",
+        "works": [
+          "E17",
+          "E11",
+          "E02"
+        ]
+      },
+      {
+        "id": "masks",
+        "title": "外壳与面具",
+        "works": [
+          "E26",
+          "E03",
+          "E24",
+          "E27",
+          "E31",
+          "E14",
+          "E34",
+          "E10"
+        ]
+      },
+      {
+        "id": "portraits",
+        "title": "肖像与裹尸布",
+        "works": [
+          "E22",
+          "E33",
+          "E32",
+          "E19",
+          "E05"
+        ]
+      }
+    ],
+    "wide": [
+      "E06",
+      "E30"
+    ]
   }
 }

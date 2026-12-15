@@ -4,10 +4,10 @@ First edition: 2026-12-08. Routes remain under `ancient-egypt/`; the first essay
 
 ## Editing and rebuilding
 
-- `coffins/data/works.json`: 25 **records**, not 25 separately identified ancient objects. E21 is an ensemble; E23 and E27 include multiple components. Owner, viewing museum, ancient location and visit date are separate fields.
-- `photos.json`: 66 selected source photographs plus seven derived details. Each detail points back to its source photograph. Public URLs use the existing R2 custom domain; source files are not in Git.
-- `editorial.json`: seven narrative chapters, seven long readings and source links; `knowledge.json` supplies the shared historical, type, icon, text and site entries. Update this file instead of generated HTML.
-- `museums.json`: 11 confirmed viewing institutions. E11 is a Met loan photographed at Carlos; Houston entries are at HMNS, not MFAH.
+- `coffins/data/works.json`: 31 **records** including the Sidon comparison (E02) and a sacred ibis coffin (E30). E21 is an ensemble; E23 and E27 include multiple components. Owner, viewing museum, ancient location and visit date are separate fields.
+- `photos.json`: 89 selected source photographs plus seven derived details. Each detail points back to its source photograph. Public URLs use the existing R2 custom domain; source files are not in Git.
+- `editorial.json`: the ordered selection, group membership, cover and short-title overrides, seven chapters, seven long readings and source links; `knowledge.json` supplies the shared historical, type, icon, text and site entries. Update this file instead of generated HTML.
+- `museums.json`: 12 confirmed viewing institutions. E11 is a Met loan photographed at Carlos. Houston E12–14 are at HMNS and E29–34 at MFAH.
 - `egypt.css` and `egypt.js`: topic-scoped layouts, native disclosures, URL filters, map selection, incremental timeline controls and shared photograph viewer integration.
 - `scripts/build_egypt.py`: generates 15 pages and the museum homepage entrance. Also called by the normal `scripts/build_museum.py` build.
 
@@ -25,7 +25,13 @@ Browser test (Python Playwright, Chromium, automatic loopback HTTP server):
 python3 scripts/check_egypt_browser.py
 ```
 
-Screenshots and browser results default to `/tmp/egypt-browser-qa`, outside the repository. Tests cover 1440/820/390/320px layouts, the 11 map links, filters/history/reset, chronological short steps, deep links, fullscreen photos/labels, and opt-in human-remains photography.
+Screenshots and browser results default to `/tmp/egypt-browser-qa`, outside the repository. Tests cover 1440/820/390/320px layouts, the museum map links, filters/history/reset, chronological short steps, deep links, fullscreen photos/labels, and opt-in human-remains photography.
+
+## Selection and Houston additions
+
+The gallery in editorial.json defines ordered picks and four non-overlapping groups. Work IDs and photographs are shared with the atlas. Home group fragments, legacy chapters and atlas object links remain addressable. Visitors without scripting can read the complete list with native disclosures.
+
+MFAH photographs 4664–4686 include two illustrated keys to Pedi-Osiris and a shared label (4686) for E32–34. The Wilson exhibition illustration identifies the purple-clad girl (4683). Follow the photographed label for her date. For E29–31 the museum dates are used for sorting, with the differing field labels retained in notes. Viewers use metadata-free public display copies in ancient-egypt/images/mfah. For four views the larger WebP also serves as the zoom image.
 
 ## Sources and boundaries
 
@@ -47,13 +53,13 @@ Natural Earth 1:110m land geometry is reused from the existing Homer dataset (pu
 
 ## V2 learning framework (2026-12-08)
 
-`coffins/data/knowledge.json` is the reusable reference source: 11 historical periods, 11 object types, 17 icon entries, five textual traditions, 15 regional sites and six discoveries. The independent routes are `guide/`, `types/`, `beliefs/`, `sites/`, and `research/`; `yellow-coffins/` is the seventh close reading. The site now builds 15 pages. Legacy `guide/#nut`, `#ba`, `#isis`, `#horus`, `#wedjat`, `#texts`, etc. retain link entrances to the expanded entries.
+`coffins/data/knowledge.json` is the reusable reference source: 11 historical periods, 12 object types, 17 icon entries, five textual traditions, 15 regional sites and six discoveries. The independent routes are `guide/`, `types/`, `beliefs/`, `sites/`, and `research/`; `yellow-coffins/` is the seventh close reading. The site now builds 15 pages. Legacy `guide/#nut`, `#ba`, `#isis`, `#horus`, `#wedjat`, `#texts`, etc. retain link entrances to the expanded entries.
 
 Object relations live on **works**, not repeated membership lists: `period_ids`, `type_ids`, `site_links` (with basis), `icon_ids`, `discovery_ids`, `person`, and `tomb`. Dates keep their existing start/end and human-readable uncertainty. Add a work and its relation IDs; maps, counts, period/type/site lists and the people index are derived at build time. Add an editorial reading only after researching it; its object links create reciprocal catalogue links. IDs and prior photograph URLs must remain stable. Unknown fields stay null.
 
 For a new visit: (1) match the accession and owner, (2) retain the real viewing venue separately, (3) append photographs to the existing work or create one new ID, (4) select verified relation IDs, (5) register sources and build. Do not place an object's point at a named archaeological site merely because it belongs to that region. Future travel/exhibition references in `research/` are not visited records.
 
-Five new genuine crops (seven in total) link back to original photographs. The smallest, the Thoth vignette, is only 211 × 121 pixels and remains small: no upscaling, sharpening reconstruction or invented inscription. All 76 package files were visually reviewed and their intake hashes retained. The publication scope remains 25 records / 66 source photographs / 11 museums. No third-party artwork photographs were added.
+Five new genuine crops (seven in total) link back to original photographs. The smallest, the Thoth vignette, is only 211 × 121 pixels and remains small: no upscaling, sharpening reconstruction or invented inscription. All 76 package files were visually reviewed and their intake hashes retained. The v2 scope was 25 records / 66 source photographs / 11 museums. No third-party artwork photographs were added.
 
 New research read: UCL historical/mummification pages; Met Rishi coffin and Tabakenkhonsu/Harkhebit/Wah records; the Fitzwilliam funerary-text overview; Australian Museum afterlife/text explanations; Faces Revealed yellow-coffin project; IFAO Tanis mission; MFA Tomb 10A overview; Egyptian Ministry accounts of DB320/Bab el-Gasus and KV46; current Cleveland and photographed Walters labels. The Vatican project is a further research entrance, not a claim to have read its entire bibliography. Meret-it-es 2015 technical paper remains bibliographic only; Taymen and the specific Amasis-dated Leiden comparison remain unresolved.
 

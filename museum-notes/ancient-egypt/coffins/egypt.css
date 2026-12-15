@@ -12,3 +12,101 @@
 .eg-sites-markers .eg-context-site{fill:var(--eg-wash);stroke:var(--accent);stroke-width:1.5}.eg-person-index{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}.eg-person-index a{min-width:0;overflow-wrap:anywhere;text-decoration:none;border-top:1px solid var(--line);padding:15px 0}.eg-person-index strong{font:400 18px/1.6 var(--serif)}.eg-person-index span{display:block;font-size:12px;color:var(--muted);line-height:1.8}@media(max-width:650px){.eg-person-index{grid-template-columns:1fr 1fr}}
 
 .eg-research-row>div{min-width:0;overflow-wrap:anywhere}
+
+/* Selection and catalogue share the same disclosure and photo viewer. */
+.eg-heading:has(+.eg-switch),.eg-heading:has(+.eg-fold){padding:40px 0 26px;max-width:100%}
+.eg-heading:has(+.eg-switch) .eyebrow,.eg-heading:has(+.eg-fold) .eyebrow{margin-bottom:12px}
+.eg-heading:has(+.eg-switch) h1,.eg-heading:has(+.eg-fold) h1{font-size:clamp(34px,4.1vw,54px);margin-bottom:10px}
+.eg-heading:has(+.eg-switch) .eg-deck,.eg-heading:has(+.eg-fold) .eg-deck{margin:0;font-size:17px;line-height:1.85;text-wrap:pretty}
+.eg-switch,.eg-after,.eg-related{display:flex;align-items:center;flex-wrap:wrap;gap:0 28px;font-size:14px}
+.eg-switch,.eg-after{border-block:1px solid var(--line);padding:2px 0}
+.eg-switch a,.eg-after a,.eg-related a{display:inline-block;padding:12px 0;text-decoration:none}
+.eg-switch a{border-bottom:2px solid transparent;margin-bottom:-3px}
+.eg-switch a[aria-current=true]{color:var(--accent);border-bottom-color:currentColor}
+.eg-switch small{margin-left:3px;font-size:11px}
+.eg-switch .eg-all,.eg-after a:last-child{margin-left:auto;color:var(--accent)}
+.eg-selection{margin:32px 0 48px}
+.eg-after,.eg-related{font-size:13px;color:var(--muted)}
+.eg-study{margin:46px 0 12px}
+.eg-study h2{margin-bottom:15px}
+.eg-early{display:block;margin-bottom:20px;text-decoration:none;font-size:14px}
+.eg-fold,.eg-essay{border-top:1px solid var(--line)}
+#years{border-bottom:1px solid var(--line)}
+.eg-essay>summary,.eg-fold>summary{display:flex;justify-content:space-between;padding:15px 0;align-items:center;font:400 19px/1.6 var(--serif);color:var(--ink)}
+.eg-essay .eg-toggle,.eg-fold .eg-toggle{color:var(--accent);font:16px var(--sans)}
+.eg-essay>summary:hover,.eg-fold>summary:hover,.eg-object>summary:hover strong{color:var(--accent)}
+.eg-page .eg-object{margin:0;border:0;padding:0}
+.eg-object>summary,.eg-object[open]>summary{display:block;position:relative;color:var(--ink);padding:0}
+.eg-cover{padding:0;height:clamp(300px,32vw,410px);background:var(--eg-wash)}
+.eg-cover a{display:block;width:100%;height:100%;cursor:zoom-in}
+.eg-cover img{display:block}
+.eg-card-copy{margin-top:14px}
+.eg-card-copy>strong{font-size:clamp(19px,1.6vw,23px);line-height:1.45;text-wrap:balance}
+.eg-card-copy>span{color:var(--muted);font-size:13px}
+.eg-card-copy .eg-expand{font-size:13px;margin-top:4px;padding:6px 0}
+.eg-object:not([open]) .eg-open,.eg-object[open] .eg-closed,.eg-object[open] .eg-cover{display:none}
+.eg-page .eg-object[open]{grid-column:1/-1;border-block:1px solid var(--line);padding:8px 0 15px}
+.eg-object[open] .eg-card-copy{position:relative;padding-right:98px}
+.eg-object[open] .eg-expand{position:absolute;top:0;right:0}
+.eg-object[open] .eg-card-copy strong{font-size:clamp(22px,2.4vw,30px)}
+.eg-object-body{max-width:none;margin:24px 0 0}
+.eg-overview{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(22px,5vw,72px);align-items:start}
+.eg-overview>div{max-width:700px}
+.eg-overview>div:only-child{grid-column:1/-1}
+.eg-overview p:first-child{margin-top:0}
+.eg-overview .eg-photo{margin:0 auto}
+.eg-object-photos{grid-template-columns:repeat(3,minmax(0,1fr));gap:24px;margin:28px 0 14px}
+.eg-object-photos .eg-photo,.eg-labels .eg-photo{margin:0 auto}
+.eg-object-photos img{height:clamp(240px,29vw,370px)}
+.eg-object-body .eg-note{margin:18px 0 0;padding:8px 0}
+.eg-object-body .eg-photo figcaption span{display:none}
+.eg-related{gap:0 20px;color:var(--accent)}
+.eg-object-body .eg-labels{margin-top:12px}
+.eg-photo a{cursor:zoom-in}
+.eg-labels>.eg-photo:only-child{grid-column:1/-1}
+.eg-note>summary{color:var(--accent)}
+.eg-note>summary::-webkit-details-marker,.eg-essay>summary::-webkit-details-marker,.eg-fold>summary::-webkit-details-marker{display:none}
+.eg-note>summary::after{content:"＋";margin-left:12px}
+.eg-note[open]>summary::after{content:"−"}
+.eg-note>summary{list-style:none}
+.eg-overview .eg-small,.eg-object-body figcaption{font-size:13px}
+.eg-object-photos .eg-note{align-self:start}
+.eg-map svg{max-width:100%}
+.eg-map .eg-markers line{stroke:var(--accent);stroke-width:1.25}
+@media(min-width:1001px){
+ .eg-selection[data-group="picks"]{grid-template-columns:repeat(6,minmax(0,1fr))}
+ .eg-selection[data-group="picks"] .eg-object:not([open]){grid-column:span 2}
+ .eg-selection[data-group="picks"] .eg-wide:not([open]){grid-column:span 3}
+ .eg-selection[data-group="picks"] .eg-wide .eg-cover{height:clamp(246px,24vw,316px)}
+}
+@media(max-width:850px){
+ .eg-object-photos{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .eg-switch,.eg-after{gap:0 18px}
+}
+@media(max-width:650px){
+ .eg-heading:has(+.eg-switch),.eg-heading:has(+.eg-fold){padding:25px 0 19px}
+ .eg-heading:has(+.eg-switch) .eg-deck,.eg-heading:has(+.eg-fold) .eg-deck{font-size:15px}
+ .eg-switch{display:grid;grid-template-columns:repeat(3,auto);justify-content:space-between;gap:0 6px;padding-block:4px}
+ .eg-switch a{font-size:13px;padding:8px 0;margin:0}
+ .eg-switch small{display:none}
+ .eg-switch .eg-all{margin-left:0}
+ .eg-after{gap:0 12px}
+ .eg-catalogue,.eg-overview{grid-template-columns:1fr;gap:25px}
+ .eg-selection{margin:22px 0 26px}
+ .eg-catalogue .eg-cover{height:auto}
+ .eg-cover a,.eg-cover img{height:auto}
+ .eg-cover img{max-height:69vh}
+ .eg-cover .eg-text-thumb{padding:42px 8px}
+ .eg-object[open] .eg-card-copy{padding-right:0}
+ .eg-object[open] .eg-expand{position:static}
+ .eg-card-copy>strong{font-size:21px}
+ .eg-object-photos{gap:16px 12px}
+ .eg-object-photos img{height:54vw}
+ .eg-object-body .eg-labels{grid-template-columns:1fr}
+ .eg-filters select,.eg-filters input{font-size:16px}
+ .eg-filters button{grid-column:1/-1}
+ .eg-catalogue .eg-object .eg-card-copy{margin-top:10px}
+}
+@media(max-width:365px){
+ .eg-switch{grid-template-columns:repeat(2,auto);justify-content:start;gap:0 22px}
+}

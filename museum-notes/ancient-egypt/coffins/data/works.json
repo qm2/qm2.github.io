@@ -1243,5 +1243,298 @@
       "identity": "现场展签",
       "geography": "以逐件来源说明为准；关联地点不等于制作地"
     }
+  },
+  {
+    "id": "E29",
+    "museum_id": "mfah",
+    "owner": "休斯顿美术馆",
+    "title": "Pedi-Osiris 人形木棺",
+    "english": "Coffin of Pedi-Osiris",
+    "date": "公元前332—30年",
+    "start": -332,
+    "end": -30,
+    "period": "ptolemaic",
+    "type": "木棺",
+    "accession": "2000.560.A、B",
+    "material": "木雕、彩绘、金箔，通高 218.8 厘米",
+    "origin": "埃及，出土地未详",
+    "main": "4664",
+    "labels": [
+      "4674",
+      "4675"
+    ],
+    "extras": [
+      "4665",
+      "4667",
+      "4666",
+      "4668",
+      "4669",
+      "4673",
+      "4670",
+      "4671",
+      "4672"
+    ],
+    "text": "宽领下有两双展开的翅膀。上方的圣甲虫凯普里托起初升的太阳，下方的天空女神努特把双翼伸到棺盖两边。绕到背面，长长的背柱上还画着向奥西里斯献祭的场景。棺主人 Pedi-Osiris 正是这位神的祭司。",
+    "note": "图像辨识据正背两面的现场图解。年代从馆方图录，展签标作公元前305年至公元30年。",
+    "source": "https://emuseum.mfah.org/objects/49617/coffin-of-pediosiris",
+    "sensitive": false,
+    "publication_mode": "main_or_supplement",
+    "visit_date": null,
+    "person": {
+      "name": "Pedi-Osiris",
+      "identity": "奥西里斯祭司"
+    },
+    "period_ids": [
+      "ptolemaic"
+    ],
+    "type_ids": [
+      "wood-human"
+    ],
+    "site_links": [],
+    "icon_ids": [
+      "osiris",
+      "nut",
+      "anubis",
+      "horus-sons",
+      "ra-khepri",
+      "scarab",
+      "wings",
+      "thoth"
+    ],
+    "discovery_ids": [],
+    "tomb": null,
+    "verification": {
+      "identity": "现场展签与馆方图录",
+      "geography": "地域据展签，未指明出土地"
+    }
+  },
+  {
+    "id": "E30",
+    "museum_id": "mfah",
+    "owner": "休斯顿美术馆",
+    "title": "托特圣鹮彩绘木棺",
+    "english": "Painted Wooden Coffin of the Sacred Ibis of Thoth",
+    "date": "公元前332—30年",
+    "start": -332,
+    "end": -30,
+    "period": "ptolemaic",
+    "type": "动物木棺",
+    "accession": "2008.808",
+    "material": "木、彩绘，长 43.2 厘米",
+    "origin": "埃及，出土地未详",
+    "main": "4678",
+    "labels": [
+      "4682"
+    ],
+    "extras": [
+      "4679",
+      "4680",
+      "4681"
+    ],
+    "text": "圣鹮弯长的喙几乎碰到眼前那根羽毛，右边的法老正向它举起双手。顺着斜面往上看，棺盖上的托特也长着同样的鸟首，身躯却像裹紧的木乃伊。",
+    "note": "鹮鸟与羽毛之间有两行世俗体铭文。据馆方释读，第二行还留下书写者 Thoth-iu 及其父 Teos 的名字。年代从馆方图录，展签标作公元前305—30年。",
+    "source": "https://emuseum.mfah.org/objects/93962/painted-wooden-coffin-of-the-sacred-ibis-of-thoth",
+    "sensitive": false,
+    "publication_mode": "main_or_supplement",
+    "visit_date": null,
+    "person": {
+      "name": null,
+      "identity": null
+    },
+    "period_ids": [
+      "ptolemaic"
+    ],
+    "type_ids": [
+      "animal"
+    ],
+    "site_links": [],
+    "icon_ids": [
+      "thoth",
+      "maat",
+      "ankh"
+    ],
+    "discovery_ids": [],
+    "tomb": null,
+    "verification": {
+      "identity": "现场展签与馆方图录",
+      "geography": "地域据展签，未指明出土地"
+    }
+  },
+  {
+    "id": "E31",
+    "museum_id": "mfah",
+    "owner": "休斯顿美术馆",
+    "title": "彩绘贴金葬礼面具",
+    "english": "Funerary Mask",
+    "date": "公元前323—30年",
+    "start": -323,
+    "end": -30,
+    "period": "ptolemaic",
+    "type": "复合材料",
+    "accession": "31.50",
+    "material": "亚麻布与灰泥复合材料、彩绘、贴金，高 49.5 厘米",
+    "origin": "埃及，出土地未详",
+    "main": "4676",
+    "labels": [
+      "4677"
+    ],
+    "extras": [],
+    "text": "一双黑眼睛嵌在金色的脸上。假发两边垂到胸前，末端画着小小的神龛。工匠把亚麻布逐层粘合，覆上灰泥，塑出一张理想化的面容。",
+    "note": "安妮特·芬尼根于1931年捐赠。馆方图录题为 Mummy Mask，年代从图录。现场展签标作约公元前305年至公元100年。",
+    "source": "https://emuseum.mfah.org/objects/44427/mummy-mask",
+    "sensitive": false,
+    "publication_mode": "main_or_supplement",
+    "visit_date": null,
+    "person": {
+      "name": null,
+      "identity": null
+    },
+    "period_ids": [
+      "ptolemaic"
+    ],
+    "type_ids": [
+      "mask-type",
+      "cartonnage"
+    ],
+    "site_links": [],
+    "icon_ids": [],
+    "discovery_ids": [],
+    "tomb": null,
+    "verification": {
+      "identity": "现场展签与馆方图录",
+      "geography": "地域据展签，未指明出土地"
+    }
+  },
+  {
+    "id": "E32",
+    "museum_id": "mfah",
+    "owner": "休斯顿美术馆",
+    "title": "年轻女子葬礼肖像",
+    "english": "Mummy Portrait of a Young Woman",
+    "date": "公元1世纪",
+    "start": 1,
+    "end": 100,
+    "period": "roman",
+    "type": "绘画",
+    "accession": "2009.16",
+    "material": "木板、颜料、蜡、织物，36.5 × 21 厘米",
+    "origin": "埃及，出土地未详",
+    "main": "4684",
+    "labels": [
+      "4686"
+    ],
+    "extras": [],
+    "text": "木板上缘削成圆弧，正好绕过额前一圈细密的卷发。颜料在两颊旁已有磨损，眉弓、眼窝和鼻梁上的明暗依然清楚。",
+    "note": "与女孩肖像、石膏面具合用一张展签，本件列在首行。",
+    "source": "https://emuseum.mfah.org/objects/96231/mummy-portrait-of-a-young-woman",
+    "sensitive": false,
+    "publication_mode": "main_or_supplement",
+    "visit_date": null,
+    "person": {
+      "name": null,
+      "identity": null
+    },
+    "period_ids": [
+      "roman"
+    ],
+    "type_ids": [
+      "portrait"
+    ],
+    "site_links": [],
+    "icon_ids": [],
+    "discovery_ids": [],
+    "tomb": null,
+    "verification": {
+      "identity": "现场展签与馆方图录",
+      "geography": "地域据展签，未指明出土地"
+    }
+  },
+  {
+    "id": "E33",
+    "museum_id": "mfah",
+    "owner": "休斯顿美术馆",
+    "title": "女孩葬礼肖像",
+    "english": "Mummy Portrait of a Girl",
+    "date": "约公元前30年至公元150年",
+    "start": -30,
+    "end": 150,
+    "period": "roman",
+    "type": "绘画",
+    "accession": "展签未列",
+    "material": "木板蜡画",
+    "origin": "埃及，出土地未详",
+    "main": "4683",
+    "labels": [
+      "4686"
+    ],
+    "extras": [],
+    "text": "紫衣两肩各有一道深色镶边，项链的两根系带垂在颈侧。凑近看，嘴唇下方几笔短促的暗色就托出了下巴的弧度。",
+    "note": "伊莎贝尔·威尔逊遗赠。2013年旧藏展图版可对照辨认，题名和年代依本次现场展签第二项。",
+    "source": "https://static1.squarespace.com/static/542599bfe4b0e138199410f5/t/543d70a8e4b0c0d37f4fceb0/1413312680176/MFAH_Gifts%2Bfrom%2Bthe%2BPast_Isabel%2BBrown%2BWilson_Exhibition%2BNotice.pdf",
+    "sensitive": false,
+    "publication_mode": "main_or_supplement",
+    "visit_date": null,
+    "person": {
+      "name": null,
+      "identity": null
+    },
+    "period_ids": [
+      "roman"
+    ],
+    "type_ids": [
+      "portrait"
+    ],
+    "site_links": [],
+    "icon_ids": [],
+    "discovery_ids": [],
+    "tomb": null,
+    "verification": {
+      "identity": "现场展签与威尔逊旧藏展览图版",
+      "geography": "地域据展签，未指明出土地"
+    }
+  },
+  {
+    "id": "E34",
+    "museum_id": "mfah",
+    "owner": "休斯顿美术馆",
+    "title": "年轻女子彩绘石膏面具",
+    "english": "Mummy Mask of a Young Woman",
+    "date": "约公元100—130年",
+    "start": 100,
+    "end": 130,
+    "period": "roman",
+    "type": "石膏面具",
+    "accession": "2009.421",
+    "material": "彩绘石膏，高 29.8 厘米",
+    "origin": "埃及，出土地未详",
+    "main": "4685",
+    "labels": [
+      "4686"
+    ],
+    "extras": [],
+    "text": "头发从正中分开，鬓边的细卷发一直垂到颈侧。和同柜的两幅木板画相比，这张脸的眼睑、鼻尖和下唇都能在展柜的灯光里投下阴影。",
+    "note": "现场展签第三项。",
+    "source": "https://emuseum.mfah.org/objects/96958/mummy-mask-of-a-young-woman",
+    "sensitive": false,
+    "publication_mode": "main_or_supplement",
+    "visit_date": null,
+    "person": {
+      "name": null,
+      "identity": null
+    },
+    "period_ids": [
+      "roman"
+    ],
+    "type_ids": [
+      "mask-type"
+    ],
+    "site_links": [],
+    "icon_ids": [],
+    "discovery_ids": [],
+    "tomb": null,
+    "verification": {
+      "identity": "现场展签与馆方图录",
+      "geography": "地域据展签，未指明出土地"
+    }
   }
 ]

@@ -54,9 +54,19 @@ for pid,p in photos.items():
  for v in p['variants']:
   assert v['width']<=p['width']
   assert v['url'].endswith(f"-{v['width']}.webp")
-  assert v['url'].startswith('https://images.mertonmuseum.com/museum-notes/ancient-egypt/coffins/')
- assert p['original_url'].endswith('.jpg')
+  assert v['url'].startswith(tuple('https://images.mertonmuseum.com/museum-notes/ancient-egypt/'+prefix for prefix in ('coffins/', 'images/mfah/')))
+ assert p['original_url'].endswith('.jpg') or p['original_url']==p['variants'][-1]['url']
  if p['kind']=='detail':assert p['source_photo'] in used
+gallery=editorial['gallery']
+assert sorted(wid for g in gallery['groups'] for wid in g['works'])==sorted(ids)
+assert len(gallery['picks'])==len(set(gallery['picks']))
+for w in works:
+ if w['id'] in gallery['picks']:
+  cover=gallery['covers'].get(w['id'],w['main'])
+  assert cover in [w['main']]+w['extras']
+  assert not w['sensitive'] and not photos[cover].get('background_remains')
+  assert photos[cover]['kind']=='personal'
+assert set(gallery['picks'])<=set(ids)
 # Relations drive shared learning pages; reject orphaned or duplicate IDs.
 knowledge=load('knowledge')
 for group in ['periods','types','icons','sites','discoveries']:
@@ -106,5 +116,8 @@ for r in editorial['readings']:
  if r.get('sensitive'):
   for a in s.select('a[data-photo="3851"]'):assert a.find_parent('details',class_='eg-sensitive')
 for path in pages:
- for a in soup(path).select('a[data-photo="3894"]'):assert a.find_parent('details',class_='eg-sensitive')
+ for a in soup(path).select('a[data-photo]'):
+  img=photos[a['data-photo']]
+  if img['sensitive'] or img.get('background_remains'):
+   assert a.find_parent('details',class_='eg-sensitive'),(path,a['data-photo'])
 print(f'PASS: {len(works)} records, {len(used)} source photos, {len(museums)} museums, {len(pages)} pages, {links} local links; source/photo ownership and opt-in guards.')
