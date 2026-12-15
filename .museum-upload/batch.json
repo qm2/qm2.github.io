@@ -1,356 +1,461 @@
 {
   "mode": "publish",
-  "batch_id": "bb023768489e4c40a5ebad516417264a",
+  "batch_id": "75f507661c6b439a8863030ef65639fa",
   "images": [
     {
-      "key": "museum-notes/himalayan-art/images/dec26/h4413-400-046b92ab5cb8.webp",
-      "size": 40532,
-      "sha256": "046b92ab5cb8788c620605e20cc36bd59185deb19728b6fca99fbca8eba52d22",
+      "key": "museum-notes/ancient-egypt/images/mfah/4664-400.webp",
+      "size": 30022,
+      "sha256": "485c4a16938bdd63861f95449e52f9218cd22f399dab2aa5d5dfa529b5e91942",
       "content_type": "image/webp",
-      "blob": "4a3e2c4db732113e271d56b2c4683270ce4479dc"
+      "blob": "1afc4ee68d790f381a6c7e283b8ac95827477175"
     },
     {
-      "key": "museum-notes/himalayan-art/images/dec26/h4426-400-c87e5adae89a.webp",
-      "size": 24554,
-      "sha256": "c87e5adae89a89c91d5f515c8ec74ef1ad7557b0c10e8fc7af25f2db68f7257f",
+      "key": "museum-notes/ancient-egypt/images/mfah/4664-960.webp",
+      "size": 139916,
+      "sha256": "f70218fc8d2cd8646c719ab3a72b31d1386f069a7191832db405cfca8f4f093b",
       "content_type": "image/webp",
-      "blob": "b30f39a63e1f02df0c1769d68a2a5083d04b7ab8"
+      "blob": "e4729be188e695d1f67e340bcc808b275b97594d"
     },
     {
-      "key": "museum-notes/himalayan-art/images/dec26/h4437-400-1ac970f3c5d9.webp",
-      "size": 23948,
-      "sha256": "1ac970f3c5d9cb74f11c5f2cd293ab9f85e2cb230de7bed6d19dc5e24c42d751",
-      "content_type": "image/webp",
-      "blob": "b2086f2c95a04d6adb7e74d3f2bf6c3f35f651ea"
+      "key": "museum-notes/ancient-egypt/images/mfah/4664-full.jpg",
+      "size": 424650,
+      "sha256": "46cccd04176796bf164ed4e053e93458297244985c8d05d4e957eebc4d28fb58",
+      "content_type": "image/jpeg",
+      "blob": "698ee52acc1b1b5f077a63796b7d0b0e94c6676e"
     },
     {
-      "key": "museum-notes/himalayan-art/images/dec26/h4444-400-bc91284ba770.webp",
-      "size": 30966,
-      "sha256": "bc91284ba77091a0cc893b2bf035d40d480f95cbfe995aa6cb0873379088dbca",
+      "key": "museum-notes/ancient-egypt/images/mfah/4665-400.webp",
+      "size": 44620,
+      "sha256": "89b1892d0181e1886b30198741a6964dce9aaafc1812e89d1a5bbe86ccd1811d",
       "content_type": "image/webp",
-      "blob": "96bdcea378439b9d10110d53ff161fbc3a8bbc87"
+      "blob": "2b5f42e55012df3b5ab1508236d9adaa1bee8846"
     },
     {
-      "key": "museum-notes/himalayan-art/images/dec26/h4456-400-d18430cd3089.webp",
-      "size": 28420,
-      "sha256": "d18430cd30893b4e634244cb8869f8475f2c108f991ffddb9fe1913a3f5cc4d9",
+      "key": "museum-notes/ancient-egypt/images/mfah/4665-960.webp",
+      "size": 215094,
+      "sha256": "0d00576ef4ae1fc3724f28117304253f90176e5d3b8cec5780535bb3d257dd7b",
       "content_type": "image/webp",
-      "blob": "80e1f754d294df41d96e5b2a08ffa28b7bc6298c"
+      "blob": "db0879ab446c3ca37807323b8b1419b8840a599e"
     },
     {
-      "key": "museum-notes/himalayan-art/images/dec26/h4461-400-f37adefa94c1.webp",
-      "size": 35724,
-      "sha256": "f37adefa94c147b2cae2128636adff83e1502150895c718f81d68763149fc822",
-      "content_type": "image/webp",
-      "blob": "f56d9afed6df45a1fadb08bb24ae2d805e39f118"
+      "key": "museum-notes/ancient-egypt/images/mfah/4665-full.jpg",
+      "size": 555247,
+      "sha256": "9ad12f361a97a608c334195f81c052fa968baf98263d2b977cc402317fda70ef",
+      "content_type": "image/jpeg",
+      "blob": "094f14a62b1c53c776e390b2b99449d110aa7f49"
     },
     {
-      "key": "museum-notes/himalayan-art/images/dec26/h4469-400-eba855f5589a.webp",
-      "size": 30524,
-      "sha256": "eba855f5589ae86328bfeeb50a513f6225b0b07919c6353baf8686a620dfe2ef",
+      "key": "museum-notes/ancient-egypt/images/mfah/4666-400.webp",
+      "size": 41308,
+      "sha256": "1ec1fb46cc1a674dd8e963e701b35c54dc1945c03f896be65d5f8d64aa0f627a",
       "content_type": "image/webp",
-      "blob": "0e0b6cb68f4d4e2a55ab02a2cacf6bb5b742154c"
+      "blob": "163c6637f7c172886dd66aba4f1466713eeba911"
     },
     {
-      "key": "museum-notes/himalayan-art/images/dec26/h4471-400-7d6dfb5ace63.webp",
-      "size": 19690,
-      "sha256": "7d6dfb5ace637d3c05d886297dd15cd60015d02c36d18a5f36104f2886683c22",
+      "key": "museum-notes/ancient-egypt/images/mfah/4666-960.webp",
+      "size": 159590,
+      "sha256": "d04abf7f7e9f2b0c5647083b30c3a2fd65b0740f780bdfe5198c0d0164e7fece",
       "content_type": "image/webp",
-      "blob": "9660804837c72a796cec992810a8639ee2bf161d"
+      "blob": "3a1de135a880e473f458993205ae9349cd2310e8"
     },
     {
-      "key": "museum-notes/himalayan-art/images/dec26/h4478-400-cb989a200169.webp",
-      "size": 36410,
-      "sha256": "cb989a200169c86aec3222c3fc0458ba2094c436ec3fb7ceb34cbc555aa63bc6",
-      "content_type": "image/webp",
-      "blob": "00d4355007b02ad33e3f7daee7a277117368e7b8"
+      "key": "museum-notes/ancient-egypt/images/mfah/4666-full.jpg",
+      "size": 454614,
+      "sha256": "d250ec3fbb16faaafe5c280c23f0e65ea5940ac9bbc8adcb6d969158fac6d865",
+      "content_type": "image/jpeg",
+      "blob": "05fcf6377a5b0c24fa59f0fe6c3b549f9a0efac0"
     },
     {
-      "key": "museum-notes/himalayan-art/images/dec26/h4483-400-92ad202f8dcc.webp",
-      "size": 34270,
-      "sha256": "92ad202f8dccdad44722a9f8f81b515ebdb9ecb8002b703daccd2dcc0dd73932",
+      "key": "museum-notes/ancient-egypt/images/mfah/4667-400.webp",
+      "size": 79022,
+      "sha256": "3d7bb7886b2a582c1b7c4954dbad444f5988f224c86c6769c82e23b60dc6596a",
       "content_type": "image/webp",
-      "blob": "3ab82bf4c2dad70a2ec13d872fa07fd1c320ec4f"
+      "blob": "bb33bd21d75f74270f826aa5234a58d85a5793b2"
     },
     {
-      "key": "museum-notes/himalayan-art/images/dec26/h4488-400-cf0ca664018f.webp",
-      "size": 20330,
-      "sha256": "cf0ca664018f5f66304e99f78b978bc893f8c422b9fe7fc9706c4a62d3ab3ee6",
+      "key": "museum-notes/ancient-egypt/images/mfah/4667-960.webp",
+      "size": 350514,
+      "sha256": "3f903e81c76826b60bfa0f29b2ce408c7a9ec3cd605b19901405b7ed9ed6ffa8",
       "content_type": "image/webp",
-      "blob": "38bfa64e1ff402ccc8f240b33139936b51448249"
+      "blob": "329c350ed808ae58106139ab8ba31282ffbe9d85"
     },
     {
-      "key": "museum-notes/himalayan-art/images/dec26/h4495-400-87dc810729e4.webp",
-      "size": 26428,
-      "sha256": "87dc810729e4b67f4dbdccba9934cc9b44493ef87f2a5ff0eecc124e7ea69baa",
+      "key": "museum-notes/ancient-egypt/images/mfah/4668-400.webp",
+      "size": 61752,
+      "sha256": "454cceb4427360fc0bbf13c42bb4c769063080da3d1bbfc75a62327ec339b192",
       "content_type": "image/webp",
-      "blob": "9892ccb6a7cb112672c5acd9843435c6c2cb89f4"
+      "blob": "eba01aa9c394f0ee122870afb2c4f4b31a782e79"
     },
     {
-      "key": "museum-notes/himalayan-art/images/dec26/h4499-400-081befbfb1bd.webp",
-      "size": 26372,
-      "sha256": "081befbfb1bd3fa0fb2a3f51f5b6cbec3e912927f10d56dfddab4ceedcdb0c50",
+      "key": "museum-notes/ancient-egypt/images/mfah/4668-960.webp",
+      "size": 295420,
+      "sha256": "7392288c014baa0e5e51bcda56b47a7a6ac1d8b847fb155627e80b349dde3b55",
       "content_type": "image/webp",
-      "blob": "86ebf0661720817a87b5935c0af27f5011cf1fc6"
+      "blob": "69e5b82a943ea2f97ceec3547c5245faea5d1054"
     },
     {
-      "key": "museum-notes/himalayan-art/images/dec26/h4509-400-66a425b5772f.webp",
-      "size": 53214,
-      "sha256": "66a425b5772f0009743afab2382fb7784318f93ff76ef346285a2adf1dbfabb1",
-      "content_type": "image/webp",
-      "blob": "09bf871989722333fb72d8a4d8188c73729ba376"
+      "key": "museum-notes/ancient-egypt/images/mfah/4668-full.jpg",
+      "size": 703678,
+      "sha256": "d2a2eb26f639f107c130df8e969ee51bb350f49d59658029541a243be593b885",
+      "content_type": "image/jpeg",
+      "blob": "2eeabfc728ecd3b8af77933b4d51dd420f00dda6"
     },
     {
-      "key": "museum-notes/himalayan-art/images/dec26/h4512-400-24dda836e792.webp",
-      "size": 24232,
-      "sha256": "24dda836e792dea2ade95a358cf23bf68f4c91ca7ba1ed1426ace75632d31a77",
+      "key": "museum-notes/ancient-egypt/images/mfah/4669-400.webp",
+      "size": 27668,
+      "sha256": "4e9749123b0d18fdbcfd8cedc93024c9ca8a4c1d86b6115f26cb3c38d4f84451",
       "content_type": "image/webp",
-      "blob": "6e04580995a4df0a211a66a4983547f553605547"
+      "blob": "4c42dab876330b5eb5dafb68f2b2da40b6950c71"
     },
     {
-      "key": "museum-notes/himalayan-art/images/dec26/h4526-400-6f37b8adb0df.webp",
-      "size": 23486,
-      "sha256": "6f37b8adb0df99343dbf1badead04a89bbc68314e9cd6da8a805e2f884df445b",
+      "key": "museum-notes/ancient-egypt/images/mfah/4669-960.webp",
+      "size": 119868,
+      "sha256": "302bd488ba5625aa818821dc37b71a8d3fd5a05faecf0676a14688a200644e08",
       "content_type": "image/webp",
-      "blob": "46f1a1658b3c6d5141f3215cccd0fd0f82d9652f"
+      "blob": "21bb66d73467f30e055db51b6d7862c74ee50eab"
     },
     {
-      "key": "museum-notes/himalayan-art/images/dec26/h4529-400-d3e9ffa6d689.webp",
-      "size": 30104,
-      "sha256": "d3e9ffa6d689b95f879d7f527a64fda9f106dad4f8ddb2460db179887bce620d",
+      "key": "museum-notes/ancient-egypt/images/mfah/4670-400.webp",
+      "size": 26206,
+      "sha256": "1381b2e495e0e173138af9e74cbafd7d275916f76b32133122c73f560b5486f3",
       "content_type": "image/webp",
-      "blob": "0fa4934a58f317243efd7fe16a2ccf1b53f3a0ea"
+      "blob": "7ad46799bf10f6d37b8ef8fcdd6845e8198a2c87"
     },
     {
-      "key": "museum-notes/himalayan-art/images/dec26/h4532-400-9a6f1feb1031.webp",
-      "size": 29202,
-      "sha256": "9a6f1feb10310932140ff63ba9a7eb26c8b377a30dafdf58994a5159c2421b15",
+      "key": "museum-notes/ancient-egypt/images/mfah/4670-960.webp",
+      "size": 114702,
+      "sha256": "636d42da8ef88033997814978db41c21d772f849ba0b5f4815d96bd9e7361883",
       "content_type": "image/webp",
-      "blob": "9b91459f349b4389d7bb2428bb0d3e4d91eb9161"
+      "blob": "12a7264f76db1b3fe286f708287a753cd72b0b92"
     },
     {
-      "key": "museum-notes/himalayan-art/images/dec26/h4535-400-e3cb8cb90eb2.webp",
-      "size": 55916,
-      "sha256": "e3cb8cb90eb2fad2d4bae4eb22620b2b9a2a826a8dc40c746cfe3f5ecf578ddb",
+      "key": "museum-notes/ancient-egypt/images/mfah/4671-400.webp",
+      "size": 69720,
+      "sha256": "2ef3bb241891219ae330b2d6ac8f65828cb83fb319c2e688890eabfa919a34db",
       "content_type": "image/webp",
-      "blob": "be0c495e3e8d525c29a9f8712a07621eae36c31c"
+      "blob": "42e428d5c1d3be714d87c01b2ac455e73ab3c8b4"
     },
     {
-      "key": "museum-notes/himalayan-art/images/dec26/h4546-400-23e15e8b6c64.webp",
-      "size": 22866,
-      "sha256": "23e15e8b6c64f12278c1aa28423709a4aa393841b0c2907435760adca72626a2",
+      "key": "museum-notes/ancient-egypt/images/mfah/4671-960.webp",
+      "size": 348852,
+      "sha256": "b57e7e47852bea0eb7baabe790963e25f7fa57b7498dc8f6580a1644c53e8113",
       "content_type": "image/webp",
-      "blob": "67b47e41553d424ccc5949926101403c46f44eec"
+      "blob": "a0c58cead63307cb26306bb928973ad8f3ba8612"
     },
     {
-      "key": "museum-notes/himalayan-art/images/dec26/h4548-400-5327c6f195a8.webp",
-      "size": 30002,
-      "sha256": "5327c6f195a84f2ead2b8a269b5fda8e32c65a5303a6920c4f8f4d645b425f83",
+      "key": "museum-notes/ancient-egypt/images/mfah/4672-400.webp",
+      "size": 40124,
+      "sha256": "6a1ac22c5a8ed6d73b4a0db0994d22a13582041bc9f86c2332507dd9b4c3593d",
       "content_type": "image/webp",
-      "blob": "2795a69cb416b7473108a5114e1d83e6219a7f9e"
+      "blob": "ee2ee0df504413c5a9e1171edbd80c915a85e080"
     },
     {
-      "key": "museum-notes/himalayan-art/images/dec26/h4551-400-5d022ba0561c.webp",
-      "size": 28158,
-      "sha256": "5d022ba0561c43881af7c532aeeb20e2a738e62e3bbfe4f92230ff2dd1683c5e",
+      "key": "museum-notes/ancient-egypt/images/mfah/4672-960.webp",
+      "size": 198220,
+      "sha256": "5663346985425e7087563d47001b99bc19f032940e9d926e2ef567b8a4c44622",
       "content_type": "image/webp",
-      "blob": "5ea06a0e420c853a6a63a6cd537c67e522ab77ec"
+      "blob": "ef1ae8ce32c707d851d31805effe67f7b597c301"
     },
     {
-      "key": "museum-notes/himalayan-art/images/dec26/h4554-400-cb5fd4985873.webp",
-      "size": 33180,
-      "sha256": "cb5fd498587395b0470328008316eda87ba3bb30e4323c85de05b2fd406061da",
-      "content_type": "image/webp",
-      "blob": "c9360ecadbde250b0a92d4201d1f4c76d8132e48"
+      "key": "museum-notes/ancient-egypt/images/mfah/4672-full.jpg",
+      "size": 524205,
+      "sha256": "a61f317df8c103eb78b97e7cbd8f1241ac3d30cde1eb62f7c7af1cc3bab1c53a",
+      "content_type": "image/jpeg",
+      "blob": "862ca47456ac47aabe5d456f53e612bc9aa2c35d"
     },
     {
-      "key": "museum-notes/pala-stone/images/dec26/h4558-400-0493373fbfaa.webp",
-      "size": 21252,
-      "sha256": "0493373fbfaa7bade3847a3b2fe576ac941c58315fdc0393cfc5cc621658b3af",
+      "key": "museum-notes/ancient-egypt/images/mfah/4673-400.webp",
+      "size": 28426,
+      "sha256": "982fc95eac92d908a41bb1e3e2a62fba8fc71114d632d00623def57cc6ef9aa1",
       "content_type": "image/webp",
-      "blob": "4765d915db9583628999da691f178500bc094449"
+      "blob": "693656c07d71887c2f988b4e21de328e9d2ee33f"
     },
     {
-      "key": "museum-notes/himalayan-art/images/dec26/h4562-400-f32c1a8cd41a.webp",
-      "size": 38010,
-      "sha256": "f32c1a8cd41aa35ee6f2806c94d46a0479e4b924028eebee6e3d088b92e45654",
+      "key": "museum-notes/ancient-egypt/images/mfah/4673-960.webp",
+      "size": 120622,
+      "sha256": "031cca80b35f34808d40457ae1147fb87251a05b3707d8a4313c13191eb79bbd",
       "content_type": "image/webp",
-      "blob": "de2437270b8ea01e5b6675b941b55cefc6ea5e7f"
+      "blob": "ca97d056591fb3a16c9e0877cce931ba51b6600c"
     },
     {
-      "key": "museum-notes/himalayan-art/images/dec26/h4564-400-4612dd6caa3b.webp",
-      "size": 41532,
-      "sha256": "4612dd6caa3b0a41f271bbda2994ed22600065b0e4c733e1a1b5292ad1715dcc",
-      "content_type": "image/webp",
-      "blob": "a2c1dfd791c72c8c06975c3cccf917bc23484031"
+      "key": "museum-notes/ancient-egypt/images/mfah/4673-full.jpg",
+      "size": 385905,
+      "sha256": "31194e4f3660d2c389d15b3f75b17b53e4e1eb1bed851d0ab2a683ca318e06e1",
+      "content_type": "image/jpeg",
+      "blob": "16660de17def2ac2cbfd165528d32f8154cad511"
     },
     {
-      "key": "museum-notes/himalayan-art/images/dec26/h4572-400-573d17feb57b.webp",
-      "size": 21022,
-      "sha256": "573d17feb57b4bea7ae31644853feafa4491aba1e9376303e997d29658bd60d3",
+      "key": "museum-notes/ancient-egypt/images/mfah/4674-400.webp",
+      "size": 12764,
+      "sha256": "7dea6edd6b52d780434aa389957ecc0f43c037ea8482d6edfaa4189b7b67f480",
       "content_type": "image/webp",
-      "blob": "878d63ca314e1f78e5eba231dfd723823274369c"
+      "blob": "096c6545526dabf6fd2807e4923bbcd665b8f5ef"
     },
     {
-      "key": "museum-notes/himalayan-art/images/dec26/h4577-400-4b362e2b2b2d.webp",
-      "size": 22802,
-      "sha256": "4b362e2b2b2de5d77a6d15c2992966694bb18a77f9af9b7aed5c1defe8c3d325",
+      "key": "museum-notes/ancient-egypt/images/mfah/4674-960.webp",
+      "size": 72578,
+      "sha256": "c1f6042341ebe7699d4b6754f9dc7fffb8ef32cb854687e857301fd60d1feb91",
       "content_type": "image/webp",
-      "blob": "5ae27f544af81d1e5ddde27eb164094c56a90c76"
+      "blob": "acc128c475bd14c5638bdc809378762cefc435bb"
     },
     {
-      "key": "museum-notes/himalayan-art/images/dec26/h4584-400-d1cafa1a6ca7.webp",
-      "size": 22898,
-      "sha256": "d1cafa1a6ca735c834e6441eee82f8bbe8a1d9d00b07c9e95a3c40576545534f",
-      "content_type": "image/webp",
-      "blob": "9ca6a86663f92c66a4fd67b2cbb824bba8b1b623"
+      "key": "museum-notes/ancient-egypt/images/mfah/4674-full.jpg",
+      "size": 361902,
+      "sha256": "d5ce427837d816e3087a4f798a24176e621a4b01b9954b3c48e5ebd133ca7df4",
+      "content_type": "image/jpeg",
+      "blob": "db2568afd55f0914002e27030392c9d5300112b7"
     },
     {
-      "key": "museum-notes/himalayan-art/images/dec26/h4588-400-60368f08daf7.webp",
-      "size": 24322,
-      "sha256": "60368f08daf7eb44af6e0bdf78a4a3b060efb0474f978813461d9854a8d0355f",
+      "key": "museum-notes/ancient-egypt/images/mfah/4675-400.webp",
+      "size": 13858,
+      "sha256": "f1631c8916f6acbd868cd968fe89b18a5deb711f5ed16f08916b2f7fe4e39cbb",
       "content_type": "image/webp",
-      "blob": "5dea5313b22bc3da4d1915a4920db815b939bf91"
+      "blob": "7286bc9993bc6a85397525f024bd330b5bf92cba"
     },
     {
-      "key": "museum-notes/pala-stone/images/dec26/h4591-400-69d1777f9b61.webp",
-      "size": 17528,
-      "sha256": "69d1777f9b6199c46678e97e52a56380881e9fcb0b047f93b4abb73e5191b459",
+      "key": "museum-notes/ancient-egypt/images/mfah/4675-960.webp",
+      "size": 77848,
+      "sha256": "f5d433424fae96d12c9d8064d38bfb6194df331c2973a1fe738d30c322bfcfe2",
       "content_type": "image/webp",
-      "blob": "1628b6375fa3c094150a95d306ddc40c70c7e894"
+      "blob": "fe523ba5c526d9479edba63879b8ffec6b4a1f23"
     },
     {
-      "key": "museum-notes/himalayan-art/images/dec26/h4595-400-55efa912b172.webp",
-      "size": 36590,
-      "sha256": "55efa912b17281f69531f6978520ff07d3933ec005ab5e6ac5369136411a3a4b",
-      "content_type": "image/webp",
-      "blob": "d88281bf2d75d516967463718b30235fd69e8e15"
+      "key": "museum-notes/ancient-egypt/images/mfah/4675-full.jpg",
+      "size": 392064,
+      "sha256": "f296c75988762bdadd198ae2cc00fe2b631dfd948c3d9547d64fa8aa854d96ec",
+      "content_type": "image/jpeg",
+      "blob": "ed9d6caab0a6a077af9099ff95cc65a12c4cdc1a"
     },
     {
-      "key": "museum-notes/himalayan-art/images/dec26/h4600-400-7f2d846ce802.webp",
+      "key": "museum-notes/ancient-egypt/images/mfah/4676-400.webp",
+      "size": 26596,
+      "sha256": "6a2bcb0e9457c3ce8c9b56efd4391706116055198b9e89e759623ebc847860f5",
+      "content_type": "image/webp",
+      "blob": "b4224b3b8a19facf2eba629674239d209d2c46d4"
+    },
+    {
+      "key": "museum-notes/ancient-egypt/images/mfah/4676-960.webp",
+      "size": 106136,
+      "sha256": "08b3a628edf378975ec6318cee65d80a87c62191b742782bc65866273d9765a9",
+      "content_type": "image/webp",
+      "blob": "5568b1675b2023a0ba88d190800dd694f1f501f4"
+    },
+    {
+      "key": "museum-notes/ancient-egypt/images/mfah/4676-full.jpg",
+      "size": 169990,
+      "sha256": "35de9a5e7c5df006485d2138a8e3993f1ad3a90144f0979805af1a78306844df",
+      "content_type": "image/jpeg",
+      "blob": "568c379d074fb20f73de457fb9e428caa3a0cf68"
+    },
+    {
+      "key": "museum-notes/ancient-egypt/images/mfah/4677-400.webp",
+      "size": 15542,
+      "sha256": "7faa511f7529bb924a2e49b3512539a5c2f62eacf3f68ec21aafe095a5f3ba49",
+      "content_type": "image/webp",
+      "blob": "deff8668dd0a90365a8a4c0d831540884e532265"
+    },
+    {
+      "key": "museum-notes/ancient-egypt/images/mfah/4677-960.webp",
+      "size": 52500,
+      "sha256": "ede28d291a148d7e8bab0083cc0491395fe31fc1f19ed165fb5efcfe38007219",
+      "content_type": "image/webp",
+      "blob": "c7a979955558f28ec3aef7b02c201791e7b1559f"
+    },
+    {
+      "key": "museum-notes/ancient-egypt/images/mfah/4677-full.jpg",
+      "size": 240650,
+      "sha256": "1bc5eb4dd0010b6e8e23e99414a644e718dc1f3966901797f8e1f1897e00e84b",
+      "content_type": "image/jpeg",
+      "blob": "97edc68b6cbfeaa1a83853c02f4e104eff34cb73"
+    },
+    {
+      "key": "museum-notes/ancient-egypt/images/mfah/4678-400.webp",
+      "size": 15266,
+      "sha256": "61fd4b9ddc716b3547e22de28e76618d2ff1926abdc2fd1c7daf3b88a8d20003",
+      "content_type": "image/webp",
+      "blob": "83eb68edd1dbb99feb45b8341c262a9e64593f63"
+    },
+    {
+      "key": "museum-notes/ancient-egypt/images/mfah/4678-960.webp",
+      "size": 65790,
+      "sha256": "91492d73b656984c89238e0114eb995457319f3bfa4e375ae13fb2c827b5d274",
+      "content_type": "image/webp",
+      "blob": "60d68af595531d47242bc164ef24b660708fd1c4"
+    },
+    {
+      "key": "museum-notes/ancient-egypt/images/mfah/4678-full.jpg",
+      "size": 337809,
+      "sha256": "d502bfa48e27adfaaaa482d6b260eaa3bf4a485d89fb094345c09b001b7afdd4",
+      "content_type": "image/jpeg",
+      "blob": "18ca7e2f91175215708e17815f3555705e8432f7"
+    },
+    {
+      "key": "museum-notes/ancient-egypt/images/mfah/4679-400.webp",
+      "size": 19956,
+      "sha256": "40926fc470505f752e120bdd750cc963257892735ec794a340278f8e10f150a9",
+      "content_type": "image/webp",
+      "blob": "f1d8954c98f6df8b0e57f71907e99ef6f592a647"
+    },
+    {
+      "key": "museum-notes/ancient-egypt/images/mfah/4679-960.webp",
+      "size": 90880,
+      "sha256": "98b0a7debdd5ef25c37d9f46f180d57a9ba8711ad683b17bdf622b0e5802f47f",
+      "content_type": "image/webp",
+      "blob": "b6457ba9859ec55094882eb019867cbbc68692fc"
+    },
+    {
+      "key": "museum-notes/ancient-egypt/images/mfah/4679-full.jpg",
+      "size": 401413,
+      "sha256": "a784e002924be28453693b99c84d3e35d5c80dc2412c635094b2eb761a4fbc8f",
+      "content_type": "image/jpeg",
+      "blob": "e407f02f1186646252935a4acafd8850665eb364"
+    },
+    {
+      "key": "museum-notes/ancient-egypt/images/mfah/4680-400.webp",
+      "size": 33874,
+      "sha256": "0f87dde4c7c72bb2d22d670404df27b3fa6bdf40e7607cfe01e4f63ddf712928",
+      "content_type": "image/webp",
+      "blob": "860cb27d4c965036d8d3dc903b26538f2839f053"
+    },
+    {
+      "key": "museum-notes/ancient-egypt/images/mfah/4680-960.webp",
+      "size": 138240,
+      "sha256": "10621c2ed78273cf54c06f6e7ee620ed70c55c9945e8c71899ccd84b1f3d28e4",
+      "content_type": "image/webp",
+      "blob": "21e6ae333fe19c78317cd252f54b6b082aa2c7c7"
+    },
+    {
+      "key": "museum-notes/ancient-egypt/images/mfah/4680-full.jpg",
+      "size": 401091,
+      "sha256": "78661ad84174ab267c5b71377914c14041ce01d057548b4fca1bcf5959a68a73",
+      "content_type": "image/jpeg",
+      "blob": "ef7bf87fcc3ea55fe82bd5bedeaf228839ba4799"
+    },
+    {
+      "key": "museum-notes/ancient-egypt/images/mfah/4681-400.webp",
+      "size": 45780,
+      "sha256": "afcb5e02d6588ad19d2f70e1567f7a655ac85313252a976f55e537a2c072c152",
+      "content_type": "image/webp",
+      "blob": "53473e9a5653b0fbc58ab82ddd6eb2781a306c75"
+    },
+    {
+      "key": "museum-notes/ancient-egypt/images/mfah/4681-960.webp",
+      "size": 176584,
+      "sha256": "b92315981d25ffb24366a3e1e506348ed50ef9b3093463be4bfad014642fb203",
+      "content_type": "image/webp",
+      "blob": "97539769a9662741ceed3701ecfba514ace97665"
+    },
+    {
+      "key": "museum-notes/ancient-egypt/images/mfah/4681-full.jpg",
+      "size": 469907,
+      "sha256": "b080ff563faff6173ecd08048d34bf0f195ba29d4faea8a3ae7a6abc7ee3b0fe",
+      "content_type": "image/jpeg",
+      "blob": "1eff69eb46dc86bebde81fa24f4211c023204cd9"
+    },
+    {
+      "key": "museum-notes/ancient-egypt/images/mfah/4682-400.webp",
       "size": 21524,
-      "sha256": "7f2d846ce802829f2ca0a8862e871e2f6af8e997e23251154081d87f5adcdd60",
+      "sha256": "d0ed9f333e6c7b2113c3eb592395d623d38fe4a4d827b639b56ff2bc2260419b",
       "content_type": "image/webp",
-      "blob": "e992a58b34f59f0e8398abb983c94736498ef82c"
+      "blob": "01a69cd35e2738cb7c060be48541da9f902b0c5f"
     },
     {
-      "key": "museum-notes/himalayan-art/images/dec26/h4603-400-a3926838c2e8.webp",
-      "size": 41278,
-      "sha256": "a3926838c2e83cf0950f6cd19a893e6e2585587cc5740343d413c0a45d769390",
+      "key": "museum-notes/ancient-egypt/images/mfah/4682-960.webp",
+      "size": 68254,
+      "sha256": "c20ff3bdb551464a89246b344eed4b1f97b30916aefa5d0ef511cb2fc46d122d",
       "content_type": "image/webp",
-      "blob": "e59a83c3bccf3ef9f5672a31f241fe510815ff56"
+      "blob": "20291eec81156f8bde96961f2bd11657415591aa"
     },
     {
-      "key": "museum-notes/himalayan-art/images/dec26/h4607-400-ab0d3c7dfd2b.webp",
-      "size": 37516,
-      "sha256": "ab0d3c7dfd2bd2191e1578e48d1fcdc0af212be40f570b58e5bb74e75955c1f8",
-      "content_type": "image/webp",
-      "blob": "d8858890c1eebf64492d57d83002657ba481ef84"
+      "key": "museum-notes/ancient-egypt/images/mfah/4682-full.jpg",
+      "size": 301439,
+      "sha256": "0a6c4884f93947fe39075683dab2459061da8a989424632075280806b9920615",
+      "content_type": "image/jpeg",
+      "blob": "ece3b5020be4d41674b425ef2b9f5d3b625dfa7a"
     },
     {
-      "key": "museum-notes/himalayan-art/images/dec26/h4611-400-3d317579638e.webp",
-      "size": 13958,
-      "sha256": "3d317579638e3bbc99fe7bf457aaa1cb1f5425dcda91104a1b43491c744a0cee",
+      "key": "museum-notes/ancient-egypt/images/mfah/4683-400.webp",
+      "size": 35624,
+      "sha256": "39f6c148a4d9d46ccf1833986203406ef8471bb1dc465e5dbcb2ada704cba4a2",
       "content_type": "image/webp",
-      "blob": "b55e86960494e827d947ec1e4f8f2404a8d55e0b"
+      "blob": "c7c54f8118475dba43a554b57b9ac04aecc31c89"
     },
     {
-      "key": "museum-notes/himalayan-art/images/dec26/h4613-400-a7081ba6afbe.webp",
-      "size": 18202,
-      "sha256": "a7081ba6afbe461ebd28a32718927cbde460a6139dd71f454cecdac0a8ff1b63",
+      "key": "museum-notes/ancient-egypt/images/mfah/4683-960.webp",
+      "size": 157420,
+      "sha256": "5ccfe734fd7613d450bb5731b7b3d66bb2621b6262a093dfdd9faaf694eb9033",
       "content_type": "image/webp",
-      "blob": "9e01f702ed20194ec1cf29e59c5feb5fd73a6db1"
+      "blob": "9ed2f0924b3feebbf3b6f7e88f5eeb3e9d559481"
     },
     {
-      "key": "museum-notes/himalayan-art/images/dec26/h4615-400-34d23cb3e03d.webp",
-      "size": 18318,
-      "sha256": "34d23cb3e03dd45121c060d1f00218925f91134cfd15588b19390b792ab4217d",
-      "content_type": "image/webp",
-      "blob": "17c3a18dc8b0f7de323f9308fd4dbc319b6cc8b1"
+      "key": "museum-notes/ancient-egypt/images/mfah/4683-full.jpg",
+      "size": 247701,
+      "sha256": "76b6eaaced3eaa434d719dac41665336eb45d36ef2cfd4e4e85e995900846390",
+      "content_type": "image/jpeg",
+      "blob": "bd6896949e80064c0144a05c73d12a87d3c36150"
     },
     {
-      "key": "museum-notes/himalayan-art/images/dec26/h4619-400-a7f3f8397411.webp",
-      "size": 26100,
-      "sha256": "a7f3f8397411006e5433ae6edf367e1c2bfdd613e64f51772d94d23e4fb37b51",
+      "key": "museum-notes/ancient-egypt/images/mfah/4684-400.webp",
+      "size": 27678,
+      "sha256": "b44e390a5de59823cd0181dfdfa4775cb6da4c499e998e37cc9572968aa488c7",
       "content_type": "image/webp",
-      "blob": "1bb94adff5f7f5dfb7af518af5396280582992c1"
+      "blob": "ac43d9257c31b7950337dda2f6d70c0259a1e96d"
     },
     {
-      "key": "museum-notes/himalayan-art/images/dec26/h4621-400-08034e6e0fa2.webp",
-      "size": 20760,
-      "sha256": "08034e6e0fa20c6493cb1267c93537742c0e67059f39b1273f7be6b5b8ac0602",
+      "key": "museum-notes/ancient-egypt/images/mfah/4684-960.webp",
+      "size": 176318,
+      "sha256": "c45c0fb55b5ccbf772c6df7f1c7bbca6656afa2b5c93dc767aaa1f936ec59069",
       "content_type": "image/webp",
-      "blob": "7e0aa2a3b98442e1f5a71089081ffacc440b0eca"
+      "blob": "4d16917eb3942f6767db27d30b071c829074aed3"
     },
     {
-      "key": "museum-notes/himalayan-art/images/dec26/h4623-400-1e2822bcd4fc.webp",
-      "size": 14684,
-      "sha256": "1e2822bcd4fcbf4f045cf195334c0596bd780d8a051b58987933d11c8f0d3b5d",
-      "content_type": "image/webp",
-      "blob": "c05c5b423d0cc2ebb7b778873753dc17953aa8bf"
+      "key": "museum-notes/ancient-egypt/images/mfah/4684-full.jpg",
+      "size": 482393,
+      "sha256": "8321540292830c8123565a01eafbb62aa495b7cd72636129eee6b12a53736852",
+      "content_type": "image/jpeg",
+      "blob": "ff2d5cf2e2882bb1f2aede15e96055e9e420b4dc"
     },
     {
-      "key": "museum-notes/himalayan-art/images/dec26/h4626-400-c3380a9e1150.webp",
-      "size": 29790,
-      "sha256": "c3380a9e11509263945ebfbd22a38565c6612b44e201265069f422a2962258ac",
+      "key": "museum-notes/ancient-egypt/images/mfah/4685-400.webp",
+      "size": 22150,
+      "sha256": "c6b59eed60916cb6986aba3d9408c6d8ab0c0f38b56dcb5cca714a6dd05be7a0",
       "content_type": "image/webp",
-      "blob": "d44c3f61f8514b5a27136b3d4fa14b2fa8f3cad6"
+      "blob": "403171a86948747025a6bc221e6512c729c6c1c6"
     },
     {
-      "key": "museum-notes/himalayan-art/images/dec26/h4630-400-97342d89f33d.webp",
-      "size": 14184,
-      "sha256": "97342d89f33d5b1fc99aabd93131fe8e6112c695dac95f5eba97374ccbe6b1c8",
+      "key": "museum-notes/ancient-egypt/images/mfah/4685-960.webp",
+      "size": 106012,
+      "sha256": "46eb6419ae7adb517c0836dbe2f4d75439bc62d21e8443709cf141cce945e117",
       "content_type": "image/webp",
-      "blob": "c683ba4344f4c52661d2aded1f40f6c3ff67375c"
+      "blob": "75b969b8100dbbb26072c39839741b55f39e5aec"
     },
     {
-      "key": "museum-notes/himalayan-art/images/dec26/h4636-400-10c2b5fdf161.webp",
-      "size": 18700,
-      "sha256": "10c2b5fdf16181267c2d890f4d8c72e4955c111bc26482d71e14ecc53bfd37ed",
-      "content_type": "image/webp",
-      "blob": "c6b088a95235699473fe2d6a08712f51734bd61e"
+      "key": "museum-notes/ancient-egypt/images/mfah/4685-full.jpg",
+      "size": 340061,
+      "sha256": "9127b6bb6313bfe48c6f165eb1c3da01537e93393c91d5e1d71a4d510a790233",
+      "content_type": "image/jpeg",
+      "blob": "fec32db25000a96adea96b28c36282ead033ed16"
     },
     {
-      "key": "museum-notes/himalayan-art/images/dec26/h4641-400-c6f801244f9c.webp",
-      "size": 32860,
-      "sha256": "c6f801244f9c126600a6baa0b53955431784b06cee379d29a3c243d073a440cf",
+      "key": "museum-notes/ancient-egypt/images/mfah/4686-400.webp",
+      "size": 20920,
+      "sha256": "de3865a99bcd5cded10e12b4c81e3e48b78947b03581bb8b5ff46b4bbe8d96e0",
       "content_type": "image/webp",
-      "blob": "6e9bcdb67c48d2a08f6a27dad6ad8d844bc016fc"
+      "blob": "4f286634e88b4ba9f97a9c838a230febae635d49"
     },
     {
-      "key": "museum-notes/himalayan-art/images/dec26/h4643-400-4d53df89f330.webp",
-      "size": 19590,
-      "sha256": "4d53df89f330f21e490b2d7b348ff1321f8269b0750ed5dcadb98cdc9388cb1e",
+      "key": "museum-notes/ancient-egypt/images/mfah/4686-960.webp",
+      "size": 80456,
+      "sha256": "fa5804f6fe1dd82a2e85e6ff1d93be6bd2be6511378907e02151aa8aad1ff288",
       "content_type": "image/webp",
-      "blob": "bfb38d6bb4f502c8ea515a30de69dea5f9e62a5a"
+      "blob": "f6853dc9d246ad27fb29c332ea76852cf336b59b"
     },
     {
-      "key": "museum-notes/himalayan-art/images/dec26/h4645-400-c0197beba58d.webp",
-      "size": 40144,
-      "sha256": "c0197beba58d4b11f2397b1ee6e9a5ba4a13e00e383c98fba999fbbc061d5e6a",
-      "content_type": "image/webp",
-      "blob": "c28c73c85e999dd07092bbd4968f65d7c650c943"
-    },
-    {
-      "key": "museum-notes/himalayan-art/images/dec26/h4652-400-11ebf0562f34.webp",
-      "size": 57042,
-      "sha256": "11ebf0562f34a5413b2c4a5e5ddfad6833063a46373c6e5a29a87970fff41be6",
-      "content_type": "image/webp",
-      "blob": "85840658a447d5ad13e8f4537da4bc568d40d248"
-    },
-    {
-      "key": "museum-notes/himalayan-art/images/dec26/h4657-400-0b5204e2017a.webp",
-      "size": 67134,
-      "sha256": "0b5204e2017a854272c07265786eb44eeb4dbeb9469dc3e13df2ab071aebd6f2",
-      "content_type": "image/webp",
-      "blob": "aab4696f53e7daf27b6ec98927eceb3c86ca37fd"
-    },
-    {
-      "key": "museum-notes/himalayan-art/images/dec26/h4639-400-e7e382b51081-v2.webp",
-      "size": 27404,
-      "sha256": "e7e382b51081663845bbc2249b5787e75e016deabc37b01ddd0bfa0be41959f1",
-      "content_type": "image/webp",
-      "blob": "33c55bd0ff9e1c39365d669a0938b4b4ce5cf724"
+      "key": "museum-notes/ancient-egypt/images/mfah/4686-full.jpg",
+      "size": 268791,
+      "sha256": "07d65a22baac33efa196db926c5ff12f49fa371cdf72adf541ea986fba216b0c",
+      "content_type": "image/jpeg",
+      "blob": "7b9582e60073a3255b9de61fa5288f59d631848d"
     }
   ]
 }
