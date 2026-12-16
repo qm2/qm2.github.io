@@ -3,6 +3,20 @@
  const $=s=>document.querySelector(s), $$=s=>[...document.querySelectorAll(s)];
  function reveal(){let id;try{id=decodeURIComponent(location.hash.slice(1));}catch{return;}const el=document.getElementById(id);if(!el)return;let p=el;while(p){if(p.tagName==='DETAILS')p.open=true;p=p.parentElement;}requestAnimationFrame(()=>el.scrollIntoView({block:'start'}));}
  window.addEventListener('hashchange',reveal);if(location.hash)reveal();
+ // Align a full-width open sheet below the longest title in its row.
+ function alignSheet(item){
+  if(!item.open)return;
+  const box=item.firstElementChild.getBoundingClientRect();
+  const row=[...item.parentElement.children].map(x=>x.firstElementChild.getBoundingClientRect()).filter(r=>Math.abs(r.top-box.top)<1);
+  item.style.setProperty('--clearance',Math.ceil(Math.max(box.bottom,...row.map(r=>r.bottom))-box.bottom)+'px');
+ }
+ const visits=$$('.jw-visit');
+ if(visits.length){
+  visits.forEach(item=>item.addEventListener('toggle',()=>alignSheet(item)));
+  const alignOpen=()=>visits.filter(x=>x.open).forEach(alignSheet);
+  window.addEventListener('resize',alignOpen);
+  document.fonts.ready.then(alignOpen);
+ }
  const timeScroll=$('.jw-time-scroll'),timeAxis=$('.jw-time-axis');if(timeScroll&&timeAxis)timeScroll.addEventListener('scroll',()=>{timeAxis.style.transform=`translateX(${-timeScroll.scrollLeft}px)`;},{passive:true});
  if(!$('#jw-filters'))return;
  const base='/museum-notes/japanese-buddhist-sculpture/';
@@ -15,7 +29,7 @@
    filtered=records.filter(w=>words.every(t=>w.search.toLocaleLowerCase().includes(t))&&(!s.museum||s.museum===w.viewing_museum_id)&&(!s.period||s.period===w.period_bucket)&&(!s.subject||s.subject===w.category)&&(!s.reading||(s.reading==='personal'?w.personal_highlight:w.essay)));
    const ids=new Set(filtered.map(w=>w.id));$$('[data-record-id]').forEach(x=>x.hidden=!ids.has(x.dataset.recordId));$$('[data-related-id]').forEach(x=>x.hidden=!ids.has(x.dataset.relatedId));
    $$('[data-museum-panel]').forEach(x=>{const count=filtered.filter(w=>w.viewing_museum_id===x.dataset.museumPanel).length;x.hidden=count===0;x.querySelector('.jw-museum-count').textContent=count+'条';if(s.museum===x.dataset.museumPanel)x.open=true;});
-   $('#jw-map-status').textContent='当前筛选：'+Object.entries(s).filter(([,v])=>v).map(([k,v])=>k==='q'?v:controls[k].selectedOptions[0].textContent).join(' · ');if(!Object.values(s).some(Boolean))$('#jw-map-status').textContent='当前显示全部作品；地图视角与筛选可以分别调整。';
+   $('#jw-map-status').textContent='当前筛选：'+Object.entries(s).filter(([,v])=>v).map(([k,v])=>k==='q'?v:controls[k].selectedOptions[0].textContent).join(' · ');if(!Object.values(s).some(Boolean))$('#jw-map-status').textContent='全部作品';
    $('#jw-count').textContent=filtered.length+' / '+records.length+'条档案';$('#jw-empty').hidden=filtered.length>0;mapDraw();
    if(save){const u=new URL(location.href);Object.entries(s).forEach(([k,v])=>v?u.searchParams.set(k,v):u.searchParams.delete(k));window.history.pushState(null,'',u);}
   }

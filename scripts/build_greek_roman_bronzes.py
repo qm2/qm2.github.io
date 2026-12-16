@@ -19,7 +19,8 @@ def build():
   return f'<img src="{asset(v["file"],pre)}" srcset="'+', '.join(f'{asset(v["file"],pre)} {v["width"]}w' for v in vs)+f'" sizes="{sizes}" width="{p["display_width"]}" height="{p["display_height"]}" alt="{e(alt or p["caption"])}" loading="{"eager" if eager else "lazy"}" decoding="async"'+(' fetchpriority="high"' if eager else '')+'>'
  def figure(n,pre='',caption=None,eager=False,maxwidth=None):
   p=photos[str(n)];cap=caption or p['caption'];limit=maxwidth or (580 if p['display_height']>p['display_width'] else 960);width=min(limit,p['display_width'])
-  return f'<figure class="rs-photo" style="--photo-width:{width}px"><a data-photo href="{asset(p["full"],pre)}" data-original="{asset("originals/"+p["original"],pre)}" data-caption="{e(cap)} · Merton摄" aria-label="放大：{e(cap)}">'+image(n,pre,eager,f'(max-width:600px) 90vw, {width}px',cap)+f'</a><figcaption>{e(cap)} · Merton摄</figcaption></figure>'
+  original=p["full"] if p.get("web_copy") else "originals/"+p["original"]
+  return f'<figure class="rs-photo" style="--photo-width:{width}px"><a data-photo href="{asset(p["full"],pre)}" data-original="{asset(original,pre)}" data-caption="{e(cap)} · Merton摄" aria-label="放大：{e(cap)}">'+image(n,pre,eager,f'(max-width:600px) 90vw, {width}px',cap)+f'</a><figcaption>{e(cap)} · Merton摄</figcaption></figure>'
  def shell(title,body,depth=0,cover='1987',description=''):
   pre='../'*depth;up='../'*(depth+1)
   return f'''<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>{e(title)} | Merton · 博物馆札记</title><meta name="description" content="{e(description or '希腊与罗马世界的青铜：身体、权力与幸存。从亲见作品出发，读姿态、铸造与保存。')}"><meta property="og:image" content="{asset(photos[cover]['full'],'https://qm2.github.io/museum-notes/greek-roman-bronzes/')}"><link rel="stylesheet" href="{up}museum.css"><link rel="stylesheet" href="{up}caravaggio/caravaggio.css"><link rel="stylesheet" href="{up}roman-sarcophagi/roman.css"><link rel="stylesheet" href="{pre}bronzes.css"><script defer src="{up}caravaggio/caravaggio.js"></script><script defer src="{up}roman-sarcophagi/roman.js"></script><script defer src="{pre}bronzes.js"></script></head><body class="rs-page gb-page" id="top"><a class="skip-link" href="#main">跳至正文</a><header class="site-header"><a class="signature" href="{up}">Merton</a><nav aria-label="主导航"><a href="{pre or './'}">青铜专题</a><a href="{pre}history/">历史与观看</a><a href="{pre}atlas/">所见图录</a><a href="{pre}compare/">并看</a></nav></header><main id="main" class="wrap">{body}</main><footer class="site-footer wrap"><a href="{up}">← 博物馆札记</a><span>现场摄影 / Merton</span><a href="#top">回到顶部 ↑</a></footer>{LIGHTBOX}</body></html>'''
@@ -39,7 +40,7 @@ def build():
   rows=[('年代',w['date_display']),('材料',w['material']),('形制',w['type']),('尺寸',w.get('dimensions')),('收藏与观看',w['viewing_museum']+' · '+w['viewing_city']),('馆藏号',accession)]
   return '<dl class="rs-facts">'+''.join(f'<div><dt>{e(k)}</dt><dd>{e(str(v))}</dd></div>' for k,v in rows if v)+'</dl>'
  def footlinks():return '<p class="rs-return"><a href="../">← 青铜专题</a>　<a href="../history/">历史与观看 →</a>　<a href="../atlas/">所见图录 →</a></p>'
- # Eighteen independent viewing records; components never create extra objects.
+ # Independent viewing records; components never create extra objects.
  for w in works:
   wid=w['id'];n=notes[wid];c=next((c for c in chapters if wid in c['works']),None)
   body=f'<nav class="breadcrumbs"><a href="../">希腊与罗马世界的青铜</a><span>/</span><a href="../#{c["id"] if c else "afterlife"}">{e(c["title"] if c else "年代争议与后世接受")}</a></nav><header class="rs-title"><p class="eyebrow">BRONZE / {wid.upper()}</p><h1>{e(w["title_zh"])}</h1><p class="rs-meta">{e(w["title_original"])}</p><p class="rs-lead">{e(n["lead"])}</p></header>'
@@ -53,28 +54,35 @@ def build():
   keys=list(dict.fromkeys(w['source_ids']+[s for sec in n['sections'] for p in sec['paragraphs'] for s in p.get('source_ids',[])]+[s for p in n['notes'] for s in p.get('source_ids',[])]))
   body+='<section class="rs-reading rs-documentation"><h2>资料与来源</h2>'
   if n['notes']:body+='<details><summary>断代、归属与收藏资料 <span class="rs-icon" aria-hidden="true">＋</span></summary>'+paras(n['notes'])+'</details>'
-  if w['label_photos']:body+='<p>基本资料亦参见<a href="#labels">本页现场展签</a>；照片中的细节与馆方解释分别叙述。</p>'
+
   body+=bibliography(keys)+'</section><aside class="rs-related"><h2>接着看</h2>'+links(n['related'])
   for group in comparisons:
    if wid in group['works']:body+=f'<p><a href="../compare/#{group["id"]}">并看：{e(group["title"])} →</a></p>'
   if wid=='b15':body+='<p><a href="../../roman-sarcophagi/stories/#heracles">从圆雕的属性，到石棺上的赫拉克勒斯功业 →</a></p>'
   if wid=='b12':body+='<p><a href="../../roman-sarcophagi/stories/#dionysus-india">从酒神立像，到石棺上的酒神队伍 →</a></p>'
   body+='</aside>'+footlinks();write(wid,body,w['title_zh'],1,w['cover'],n['lead'])
- # Home, limited to four full-height photographs; the catalogue remains independent.
- body='<header class="rs-title gb-clean-title"><h1>希腊与罗马世界的青铜</h1><p class="rs-lead">从亲见的青铜造像，看身体、姿态与铸造。</p><p><a href="atlas/">完整图录与地图</a> · <a href="compare/">并看</a> · <a href="history/">历史与观看</a></p></header>'
- picks=list(dict.fromkeys(c['featured'] for c in chapters))
+ # A single set of records for the highlights, thematic folds and atlas.
+ body='<header class="rs-title gb-clean-title"><h1>希腊与罗马世界的青铜</h1><p class="rs-lead">绕到侧面，我才看清那一圈小小的鬈发。两千年过去了，连发梢都还在，偏偏少了最能说出他是谁的那双手。</p></header>'
+ picks=list(dict.fromkeys(['b20','b19']+[c['featured'] for c in chapters]))
  def inline(w):
   n=notes[w['id']]
   extra=''.join(figure(i) for i in w['photo_order'] if i!=w['cover'])
   labels=''.join(figure(i) for i in w['label_photos'])
-  return f'<article class="gb-clean-card" id="{w["id"]}">{figure(w["cover"],caption=w["title_zh"]) }<h3>{e(w["title_zh"])}</h3><p class="rs-meta">{e(w["date_display"])} · {e(w["viewing_museum"])}</p><p>{e(n["lead"])}</p><details><summary>详细资料与照片</summary>{facts(w)}{extra}{labels}<p><a href="{w["id"]}/">作品细读与来源 ↗</a></p></details></article>'
+  reading=''.join('<h4>'+e(part['title'])+'</h4>'+paras(part['paragraphs']) for part in n['sections']) if n.get('inline_reading') else ''
+  if reading:reading+=paras(n['notes'])+bibliography(w['source_ids'])
+  if labels:labels='<details><summary>现场展签</summary>'+labels+'</details>'
+  photo=photos[w['cover']]
+  original=photo['full'] if photo.get('web_copy') else 'originals/'+photo['original']
+  title=e(w['title_zh'])
+  cover=f'<a class="gb-portrait" href="{asset(photo["full"])}" data-photo data-original="{asset(original)}" data-caption="{title} · Merton摄">{image(w["cover"],sizes="(max-width:650px) 90vw, 390px",alt=title)}</a>'
+  return f'<article class="gb-clean-card compare-group" id="{w["id"]}">{cover}<h3>{e(w["title_zh"])}</h3><p class="rs-meta">{e(w["date_display"])} · {e(w["viewing_museum"])}</p><p>{e(n["lead"])}</p><details><summary>照片与札记</summary>{facts(w)}{extra}{reading}{labels}<p><a href="{w["id"]}/">作品细读与来源 ↗</a></p></details></article>'
  body+='<section class="gb-clean-gallery" id="selection"><h2>精选作品</h2><div class="gb-clean-grid">'+''.join(inline(by[k]) for k in picks)+'</div></section>'
  body+='<section class="gb-clean-gallery" id="collection"><h2>更多亲见作品</h2>'
  for c in chapters:
   body+=f'<details id="{c["id"]}" class="gb-clean-fold"><summary>{e(c["title"])}</summary><p>{e(c["intro"])}</p><div class="gb-clean-grid">'+''.join(inline(by[k]) for k in c['works'] if k not in picks)+'</div></details>'
  body+='<details class="gb-clean-fold" id="afterlife"><summary>母狼：年代与后世（研究对照）</summary>'+inline(by['b06'])+'</details></section>'
- body+=f'<section class="rs-atlas-entry"><h2>所见青铜</h2><p>{len(works)}组观看记录，来自{len(museums)}家博物馆。{len(works)-1}组古代雕塑与装饰，另有母狼年代争议对照。残件、成组构件和独立雕像，按各自关系整理。</p><div class="rs-link-row"><a href="atlas/">地图、年代与完整图录 →</a><a href="compare/">四组并看 →</a></div></section><section class="rs-guide-entry"><h2>从圆雕身体，到浮雕故事</h2><p>英雄与酒神也出现在罗马石棺上。换一种材料和用途，身体会怎样进入叙事？</p><a href="../roman-sarcophagi/">石棺上的故事 →</a></section><section class="rs-reading rs-documentation"><h2>照片与资料</h2><p>这一辑使用我的现场摄影：24张作品照与20张展签、背景说明，共44张原始照片。共享展牌只计一次；巨像残件和船饰的分件关系见各页。作品资料据现场展签、馆方目录与所列研究整理。</p><p>原图保留在图片查看器中；拍摄日期未有记录的作品，不从文件名推定到访时间。</p></section>'
- write('',body,'希腊与罗马世界的青铜：身体、权力与幸存')
+ body+=f'<nav class="rs-link-row gb-end"><a href="atlas/">完整图录 · {len(works)} 组</a><a href="atlas/#map">观看地图</a><a href="compare/">并看</a><a href="../roman-sarcophagi/">石棺上的故事</a></nav>'
+ write('',body,'希腊与罗马世界的青铜：身体、权力与幸存',cover=by[picks[0]]['cover'])
  # Reading guide.
  body='<header class="rs-title"><p class="eyebrow">HISTORY &amp; LOOKING</p><h1>身体怎样铸成，铜像怎样幸存</h1><p class="rs-lead">'+e(history['lead'])+'</p></header><nav class="rs-link-row rs-guide-nav">'+''.join(f'<a href="#{s["id"]}">{e(s["title"])}</a>' for s in history['sections'])+'</nav><div class="rs-reading rs-history">'
  for s in history['sections']:
@@ -101,29 +109,29 @@ def build():
     for ring in poly:
      if any(x0<=p[0]<=x1 and y0<=p[1]<=y1 for p in ring):paths.append('M'+'L'.join(f'{xy(*p)[0]:.1f},{xy(*p)[1]:.1f}' for p in ring)+'Z')
   out=f'<svg viewBox="0 0 540 300" role="group" aria-label="{e(region)}观看馆址"><defs><clipPath id="clip-{region}"><rect width="540" height="300"/></clipPath></defs><g clip-path="url(#clip-{region})"><path class="rs-land" d="'+''.join(paths)+'"/></g>'
-  offsets={'capitoline':(-72,13),'mnr':(42,-25),'vatican':(-38,-59),'mfah':(0,7),'kimbell':(-8,-9),'cleveland':(-18,-16),'walters':(12,8)}
+  offsets={'capitoline':(-72,13),'mnr':(42,-25),'vatican':(-38,-59),'mfah':(0,7),'kimbell':(-8,-9),'cleveland':(-18,-16),'walters':(12,8),'slam':(-28,6)}
   for m in museums:
    if not(x0<=m['lon']<=x1 and y0<=m['lat']<=y1):continue
    x,y=xy(m['lon'],m['lat']);dx,dy=offsets.get(m['id'],(0,0));tx=x+dx;ty=y+dy;count=sum(w['museum_id']==m['id'] for w in works);label={'capitoline':'卡比托利欧','mnr':'马西莫宫'}.get(m['id'],m['city']);anchor='end' if tx>410 or m['id']=='capitoline' else 'start';textx=tx-10 if anchor=='end' else tx+10
    out+=f'<circle class="gb-location-dot" cx="{x:.1f}" cy="{y:.1f}" r="2"/><a href="?museum={m["id"]}#catalogue" data-map-museum="{m["id"]}" aria-label="{e(m["name"])}，{count}组"><title>{e(m["name"])} · {count}组</title><line x1="{x:.1f}" y1="{y:.1f}" x2="{tx:.1f}" y2="{ty:.1f}"/><circle cx="{tx:.1f}" cy="{ty:.1f}" r="7"/><text x="{textx:.1f}" y="{ty+4:.1f}" text-anchor="{anchor}">{e(label)}</text></a>'
   return out+'</svg>'
- body=f'<header class="rs-title"><p class="eyebrow">ATLAS &amp; TIMELINE</p><h1>所见青铜</h1><p class="rs-lead">{len(works)}组观看记录，{len(museums)}家博物馆。按地点与年代，重看身体的不同形式。</p></header><section id="map"><h2>在这些地方相遇</h2><div class="rs-maps"><div><h3>北美</h3>'+map_svg('north-america',(-105,-70,24,48))+'</div><div><h3>欧洲</h3>'+map_svg('europe',(-6,27,35,55))+'</div></div><p class="rs-meta">地图表示观看馆址，不表示古代制作地。罗马区域以引线分开相邻馆名。底图：<a href="https://www.naturalearthdata.com/about/terms-of-use/">Natural Earth · 公共领域</a>。</p><div class="rs-museum-list">'+''.join(f'<a href="?museum={m["id"]}#catalogue" data-map-museum="{m["id"]}">{e(m["name"])}<span>{sum(w["museum_id"]==m["id"] for w in works)}组</span></a>' for m in museums)+'</div></section>'
+ body=f'<header class="rs-title"><p class="eyebrow">ATLAS &amp; TIMELINE</p><h1>所见青铜</h1><p class="rs-lead">{len(works)}组观看记录，{len(museums)}家博物馆。按地点与年代，重看身体的不同形式。</p></header><section id="map"><h2>在这些地方相遇</h2><div class="rs-maps"><div><h3>北美</h3>'+map_svg('north-america',(-105,-70,24,48))+'</div><div><h3>欧洲</h3>'+map_svg('europe',(-6,27,35,55))+'</div></div><p class="rs-meta">底图 <a href="https://www.naturalearthdata.com/about/terms-of-use/">Natural Earth · 公共领域</a>。</p><div class="rs-museum-list">'+''.join(f'<a href="?museum={m["id"]}#catalogue" data-map-museum="{m["id"]}">{e(m["name"])}<span>{sum(w["museum_id"]==m["id"] for w in works)}组</span></a>' for m in museums)+'</div></section>'
  body+='<section class="rs-atlas-controls" aria-label="筛选作品"><label>名称、博物馆或编号<input id="rs-search" type="search" placeholder="如：阿波罗、62.19"></label><label>观看机构<select id="rs-museum"><option value="all">全部机构</option>'+''.join(f'<option value="{m["id"]}">{e(m["name"])}</option>' for m in museums)+'</select></label><label>主题<select id="rs-theme"><option value="all">全部主题</option>'+''.join(f'<option>{e(t)}</option>' for t in dict.fromkeys(w['theme'] for w in works))+'</select></label><button type="button" id="rs-clear">清除条件</button><p id="rs-results" role="status" aria-live="polite"></p></section>'
  for m in museums:
   members=[w for w in works if w['museum_id']==m['id']]
-  body+=f'<aside class="gb-museum-preview" data-museum-preview="{m["id"]}" hidden><h2>{e(m["name"])}</h2><p>{e(m["city"])} · {len(members)}组观看记录；下方图录显示与当前条件相符的作品。</p><div class="gb-mini-grid">'+''.join(f'<a href="../{w["id"]}/">'+image(w['cover'],'../',sizes='120px')+'<span>'+e(w['title_zh'])+'</span></a>' for w in members[:3])+'</div><a href="#catalogue">查看筛选后的完整列表 ↓</a></aside>'
- body+=f'<p class="rs-meta">{len(photos)}张原始照片，包括24张作品照和20张展签／背景图。共享展签、成组构件与不同视角分别记录。</p><details class="rs-timeline" open><summary>沿年代重看 <span class="rs-icon" aria-hidden="true">＋</span></summary><p>线段表示断代范围；虚线表示宽泛或有争议的约年。骑马像的两点是176年与180年两个候选年代。棕色为主年代，灰色为展签的另一断代。手机可横向浏览。</p><div class="rs-time-scroll" tabindex="0" role="region" aria-label="青铜年代时间线，可横向滚动" style="--time-step:11.111%"><div class="rs-time-axis"><span>公元前 ← → 公元</span><div>'
- for year in range(-500,401,100):
+  body+=f'<aside class="gb-museum-preview" data-museum-preview="{m["id"]}" hidden><h2>{e(m["name"])}</h2><p>{e(m["city"])} · {len(members)}组观看记录</p><div class="gb-mini-grid">'+''.join(f'<a href="../{w["id"]}/">'+image(w['cover'],'../',sizes='120px')+'<span>'+e(w['title_zh'])+'</span></a>' for w in members[:3])+'</div><a href="#catalogue">查看筛选后的完整列表 ↓</a></aside>'
+ body+=f'<p class="rs-meta">{len(photos)}张现场照片，含展签。</p><details class="rs-timeline" open><summary>沿年代重看 <span class="rs-icon" aria-hidden="true">＋</span></summary><p>棕色为主断代，灰色为其他断代意见。骑马像的两点分别为176年与180年。</p><div class="rs-time-scroll" tabindex="0" role="region" aria-label="青铜年代时间线，可横向滚动" style="--time-step:10%"><div class="rs-time-axis"><span>公元前 ← → 公元</span><div>'
+ for year in range(-600,401,100):
   label='前'+str(-year) if year<0 else ('纪元' if year==0 else str(year))
-  body+=f'<b style="left:{(year+500)/900*100}%">{label}</b>'
+  body+=f'<b style="left:{(year+600)/1000*100}%">{label}</b>'
  body+='</div></div>'
  for w in sorted((w for w in works if w['include_in_core_timeline']),key=lambda w:w['date_start']):
   marks=''
-  if w.get('timeline_candidates'):marks=''.join(f'<i class="rs-time-dot" style="left:{(v+500)/900*100}%"></i>' for v in w['timeline_candidates'])
-  else:marks=f'<i class="rs-time-range {"approx" if w["id"] in ["b10","b11","b15","b16","b18"] else ""}" style="left:{(w["date_start"]+500)/900*100}%;width:{(w["date_end"]-w["date_start"])/900*100}%"></i>'
-  for alt in w.get('alternate_dates',[]):marks+=f'<i class="rs-time-range gb-alternate" style="left:{(alt["start"]+500)/900*100}%;width:{(alt["end"]-alt["start"])/900*100}%" title="{e(alt["label"])}"></i>'
+  if w.get('timeline_candidates'):marks=''.join(f'<i class="rs-time-dot" style="left:{(v+600)/1000*100}%"></i>' for v in w['timeline_candidates'])
+  else:marks=f'<i class="rs-time-range {"approx" if w["id"] in ["b10","b11","b15","b16","b18"] else ""}" style="left:{(w["date_start"]+600)/1000*100}%;width:{(w["date_end"]-w["date_start"])/1000*100}%"></i>'
+  for alt in w.get('alternate_dates',[]):marks+=f'<i class="rs-time-range gb-alternate" style="left:{(alt["start"]+600)/1000*100}%;width:{(alt["end"]-alt["start"])/1000*100}%" title="{e(alt["label"])}"></i>'
   body+=f'<a class="rs-time-row" data-time-record="{w["id"]}" href="../{w["id"]}/"><span>'+image(w['cover'],'../',sizes='76px')+'<span>'+e(w['title_zh'])+'<small>'+e(w['date_display'])+' · '+e(w['viewing_city'])+'</small></span></span><div>'+marks+'</div></a>'
- body+='</div><p class="rs-meta">赫拉克勒斯的线段示意“1世纪末至3世纪初”；宽泛年代不表示已知起止年份。“纪元”标示公元前后分界，不另设公元0年。</p></details><aside class="gb-wolf-dates" data-time-record="b06"><h2>时间线外的对照：母狼</h2><div><p><strong>公元前5世纪</strong><br>传统归属；现场旧展签与部分馆方目录。</p><p><strong>公元11—12世纪</strong><br>铸芯测年研究支持的中世纪范围。</p></div><a href="../b06/">查看两类证据与完整记录 →</a></aside><section id="catalogue"><h2>完整图录</h2><p id="rs-empty" hidden>没有符合当前条件的记录。</p><div class="rs-grid">'+''.join(card(w,'../',True) for w in works)+'</div></section><p class="rs-return"><a href="../history/#field-card">去下一家博物馆时：六个问题 →</a>　<a href="../compare/">四组并看 →</a></p>'
+ body+='</div><p class="rs-meta">羊首盔的两条线分别据馆方和 Graells i Fabregat 的断代。</p></details><aside class="gb-wolf-dates" data-time-record="b06"><h2>时间线外的对照：母狼</h2><div><p><strong>公元前5世纪</strong><br>传统归属；现场旧展签与部分馆方目录。</p><p><strong>公元11—12世纪</strong><br>铸芯测年研究支持的中世纪范围。</p></div><a href="../b06/">查看两类证据与完整记录 →</a></aside><section id="catalogue"><h2>完整图录</h2><p id="rs-empty" hidden>没有符合当前条件的记录。</p><div class="rs-grid">'+''.join(card(w,'../',True) for w in works)+'</div></section><p class="rs-return"><a href="../history/#field-card">去下一家博物馆时：六个问题 →</a>　<a href="../compare/">四组并看 →</a></p>'
  write('atlas',body,'所见青铜 · 博物馆与年代',1)
  # Notebook index: regenerate after the other topics, keep entries adjacent.
  home=ROOT/'museum-notes/index.html';text=home.read_text();text=re.sub(r'<!-- bronze-entry -->.*?<!-- /bronze-entry -->','',text,flags=re.S)

@@ -293,5 +293,33 @@
     "url": "https://www.museicapitolini.org/en/opera/statua-colossale-bronzea-di-costantino-testa?tema=1",
     "kind": "official_record",
     "checked": "2026-11-08"
+  },
+  {
+    "id": "S34",
+    "title": "圣路易斯美术馆 · Helmet，282:1949.1",
+    "url": "https://www.slam.org/collection/objects/37601/",
+    "kind": "official_record",
+    "checked": "2026-12-15"
+  },
+  {
+    "id": "S35",
+    "title": "Raimon Graells i Fabregat, “The Archaic Warrior from Metaponto,” Studia Hercynia 24.1 (2020), 78–113，尤见图3、5、6及断代讨论",
+    "url": "https://sites.ff.cuni.cz/studiahercynia/wp-content/uploads/sites/79/2020/06/Raimon_Graells_Fabregat_78-113.pdf",
+    "kind": "journal_article",
+    "checked": "2026-12-15"
+  },
+  {
+    "id": "S36",
+    "title": "圣路易斯美术馆 · Infant，36:1926",
+    "url": "https://www.slam.org/collection/objects/32410/",
+    "kind": "official_record",
+    "checked": "2026-12-15"
+  },
+  {
+    "id": "S37",
+    "title": "大都会艺术博物馆 · 帕加马贴塑陶杯上的幼年赫拉克勒斯",
+    "url": "https://www.metmuseum.org/art/collection/search/250246",
+    "kind": "official_record",
+    "checked": "2026-12-15"
   }
 ]

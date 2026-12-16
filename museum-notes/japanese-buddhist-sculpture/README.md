@@ -4,15 +4,20 @@ Repository implementation of `/home/qingxi/museum/日本佛教木雕-Codex专题
 
 ## Scope and source of truth
 
-- 62 independent work/group records; **not 62 individual wood statues**. Includes bronze comparison j08, drum stand j18, household altar j60 and multi-object groups.
-- 149 unique original photographs; j04/j05 share 3121 and 3122. Both records remain distinct.
-- 16 personal recollections (unranked), nine research selections, 25 substantive essays, six complete chapter readings, a viewing/technique guide, ten comparison groups, atlas/timeline and 62 stable detail pages. Total 73 HTML pages.
+- 67 work or group records, including Shintō comparison j63, bronze comparison j08, drum stand j18, household altar j60 and multi-object groups.
+- 163 unique photographs. j04/j05 share 3121 and 3122. Both records remain distinct.
+- 16 personal recollections (unranked), nine research selections, 25 substantive essays, six complete chapter readings, a viewing/technique guide, ten comparison groups, atlas/timeline and 67 stable detail pages. Total 78 HTML pages.
 - `data/catalogue.json`: canonical identities, dating, photo associations and viewing/collection distinction. `display-notes.json`: short reader-facing notes for non-essay entries; preserves original research notes in the canonical intake.
 - `content/`: supplied texts, edited to remove handoff directions, third-person references to the author and visible file numbers. Research qualifications and complete paragraphs are retained. IDs in prose render as actual work links.
 - `research/source_registry.json`: supplied research and subsequent verification, with per-source access levels. Indexes, readable full texts and bibliography-only references remain distinct. See `research/round2-review.md` for the second-round evidence and access limitations.
-- `data/atlas-index.json` is generated. Map panels and counts are generated from catalogue data; `viewing-museums.geojson` supplies15 physical museum locations. Boston/Mia collections do not become personal visit points; their two records are viewed at MFAH.
+- `data/atlas-index.json` is generated. Map panels and counts are generated from catalogue data; `viewing-museums.geojson` supplies 16 physical museum locations. Boston/Mia collections do not become personal visit points; their two records are viewed at MFAH.
+
+The opening in `content/00-opening.md` takes its cue from the absent shō. The original foreword and all six chapters remain accessible. The twelve `cover_ids` in `selections.json` are editorial choices independent of the sixteen personal memories. The homepage renders each record once with a native disclosure for photographs, notes and sources.
 
 ## Images
+
+The 14 photographs for j63–j67 use three web sizes each on the image host. For these entries `web_copy` indicates that the largest hosted WebP supplies the viewer, dimensions and checksum. The source photographs stay outside the public repository.
+
 
 149 originals retained byte-for-byte in the unpacked archive and uploaded to existing R2 at `https://images.mertonmuseum.com/museum-notes/japanese-buddhist-sculpture/originals/`. 447 WebP previews (400/900/up to1600 actual pixels, never upscaled). All596 uploads verified by public GET, content type and SHA256. No binary photographs in Git. Preparation/upload logs are under `/home/qingxi/museum/japanese-wood-assets/`.
 
@@ -22,7 +27,7 @@ Repository implementation of `/home/qingxi/museum/日本佛教木雕-Codex专题
 
 Local SVG, no map API or third-party runtime. Reuses the site's Homer `ne_110m_land.geojson`, Natural Earth public-domain land (repository provenance in Homer README). Modern museum points and historical context map are distinct. No migration routes. Nearby museums cluster; presets cover Paris, Hawaii, Texas and US east coast. Every museum has a keyboard-accessible, searchable static list. No-JS or missing geometry retains all works and links.
 
-Timeline uses the provided numeric ranges, with original date text preserved. Exact years are not manufactured from midpoints. j42 shows11th/12th-century disagreement, j50 separates figure/base, j62 uses13th-century sculpture dating rather than Saichō's lifespan. j12's components retain separate dates in the essay. Visit dates remain null.
+Timeline uses the provided numeric ranges, with original date text preserved. Exact years are not manufactured from midpoints. j42 shows11th/12th-century disagreement, j50 separates figure/base, j62 uses13th-century sculpture dating rather than Saichō's lifespan. j12's components retain separate dates in the essay. Visit dates remain null where unknown. The Saint Louis visit is dated 15 December 2026.
 
 ## Build and maintenance
 

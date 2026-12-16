@@ -20,7 +20,9 @@ with sync_playwright() as p:
    if i<5:
     assert nav.locator('a[rel=next]').get_attribute('href').endswith(chapters[i+1]['id']+'/')
     nav.locator('a[rel=next]').click();assert page.url.endswith(chapters[i+1]['id']+'/')
-   assert page.evaluate('document.documentElement.scrollWidth<=innerWidth+1')
+   page.wait_for_load_state('load')
+   page.evaluate('document.fonts.ready')
+   assert page.evaluate('document.documentElement.scrollWidth<=innerWidth+1 && innerWidth<=%s+1' % width)
   page.goto(BASE+'04-wrath/');assert '信仰的关联地与某尊实物的原供寺院仍是两回事' not in page.locator('main').inner_text()
   article=page.locator('article.jw-prose');article.locator('h2').last.scroll_into_view_if_needed();page.screenshot(path=str(OUT/f'zao-reading-{width}.png'))
   page.goto(BASE+'j23/');assert '33日' in page.locator('main').inner_text();assert '工序日志' not in page.locator('main').inner_text()

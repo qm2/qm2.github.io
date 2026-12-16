@@ -22,6 +22,12 @@ async def main():
      assert 0<=cb['y']-(ib['y']+ib['height'])<=15,(width,route,'caption gap')
      assert await img.evaluate('(i)=>Math.abs(i.clientWidth/i.clientHeight-i.naturalWidth/i.naturalHeight)<0.02'),(width,route,'image distorted')
     checks.append([width,route,'images + no overflow + figure alignment'])
+   await page.goto(BASE+'#b19')
+   await page.locator('#b19 > details > summary').click()
+   assert await page.locator('#b19 h4:visible').count()==2
+   await page.goto(BASE+'atlas/?museum=slam',wait_until='networkidle')
+   assert await page.locator('[data-record]:visible').count()==2
+   assert await page.locator('[data-time-record="b19"] .gb-alternate').count()==1
    await page.goto(BASE+'b09/');g=page.locator('[data-rs-gallery]');assert await g.locator('.rs-slide:not([hidden])').count()==1
    await g.locator('[data-next]').click();assert '侧面' in await g.locator('.rs-slide:not([hidden]) figcaption').inner_text()
    await g.locator('[data-prev]').click();assert '正面' in await g.locator('.rs-slide:not([hidden]) figcaption').inner_text()
@@ -35,17 +41,17 @@ async def main():
    await page.locator('#labels a[data-photo]').click();assert '1992' in await page.locator('#original-photo').get_attribute('href');await page.keyboard.press('Escape')
    await page.goto(BASE+'b14/');await page.locator('.rs-gallery a[data-photo]').click();assert '1993' in await page.locator('#original-photo').get_attribute('href');await page.keyboard.press('Escape')
    await page.goto(BASE+'b16/');await page.locator('.rs-gallery a[data-photo]').click();assert '2001' in await page.locator('#large-photo').get_attribute('src');await page.keyboard.press('Escape')
-   await page.goto(BASE+'atlas/',wait_until='networkidle');assert await page.locator('[data-record]:visible').count()==18
+   await page.goto(BASE+'atlas/',wait_until='networkidle');assert await page.locator('[data-record]:visible').count()==20
    await page.locator('.rs-maps [data-map-museum="capitoline"] circle').click();assert await page.locator('[data-record]:visible').count()==7
    assert await page.locator('[data-museum-preview="capitoline"]').is_visible();assert await page.locator('[data-time-record]:visible').count()==7
    await page.locator('#rs-theme').select_option('英雄与权力');assert await page.locator('[data-record]:visible').count()==2
-   await page.locator('#rs-clear').click();assert await page.locator('[data-record]:visible').count()==18
+   await page.locator('#rs-clear').click();assert await page.locator('[data-record]:visible').count()==20
    await page.go_back();assert await page.locator('[data-record]:visible').count()==2
-   await page.go_forward();assert await page.locator('[data-record]:visible').count()==18
+   await page.go_forward();assert await page.locator('[data-record]:visible').count()==20
    await page.locator('#rs-search').fill('阿波罗');assert await page.locator('[data-record]:visible').count()==2
    await page.locator('#rs-clear').click();await page.locator('#rs-search').fill('no-such-title');assert await page.locator('#rs-empty').is_visible()
    await page.goto(BASE+'atlas/?museum=mfah#b18');assert await page.locator('#rs-museum').input_value()=='all';assert await page.locator('#b18').is_visible()
-   assert await page.locator('.rs-time-scroll [data-time-record]').count()==17 and await page.locator('.rs-time-scroll [data-time-record="b06"]').count()==0
+   assert await page.locator('.rs-time-scroll [data-time-record]').count()==19 and await page.locator('.rs-time-scroll [data-time-record="b06"]').count()==0
    assert await page.locator('[data-time-record="b09"] .rs-time-dot').count()==2
    assert await page.locator('[data-time-record="b17"] .gb-alternate').count()==1
    if width<600:

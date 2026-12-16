@@ -1220,5 +1220,173 @@
     ],
     "full": "2006-1280.webp",
     "caption": "运动员头像（刮身者） · 现场展签"
+  },
+  "2007": {
+    "original": "b19-ram-1-960-0012583d8e5e.webp",
+    "sha256": "0012583d8e5e930ab0dbe08f68d99e36bc1138b0429621aceb1073fc24b3847e",
+    "role": "artwork",
+    "works": [
+      "b19"
+    ],
+    "display_width": 960,
+    "display_height": 1280,
+    "rotation": 0,
+    "variants": [
+      {
+        "width": 400,
+        "file": "slam-2026/b19-ram-1-400-a176fc9704b5.webp"
+      },
+      {
+        "width": 900,
+        "file": "slam-2026/b19-ram-1-900-d17354a1c644.webp"
+      },
+      {
+        "width": 960,
+        "file": "slam-2026/b19-ram-1-960-0012583d8e5e.webp"
+      }
+    ],
+    "full": "slam-2026/b19-ram-1-960-0012583d8e5e.webp",
+    "caption": "羊首盔 · 盔顶与颊侧的两只羊首",
+    "web_copy": true
+  },
+  "2008": {
+    "original": "b19-ram-2-1707-5052a9b03433.webp",
+    "sha256": "5052a9b03433669f180ad865235c90dd4f0e53a3cf79c8daf66797c59c43992a",
+    "role": "label_or_context",
+    "works": [
+      "b19"
+    ],
+    "display_width": 1707,
+    "display_height": 1280,
+    "rotation": 0,
+    "variants": [
+      {
+        "width": 400,
+        "file": "slam-2026/b19-ram-2-400-9186a725c30e.webp"
+      },
+      {
+        "width": 900,
+        "file": "slam-2026/b19-ram-2-900-5218dadad199.webp"
+      },
+      {
+        "width": 1707,
+        "file": "slam-2026/b19-ram-2-1707-5052a9b03433.webp"
+      }
+    ],
+    "full": "slam-2026/b19-ram-2-1707-5052a9b03433.webp",
+    "caption": "羊首盔 · 现场展签",
+    "web_copy": true
+  },
+  "2009": {
+    "original": "b20-infant-1-960-50924bf9ced7.webp",
+    "sha256": "50924bf9ced7da753d754e70413fb242435288dba09cd59bed246a133edf0db8",
+    "role": "artwork",
+    "works": [
+      "b20"
+    ],
+    "display_width": 960,
+    "display_height": 1280,
+    "rotation": 0,
+    "variants": [
+      {
+        "width": 400,
+        "file": "slam-2026/b20-infant-1-400-51456c71eabb.webp"
+      },
+      {
+        "width": 900,
+        "file": "slam-2026/b20-infant-1-900-5854fdbb936c.webp"
+      },
+      {
+        "width": 960,
+        "file": "slam-2026/b20-infant-1-960-50924bf9ced7.webp"
+      }
+    ],
+    "full": "slam-2026/b20-infant-1-960-50924bf9ced7.webp",
+    "caption": "婴儿立像 · 正面与向前迈出的左脚",
+    "web_copy": true
+  },
+  "2010": {
+    "original": "b20-infant-2-960-103be8e14163.webp",
+    "sha256": "103be8e1416363d01aa983e117d3dbf58d23feb06e36cd3b8a55e3a039dcdb8e",
+    "role": "artwork",
+    "works": [
+      "b20"
+    ],
+    "display_width": 960,
+    "display_height": 1280,
+    "rotation": 0,
+    "variants": [
+      {
+        "width": 400,
+        "file": "slam-2026/b20-infant-2-400-dae80643530d.webp"
+      },
+      {
+        "width": 900,
+        "file": "slam-2026/b20-infant-2-900-274bd27f1eba.webp"
+      },
+      {
+        "width": 960,
+        "file": "slam-2026/b20-infant-2-960-103be8e14163.webp"
+      }
+    ],
+    "full": "slam-2026/b20-infant-2-960-103be8e14163.webp",
+    "caption": "侧面 · 发带、鬈发和微微隆起的腹部",
+    "web_copy": true
+  },
+  "2011": {
+    "original": "b20-infant-3-960-dda2156699dc.webp",
+    "sha256": "dda2156699dcf8c01c794ea678cbab1d2b1986e54885feb598e24e7d7b941f5b",
+    "role": "artwork",
+    "works": [
+      "b20"
+    ],
+    "display_width": 960,
+    "display_height": 1280,
+    "rotation": 0,
+    "variants": [
+      {
+        "width": 400,
+        "file": "slam-2026/b20-infant-3-400-00dec7367f5a.webp"
+      },
+      {
+        "width": 900,
+        "file": "slam-2026/b20-infant-3-900-e11e8b9f584c.webp"
+      },
+      {
+        "width": 960,
+        "file": "slam-2026/b20-infant-3-960-dda2156699dc.webp"
+      }
+    ],
+    "full": "slam-2026/b20-infant-3-960-dda2156699dc.webp",
+    "caption": "另一侧 · 肩部断口和眼中的银光",
+    "web_copy": true
+  },
+  "2012": {
+    "original": "b20-infant-4-1707-2109f6c59fe2.webp",
+    "sha256": "2109f6c59fe258b88a876b439070c1a0caae4765feb431765151799e50950f22",
+    "role": "label_or_context",
+    "works": [
+      "b20"
+    ],
+    "display_width": 1707,
+    "display_height": 1280,
+    "rotation": 0,
+    "variants": [
+      {
+        "width": 400,
+        "file": "slam-2026/b20-infant-4-400-2431407fc2a0.webp"
+      },
+      {
+        "width": 900,
+        "file": "slam-2026/b20-infant-4-900-db73493548ae.webp"
+      },
+      {
+        "width": 1707,
+        "file": "slam-2026/b20-infant-4-1707-2109f6c59fe2.webp"
+      }
+    ],
+    "full": "slam-2026/b20-infant-4-1707-2109f6c59fe2.webp",
+    "caption": "婴儿立像 · 现场展签",
+    "web_copy": true
   }
 }

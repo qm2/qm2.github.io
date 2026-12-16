@@ -30,9 +30,9 @@ with sync_playwright() as p:
   page.locator('#era-medieval img').evaluate_all('(imgs)=>Promise.all(imgs.map(i=>i.decode()))');page.screenshot(path=str(OUT/f'history-{width}.png'))
   page.goto(BASE+'atlas/');page.wait_for_selector('#jw-map-box:not([hidden])');periods=page.locator('#jw-period option').all_text_contents();assert periods[1]=='8—10世纪',periods
   page.locator('#jw-museum').select_option('CMA');assert page.locator('#jw-count').inner_text().startswith('8 /');page.locator('[data-map=paris]').click();assert page.locator('#jw-map-empty').is_visible();assert '克利夫兰'in page.locator('#jw-map-status').inner_text()
-  page.locator('#jw-map-clear').click();page.wait_for_function("document.querySelector('#jw-count').textContent.startsWith('62 /')");assert not page.locator('#jw-map-empty').is_visible();assert page.locator('#jw-map [role=button]').count()==2
+  page.locator('#jw-map-clear').click();page.wait_for_function("document.querySelector('#jw-count').textContent.startsWith('67 /')");assert not page.locator('#jw-map-empty').is_visible();assert page.locator('#jw-map [role=button]').count()==2
   page.screenshot(path=str(OUT/f'map-paris-{width}.png'))
-  page.locator('#jw-search').fill('没有这件作品');assert page.locator('#jw-empty').is_visible();assert page.locator('.jw-time-row:visible').count()==0;page.locator('button[type=reset]').click();page.wait_for_function("document.querySelector('#jw-count').textContent.startsWith('62 /')")
+  page.locator('#jw-search').fill('没有这件作品');assert page.locator('#jw-empty').is_visible();assert page.locator('.jw-time-row:visible').count()==0;page.locator('button[type=reset]').click();page.wait_for_function("document.querySelector('#jw-count').textContent.startsWith('67 /')")
   scroll=page.locator('.jw-time-scroll');assert scroll.evaluate('(e)=>e.scrollHeight<=e.clientHeight+2')
   scroll.evaluate('(e)=>e.scrollIntoView({block:"start",behavior:"instant"})');page.evaluate('scrollBy(0,450)');axis=page.locator('.jw-time-axis-shell');assert abs(axis.bounding_box()['y'])<2
   scroll.evaluate('(e)=>{e.scrollLeft=420}');page.wait_for_timeout(50);assert page.locator('.jw-time-axis').evaluate('(e)=>new DOMMatrixReadOnly(getComputedStyle(e).transform).m41') == -scroll.evaluate('(e)=>e.scrollLeft')

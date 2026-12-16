@@ -2,11 +2,23 @@
 
 Static pages for the existing GitHub Pages site. No client dependencies or build service.
 
+## 专题写作与编排
+
+- 用一两句第一人称观看札记开篇，从现场看见的一个细节写起，留一点诗意。沿用作者自己的感受，不替作者编造经历。
+- 先并排放亲见作品的精选竖幅，保留原图构图供放大。照片、展签和札记在当前页展开，完整图录和深入研究另留入口。
+- 删除重复的图注、操作提示和地图说明。数量从作品、照片与观看机构记录生成。
+- 大专题保留完整档案，适合并看的同类作品可以另成小专题。沿用原有编号、照片和研究记录。
+- 观看感受、现场展签、馆方记录和研究意见分别交代。有分歧时保留各自依据。
+
+## 专题索引
+
+- `/museum-notes/japanese-buddhist-sculpture/` 东瀛佛影，67组作品与对照、163张现场照片、16处观看馆址。见[专题维护说明](japanese-buddhist-sculpture/README.md)。
+
 - `/museum-notes/`: cross-cultural notebook entrance.
 - `/museum-notes/van-gogh/`: 追寻梵高，84条作品、164张现场照片；创作时序、题材并看、完整图录与独立观看地点索引。见[专题维护说明](van-gogh/README.md)。
 - `/museum-notes/khmer-art/`: 高棉艺术，58条作品与展示记录、120张自拍、11家观看机构；五组个人重点、佛教形象细读、观看馆与原址双地图、年代与全图录。见[专题说明](khmer-art/README.md)。
 - `/museum-notes/pala-stone/`: 帕拉黑石造像，23件图录作品（佛教15件、印度教8件）、46张现场照片、十二家观看馆址，另存1件前史研究对照。神话故事、历史导览与七组并看。9件复用喜马拉雅权威ID。见 [专题说明](pala-stone/README.md)。
-- `/museum-notes/greek-roman-bronzes/`: 18 bronze viewing groups, four themes, history, comparison and museum/date atlas. See [topic documentation](greek-roman-bronzes/README.md). Rebuilds with the main museum generator.
+- `/museum-notes/greek-roman-bronzes/`: 20 bronze viewing groups, four themes, history, comparison and museum/date atlas. See [topic documentation](greek-roman-bronzes/README.md). Rebuilds with the main museum generator.
 - `/museum-notes/images-and-vows/`: fifteen South/North dynasties stone sculptures, five narrative chapters and eight published inscription texts. See [topic documentation](images-and-vows/README.md). Rebuilds with the main museum generator.
 - `/museum-notes/himalayan-art/`: six chapters, 24 close readings and a data-driven geographic guide. See [topic documentation](himalayan-art/README.md) for image permissions, stable work IDs, filtering, checks and adding future visits. Regenerate with `python3 scripts/build_himalayan.py` or the full museum build.
 - `/museum-notes/yongle-xuande/`: four court sculptures, one standing-Buddha comparison and three ritual objects. Reuses the Himalayan canonical records/photos, with Cernuschi aliases and separate loan-viewing locations. See [topic documentation](yongle-xuande/README.md). Built last by `scripts/build_museum.py`.

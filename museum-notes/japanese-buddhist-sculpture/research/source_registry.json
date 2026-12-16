@@ -934,5 +934,104 @@
     "access_status": "已读公开正文或指定资料页",
     "type": "museum_education",
     "checked_on": "2026-11-23"
+  },
+  "S-BYODOIN-SHO": {
+    "id": "S-BYODOIN-SHO",
+    "title": "宇治平等院 · 云中供养菩萨像",
+    "url": "https://www.byodoin.or.jp/learn/sculpture/",
+    "access_status": "已查阅馆方资料",
+    "type": "institution",
+    "checked_on": "2026-12-15",
+    "reader_note": "凤凰堂供养菩萨群中有坐在云上吹笙的菩萨。此处仅作图像对照。"
+  },
+  "S-SLAM-5401": {
+    "id": "S-SLAM-5401",
+    "title": "圣路易斯美术馆 · 神道女神坐像（69:1965）",
+    "url": "https://www.slam.org/collection/objects/5401/",
+    "access_status": "已查阅馆方资料",
+    "type": "museum_record",
+    "checked_on": "2026-12-15",
+    "reader_note": "神木取材、孔雀石颜料、截金装饰和神社供奉背景。馆方只将吉祥天列为一种可能的关联。"
+  },
+  "L3265": {
+    "id": "L3265",
+    "title": "神道女神坐像 · 现场展签",
+    "url": "https://images.mertonmuseum.com/museum-notes/japanese-buddhist-sculpture/images/slam-2026/j63-goddess-2-1702-679c7e21edcf.webp",
+    "access_status": "已核对现场展签",
+    "type": "user_photo_label",
+    "checked_on": "2026-12-15",
+    "reader_note": "圣路易斯美术馆 · 69:1965"
+  },
+  "S-SLAM-3910": {
+    "id": "S-SLAM-3910",
+    "title": "圣路易斯美术馆 · 音声菩萨坐像（146:1959）",
+    "url": "https://www.slam.org/collection/objects/3910/",
+    "access_status": "已查阅馆方资料",
+    "type": "museum_record",
+    "checked_on": "2026-12-15",
+    "reader_note": "馆藏号、平安时代断代、漆金与尺寸。乐器及净土乐队的解释据现场展签。"
+  },
+  "L3269": {
+    "id": "L3269",
+    "title": "音声菩萨坐像 · 现场展签",
+    "url": "https://images.mertonmuseum.com/museum-notes/japanese-buddhist-sculpture/images/slam-2026/j64-sho-4-1702-ec3f3cf19341.webp",
+    "access_status": "已核对现场展签",
+    "type": "user_photo_label",
+    "checked_on": "2026-12-15",
+    "reader_note": "圣路易斯美术馆 · 146:1959"
+  },
+  "S-SLAM-5634": {
+    "id": "S-SLAM-5634",
+    "title": "圣路易斯美术馆 · 阿弥陀如来立像（132:1966）",
+    "url": "https://www.slam.org/collection/objects/5634/",
+    "access_status": "已查阅馆方资料",
+    "type": "museum_record",
+    "checked_on": "2026-12-15",
+    "reader_note": "尺寸包含台座。来迎手势、五色丝线的礼俗及1963至1966年间的递藏见馆方记录。"
+  },
+  "L3273": {
+    "id": "L3273",
+    "title": "阿弥陀如来立像 · 现场展签",
+    "url": "https://images.mertonmuseum.com/museum-notes/japanese-buddhist-sculpture/images/slam-2026/j65-amida-4-1702-5571b1d64148.webp",
+    "access_status": "已核对现场展签",
+    "type": "user_photo_label",
+    "checked_on": "2026-12-15",
+    "reader_note": "圣路易斯美术馆 · 132:1966"
+  },
+  "S-SLAM-6718": {
+    "id": "S-SLAM-6718",
+    "title": "圣路易斯美术馆 · 不动明王立像（100:1972）",
+    "url": "https://www.slam.org/collection/objects/6718/",
+    "access_status": "已查阅馆方资料",
+    "type": "museum_record",
+    "checked_on": "2026-12-15",
+    "reader_note": "馆方记录制作地为京都，年代为13世纪初。"
+  },
+  "L3275": {
+    "id": "L3275",
+    "title": "不动明王立像 · 现场展签",
+    "url": "https://images.mertonmuseum.com/museum-notes/japanese-buddhist-sculpture/images/slam-2026/j66-fudo-2-1702-78ff8c79b1a2.webp",
+    "access_status": "已核对现场展签",
+    "type": "user_photo_label",
+    "checked_on": "2026-12-15",
+    "reader_note": "圣路易斯美术馆 · 100:1972"
+  },
+  "S-SLAM-4023": {
+    "id": "S-SLAM-4023",
+    "title": "圣路易斯美术馆 · 制多迦童子坐像（14:1960）",
+    "url": "https://www.slam.org/collection/objects/4023/",
+    "access_status": "已查阅馆方资料",
+    "type": "museum_record",
+    "checked_on": "2026-12-15",
+    "reader_note": "馆方特别指出交足坐在云上的姿态少见。左手持物的存留情况以实拍和展签为据。"
+  },
+  "L3277": {
+    "id": "L3277",
+    "title": "制多迦童子坐像 · 现场展签",
+    "url": "https://images.mertonmuseum.com/museum-notes/japanese-buddhist-sculpture/images/slam-2026/j67-seitaka-2-1702-f4ab63167012.webp",
+    "access_status": "已核对现场展签",
+    "type": "user_photo_label",
+    "checked_on": "2026-12-15",
+    "reader_note": "圣路易斯美术馆 · 14:1960"
   }
 }

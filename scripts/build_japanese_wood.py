@@ -15,7 +15,7 @@ def build():
  def image(n,alt,eager=False,small=False,wide=False):
   p=media[str(n)];vs=p['variants'];return f'<img src="{vs[0 if small else min(1,len(vs)-1)]["url"]}" srcset="'+', '.join(f'{x["url"]} {x["width"]}w' for x in vs)+f'" sizes="{("(max-width:650px) 43vw, 260px" if small else "(max-width:1100px) 92vw, 1050px" if wide else "(max-width:650px) 92vw, 650px")}" width="{p["width"]}" height="{p["height"]}" alt="{e(alt)}" loading="{("eager" if eager else "lazy")}" '+('fetchpriority="high" ' if eager else '')+'decoding="async">'
  def figure(n,w,cap=None,eager=False):
-  cap=cap or ('合照后方的胸像' if w['id']=='j04' else '合照前方的坐像' if w['id']=='j05' else caps.get(n,'现场全貌'));txt=f'{w["publish_title"]} · {cap}｜Merton摄于{w["viewing_museum"]}'
+  cap=cap or ('合照后方的胸像' if w['id']=='j04' else '合照前方的坐像' if w['id']=='j05' else media[str(n)].get("caption") or caps.get(n,"现场全貌"));txt=f'{w["publish_title"]} · {cap}｜Merton摄于{w["viewing_museum"]}'
   return f'<figure class="jw-figure"><a data-photo href="{media[str(n)]["original_url"]}" data-caption="{e(txt)}">{image(n,txt,eager,wide=w["id"]=="j12")}</a><figcaption>{e(cap)}</figcaption></figure>'
  def card(w):
   relation='<span class="jw-image-relation">'+e(w['image_relation'])+'</span>' if w.get('image_relation') else ''
@@ -26,7 +26,9 @@ def build():
  def shell(t,body,slug='',cover=3161):
   canon='https://qm2.github.io'+URL+(slug+'/' if slug else '')
   nav=''.join(f'<a href="{URL}{u}">{n}</a>' for u,n in [('',TITLE),('#chapters','六章阅读'),('atlas/','地图与图录'),('compare/','并看'),('guide/','历史与工艺')])
-  return f'''<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>{e(t)} | 博物馆札记 · Merton</title><meta name="description" content="{e(SUB)}。六章阅读、25篇精读与62条亲见作品／组合档案。"><link rel="canonical" href="{canon}"><meta property="og:title" content="{e(t)}"><meta property="og:image" content="{media[str(cover)]['variants'][-1]['url']}"><meta property="og:url" content="{canon}"><link rel="stylesheet" href="/museum-notes/museum.css"><link rel="stylesheet" href="/museum-notes/caravaggio/caravaggio.css"><link rel="stylesheet" href="{URL}wood.css"><script src="/museum-notes/caravaggio/caravaggio.js" defer></script><script src="{URL}wood.js" defer></script></head><body class="jw-page" id="top"><a class="skip-link" href="#main">跳至正文</a><header class="site-header"><a class="signature" href="/museum-notes/">Merton</a><nav aria-label="专题导航">{nav}</nav></header><main class="wrap" id="main"><nav class="breadcrumbs"><a href="/museum-notes/">博物馆札记</a><span>/</span><a href="/museum-notes/japanese-art/">日本艺术</a><span>/</span><a href="{URL}">{TITLE}</a></nav>{body}</main><footer class="site-footer wrap"><a href="{URL}">返回专题</a><a href="{URL}sources/">资料与来源</a><a href="#top">回到顶部</a></footer>{LIGHTBOX}</body></html>'''
+  if not slug:nav='<a href="#memories">精选</a><a href="atlas/">完整图录</a><a href="compare/">并看</a><a href="#chapters">随笔</a>'
+  description=SUB+'。日本造像的现场摄影与观看札记。' if slug else (BASE/'content/00-opening.md').read_text().split('\n',1)[1].strip()
+  return f'''<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>{e(t)} | 博物馆札记 · Merton</title><meta name="description" content="{e(description)}"><link rel="canonical" href="{canon}"><meta property="og:title" content="{e(t)}"><meta property="og:image" content="{media[str(cover)]['variants'][-1]['url']}"><meta property="og:url" content="{canon}"><link rel="stylesheet" href="/museum-notes/museum.css"><link rel="stylesheet" href="/museum-notes/caravaggio/caravaggio.css"><link rel="stylesheet" href="{URL}wood.css"><script src="/museum-notes/caravaggio/caravaggio.js" defer></script><script src="{URL}wood.js" defer></script></head><body class="jw-page" id="top"><a class="skip-link" href="#main">跳至正文</a><header class="site-header"><a class="signature" href="/museum-notes/">Merton</a><nav aria-label="专题导航">{nav}</nav></header><main class="wrap" id="main"><nav class="breadcrumbs"><a href="/museum-notes/">博物馆札记</a><span>/</span><a href="/museum-notes/japanese-art/">日本艺术</a><span>/</span><a href="{URL}">{TITLE}</a></nav>{body}</main><footer class="site-footer wrap"><a href="{URL}">返回专题</a><a href="{URL}sources/">资料与来源</a><a href="#top">回到顶部</a></footer>{LIGHTBOX}</body></html>'''
  def write(slug,t,body,cover=3161):
   p=BASE/slug;p.mkdir(exist_ok=True,parents=True);(p/'index.html').write_text(shell(t,body,slug,cover))
  def source_url(k):
@@ -111,18 +113,40 @@ def build():
    h+=f'<details id="maker-{m["id"]}" class="jw-maker"><summary>{e(m["display"])}</summary><p>{e(m["note"])}</p><dl class="jw-facts"><div><dt>姓名</dt><dd>{e(m["original_han"] or "汉字待核")} · {e(m["romanized"])}</dd></div><div><dt>活动年代</dt><dd>{e(m["activity"])}</dd></div><div><dt>辨识范围</dt><dd>{e(m["identity_status"])}</dd></div></dl><p>'+ ' · '.join(f'<a href="{href(wid)}">{e(by[wid]["short_title"])}</a>' for wid in m['works'])+'</p>'+refs(m['name_sources'])+'</details>'
   h+='<details id="hokkyo"><summary>法桥、法眼：姓名之外的称号</summary><p>法桥、法眼原属僧位体系，后来也授予仏师等人。CMA阿弥陀的主作康俊记有法桥；金贝尔快庆像的署名研究记有法眼。这些是位阶或称号，不是另一个人的名字，也不能单凭称号断定个人出家经历。</p>'+refs(['S-CMA-AMIDA','S-YALE-KAIKEI','S-OSAKA-HOKKYO'])+'</details></section>'
   return h
- # Home: full figure, personal foreword, concise pathways rather than all records.
- hero=by['j23'];body=heading(TITLE,SUB)+'<div class="jw-hero">'+figure(3161,hero,'完整立像 · 1269年',True)+'</div><section class="jw-prose jw-foreword" aria-label="个人序言">'+reading('content/00-foreword.md')+'</section>'
- body+='<nav class="jw-localnav"><a href="#memories">记忆较深</a><a href="#chapters">六章阅读</a><a href="#readings">25篇细读</a><a href="atlas/">所见地图与年表</a><a href="guide/">怎样看木雕</a></nav>'
- body+='<nav class="jw-pathways" aria-label="从一个问题进入"><a href="compare/#c04">从衣纹进入 · 比较四尊阿弥陀</a><a href="03-pureland/">从信仰进入 · 接引如何成为身体</a><a href="guide/#history">从历史进入 · 四个时代路标</a></nav>'
- body+='<section class="jw-section" id="memories"><p class="eyebrow">PLACES TO RETURN TO</p><h2>记忆较深的形象</h2><p>有时是金线，有时是面容；再看全身，又被一个姿态留住。这里放着我想再回去看的十六件／组。</p>'+grid(selection['user_memorable_ids'])+'</section>'
+ # Cover choices do not change the author's original list of personal memories.
+ def visit(w,eager=False):
+  wid=w['id'];n=full[wid];title=w['publish_title'];entry=essays.get(wid)
+  date=w['date_short']
+  if w['is_comparison_only']:date+=' · '+(w.get('date_note') or w['category'])
+  header=f'<summary>{image(n,title+" · "+w["viewing_museum"],eager,small=True)}<span class="jw-name">{e(title)}</span><span class="jw-when">{e(date)}</span><span class="jw-where">{e(w["viewing_museum"])}</span></summary>'
+  # Reuse the first published paragraph or a short display note.
+  if entry:
+   paragraphs=reading(entry['file'],True)
+   note=next((p for p in re.findall(r'<p>(.*?)</p>',paragraphs) if len(p)>25),'')
+  else:note=inline(display_notes.get(wid,w['notes']))
+  text=f'<h3>{e(title)}</h3><p>{note}</p>'
+  for row in research_notes.get(wid,[]):
+   text+=f'<details><summary>{e(row["title"])}</summary>{markdown(row["text"])}</details>'
+  meta=' · '.join(v for v in (w['materials_summary'],w['accession']) if v)
+  text+=f'<p class="jw-object-meta">{e(meta)}</p>'
+  if w.get('dimensions'):text+='<p class="jw-object-meta">'+dimensions(w,True)+'</p>'
+  if w['viewing_museum']!=w['collection_museum']:text+='<p class="jw-object-meta">藏于'+e(w['collection_museum'])+'</p>'
+  extras=''.join(figure(i,w) for i in w['photo_numbers'] if i!=n)
+  if extras:text+='<div class="jw-more-photos">'+extras+'</div>'
+  if w['labels']:text+='<details><summary>现场展签</summary>'+''.join(figure(p['number'],w,'现场展签') for p in w['labels'])+'</details>'
+  text+=f'<a class="jw-detail-link" href="{href(w)}">'+('全文与出处' if entry else '作品档案与出处')+' ↗</a>'
+  return f'<details class="jw-visit compare-group" id="{wid}" name="viewing">{header}<div class="jw-sheet">'+figure(n,w)+f'<div>{text}</div></div></details>'
+ picks=selection['cover_ids']
+ others=sorted((w for w in works if w['id'] not in picks),key=lambda w:w['year_start'])
+ body=f'<header class="jw-opening"><p class="eyebrow">日本佛教木雕</p><h1>{TITLE}</h1>'+reading('content/00-opening.md')+'</header>'
+ body+='<section aria-label="精选作品" id="memories" class="jw-rack">'+''.join(visit(by[k],i<4) for i,k in enumerate(picks))+'</section>'
+ body+='<details id="more" class="jw-fold"><summary>其余作品<span>'+str(len(others))+' 组</span></summary><div class="jw-rack">'+''.join(visit(w) for w in others)+'</div></details>'
+ body+=f'<div class="jw-register"><a href="atlas/">完整图录 · {len(works)} 组</a><a href="atlas/#map">地图</a><a href="atlas/#timeline">年表</a><a href="compare/">并看</a><a href="guide/">历史与工艺</a></div>'
+ body+='<details id="chapters" class="jw-fold"><summary>六章随笔</summary><nav class="jw-reading-list">'+''.join(f'<a href="{URL}{ch["id"]}/"><span>{ch["id"][:2]}</span>{e(ch["title"])}</a>' for ch in chapters[1:7])+'</nav></details>'
+ body+=f'<details id="readings" class="jw-fold"><summary>作品细读<span>{len(essays)} 篇</span></summary><nav class="jw-reading-list">'+''.join(f'<a href="{href(wid)}"><span>{e(by[wid]["short_title"])}</span>{e(x["title"])}</a>' for wid,x in essays.items())+'</nav></details>'
+ body+='<details class="jw-fold" id="foreword"><summary>最初看日本佛像时</summary><div class="jw-prose">'+reading('content/00-foreword.md')+'</div></details>'
+ write('',TITLE,body,full[picks[0]])
  chcover={'crossing':'j03','body':'j51','pureland':'j23','wrath':'j01','people':'j24','survival':'j25'}
- body+='<section class="jw-section" id="chapters"><p class="eyebrow">SIX CHAPTERS</p><h2>从跨海的形象，到木像的后来生活</h2><div class="jw-chapters">'
- for ch in chapters[1:7]:
-  key=ch['id'][3:];wid=chcover[key];body+=f'<a href="{URL}{ch["id"]}/">{image(full[wid],by[wid]["publish_title"],small=True)}<span class="eyebrow">{ch["id"][:2]}</span><h3>{e(ch["title"])}</h3></a>'
- body+='</div></section><section class="jw-section" id="readings"><h2>二十五篇细读</h2><div class="jw-reading-list">'+''.join(f'<a href="{href(wid)}"><span>{e(by[wid]["short_title"])}</span>{e(x["title"])}</a>' for wid,x in essays.items())+'</div></section>'
- body+='<section class="jw-section jw-entry-pair"><div><h2>所见地图与年表</h2><p>十五处观看馆址，六十二条作品／组合档案。一件作品的年代、收藏地与我看见它的地方，分别留下来。</p><a href="atlas/">打开地图、年代与完整图录</a></div><div><h2>放在一起看</h2><p>同一尊格的不同身体，木与铜的不同重量。十组并看，把衣纹、手印和表面的疑问带回具体作品。</p><a href="compare/">进入十组并看</a><p><a href="guide/">怎样看木雕：观看与工艺</a></p></div></section>'
- write('',TITLE,body)
  # Six chapters continue in reading order.
  for idx,ch in enumerate(chapters[1:7]):
   key=ch['id'][3:];wid=chcover[key];ids=[w['id'] for w in works if w.get('chapter_id')==key];mentioned=re.findall(r'\bj\d{2}\b',(BASE/ch['file']).read_text().split('\n---')[0]);ids=list(dict.fromkeys(ids+mentioned))
@@ -199,14 +223,14 @@ def build():
  write('sources','资料与来源',b)
  # Atlas: all content is server-rendered; JS adds shared filtering and map selection.
  def options(vals,key=None):return '<option value="">全部</option>'+''.join(f'<option value="{e(v)}">{e(v)}</option>' for v in sorted(set(vals),key=key))
- b=heading('所见造像','博物馆地图 · 年代时间线 · 完整图录')+'<p class="jw-prose">'+str(len(works))+'条作品／组合档案，'+str(len(media))+'张现场照片，'+str(len(museums))+'处观看馆址。地图记录相遇的地方，年表与图录可按年代、形象和博物馆一起重看。</p>'
- b+='<form class="jw-filters" id="jw-filters" hidden><label>找作品、人物或馆藏号<input id="jw-search" type="search" placeholder="例如：阿弥陀、快庆、1269"></label><label>观看馆<select id="jw-museum"><option value="">全部</option>'+''.join(f'<option value="{f["properties"]["id"]}">{e(f["properties"]["name_zh"])}</option>' for f in museums)+'</select></label><label>年代<select id="jw-period">'+options([w['period_bucket'] for w in works],key=lambda v:min(w['year_start'] for w in works if w['period_bucket']==v))+'</select></label><label>形象<select id="jw-subject">'+options([w['category'] for w in works])+'</select></label><label>阅读<select id="jw-reading"><option value="">全部</option><option value="personal">记忆较深</option><option value="essay">有精读</option></select></label><button type="reset">清除条件</button></form><p id="jw-count" aria-live="polite">62条档案</p><p id="jw-empty" hidden>没有符合条件的作品。可以减少筛选条件，或清除后重看。</p>'
- b+='<nav class="jw-localnav"><a href="#map">观看地图</a><a href="#timeline">年代时间线</a><a href="#catalogue">完整图录</a><a href="#context">历史地点</a></nav><section id="map" class="jw-section"><h2>我在哪里看过</h2><div id="jw-map-box" hidden><p class="jw-caption">地图视角（只改变地图范围，保留筛选条件）</p><div class="jw-map-tools"><button type="button" data-map="all">所有馆址</button><button type="button" data-map="america">美国本土</button><button type="button" data-map="east">美国东部</button><button type="button" data-map="texas">德州</button><button type="button" data-map="paris">巴黎</button><button type="button" data-map="hawaii">夏威夷</button></div><p id="jw-map-status" role="status"></p><p id="jw-map-empty" hidden>这个地图视角内没有符合当前条件的馆址。<button type="button" id="jw-map-clear">清除筛选</button>，或选择“所有馆址”。</p><svg id="jw-map" viewBox="0 0 1000 450" role="group" aria-label="博物馆地图；可选择馆址或放大聚合点"></svg><p class="jw-caption">底图：<a href="https://www.naturalearthdata.com/">Natural Earth</a>，公有领域。馆址为约略中心；聚合圆点的数字表示馆址数，不是作品数；点击可放大。地图与以下馆址列表使用同一组记录。</p></div><div class="jw-museums">'
+ b=heading('所见造像','博物馆地图 · 年代时间线 · 完整图录')+'<p class="jw-prose">'+str(len(works))+'条作品／组合档案，'+str(len(media))+'张现场照片，'+str(len(museums))+'处观看馆址。</p>'
+ b+='<form class="jw-filters" id="jw-filters" hidden><label>找作品、人物或馆藏号<input id="jw-search" type="search" placeholder="例如：阿弥陀、快庆、1269"></label><label>观看馆<select id="jw-museum"><option value="">全部</option>'+''.join(f'<option value="{f["properties"]["id"]}">{e(f["properties"]["name_zh"])}</option>' for f in museums)+'</select></label><label>年代<select id="jw-period">'+options([w['period_bucket'] for w in works],key=lambda v:min(w['year_start'] for w in works if w['period_bucket']==v))+'</select></label><label>形象<select id="jw-subject">'+options([w['category'] for w in works])+'</select></label><label>阅读<select id="jw-reading"><option value="">全部</option><option value="personal">记忆较深</option><option value="essay">有精读</option></select></label><button type="reset">清除条件</button></form><p id="jw-count" aria-live="polite">'+str(len(works))+'条档案</p><p id="jw-empty" hidden>没有符合条件的作品。可以减少筛选条件，或清除后重看。</p>'
+ b+='<nav class="jw-localnav"><a href="#map">观看地图</a><a href="#timeline">年代时间线</a><a href="#catalogue">完整图录</a><a href="#context">历史地点</a></nav><section id="map" class="jw-section"><h2>我在哪里看过</h2><div id="jw-map-box" hidden><p class="jw-caption">地图视角</p><div class="jw-map-tools"><button type="button" data-map="all">所有馆址</button><button type="button" data-map="america">美国本土</button><button type="button" data-map="east">美国东部</button><button type="button" data-map="texas">德州</button><button type="button" data-map="paris">巴黎</button><button type="button" data-map="hawaii">夏威夷</button></div><p id="jw-map-status" role="status"></p><p id="jw-map-empty" hidden>这个地图视角内没有符合当前条件的馆址。<button type="button" id="jw-map-clear">清除筛选</button>，或选择“所有馆址”。</p><svg id="jw-map" viewBox="0 0 1000 450" role="group" aria-label="博物馆地图；可选择馆址或放大聚合点"></svg><p class="jw-caption">底图 <a href="https://www.naturalearthdata.com/">Natural Earth</a>，公有领域。圆点数字为馆址数。</p></div><div class="jw-museums">'
  for f in museums:
   m=f['properties'];ids=[w['id'] for w in works if w['viewing_museum_id']==m['id']]
-  b+=f'<details id="museum-{m["id"]}" data-museum-panel="{m["id"]}"><summary>{e(m["name_zh"])} · {e(m["city"])} <span class="jw-museum-count">{len(ids)}条</span></summary><p><a href="{m["website"]}">博物馆官网与馆址</a></p><p>该馆的作品：{inline(museum_readings[m["id"]])}</p><div class="jw-grid">'+''.join(f'<div data-related-id="{wid}">{card(by[wid])}</div>' for wid in ids)+'</div></details>'
- b+='</div><details><summary>两处借展作品的收藏机构</summary><p>明尼阿波利斯艺术博物馆与波士顿美术馆为本批两件借展作品的收藏方；两件均在休斯顿亲见，不计为本批的两处到访点。</p>'+grid(['j01','j02'])+'</details></section>'
- b+='<section id="timeline" class="jw-section"><h2>沿年代重看</h2><p>先从四组代表作定位，再阅读详细年表。实线表示作品的约年或世纪范围，短标记为确年；点线底纹表示宽泛时代归属，分开的两条线表示来源断代不同。分期边界不等于已知制作年，照片也不按实物比例排列。</p>'+overview()+'<div class="jw-time-axis-shell" aria-hidden="true"><div class="jw-time-axis">'+''.join(f'<span style="left:{(y-700)/1200*100}%">{y}</span>' for y in range(700,1901,100))+'</div></div><div class="jw-time-scroll" tabindex="0" aria-label="详细年代图，可横向滑动；纵向随整页滚动">'
+  b+=f'<details id="museum-{m["id"]}" data-museum-panel="{m["id"]}"><summary>{e(m["name_zh"])} · {e(m["city"])} <span class="jw-museum-count">{len(ids)}条</span></summary><p><a href="{m["website"]}">博物馆官网与馆址</a></p><p>{inline(museum_readings[m["id"]])}</p><div class="jw-grid">'+''.join(f'<div data-related-id="{wid}">{card(by[wid])}</div>' for wid in ids)+'</div></details>'
+ b+='</div><details><summary>两处借展作品的收藏机构</summary><p>这两件分别藏于明尼阿波利斯和波士顿，我在休斯顿看到它们。</p>'+grid(['j01','j02'])+'</details></section>'
+ b+='<section id="timeline" class="jw-section"><h2>沿年代重看</h2><p>短线标确年，虚线标时代范围，双线保留不同断代。</p>'+overview()+'<div class="jw-time-axis-shell" aria-hidden="true"><div class="jw-time-axis">'+''.join(f'<span style="left:{(y-700)/1200*100}%">{y}</span>' for y in range(700,1901,100))+'</div></div><div class="jw-time-scroll" tabindex="0" aria-label="详细年代图，可横向滑动；纵向随整页滚动">'
  for w in sorted(works,key=lambda w:w['year_start']):
   x=(w['year_start']-700)/1200*100;end=(w['year_end']-700)/1200*100
   range_class='jw-range'
@@ -217,7 +241,7 @@ def build():
   b+=f'<div class="jw-time-row" data-related-id="{w["id"]}"><a class="jw-time-label" href="{href(w)}">{image(full[w["id"]],w["short_title"],small=True)}<span>{e(w["short_title"])}<small>{e(w["date_short"])}</small></span></a><div class="jw-time-plot">{bars}<a class="jw-time-card" style="left:{min(x,75):.3f}%" href="{href(w)}"><span>{e(w["date_short"])}<small>{e(w["date_note"] or w["viewing_museum"])}</small></span></a></div></div>'
  b+='</div></section><section id="catalogue" class="jw-section"><h2>完整图录</h2><div class="jw-grid jw-catalogue">'
  for w in works:b+=f'<article id="{w["id"]}" data-record-id="{w["id"]}">'+card(w)+f'<p class="jw-caption">{e(w["materials_summary"])} · {len(w["photos"])+len(w["labels"])}张照片'+(' · <strong>有精读</strong>' if w['id'] in essays else '')+'</p></article>'
- b+='</div></section><section id="context" class="jw-section"><h2>理解作品的历史地点</h2><p>这些地点提供寺院、工房或信仰的背景，不是本批作品一律确定的制作地或出土地。</p><div id="jw-context-map" hidden></div>'
+ b+='</div></section><section id="context" class="jw-section"><h2>寺院与工房</h2><div id="jw-context-map" hidden></div>'
  for f in hist:
   p=f['properties'];b+=f'<details id="context-{p["id"]}"><summary>{e(p["name_zh"])}</summary><p>{e(p["relation_note"])}</p>'+grid(p['record_ids'])+refs([p['source']])+'</details>'
  b+='</section>';write('atlas','所见造像',b)
@@ -230,16 +254,21 @@ def build():
   reader=csv.DictReader(f);columns=reader.fieldnames;rows=list(reader)
  with csvpath.open('w',newline='') as f:
   writer=csv.DictWriter(f,fieldnames=columns,lineterminator="\n");writer.writeheader()
-  for row in rows:
-   w=by[row['id']];writer.writerow({k:w.get(k,row[k]) if not isinstance(w.get(k),list) else row[k] for k in columns})
+  old={r['id']:r for r in rows}
+  for w in works:
+   row=old.get(w['id'],{})
+   writer.writerow({k:'; '.join(w[k]) if k=='source_urls' else w.get(k,row.get(k)) for k in columns})
  timeline=load('timeline.json')
- for row in timeline:
-  w=by[row['id']];row.update({k:w[k] for k in ['date_display','year_start','year_end','viewing_museum_id']});row['title']=w['publish_title'];row['route']=href(w)
+ prior={r['id']:r for r in timeline};timeline=[]
+ for w in works:
+  row=prior.get(w['id'],dict(id=w['id'],enabled=w['timeline_enabled'],date_precision=w['date_precision'],role=w['selection_role'],collection_museum_id=w['museum_code'],comparison_only=w['is_comparison_only'],ritual_object=w['is_ritual_object']))
+  timeline.append(row)
+  row.update({k:w[k] for k in ['date_display','year_start','year_end','viewing_museum_id']});row['title']=w['publish_title'];row['route']=href(w)
  (BASE/'data/timeline.json').write_text(json.dumps(timeline,ensure_ascii=False,indent=2)+'\n')
  # Integrate with the existing parent pages; no new parallel Japan entrance.
- p=ROOT/'museum-notes/japanese-art/index.html';s=p.read_text();entry='<section class="jw-parent"><a class="issue-link" href="../japanese-buddhist-sculpture/">'+image(3161,'1269年阿弥陀立像，克利夫兰艺术博物馆',small=True)+f'<div><h2>{TITLE}</h2><p>{SUB}</p><p>六章阅读 · 25篇精读 · 62条作品／组合档案</p><span class="text-link">进入木雕专题</span></div></a></section>'
+ p=ROOT/'museum-notes/japanese-art/index.html';s=p.read_text();entry='<section class="jw-parent"><a class="issue-link" href="../japanese-buddhist-sculpture/">'+image(3161,'1269年阿弥陀立像，克利夫兰艺术博物馆',small=True)+f'<div><h2>{TITLE}</h2><p>{SUB}</p><p>{len(works)} 组作品 · {len(essays)} 篇细读</p><span class="text-link">进入木雕专题</span></div></a></section>'
  s=re.sub(r'<!-- japanese-wood -->.*?<!-- /japanese-wood -->','',s,flags=re.S);s=s.replace('</main>','<!-- japanese-wood -->'+entry+'<!-- /japanese-wood --></main>');s=s.replace('从松声与月影开始，留下纸墨之间的相遇。','从纸墨到木胎与金彩，留下在日本艺术中的相遇。');p.write_text(s)
  p=ROOT/'museum-notes/index.html';s=p.read_text();s=s.replace('松声与月影：从中世墨迹到近代观音画，看字、画与留白如何相遇。','从禅宗书画到日本佛教木雕，在纸墨、木胎与金彩之间观看。');s=re.sub(r'首辑：日本禅宗书画 · \d+件／组','禅宗书画 · 东瀛佛影',s)
- s=re.sub(r'<!-- japanese-wood-home -->.*?<!-- /japanese-wood-home -->','',s,flags=re.S);s=s.replace('<!-- /japanese-home -->',f'<!-- /japanese-home --><!-- japanese-wood-home --><p class="featured-note"><a href="japanese-buddhist-sculpture/">新辑：{TITLE}｜日本佛教木雕</a></p><!-- /japanese-wood-home -->');p.write_text(s)
+ s=re.sub(r'<!-- japanese-wood-home -->.*?<!-- /japanese-wood-home -->','',s,flags=re.S);s=s.replace('<!-- /japanese-home -->',f'<!-- /japanese-home --><!-- japanese-wood-home --><p class="featured-note"><a href="japanese-buddhist-sculpture/">{TITLE}｜日本佛教木雕</a></p><!-- /japanese-wood-home -->');p.write_text(s)
  print(f'Japanese sculpture: {len(works)} records, {len(essays)} readings, 6 chapters, {len(media)} originals, {len(museums)} viewing museums.')
 if __name__=='__main__':build()

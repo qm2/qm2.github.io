@@ -468,6 +468,36 @@
           39.2965
         ]
       }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "SLAM",
+        "name_zh": "圣路易斯美术馆",
+        "city": "St. Louis",
+        "country": "美国",
+        "role": "viewed_at",
+        "record_ids": [
+          "j63",
+          "j64",
+          "j65",
+          "j66",
+          "j67"
+        ],
+        "record_count": 5,
+        "personal_highlight_ids": [],
+        "loan_ids": [],
+        "website": "https://www.slam.org/",
+        "coordinate_note": "馆区中心附近",
+        "visit_date": "2026-12-15"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -90.2944,
+          38.639
+        ]
+      }
     }
   ]
 }

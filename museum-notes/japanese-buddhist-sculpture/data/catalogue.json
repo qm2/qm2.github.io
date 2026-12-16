@@ -5723,5 +5723,548 @@
     "evidence_notes": [
       "本批没有该像的现场展签照片。作品对应据作者提供的观看记录；年代、材料及借展署名据沃尔特斯馆方记录。"
     ]
+  },
+  {
+    "id": "j63",
+    "title_zh": "神道女神坐像",
+    "museum_code": "SLAM",
+    "collection_museum": "圣路易斯美术馆",
+    "viewing_museum": "圣路易斯美术馆",
+    "date_display": "日本 · 平安时代，9世纪",
+    "year_start": 800,
+    "year_end": 899,
+    "period_bucket": "8—10世纪",
+    "category": "神道／对照",
+    "accession": "69:1965",
+    "photo_numbers": [
+      3264
+    ],
+    "label_numbers": [
+      3265
+    ],
+    "notes": "最先看见的是膝间一圈一圈的木纹。再往上看，宽袖和衣襟上还留着一点绿。原来她曾穿着一身石绿的朝服，衣上还缀着金色的小花。",
+    "evidence_status": "现场照片、展签与馆藏记录",
+    "source_urls": [
+      "https://www.slam.org/collection/objects/5401/"
+    ],
+    "favorite": null,
+    "personal_observation": null,
+    "main_photo": 3264,
+    "photos": [
+      {
+        "number": 3264,
+        "original_filename": "j63-goddess-1-1280-8e28ac961081.webp",
+        "sha256": "8e28ac961081badeb9404be20ca67466d33db83f56fc369217274b1a7a59cd31",
+        "width": 1280,
+        "height": 1707,
+        "role": "artwork",
+        "path": "museum-notes/japanese-buddhist-sculpture/images/slam-2026/j63-goddess-1-1280-8e28ac961081.webp",
+        "record_ids": [
+          "j63"
+        ]
+      }
+    ],
+    "labels": [
+      {
+        "number": 3265,
+        "original_filename": "j63-goddess-2-1702-679c7e21edcf.webp",
+        "sha256": "679c7e21edcfa3413d3724dd5f073a8e0d03591d6ce40d04e262792208c1b847",
+        "width": 1702,
+        "height": 1276,
+        "role": "label",
+        "path": "museum-notes/japanese-buddhist-sculpture/images/slam-2026/j63-goddess-2-1702-679c7e21edcf.webp",
+        "record_ids": [
+          "j63"
+        ]
+      }
+    ],
+    "cover_photo_path": "museum-notes/japanese-buddhist-sculpture/images/slam-2026/j63-goddess-1-1280-8e28ac961081.webp",
+    "artist": "作者不详",
+    "ownership_note": "馆方馆藏记录",
+    "date_precision": "世纪断代",
+    "materials_summary": "木、彩绘、截金",
+    "viewing_museum_id": "SLAM",
+    "viewing_evidence": "2026年12月15日亲见记录与现场展签",
+    "personal_highlight": false,
+    "curatorial_addition": false,
+    "selection_role": "神道对照",
+    "visit_date": "2026-12-15",
+    "route": "/japanese-buddhist-sculpture/j63/",
+    "reading_depth": "catalogue",
+    "subject_tags": [
+      "女神",
+      "神道",
+      "截金",
+      "神木"
+    ],
+    "is_wood_figure": true,
+    "material_group": "wood_and_mixed_materials",
+    "work_count_unit": "档案条目",
+    "is_comparison_only": true,
+    "is_ritual_object": false,
+    "research_date": "2026-12-15",
+    "publish_title": "神道女神坐像",
+    "timeline_enabled": true,
+    "url_slug": "j63",
+    "chapter_id": "people",
+    "short_title": "圣路易斯·神道女神坐像",
+    "date_short": "平安 · 9世纪",
+    "date_note": "神道对照",
+    "evidence_notes": [],
+    "dimensions": [
+      {
+        "scope": "整体",
+        "height_cm": 19.4,
+        "width_cm": 13.3,
+        "depth_cm": 9.2,
+        "display": "19.4 × 13.3 × 9.2 厘米",
+        "source": "S-SLAM-5401"
+      }
+    ]
+  },
+  {
+    "id": "j64",
+    "title_zh": "音声菩萨坐像",
+    "museum_code": "SLAM",
+    "collection_museum": "圣路易斯美术馆",
+    "viewing_museum": "圣路易斯美术馆",
+    "date_display": "日本 · 平安时代，12世纪",
+    "year_start": 1100,
+    "year_end": 1199,
+    "period_bucket": "11—12世纪",
+    "category": "菩萨／其他",
+    "accession": "146:1959",
+    "photo_numbers": [
+      3266,
+      3267,
+      3268
+    ],
+    "label_numbers": [
+      3269
+    ],
+    "notes": "从正面看，两手像是要合十。走到侧面，才看清右肘抵着膝，指尖微微分开。展签说，这双手原来捧着一支笙。",
+    "evidence_status": "现场照片、展签与馆藏记录",
+    "source_urls": [
+      "https://www.slam.org/collection/objects/3910/"
+    ],
+    "favorite": null,
+    "personal_observation": null,
+    "main_photo": 3266,
+    "photos": [
+      {
+        "number": 3266,
+        "original_filename": "j64-sho-1-960-7d5f9c3c733e.webp",
+        "sha256": "7d5f9c3c733ea92e40deff3956dfa37d34da57f3a40326443e94ed6030254158",
+        "width": 960,
+        "height": 1280,
+        "role": "artwork",
+        "path": "museum-notes/japanese-buddhist-sculpture/images/slam-2026/j64-sho-1-960-7d5f9c3c733e.webp",
+        "record_ids": [
+          "j64"
+        ]
+      },
+      {
+        "number": 3267,
+        "original_filename": "j64-sho-2-960-477a319e31d6.webp",
+        "sha256": "477a319e31d6f186a621ae95b3f020a4ec03838ed08cbb5ecfe926d93f658322",
+        "width": 960,
+        "height": 1280,
+        "role": "artwork",
+        "path": "museum-notes/japanese-buddhist-sculpture/images/slam-2026/j64-sho-2-960-477a319e31d6.webp",
+        "record_ids": [
+          "j64"
+        ]
+      },
+      {
+        "number": 3268,
+        "original_filename": "j64-sho-3-960-ead7d6972b87.webp",
+        "sha256": "ead7d6972b87969c2088226f9de82f13b515fa0d8cc6d372f551509b9c5503d0",
+        "width": 960,
+        "height": 1280,
+        "role": "artwork",
+        "path": "museum-notes/japanese-buddhist-sculpture/images/slam-2026/j64-sho-3-960-ead7d6972b87.webp",
+        "record_ids": [
+          "j64"
+        ]
+      }
+    ],
+    "labels": [
+      {
+        "number": 3269,
+        "original_filename": "j64-sho-4-1702-ec3f3cf19341.webp",
+        "sha256": "ec3f3cf193413a27be1c588c6ee8640d55543a6e120cf0a4058404365d7941df",
+        "width": 1702,
+        "height": 1276,
+        "role": "label",
+        "path": "museum-notes/japanese-buddhist-sculpture/images/slam-2026/j64-sho-4-1702-ec3f3cf19341.webp",
+        "record_ids": [
+          "j64"
+        ]
+      }
+    ],
+    "cover_photo_path": "museum-notes/japanese-buddhist-sculpture/images/slam-2026/j64-sho-1-960-7d5f9c3c733e.webp",
+    "artist": "作者不详",
+    "ownership_note": "馆方馆藏记录",
+    "date_precision": "世纪断代",
+    "materials_summary": "木、黑漆、残存贴金",
+    "viewing_museum_id": "SLAM",
+    "viewing_evidence": "2026年12月15日亲见记录与现场展签",
+    "personal_highlight": false,
+    "curatorial_addition": false,
+    "selection_role": "完整索引",
+    "visit_date": "2026-12-15",
+    "route": "/japanese-buddhist-sculpture/j64/",
+    "reading_depth": "catalogue",
+    "subject_tags": [
+      "音声菩萨",
+      "笙",
+      "奏乐",
+      "阿弥陀",
+      "来迎"
+    ],
+    "is_wood_figure": true,
+    "material_group": "wood_and_mixed_materials",
+    "work_count_unit": "档案条目",
+    "is_comparison_only": false,
+    "is_ritual_object": false,
+    "research_date": "2026-12-15",
+    "publish_title": "音声菩萨坐像",
+    "timeline_enabled": true,
+    "url_slug": "j64",
+    "chapter_id": "pureland",
+    "short_title": "圣路易斯·音声菩萨坐像",
+    "date_short": "平安 · 12世纪",
+    "date_note": "",
+    "evidence_notes": [],
+    "dimensions": [
+      {
+        "scope": "整体",
+        "height_cm": 26,
+        "width_cm": 16.2,
+        "depth_cm": 14,
+        "display": "26 × 16.2 × 14 厘米",
+        "source": "S-SLAM-3910"
+      }
+    ]
+  },
+  {
+    "id": "j65",
+    "title_zh": "阿弥陀如来立像",
+    "museum_code": "SLAM",
+    "collection_museum": "圣路易斯美术馆",
+    "viewing_museum": "圣路易斯美术馆",
+    "date_display": "日本 · 镰仓时代，13世纪中叶",
+    "year_start": 1233,
+    "year_end": 1266,
+    "period_bucket": "12世纪末—14世纪",
+    "category": "如来",
+    "accession": "132:1966",
+    "photo_numbers": [
+      3270,
+      3271,
+      3272
+    ],
+    "label_numbers": [
+      3273
+    ],
+    "notes": "金色在脸上还连成一片，到了腹前，却只在一道道衣褶里亮起来。侧过来看，左手伸出袖口，指尖正朝着人。",
+    "evidence_status": "现场照片、展签与馆藏记录",
+    "source_urls": [
+      "https://www.slam.org/collection/objects/5634/"
+    ],
+    "favorite": null,
+    "personal_observation": null,
+    "main_photo": 3270,
+    "photos": [
+      {
+        "number": 3270,
+        "original_filename": "j65-amida-1-1280-aa5269b2ceb9.webp",
+        "sha256": "aa5269b2ceb9e2d9624fbc519e0fb9a3599fc0a172412e904bba0df1bae03432",
+        "width": 1280,
+        "height": 1707,
+        "role": "artwork",
+        "path": "museum-notes/japanese-buddhist-sculpture/images/slam-2026/j65-amida-1-1280-aa5269b2ceb9.webp",
+        "record_ids": [
+          "j65"
+        ]
+      },
+      {
+        "number": 3271,
+        "original_filename": "j65-amida-2-1280-f3fb8bf54fd0.webp",
+        "sha256": "f3fb8bf54fd09722a8da4a79e35de5d4ecd6d2fb968e7833d84322212813ca4a",
+        "width": 1280,
+        "height": 1707,
+        "role": "artwork",
+        "path": "museum-notes/japanese-buddhist-sculpture/images/slam-2026/j65-amida-2-1280-f3fb8bf54fd0.webp",
+        "record_ids": [
+          "j65"
+        ]
+      },
+      {
+        "number": 3272,
+        "original_filename": "j65-amida-3-1280-42e6c642fdc1.webp",
+        "sha256": "42e6c642fdc1987003274ed891d536e2effaa47232502e41f76ac192cfe712ca",
+        "width": 1280,
+        "height": 1707,
+        "role": "artwork",
+        "path": "museum-notes/japanese-buddhist-sculpture/images/slam-2026/j65-amida-3-1280-42e6c642fdc1.webp",
+        "record_ids": [
+          "j65"
+        ]
+      }
+    ],
+    "labels": [
+      {
+        "number": 3273,
+        "original_filename": "j65-amida-4-1702-5571b1d64148.webp",
+        "sha256": "5571b1d64148c8b78ad21b5ef6fc959de7136c2e59552c40574f5b1f8f73028b",
+        "width": 1702,
+        "height": 1276,
+        "role": "label",
+        "path": "museum-notes/japanese-buddhist-sculpture/images/slam-2026/j65-amida-4-1702-5571b1d64148.webp",
+        "record_ids": [
+          "j65"
+        ]
+      }
+    ],
+    "cover_photo_path": "museum-notes/japanese-buddhist-sculpture/images/slam-2026/j65-amida-1-1280-aa5269b2ceb9.webp",
+    "artist": "作者不详",
+    "ownership_note": "馆方馆藏记录",
+    "date_precision": "世纪内约段",
+    "materials_summary": "木、金泥、漆、贴金、水晶玉眼",
+    "viewing_museum_id": "SLAM",
+    "viewing_evidence": "2026年12月15日亲见记录与现场展签",
+    "personal_highlight": false,
+    "curatorial_addition": false,
+    "selection_role": "完整索引",
+    "visit_date": "2026-12-15",
+    "route": "/japanese-buddhist-sculpture/j65/",
+    "reading_depth": "catalogue",
+    "subject_tags": [
+      "阿弥陀",
+      "来迎",
+      "玉眼",
+      "净土"
+    ],
+    "is_wood_figure": true,
+    "material_group": "wood_and_mixed_materials",
+    "work_count_unit": "档案条目",
+    "is_comparison_only": false,
+    "is_ritual_object": false,
+    "research_date": "2026-12-15",
+    "publish_title": "阿弥陀如来立像",
+    "timeline_enabled": true,
+    "url_slug": "j65",
+    "chapter_id": "pureland",
+    "short_title": "圣路易斯·阿弥陀如来立像",
+    "date_short": "镰仓 · 13世纪中叶",
+    "date_note": "",
+    "evidence_notes": [],
+    "dimensions": [
+      {
+        "scope": "含台座",
+        "height_cm": 112.7,
+        "width_cm": 50.8,
+        "depth_cm": 50.8,
+        "display": "含台座 112.7 × 50.8 × 50.8 厘米",
+        "source": "S-SLAM-5634"
+      }
+    ]
+  },
+  {
+    "id": "j66",
+    "title_zh": "不动明王立像",
+    "museum_code": "SLAM",
+    "collection_museum": "圣路易斯美术馆",
+    "viewing_museum": "圣路易斯美术馆",
+    "date_display": "日本 · 镰仓时代，13世纪初",
+    "year_start": 1200,
+    "year_end": 1232,
+    "period_bucket": "12世纪末—14世纪",
+    "category": "明王",
+    "accession": "100:1972",
+    "photo_numbers": [
+      3274
+    ],
+    "label_numbers": [
+      3275
+    ],
+    "notes": "通身深暗，最亮的是直望过来的一双眼睛。再看两手，一高一低，掌中已经空了，拳头依旧攥得很紧。",
+    "evidence_status": "现场照片、展签与馆藏记录",
+    "source_urls": [
+      "https://www.slam.org/collection/objects/6718/"
+    ],
+    "favorite": null,
+    "personal_observation": null,
+    "main_photo": 3274,
+    "photos": [
+      {
+        "number": 3274,
+        "original_filename": "j66-fudo-1-960-34316bf57c5c.webp",
+        "sha256": "34316bf57c5cc734383cc3ef1f5f085ee66faae3917a7f54f70588427efd60df",
+        "width": 960,
+        "height": 1280,
+        "role": "artwork",
+        "path": "museum-notes/japanese-buddhist-sculpture/images/slam-2026/j66-fudo-1-960-34316bf57c5c.webp",
+        "record_ids": [
+          "j66"
+        ]
+      }
+    ],
+    "labels": [
+      {
+        "number": 3275,
+        "original_filename": "j66-fudo-2-1702-78ff8c79b1a2.webp",
+        "sha256": "78ff8c79b1a2b466d90a808611c2bf1e4e24566c8e59042904e3cab8c13f44c1",
+        "width": 1702,
+        "height": 1276,
+        "role": "label",
+        "path": "museum-notes/japanese-buddhist-sculpture/images/slam-2026/j66-fudo-2-1702-78ff8c79b1a2.webp",
+        "record_ids": [
+          "j66"
+        ]
+      }
+    ],
+    "cover_photo_path": "museum-notes/japanese-buddhist-sculpture/images/slam-2026/j66-fudo-1-960-34316bf57c5c.webp",
+    "artist": "作者不详",
+    "ownership_note": "馆方馆藏记录",
+    "date_precision": "世纪内约段",
+    "materials_summary": "木、漆、金饰、水晶玉眼",
+    "viewing_museum_id": "SLAM",
+    "viewing_evidence": "2026年12月15日亲见记录与现场展签",
+    "personal_highlight": false,
+    "curatorial_addition": false,
+    "selection_role": "完整索引",
+    "visit_date": "2026-12-15",
+    "route": "/japanese-buddhist-sculpture/j66/",
+    "reading_depth": "catalogue",
+    "subject_tags": [
+      "不动明王",
+      "京都",
+      "玉眼",
+      "密教"
+    ],
+    "is_wood_figure": true,
+    "material_group": "wood_and_mixed_materials",
+    "work_count_unit": "档案条目",
+    "is_comparison_only": false,
+    "is_ritual_object": false,
+    "research_date": "2026-12-15",
+    "publish_title": "不动明王立像",
+    "timeline_enabled": true,
+    "url_slug": "j66",
+    "chapter_id": "wrath",
+    "short_title": "圣路易斯·不动明王立像",
+    "date_short": "镰仓 · 13世纪初",
+    "date_note": "",
+    "evidence_notes": [],
+    "dimensions": [
+      {
+        "scope": "整体",
+        "height_cm": 60.3,
+        "width_cm": 22.9,
+        "depth_cm": 16.2,
+        "display": "60.3 × 22.9 × 16.2 厘米",
+        "source": "S-SLAM-6718"
+      }
+    ]
+  },
+  {
+    "id": "j67",
+    "title_zh": "制多迦童子坐像",
+    "museum_code": "SLAM",
+    "collection_museum": "圣路易斯美术馆",
+    "viewing_museum": "圣路易斯美术馆",
+    "date_display": "日本 · 镰仓时代，13世纪",
+    "year_start": 1200,
+    "year_end": 1299,
+    "period_bucket": "12世纪末—14世纪",
+    "category": "童子／胁侍",
+    "accession": "14:1960",
+    "photo_numbers": [
+      3276
+    ],
+    "label_numbers": [
+      3277
+    ],
+    "notes": "眉头拧得很紧，嘴也张开了，偏偏两只小脚在云头交叠着，一只脚还探出了衣摆。那点孩子气藏也藏不住。",
+    "evidence_status": "现场照片、展签与馆藏记录",
+    "source_urls": [
+      "https://www.slam.org/collection/objects/4023/"
+    ],
+    "favorite": null,
+    "personal_observation": null,
+    "main_photo": 3276,
+    "photos": [
+      {
+        "number": 3276,
+        "original_filename": "j67-seitaka-1-1024-f505c95ceb87.webp",
+        "sha256": "f505c95ceb87482a49627546f620e7c2d992e37ebb6a6b08109ffe31675e2a40",
+        "width": 1024,
+        "height": 1366,
+        "role": "artwork",
+        "path": "museum-notes/japanese-buddhist-sculpture/images/slam-2026/j67-seitaka-1-1024-f505c95ceb87.webp",
+        "record_ids": [
+          "j67"
+        ]
+      }
+    ],
+    "labels": [
+      {
+        "number": 3277,
+        "original_filename": "j67-seitaka-2-1702-f4ab63167012.webp",
+        "sha256": "f4ab631670125d04c2ed59c2fa7f10835d2326f064e4ea284c7237a31904bbef",
+        "width": 1702,
+        "height": 1276,
+        "role": "label",
+        "path": "museum-notes/japanese-buddhist-sculpture/images/slam-2026/j67-seitaka-2-1702-f4ab63167012.webp",
+        "record_ids": [
+          "j67"
+        ]
+      }
+    ],
+    "cover_photo_path": "museum-notes/japanese-buddhist-sculpture/images/slam-2026/j67-seitaka-1-1024-f505c95ceb87.webp",
+    "artist": "作者不详",
+    "ownership_note": "馆方馆藏记录",
+    "date_precision": "世纪断代",
+    "materials_summary": "木、彩绘、截金、水晶玉眼",
+    "viewing_museum_id": "SLAM",
+    "viewing_evidence": "2026年12月15日亲见记录与现场展签",
+    "personal_highlight": false,
+    "curatorial_addition": false,
+    "selection_role": "完整索引",
+    "visit_date": "2026-12-15",
+    "route": "/japanese-buddhist-sculpture/j67/",
+    "reading_depth": "catalogue",
+    "subject_tags": [
+      "制多迦",
+      "不动明王",
+      "童子",
+      "云座"
+    ],
+    "is_wood_figure": true,
+    "material_group": "wood_and_mixed_materials",
+    "work_count_unit": "档案条目",
+    "is_comparison_only": false,
+    "is_ritual_object": false,
+    "research_date": "2026-12-15",
+    "publish_title": "制多迦童子坐像",
+    "timeline_enabled": true,
+    "url_slug": "j67",
+    "chapter_id": "wrath",
+    "short_title": "圣路易斯·制多迦童子坐像",
+    "date_short": "镰仓 · 13世纪",
+    "date_note": "",
+    "evidence_notes": [],
+    "dimensions": [
+      {
+        "scope": "整体",
+        "height_cm": 26,
+        "width_cm": 22.9,
+        "depth_cm": 17.8,
+        "display": "26 × 22.9 × 17.8 厘米",
+        "source": "S-SLAM-4023"
+      }
+    ]
   }
 ]

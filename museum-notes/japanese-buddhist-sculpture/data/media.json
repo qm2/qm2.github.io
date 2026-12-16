@@ -3872,5 +3872,397 @@
         "height": 1707
       }
     ]
+  },
+  "3264": {
+    "number": 3264,
+    "role": "artwork",
+    "variants": [
+      {
+        "url": "https://images.mertonmuseum.com/museum-notes/japanese-buddhist-sculpture/images/slam-2026/j63-goddess-1-400-003fd73ed49c.webp",
+        "width": 400,
+        "height": 533
+      },
+      {
+        "url": "https://images.mertonmuseum.com/museum-notes/japanese-buddhist-sculpture/images/slam-2026/j63-goddess-1-900-d5a8491ba40b.webp",
+        "width": 900,
+        "height": 1200
+      },
+      {
+        "url": "https://images.mertonmuseum.com/museum-notes/japanese-buddhist-sculpture/images/slam-2026/j63-goddess-1-1280-8e28ac961081.webp",
+        "width": 1280,
+        "height": 1707
+      }
+    ],
+    "original_url": "https://images.mertonmuseum.com/museum-notes/japanese-buddhist-sculpture/images/slam-2026/j63-goddess-1-1280-8e28ac961081.webp",
+    "original_filename": "j63-goddess-1-1280-8e28ac961081.webp",
+    "width": 1280,
+    "height": 1707,
+    "sha256": "8e28ac961081badeb9404be20ca67466d33db83f56fc369217274b1a7a59cd31",
+    "caption": "双膝与衣襟间的木纹",
+    "web_copy": true
+  },
+  "3265": {
+    "number": 3265,
+    "role": "label",
+    "variants": [
+      {
+        "url": "https://images.mertonmuseum.com/museum-notes/japanese-buddhist-sculpture/images/slam-2026/j63-goddess-2-400-1badaf3f6dc6.webp",
+        "width": 400,
+        "height": 300
+      },
+      {
+        "url": "https://images.mertonmuseum.com/museum-notes/japanese-buddhist-sculpture/images/slam-2026/j63-goddess-2-900-f5a5ab3081e5.webp",
+        "width": 900,
+        "height": 675
+      },
+      {
+        "url": "https://images.mertonmuseum.com/museum-notes/japanese-buddhist-sculpture/images/slam-2026/j63-goddess-2-1702-679c7e21edcf.webp",
+        "width": 1702,
+        "height": 1276
+      }
+    ],
+    "original_url": "https://images.mertonmuseum.com/museum-notes/japanese-buddhist-sculpture/images/slam-2026/j63-goddess-2-1702-679c7e21edcf.webp",
+    "original_filename": "j63-goddess-2-1702-679c7e21edcf.webp",
+    "width": 1702,
+    "height": 1276,
+    "sha256": "679c7e21edcfa3413d3724dd5f073a8e0d03591d6ce40d04e262792208c1b847",
+    "caption": "现场展签",
+    "web_copy": true
+  },
+  "3266": {
+    "number": 3266,
+    "role": "artwork",
+    "variants": [
+      {
+        "url": "https://images.mertonmuseum.com/museum-notes/japanese-buddhist-sculpture/images/slam-2026/j64-sho-1-400-5c98c85cd330.webp",
+        "width": 400,
+        "height": 533
+      },
+      {
+        "url": "https://images.mertonmuseum.com/museum-notes/japanese-buddhist-sculpture/images/slam-2026/j64-sho-1-900-9da725506e52.webp",
+        "width": 900,
+        "height": 1200
+      },
+      {
+        "url": "https://images.mertonmuseum.com/museum-notes/japanese-buddhist-sculpture/images/slam-2026/j64-sho-1-960-7d5f9c3c733e.webp",
+        "width": 960,
+        "height": 1280
+      }
+    ],
+    "original_url": "https://images.mertonmuseum.com/museum-notes/japanese-buddhist-sculpture/images/slam-2026/j64-sho-1-960-7d5f9c3c733e.webp",
+    "original_filename": "j64-sho-1-960-7d5f9c3c733e.webp",
+    "width": 960,
+    "height": 1280,
+    "sha256": "7d5f9c3c733ea92e40deff3956dfa37d34da57f3a40326443e94ed6030254158",
+    "caption": "侧面 · 唇与指尖之间",
+    "web_copy": true
+  },
+  "3267": {
+    "number": 3267,
+    "role": "artwork",
+    "variants": [
+      {
+        "url": "https://images.mertonmuseum.com/museum-notes/japanese-buddhist-sculpture/images/slam-2026/j64-sho-2-400-c2b43d60f54d.webp",
+        "width": 400,
+        "height": 533
+      },
+      {
+        "url": "https://images.mertonmuseum.com/museum-notes/japanese-buddhist-sculpture/images/slam-2026/j64-sho-2-900-57d5f8e6a50e.webp",
+        "width": 900,
+        "height": 1200
+      },
+      {
+        "url": "https://images.mertonmuseum.com/museum-notes/japanese-buddhist-sculpture/images/slam-2026/j64-sho-2-960-477a319e31d6.webp",
+        "width": 960,
+        "height": 1280
+      }
+    ],
+    "original_url": "https://images.mertonmuseum.com/museum-notes/japanese-buddhist-sculpture/images/slam-2026/j64-sho-2-960-477a319e31d6.webp",
+    "original_filename": "j64-sho-2-960-477a319e31d6.webp",
+    "width": 960,
+    "height": 1280,
+    "sha256": "477a319e31d6f186a621ae95b3f020a4ec03838ed08cbb5ecfe926d93f658322",
+    "caption": "正面 · 右肘支在膝头",
+    "web_copy": true
+  },
+  "3268": {
+    "number": 3268,
+    "role": "artwork",
+    "variants": [
+      {
+        "url": "https://images.mertonmuseum.com/museum-notes/japanese-buddhist-sculpture/images/slam-2026/j64-sho-3-400-90e45528a3b5.webp",
+        "width": 400,
+        "height": 533
+      },
+      {
+        "url": "https://images.mertonmuseum.com/museum-notes/japanese-buddhist-sculpture/images/slam-2026/j64-sho-3-900-2b60d85ab468.webp",
+        "width": 900,
+        "height": 1200
+      },
+      {
+        "url": "https://images.mertonmuseum.com/museum-notes/japanese-buddhist-sculpture/images/slam-2026/j64-sho-3-960-ead7d6972b87.webp",
+        "width": 960,
+        "height": 1280
+      }
+    ],
+    "original_url": "https://images.mertonmuseum.com/museum-notes/japanese-buddhist-sculpture/images/slam-2026/j64-sho-3-960-ead7d6972b87.webp",
+    "original_filename": "j64-sho-3-960-ead7d6972b87.webp",
+    "width": 960,
+    "height": 1280,
+    "sha256": "ead7d6972b87969c2088226f9de82f13b515fa0d8cc6d372f551509b9c5503d0",
+    "caption": "斜侧面 · 双手间的空隙",
+    "web_copy": true
+  },
+  "3269": {
+    "number": 3269,
+    "role": "label",
+    "variants": [
+      {
+        "url": "https://images.mertonmuseum.com/museum-notes/japanese-buddhist-sculpture/images/slam-2026/j64-sho-4-400-36f6e753f8d6.webp",
+        "width": 400,
+        "height": 300
+      },
+      {
+        "url": "https://images.mertonmuseum.com/museum-notes/japanese-buddhist-sculpture/images/slam-2026/j64-sho-4-900-65d90b712314.webp",
+        "width": 900,
+        "height": 675
+      },
+      {
+        "url": "https://images.mertonmuseum.com/museum-notes/japanese-buddhist-sculpture/images/slam-2026/j64-sho-4-1702-ec3f3cf19341.webp",
+        "width": 1702,
+        "height": 1276
+      }
+    ],
+    "original_url": "https://images.mertonmuseum.com/museum-notes/japanese-buddhist-sculpture/images/slam-2026/j64-sho-4-1702-ec3f3cf19341.webp",
+    "original_filename": "j64-sho-4-1702-ec3f3cf19341.webp",
+    "width": 1702,
+    "height": 1276,
+    "sha256": "ec3f3cf193413a27be1c588c6ee8640d55543a6e120cf0a4058404365d7941df",
+    "caption": "现场展签",
+    "web_copy": true
+  },
+  "3270": {
+    "number": 3270,
+    "role": "artwork",
+    "variants": [
+      {
+        "url": "https://images.mertonmuseum.com/museum-notes/japanese-buddhist-sculpture/images/slam-2026/j65-amida-1-400-44ce823b9f8c.webp",
+        "width": 400,
+        "height": 533
+      },
+      {
+        "url": "https://images.mertonmuseum.com/museum-notes/japanese-buddhist-sculpture/images/slam-2026/j65-amida-1-900-0147efe60a79.webp",
+        "width": 900,
+        "height": 1200
+      },
+      {
+        "url": "https://images.mertonmuseum.com/museum-notes/japanese-buddhist-sculpture/images/slam-2026/j65-amida-1-1280-aa5269b2ceb9.webp",
+        "width": 1280,
+        "height": 1707
+      }
+    ],
+    "original_url": "https://images.mertonmuseum.com/museum-notes/japanese-buddhist-sculpture/images/slam-2026/j65-amida-1-1280-aa5269b2ceb9.webp",
+    "original_filename": "j65-amida-1-1280-aa5269b2ceb9.webp",
+    "width": 1280,
+    "height": 1707,
+    "sha256": "aa5269b2ceb9e2d9624fbc519e0fb9a3599fc0a172412e904bba0df1bae03432",
+    "caption": "正面 · 莲座与八角台座",
+    "web_copy": true
+  },
+  "3271": {
+    "number": 3271,
+    "role": "artwork",
+    "variants": [
+      {
+        "url": "https://images.mertonmuseum.com/museum-notes/japanese-buddhist-sculpture/images/slam-2026/j65-amida-2-400-a89486a24cd7.webp",
+        "width": 400,
+        "height": 533
+      },
+      {
+        "url": "https://images.mertonmuseum.com/museum-notes/japanese-buddhist-sculpture/images/slam-2026/j65-amida-2-900-872f3c3a8de2.webp",
+        "width": 900,
+        "height": 1200
+      },
+      {
+        "url": "https://images.mertonmuseum.com/museum-notes/japanese-buddhist-sculpture/images/slam-2026/j65-amida-2-1280-f3fb8bf54fd0.webp",
+        "width": 1280,
+        "height": 1707
+      }
+    ],
+    "original_url": "https://images.mertonmuseum.com/museum-notes/japanese-buddhist-sculpture/images/slam-2026/j65-amida-2-1280-f3fb8bf54fd0.webp",
+    "original_filename": "j65-amida-2-1280-f3fb8bf54fd0.webp",
+    "width": 1280,
+    "height": 1707,
+    "sha256": "f3fb8bf54fd09722a8da4a79e35de5d4ecd6d2fb968e7833d84322212813ca4a",
+    "caption": "近看玉眼、右手与腹前的衣褶",
+    "web_copy": true
+  },
+  "3272": {
+    "number": 3272,
+    "role": "artwork",
+    "variants": [
+      {
+        "url": "https://images.mertonmuseum.com/museum-notes/japanese-buddhist-sculpture/images/slam-2026/j65-amida-3-400-ebfc3882b740.webp",
+        "width": 400,
+        "height": 533
+      },
+      {
+        "url": "https://images.mertonmuseum.com/museum-notes/japanese-buddhist-sculpture/images/slam-2026/j65-amida-3-900-79c97660d311.webp",
+        "width": 900,
+        "height": 1200
+      },
+      {
+        "url": "https://images.mertonmuseum.com/museum-notes/japanese-buddhist-sculpture/images/slam-2026/j65-amida-3-1280-42e6c642fdc1.webp",
+        "width": 1280,
+        "height": 1707
+      }
+    ],
+    "original_url": "https://images.mertonmuseum.com/museum-notes/japanese-buddhist-sculpture/images/slam-2026/j65-amida-3-1280-42e6c642fdc1.webp",
+    "original_filename": "j65-amida-3-1280-42e6c642fdc1.webp",
+    "width": 1280,
+    "height": 1707,
+    "sha256": "42e6c642fdc1987003274ed891d536e2effaa47232502e41f76ac192cfe712ca",
+    "caption": "斜侧面 · 垂下的左手",
+    "web_copy": true
+  },
+  "3273": {
+    "number": 3273,
+    "role": "label",
+    "variants": [
+      {
+        "url": "https://images.mertonmuseum.com/museum-notes/japanese-buddhist-sculpture/images/slam-2026/j65-amida-4-400-d997a84fd39f.webp",
+        "width": 400,
+        "height": 300
+      },
+      {
+        "url": "https://images.mertonmuseum.com/museum-notes/japanese-buddhist-sculpture/images/slam-2026/j65-amida-4-900-5ae2be299a1f.webp",
+        "width": 900,
+        "height": 675
+      },
+      {
+        "url": "https://images.mertonmuseum.com/museum-notes/japanese-buddhist-sculpture/images/slam-2026/j65-amida-4-1702-5571b1d64148.webp",
+        "width": 1702,
+        "height": 1276
+      }
+    ],
+    "original_url": "https://images.mertonmuseum.com/museum-notes/japanese-buddhist-sculpture/images/slam-2026/j65-amida-4-1702-5571b1d64148.webp",
+    "original_filename": "j65-amida-4-1702-5571b1d64148.webp",
+    "width": 1702,
+    "height": 1276,
+    "sha256": "5571b1d64148c8b78ad21b5ef6fc959de7136c2e59552c40574f5b1f8f73028b",
+    "caption": "现场展签",
+    "web_copy": true
+  },
+  "3274": {
+    "number": 3274,
+    "role": "artwork",
+    "variants": [
+      {
+        "url": "https://images.mertonmuseum.com/museum-notes/japanese-buddhist-sculpture/images/slam-2026/j66-fudo-1-400-9cb01457aada.webp",
+        "width": 400,
+        "height": 533
+      },
+      {
+        "url": "https://images.mertonmuseum.com/museum-notes/japanese-buddhist-sculpture/images/slam-2026/j66-fudo-1-900-aa81fb122a94.webp",
+        "width": 900,
+        "height": 1200
+      },
+      {
+        "url": "https://images.mertonmuseum.com/museum-notes/japanese-buddhist-sculpture/images/slam-2026/j66-fudo-1-960-34316bf57c5c.webp",
+        "width": 960,
+        "height": 1280
+      }
+    ],
+    "original_url": "https://images.mertonmuseum.com/museum-notes/japanese-buddhist-sculpture/images/slam-2026/j66-fudo-1-960-34316bf57c5c.webp",
+    "original_filename": "j66-fudo-1-960-34316bf57c5c.webp",
+    "width": 960,
+    "height": 1280,
+    "sha256": "34316bf57c5cc734383cc3ef1f5f085ee66faae3917a7f54f70588427efd60df",
+    "caption": "正面 · 玉眼与垂在左肩的发辫",
+    "web_copy": true
+  },
+  "3275": {
+    "number": 3275,
+    "role": "label",
+    "variants": [
+      {
+        "url": "https://images.mertonmuseum.com/museum-notes/japanese-buddhist-sculpture/images/slam-2026/j66-fudo-2-400-f5b052b2d7b3.webp",
+        "width": 400,
+        "height": 300
+      },
+      {
+        "url": "https://images.mertonmuseum.com/museum-notes/japanese-buddhist-sculpture/images/slam-2026/j66-fudo-2-900-7defa41a897e.webp",
+        "width": 900,
+        "height": 675
+      },
+      {
+        "url": "https://images.mertonmuseum.com/museum-notes/japanese-buddhist-sculpture/images/slam-2026/j66-fudo-2-1702-78ff8c79b1a2.webp",
+        "width": 1702,
+        "height": 1276
+      }
+    ],
+    "original_url": "https://images.mertonmuseum.com/museum-notes/japanese-buddhist-sculpture/images/slam-2026/j66-fudo-2-1702-78ff8c79b1a2.webp",
+    "original_filename": "j66-fudo-2-1702-78ff8c79b1a2.webp",
+    "width": 1702,
+    "height": 1276,
+    "sha256": "78ff8c79b1a2b466d90a808611c2bf1e4e24566c8e59042904e3cab8c13f44c1",
+    "caption": "现场展签",
+    "web_copy": true
+  },
+  "3276": {
+    "number": 3276,
+    "role": "artwork",
+    "variants": [
+      {
+        "url": "https://images.mertonmuseum.com/museum-notes/japanese-buddhist-sculpture/images/slam-2026/j67-seitaka-1-400-a00f01d179bd.webp",
+        "width": 400,
+        "height": 534
+      },
+      {
+        "url": "https://images.mertonmuseum.com/museum-notes/japanese-buddhist-sculpture/images/slam-2026/j67-seitaka-1-900-0e34aa170586.webp",
+        "width": 900,
+        "height": 1201
+      },
+      {
+        "url": "https://images.mertonmuseum.com/museum-notes/japanese-buddhist-sculpture/images/slam-2026/j67-seitaka-1-1024-f505c95ceb87.webp",
+        "width": 1024,
+        "height": 1366
+      }
+    ],
+    "original_url": "https://images.mertonmuseum.com/museum-notes/japanese-buddhist-sculpture/images/slam-2026/j67-seitaka-1-1024-f505c95ceb87.webp",
+    "original_filename": "j67-seitaka-1-1024-f505c95ceb87.webp",
+    "width": 1024,
+    "height": 1366,
+    "sha256": "f505c95ceb87482a49627546f620e7c2d992e37ebb6a6b08109ffe31675e2a40",
+    "caption": "正面 · 红肤、交叠的双脚与云座",
+    "web_copy": true
+  },
+  "3277": {
+    "number": 3277,
+    "role": "label",
+    "variants": [
+      {
+        "url": "https://images.mertonmuseum.com/museum-notes/japanese-buddhist-sculpture/images/slam-2026/j67-seitaka-2-400-fd1a833f2b5d.webp",
+        "width": 400,
+        "height": 300
+      },
+      {
+        "url": "https://images.mertonmuseum.com/museum-notes/japanese-buddhist-sculpture/images/slam-2026/j67-seitaka-2-900-9799a8d57b94.webp",
+        "width": 900,
+        "height": 675
+      },
+      {
+        "url": "https://images.mertonmuseum.com/museum-notes/japanese-buddhist-sculpture/images/slam-2026/j67-seitaka-2-1702-f4ab63167012.webp",
+        "width": 1702,
+        "height": 1276
+      }
+    ],
+    "original_url": "https://images.mertonmuseum.com/museum-notes/japanese-buddhist-sculpture/images/slam-2026/j67-seitaka-2-1702-f4ab63167012.webp",
+    "original_filename": "j67-seitaka-2-1702-f4ab63167012.webp",
+    "width": 1702,
+    "height": 1276,
+    "sha256": "f4ab631670125d04c2ed59c2fa7f10835d2326f064e4ea284c7237a31904bbef",
+    "caption": "现场展签",
+    "web_copy": true
   }
 }

@@ -5,3 +5,14 @@
 .gb-page h1{text-wrap:balance}.gb-page .rs-maps .gb-location-dot{fill:var(--ink);stroke:none;pointer-events:none}
 
 .gb-clean-title{max-width:850px;margin:30px 0 18px}.gb-clean-gallery{margin:30px 0}.gb-clean-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:32px}.gb-clean-card{min-width:0;padding-bottom:24px}.gb-clean-card .rs-photo{margin:0 auto 12px;width:min(100%,var(--photo-width));max-width:100%}.gb-clean-card .rs-photo img{max-height:570px;object-fit:contain}.gb-clean-card h3{font-size:22px;margin:10px 0 3px}.gb-clean-card p{margin:6px 0}.gb-clean-card summary,.gb-clean-fold summary{cursor:pointer;padding:14px 0;font-weight:500}.gb-clean-fold{border-top:1px solid var(--line);margin:12px 0}.gb-clean-fold .gb-clean-grid{padding-top:16px}@media(max-width:650px){.gb-clean-grid{grid-template-columns:1fr}}
+
+.gb-clean-card.compare-group{padding:0 0 16px;border:none;overflow-wrap:anywhere}
+.gb-portrait,.gb-portrait img{display:block;width:100%}
+.gb-portrait img{aspect-ratio:3/4;height:auto;object-fit:cover;background:#ebe7df}
+.gb-portrait img[width="1702"],.gb-portrait img[width="1707"],.gb-portrait img[width="1280"][height="960"]{object-fit:contain}
+.gb-clean-card .rs-bibliography{word-break:normal;overflow-wrap:anywhere;margin:14px 0;padding-left:1.6em}
+.gb-clean-card>details{border-top:1px solid var(--line);margin-top:16px}
+.gb-clean-card>details h4{font-size:18px;margin:22px 0 4px}
+.gb-clean-card details .rs-facts{margin:0 auto 20px;font-size:14px}
+.gb-end{padding-block:25px;border-top:1px solid var(--line)}
+@media(min-width:980px){.gb-clean-grid{grid-template-columns:repeat(3,minmax(0,1fr))}}

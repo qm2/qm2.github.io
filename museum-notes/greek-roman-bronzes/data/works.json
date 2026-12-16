@@ -869,5 +869,102 @@
     "theme": "身体与休息",
     "include_in_core_timeline": true,
     "primary_label": "2006"
+  },
+  {
+    "id": "b19",
+    "title_zh": "羊首青铜盔",
+    "title_original": "Helmet",
+    "accession": "282:1949.1",
+    "date_display": "公元前525–500年",
+    "date_start": -525,
+    "date_end": -500,
+    "type": "南意大利希腊古风时期 · 礼仪用盔（馆方推测）",
+    "photo_numbers": [
+      2007
+    ],
+    "label_numbers": [
+      2008
+    ],
+    "source_ids": [
+      "S34",
+      "S35"
+    ],
+    "identity_confidence": "high",
+    "visit_date": "2026-12-15",
+    "research_date": "2026-12-15",
+    "period": "Greek, South Italian, Archaic",
+    "dimensions": "49.2 × 32.4 × 17.1 厘米",
+    "priority": "core",
+    "label_evidence": "展签简记 282:1949。馆方现录 282:1949.1。",
+    "date_precision": "约略年代",
+    "museum_id": "slam",
+    "viewing_museum": "圣路易斯美术馆",
+    "viewing_city": "圣路易斯",
+    "collection": "圣路易斯美术馆",
+    "cover": "2007",
+    "photo_order": [
+      "2007"
+    ],
+    "label_photos": [
+      "2008"
+    ],
+    "material": "青铜，含象牙及金属补配",
+    "theme": "残件与幸存",
+    "include_in_core_timeline": true,
+    "primary_label": "2008",
+    "alternate_dates": [
+      {
+        "start": -510,
+        "end": -490,
+        "label": "Graells i Fabregat（2020）提出约公元前510–490年"
+      }
+    ]
+  },
+  {
+    "id": "b20",
+    "title_zh": "婴儿立像",
+    "title_original": "Infant",
+    "accession": "36:1926",
+    "date_display": "公元前1世纪中叶至公元1世纪中叶",
+    "date_start": -50,
+    "date_end": 50,
+    "type": "希腊化晚期或罗马帝国时期 · 圆雕",
+    "photo_numbers": [
+      2009,
+      2010,
+      2011
+    ],
+    "label_numbers": [
+      2012
+    ],
+    "source_ids": [
+      "S36",
+      "S37"
+    ],
+    "identity_confidence": "subject uncertain",
+    "visit_date": "2026-12-15",
+    "research_date": "2026-12-15",
+    "period": "Possibly Late Hellenistic or Roman Imperial",
+    "dimensions": "高 62.9 厘米",
+    "priority": "core",
+    "label_evidence": "展签以 Infant 为题，未确定神名。",
+    "date_precision": "约略年代",
+    "museum_id": "slam",
+    "viewing_museum": "圣路易斯美术馆",
+    "viewing_city": "圣路易斯",
+    "collection": "圣路易斯美术馆",
+    "cover": "2009",
+    "photo_order": [
+      "2009",
+      "2010",
+      "2011"
+    ],
+    "label_photos": [
+      "2012"
+    ],
+    "material": "青铜嵌银",
+    "theme": "身体与休息",
+    "include_in_core_timeline": true,
+    "primary_label": "2012"
   }
 ]
