@@ -1,20 +1,426 @@
 {
   "mode": "publish",
-  "batch_id": "061cf4ea7d2a46bf93afd8fe07b497dd",
+  "batch_id": "9299fbce98cb45d7ad5b9684be9f1d3d",
   "images": [
     {
-      "key": "museum-notes/buddhist-sculpture/images/slam-2026/110-1947-front-2c99523dfa81.webp",
-      "size": 187628,
-      "sha256": "2c99523dfa8192126b8a8f5e42f8917e09e5e285889137cac41d497150856b43",
+      "key": "museum-notes/japanese-buddhist-sculpture/images/slam-2026/j63-goddess-1-400-003fd73ed49c.webp",
+      "size": 18340,
+      "sha256": "003fd73ed49cf0c414cb57b964059667fdb4150ded7db68e59bd40aa50fd73ce",
       "content_type": "image/webp",
-      "blob": "09f7a6969a9e12cf2649208d89740bd2461c2e45"
+      "blob": "9236355390af876455c970b4078bae5616cb8cb1"
     },
     {
-      "key": "museum-notes/buddhist-sculpture/images/slam-2026/110-1947-gallery-07b2e6dc2059.webp",
-      "size": 80814,
-      "sha256": "07b2e6dc2059623a60a7db9fe0848be38e6166351dadba953c02408b878c1959",
+      "key": "museum-notes/japanese-buddhist-sculpture/images/slam-2026/j63-goddess-1-900-d5a8491ba40b.webp",
+      "size": 100832,
+      "sha256": "d5a8491ba40bf630bbc821561ea5d4e01d729d2ba9e008ec8a7b3884587d4097",
       "content_type": "image/webp",
-      "blob": "221db6e3f24d5bf4b460f0581f1758b1e0c22cf8"
+      "blob": "88c0486b6546267b1f46c141e596baf715b913d8"
+    },
+    {
+      "key": "museum-notes/japanese-buddhist-sculpture/images/slam-2026/j63-goddess-1-1280-8e28ac961081.webp",
+      "size": 208072,
+      "sha256": "8e28ac961081badeb9404be20ca67466d33db83f56fc369217274b1a7a59cd31",
+      "content_type": "image/webp",
+      "blob": "d6d2e00eb9d50bf1241c3db96ef61530f48287ec"
+    },
+    {
+      "key": "museum-notes/japanese-buddhist-sculpture/images/slam-2026/j63-goddess-2-400-1badaf3f6dc6.webp",
+      "size": 15396,
+      "sha256": "1badaf3f6dc62d07ddf138c16ec4e40ec5b3d587889b79d1411eb88b4515780b",
+      "content_type": "image/webp",
+      "blob": "86a9b040d963fc405e38091db292696ded067b69"
+    },
+    {
+      "key": "museum-notes/japanese-buddhist-sculpture/images/slam-2026/j63-goddess-2-900-f5a5ab3081e5.webp",
+      "size": 52130,
+      "sha256": "f5a5ab3081e56a556909986372977c3fb16ade5721e1eef1bb3aca8e7fdfa729",
+      "content_type": "image/webp",
+      "blob": "a45fa98d203c67420ae51fee55602220b740a274"
+    },
+    {
+      "key": "museum-notes/japanese-buddhist-sculpture/images/slam-2026/j63-goddess-2-1702-679c7e21edcf.webp",
+      "size": 130230,
+      "sha256": "679c7e21edcfa3413d3724dd5f073a8e0d03591d6ce40d04e262792208c1b847",
+      "content_type": "image/webp",
+      "blob": "fc2e7afa40f90b0682464c8d49b2a1f1396f3828"
+    },
+    {
+      "key": "museum-notes/japanese-buddhist-sculpture/images/slam-2026/j64-sho-1-400-5c98c85cd330.webp",
+      "size": 11066,
+      "sha256": "5c98c85cd330413a48bc4d33280f40cb45067364b5b039e722d078648ed11b75",
+      "content_type": "image/webp",
+      "blob": "2333a94ae224ad7a03eea978a841409ead1cba29"
+    },
+    {
+      "key": "museum-notes/japanese-buddhist-sculpture/images/slam-2026/j64-sho-1-900-9da725506e52.webp",
+      "size": 34092,
+      "sha256": "9da725506e527d813e71f6663a3d00950141ee86bda5e262218c545d87d926dc",
+      "content_type": "image/webp",
+      "blob": "fa1bb1919ab4b1e7e4bb588b251cd344653076d5"
+    },
+    {
+      "key": "museum-notes/japanese-buddhist-sculpture/images/slam-2026/j64-sho-1-960-7d5f9c3c733e.webp",
+      "size": 49428,
+      "sha256": "7d5f9c3c733ea92e40deff3956dfa37d34da57f3a40326443e94ed6030254158",
+      "content_type": "image/webp",
+      "blob": "1f3d8b60d7bc044f7f770dbc51d6098a64d7cd7d"
+    },
+    {
+      "key": "museum-notes/japanese-buddhist-sculpture/images/slam-2026/j64-sho-2-400-c2b43d60f54d.webp",
+      "size": 12934,
+      "sha256": "c2b43d60f54d344831827065feba9f13e8d19fa5e578cd52d708b035ca0c6441",
+      "content_type": "image/webp",
+      "blob": "1255c8c37bee230635bcd9bdf63c7468f32af7ae"
+    },
+    {
+      "key": "museum-notes/japanese-buddhist-sculpture/images/slam-2026/j64-sho-2-900-57d5f8e6a50e.webp",
+      "size": 52378,
+      "sha256": "57d5f8e6a50e281a5e7cefc8f21915a0a576f8015d6549767a132d9ecbbd8234",
+      "content_type": "image/webp",
+      "blob": "b0720fb71b23169243b503e974a8fc54214b7d99"
+    },
+    {
+      "key": "museum-notes/japanese-buddhist-sculpture/images/slam-2026/j64-sho-2-960-477a319e31d6.webp",
+      "size": 65052,
+      "sha256": "477a319e31d6f186a621ae95b3f020a4ec03838ed08cbb5ecfe926d93f658322",
+      "content_type": "image/webp",
+      "blob": "b44e7bfac5b12dcf1dc72dec6ccb3d1b2dab96e6"
+    },
+    {
+      "key": "museum-notes/japanese-buddhist-sculpture/images/slam-2026/j64-sho-3-400-90e45528a3b5.webp",
+      "size": 13740,
+      "sha256": "90e45528a3b516801cbafcf817b21feff37cdbe63a3c602c42450c2f7ed93e5b",
+      "content_type": "image/webp",
+      "blob": "7229ed6854350bd287d8c8dd91fade4b25f608ae"
+    },
+    {
+      "key": "museum-notes/japanese-buddhist-sculpture/images/slam-2026/j64-sho-3-900-2b60d85ab468.webp",
+      "size": 45314,
+      "sha256": "2b60d85ab4686a32f2da27a9ec764ddbc6428242cce5367f30f46f02ca8974c3",
+      "content_type": "image/webp",
+      "blob": "ed1cbc5a4707b6cc18bf60f53b46592bac44d626"
+    },
+    {
+      "key": "museum-notes/japanese-buddhist-sculpture/images/slam-2026/j64-sho-3-960-ead7d6972b87.webp",
+      "size": 64528,
+      "sha256": "ead7d6972b87969c2088226f9de82f13b515fa0d8cc6d372f551509b9c5503d0",
+      "content_type": "image/webp",
+      "blob": "d57fe72bf7f533a7918ba45ad90e778b7dcaa8f2"
+    },
+    {
+      "key": "museum-notes/japanese-buddhist-sculpture/images/slam-2026/j64-sho-4-400-36f6e753f8d6.webp",
+      "size": 15964,
+      "sha256": "36f6e753f8d61da15db2ae1b2b23ae3a2659cf2e71a3ded6046ce7f95a370b46",
+      "content_type": "image/webp",
+      "blob": "bbb8d4b3bfe90b1c1065f5f3aba67be93307c49b"
+    },
+    {
+      "key": "museum-notes/japanese-buddhist-sculpture/images/slam-2026/j64-sho-4-900-65d90b712314.webp",
+      "size": 54378,
+      "sha256": "65d90b712314c88f778078d2bdbfdacd0f8a2a823e723a76b37f6b28713a75a1",
+      "content_type": "image/webp",
+      "blob": "8bc9cdf777396ed0f9730742f37055cd02987887"
+    },
+    {
+      "key": "museum-notes/japanese-buddhist-sculpture/images/slam-2026/j64-sho-4-1702-ec3f3cf19341.webp",
+      "size": 138318,
+      "sha256": "ec3f3cf193413a27be1c588c6ee8640d55543a6e120cf0a4058404365d7941df",
+      "content_type": "image/webp",
+      "blob": "fbfb63936fdb2aa19066e50a3d7103bd706b36cd"
+    },
+    {
+      "key": "museum-notes/japanese-buddhist-sculpture/images/slam-2026/j65-amida-1-400-44ce823b9f8c.webp",
+      "size": 15388,
+      "sha256": "44ce823b9f8c57968c0f3ce08f79e35c34f7546b35da4611840a44235721d3ec",
+      "content_type": "image/webp",
+      "blob": "904b53b21dfc19e7c387f0a9bfa34565a825f7c6"
+    },
+    {
+      "key": "museum-notes/japanese-buddhist-sculpture/images/slam-2026/j65-amida-1-900-0147efe60a79.webp",
+      "size": 50530,
+      "sha256": "0147efe60a7929ce666c71f00868390eb199f6ac47798a914a8c77626d7219c3",
+      "content_type": "image/webp",
+      "blob": "3920af0fa5e1b28953367b2c2ee8ab44cc933e07"
+    },
+    {
+      "key": "museum-notes/japanese-buddhist-sculpture/images/slam-2026/j65-amida-1-1280-aa5269b2ceb9.webp",
+      "size": 105402,
+      "sha256": "aa5269b2ceb9e2d9624fbc519e0fb9a3599fc0a172412e904bba0df1bae03432",
+      "content_type": "image/webp",
+      "blob": "78a6049b1430e4d6152e6ea3058374263185b0a8"
+    },
+    {
+      "key": "museum-notes/japanese-buddhist-sculpture/images/slam-2026/j65-amida-2-400-a89486a24cd7.webp",
+      "size": 21294,
+      "sha256": "a89486a24cd7845ef18258f0c0bd7a65ca8f5520a96f1cb926e25dfe8fd36927",
+      "content_type": "image/webp",
+      "blob": "cf0289975f29c8046619c20e8f16f1dbbabaffc0"
+    },
+    {
+      "key": "museum-notes/japanese-buddhist-sculpture/images/slam-2026/j65-amida-2-900-872f3c3a8de2.webp",
+      "size": 86436,
+      "sha256": "872f3c3a8de2ab4577193221283f8b935ef0488977832a93de41ca4053c0e05c",
+      "content_type": "image/webp",
+      "blob": "f32b5df356343a091ae70d40544cfb6c926f89d4"
+    },
+    {
+      "key": "museum-notes/japanese-buddhist-sculpture/images/slam-2026/j65-amida-2-1280-f3fb8bf54fd0.webp",
+      "size": 175008,
+      "sha256": "f3fb8bf54fd09722a8da4a79e35de5d4ecd6d2fb968e7833d84322212813ca4a",
+      "content_type": "image/webp",
+      "blob": "fb9ea3fc574321324496ac333a95b92fde7f112d"
+    },
+    {
+      "key": "museum-notes/japanese-buddhist-sculpture/images/slam-2026/j65-amida-3-400-ebfc3882b740.webp",
+      "size": 19466,
+      "sha256": "ebfc3882b74070e98946bcfc50f0f0dce725e00cb2b0e86f96e52f67c770fff2",
+      "content_type": "image/webp",
+      "blob": "8f8058df9b33a615501e12c61f66e2f9e9b3f9a0"
+    },
+    {
+      "key": "museum-notes/japanese-buddhist-sculpture/images/slam-2026/j65-amida-3-900-79c97660d311.webp",
+      "size": 74440,
+      "sha256": "79c97660d311f7afd53301664be97a74520233182f12d4dc57b82b9a8c1224a2",
+      "content_type": "image/webp",
+      "blob": "5a9330a74813559352e8183c9768a95347909bba"
+    },
+    {
+      "key": "museum-notes/japanese-buddhist-sculpture/images/slam-2026/j65-amida-3-1280-42e6c642fdc1.webp",
+      "size": 147138,
+      "sha256": "42e6c642fdc1987003274ed891d536e2effaa47232502e41f76ac192cfe712ca",
+      "content_type": "image/webp",
+      "blob": "98b8e9932ce182910c9bb3dc76e2e3c72b1ef619"
+    },
+    {
+      "key": "museum-notes/japanese-buddhist-sculpture/images/slam-2026/j65-amida-4-400-d997a84fd39f.webp",
+      "size": 15348,
+      "sha256": "d997a84fd39ff7ec5557ef84bf6893ef2e1b20671e313158ec97b514d0d671fe",
+      "content_type": "image/webp",
+      "blob": "be552959230685dfe96373e1a951082ff31d893e"
+    },
+    {
+      "key": "museum-notes/japanese-buddhist-sculpture/images/slam-2026/j65-amida-4-900-5ae2be299a1f.webp",
+      "size": 54642,
+      "sha256": "5ae2be299a1f09c768383fa023b3aa2f01ba71b9cdd5bebd623ceb17befd0871",
+      "content_type": "image/webp",
+      "blob": "14c2db2faea0690556e8040f620d404fe9693461"
+    },
+    {
+      "key": "museum-notes/japanese-buddhist-sculpture/images/slam-2026/j65-amida-4-1702-5571b1d64148.webp",
+      "size": 153620,
+      "sha256": "5571b1d64148c8b78ad21b5ef6fc959de7136c2e59552c40574f5b1f8f73028b",
+      "content_type": "image/webp",
+      "blob": "3db27f854953e6d5142fc2eb746aaeb900014fb0"
+    },
+    {
+      "key": "museum-notes/japanese-buddhist-sculpture/images/slam-2026/j66-fudo-1-400-9cb01457aada.webp",
+      "size": 10780,
+      "sha256": "9cb01457aada5617dada72a49a424dd251e5a290570e1fa1b45ae6360044a293",
+      "content_type": "image/webp",
+      "blob": "1d924a0384459b5fa21293890b14728edc2a53f9"
+    },
+    {
+      "key": "museum-notes/japanese-buddhist-sculpture/images/slam-2026/j66-fudo-1-900-aa81fb122a94.webp",
+      "size": 34418,
+      "sha256": "aa81fb122a9444b8072c256cadcd4d60dbb73c47ac748c5537b0cef1817246ae",
+      "content_type": "image/webp",
+      "blob": "a5d1e1dd6be8a527295f69af8dce708f3f9b776b"
+    },
+    {
+      "key": "museum-notes/japanese-buddhist-sculpture/images/slam-2026/j66-fudo-1-960-34316bf57c5c.webp",
+      "size": 46130,
+      "sha256": "34316bf57c5cc734383cc3ef1f5f085ee66faae3917a7f54f70588427efd60df",
+      "content_type": "image/webp",
+      "blob": "1df4e52dec8cb016c17f3485ec5f735be7419655"
+    },
+    {
+      "key": "museum-notes/japanese-buddhist-sculpture/images/slam-2026/j66-fudo-2-400-f5b052b2d7b3.webp",
+      "size": 14622,
+      "sha256": "f5b052b2d7b300952e650465fd7e0324d92348ec8bf06d8dce86bb6e0c2060ee",
+      "content_type": "image/webp",
+      "blob": "1b86a6686cf519cabf361e01b83c68a9b6da24c6"
+    },
+    {
+      "key": "museum-notes/japanese-buddhist-sculpture/images/slam-2026/j66-fudo-2-900-7defa41a897e.webp",
+      "size": 49574,
+      "sha256": "7defa41a897eaf3d9b736071ce144c8899511fe7c11211703da727998de3b24c",
+      "content_type": "image/webp",
+      "blob": "232cc9f14331918d85e78aa20894d99dfd1c2e69"
+    },
+    {
+      "key": "museum-notes/japanese-buddhist-sculpture/images/slam-2026/j66-fudo-2-1702-78ff8c79b1a2.webp",
+      "size": 128928,
+      "sha256": "78ff8c79b1a2b466d90a808611c2bf1e4e24566c8e59042904e3cab8c13f44c1",
+      "content_type": "image/webp",
+      "blob": "bc46f4c7b556b1df8e957021830f8301773403c8"
+    },
+    {
+      "key": "museum-notes/japanese-buddhist-sculpture/images/slam-2026/j67-seitaka-1-400-a00f01d179bd.webp",
+      "size": 19264,
+      "sha256": "a00f01d179bd78b7743ebc4dc39c4704a86233368beb651968e3b375c0fc6aa5",
+      "content_type": "image/webp",
+      "blob": "475113c3ed91b808b6c00f248598521f4f698a73"
+    },
+    {
+      "key": "museum-notes/japanese-buddhist-sculpture/images/slam-2026/j67-seitaka-1-900-0e34aa170586.webp",
+      "size": 80948,
+      "sha256": "0e34aa170586207c90cd9a84c3e263c0b6a823b5758a7982dc54907bb33343db",
+      "content_type": "image/webp",
+      "blob": "b9cbd9f5e0a7d7a18d51682a75a67f2b1fb97e97"
+    },
+    {
+      "key": "museum-notes/japanese-buddhist-sculpture/images/slam-2026/j67-seitaka-1-1024-f505c95ceb87.webp",
+      "size": 108844,
+      "sha256": "f505c95ceb87482a49627546f620e7c2d992e37ebb6a6b08109ffe31675e2a40",
+      "content_type": "image/webp",
+      "blob": "0f7f679e2d33143b9939cec55064e20febbe4295"
+    },
+    {
+      "key": "museum-notes/japanese-buddhist-sculpture/images/slam-2026/j67-seitaka-2-400-fd1a833f2b5d.webp",
+      "size": 12602,
+      "sha256": "fd1a833f2b5d15357a040cc1c8b6dbfed86f1b1d514f345d986bd0002fe1f758",
+      "content_type": "image/webp",
+      "blob": "cbc11609f3f87d1168d3f9e10025847011287926"
+    },
+    {
+      "key": "museum-notes/japanese-buddhist-sculpture/images/slam-2026/j67-seitaka-2-900-9799a8d57b94.webp",
+      "size": 43898,
+      "sha256": "9799a8d57b943a2be9f0cdd647c88fb7a492f2448b1a0a4f50cddf13cfb4043c",
+      "content_type": "image/webp",
+      "blob": "ef968f424c87144268e6ae80c11baf37e1f2780a"
+    },
+    {
+      "key": "museum-notes/japanese-buddhist-sculpture/images/slam-2026/j67-seitaka-2-1702-f4ab63167012.webp",
+      "size": 126766,
+      "sha256": "f4ab631670125d04c2ed59c2fa7f10835d2326f064e4ea284c7237a31904bbef",
+      "content_type": "image/webp",
+      "blob": "474c96ca62d82f3307f68eec561f2e550c8d8755"
+    },
+    {
+      "key": "museum-notes/greek-roman-bronzes/images/slam-2026/b19-ram-1-400-a176fc9704b5.webp",
+      "size": 19600,
+      "sha256": "a176fc9704b558ef5686098e4adb148534a1830551e19e295ffdce83a70d73a9",
+      "content_type": "image/webp",
+      "blob": "d59dd4a9abc036a95144ff810209ecf56ee1ef82"
+    },
+    {
+      "key": "museum-notes/greek-roman-bronzes/images/slam-2026/b19-ram-1-900-d17354a1c644.webp",
+      "size": 70832,
+      "sha256": "d17354a1c6448e845310904b1fc0d4dfa984feff8b563bcb50d08f1c790f8d7b",
+      "content_type": "image/webp",
+      "blob": "925f743e005f87063e36a3b423c1e06393ac3c18"
+    },
+    {
+      "key": "museum-notes/greek-roman-bronzes/images/slam-2026/b19-ram-1-960-0012583d8e5e.webp",
+      "size": 97874,
+      "sha256": "0012583d8e5e930ab0dbe08f68d99e36bc1138b0429621aceb1073fc24b3847e",
+      "content_type": "image/webp",
+      "blob": "054b19926bc592176bbd7cee8bce7178340e98ac"
+    },
+    {
+      "key": "museum-notes/greek-roman-bronzes/images/slam-2026/b19-ram-2-400-9186a725c30e.webp",
+      "size": 14580,
+      "sha256": "9186a725c30ea5fd4c8f980d355c1ace2981d98a88f7df9799168441bba29ecc",
+      "content_type": "image/webp",
+      "blob": "2ab06fc9cf78e1929032ce01abfc5169cde2380d"
+    },
+    {
+      "key": "museum-notes/greek-roman-bronzes/images/slam-2026/b19-ram-2-900-5218dadad199.webp",
+      "size": 50460,
+      "sha256": "5218dadad199b484f5618ff5154c67d2e857b8aa9b2c6436701dd063fa9e065a",
+      "content_type": "image/webp",
+      "blob": "7919103bfc66ff177b979780bbbc7ce41cc1c83b"
+    },
+    {
+      "key": "museum-notes/greek-roman-bronzes/images/slam-2026/b19-ram-2-1707-5052a9b03433.webp",
+      "size": 166782,
+      "sha256": "5052a9b03433669f180ad865235c90dd4f0e53a3cf79c8daf66797c59c43992a",
+      "content_type": "image/webp",
+      "blob": "6cc696ae62faed841a366bd9bcce090c224ce651"
+    },
+    {
+      "key": "museum-notes/greek-roman-bronzes/images/slam-2026/b20-infant-1-400-51456c71eabb.webp",
+      "size": 8812,
+      "sha256": "51456c71eabbbe491c8d08ef38394ed9406b977564d2f7a4442f853a54a4be88",
+      "content_type": "image/webp",
+      "blob": "6207a0a00561b47fdfaa40c4141a440ca5ae4c22"
+    },
+    {
+      "key": "museum-notes/greek-roman-bronzes/images/slam-2026/b20-infant-1-900-5854fdbb936c.webp",
+      "size": 24722,
+      "sha256": "5854fdbb936cb3b5828b7b402b61be831c250e6633d5ac0fe5704cb979c0cbdd",
+      "content_type": "image/webp",
+      "blob": "c292f614f731b6700e59d46bc5cd5a16494a7b88"
+    },
+    {
+      "key": "museum-notes/greek-roman-bronzes/images/slam-2026/b20-infant-1-960-50924bf9ced7.webp",
+      "size": 36534,
+      "sha256": "50924bf9ced7da753d754e70413fb242435288dba09cd59bed246a133edf0db8",
+      "content_type": "image/webp",
+      "blob": "564257f2b569ee457fda8ce3f303b94f98dc70b1"
+    },
+    {
+      "key": "museum-notes/greek-roman-bronzes/images/slam-2026/b20-infant-2-400-dae80643530d.webp",
+      "size": 10060,
+      "sha256": "dae80643530da367a33043b614242dc4204041e663ba2a9cca66d1dcd7510154",
+      "content_type": "image/webp",
+      "blob": "88be03f94216d7b89545ad3a872dd92cf0ef9afa"
+    },
+    {
+      "key": "museum-notes/greek-roman-bronzes/images/slam-2026/b20-infant-2-900-274bd27f1eba.webp",
+      "size": 31006,
+      "sha256": "274bd27f1ebaf2de847f95d01e0795724c47ffa5b3ae5b142d8955bad1d05258",
+      "content_type": "image/webp",
+      "blob": "56986ddc297a8b8b2be7e42cc48253dfaa140057"
+    },
+    {
+      "key": "museum-notes/greek-roman-bronzes/images/slam-2026/b20-infant-2-960-103be8e14163.webp",
+      "size": 44142,
+      "sha256": "103be8e1416363d01aa983e117d3dbf58d23feb06e36cd3b8a55e3a039dcdb8e",
+      "content_type": "image/webp",
+      "blob": "b1cef193ad85759d7963d0887891cfae584cf2a1"
+    },
+    {
+      "key": "museum-notes/greek-roman-bronzes/images/slam-2026/b20-infant-3-400-00dec7367f5a.webp",
+      "size": 12218,
+      "sha256": "00dec7367f5a3ec76a1bb49534cd2dc9846c34a18e717a52fa575239dcf75497",
+      "content_type": "image/webp",
+      "blob": "5aef12a28e1a473eef4cabfa026caf9246f03323"
+    },
+    {
+      "key": "museum-notes/greek-roman-bronzes/images/slam-2026/b20-infant-3-900-e11e8b9f584c.webp",
+      "size": 34480,
+      "sha256": "e11e8b9f584c71c7507c17702787f541a0412ec761d00d0e13f81b9880a74f37",
+      "content_type": "image/webp",
+      "blob": "54defecd86bf87545cd5fb5c55ec6bde88ec594e"
+    },
+    {
+      "key": "museum-notes/greek-roman-bronzes/images/slam-2026/b20-infant-3-960-dda2156699dc.webp",
+      "size": 50592,
+      "sha256": "dda2156699dcf8c01c794ea678cbab1d2b1986e54885feb598e24e7d7b941f5b",
+      "content_type": "image/webp",
+      "blob": "f0bee81fbd129f746e25d65ca913f8c4db02d983"
+    },
+    {
+      "key": "museum-notes/greek-roman-bronzes/images/slam-2026/b20-infant-4-400-2431407fc2a0.webp",
+      "size": 14934,
+      "sha256": "2431407fc2a07e68c7c28ed3ff756d560862ab8023f7a82b9a1c1f876212d259",
+      "content_type": "image/webp",
+      "blob": "1a0eb906b7882fe1259dd4e96c43c17480dcc93c"
+    },
+    {
+      "key": "museum-notes/greek-roman-bronzes/images/slam-2026/b20-infant-4-900-db73493548ae.webp",
+      "size": 53654,
+      "sha256": "db73493548ae205cb5d866379f6436cab2be68e2692e10062f7e5ce19e82c8c1",
+      "content_type": "image/webp",
+      "blob": "e97233b997d790540a30eab05c2352c9cf5764d5"
+    },
+    {
+      "key": "museum-notes/greek-roman-bronzes/images/slam-2026/b20-infant-4-1707-2109f6c59fe2.webp",
+      "size": 171794,
+      "sha256": "2109f6c59fe258b88a876b439070c1a0caae4765feb431765151799e50950f22",
+      "content_type": "image/webp",
+      "blob": "ca46598af023652d5a2177f36740d7ba4538e1ee"
     }
   ]
 }
