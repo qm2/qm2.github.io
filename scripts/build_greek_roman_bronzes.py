@@ -12,6 +12,7 @@ def build():
  def cites(keys):return '<span class="rs-cites">'+''.join(f' <a href="{e(sb[k]["url"])}" title="{e(sb[k]["title"])}" aria-label="来源：{e(sb[k]["title"])}">[{sn[k]}]</a>' for k in dict.fromkeys(keys))+'</span>' if keys else ''
  def paras(rows):return ''.join('<p>'+e(p['text'])+cites(p.get('source_ids',[]))+'</p>' for p in rows)
  def bibliography(keys):return '<ol class="rs-bibliography">'+''.join(f'<li value="{sn[k]}"><a href="{e(sb[k]["url"])}">{e(sb[k]["title"])} ↗</a></li>' for k in dict.fromkeys(keys))+'</ol>'
+ def source_keys(w,n):return list(dict.fromkeys(w['source_ids']+[s for sec in n['sections'] for p in sec['paragraphs'] for s in p.get('source_ids',[])]+[s for p in n['notes'] for s in p.get('source_ids',[])]))
  def asset(name,pre=''):
   return image_url('museum-notes/greek-roman-bronzes/images/'+name,pre+'images/'+name)
  def image(n,pre='',eager=False,sizes='(max-width:600px) 90vw, 580px',alt=None):
@@ -51,7 +52,7 @@ def build():
   body+='<p class="gb-memory">'+e(n['memory'])+'</p></div>'
   body+=gallery([k for k in w['photo_order'] if k!=w['cover']],'../')
   if w['label_photos']:body+='<details class="rs-labels" id="labels"><summary>现场展签与背景说明 <span class="rs-icon" aria-hidden="true">＋</span></summary>'+''.join(figure(k,'../') for k in w['label_photos'])+'</details>'
-  keys=list(dict.fromkeys(w['source_ids']+[s for sec in n['sections'] for p in sec['paragraphs'] for s in p.get('source_ids',[])]+[s for p in n['notes'] for s in p.get('source_ids',[])]))
+  keys=source_keys(w,n)
   body+='<section class="rs-reading rs-documentation"><h2>资料与来源</h2>'
   if n['notes']:body+='<details><summary>断代、归属与收藏资料 <span class="rs-icon" aria-hidden="true">＋</span></summary>'+paras(n['notes'])+'</details>'
 
@@ -61,15 +62,19 @@ def build():
   if wid=='b15':body+='<p><a href="../../roman-sarcophagi/stories/#heracles">从圆雕的属性，到石棺上的赫拉克勒斯功业 →</a></p>'
   if wid=='b12':body+='<p><a href="../../roman-sarcophagi/stories/#dionysus-india">从酒神立像，到石棺上的酒神队伍 →</a></p>'
   body+='</aside>'+footlinks();write(wid,body,w['title_zh'],1,w['cover'],n['lead'])
- # A single set of records for the highlights, thematic folds and atlas.
- body='<header class="rs-title gb-clean-title"><h1>希腊与罗马世界的青铜</h1><p class="rs-lead">绕到侧面，我才看清那一圈小小的鬈发。两千年过去了，连发梢都还在，偏偏少了最能说出他是谁的那双手。</p></header>'
- picks=list(dict.fromkeys(['b20','b19']+[c['featured'] for c in chapters]))
+ # The opening and highlights are independent of the order of visits and themes.
+ selection=load('selections')
+ picks=selection['cover_ids']
+ if not picks or len(picks)!=len(set(picks)) or not set(picks)<={k for c in chapters for k in c['works']}:
+  raise ValueError('Highlights must be distinct catalogue IDs from the reading themes')
+ body=f'<header class="rs-title gb-clean-title"><h1>希腊与罗马世界的青铜</h1><p class="rs-lead">{e(selection["opening"])}</p></header>'
  def inline(w):
   n=notes[w['id']]
   extra=''.join(figure(i) for i in w['photo_order'] if i!=w['cover'])
   labels=''.join(figure(i) for i in w['label_photos'])
-  reading=''.join('<h4>'+e(part['title'])+'</h4>'+paras(part['paragraphs']) for part in n['sections']) if n.get('inline_reading') else ''
-  if reading:reading+=paras(n['notes'])+bibliography(w['source_ids'])
+  reading=''.join('<h4>'+e(part['title'])+'</h4>'+paras(part['paragraphs']) for part in n['sections'])
+  if n['notes']:reading+='<details><summary>断代与收藏</summary>'+paras(n['notes'])+'</details>'
+  reading+='<details><summary>资料来源</summary>'+bibliography(source_keys(w,n))+'</details>'
   if labels:labels='<details><summary>现场展签</summary>'+labels+'</details>'
   photo=photos[w['cover']]
   original=photo['full'] if photo.get('web_copy') else 'originals/'+photo['original']
@@ -79,10 +84,10 @@ def build():
  body+='<section class="gb-clean-gallery" id="selection"><h2>精选作品</h2><div class="gb-clean-grid">'+''.join(inline(by[k]) for k in picks)+'</div></section>'
  body+='<section class="gb-clean-gallery" id="collection"><h2>更多亲见作品</h2>'
  for c in chapters:
-  body+=f'<details id="{c["id"]}" class="gb-clean-fold"><summary>{e(c["title"])}</summary><p>{e(c["intro"])}</p><div class="gb-clean-grid">'+''.join(inline(by[k]) for k in c['works'] if k not in picks)+'</div></details>'
+  body+=f'<details id="{c["id"]}" class="gb-clean-fold"><summary>{e(c["title"])}</summary><div class="gb-clean-grid">'+''.join(inline(by[k]) for k in c['works'] if k not in picks)+'</div></details>'
  body+='<details class="gb-clean-fold" id="afterlife"><summary>母狼：年代与后世（研究对照）</summary>'+inline(by['b06'])+'</details></section>'
  body+=f'<nav class="rs-link-row gb-end"><a href="atlas/">完整图录 · {len(works)} 组</a><a href="atlas/#map">观看地图</a><a href="compare/">并看</a><a href="../roman-sarcophagi/">石棺上的故事</a></nav>'
- write('',body,'希腊与罗马世界的青铜：身体、权力与幸存',cover=by[picks[0]]['cover'])
+ write('',body,'希腊与罗马世界的青铜：身体、权力与幸存',cover=by[picks[0]]['cover'],description=selection['opening'])
  # Reading guide.
  body='<header class="rs-title"><p class="eyebrow">HISTORY &amp; LOOKING</p><h1>身体怎样铸成，铜像怎样幸存</h1><p class="rs-lead">'+e(history['lead'])+'</p></header><nav class="rs-link-row rs-guide-nav">'+''.join(f'<a href="#{s["id"]}">{e(s["title"])}</a>' for s in history['sections'])+'</nav><div class="rs-reading rs-history">'
  for s in history['sections']:

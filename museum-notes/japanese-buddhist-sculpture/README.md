@@ -12,7 +12,7 @@ Repository implementation of `/home/qingxi/museum/日本佛教木雕-Codex专题
 - `research/source_registry.json`: supplied research and subsequent verification, with per-source access levels. Indexes, readable full texts and bibliography-only references remain distinct. See `research/round2-review.md` for the second-round evidence and access limitations.
 - `data/atlas-index.json` is generated. Map panels and counts are generated from catalogue data; `viewing-museums.geojson` supplies 16 physical museum locations. Boston/Mia collections do not become personal visit points; their two records are viewed at MFAH.
 
-The opening in `content/00-opening.md` takes its cue from the absent shō. The original foreword and all six chapters remain accessible. The twelve `cover_ids` in `selections.json` are editorial choices independent of the sixteen personal memories. The homepage renders each record once with a native disclosure for photographs, notes and sources.
+The opening in `content/00-opening.md` distills the author’s foreword. The selection pairs Kaikei and Kōshun, then moves between seated Buddhas, standing and seated bodhisattvas, Wisdom Kings, Jizō and a Zen portrait. The original foreword and all six chapters remain accessible. The twelve `cover_ids` in `selections.json` are editorial choices independent of the sixteen personal memories. The homepage renders each record once with a native disclosure for photographs, notes and sources.
 
 ## Images
 

@@ -54,6 +54,10 @@ class Page(HTMLParser):
   if tag=='meta' and a.get('property')=='og:image':self.links.append(a['content'])
   if tag=='img':self.images.append(a)
 files=list(BASE.rglob('index.html'));assert len(files)==24
+home=Page((BASE/'index.html').read_text())
+featured=home.ids[home.ids.index('selection')+1:home.ids.index('collection')]
+assert [key for key in featured if key in by]==load('selections')['cover_ids']
+assert Counter(key for key in home.ids if key in by)==Counter(by.keys())
 cache={}
 for f in files:
  page=Page(f.read_text());assert len(page.ids)==len(set(page.ids)),f

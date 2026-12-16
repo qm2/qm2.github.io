@@ -2,7 +2,6 @@
   {
     "id": "body",
     "title": "身体与休息",
-    "featured": "b11",
     "works": [
       "b11",
       "b18",
@@ -15,7 +14,6 @@
   {
     "id": "power",
     "title": "英雄与权力",
-    "featured": "b09",
     "works": [
       "b09",
       "b10",
@@ -27,7 +25,6 @@
   {
     "id": "gods",
     "title": "神祇与用途",
-    "featured": "b15",
     "works": [
       "b15",
       "b12",
@@ -41,7 +38,6 @@
   {
     "id": "fragments",
     "title": "残件与幸存",
-    "featured": "b02",
     "works": [
       "b02",
       "b07",

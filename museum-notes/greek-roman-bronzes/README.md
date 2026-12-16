@@ -7,6 +7,7 @@ A small, photographic notebook beside the Roman sarcophagi topic. Four reading t
 - `data/works.json`: stable b01–b20 records. Collection/viewing museum, museum city, visit dates when known, photographed labels, date alternatives and physical components are separate fields. A group is not necessarily one complete statue or one accession.
 - `data/photos.json`: 50 photographs (44 original files and 6 hosted web copies), SHA-256, orientation, responsive derivatives, role and linked works. Shared 1973/1974 labels are stored once. 1997 was unrelated and excluded at intake.
 - `data/editorial.json`: public reading text, observation lists, memory cues, documentation and related objects. Edit here; generated HTML is not the source of truth.
+- `data/selections.json` holds the opening and ordered highlights, chosen across the entire catalogue. Each remaining work appears once under its theme or as a comparison.
 - `data/sections.json`, `comparisons.json`, `history.json`: reading arrangement and contextual content.
 - `data/museums.json`: nine viewing institutions; map and filters derive from the same records. Coordinates identify modern museum sites, not ancient workshops or itineraries. Rome labels have callout offsets; geographic anchors remain explicit.
 - `data/sources.json`: supplied research references, source scope/limits, plus independently checked Constantine record S33. Only relevant references appear on each page. See `docs/greek-roman-bronzes/RESEARCH_UPDATE.md` for this round's reading status.

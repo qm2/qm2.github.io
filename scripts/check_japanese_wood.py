@@ -14,7 +14,8 @@ class Parse(HTMLParser):
 def check():
  d=json.loads((B/'data/catalogue.json').read_text());m=json.loads((B/'data/media.json').read_text());es=json.loads((B/'data/essays.json').read_text());src=json.loads((B/'research/source_registry.json').read_text());geo=json.loads((B/'data/viewing-museums.geojson').read_text());by={w['id']:w for w in d}
  assert len(d)==67 and len(by)==67 and len(m)==163 and len(es)==25 and len(geo['features'])==16
- assert len(json.loads((B/'data/selections.json').read_text())['user_memorable_ids'])==16
+ selection=json.loads((B/'data/selections.json').read_text())
+ assert len(selection['user_memorable_ids'])==16
  assert len(json.loads((B/'data/comparisons.json').read_text()))==10
  numbers={p['number'] for w in d for p in w['photos']+w['labels']};assert numbers=={int(n) for n in m}
  seen=[]
@@ -27,6 +28,8 @@ def check():
  assert {r['id'] for r in json.loads((B/'data/timeline.json').read_text())}==set(by)
  assert {r['id'] for r in csv.DictReader((B/'data/catalogue.csv').read_text().splitlines())}==set(by)
  home=Parse((B/'index.html').read_text())
+ featured=home.ids[home.ids.index('memories')+1:home.ids.index('more')]
+ assert [key for key in featured if key in by]==selection['cover_ids']
  assert set(by)<=set(home.ids) and all(p['original_url'] in home.links for p in m.values())
  assert by['j62']['year_start']==1200 and by['j62']['year_end']==1299
  assert by['j04']['photo_numbers']==by['j05']['photo_numbers']==[3121]
