@@ -1,7 +1,8 @@
 {
-  "updated": "2026-12-06",
+  "updated": "2026-12-15",
   "core_ids": [
     215,
+    "slam-110-1947",
     213,
     226,
     195,
@@ -100,6 +101,14 @@
         "region": "north-america",
         "label_dx": -68,
         "label_dy": 24
+      },
+      {
+        "museum_id": "slam",
+        "longitude": -90.294,
+        "latitude": 38.639,
+        "region": "north-america",
+        "label_dx": 15,
+        "label_dy": 46
       }
     ]
   },

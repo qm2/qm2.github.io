@@ -1,178 +1,384 @@
 {
   "groups": [
-    {"id": "northern-wei", "title": "北魏", "periods": ["北魏"]},
-    {"id": "eastern-western-wei", "title": "东魏 · 西魏", "periods": ["东魏", "西魏"]},
-    {"id": "qi-zhou", "title": "北齐 · 北周", "periods": ["北齐", "北周"]},
-    {"id": "southern", "title": "南朝", "periods": ["南齐", "南梁", "南朝"]}
+    {
+      "id": "northern-wei",
+      "title": "北魏",
+      "periods": [
+        "北魏"
+      ]
+    },
+    {
+      "id": "eastern-western-wei",
+      "title": "东魏 · 西魏",
+      "periods": [
+        "东魏",
+        "西魏"
+      ]
+    },
+    {
+      "id": "qi-zhou",
+      "title": "北齐 · 北周",
+      "periods": [
+        "北齐",
+        "北周"
+      ]
+    },
+    {
+      "id": "southern",
+      "title": "南朝",
+      "periods": [
+        "南齐",
+        "南梁",
+        "南朝"
+      ]
+    }
   ],
   "records": {
     "na-494-yin": {
-      "status": "text", "order": 10, "summary_anchor": "photo-1864", "focus": 1866, "passage": 3, "era": "太和十八年",
-      "donors": "清信士尹受国", "intent": "为亡父造像，愿七世父母与众生同受其福",
+      "status": "text",
+      "order": 10,
+      "summary_anchor": "photo-1864",
+      "focus": 1866,
+      "passage": 3,
+      "era": "太和十八年",
+      "donors": "清信士尹受国",
+      "intent": "为亡父造像，愿七世父母与众生同受其福",
       "evidence": "正面，佛座前有两头狮子、一只供盘和小小的供养人。翻到背面，才读到一个儿子为亡父许下的愿望。他盼望父亲往后的每一生，都还有机会听佛说法。"
     },
     "met-495-dipankara": {
-      "status": "recorded", "order": 20, "focus": 1815,
+      "status": "recorded",
+      "order": 20,
+      "focus": 1815,
       "evidence": "正面这尊三米多高的立佛是谁？大都会依据背面的铭文，认出他是过去佛燃灯佛。同一面石头上还刻着一尊交脚坐像，馆方推测那是未来佛弥勒。"
     },
     "met-528-yiyi": {
-      "status": "text", "order": 30, "focus": 1818, "passage": 2,
-      "donors": "杜善胜等七十人", "intent": "为皇帝、亲人及众生祈福",
+      "status": "text",
+      "order": 30,
+      "focus": 1818,
+      "passage": 2,
+      "donors": "杜善胜等七十人",
+      "intent": "为皇帝、亲人及众生祈福",
       "evidence": "供养人分列在碑的几面。把题名同长篇愿文对着读，可以从七十人的共同发愿中，单独认出为亡父母和亡兄祈福的关退。唐天宝二年（743）的题记是后来加刻的。"
     },
     "mfah-526-faxing": {
-      "status": "text", "order": 40, "focus": 1841, "passage": 2, "era": "孝昌二年",
-      "donors": "比丘法兴", "intent": "愿国主、师徒、父母、眷属及一切众生成正觉",
+      "status": "text",
+      "order": 40,
+      "focus": 1841,
+      "passage": 2,
+      "era": "孝昌二年",
+      "donors": "比丘法兴",
+      "intent": "愿国主、师徒、父母、眷属及一切众生成正觉",
       "evidence": "两头狮子之间，法兴把国主、师徒和家人写进同一行愿文。题首的年号与干支却对不上。孝昌二年是526年，铭中写的乙巳则早一年。"
     },
     "cle-500-maitreya": {
-      "status": "recorded", "order": 50, "focus": 1838,
-      "donors": "一位僧人", "intent": "为父母、家人与师长祈福",
+      "status": "recorded",
+      "order": 50,
+      "focus": 1838,
+      "donors": "一位僧人",
+      "intent": "为父母、家人与师长祈福",
       "evidence": "背面的题记把两种亲缘放在了一起。按克利夫兰美术馆的介绍，造像的僧人同时记挂着养育自己的父母、家人和教导他的师长。"
     },
     "penn-1895": {
-      "status": "recorded", "order": 60, "focus": 1897,
-      "donors": "Zhang Qianbai 等", "intent": "供像弘法",
+      "status": "recorded",
+      "order": 60,
+      "focus": 1897,
+      "donors": "Zhang Qianbai 等",
+      "intent": "供像弘法",
       "evidence": "背铭记载，516年，Shanyang 村的 Zhang Qianbai 为弘扬佛法供奉了这尊弥勒。再看台座，正面和侧面也有刻字。展签提到近五十名供养人，其中许多人都姓张。",
       "history": "这尊弥勒曾归端方收藏。1917年，宾夕法尼亚大学博物馆从卢芹斋手中购入。馆内另存一张有端方题跋的背铭拓片（2009-11-1）。"
     },
     "met-543-yiyi": {
-      "status": "text", "order": 10, "focus": 1820, "passage": 2,
-      "donors": "寺主赫连子悦、都邑主李道赞等五百余人", "intent": "修寺、营塔、供僧，祈愿国土安宁、众生成佛",
+      "status": "text",
+      "order": 10,
+      "focus": 1820,
+      "passage": 2,
+      "donors": "寺主赫连子悦、都邑主李道赞等五百余人",
+      "intent": "修寺、营塔、供僧，祈愿国土安宁、众生成佛",
       "evidence": "从533年到543年，营建跨过了北魏和东魏之交。碑文写到众人拿出家资，也记下寺院建成以后，僧众的衣食住药靠谁接续。"
     },
     "na-537-lotus": {
-      "status": "recorded", "order": 20, "focus": 1871,
+      "status": "recorded",
+      "order": 20,
+      "focus": 1871,
       "evidence": "从背面上方的佛龛往下看，礼拜者一排排出现，题名就在小像身旁。它们把供养人留在《法华经》的故事里。约537年是馆方断代。"
     },
     "cle-537-yuanning": {
-      "status": "recorded", "order": 30, "focus": 1834,
-      "donors": "元宁", "intent": "愿亡妻往生西方净土",
+      "status": "recorded",
+      "order": 30,
+      "focus": 1834,
+      "donors": "元宁",
+      "intent": "愿亡妻往生西方净土",
       "evidence": "石碑正面，主尊与两位胁侍下方排列着供养人。转到背面才知道这次供养是为谁而作。馆方据铭文介绍，魏宗室元宁祈愿亡妻往生西方净土。"
     },
     "penn-1893": {
-      "status": "recorded", "order": 40, "era": "天平二年",
+      "status": "recorded",
+      "order": 40,
+      "era": "天平二年",
       "evidence": "沿佛衣的下摆找到座前的刻字，衣缘遮住了一部分文字。普林斯顿馆录指出，题记留下了天平二年和供养人的名字，字形介于隶书与楷书之间。"
     },
     "other-1801": {
-      "status": "recorded", "order": 50,
+      "status": "recorded",
+      "order": 50,
       "donors": "僧俗七十五人",
       "evidence": "三尊像出自同一块石头。原来预备刻愿文的地方只留下界格，背光和台座上却有七十五位发愿人的名字，有些还挤到了边角。",
-      "references": [{"title": "日本国立文化财机构 · 如来三尊立像，发愿人题名", "url": "https://emuseum.nich.go.jp/detail?content_base_id=100863&content_part_id=0&content_pict_id=0&langId=ja&webView="}]
+      "references": [
+        {
+          "title": "日本国立文化财机构 · 如来三尊立像，发愿人题名",
+          "url": "https://emuseum.nich.go.jp/detail?content_base_id=100863&content_part_id=0&content_pict_id=0&langId=ja&webView="
+        }
+      ]
     },
     "na-569-daolin": {
-      "status": "recorded", "order": 10, "focus": 1857,
+      "status": "recorded",
+      "order": 10,
+      "focus": 1857,
       "donors": "僧人道林与约二百位供养人",
       "evidence": "一面是立佛，一面是两层坐佛。走到侧面，石碑的厚度恰好给一行行文字留出了地方。馆方据铭文把这项营造与道林及约二百位供养人联系起来。"
     },
     "sichuan-0562-0565-yuwen-zhao": {
-      "status": "recorded", "order": 15, "era": "保定二至五年间（据职衔推定）",
+      "status": "recorded",
+      "order": 15,
+      "era": "保定二至五年间（据职衔推定）",
       "donors": "益州总管、柱国、赵国公宇文招",
       "evidence": "从胸前往下看，几道稀疏的衣褶到了膝前，忽然叠得又深又密。把它和成都博物馆那尊还留着八字胡的立佛放在一起，便能看出两件衣裳是怎样一层层披下来的。南梁那尊的题记写“育王像”，北周这一尊写“阿育王像”。",
-      "excerpt": {"label": "像背题记", "photo": 4115, "text": "益州总管柱国赵国公招，敬造阿育王像一躯。"},
+      "excerpt": {
+        "label": "像背题记",
+        "photo": 4115,
+        "text": "益州总管柱国赵国公招，敬造阿育王像一躯。"
+      },
       "history": "南梁那尊是为亡儿所造。这一尊留下的却是一串官衔和一个“招”字。苏铉淑引录时首字作“□州”，据《周书》所记宇文招出任益州总管的时间，把造像放在562至565年间。像上没有刻写年号。\n\n553年，成都转入西魏治下。到了北周，当地依然有人供奉这种相传由阿育王造立的佛像。展签记此像1937年出土，苏铉淑文中记为1882年。",
-      "topics": [{"title": "成都博物馆 · 551年阿育王像", "url": "#cd-551-ashoka", "compare": true}]
+      "topics": [
+        {
+          "title": "成都博物馆 · 551年阿育王像",
+          "url": "#cd-551-ashoka",
+          "compare": true
+        }
+      ]
     },
     "penn-575-c429": {
-      "status": "recorded", "order": 20, "focus": 1889, "era": "武平六年",
+      "status": "recorded",
+      "order": 20,
+      "focus": 1889,
+      "era": "武平六年",
       "evidence": "沿正面层层龛楣往下看，佛国的场景在这里接上了人间的日历。宾大馆录记下碑面的日期为武平六年四月八日。"
     },
     "museum-1848": {
-      "status": "recorded", "order": 30, "focus": 1849, "donors": "河北曲阳的供养人",
+      "status": "recorded",
+      "order": 30,
+      "focus": 1849,
+      "donors": "河北曲阳的供养人",
       "evidence": "座背留下了相隔近千年的两次奉献。北齐的铭文写到河北曲阳的供养人，纪年为565年。从右数到第十一行，接着读到的却是明代人于1516年再度奉献这座碑的题记。",
-      "topics": [{"title": "白石佛光 · 双思惟菩萨", "url": "../white-marble/#freer-double-pensive"}]
+      "topics": [
+        {
+          "title": "白石佛光 · 双思惟菩萨",
+          "url": "../white-marble/#freer-double-pensive"
+        }
+      ]
     },
     "oberlin-1946-39": {
-      "status": "recorded", "order": 35,
+      "status": "recorded",
+      "order": 35,
       "evidence": "莲台下，两头狮子之间有个张开双臂托座的小人，馆方推测他可能是地神。再往下看方座正面，中央的轮形纹样两旁，线刻人物的身边排着一行行小字。展签说，这里留下了供养人的姓名。再沿背光正面的左右下缘找，还能看到题名和人像。",
       "history": "立佛右手向上，左手向下，掌心都朝着人。衣带在胸前打了个结，长袍一直垂到脚面，叠成细褶。馆藏档案将主尊定为释迦牟尼，展签也保留了弥勒的可能。\n\n至迟在1922年，这座碑已由京都山中商会经手，随后进入美国宾夕法尼亚州的皮特凯恩（Pitcairn）收藏。1944至1946年间，它随中国雕塑展在美国多地展出。经纽约的 Jan Kleijkamp 和 Ellis Monroe，艾伦纪念艺术博物馆于1946年以 R. T. Miller Jr. 基金购入。"
     },
     "france-1810": {
-      "status": "recorded", "order": 40,
+      "status": "recorded",
+      "order": 40,
       "evidence": "正面三层佛龛之上，文殊与维摩诘相对而坐。供养人的名字和发愿缘由则要到碑侧和背面去找。赛努奇的教学图册还拍下了左侧安排刻字的界格。",
-      "references": [{"title": "赛努奇博物馆 · 汉字与书写，碑侧细节", "url": "https://www.cernuschi.paris.fr/sites/default/files/ecriture_chinoise_ver2.pdf#page=6"}]
+      "references": [
+        {
+          "title": "赛努奇博物馆 · 汉字与书写，碑侧细节",
+          "url": "https://www.cernuschi.paris.fr/sites/default/files/ecriture_chinoise_ver2.pdf#page=6"
+        }
+      ]
     },
     "sichuan-0567-seated-bodhisattva": {
-      "status": "recorded", "order": 45, "era": "天和二年",
+      "status": "recorded",
+      "order": 45,
+      "era": "天和二年",
       "evidence": "菩萨垂足而坐。顺着一颗颗圆珠往下看，长长的璎珞沿两膝外侧垂落，到了脚踝上方，才在两腿之间连成一道弧。像背的纪年只剩下开头几个字。",
-      "excerpt": {"label": "背面残题", "photo": 4085, "text": "天和二□……"},
+      "excerpt": {
+        "label": "背面残题",
+        "photo": 4085,
+        "text": "天和二□……"
+      },
       "history": "四川博物院展签将“天和二□”系于北周天和二年（567）。"
     },
     "other-1803": {
-      "status": "recorded", "order": 50, "era": "天保三年",
-      "donors": "长子县令夫妇、族亲及乡人", "intent": "祈愿皇室长寿、百姓安泰",
+      "status": "recorded",
+      "order": 50,
+      "era": "天保三年",
+      "donors": "长子县令夫妇、族亲及乡人",
+      "intent": "祈愿皇室长寿、百姓安泰",
       "evidence": "菩萨足下的方座四面刻了两千多字，大半篇幅都留给了参与结缘的人。长子县令夫妇与族亲、乡人共同造像，愿望从朝廷一直写到乡里。",
-      "references": [{"title": "日本国立文化财机构 ColBase · 菩萨立像及台座铭文", "url": "https://colbase.nich.go.jp/collection_items/tnm/TC-375?locale=ja"}]
+      "references": [
+        {
+          "title": "日本国立文化财机构 ColBase · 菩萨立像及台座铭文",
+          "url": "https://colbase.nich.go.jp/collection_items/tnm/TC-375?locale=ja"
+        }
+      ]
     },
     "guimet-ma6346": {
-      "status": "recorded", "order": 60, "focus": 1808,
+      "status": "recorded",
+      "order": 60,
+      "focus": 1808,
       "evidence": "转到千佛环绕的倚坐佛一面，两足之间留出一个刻着供养人姓名的小框。现场展签把两位僧人记作 Fayin、Fayao，法国文化部馆藏档案则作 Faqi、Fayin。",
-      "references": [{"title": "法国文化部 Joconde · MA 6346，供养题名", "url": "https://pop.culture.gouv.fr/notice/joconde/50060002448"}],
-      "topics": [{"title": "白石佛光 · 吉美双面碑", "url": "../white-marble/#guimet-stele"}]
+      "references": [
+        {
+          "title": "法国文化部 Joconde · MA 6346，供养题名",
+          "url": "https://pop.culture.gouv.fr/notice/joconde/50060002448"
+        }
+      ],
+      "topics": [
+        {
+          "title": "白石佛光 · 吉美双面碑",
+          "url": "../white-marble/#guimet-stele"
+        }
+      ]
     },
     "penn-551-c404": {
-      "status": "later", "order": 70, "era": "天保二年（后刻追记）",
+      "status": "later",
+      "order": 70,
+      "era": "天保二年（后刻追记）",
       "evidence": "北齐的纪年，是从一篇明代题记里找回来的。据宾大馆录，碑背原铭可能已被磨去，现存的1561年重修记追述了天保二年（551）的初次奉献。"
     },
     "sichuan-0483-xuansong": {
-      "status": "recorded", "order": 11, "era": "永明元年",
-      "donors": "西凉曹比丘释玄嵩", "aliases": ["释玄暠"], "intent": "为帝主臣王、累世师长、父母兄弟、六亲眷属及一切众生造像",
+      "status": "recorded",
+      "order": 11,
+      "era": "永明元年",
+      "donors": "西凉曹比丘释玄嵩",
+      "aliases": [
+        "释玄暠"
+      ],
+      "intent": "为帝主臣王、累世师长、父母兄弟、六亲眷属及一切众生造像",
       "evidence": "展柜里一宽三窄的四块石头，原来合成一通四面都有造像和题记的碑。绕着最宽的一块走半圈，座前三层垂下的衣摆换成了一双赤足。立佛龛旁有“无量寿佛”四字，坐佛的名字却要到碑侧的愿文里去找。",
-      "excerpt": {"label": "左侧上题记节录", "source_id": "dpm-483", "text": "敬造无量寿、当来弥勒成佛二世尊像。"},
+      "excerpt": {
+        "label": "左侧上题记节录",
+        "source_id": "dpm-483",
+        "text": "敬造无量寿、当来弥勒成佛二世尊像。"
+      },
       "history": "“当来”说的是将来。释玄嵩把西方净土的无量寿佛和未来成佛的弥勒刻在一块石头的两面，又在愿文里盼着众生有朝一日能赶上弥勒在龙华树下的三次说法。\n\n1921年，茂县农民耕地时发现了这通碑，起初就安放在当地。1935年，有人将碑盗凿成数块，挑出造像较多的四块运到成都，准备转卖。这四块被截留下来，成了今天展柜里的一组。\n\n供养人名依四川博物院展签与故宫《无量寿佛像碑》作“释玄嵩”。故宫《僧成造铜弥勒像》引同一篇愿文，作“释玄暠”。",
-      "topics": [{"title": "再看法海母子愿文中的龙华三会", "url": "#cd-490-fahai"}]
+      "topics": [
+        {
+          "title": "再看法海母子愿文中的龙华三会",
+          "url": "#cd-490-fahai"
+        }
+      ]
     },
     "sichuan-0529-standing-buddha": {
-      "status": "recorded", "order": 16, "era": "中大通元年",
+      "status": "recorded",
+      "order": 16,
+      "era": "中大通元年",
       "donors": "旧说萧范，另有道猷母子、籍莫（姥）等释读",
       "evidence": "看展厅分布图的第4号。立佛左腿站直，右膝微屈。顺着右腿上那道长长的弧线往上看，通肩袈裟的衣纹斜斜地收向左肩。造像背面下方还留着十二行铭文，故宫著录现存一百一十九字。",
-      "excerpt": {"label": "像背铭文节录", "source_id": "dpm-529", "text": "中大通元年太岁己酉，……敬造释迦像一躯……与一切众生等成佛果"},
+      "excerpt": {
+        "label": "像背铭文节录",
+        "source_id": "dpm-529",
+        "text": "中大通元年太岁己酉，……敬造释迦像一躯……与一切众生等成佛果"
+      },
       "history": "谁出资造了这尊佛？展签讲到萧范在益州任职的那几年，早年有学者把造像主认作萧范。高文、高成刚读作萧范的侍从道猷和他的母亲，吉村怜也赞同这一说法。Zelan Liu 整理万佛寺造像时，在表一列出的则是“籍莫”（姥）。"
     },
     "sichuan-0548-fai": {
-      "status": "recorded", "order": 17, "era": "中大同三年（相当于太清二年）",
+      "status": "recorded",
+      "order": 17,
+      "era": "中大同三年（相当于太清二年）",
       "donors": "比丘法爱",
       "evidence": "法爱造的观音戴着高冠，赤足立在双狮之间。座前一排小乐人的两边，还各探出一只垂着长鼻的象头。展厅里的背面拓片还保留了礼佛图和下面一方密密的题记。",
       "history": "展签沿用题记的“中大同三年”。梁武帝在546年改元中大同，次年已改元太清。沿着旧年号数到第三年，就到了太清二年（548）。\n\n五十三年前，释法明也为观世音造像，刻的却是观世音成佛后的模样。把两尊放在一起，一尊戴冠站立，一尊披袈裟而坐，愿文里的“成佛”二字便有了形象。",
-      "topics": [{"title": "成都博物馆 · 释法明造观世音成佛像", "url": "#cd-495-faming", "compare": true}]
+      "topics": [
+        {
+          "title": "成都博物馆 · 释法明造观世音成佛像",
+          "url": "#cd-495-faming",
+          "compare": true
+        }
+      ]
     },
     "sichuan-0523-kang-sheng": {
-      "status": "recorded", "order": 25, "era": "普通四年",
-      "donors": "康胜", "intent": "愿在世眷属安稳，七世父母与一切众生都能见佛闻法、早日成佛",
+      "status": "recorded",
+      "order": 25,
+      "era": "普通四年",
+      "donors": "康胜",
+      "intent": "愿在世眷属安稳，七世父母与一切众生都能见佛闻法、早日成佛",
       "evidence": "先找佛脚下的莲台。再往下一层，六个小小的乐人排成一行。再看背面拓片，成排的人物下方留出了一整块长方形的地方，刻下康胜的愿文，共十一行、六十五字。",
-      "excerpt": {"label": "背面发愿文节录", "source_id": "nmp-523", "text": "常見佛聞法，及七世父母合一切有形之類，晉同此願，早得成佛，廣度一切"},
+      "excerpt": {
+        "label": "背面发愿文节录",
+        "source_id": "nmp-523",
+        "text": "常見佛聞法，及七世父母合一切有形之類，晉同此願，早得成佛，廣度一切"
+      },
       "history": "背屏只有三十厘米宽。正面除了佛，还有四位菩萨、四位弟子和两位天王。石头转过一个角，两侧又各有护法，佛传故事和说法图则留给了背面。",
-      "topics": [{"title": "十年后，上官法光的释迦立像", "url": "#sichuan-0533-shangguan-faguang", "compare": true}]
+      "topics": [
+        {
+          "title": "十年后，上官法光的释迦立像",
+          "url": "#sichuan-0533-shangguan-faguang",
+          "compare": true
+        }
+      ]
     },
     "sichuan-0533-shangguan-faguang": {
-      "status": "recorded", "order": 26, "era": "中大通五年", "donors": "上官法光",
+      "status": "recorded",
+      "order": 26,
+      "era": "中大通五年",
+      "donors": "上官法光",
       "evidence": "主尊的头已残失，身旁几位弟子的脸却还看得清。把目光移到背面拓片上，说法图下方，两队供养人从树下相向走来，大人身边还有几个矮小的身影。他们脚下那块长方形的地方刻着造像题记。",
       "history": "和康胜造像相隔十年，两尊释迦的背屏几乎一样高。展签上，两件的正面都有四位菩萨和四位弟子。到边缘处，康胜请来两位天王，上官法光这里是两位力士。绕到两侧，护法也从四身换成了六身。",
-      "topics": [{"title": "康胜造释迦立像", "url": "#sichuan-0523-kang-sheng", "compare": true}, {"title": "四川大学博物馆 · 释僧镇造释迦像", "url": "#scu-532-sengzhen"}]
+      "topics": [
+        {
+          "title": "康胜造释迦立像",
+          "url": "#sichuan-0523-kang-sheng",
+          "compare": true
+        },
+        {
+          "title": "四川大学博物馆 · 释僧镇造释迦像",
+          "url": "#scu-532-sengzhen"
+        }
+      ]
     },
     "sichuan-0525-shakyamuni": {
-      "status": "recorded", "order": 35, "era": "普通六年", "donors": "□宜□公姥",
+      "status": "recorded",
+      "order": 35,
+      "era": "普通六年",
+      "donors": "□宜□公姥",
       "evidence": "两头狮子各自向外回头，伸出的前爪却几乎碰在一起。放大背面拓片，一列供养人站在铭文上方。仔细看，其中还有两个只到旁人腰间的小身影。",
       "history": "供养人的名字只剩几个字可以辨读，题名沿用四川博物院展签的“□宜□公姥”。Zelan Liu 的万佛寺造像表将此处列作姓名难辨。"
     },
     "cd-490-fahai": {
-      "status": "text", "order": 15, "passage": 2, "era": "永明八年", "focus": 4046,
-      "donors": "比丘释法海与母亲", "intent": "追念亡父，愿亲属与众生在龙华三会得度",
+      "status": "text",
+      "order": 15,
+      "passage": 2,
+      "era": "永明八年",
+      "focus": 4046,
+      "donors": "比丘释法海与母亲",
+      "intent": "追念亡父，愿亲属与众生在龙华三会得度",
       "evidence": "母子把愿望刻在背面建筑的两旁。他们为已故的父亲造弥勒像，盼着未来弥勒成佛说法时，一家人都能早早赶到。"
     },
     "cd-495-faming": {
-      "status": "text", "order": 12, "era": "建武二年",
-      "donors": "荆州道人释法明", "intent": "为七世父母、师徒、善友发愿，愿众生得度",
+      "status": "text",
+      "order": 12,
+      "era": "建武二年",
+      "donors": "荆州道人释法明",
+      "intent": "为七世父母、师徒、善友发愿，愿众生得度",
       "evidence": "观音在哪里？两旁各有一尊菩萨，很容易先去看他们。答案却在背面屋形龛下的愿文里。释法明造的是“观世音成佛像”，居中披着袈裟、举起右手的那尊佛，正是成佛后的观世音。",
       "full_source_id": "dpm-495",
       "full_text": "齐建武二年岁次乙亥，荆州道人释法明奉为七世父母、师徒善友，敬造观世音成佛像一躯，愿生生之处永离三途八难之苦，面都诸佛，弥勒三会，愿同初首，有识群生咸□（珎）斯□（誓），□（发）果菩提，广度□切。",
       "full_note": "故宫录文作“三途”，成都现场展签作“三涂”。缺字和括注沿用故宫本。",
       "translation": "释法明为七世父母、师徒和善友造像，愿他们生生世世远离苦难，得见诸佛，在弥勒说法的三次集会中早早得度。他也愿一切众生同发此愿。",
       "history": "五年前，法海母子把成佛后的弥勒刻在正面。这一回，弥勒在哪里？据成都博物馆展签，背面龛中交脚而坐的菩萨就是弥勒。两篇愿文都盼着能赶上他成佛后说法的三次集会。",
-      "topics": [{"title": "并读法海与母亲的愿文", "url": "#cd-490-fahai"}, {"title": "四川博物院 · 法爱造观世音立像", "url": "#sichuan-0548-fai", "compare": true}]
+      "topics": [
+        {
+          "title": "并读法海与母亲的愿文",
+          "url": "#cd-490-fahai"
+        },
+        {
+          "title": "四川博物院 · 法爱造观世音立像",
+          "url": "#sichuan-0548-fai",
+          "compare": true
+        }
+      ]
     },
     "cd-551-ashoka": {
-      "status": "text", "order": 10, "era": "太清五年",
+      "status": "text",
+      "order": 10,
+      "era": "太清五年",
       "donors": "杜僧逸／柱僧逸",
       "intent": "为亡儿李佛施造像，愿在世与已故的亲人遇佛闻法",
       "evidence": "名字里有一位印度国王，莲台上站着的却是释迦牟尼。传说阿育王曾为佛造像，后人沿用这个样式，便把它叫作“阿育王像”。看那两撇胡须，再看高耸的肉髻和胸前一圈圈下垂的衣纹。",
@@ -181,56 +387,136 @@
       "full_note": "录文及缺字据故宫本。成都现场展签节录作“佛弟子杜僧逸”，成都博物馆2020年文章与故宫本均作“柱僧逸”。",
       "translation": "太清五年九月三十日，佛弟子柱僧逸为去世的孩子李佛施造像供养，愿在世和已故的亲人无论生在何处，都能遇佛闻法，早日领悟无生。愿六道众生也同发此愿。",
       "history": "1995年，成都西安路拓宽时发现了一处窖藏，这尊小立佛就在其中。故宫著录提到，头光背面刻着供养人，记下孩子名字的那段愿文，则刻在佛的双脚后面一块条石上。",
-      "topics": [{"title": "四川博物院 · 宇文招造阿育王立像", "url": "#sichuan-0562-0565-yuwen-zhao", "compare": true}]
+      "topics": [
+        {
+          "title": "四川博物院 · 宇文招造阿育王立像",
+          "url": "#sichuan-0562-0565-yuwen-zhao",
+          "compare": true
+        }
+      ]
     },
     "cd-545-zhangyuan": {
-      "status": "text", "order": 20, "era": "大同十一年",
-      "donors": "佛弟子张元", "intent": "为亡父母造释迦、多宝二佛",
+      "status": "text",
+      "order": 20,
+      "era": "大同十一年",
+      "donors": "佛弟子张元",
+      "intent": "为亡父母造释迦、多宝二佛",
       "evidence": "两枝莲花从同一个罐中伸出，各托一尊佛。张元为父母造的是两佛同坐的场面，题记刻在背面说法图下。",
-      "topics": [{"title": "四川大学博物馆 · 丁文乱造释迦双身像", "url": "#scu-549-ding-wenluan", "compare": true}]
+      "topics": [
+        {
+          "title": "四川大学博物馆 · 丁文乱造释迦双身像",
+          "url": "#scu-549-ding-wenluan",
+          "compare": true
+        }
+      ]
     },
     "scu-549-ding-wenluan": {
-      "status": "text", "order": 21, "era": "太清三年",
-      "donors": "佛弟子丁文乱", "intent": "为亡妻苏氏造像，愿亡者往生西方净土，儿孙平安",
+      "status": "text",
+      "order": 21,
+      "era": "太清三年",
+      "donors": "佛弟子丁文乱",
+      "intent": "为亡妻苏氏造像，愿亡者往生西方净土，儿孙平安",
       "evidence": "两尊佛并坐，膝下的莲瓣几乎连成了一排。成都博物馆那件早四年的张元造像，也是两佛并坐。可是一读背面的愿文，就会发现两件造像的题材有别。张元写“释迦、多宝”，丁文乱写的是“释迦双身”。",
       "full_source_id": "scu-ding",
       "full_text": "梁太清三年七月八日，佛弟子丁文乱为亡妻苏氏敬造释迦双身尺六刑石像一丘。愿亡妻并及七〔世〕永离幽苦，常往西方净土。现在儿〔孙〕安隐无诸灾障，一切众生普同斯愿。",
       "translation": "太清三年七月初八，丁文乱为亡妻苏氏敬造一座一尺六寸的释迦双身石像。愿亡妻和七世先人永离幽冥之苦，往生西方净土。愿在世的儿孙平安，免遭灾祸，一切众生都能同享这份福愿。",
       "full_note": "据川大馆录，保留“刑”“一丘”等用字。〔〕对应展板上加框的字，标点为本站所加。",
       "history": "“西方净土”后面，紧接着就是“现在儿孙”。丁文乱盼着亡妻来世有个好去处，也惦记着家里人眼下的平安。",
-      "topics": [{"title": "成都博物馆 · 张元造释迦多宝像", "url": "#cd-545-zhangyuan", "compare": true}]
+      "topics": [
+        {
+          "title": "成都博物馆 · 张元造释迦多宝像",
+          "url": "#cd-545-zhangyuan",
+          "compare": true
+        }
+      ]
     },
     "scu-532-sengzhen": {
-      "status": "text", "order": 23, "era": "中大通四年",
-      "donors": "繁东乡齐建寺比丘释僧镇", "intent": "为亡父母造像，愿逝者生天，在世者安稳，六道众生离苦得乐",
+      "status": "text",
+      "order": 23,
+      "era": "中大通四年",
+      "donors": "繁东乡齐建寺比丘释僧镇",
+      "intent": "为亡父母造像，愿逝者生天，在世者安稳，六道众生离苦得乐",
       "evidence": "拓片上，两队供养人迎面走来。往下读，先是寺名和僧人的名字，然后是他许下的一连串愿望。直到最后，释僧镇才在短短一行里写明，这尊佛是为谁造的。",
       "full_source_id": "scu-sengzhen",
       "full_text": "中大通四年八月一日，繁东乡齐建寺比丘释僧镇发心敬造释迦石像一躯。愿生生世世〔因〕〔真〕出家，离一切苦，得一切乐。过去者生天，现在者安隐无诸障〔碍〕，广及六道普同此愿。\n为亡父母造。",
       "translation": "中大通四年八月初一，齐建寺僧人释僧镇为已故的父母敬造了一尊释迦石像。他愿生生世世都能出家，远离一切痛苦，得到一切安乐。愿离世的人生到天上，在世的人平安无碍，也愿六道中的众生都能如愿。",
       "full_note": "据四川大学博物馆拓片下方的录文。〔〕对应展板上的框字，标点为本站所加。",
       "history": "这块背屏残高只有22厘米。正面先看立佛的足下，两狮之间还容得下五位小小的乐人。翻看雷玉华发表的背面照片，能看到供养人的双脚正好落在题记的上框线上。\n\n雷玉华图注作533年、四川博物院藏，记为1954年成都万佛寺出土。这里依川大展签和常青的著录，作532年、四川大学博物馆藏。常青只记成都地区出土。",
-      "topics": [{"title": "次年，上官法光造释迦立像", "url": "#sichuan-0533-shangguan-faguang", "compare": true}]
+      "topics": [
+        {
+          "title": "次年，上官法光造释迦立像",
+          "url": "#sichuan-0533-shangguan-faguang",
+          "compare": true
+        }
+      ]
     },
     "cd-511-wang": {
-      "status": "text", "order": 30, "era": "天监十年",
-      "donors": "王州子、李慧女", "intent": "愿亡父母见佛",
+      "status": "text",
+      "order": 30,
+      "era": "天监十年",
+      "donors": "王州子、李慧女",
+      "intent": "愿亡父母见佛",
       "evidence": "背面题记里有四个字特别实在，叫“咸割身口”。夫妻俩从日常衣食里省下钱来造佛。丈夫的名字，故宫录文作王州子，现场展签作王叔子。"
     },
     "cd-530-huangzang": {
-      "status": "text", "order": 40, "era": "中大通二年",
-      "donors": "比丘晃藏", "intent": "为亡父母造像，愿先灵与眷属离苦",
+      "status": "text",
+      "order": 40,
+      "era": "中大通二年",
+      "donors": "比丘晃藏",
+      "intent": "为亡父母造像，愿先灵与眷属离苦",
       "evidence": "背面两处僧人修行的场景之间，留下了晃藏的愿文。他先写亡故的父母，随后写到历代先人、眼下的亲人，最后把三界六道也包括进来。"
     },
-    "cd-buddha-head-1784": {"status": "pending", "evidence": "宽巷子出土佛头。现场说明记录出土与年代，未见题记依据。"},
-    "cd-undated-screen": {"status": "pending", "evidence": "商业街背屏式佛造像。展签只说明组合与出土地点，不能套用同地出土纪年像的文字。"},
-    "nelson-51-27": {"status": "pending", "evidence": "51-27 下部有未完成的供养人群像，馆录未提供相应题名。"},
-    "sama-eastern-wei-maitreya": {"status": "pending", "evidence": "85.37 展签提供东魏断代与河南石窟风格比较，未列本件铭文。"},
-    "freer-cosmic-buddha": {"status": "pending", "evidence": "F1923.15 衣上为宇宙图像。相关拓片的年代字段还需与原件题记对证。"},
-    "mfa-1843": {"status": "pending", "evidence": "2014.39 展签题名为供养碑，未说明是否刻有供养文字。"},
-    "shanxi-seven-figures-1805": {"status": "pending", "evidence": "华塔村出土七尊像，展签的出土记录未列这组造像的题记。"},
-    "museum-1852": {"status": "pending", "evidence": "F1911.412 背面是阴刻佛像，未找到古代造像题记的著录。"},
-    "met-1823": {"status": "pending", "evidence": "1988.303 馆方讨论四佛塔的结构和礼拜功能，未见题刻记录。"},
-    "cle-570s-dual": {"status": "pending", "evidence": "1993.108 馆方与展签从两面图像、风格讨论约570年代的断代，未见铭文依据。"},
-    "freer-pensive-maitreya": {"status": "pending", "evidence": "F1911.411 展签与馆藏页说明思惟姿态与约年，未见发愿题名。"}
+    "cd-buddha-head-1784": {
+      "status": "pending",
+      "evidence": "宽巷子出土佛头。现场说明记录出土与年代，未见题记依据。"
+    },
+    "cd-undated-screen": {
+      "status": "pending",
+      "evidence": "商业街背屏式佛造像。展签只说明组合与出土地点，不能套用同地出土纪年像的文字。"
+    },
+    "nelson-51-27": {
+      "status": "pending",
+      "evidence": "51-27 下部有未完成的供养人群像，馆录未提供相应题名。"
+    },
+    "sama-eastern-wei-maitreya": {
+      "status": "pending",
+      "evidence": "85.37 展签提供东魏断代与河南石窟风格比较，未列本件铭文。"
+    },
+    "freer-cosmic-buddha": {
+      "status": "pending",
+      "evidence": "F1923.15 衣上为宇宙图像。相关拓片的年代字段还需与原件题记对证。"
+    },
+    "mfa-1843": {
+      "status": "pending",
+      "evidence": "2014.39 展签题名为供养碑，未说明是否刻有供养文字。"
+    },
+    "shanxi-seven-figures-1805": {
+      "status": "pending",
+      "evidence": "华塔村出土七尊像，展签的出土记录未列这组造像的题记。"
+    },
+    "museum-1852": {
+      "status": "pending",
+      "evidence": "F1911.412 背面是阴刻佛像，未找到古代造像题记的著录。"
+    },
+    "met-1823": {
+      "status": "pending",
+      "evidence": "1988.303 馆方讨论四佛塔的结构和礼拜功能，未见题刻记录。"
+    },
+    "cle-570s-dual": {
+      "status": "pending",
+      "evidence": "1993.108 馆方与展签从两面图像、风格讨论约570年代的断代，未见铭文依据。"
+    },
+    "freer-pensive-maitreya": {
+      "status": "pending",
+      "evidence": "F1911.411 展签与馆藏页说明思惟姿态与约年，未见发愿题名。"
+    },
+    "slam-505-shang-qi": {
+      "status": "recorded",
+      "order": 55,
+      "focus": 4722,
+      "evidence": "现场展签：碑背铭刻河南汲县崇礼村尚齐及另外七十九位信众姓名，正始二年（505）。展厅碑背照片（非原碑直接观看）可作进一步研究线索。",
+      "era": "正始二年",
+      "donors": "尚齐等八十位信众"
+    }
   }
 }

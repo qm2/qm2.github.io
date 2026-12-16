@@ -1311,5 +1311,93 @@
       "vg-163"
     ],
     "role": "label"
+  },
+  {
+    "source_number": 4694,
+    "source_filename": "Image_20261215204441_4694_19.jpg",
+    "record_ids": [
+      "vg-slam-4694"
+    ],
+    "role": "artwork"
+  },
+  {
+    "source_number": 4697,
+    "source_filename": "Image_20261215204441_4697_19.jpg",
+    "record_ids": [
+      "vg-slam-4694"
+    ],
+    "role": "detail"
+  },
+  {
+    "source_number": 4698,
+    "source_filename": "Image_20261215204441_4698_19.jpg",
+    "record_ids": [
+      "vg-slam-4694"
+    ],
+    "role": "label"
+  },
+  {
+    "source_number": 4699,
+    "source_filename": "Image_20261215204441_4699_19.jpg",
+    "record_ids": [
+      "vg-slam-4699"
+    ],
+    "role": "artwork"
+  },
+  {
+    "source_number": 4700,
+    "source_filename": "Image_20261215204441_4700_19.jpg",
+    "record_ids": [
+      "vg-slam-4699"
+    ],
+    "role": "detail"
+  },
+  {
+    "source_number": 4702,
+    "source_filename": "Image_20261215204441_4702_19.jpg",
+    "record_ids": [
+      "vg-slam-4699"
+    ],
+    "role": "label"
+  },
+  {
+    "source_number": 4703,
+    "source_filename": "Image_20261215204441_4703_19.jpg",
+    "record_ids": [
+      "vg-slam-4703"
+    ],
+    "role": "artwork"
+  },
+  {
+    "source_number": 4704,
+    "source_filename": "Image_20261215204441_4704_19.jpg",
+    "record_ids": [
+      "vg-slam-4703"
+    ],
+    "role": "detail"
+  },
+  {
+    "source_number": 4707,
+    "source_filename": "Image_20261215204441_4707_19.jpg",
+    "record_ids": [
+      "vg-slam-4703"
+    ],
+    "role": "label"
+  },
+  {
+    "source_number": 4708,
+    "source_filename": "Image_20261215204441_4708_19.jpg",
+    "record_ids": [
+      "vg-slam-4708"
+    ],
+    "role": "artwork"
+  },
+  {
+    "source_number": 4709,
+    "source_filename": "Image_20261215204441_4709_19.jpg",
+    "record_ids": [
+      "vg-slam-4708"
+    ],
+    "role": "label"
   }
 ]

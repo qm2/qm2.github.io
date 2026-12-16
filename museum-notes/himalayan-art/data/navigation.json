@@ -4881,6 +4881,66 @@
       "material": "金属",
       "theme": "观音",
       "reading_unit_ids": []
+    },
+    {
+      "shelf": "northwest",
+      "work_id": "w4760",
+      "title_zh": "克什米尔自在坐观音（带马头）",
+      "title_en": "Seated Lokesvara",
+      "date_start": 700,
+      "date_end": 899,
+      "date_label": "8—9世纪",
+      "region_ids": [
+        "kashmir"
+      ],
+      "display_museum_id": "slam",
+      "collection_museum_id": "slam",
+      "map_enabled": true,
+      "map_associations": [
+        {
+          "place_id": "kashmir",
+          "relationship": "origin",
+          "certainty": "stated"
+        }
+      ],
+      "primary_photo": "h4760",
+      "thumbnail_path": "https://images.mertonmuseum.com/museum-notes/himalayan-art/images/slam-2026/4760-74ee05c83d7d.webp",
+      "chapter_ids": [],
+      "collection": "圣路易斯美术馆",
+      "search": "克什米尔自在坐观音（带马头） Seated Lokesvara 256:1955 黄铜，银与铜镶嵌，残彩 圣路易斯美术馆 圣路易斯美术馆 克什米尔 克什米尔",
+      "material": "金属",
+      "theme": "观音",
+      "reading_unit_ids": []
+    },
+    {
+      "shelf": "nepal",
+      "work_id": "w4765",
+      "title_zh": "金刚萨埵坐像",
+      "title_en": "Seated Vajrasattva",
+      "date_start": 1000,
+      "date_end": 1099,
+      "date_label": "11世纪",
+      "region_ids": [
+        "nepal-broad"
+      ],
+      "display_museum_id": "slam",
+      "collection_museum_id": "slam",
+      "map_enabled": true,
+      "map_associations": [
+        {
+          "place_id": "nepal-broad",
+          "relationship": "origin",
+          "certainty": "stated"
+        }
+      ],
+      "primary_photo": "h4765",
+      "thumbnail_path": "https://images.mertonmuseum.com/museum-notes/himalayan-art/images/slam-2026/4765-74eb307ded3b.webp",
+      "chapter_ids": [],
+      "collection": "圣路易斯美术馆",
+      "search": "金刚萨埵坐像 Seated Vajrasattva 25:1968 鎏金铜合金 圣路易斯美术馆 圣路易斯美术馆 尼泊尔 尼泊尔：具体地区未定",
+      "material": "金属",
+      "theme": "本尊与护法",
+      "reading_unit_ids": []
     }
   ],
   "external_works": {
@@ -5724,6 +5784,16 @@
       "longitude": -82.216782,
       "url": "https://amam.oberlin.edu/",
       "coordinate_source": "https://commons.wikimedia.org/wiki/Category:Allen_Memorial_Art_Museum"
+    },
+    {
+      "museum_id": "slam",
+      "label_zh": "圣路易斯美术馆",
+      "name_en": "Saint Louis Art Museum",
+      "city": "圣路易斯",
+      "latitude": 38.639,
+      "longitude": -90.294,
+      "url": "https://www.slam.org/",
+      "coordinates_precision": "institution_navigation"
     }
   ]
 }

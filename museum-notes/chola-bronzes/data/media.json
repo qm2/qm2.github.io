@@ -2564,5 +2564,214 @@
         "height": 1276
       }
     ]
+  },
+  "4746": {
+    "id": "4746",
+    "original_filename": "Image_20261215204441_4746_19.jpg",
+    "source_folder": "圣路易斯美术馆",
+    "sha256": "e364ebd29357895d70cb21f2017c9503ae1771611925bbb54d99af5626641a74",
+    "source_sha256": "4f365db7391e8db8ba5fec8c91ba16e0d6bf06fe2b173688466c5a826bbd50f1",
+    "width": 1087,
+    "height": 1450,
+    "rotation": 0,
+    "role": "artwork",
+    "original_url": "https://images.mertonmuseum.com/museum-notes/chola-bronzes/images/slam-2026/4746-e364ebd29357.webp",
+    "variants": [
+      {
+        "url": "https://images.mertonmuseum.com/museum-notes/chola-bronzes/images/slam-2026/4746-e364ebd29357.webp",
+        "width": 1087,
+        "height": 1450
+      }
+    ]
+  },
+  "4747": {
+    "id": "4747",
+    "original_filename": "Image_20261215204441_4747_19.jpg",
+    "source_folder": "圣路易斯美术馆",
+    "sha256": "f4ed3c5f4bffbc9c79f446dbe585c1a77c7928cbeeac7d066c88965d8e3788ff",
+    "source_sha256": "d5487ea18a95e71bb1110b0fc894c45eb120e636d0f28bc060cae8e7e80a57c6",
+    "width": 1087,
+    "height": 1450,
+    "rotation": 0,
+    "role": "artwork",
+    "original_url": "https://images.mertonmuseum.com/museum-notes/chola-bronzes/images/slam-2026/4747-f4ed3c5f4bff.webp",
+    "variants": [
+      {
+        "url": "https://images.mertonmuseum.com/museum-notes/chola-bronzes/images/slam-2026/4747-f4ed3c5f4bff.webp",
+        "width": 1087,
+        "height": 1450
+      }
+    ]
+  },
+  "4749": {
+    "id": "4749",
+    "original_filename": "Image_20261215204441_4749_19.jpg",
+    "source_folder": "圣路易斯美术馆",
+    "sha256": "8ae1d962137dc45dba48a1325e848b8dd3056bc751753513aa1d0f75c50d3c31",
+    "source_sha256": "e978e7eccd533605919100b8076b14269fec2711ecf078a583fde80b44b03484",
+    "width": 1087,
+    "height": 1450,
+    "rotation": 0,
+    "role": "artwork",
+    "original_url": "https://images.mertonmuseum.com/museum-notes/chola-bronzes/images/slam-2026/4749-8ae1d962137d.webp",
+    "variants": [
+      {
+        "url": "https://images.mertonmuseum.com/museum-notes/chola-bronzes/images/slam-2026/4749-8ae1d962137d.webp",
+        "width": 1087,
+        "height": 1450
+      }
+    ]
+  },
+  "4750": {
+    "id": "4750",
+    "original_filename": "Image_20261215204441_4750_19.jpg",
+    "source_folder": "圣路易斯美术馆",
+    "sha256": "76bafc6ef87fff9dff551b32f1da032d997b5ef5a0f7bfcdf77c2782a1573e6b",
+    "source_sha256": "5280555765b96904e65b896a955e76d593ff897e138026e34aa8870f66dbfb55",
+    "width": 1350,
+    "height": 1012,
+    "rotation": 0,
+    "role": "label",
+    "original_url": "https://images.mertonmuseum.com/museum-notes/chola-bronzes/images/slam-2026/4750-76bafc6ef87f.webp",
+    "variants": [
+      {
+        "url": "https://images.mertonmuseum.com/museum-notes/chola-bronzes/images/slam-2026/4750-76bafc6ef87f.webp",
+        "width": 1350,
+        "height": 1012
+      }
+    ]
+  },
+  "4751": {
+    "id": "4751",
+    "original_filename": "Image_20261215204441_4751_19.jpg",
+    "source_folder": "圣路易斯美术馆",
+    "sha256": "904e1cb98f543400b35a0c8ddc35bd88ad788dd6d7963a38f19d91ed79539111",
+    "source_sha256": "44ab455505a1280b6afe89ef8d2dd0efe671eb218c6439a3664c161cba1b641c",
+    "width": 1087,
+    "height": 1450,
+    "rotation": 0,
+    "role": "artwork",
+    "original_url": "https://images.mertonmuseum.com/museum-notes/chola-bronzes/images/slam-2026/4751-904e1cb98f54.webp",
+    "variants": [
+      {
+        "url": "https://images.mertonmuseum.com/museum-notes/chola-bronzes/images/slam-2026/4751-904e1cb98f54.webp",
+        "width": 1087,
+        "height": 1450
+      }
+    ]
+  },
+  "4752": {
+    "id": "4752",
+    "original_filename": "Image_20261215204441_4752_19.jpg",
+    "source_folder": "圣路易斯美术馆",
+    "sha256": "11568d04e4c616d7fc177a6c4a621ec4ce4d3b329cd248f11f9c96714c462519",
+    "source_sha256": "110933c29237cf9ee539c3e972e23bd9a0862feaaa65f3b652db679776ab1bb0",
+    "width": 960,
+    "height": 1280,
+    "rotation": 0,
+    "role": "artwork",
+    "original_url": "https://images.mertonmuseum.com/museum-notes/chola-bronzes/images/slam-2026/4752-11568d04e4c6.webp",
+    "variants": [
+      {
+        "url": "https://images.mertonmuseum.com/museum-notes/chola-bronzes/images/slam-2026/4752-11568d04e4c6.webp",
+        "width": 960,
+        "height": 1280
+      }
+    ]
+  },
+  "4753": {
+    "id": "4753",
+    "original_filename": "Image_20261215204441_4753_19.jpg",
+    "source_folder": "圣路易斯美术馆",
+    "sha256": "245ad9aaa7f125e34f6b0fad9ce0b829ba1eecd5647bdd268a7afacc13840df4",
+    "source_sha256": "18b465ae36242f8f2731b93e437bcabd216874c1a88392cad7cdf57df5a2877c",
+    "width": 1087,
+    "height": 1450,
+    "rotation": 0,
+    "role": "artwork",
+    "original_url": "https://images.mertonmuseum.com/museum-notes/chola-bronzes/images/slam-2026/4753-245ad9aaa7f1.webp",
+    "variants": [
+      {
+        "url": "https://images.mertonmuseum.com/museum-notes/chola-bronzes/images/slam-2026/4753-245ad9aaa7f1.webp",
+        "width": 1087,
+        "height": 1450
+      }
+    ]
+  },
+  "4756": {
+    "id": "4756",
+    "original_filename": "Image_20261215204441_4756_19.jpg",
+    "source_folder": "圣路易斯美术馆",
+    "sha256": "58bca3e55617546465a0c2df2fc042b2a51444ab9739b53a0fc1a4c62c17d839",
+    "source_sha256": "37349d451fac82773ced0bf4a6da1dfc8878af2458179fee09e961d0bb113ea5",
+    "width": 1350,
+    "height": 1012,
+    "rotation": 0,
+    "role": "label",
+    "original_url": "https://images.mertonmuseum.com/museum-notes/chola-bronzes/images/slam-2026/4756-58bca3e55617.webp",
+    "variants": [
+      {
+        "url": "https://images.mertonmuseum.com/museum-notes/chola-bronzes/images/slam-2026/4756-58bca3e55617.webp",
+        "width": 1350,
+        "height": 1012
+      }
+    ]
+  },
+  "4757": {
+    "id": "4757",
+    "original_filename": "Image_20261215204441_4757_19.jpg",
+    "source_folder": "圣路易斯美术馆",
+    "sha256": "88aa12b2dff7090c248c655ae8343a521458e9cf11d9fcad9f32d440ad83065d",
+    "source_sha256": "a497b13e6315a9cf7ac32a71a73ccaef2f7f227267c5cd3427bce9aba0e2e213",
+    "width": 1087,
+    "height": 1450,
+    "rotation": 0,
+    "role": "artwork",
+    "original_url": "https://images.mertonmuseum.com/museum-notes/chola-bronzes/images/slam-2026/4757-88aa12b2dff7.webp",
+    "variants": [
+      {
+        "url": "https://images.mertonmuseum.com/museum-notes/chola-bronzes/images/slam-2026/4757-88aa12b2dff7.webp",
+        "width": 1087,
+        "height": 1450
+      }
+    ]
+  },
+  "4758": {
+    "id": "4758",
+    "original_filename": "Image_20261215204441_4758_19.jpg",
+    "source_folder": "圣路易斯美术馆",
+    "sha256": "7439766c560456b293c0931d075bf7c26fbaec9c14e11b593182046b7900f7ce",
+    "source_sha256": "479c63c0d3fb171eed0a505587f9c933fd451235b5f3f942a803e3c134cb770b",
+    "width": 1087,
+    "height": 1450,
+    "rotation": 0,
+    "role": "artwork",
+    "original_url": "https://images.mertonmuseum.com/museum-notes/chola-bronzes/images/slam-2026/4758-7439766c5604.webp",
+    "variants": [
+      {
+        "url": "https://images.mertonmuseum.com/museum-notes/chola-bronzes/images/slam-2026/4758-7439766c5604.webp",
+        "width": 1087,
+        "height": 1450
+      }
+    ]
+  },
+  "4759": {
+    "id": "4759",
+    "original_filename": "Image_20261215204441_4759_19.jpg",
+    "source_folder": "圣路易斯美术馆",
+    "sha256": "56881eaf0e87a31353a7a51a2be45dd2c31dbdace35fa7293d4e3085f13bde4e",
+    "source_sha256": "c9b26e09263896f6316cb8c0763da0a47cd21263b909247a04dc4ee4d9997641",
+    "width": 1350,
+    "height": 1012,
+    "rotation": 0,
+    "role": "label",
+    "original_url": "https://images.mertonmuseum.com/museum-notes/chola-bronzes/images/slam-2026/4759-56881eaf0e87.webp",
+    "variants": [
+      {
+        "url": "https://images.mertonmuseum.com/museum-notes/chola-bronzes/images/slam-2026/4759-56881eaf0e87.webp",
+        "width": 1350,
+        "height": 1012
+      }
+    ]
   }
 }

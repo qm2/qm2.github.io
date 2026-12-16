@@ -3195,5 +3195,177 @@
       203,
       531
     ]
+  },
+  {
+    "id": "w-slam-4769",
+    "group_id": "SLAM",
+    "title": "犍陀罗灰泥大佛首",
+    "title_original": "Head of a Buddha",
+    "date": "4世纪",
+    "date_range": [
+      300,
+      399
+    ],
+    "date_range_basis": "现场展签",
+    "material": "灰泥，残存彩绘",
+    "dimensions": "",
+    "accession": "43:1931",
+    "collection_museum": "slam",
+    "private_collection": null,
+    "viewing_museum": "slam",
+    "place": "gandhara",
+    "place_relation": "地域据现场展签",
+    "findspot_known": false,
+    "photos": [
+      "eb-slam-4769",
+      "eb-slam-4770",
+      "eb-slam-4772"
+    ],
+    "photo": "eb-slam-4769",
+    "labels": [
+      "eb-slam-4773"
+    ],
+    "sources": [],
+    "notes": [
+      "现场的尺度令人震撼，低垂双目与理性、古典的面部比例，使人联想到希腊雕塑。"
+    ],
+    "units": [],
+    "museum_map": "slam"
+  },
+  {
+    "id": "w-slam-4774",
+    "group_id": "SLAM",
+    "title": "马图拉男性头像",
+    "title_original": "Head of a Male Figure",
+    "date": "2世纪末",
+    "date_range": [
+      175,
+      199
+    ],
+    "date_range_basis": "现场展签",
+    "material": "砂岩",
+    "dimensions": "",
+    "accession": "3:1970",
+    "collection_museum": "slam",
+    "private_collection": null,
+    "viewing_museum": "slam",
+    "place": "mathura",
+    "place_relation": "地域据现场展签",
+    "findspot_known": false,
+    "photos": [
+      "eb-slam-4774"
+    ],
+    "photo": "eb-slam-4774",
+    "labels": [
+      "eb-slam-4775"
+    ],
+    "sources": [],
+    "notes": [
+      "圆胖的脸、上翘的胡须与佛陀理想化的面相形成对比。展签推测可能是夜叉或其王者，身份未定。"
+    ],
+    "units": [],
+    "museum_map": "slam"
+  },
+  {
+    "id": "w-slam-4776",
+    "group_id": "SLAM",
+    "title": "犍陀罗菩萨立像（或弥勒）",
+    "title_original": "Standing Bodhisattva",
+    "date": "2世纪",
+    "date_range": [
+      100,
+      199
+    ],
+    "date_range_basis": "现场展签",
+    "material": "千枚岩（含云母片岩）",
+    "dimensions": "",
+    "accession": "22:1954",
+    "collection_museum": "slam",
+    "private_collection": null,
+    "viewing_museum": "slam",
+    "place": "gandhara",
+    "place_relation": "地域据现场展签",
+    "findspot_known": false,
+    "photos": [
+      "eb-slam-4776"
+    ],
+    "photo": "eb-slam-4776",
+    "labels": [
+      "eb-slam-4777"
+    ],
+    "sources": [],
+    "notes": [
+      "展签推测为弥勒；垂落的衣褶带有希腊化雕塑的影响。"
+    ],
+    "units": [],
+    "museum_map": "slam"
+  },
+  {
+    "id": "w-slam-4778",
+    "group_id": "SLAM",
+    "title": "犍陀罗灰泥头像",
+    "title_original": "Head of a Figure",
+    "date": "4世纪",
+    "date_range": [
+      300,
+      399
+    ],
+    "date_range_basis": "现场展签",
+    "material": "灰泥，残存彩绘",
+    "dimensions": "",
+    "accession": "30:1931",
+    "collection_museum": "slam",
+    "private_collection": null,
+    "viewing_museum": "slam",
+    "place": "gandhara",
+    "place_relation": "地域据现场展签",
+    "findspot_known": false,
+    "photos": [
+      "eb-slam-4778"
+    ],
+    "photo": "eb-slam-4778",
+    "labels": [
+      "eb-slam-4779"
+    ],
+    "sources": [],
+    "notes": [
+      "细看发束以及眼鼻的塑造。"
+    ],
+    "units": [],
+    "museum_map": "slam"
+  },
+  {
+    "id": "w-slam-4780",
+    "group_id": "SLAM",
+    "title": "犍陀罗戴冠灰泥头像",
+    "title_original": "Head of a Figure",
+    "date": "4世纪",
+    "date_range": [
+      300,
+      399
+    ],
+    "date_range_basis": "现场展签",
+    "material": "灰泥，残存彩绘",
+    "dimensions": "",
+    "accession": "29:1931",
+    "collection_museum": "slam",
+    "private_collection": null,
+    "viewing_museum": "slam",
+    "place": "gandhara",
+    "place_relation": "地域据现场展签",
+    "findspot_known": false,
+    "photos": [
+      "eb-slam-4780"
+    ],
+    "photo": "eb-slam-4780",
+    "labels": [
+      "eb-slam-4781"
+    ],
+    "sources": [],
+    "notes": [
+      "额头上方双层叶饰冠，嘴角凹陷与张开的眼睛呈现鲜明个性。"
+    ],
+    "units": [],
+    "museum_map": "slam"
   }
 ]

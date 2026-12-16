@@ -70,6 +70,10 @@
     "basello-2019": [
       "Gian Pietro Basello：2019年《Gli Assiri all’ombra del Vesuvio》条目7，第206页",
       "https://unora.unior.it/retrieve/dfd1bedd-6b1a-d55a-e053-3705fe0af723/Graziani2019%20SCHEDE%20Assiri%20ombra%20del%20Vesuvio%20Mostra%20MANN.pdf"
+    ],
+    "slam": [
+      "圣路易斯美术馆 · Relief with Winged Genie",
+      "https://www.slam.org/collection/objects/32225/"
     ]
   },
   "works": [
@@ -328,6 +332,56 @@
       ],
       "marker": "原位有争议",
       "look": "长喙朝右。沿着垂下的羽翼，可以一直看到衣摆的流苏和赤足。"
+    },
+    {
+      "id": "slam-186-1925",
+      "title": "圣树前的有翼精灵",
+      "original_title": "Relief with Winged Genie",
+      "museum": "圣路易斯美术馆",
+      "viewing_city": "圣路易斯",
+      "accession": "186:1925",
+      "date": "公元前883—859年",
+      "material": "雪花石（Alabaster）",
+      "dimensions": "高151.1 × 宽89.5厘米",
+      "original_room": "尼姆鲁德西北宫 L 室，馆方未列具体壁板号",
+      "marker": "L 室",
+      "object_count": 1,
+      "visit_date": "2026-12-15",
+      "photo": "slam-front",
+      "label": "slam-label",
+      "look": "精灵面向左方，举起锥形器物。另一手提着的桶，紧挨圣树下垂的枝叶。",
+      "notes": [
+        {
+          "text": "顺着树梢看过去，楔形文字从叶片间延伸到人物面前，又越过羽翼。馆方把这棵树解释为程式化的椰枣树，将精灵的仪式与国王治下的丰饶联系起来。",
+          "sources": [
+            "slam"
+          ]
+        },
+        {
+          "text": "馆方将这件浮雕的出土地记为尼姆鲁德西北宫 L 室。它与纳尔逊藏的 L-10 同室，两位精灵的朝向相反。现有记录还不足以确定它们在墙上是否相邻。",
+          "sources": [
+            "slam",
+            "nelson"
+          ]
+        },
+        {
+          "text": "据圣路易斯美术馆的来源记录，莱亚德发掘后，浮雕由一位英国军官收藏，后来传给他的儿子。1925 年，美术馆从伦敦 Spink & Son 购入。纳尔逊的 L-10 则曾藏于圣路易斯商业图书馆，1940 年才转入纳尔逊。",
+          "sources": [
+            "slam",
+            "nelson"
+          ]
+        }
+      ],
+      "details": [
+        {
+          "photo": "slam-detail1",
+          "caption": "人物与楔形铭文"
+        },
+        {
+          "photo": "slam-detail2",
+          "caption": "圣树及纹饰"
+        }
+      ]
     }
   ],
   "background": {
@@ -597,6 +651,86 @@
       ],
       "kind": "label",
       "work": "vatican-14990"
+    },
+    "slam-front": {
+      "photo": "https://images.mertonmuseum.com/museum-notes/nimrud-guardians/images/slam-2026/4782-bf5cfe999154.webp",
+      "original_url": "https://images.mertonmuseum.com/museum-notes/nimrud-guardians/images/slam-2026/4782-bf5cfe999154.webp",
+      "width": 1087,
+      "height": 1450,
+      "rotation": 0,
+      "caption": "slam-front",
+      "kind": "photo",
+      "source_filename": "Image_20261215204441_4782_19.jpg",
+      "source_sha256": "8e69df4684027d1bfcf67f76baff9f988973d9ebc461fd8e348c774c54224e9d",
+      "sha256": "bf5cfe9991541473beee6e0ff99fa2650bc3623e595c0825a7ef29c4cc85afdf",
+      "variants": [
+        {
+          "path": "https://images.mertonmuseum.com/museum-notes/nimrud-guardians/images/slam-2026/4782-bf5cfe999154.webp",
+          "width": 1087,
+          "height": 1450
+        }
+      ],
+      "work": "slam-186-1925"
+    },
+    "slam-detail1": {
+      "photo": "https://images.mertonmuseum.com/museum-notes/nimrud-guardians/images/slam-2026/4783-163f2ff8c03e.webp",
+      "original_url": "https://images.mertonmuseum.com/museum-notes/nimrud-guardians/images/slam-2026/4783-163f2ff8c03e.webp",
+      "width": 1087,
+      "height": 1450,
+      "rotation": 0,
+      "caption": "slam-detail1",
+      "kind": "detail",
+      "source_filename": "Image_20261215204441_4783_19.jpg",
+      "source_sha256": "76667db01eb3b45f196fa5c2e8348384e3310f71857656fd26df8f06dd82414c",
+      "sha256": "163f2ff8c03eb2d1f25c2bc0f39cd28678991d4288652f4107e28e9a78a2e2cc",
+      "variants": [
+        {
+          "path": "https://images.mertonmuseum.com/museum-notes/nimrud-guardians/images/slam-2026/4783-163f2ff8c03e.webp",
+          "width": 1087,
+          "height": 1450
+        }
+      ],
+      "work": "slam-186-1925"
+    },
+    "slam-detail2": {
+      "photo": "https://images.mertonmuseum.com/museum-notes/nimrud-guardians/images/slam-2026/4784-161a4481d9a5.webp",
+      "original_url": "https://images.mertonmuseum.com/museum-notes/nimrud-guardians/images/slam-2026/4784-161a4481d9a5.webp",
+      "width": 1450,
+      "height": 1087,
+      "rotation": 0,
+      "caption": "slam-detail2",
+      "kind": "detail",
+      "source_filename": "Image_20261215204441_4784_19.jpg",
+      "source_sha256": "8ed9fdb1f7b3416469a20f6af62d14aa536b0afb9b8f4032fbbba81d2d963ec8",
+      "sha256": "161a4481d9a528dffdb4f2036c2267c7dcf23bad89f4a4e04d64f31c7fe57c07",
+      "variants": [
+        {
+          "path": "https://images.mertonmuseum.com/museum-notes/nimrud-guardians/images/slam-2026/4784-161a4481d9a5.webp",
+          "width": 1450,
+          "height": 1087
+        }
+      ],
+      "work": "slam-186-1925"
+    },
+    "slam-label": {
+      "photo": "https://images.mertonmuseum.com/museum-notes/nimrud-guardians/images/slam-2026/4785-676a2afb3acc.webp",
+      "original_url": "https://images.mertonmuseum.com/museum-notes/nimrud-guardians/images/slam-2026/4785-676a2afb3acc.webp",
+      "width": 1350,
+      "height": 1012,
+      "rotation": 0,
+      "caption": "slam-label",
+      "kind": "label",
+      "source_filename": "Image_20261215204441_4785_19.jpg",
+      "source_sha256": "9354b398e5bab0433f80c65aad38c95189240590162e03dd4a5de42700637ff6",
+      "sha256": "676a2afb3accaa35bfcd9e5cfd1616fada363fa19177d4902f159f1ca05da01a",
+      "variants": [
+        {
+          "path": "https://images.mertonmuseum.com/museum-notes/nimrud-guardians/images/slam-2026/4785-676a2afb3acc.webp",
+          "width": 1350,
+          "height": 1012
+        }
+      ],
+      "work": "slam-186-1925"
     }
   },
   "location_note": {
@@ -633,14 +767,16 @@
     },
     {
       "title": "圣树旁的守护者",
-      "text": "纳尔逊的 L-10 保留了举锥、提桶的动作。金贝尔的两块残片只留下人物的上半身。",
+      "text": "纳尔逊的L-10与圣路易斯的浮雕同出西北宫L室；两者人物朝向相反。金贝尔残片保留人物上半身。",
       "works": [
         "nelson-40-17",
+        "slam-186-1925",
         "kimbell-pair"
       ],
       "sources": [
         "nelson",
-        "kimbell"
+        "kimbell",
+        "slam"
       ],
       "id": "room-l",
       "short": "L 室"

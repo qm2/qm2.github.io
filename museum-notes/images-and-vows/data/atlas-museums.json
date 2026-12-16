@@ -172,5 +172,15 @@
     "url": "https://sum.scu.edu.cn/",
     "coordinate_note": "成都市武侯区望江路19号，望江校区馆舍位置示意。",
     "coordinate_source": "https://mapcarta.com/W711177630"
+  },
+  {
+    "id": "slam",
+    "name": "圣路易斯美术馆",
+    "name_en": "Saint Louis Art Museum",
+    "city": "圣路易斯",
+    "lon": -90.294,
+    "lat": 38.639,
+    "url": "https://www.slam.org/",
+    "coordinate_note": "观看机构馆舍坐标"
   }
 ]

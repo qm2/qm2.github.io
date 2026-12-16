@@ -2146,5 +2146,81 @@
         "photos": []
       }
     ]
+  },
+  {
+    "slug": "slam-182-1919",
+    "title": "白石释迦立佛",
+    "museum": "圣路易斯美术馆",
+    "accession": "182:1919",
+    "date": "北齐或隋，6世纪末",
+    "cover": "4730",
+    "photos": [
+      "4730",
+      "4731",
+      "4732"
+    ],
+    "labels": [
+      "4733"
+    ],
+    "featured": false,
+    "material": "大理石，残存彩绘",
+    "region": "中国",
+    "dimensions": "",
+    "related": [
+      "seattle-buddha",
+      "portland-bodhisattva"
+    ],
+    "notes": [],
+    "sources": [],
+    "observation": "平静面容和宽大衣袍，左肩以下有扇形衣扣，两踝之间留有果实状纹样。",
+    "sections": [
+      {
+        "title": "现场细看",
+        "paragraphs": [
+          "平静面容和宽大衣袍，左肩以下有扇形衣扣，两踝之间留有果实状纹样。",
+          "断代与材料据现场展签。"
+        ],
+        "sources": [],
+        "photos": []
+      }
+    ]
+  },
+  {
+    "slug": "slam-181-1919",
+    "title": "白石菩萨立像",
+    "museum": "圣路易斯美术馆",
+    "accession": "181:1919",
+    "date": "隋，6世纪末",
+    "cover": "4734",
+    "photos": [
+      "4734",
+      "4735",
+      "4736"
+    ],
+    "labels": [
+      "4737"
+    ],
+    "featured": false,
+    "material": "大理石，残存彩绘",
+    "region": "中国",
+    "dimensions": "",
+    "related": [
+      "seattle-buddha",
+      "portland-bodhisattva"
+    ],
+    "notes": [],
+    "sources": [],
+    "observation": "璎珞在胸腹前交错，背面也有雕饰；白石表面仍可见少量彩绘。",
+    "sections": [
+      {
+        "title": "现场细看",
+        "paragraphs": [
+          "璎珞在胸腹前交错，背面也有雕饰；白石表面仍可见少量彩绘。",
+          "断代与材料据现场展签。"
+        ],
+        "sources": [],
+        "photos": []
+      }
+    ]
   }
 ]

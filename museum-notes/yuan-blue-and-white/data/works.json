@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-14",
+  "updated": "2026-12-15",
   "cover": "lion-head-jar",
   "intro": "在海外的博物馆里，我一次次遇见景德镇的青花。白瓷上，牡丹开得浓，水波细如丝。这一抹蓝，也牵着钴料东来、瓷器远航的往事。",
   "sections": [
@@ -10,7 +10,8 @@
       "works": [
         "lion-head-jar",
         "sama-lion-jar",
-        "shanxi-peony-jar"
+        "shanxi-peony-jar",
+        "slam-lion-jar"
       ]
     },
     {
@@ -19,7 +20,8 @@
       "intro": "同是小口丰肩，一件把人物分在四个开光里，一件让花枝绕着瓶腹舒展。",
       "works": [
         "wuhan-four-loves",
-        "richard-kan-meiping"
+        "richard-kan-meiping",
+        "slam-meiping"
       ]
     },
     {
@@ -731,6 +733,162 @@
       "short": "圣安东尼奥 · 八棱瓶",
       "size": "",
       "view": "正面"
+    },
+    {
+      "photo": "https://images.mertonmuseum.com/museum-notes/yuan-blue-and-white/images/slam-2026/4738-2df4611ab28d.webp",
+      "original_url": "https://images.mertonmuseum.com/museum-notes/yuan-blue-and-white/images/slam-2026/4738-2df4611ab28d.webp",
+      "width": 1087,
+      "height": 1450,
+      "rotation": 0,
+      "caption": "青花狮首衔环耳罐",
+      "kind": "photo",
+      "source_filename": "Image_20261215204441_4738_19.jpg",
+      "source_sha256": "115f54b8b1310833d10654e8f3c10407dab6ce3eeba45d1ca9468e845a16db9f",
+      "sha256": "2df4611ab28dcfe3bb873619d4f5567b963ae426a3dbf881e10d755a28777840",
+      "variants": [
+        {
+          "path": "https://images.mertonmuseum.com/museum-notes/yuan-blue-and-white/images/slam-2026/4738-2df4611ab28d.webp",
+          "width": 1087,
+          "height": 1450
+        }
+      ],
+      "id": "slam-lion-jar",
+      "title": "青花狮首衔环耳罐",
+      "short": "狮首衔环耳罐",
+      "original_title": "Jar (guan) with Lion Mask Handles",
+      "museum": "圣路易斯美术馆",
+      "date": "元，14世纪早至中期",
+      "accession": "67:2014",
+      "material": "景德镇瓷，釉下钴蓝彩",
+      "unit": "blue",
+      "observation": "钴蓝深浅变化把多层纹带连成整体，肩部狮首耳与花叶纹相呼应。",
+      "note": "据2026年12月15日现场展签。",
+      "sources": [],
+      "paragraphs": [
+        {
+          "text": "钴蓝深浅变化把多层纹带连成整体，肩部狮首耳与花叶纹相呼应。",
+          "sources": []
+        }
+      ],
+      "note_sources": [],
+      "extra_photos": [
+        {
+          "photo": "https://images.mertonmuseum.com/museum-notes/yuan-blue-and-white/images/slam-2026/4740-dc42859890a6.webp",
+          "original_url": "https://images.mertonmuseum.com/museum-notes/yuan-blue-and-white/images/slam-2026/4740-dc42859890a6.webp",
+          "width": 1087,
+          "height": 1450,
+          "rotation": 0,
+          "caption": "另一角度",
+          "kind": "photo",
+          "source_filename": "Image_20261215204441_4740_19.jpg",
+          "source_sha256": "77bd26c64df75aa549e26bd57c9f0cad7fdde75ecd21862942321eff41f0419e",
+          "sha256": "dc42859890a625024b81150a27e846deb7d62fb5c96148904d526dfad377fed3",
+          "variants": [
+            {
+              "path": "https://images.mertonmuseum.com/museum-notes/yuan-blue-and-white/images/slam-2026/4740-dc42859890a6.webp",
+              "width": 1087,
+              "height": 1450
+            }
+          ]
+        },
+        {
+          "photo": "https://images.mertonmuseum.com/museum-notes/yuan-blue-and-white/images/slam-2026/4741-917569c39fdb.webp",
+          "original_url": "https://images.mertonmuseum.com/museum-notes/yuan-blue-and-white/images/slam-2026/4741-917569c39fdb.webp",
+          "width": 1350,
+          "height": 1012,
+          "rotation": 0,
+          "caption": "现场展签",
+          "kind": "label",
+          "source_filename": "Image_20261215204441_4741_19.jpg",
+          "source_sha256": "9aff598f3223e4bd06e9be587c337424d21ecaf1cdad0be3e0012ff0ed67fe2a",
+          "sha256": "917569c39fdb06318ea8f8aa59bcfa86bc32ebdf9d54ccb06d25ac4eb51df16f",
+          "variants": [
+            {
+              "path": "https://images.mertonmuseum.com/museum-notes/yuan-blue-and-white/images/slam-2026/4741-917569c39fdb.webp",
+              "width": 1350,
+              "height": 1012
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "photo": "https://images.mertonmuseum.com/museum-notes/yuan-blue-and-white/images/slam-2026/4742-76e1d26a9f11.webp",
+      "original_url": "https://images.mertonmuseum.com/museum-notes/yuan-blue-and-white/images/slam-2026/4742-76e1d26a9f11.webp",
+      "width": 1087,
+      "height": 1450,
+      "rotation": 0,
+      "caption": "青花牡丹莲纹梅瓶",
+      "kind": "photo",
+      "source_filename": "Image_20261215204441_4742_19.jpg",
+      "source_sha256": "1ca409f993a2e667d61f59dd3f09563569dbcae019976abf273c615dc1e99d03",
+      "sha256": "76e1d26a9f119148f0aef9b2ce3ca8f1e640d456f463827be26125e92bb9e724",
+      "variants": [
+        {
+          "path": "https://images.mertonmuseum.com/museum-notes/yuan-blue-and-white/images/slam-2026/4742-76e1d26a9f11.webp",
+          "width": 1087,
+          "height": 1450
+        }
+      ],
+      "id": "slam-meiping",
+      "title": "青花牡丹莲纹梅瓶",
+      "short": "牡丹莲纹梅瓶",
+      "original_title": "Prunus Vase (meiping) with Design of Peony and Lotus Scrolls",
+      "museum": "圣路易斯美术馆",
+      "date": "元，14世纪早期",
+      "accession": "2:2000",
+      "material": "景德镇瓷，釉下钴蓝彩",
+      "unit": "blue",
+      "observation": "牡丹与莲花枝叶随梅瓶饱满肩腹展开，近足处以垂瓣纹收束。",
+      "note": "据2026年12月15日现场展签。",
+      "sources": [],
+      "paragraphs": [
+        {
+          "text": "牡丹与莲花枝叶随梅瓶饱满肩腹展开，近足处以垂瓣纹收束。",
+          "sources": []
+        }
+      ],
+      "note_sources": [],
+      "extra_photos": [
+        {
+          "photo": "https://images.mertonmuseum.com/museum-notes/yuan-blue-and-white/images/slam-2026/4744-497dfd62948c.webp",
+          "original_url": "https://images.mertonmuseum.com/museum-notes/yuan-blue-and-white/images/slam-2026/4744-497dfd62948c.webp",
+          "width": 1087,
+          "height": 1450,
+          "rotation": 0,
+          "caption": "另一角度",
+          "kind": "photo",
+          "source_filename": "Image_20261215204441_4744_19.jpg",
+          "source_sha256": "e042bcf168295e0fc7c112d5561b8855bec66ed66bcd76851845d2d3014e29fd",
+          "sha256": "497dfd62948c5420f3cb4bbb808c33a8a6b1e7744406f36f15869d728bfd1377",
+          "variants": [
+            {
+              "path": "https://images.mertonmuseum.com/museum-notes/yuan-blue-and-white/images/slam-2026/4744-497dfd62948c.webp",
+              "width": 1087,
+              "height": 1450
+            }
+          ]
+        },
+        {
+          "photo": "https://images.mertonmuseum.com/museum-notes/yuan-blue-and-white/images/slam-2026/4745-c76fd819db20.webp",
+          "original_url": "https://images.mertonmuseum.com/museum-notes/yuan-blue-and-white/images/slam-2026/4745-c76fd819db20.webp",
+          "width": 1012,
+          "height": 1350,
+          "rotation": 0,
+          "caption": "现场展签",
+          "kind": "label",
+          "source_filename": "Image_20261215204441_4745_19.jpg",
+          "source_sha256": "8d79a06182264f0842406ee5863993dd378a2843f5999c7ec676b29cf22c7a66",
+          "sha256": "c76fd819db20fd18fc5190eb09f66944f864accab1435a033a51d9ec34494abf",
+          "variants": [
+            {
+              "path": "https://images.mertonmuseum.com/museum-notes/yuan-blue-and-white/images/slam-2026/4745-c76fd819db20.webp",
+              "width": 1012,
+              "height": 1350
+            }
+          ]
+        }
+      ]
     }
   ]
 }

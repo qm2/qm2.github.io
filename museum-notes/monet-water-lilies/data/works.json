@@ -1,5 +1,5 @@
 {
-  "updated": "2026-10-08",
+  "updated": "2026-12-15",
   "hero": "nelson-agapanthus",
   "museums": {
     "houston": "休斯顿美术馆",
@@ -15,7 +15,8 @@
     "princeton": "普林斯顿大学艺术博物馆",
     "private": "私人收藏",
     "portland": "波特兰艺术博物馆",
-    "carnegie": "卡内基艺术博物馆 · 匹兹堡"
+    "carnegie": "卡内基艺术博物馆 · 匹兹堡",
+    "slam": "圣路易斯美术馆"
   },
   "periods": [
     {
@@ -694,6 +695,37 @@
       "photo": "monet-690.jpg",
       "extra_photos": [],
       "record_kind": "painting"
+    },
+    {
+      "id": "slam-agapanthus",
+      "source_number": 4687,
+      "label_number": 4693,
+      "title": "睡莲（百子莲三联画中幅）",
+      "original_title": "Water Lilies",
+      "artist": "克洛德·莫奈",
+      "museum": "slam",
+      "date": "约1915—1926年",
+      "year": 1915,
+      "accession": "134:1956",
+      "material": "布面油画",
+      "dimensions": "",
+      "period": "panoramas",
+      "tags": [
+        "panoramas"
+      ],
+      "observation": "整幅蓝紫色水面间浮着黄绿花团，远望连成一片；近看不同方向的笔触彼此交叠。",
+      "paragraphs": [
+        "现场展签确认这幅为百子莲三联画中幅。与克利夫兰左幅和纳尔逊右幅重聚时，三幅构成连续水面。2026年12月15日现场观看，至此三幅均已亲见。"
+      ],
+      "sources": [],
+      "source_note": "现场展签，馆藏号134:1956。",
+      "photo": "https://images.mertonmuseum.com/museum-notes/monet-water-lilies/images/slam-2026/4687-510bed2b6e0c.webp",
+      "extra_photos": [
+        4689,
+        4692,
+        4693
+      ],
+      "record_kind": "painting"
     }
   ],
   "groups": [
@@ -722,9 +754,10 @@
     {
       "id": "agapanthus",
       "title": "三联画里，已经遇见的两幅",
-      "text": "我在克利夫兰和纳尔逊分别看过“百子莲三联画”的左幅与右幅，中幅藏于圣路易斯艺术博物馆。",
+      "text": "三联画三幅均已亲见：左幅克利夫兰，中幅圣路易斯，右幅纳尔逊。照片各自取景，不作无缝拼接。",
       "works": [
         "cleveland-agapanthus",
+        "slam-agapanthus",
         "nelson-agapanthus"
       ]
     },
@@ -957,6 +990,42 @@
       "caption": "吉维尼的日本桥（约1922年） · 休斯顿美术馆",
       "credit": "Merton参观照片",
       "kind": "personal"
+    },
+    "4687": {
+      "file": "https://images.mertonmuseum.com/museum-notes/monet-water-lilies/images/slam-2026/4687-510bed2b6e0c.webp",
+      "width": 1450,
+      "height": 1087,
+      "caption": "睡莲（百子莲三联画中幅）",
+      "credit": "Merton现场摄影",
+      "kind": "personal",
+      "sha256": "510bed2b6e0c00488953eaddea480cc244252833a26468f6379320adb2965b73"
+    },
+    "4689": {
+      "file": "https://images.mertonmuseum.com/museum-notes/monet-water-lilies/images/slam-2026/4689-75675359d005.webp",
+      "width": 1450,
+      "height": 1087,
+      "caption": "水面局部",
+      "credit": "Merton现场摄影",
+      "kind": "personal",
+      "sha256": "75675359d005ecbd28fc6b405537dd82f3243673d2c1a39a912cc603cc8b77e4"
+    },
+    "4692": {
+      "file": "https://images.mertonmuseum.com/museum-notes/monet-water-lilies/images/slam-2026/4692-97e2a0c2ba07.webp",
+      "width": 1087,
+      "height": 1450,
+      "caption": "睡莲花团局部",
+      "credit": "Merton现场摄影",
+      "kind": "personal",
+      "sha256": "97e2a0c2ba071e4da57430265f2f3a337eaf4ba6fe21eea67954491414c19f56"
+    },
+    "4693": {
+      "file": "https://images.mertonmuseum.com/museum-notes/monet-water-lilies/images/slam-2026/4693-1d8b9f37478d.webp",
+      "width": 1012,
+      "height": 1350,
+      "caption": "现场展签",
+      "credit": "Merton现场摄影",
+      "kind": "personal",
+      "sha256": "1d8b9f37478d5d15fbe8105220a53156e9f4a235e103679beff2f559e483170b"
     }
   }
 }

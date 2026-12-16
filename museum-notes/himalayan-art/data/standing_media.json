@@ -3143,5 +3143,109 @@
     ],
     "sha256": "75e7b3ea1c9b3dc152da3bd5f1da2ec22e8158f2b0130a502ff64411b01ded03",
     "original": "https://images.mertonmuseum.com/museum-notes/himalayan-art/images/dec26/h4662-75e7b3ea1c9b.webp"
+  },
+  "h4760": {
+    "width": 1087,
+    "height": 1450,
+    "variants": [
+      {
+        "path": "https://images.mertonmuseum.com/museum-notes/himalayan-art/images/slam-2026/4760-74ee05c83d7d.webp",
+        "width": 1087,
+        "height": 1450
+      }
+    ],
+    "sha256": "74ee05c83d7d30599130647c71e459b927d8fee2ae0bbb14cbacf2e675123771",
+    "original": "https://images.mertonmuseum.com/museum-notes/himalayan-art/images/slam-2026/4760-74ee05c83d7d.webp"
+  },
+  "h4761": {
+    "width": 1087,
+    "height": 1450,
+    "variants": [
+      {
+        "path": "https://images.mertonmuseum.com/museum-notes/himalayan-art/images/slam-2026/4761-97facbb3c5cb.webp",
+        "width": 1087,
+        "height": 1450
+      }
+    ],
+    "sha256": "97facbb3c5cb070f00a973ecf3534ff79f06df279e82c1f3672f8fa6cc2faf51",
+    "original": "https://images.mertonmuseum.com/museum-notes/himalayan-art/images/slam-2026/4761-97facbb3c5cb.webp"
+  },
+  "h4762": {
+    "width": 1087,
+    "height": 1450,
+    "variants": [
+      {
+        "path": "https://images.mertonmuseum.com/museum-notes/himalayan-art/images/slam-2026/4762-8d86d933eb40.webp",
+        "width": 1087,
+        "height": 1450
+      }
+    ],
+    "sha256": "8d86d933eb4061c89443c658c1c25b9bbda7855617137b1cc2a0116749a8c4dc",
+    "original": "https://images.mertonmuseum.com/museum-notes/himalayan-art/images/slam-2026/4762-8d86d933eb40.webp"
+  },
+  "h4763": {
+    "width": 1087,
+    "height": 1450,
+    "variants": [
+      {
+        "path": "https://images.mertonmuseum.com/museum-notes/himalayan-art/images/slam-2026/4763-d38479a1bf38.webp",
+        "width": 1087,
+        "height": 1450
+      }
+    ],
+    "sha256": "d38479a1bf38535462d531c1263b36534e6ebfe9fd4e76e81bd13f7832e4907b",
+    "original": "https://images.mertonmuseum.com/museum-notes/himalayan-art/images/slam-2026/4763-d38479a1bf38.webp"
+  },
+  "h4764": {
+    "width": 1012,
+    "height": 1350,
+    "variants": [
+      {
+        "path": "https://images.mertonmuseum.com/museum-notes/himalayan-art/images/slam-2026/4764-79ad72975557.webp",
+        "width": 1012,
+        "height": 1350
+      }
+    ],
+    "sha256": "79ad729755576b29c6f17c441c70b538a0fcd99501008fab164301d2ffc633f2",
+    "original": "https://images.mertonmuseum.com/museum-notes/himalayan-art/images/slam-2026/4764-79ad72975557.webp"
+  },
+  "h4765": {
+    "width": 1087,
+    "height": 1450,
+    "variants": [
+      {
+        "path": "https://images.mertonmuseum.com/museum-notes/himalayan-art/images/slam-2026/4765-74eb307ded3b.webp",
+        "width": 1087,
+        "height": 1450
+      }
+    ],
+    "sha256": "74eb307ded3baffaf48ca47eb5bc911593df0d1df8cb9c5b7b2c7021e653acce",
+    "original": "https://images.mertonmuseum.com/museum-notes/himalayan-art/images/slam-2026/4765-74eb307ded3b.webp"
+  },
+  "h4767": {
+    "width": 1087,
+    "height": 1450,
+    "variants": [
+      {
+        "path": "https://images.mertonmuseum.com/museum-notes/himalayan-art/images/slam-2026/4767-ce3b45efd2e1.webp",
+        "width": 1087,
+        "height": 1450
+      }
+    ],
+    "sha256": "ce3b45efd2e1b463441095bd4ec549fdeb3bf916c947b73f5431b9a47e338082",
+    "original": "https://images.mertonmuseum.com/museum-notes/himalayan-art/images/slam-2026/4767-ce3b45efd2e1.webp"
+  },
+  "h4768": {
+    "width": 1350,
+    "height": 1012,
+    "variants": [
+      {
+        "path": "https://images.mertonmuseum.com/museum-notes/himalayan-art/images/slam-2026/4768-a8eaec35b87f.webp",
+        "width": 1350,
+        "height": 1012
+      }
+    ],
+    "sha256": "a8eaec35b87f4cd680cc2659933840165d04afbb43b6f8347a992f022313b796",
+    "original": "https://images.mertonmuseum.com/museum-notes/himalayan-art/images/slam-2026/4768-a8eaec35b87f.webp"
   }
 }

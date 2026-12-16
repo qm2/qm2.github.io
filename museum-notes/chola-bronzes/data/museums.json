@@ -121,5 +121,15 @@
     "coordinates_precision": "approximate_institution_navigation",
     "coordinate_source": "https://amam.oberlin.edu/visit",
     "address": "87 North Main Street, Oberlin, OH 44074"
+  },
+  {
+    "museum_id": "slam",
+    "label_zh": "圣路易斯美术馆",
+    "name_en": "Saint Louis Art Museum",
+    "city": "圣路易斯",
+    "latitude": 38.639,
+    "longitude": -90.294,
+    "url": "https://www.slam.org/",
+    "coordinates_precision": "institution_navigation"
   }
 ]

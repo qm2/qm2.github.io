@@ -124,5 +124,11 @@
     "name_zh": "巴尔的摩艺术博物馆",
     "city": "Baltimore",
     "url": "https://artbma.org/"
+  },
+  "SLAM": {
+    "name": "Saint Louis Art Museum",
+    "name_zh": "圣路易斯美术馆",
+    "city": "St. Louis",
+    "url": "https://www.slam.org/"
   }
 }

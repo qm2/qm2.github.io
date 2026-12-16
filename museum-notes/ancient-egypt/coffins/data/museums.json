@@ -94,5 +94,13 @@
     "city": "休斯顿",
     "longitude": -95.39,
     "latitude": 29.725
+  },
+  {
+    "id": "slam",
+    "name": "圣路易斯美术馆",
+    "english": "Saint Louis Art Museum",
+    "city": "圣路易斯",
+    "longitude": -90.294,
+    "latitude": 38.639
   }
 ]

@@ -1868,5 +1868,173 @@
     "credit": "Osvald Sirén，1925／密歇根大学藏本，Google数字化，HathiTrust",
     "source_url": "https://hdl.handle.net/2027/mdp.39015016808175?urlappend=%3Bseq=366",
     "rights": "1925年原版出版内容，在美国进入公有领域。按原数字化机构署名；非Merton现场摄影。"
+  },
+  "4730": {
+    "id": "4730",
+    "work": "slam-182-1919",
+    "role": "work",
+    "source_file": "Image_20261215204441_4730_19.jpg",
+    "original": "https://images.mertonmuseum.com/museum-notes/white-marble/images/slam-2026/4730-3f7577ab8398.webp",
+    "full": "https://images.mertonmuseum.com/museum-notes/white-marble/images/slam-2026/4730-3f7577ab8398.webp",
+    "width": 960,
+    "height": 1280,
+    "rotation": 0,
+    "variants": [
+      {
+        "url": "https://images.mertonmuseum.com/museum-notes/white-marble/images/slam-2026/4730-3f7577ab8398.webp",
+        "width": 960,
+        "height": 1280
+      }
+    ],
+    "sha256": "3f7577ab8398c9dbe32e7042a467634b06b71a9d043385a11d0f9606f28d431d",
+    "source_sha256": "8964f968f363be7705a53af44b532f22ba493043c4f954a22152130690db6a54",
+    "caption": "白石释迦立佛 · 全貌"
+  },
+  "4731": {
+    "id": "4731",
+    "work": "slam-182-1919",
+    "role": "work",
+    "source_file": "Image_20261215204441_4731_19.jpg",
+    "original": "https://images.mertonmuseum.com/museum-notes/white-marble/images/slam-2026/4731-6a73d266be87.webp",
+    "full": "https://images.mertonmuseum.com/museum-notes/white-marble/images/slam-2026/4731-6a73d266be87.webp",
+    "width": 1024,
+    "height": 1366,
+    "rotation": 0,
+    "variants": [
+      {
+        "url": "https://images.mertonmuseum.com/museum-notes/white-marble/images/slam-2026/4731-6a73d266be87.webp",
+        "width": 1024,
+        "height": 1366
+      }
+    ],
+    "sha256": "6a73d266be87d059271f859f1f03c921c97fb4e87caa75d784abbd9661a963c2",
+    "source_sha256": "459ba7c6117025da6630daeede272fc24f1676c1a952ffc9d089ba4b467b8219",
+    "caption": "白石释迦立佛 · 近照"
+  },
+  "4732": {
+    "id": "4732",
+    "work": "slam-182-1919",
+    "role": "work",
+    "source_file": "Image_20261215204441_4732_19.jpg",
+    "original": "https://images.mertonmuseum.com/museum-notes/white-marble/images/slam-2026/4732-bda94fa49fde.webp",
+    "full": "https://images.mertonmuseum.com/museum-notes/white-marble/images/slam-2026/4732-bda94fa49fde.webp",
+    "width": 1087,
+    "height": 1450,
+    "rotation": 0,
+    "variants": [
+      {
+        "url": "https://images.mertonmuseum.com/museum-notes/white-marble/images/slam-2026/4732-bda94fa49fde.webp",
+        "width": 1087,
+        "height": 1450
+      }
+    ],
+    "sha256": "bda94fa49fdee77d0e7aff77a2c9017ea1409424bb0c29bf0db3c7b74096ebef",
+    "source_sha256": "336734a69f91c2b2eb84c4f72c906c3f95b3d906dcdbaa39ec5810c99b57f66e",
+    "caption": "白石释迦立佛 · 侧面"
+  },
+  "4733": {
+    "id": "4733",
+    "work": "slam-182-1919",
+    "role": "label",
+    "source_file": "Image_20261215204441_4733_19.jpg",
+    "original": "https://images.mertonmuseum.com/museum-notes/white-marble/images/slam-2026/4733-d5fcf95ef2a9.webp",
+    "full": "https://images.mertonmuseum.com/museum-notes/white-marble/images/slam-2026/4733-d5fcf95ef2a9.webp",
+    "width": 1012,
+    "height": 1350,
+    "rotation": 0,
+    "variants": [
+      {
+        "url": "https://images.mertonmuseum.com/museum-notes/white-marble/images/slam-2026/4733-d5fcf95ef2a9.webp",
+        "width": 1012,
+        "height": 1350
+      }
+    ],
+    "sha256": "d5fcf95ef2a901ccfe4ad0666c102362d8e3f294c1dc7a47df99abf92cf8e35b",
+    "source_sha256": "b0ed5d111ee47909217f8ffd835a31eeaad3ad350515e5e1fa05a5fce77e6f20",
+    "caption": "白石释迦立佛 · 现场展签"
+  },
+  "4734": {
+    "id": "4734",
+    "work": "slam-181-1919",
+    "role": "work",
+    "source_file": "Image_20261215204441_4734_19.jpg",
+    "original": "https://images.mertonmuseum.com/museum-notes/white-marble/images/slam-2026/4734-950835537070.webp",
+    "full": "https://images.mertonmuseum.com/museum-notes/white-marble/images/slam-2026/4734-950835537070.webp",
+    "width": 960,
+    "height": 1280,
+    "rotation": 0,
+    "variants": [
+      {
+        "url": "https://images.mertonmuseum.com/museum-notes/white-marble/images/slam-2026/4734-950835537070.webp",
+        "width": 960,
+        "height": 1280
+      }
+    ],
+    "sha256": "95083553707019d7b3896c662fce9f5bcc1d2419de8348d8251924dddad28ff3",
+    "source_sha256": "09d7a168dba7f653b6e04a24070eca4abeb284e91175290e58e68b56f90aa8b6",
+    "caption": "白石菩萨立像 · 全貌"
+  },
+  "4735": {
+    "id": "4735",
+    "work": "slam-181-1919",
+    "role": "work",
+    "source_file": "Image_20261215204441_4735_19.jpg",
+    "original": "https://images.mertonmuseum.com/museum-notes/white-marble/images/slam-2026/4735-6152ebf1e171.webp",
+    "full": "https://images.mertonmuseum.com/museum-notes/white-marble/images/slam-2026/4735-6152ebf1e171.webp",
+    "width": 960,
+    "height": 1280,
+    "rotation": 0,
+    "variants": [
+      {
+        "url": "https://images.mertonmuseum.com/museum-notes/white-marble/images/slam-2026/4735-6152ebf1e171.webp",
+        "width": 960,
+        "height": 1280
+      }
+    ],
+    "sha256": "6152ebf1e17166b0d56cd5ffb15abd158b5b6896c280bee8d1006847841f166f",
+    "source_sha256": "c959b6b2a43dc64dfd567f9e1b1de7c7714b50b6d27f2691ff5c37d7d6598d90",
+    "caption": "白石菩萨立像 · 近照"
+  },
+  "4736": {
+    "id": "4736",
+    "work": "slam-181-1919",
+    "role": "work",
+    "source_file": "Image_20261215204441_4736_19.jpg",
+    "original": "https://images.mertonmuseum.com/museum-notes/white-marble/images/slam-2026/4736-e7c7776c4e59.webp",
+    "full": "https://images.mertonmuseum.com/museum-notes/white-marble/images/slam-2026/4736-e7c7776c4e59.webp",
+    "width": 960,
+    "height": 1280,
+    "rotation": 0,
+    "variants": [
+      {
+        "url": "https://images.mertonmuseum.com/museum-notes/white-marble/images/slam-2026/4736-e7c7776c4e59.webp",
+        "width": 960,
+        "height": 1280
+      }
+    ],
+    "sha256": "e7c7776c4e59cadcc77423c8d4fdc181ed291998c242472640eda66b1c25fa41",
+    "source_sha256": "77d997bc4b3d212aec96aff3ed0387a9b0d286b28e7521a53dadd0631f003348",
+    "caption": "白石菩萨立像 · 侧面"
+  },
+  "4737": {
+    "id": "4737",
+    "work": "slam-181-1919",
+    "role": "label",
+    "source_file": "Image_20261215204441_4737_19.jpg",
+    "original": "https://images.mertonmuseum.com/museum-notes/white-marble/images/slam-2026/4737-2f5d35075833.webp",
+    "full": "https://images.mertonmuseum.com/museum-notes/white-marble/images/slam-2026/4737-2f5d35075833.webp",
+    "width": 1012,
+    "height": 1350,
+    "rotation": 0,
+    "variants": [
+      {
+        "url": "https://images.mertonmuseum.com/museum-notes/white-marble/images/slam-2026/4737-2f5d35075833.webp",
+        "width": 1012,
+        "height": 1350
+      }
+    ],
+    "sha256": "2f5d35075833948fcbd7614ba492fae460373bf65df3241319b76805684f2f02",
+    "source_sha256": "deaace7bf48bb48c05eaa4b98007e0389b2dd5f6b8f164e6db0f6eb1f50c528d",
+    "caption": "白石菩萨立像 · 现场展签"
   }
 }

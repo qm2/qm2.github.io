@@ -401,6 +401,17 @@
         -82.22,
         41.29
       ]
+    },
+    {
+      "id": "slam",
+      "name_zh": "圣路易斯美术馆",
+      "city": "Saint Louis",
+      "coordinate_precision": "approximate_city_or_campus_anchor",
+      "verify_before_precise_pin": false,
+      "coordinate": [
+        -90.294,
+        38.639
+      ]
     }
   ],
   "periods": [

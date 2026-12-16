@@ -13190,5 +13190,143 @@
     "thumbnail_path": "https://images.mertonmuseum.com/museum-notes/himalayan-art/images/dec26/h4551-400-5d022ba0561c.webp",
     "shelf": "nepal",
     "dimensions_display": "高8.26厘米，宽6.03厘米，深5.08厘米"
+  },
+  {
+    "work_id": "w4760",
+    "title_zh": "克什米尔自在坐观音（带马头）",
+    "title_en": "Seated Lokesvara",
+    "date_label": "8—9世纪",
+    "date_start": 700,
+    "date_end": 899,
+    "region_ids": [
+      "kashmir"
+    ],
+    "region_display": "克什米尔",
+    "accession": "256:1955",
+    "art_photos": [
+      "h4760",
+      "h4761",
+      "h4762",
+      "h4763"
+    ],
+    "detail_photos": [
+      "h4761",
+      "h4762",
+      "h4763"
+    ],
+    "label_photos": [
+      "h4764"
+    ],
+    "tier": "catalogue",
+    "scope": "himalayan",
+    "metadata_basis": "museum_label",
+    "verification_status": "label_checked",
+    "source_ids": [],
+    "public": true,
+    "materials_display": "黄铜，银与铜镶嵌，残彩",
+    "reading_unit_ids": [],
+    "chapter_ids": [],
+    "map_associations": [
+      {
+        "place_id": "kashmir",
+        "relationship": "origin",
+        "certainty": "stated"
+      }
+    ],
+    "collection_museum_id": "slam",
+    "display_museum_id": "slam",
+    "collection_label": "圣路易斯美术馆",
+    "museum_label": "圣路易斯美术馆",
+    "has_shared_frame": false,
+    "object_type": "sculpture",
+    "map_enabled": true,
+    "image_alt_zh": "克什米尔莲华自在观音 · Merton现场摄影",
+    "reader_notes": [],
+    "catalogue_paragraphs": [
+      "现场看异常精致，眼、唇与胸前镶嵌格外醒目。展签指出，此像虽为寂静相自在观音（Lokeśvara），却带有马头、两侧忿怒面及金刚杵等特征；冠上还有阿弥陀佛小像。",
+      "年代与材质据现场展签；2026年12月15日观看。"
+    ],
+    "site_links": [],
+    "primary_photo": "h4760",
+    "default_gallery_photos": [
+      "h4760",
+      "h4761",
+      "h4762",
+      "h4763"
+    ],
+    "alternate_photos": [],
+    "primary_path": "https://images.mertonmuseum.com/museum-notes/himalayan-art/images/slam-2026/4760-74ee05c83d7d.webp",
+    "thumbnail_path": "https://images.mertonmuseum.com/museum-notes/himalayan-art/images/slam-2026/4760-74ee05c83d7d.webp",
+    "shelf": "northwest",
+    "dimensions_display": "",
+    "public_label_photos": [
+      "h4764"
+    ]
+  },
+  {
+    "work_id": "w4765",
+    "title_zh": "金刚萨埵坐像",
+    "title_en": "Seated Vajrasattva",
+    "date_label": "11世纪",
+    "date_start": 1000,
+    "date_end": 1099,
+    "region_ids": [
+      "nepal-broad"
+    ],
+    "region_display": "尼泊尔",
+    "accession": "25:1968",
+    "art_photos": [
+      "h4765",
+      "h4767"
+    ],
+    "detail_photos": [
+      "h4767"
+    ],
+    "label_photos": [
+      "h4768"
+    ],
+    "tier": "catalogue",
+    "scope": "himalayan",
+    "metadata_basis": "museum_label",
+    "verification_status": "label_checked",
+    "source_ids": [],
+    "public": true,
+    "materials_display": "鎏金铜合金",
+    "reading_unit_ids": [],
+    "chapter_ids": [],
+    "map_associations": [
+      {
+        "place_id": "nepal-broad",
+        "relationship": "origin",
+        "certainty": "stated"
+      }
+    ],
+    "collection_museum_id": "slam",
+    "display_museum_id": "slam",
+    "collection_label": "圣路易斯美术馆",
+    "museum_label": "圣路易斯美术馆",
+    "has_shared_frame": false,
+    "object_type": "sculpture",
+    "map_enabled": true,
+    "image_alt_zh": "金刚萨埵坐像 · Merton现场摄影",
+    "reader_notes": [],
+    "catalogue_paragraphs": [
+      "身后圆形背光与层叠莲座相呼应，手持铃杵。",
+      "年代、材质与身份据现场展签；2026年12月15日观看。"
+    ],
+    "site_links": [],
+    "primary_photo": "h4765",
+    "default_gallery_photos": [
+      "h4765",
+      "h4767"
+    ],
+    "alternate_photos": [],
+    "primary_path": "https://images.mertonmuseum.com/museum-notes/himalayan-art/images/slam-2026/4765-74eb307ded3b.webp",
+    "thumbnail_path": "https://images.mertonmuseum.com/museum-notes/himalayan-art/images/slam-2026/4765-74eb307ded3b.webp",
+    "shelf": "nepal",
+    "dimensions_display": "",
+    "public_label_photos": [
+      "h4768"
+    ]
   }
 ]

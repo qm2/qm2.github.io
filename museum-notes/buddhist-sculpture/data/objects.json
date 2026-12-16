@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-26",
+  "updated": "2026-12-15",
   "museums": {
     "rijks": [
       "荷兰国立博物馆",
@@ -80,6 +80,11 @@
       "巴尔的摩美术馆",
       "巴尔的摩",
       "Baltimore Museum of Art"
+    ],
+    "slam": [
+      "圣路易斯美术馆",
+      "圣路易斯",
+      "Saint Louis Art Museum"
     ]
   },
   "objects": [
@@ -1885,6 +1890,138 @@
           "source_title": "馆方尺寸与来源记录"
         }
       ]
+    },
+    {
+      "photo": "https://images.mertonmuseum.com/museum-notes/buddhist-sculpture/images/slam-2026/4711-04476a5a0996.webp",
+      "original_url": "https://images.mertonmuseum.com/museum-notes/buddhist-sculpture/images/slam-2026/4711-04476a5a0996.webp",
+      "width": 1450,
+      "height": 1087,
+      "rotation": 0,
+      "caption": "水月观音正面",
+      "kind": "photo",
+      "source_filename": "Image_20261215204441_4711_19.jpg",
+      "source_sha256": "fae751bc0aeb72487b9ab8468cb33fcfa449131973eded5da07a1bb9e4f3fb56",
+      "sha256": "04476a5a0996d4c1ac9d0664da03b3f55833734245a823e827433271288828c3",
+      "variants": [
+        {
+          "path": "https://images.mertonmuseum.com/museum-notes/buddhist-sculpture/images/slam-2026/4711-04476a5a0996.webp",
+          "width": 1450,
+          "height": 1087
+        }
+      ],
+      "id": "object-slam-110-1947",
+      "museum": "slam",
+      "title": "水月观音坐像",
+      "original_title": "Seated Bodhisattva Avalokitesvara (Guanyin)",
+      "date": "北宋，11世纪",
+      "material": "木、灰泥底、彩绘及鎏金",
+      "material_group": "wood",
+      "group": "seated",
+      "accession": "110:1947",
+      "source_photo": "Image_20261215204441_4711_19.jpg",
+      "label_photos": [],
+      "observation": "比想象中小，身形圆润，神情宁静而亲切。与纳尔逊那尊庄严华贵的观音相比，更有民间木雕的气息。",
+      "story": "2026年12月15日现场观看。陈列略高，仍能看清翘起的膝、垂下的手及裙摆残彩。现场展签以自在坐姿说明观音的从容。个人联想到山西民间寺庙造像；并非产地判断。",
+      "url": "https://www.slam.org/families-teens-youth/wee-wednesdays/",
+      "caveat": "现场展签定北宋11世纪；馆方另一公开介绍给出11—12世纪，辽、北宋或金。馆方介绍通高39英寸，约99厘米。保留两种断代。",
+      "related_photos": [
+        {
+          "photo": "https://images.mertonmuseum.com/museum-notes/buddhist-sculpture/images/slam-2026/4713-c3a46ac87e88.webp",
+          "original_url": "https://images.mertonmuseum.com/museum-notes/buddhist-sculpture/images/slam-2026/4713-c3a46ac87e88.webp",
+          "width": 1087,
+          "height": 1450,
+          "rotation": 0,
+          "caption": "斜侧全貌",
+          "kind": "photo",
+          "source_filename": "Image_20261215204441_4713_19.jpg",
+          "source_sha256": "6aefcc58dc1644c40c96f2ade252b69993e1b679fcea3246c84fc44931584f3b",
+          "sha256": "c3a46ac87e883b9adf3c61bbc5acd49d1ee88790489d26e63cad611f53076839",
+          "variants": [
+            {
+              "path": "https://images.mertonmuseum.com/museum-notes/buddhist-sculpture/images/slam-2026/4713-c3a46ac87e88.webp",
+              "width": 1087,
+              "height": 1450
+            }
+          ]
+        },
+        {
+          "photo": "https://images.mertonmuseum.com/museum-notes/buddhist-sculpture/images/slam-2026/4714-d1c0f9f7a7dd.webp",
+          "original_url": "https://images.mertonmuseum.com/museum-notes/buddhist-sculpture/images/slam-2026/4714-d1c0f9f7a7dd.webp",
+          "width": 1024,
+          "height": 1366,
+          "rotation": 0,
+          "caption": "面部与宝冠",
+          "kind": "photo",
+          "source_filename": "Image_20261215204441_4714_19.jpg",
+          "source_sha256": "a81b7a2df7e296fe1b1f75d060628776565ac68a33d1ec26f38d9d68e3848e94",
+          "sha256": "d1c0f9f7a7dd128834a0f72577e96e72393ded30c268f0b381a2f6e9128553d0",
+          "variants": [
+            {
+              "path": "https://images.mertonmuseum.com/museum-notes/buddhist-sculpture/images/slam-2026/4714-d1c0f9f7a7dd.webp",
+              "width": 1024,
+              "height": 1366
+            }
+          ]
+        },
+        {
+          "photo": "https://images.mertonmuseum.com/museum-notes/buddhist-sculpture/images/slam-2026/4717-a9a53d0fe992.webp",
+          "original_url": "https://images.mertonmuseum.com/museum-notes/buddhist-sculpture/images/slam-2026/4717-a9a53d0fe992.webp",
+          "width": 1450,
+          "height": 1087,
+          "rotation": 0,
+          "caption": "衣纹与坐姿",
+          "kind": "photo",
+          "source_filename": "Image_20261215204441_4717_19.jpg",
+          "source_sha256": "a8a98e51a884bf3dfafcaab0799eaec8b439a6a40f3f8cbb5e24bcef907d5ffc",
+          "sha256": "a9a53d0fe9922293abed9e67e79cd975d7cbe7881e1a459c61bec67af613f6f0",
+          "variants": [
+            {
+              "path": "https://images.mertonmuseum.com/museum-notes/buddhist-sculpture/images/slam-2026/4717-a9a53d0fe992.webp",
+              "width": 1450,
+              "height": 1087
+            }
+          ]
+        },
+        {
+          "photo": "https://images.mertonmuseum.com/museum-notes/buddhist-sculpture/images/slam-2026/4720-6f464905d27b.webp",
+          "original_url": "https://images.mertonmuseum.com/museum-notes/buddhist-sculpture/images/slam-2026/4720-6f464905d27b.webp",
+          "width": 1087,
+          "height": 1450,
+          "rotation": 0,
+          "caption": "背面及木胎",
+          "kind": "photo",
+          "source_filename": "Image_20261215204441_4720_19.jpg",
+          "source_sha256": "6309e09c9086c696edbdc1735cd1ae7a3537e551288b2418861f0e41b4125299",
+          "sha256": "6f464905d27bc466df202b830b153ba5df26f3a8a640d78df8c33c4984082eae",
+          "variants": [
+            {
+              "path": "https://images.mertonmuseum.com/museum-notes/buddhist-sculpture/images/slam-2026/4720-6f464905d27b.webp",
+              "width": 1087,
+              "height": 1450
+            }
+          ]
+        },
+        {
+          "photo": "https://images.mertonmuseum.com/museum-notes/buddhist-sculpture/images/slam-2026/4721-eb928e3277e9.webp",
+          "original_url": "https://images.mertonmuseum.com/museum-notes/buddhist-sculpture/images/slam-2026/4721-eb928e3277e9.webp",
+          "width": 1012,
+          "height": 1350,
+          "rotation": 0,
+          "caption": "现场展签",
+          "kind": "photo",
+          "source_filename": "Image_20261215204441_4721_19.jpg",
+          "source_sha256": "24943c0c5401060872d76c42fcb112fcfcd7c7b6ed4ec5743fb86649d1507bfa",
+          "sha256": "eb928e3277e9da47e7794518ff78acedd3e00d5f73e6c56be3e00fa5d3be5b5d",
+          "variants": [
+            {
+              "path": "https://images.mertonmuseum.com/museum-notes/buddhist-sculpture/images/slam-2026/4721-eb928e3277e9.webp",
+              "width": 1012,
+              "height": 1350
+            }
+          ]
+        }
+      ],
+      "source_title": "馆方公开介绍（高度与另一断代）"
     }
   ]
 }

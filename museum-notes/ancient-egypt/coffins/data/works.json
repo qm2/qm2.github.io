@@ -1536,5 +1536,323 @@
       "identity": "现场展签与馆方图录",
       "geography": "地域据展签，未指明出土地"
     }
+  },
+  {
+    "id": "E35",
+    "museum_id": "slam",
+    "owner": "圣路易斯美术馆",
+    "title": "少年木板肖像",
+    "english": "Portrait of a Young Boy",
+    "date": "罗马时期，2世纪",
+    "start": 100,
+    "end": 199,
+    "period": "roman",
+    "type": "木板肖像",
+    "accession": "63:1959",
+    "material": "木板，水性颜料",
+    "origin": "埃及",
+    "main": "4786",
+    "labels": [
+      "4787"
+    ],
+    "extras": [],
+    "text": "短发与宽大的眼睛直视观者，白衣与颈间护符是展签判断身份的线索；实际性别未知。",
+    "note": "现场展签；2026年12月15日观看。",
+    "source": "",
+    "sensitive": false,
+    "publication_mode": "main_or_supplement",
+    "visit_date": "2026-12-15",
+    "person": {
+      "name": null,
+      "identity": null
+    },
+    "period_ids": [
+      "roman"
+    ],
+    "type_ids": [
+      "portrait"
+    ],
+    "site_links": [],
+    "icon_ids": [],
+    "discovery_ids": [],
+    "tomb": null,
+    "verification": {
+      "identity": "现场展签",
+      "geography": "据展签"
+    }
+  },
+  {
+    "id": "E36",
+    "museum_id": "slam",
+    "owner": "圣路易斯美术馆",
+    "title": "赫努特韦杰布木棺及木乃伊",
+    "english": "Mummy and Coffin of Henut-wedjebu",
+    "date": "公元前1390—1352年",
+    "start": -1390,
+    "end": -1352,
+    "period": "transition",
+    "type": "木棺",
+    "accession": "",
+    "material": "木、沥青、金、有色玻璃",
+    "origin": "底比斯帝王谷 Hatiay墓",
+    "main": "4788",
+    "labels": [
+      "4794"
+    ],
+    "extras": [
+      "4791",
+      "4792",
+      "4793"
+    ],
+    "text": "黑色棺身与金色条带形成鲜明对比，铭文记录墓主人为阿蒙神歌者。",
+    "note": "现场展签；2026年12月15日观看。",
+    "source": "",
+    "sensitive": true,
+    "publication_mode": "main_or_supplement",
+    "visit_date": "2026-12-15",
+    "person": {
+      "name": null,
+      "identity": null
+    },
+    "period_ids": [
+      "new"
+    ],
+    "type_ids": [
+      "wood-human"
+    ],
+    "site_links": [],
+    "icon_ids": [],
+    "discovery_ids": [],
+    "tomb": null,
+    "verification": {
+      "identity": "现场展签",
+      "geography": "据展签"
+    }
+  },
+  {
+    "id": "E37",
+    "museum_id": "slam",
+    "owner": "圣路易斯美术馆",
+    "title": "凯奈弗尔内费尔木乃伊面具",
+    "english": "Mummy Mask of Kay-neferwy",
+    "date": "第19王朝，公元前1295—1186年",
+    "start": -1295,
+    "end": -1186,
+    "period": "transition",
+    "type": "木乃伊面具",
+    "accession": "19:1998",
+    "material": "石膏、亚麻、树脂、玻璃、木、金及颜料",
+    "origin": "萨卡拉（据现场展签）",
+    "main": "4795",
+    "labels": [
+      "4796"
+    ],
+    "extras": [],
+    "text": "现场色彩美丽，尤其下端交叠手腕处的祭祀场景：墓主人跪在船中，面向奥西里斯。馆藏来源曾有争议；此处仅记录现场观察与展签。",
+    "note": "现场展签；2026年12月15日观看。",
+    "source": "",
+    "sensitive": false,
+    "publication_mode": "main_or_supplement",
+    "visit_date": "2026-12-15",
+    "person": {
+      "name": null,
+      "identity": null
+    },
+    "period_ids": [
+      "ramesside"
+    ],
+    "type_ids": [
+      "mask-type"
+    ],
+    "site_links": [],
+    "icon_ids": [],
+    "discovery_ids": [],
+    "tomb": null,
+    "verification": {
+      "identity": "现场展签",
+      "geography": "据展签"
+    }
+  },
+  {
+    "id": "E38",
+    "museum_id": "slam",
+    "owner": "圣路易斯美术馆",
+    "title": "彩绘棺盖残片",
+    "english": "Fragment of Coffin Lid",
+    "date": "托勒密时期，公元前332—30年",
+    "start": -332,
+    "end": -30,
+    "period": "ptolemaic",
+    "type": "木棺盖残片",
+    "accession": "87:1985",
+    "material": "木、石膏及颜料",
+    "origin": "埃及",
+    "main": "4797",
+    "labels": [
+      "4798"
+    ],
+    "extras": [],
+    "text": "从努特张翼到葬床、称心及神船，连续画带描绘死后旅程。",
+    "note": "现场展签；2026年12月15日观看。",
+    "source": "",
+    "sensitive": false,
+    "publication_mode": "main_or_supplement",
+    "visit_date": "2026-12-15",
+    "person": {
+      "name": null,
+      "identity": null
+    },
+    "period_ids": [
+      "ptolemaic"
+    ],
+    "type_ids": [
+      "wood-human"
+    ],
+    "site_links": [],
+    "icon_ids": [],
+    "discovery_ids": [],
+    "tomb": null,
+    "verification": {
+      "identity": "现场展签",
+      "geography": "据展签"
+    }
+  },
+  {
+    "id": "E39",
+    "museum_id": "slam",
+    "owner": "圣路易斯美术馆",
+    "title": "女性木板肖像",
+    "english": "Portrait of a Woman",
+    "date": "罗马时期，2世纪",
+    "start": 100,
+    "end": 199,
+    "period": "roman",
+    "type": "木板肖像",
+    "accession": "128:1951",
+    "material": "木板，可能为水粉",
+    "origin": "埃及",
+    "main": "4799",
+    "labels": [
+      "4800"
+    ],
+    "extras": [],
+    "text": "发际带灰色，额头细纹与深色眼眸使面容富有个性。",
+    "note": "现场展签；2026年12月15日观看。",
+    "source": "",
+    "sensitive": false,
+    "publication_mode": "main_or_supplement",
+    "visit_date": "2026-12-15",
+    "person": {
+      "name": null,
+      "identity": null
+    },
+    "period_ids": [
+      "roman"
+    ],
+    "type_ids": [
+      "portrait"
+    ],
+    "site_links": [],
+    "icon_ids": [],
+    "discovery_ids": [],
+    "tomb": null,
+    "verification": {
+      "identity": "现场展签",
+      "geography": "据展签"
+    }
+  },
+  {
+    "id": "E40",
+    "museum_id": "slam",
+    "owner": "圣路易斯美术馆",
+    "title": "阿蒙奈斯塔维纳赫特木乃伊与彩绘外壳",
+    "english": "Mummy and Cartonnage of Amen-nestawy-nakht",
+    "date": "第22王朝，公元前945—715年",
+    "start": -945,
+    "end": -715,
+    "period": "intermediate",
+    "type": "彩绘外壳",
+    "accession": "109:1989",
+    "material": "亚麻、石膏、颜料",
+    "origin": "埃及",
+    "main": "4801",
+    "labels": [
+      "4804"
+    ],
+    "extras": [
+      "4803"
+    ],
+    "text": "展签说明包裹后的身体被放入彩绘外壳，背后系合，再置入外部木棺。",
+    "note": "现场展签；2026年12月15日观看。",
+    "source": "",
+    "sensitive": true,
+    "publication_mode": "main_or_supplement",
+    "visit_date": "2026-12-15",
+    "person": {
+      "name": null,
+      "identity": null
+    },
+    "period_ids": [
+      "cartonnage-period"
+    ],
+    "type_ids": [
+      "cartonnage"
+    ],
+    "site_links": [],
+    "icon_ids": [],
+    "discovery_ids": [],
+    "tomb": null,
+    "verification": {
+      "identity": "现场展签",
+      "geography": "据展签"
+    }
+  },
+  {
+    "id": "E41",
+    "museum_id": "slam",
+    "owner": "华盛顿大学米尔德里德·莱恩·肯珀艺术博物馆",
+    "title": "帕迪梅内赫木棺与木乃伊",
+    "english": "Mummy and Coffin of Padi-menekh",
+    "date": "托勒密时期，公元前332—30年",
+    "start": -332,
+    "end": -30,
+    "period": "ptolemaic",
+    "type": "木棺与木乃伊",
+    "accession": "2001.87a-d",
+    "material": "木、颜料、金、彩绘外壳与亚麻",
+    "origin": "阿赫米姆",
+    "main": "4805",
+    "labels": [
+      "4809"
+    ],
+    "extras": [
+      "4806",
+      "4807",
+      "4808"
+    ],
+    "text": "装饰密布棺身，开口处可见亚麻包裹。馆方展签指出裹尸布上有《亡灵书》文字。",
+    "note": "现场展签；2026年12月15日观看。",
+    "source": "",
+    "sensitive": true,
+    "publication_mode": "main_or_supplement",
+    "visit_date": "2026-12-15",
+    "person": {
+      "name": null,
+      "identity": null
+    },
+    "period_ids": [
+      "ptolemaic"
+    ],
+    "type_ids": [
+      "wood-human"
+    ],
+    "site_links": [],
+    "icon_ids": [],
+    "discovery_ids": [],
+    "tomb": null,
+    "verification": {
+      "identity": "现场展签",
+      "geography": "据展签"
+    }
   }
 ]

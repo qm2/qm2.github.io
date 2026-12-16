@@ -2810,5 +2810,141 @@
     "metadata_status": "first_pass_not_fully_verified",
     "dimensions": "50.8 × 101.6 cm",
     "medium": "oil on canvas"
+  },
+  {
+    "id": "vg-slam-4694",
+    "period": 6,
+    "period_name": "奥维尔（1890）",
+    "date": "1890-06",
+    "title_zh": "奥维尔的葡萄园",
+    "title_en": "Vineyards at Auvers",
+    "collection_key": "SLAM",
+    "collection": "Saint Louis Art Museum",
+    "collection_zh": "圣路易斯美术馆",
+    "collection_city": "St. Louis",
+    "viewing_museum": "Saint Louis Art Museum",
+    "viewing_status": "user_confirmed",
+    "photo": "https://images.mertonmuseum.com/museum-notes/van-gogh/images/slam-2026/4694-6eccbd440362.webp",
+    "photo_kind": "overall",
+    "label_photos": [
+      "https://images.mertonmuseum.com/museum-notes/van-gogh/images/slam-2026/4698-34116b111a25.webp"
+    ],
+    "source_photo_number": 4694,
+    "source_filename": "Image_20261215204441_4694_19.jpg",
+    "source_label_numbers": [
+      4698
+    ],
+    "accession": "8:1953",
+    "F": null,
+    "JH": null,
+    "official_object_url": null,
+    "collection_url": "https://www.slam.org/",
+    "identity_basis": "museum_label",
+    "notes": "2026年12月15日现场观看。",
+    "metadata_status": "label_checked",
+    "dimensions": "",
+    "medium": "oil on canvas"
+  },
+  {
+    "id": "vg-slam-4699",
+    "period": 6,
+    "period_name": "奥维尔（1890）",
+    "date": "1890-05/06",
+    "title_zh": "奥维尔的阶梯",
+    "title_en": "Stairway at Auvers",
+    "collection_key": "SLAM",
+    "collection": "Saint Louis Art Museum",
+    "collection_zh": "圣路易斯美术馆",
+    "collection_city": "St. Louis",
+    "viewing_museum": "Saint Louis Art Museum",
+    "viewing_status": "user_confirmed",
+    "photo": "https://images.mertonmuseum.com/museum-notes/van-gogh/images/slam-2026/4699-43ba40294a5e.webp",
+    "photo_kind": "overall",
+    "label_photos": [
+      "https://images.mertonmuseum.com/museum-notes/van-gogh/images/slam-2026/4702-a221bfb1df35.webp"
+    ],
+    "source_photo_number": 4699,
+    "source_filename": "Image_20261215204441_4699_19.jpg",
+    "source_label_numbers": [
+      4702
+    ],
+    "accession": "1:1935",
+    "F": null,
+    "JH": null,
+    "official_object_url": null,
+    "collection_url": "https://www.slam.org/",
+    "identity_basis": "museum_label",
+    "notes": "2026年12月15日现场观看。",
+    "metadata_status": "label_checked",
+    "dimensions": "",
+    "medium": "oil on canvas"
+  },
+  {
+    "id": "vg-slam-4703",
+    "period": 3,
+    "period_name": "安特卫普与巴黎",
+    "date": "1887",
+    "title_zh": "静物：一篮苹果",
+    "title_en": "Still Life, Basket of Apples",
+    "collection_key": "SLAM",
+    "collection": "Saint Louis Art Museum",
+    "collection_zh": "圣路易斯美术馆",
+    "collection_city": "St. Louis",
+    "viewing_museum": "Saint Louis Art Museum",
+    "viewing_status": "user_confirmed",
+    "photo": "https://images.mertonmuseum.com/museum-notes/van-gogh/images/slam-2026/4703-b85d4c07b4eb.webp",
+    "photo_kind": "overall",
+    "label_photos": [
+      "https://images.mertonmuseum.com/museum-notes/van-gogh/images/slam-2026/4707-3fdf85d95b5a.webp"
+    ],
+    "source_photo_number": 4703,
+    "source_filename": "Image_20261215204441_4703_19.jpg",
+    "source_label_numbers": [
+      4707
+    ],
+    "accession": "43:1972",
+    "F": null,
+    "JH": null,
+    "official_object_url": null,
+    "collection_url": "https://www.slam.org/",
+    "identity_basis": "museum_label",
+    "notes": "2026年12月15日现场观看。",
+    "metadata_status": "label_checked",
+    "dimensions": "",
+    "medium": "oil on canvas"
+  },
+  {
+    "id": "vg-slam-4708",
+    "period": 2,
+    "period_name": "纽南（1883—1885）",
+    "date": "1884-12",
+    "title_zh": "农妇头像",
+    "title_en": "Head of a Peasant Woman",
+    "collection_key": "SLAM",
+    "collection": "Saint Louis Art Museum",
+    "collection_zh": "圣路易斯美术馆",
+    "collection_city": "St. Louis",
+    "viewing_museum": "Saint Louis Art Museum",
+    "viewing_status": "user_confirmed",
+    "photo": "https://images.mertonmuseum.com/museum-notes/van-gogh/images/slam-2026/4708-cf47efb10487.webp",
+    "photo_kind": "overall",
+    "label_photos": [
+      "https://images.mertonmuseum.com/museum-notes/van-gogh/images/slam-2026/4709-2a1e10a77195.webp"
+    ],
+    "source_photo_number": 4708,
+    "source_filename": "Image_20261215204441_4708_19.jpg",
+    "source_label_numbers": [
+      4709
+    ],
+    "accession": "90:2000",
+    "F": null,
+    "JH": null,
+    "official_object_url": null,
+    "collection_url": "https://www.slam.org/",
+    "identity_basis": "museum_label",
+    "notes": "2026年12月15日现场观看。",
+    "metadata_status": "label_checked",
+    "dimensions": "",
+    "medium": "oil on canvas"
   }
 ]

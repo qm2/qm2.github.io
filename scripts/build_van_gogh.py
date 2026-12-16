@@ -161,6 +161,7 @@ def build():
         if wid == 'vg-001':
             note += '<p>借展时的展签记为亨利与罗斯·珀尔曼基金会收藏，长期借存普林斯顿大学美术馆。</p>'
         labels = ''.join(photo(f'p{n:03d}') for n in w['source_label_numbers'])
+        details = ''.join(photo(k) for k, item in media.items() if wid in item.get('record_ids',[]) and item['kind']=='personal' and item['role']=='detail' and k!=key)
         caption = ' · 局部' if supp else ''
         title = '详细资料' + ('与展签' if labels else '')
         attrs = ''
@@ -179,7 +180,7 @@ def build():
 <span class="vg-meta">{date(w)} · {e(w['collection_zh'])}{caption}</span></summary>
 <div class="vg-info">{note}<dl>{rows}</dl>
 <div class="vg-links">{source}<a href="{stable}">作品链接</a></div>
-{photo(supp) if supp else ''}{f'<p class="vg-label">现场展签</p>{labels}' if labels else ''}</div></details></article>'''
+{photo(supp) if supp else ''}{f'<p class="vg-label">作品局部</p>{details}' if details else ''}{f'<p class="vg-label">现场展签</p>{labels}' if labels else ''}</div></details></article>'''
 
     def masthead(title, kicker, intro, line=''):
         return f'''<header class="vg-head"><div><p class="eyebrow">{kicker}</p><h1>{title}</h1></div>

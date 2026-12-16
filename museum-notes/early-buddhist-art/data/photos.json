@@ -2828,5 +2828,125 @@
     "roles": [
       "artwork"
     ]
+  },
+  {
+    "asset_id": "eb-slam-4769",
+    "web_url": "https://images.mertonmuseum.com/museum-notes/early-buddhist-art/images/slam-2026/4769-6ab4ada99621.webp",
+    "sha256": "6ab4ada996211983e92a8fe7f4fa22fd1e7922350be4a4985226349030298c36",
+    "width": 960,
+    "height": 1280,
+    "source_batch": "slam-2026-12-15",
+    "source_filename": "Image_20261215204441_4769_19.jpg",
+    "source_sha256": "a2cdc5f7d65064505dcd0a2b691ccb9b7ebe3271c61319332aee94b5fe5a2293"
+  },
+  {
+    "asset_id": "eb-slam-4770",
+    "web_url": "https://images.mertonmuseum.com/museum-notes/early-buddhist-art/images/slam-2026/4770-87f05716d9cb.webp",
+    "sha256": "87f05716d9cbfeee2a426a0528865edaa426a8b31c9ef8c6aa20d6f6be40e30f",
+    "width": 960,
+    "height": 1280,
+    "source_batch": "slam-2026-12-15",
+    "source_filename": "Image_20261215204441_4770_19.jpg",
+    "source_sha256": "9e6d454c3ad4f121b3d7890236d24db0023ba62539c02f06568ac1a05df8da23"
+  },
+  {
+    "asset_id": "eb-slam-4772",
+    "web_url": "https://images.mertonmuseum.com/museum-notes/early-buddhist-art/images/slam-2026/4772-197b854aa950.webp",
+    "sha256": "197b854aa95070ce54cec90066a1d7e0bba7455195f2a9e632163a47dd0eaff6",
+    "width": 1087,
+    "height": 1450,
+    "source_batch": "slam-2026-12-15",
+    "source_filename": "Image_20261215204441_4772_19.jpg",
+    "source_sha256": "e0406a768eab5fd9cd273f3166dda27b35b3cde3092fc6c94b3deae911456f0f"
+  },
+  {
+    "asset_id": "eb-slam-4773",
+    "web_url": "https://images.mertonmuseum.com/museum-notes/early-buddhist-art/images/slam-2026/4773-3e9073dba1d0.webp",
+    "sha256": "3e9073dba1d01764eadd88f1e59642fc0ea0157db8c4587d025a33d3230cb669",
+    "width": 1350,
+    "height": 1012,
+    "source_batch": "slam-2026-12-15",
+    "source_filename": "Image_20261215204441_4773_19.jpg",
+    "source_sha256": "9fd85a79469d07665419c1b2f2712086a69e853a2b2e9371e9bd83f83ac3ff49"
+  },
+  {
+    "asset_id": "eb-slam-4774",
+    "web_url": "https://images.mertonmuseum.com/museum-notes/early-buddhist-art/images/slam-2026/4774-9a0750bf62f2.webp",
+    "sha256": "9a0750bf62f2a01a44b1114ec0838fb4c8ebcd40bbbbb52a088258fa73d5dce5",
+    "width": 960,
+    "height": 1280,
+    "source_batch": "slam-2026-12-15",
+    "source_filename": "Image_20261215204441_4774_19.jpg",
+    "source_sha256": "7b44a382b9d15336df7f6f8a4a28c0fb18b694a366d2f186c2a8b3830e6844d7"
+  },
+  {
+    "asset_id": "eb-slam-4775",
+    "web_url": "https://images.mertonmuseum.com/museum-notes/early-buddhist-art/images/slam-2026/4775-bcf18a494077.webp",
+    "sha256": "bcf18a494077f3695870e4fc0e673a80e9e29e8e18b4f612134e25e5b4a07d88",
+    "width": 1350,
+    "height": 1012,
+    "source_batch": "slam-2026-12-15",
+    "source_filename": "Image_20261215204441_4775_19.jpg",
+    "source_sha256": "63c1d56f17e6b8d668b9016422444f0cece0893e7a8f6fd03032a55813dd0d04"
+  },
+  {
+    "asset_id": "eb-slam-4776",
+    "web_url": "https://images.mertonmuseum.com/museum-notes/early-buddhist-art/images/slam-2026/4776-2fc77ea25f51.webp",
+    "sha256": "2fc77ea25f5138012778e62d9618da8edc0bd610a2b48120dcef7d2df67eec69",
+    "width": 960,
+    "height": 1280,
+    "source_batch": "slam-2026-12-15",
+    "source_filename": "Image_20261215204441_4776_19.jpg",
+    "source_sha256": "ead69a7986965b68580e5284162753a648b1cf65c0e97f076079ab778987b727"
+  },
+  {
+    "asset_id": "eb-slam-4777",
+    "web_url": "https://images.mertonmuseum.com/museum-notes/early-buddhist-art/images/slam-2026/4777-e6896a9d9b15.webp",
+    "sha256": "e6896a9d9b15968f9d87142f204c17fc20dccf72a996a8758e6163337100160a",
+    "width": 1350,
+    "height": 1012,
+    "source_batch": "slam-2026-12-15",
+    "source_filename": "Image_20261215204441_4777_19.jpg",
+    "source_sha256": "05a155ea9182cb3a98bc3281abea8bb5a03d446da8628d9553988579e768f963"
+  },
+  {
+    "asset_id": "eb-slam-4778",
+    "web_url": "https://images.mertonmuseum.com/museum-notes/early-buddhist-art/images/slam-2026/4778-75dbca2ffeee.webp",
+    "sha256": "75dbca2ffeee6369a21fb3223f2b4753e8c036ca52bc52a83a0cf582ec9a72b2",
+    "width": 1087,
+    "height": 1450,
+    "source_batch": "slam-2026-12-15",
+    "source_filename": "Image_20261215204441_4778_19.jpg",
+    "source_sha256": "6ebab7fdc3ae26bcb492537c61bdd17f2629c5c5495bae29fec2ef99e248bb20"
+  },
+  {
+    "asset_id": "eb-slam-4779",
+    "web_url": "https://images.mertonmuseum.com/museum-notes/early-buddhist-art/images/slam-2026/4779-2ab50526ad3f.webp",
+    "sha256": "2ab50526ad3f341b1fa259f7016d7ad1d36fb95f5b83e790b4fb1ca54cbee9f9",
+    "width": 1350,
+    "height": 1012,
+    "source_batch": "slam-2026-12-15",
+    "source_filename": "Image_20261215204441_4779_19.jpg",
+    "source_sha256": "7b9dacca0da973311a0190f3fad1f71238709a4414f4864419d196e6a58115ff"
+  },
+  {
+    "asset_id": "eb-slam-4780",
+    "web_url": "https://images.mertonmuseum.com/museum-notes/early-buddhist-art/images/slam-2026/4780-ee1c418e2323.webp",
+    "sha256": "ee1c418e2323e8919521898c80d0b1d6e38c959dc53ac8491e233b8488245c7a",
+    "width": 1087,
+    "height": 1450,
+    "source_batch": "slam-2026-12-15",
+    "source_filename": "Image_20261215204441_4780_19.jpg",
+    "source_sha256": "0b08830350f689b4c563f0ed1a89b4d97ff888e52f757a3df091301a786a6fc3"
+  },
+  {
+    "asset_id": "eb-slam-4781",
+    "web_url": "https://images.mertonmuseum.com/museum-notes/early-buddhist-art/images/slam-2026/4781-0d35b3744f22.webp",
+    "sha256": "0d35b3744f22bdc83877891f6fc2a6c8a87421dbcadab084918f3aac31f4bc1d",
+    "width": 1350,
+    "height": 1012,
+    "source_batch": "slam-2026-12-15",
+    "source_filename": "Image_20261215204441_4781_19.jpg",
+    "source_sha256": "9dbd78e25ddd9cb8a8b497987a08336ee5225c922d5834aeb77f13c665b20a96"
   }
 ]

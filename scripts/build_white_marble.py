@@ -18,7 +18,7 @@ def build():
     works = json.loads((BASE / 'data/catalog.json').read_text())
     photos = json.loads((BASE / 'data/photos.json').read_text())
     by_id = {w['slug']: w for w in works}
-    assert len(works) == 18 and len(by_id) == 18
+    assert len(works) == len(by_id)
     assert all(w['featured'] for w in works[:8])
     assert not any(w['featured'] for w in works[8:])
     used = {p for w in works for p in w['photos'] + w['labels']}
@@ -138,8 +138,8 @@ def build():
 <body class="marble-page"><a class="skip-link" href="#collection">跳到作品</a>
 <header class="site-header"><a class="signature" href="../">Merton</a><nav aria-label="专题导航"><a href="../chinese-buddhist-art/">中国佛教艺术</a><a href="#collection">造像</a><a href="#sources">资料</a></nav></header>
 <main class="wrap"><section class="hero" aria-labelledby="page-title"><div class="hero-copy"><p class="eyebrow">MUSEUM NOTES · WHITE MARBLE</p><h1 id="page-title">白石佛光</h1><p class="subtitle">北朝至唐代佛教造像</p><p class="marble-english" lang="en">Buddhist Sculpture in White Marble:<br>Northern Dynasties to Tang</p>
-<p class="intro">我第一次见到白石造像，是在山西博物院。那尊来自五台山佛光寺的白石释迦，最先吸引我的是一张肉嘟嘟的脸，看着很萌，甚至有点像卡通人物。当时还不了解它的来历，只觉得怎么会这么好看。</p><p class="intro">后来在海外的博物馆里，又陆续遇见了更多。有的可能来自河北，有的来处已难追寻。读过它们的题记与收藏故事，我越来越觉得，这些来自东方的大理石造像，完全可以与西方的大理石雕塑相媲美。</p><p class="intro">白石上的衣纹，有的细得像线，有的深深垂下。转到背后，还有另一幅佛国、另一段题记，让人愿意再多看一会儿。</p><a class="text-link" href="#collection">看这十八件造像 <span>↓</span></a></div><div class="hero-image">{cover}</div></section>
-<section class="collection" id="collection" aria-labelledby="collection-title"><div class="collection-heading"><div><p class="eyebrow">SEEN IN MUSEUMS</p><h2 id="collection-title">所见白石造像</h2></div><p>十八件／组 · 现场摄影</p></div><div class="object-grid marble-grid">{cards}</div></section>
+<p class="intro">我第一次见到白石造像，是在山西博物院。那尊来自五台山佛光寺的白石释迦，最先吸引我的是一张肉嘟嘟的脸，看着很萌，甚至有点像卡通人物。当时还不了解它的来历，只觉得怎么会这么好看。</p><p class="intro">后来在海外的博物馆里，又陆续遇见了更多。有的可能来自河北，有的来处已难追寻。读过它们的题记与收藏故事，我越来越觉得，这些来自东方的大理石造像，完全可以与西方的大理石雕塑相媲美。</p><p class="intro">白石上的衣纹，有的细得像线，有的深深垂下。转到背后，还有另一幅佛国、另一段题记，让人愿意再多看一会儿。</p><a class="text-link" href="#collection">看这{len(works)}件造像 <span>↓</span></a></div><div class="hero-image">{cover}</div></section>
+<section class="collection" id="collection" aria-labelledby="collection-title"><div class="collection-heading"><div><p class="eyebrow">SEEN IN MUSEUMS</p><h2 id="collection-title">所见白石造像</h2></div><p>{len(works)}件／组 · 现场摄影</p></div><div class="object-grid marble-grid">{cards}</div></section>
 <aside class="editorial-note" id="sources"><h2>沿着照片，继续读</h2><p>基本信息参照现场展签与馆藏记录，具体出处见各件详细资料。</p><p>关于曲阳、定州一带的白石造像，可参读李静杰、田军《定州系白石佛像研究》，《故宫博物院院刊》1999年第3期：<a href="https://img.dpm.org.cn/Uploads/pdf/1522/T00066_00.pdf" target="_blank" rel="noopener noreferrer">论文全文 ↗</a>。</p><p><a href="../water-moon-guanyin/">水月观音：另一种材质中的自在形体 →</a>　<a href="../images-and-vows/">造像与发愿：从题记走近供养人 →</a></p></aside>
 </main><footer class="site-footer wrap"><a href="../chinese-buddhist-art/">← 中国佛教艺术</a><a href="../">博物馆首页</a><span>现场摄影与观看札记 © Merton</span></footer>
 <dialog id="lightbox" aria-labelledby="lightbox-caption"><button class="close-lightbox" type="button" aria-label="关闭大图">关闭 ×</button><img id="lightbox-image" alt=""><p id="lightbox-caption"></p><a id="original-link" href="#" target="_blank" rel="noopener">单独打开原始照片 ↗</a></dialog>
@@ -157,7 +157,7 @@ def build():
         s = s[:at] + begin + content + end + s[at:]
         path.write_text(s)
 
-    topic_entry = f'''<a class="issue-link" href="../white-marble/"><img src="{e(photos[works[0]['cover']]['variants'][1]['url'])}" width="1280" height="1707" loading="lazy" alt="北齐佛坐像与唐代房玄龄莲座，克利夫兰美术馆，Merton现场摄影"><div><p class="eyebrow">BUDDHIST SCULPTURE IN WHITE MARBLE</p><h2>白石佛光</h2><p>从北朝到唐代，在衣纹、残彩与题记之间重看十八件白石造像。</p><p class="issue-meta">18件／组 · 现场照片与作品精读</p><span class="text-link">进入白石造像图录 →</span></div></a>'''
+    topic_entry = f'''<a class="issue-link" href="../white-marble/"><img src="{e(photos[works[0]['cover']]['variants'][1]['url'])}" width="1280" height="1707" loading="lazy" alt="北齐佛坐像与唐代房玄龄莲座，克利夫兰美术馆，Merton现场摄影"><div><p class="eyebrow">BUDDHIST SCULPTURE IN WHITE MARBLE</p><h2>白石佛光</h2><p>从北朝到唐代，在衣纹、残彩与题记之间重看{len(works)}件白石造像。</p><p class="issue-meta">{len(works)}件／组 · 现场照片与作品精读</p><span class="text-link">进入白石造像图录 →</span></div></a>'''
     insert(ROOT/'museum-notes/chinese-buddhist-art/index.html', topic_entry, r'<a class="issue-link" href="../images-and-vows/">.*?</a>')
     # The directory count refers to its actual issue cards, not collection totals.
     directory = ROOT/'museum-notes/chinese-buddhist-art/index.html'
@@ -165,7 +165,7 @@ def build():
     count = len(re.findall(r'<a class="issue-link"', s))
     s = re.sub(r'\d+(?=个专题)', str(count), s)
     directory.write_text(s)
-    insert(ROOT/'museum-notes/index.html', '<p class="featured-note"><a href="white-marble/">白石佛光：北朝至唐代的十八件亲见造像 →</a></p>', r'<a class="issue-link" href="chinese-buddhist-art/">.*?</a>')
+    insert(ROOT/'museum-notes/index.html', f'<p class="featured-note"><a href="white-marble/">白石佛光：北朝至唐代的{len(works)}件亲见造像 →</a></p>', r'<a class="issue-link" href="chinese-buddhist-art/">.*?</a>')
     originals = sum(p['role'] in ('work', 'label') for p in photos.values())
     print(f'White marble: {len(works)} work entries, {originals} original photographs, {len(photos)-originals} supporting images, one page.')
 

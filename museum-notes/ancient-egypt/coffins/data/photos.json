@@ -2337,5 +2337,404 @@
     "crop": null,
     "rotation": 0,
     "sensitive": false
+  },
+  "4786": {
+    "width": 1087,
+    "height": 1450,
+    "caption": "少年木板肖像 · 现场照片",
+    "kind": "personal",
+    "credit": "Merton现场摄影",
+    "original_url": "https://images.mertonmuseum.com/museum-notes/ancient-egypt/images/slam-2026/4786-08e530c27c5b.webp",
+    "variants": [
+      {
+        "url": "https://images.mertonmuseum.com/museum-notes/ancient-egypt/images/slam-2026/4786-08e530c27c5b.webp",
+        "width": 1087,
+        "height": 1450
+      }
+    ],
+    "crop": null,
+    "rotation": 0,
+    "sensitive": false,
+    "sha256": "08e530c27c5b5c09ca5f7599afc71a788f9e8c9d3b33f060aa0f3ea26aa993df"
+  },
+  "4787": {
+    "width": 1012,
+    "height": 1350,
+    "caption": "少年木板肖像 · 现场展签",
+    "kind": "personal",
+    "credit": "Merton现场摄影",
+    "original_url": "https://images.mertonmuseum.com/museum-notes/ancient-egypt/images/slam-2026/4787-882ca9ae4090.webp",
+    "variants": [
+      {
+        "url": "https://images.mertonmuseum.com/museum-notes/ancient-egypt/images/slam-2026/4787-882ca9ae4090.webp",
+        "width": 1012,
+        "height": 1350
+      }
+    ],
+    "crop": null,
+    "rotation": 0,
+    "sensitive": false,
+    "sha256": "882ca9ae40903514ca374e3daf2753ddde32fde60969e203259e64c194ef0d6e"
+  },
+  "4788": {
+    "width": 1450,
+    "height": 1087,
+    "caption": "赫努特韦杰布木棺及木乃伊 · 现场照片",
+    "kind": "personal",
+    "credit": "Merton现场摄影",
+    "original_url": "https://images.mertonmuseum.com/museum-notes/ancient-egypt/images/slam-2026/4788-df9a3690891c.webp",
+    "variants": [
+      {
+        "url": "https://images.mertonmuseum.com/museum-notes/ancient-egypt/images/slam-2026/4788-df9a3690891c.webp",
+        "width": 1450,
+        "height": 1087
+      }
+    ],
+    "crop": null,
+    "rotation": 0,
+    "sensitive": true,
+    "sha256": "df9a3690891c97e21ccada9d5f790aeb19874da0770e984829f636eb2932fa86"
+  },
+  "4791": {
+    "width": 1450,
+    "height": 1087,
+    "caption": "赫努特韦杰布木棺及木乃伊 · 现场照片",
+    "kind": "personal",
+    "credit": "Merton现场摄影",
+    "original_url": "https://images.mertonmuseum.com/museum-notes/ancient-egypt/images/slam-2026/4791-bb09c35f77d9.webp",
+    "variants": [
+      {
+        "url": "https://images.mertonmuseum.com/museum-notes/ancient-egypt/images/slam-2026/4791-bb09c35f77d9.webp",
+        "width": 1450,
+        "height": 1087
+      }
+    ],
+    "crop": null,
+    "rotation": 0,
+    "sensitive": true,
+    "sha256": "bb09c35f77d91dea69822f48ecdef012841676f13497cdf91fe62932a000c0d3"
+  },
+  "4792": {
+    "width": 1450,
+    "height": 1087,
+    "caption": "赫努特韦杰布木棺及木乃伊 · 现场照片",
+    "kind": "personal",
+    "credit": "Merton现场摄影",
+    "original_url": "https://images.mertonmuseum.com/museum-notes/ancient-egypt/images/slam-2026/4792-7d11862ed20b.webp",
+    "variants": [
+      {
+        "url": "https://images.mertonmuseum.com/museum-notes/ancient-egypt/images/slam-2026/4792-7d11862ed20b.webp",
+        "width": 1450,
+        "height": 1087
+      }
+    ],
+    "crop": null,
+    "rotation": 0,
+    "sensitive": true,
+    "sha256": "7d11862ed20bd62d605d6905425e44540cd6e2bb5dbffe8c003f5090bec42d94"
+  },
+  "4793": {
+    "width": 1087,
+    "height": 1450,
+    "caption": "赫努特韦杰布木棺及木乃伊 · 现场照片",
+    "kind": "personal",
+    "credit": "Merton现场摄影",
+    "original_url": "https://images.mertonmuseum.com/museum-notes/ancient-egypt/images/slam-2026/4793-4c147dbfb951.webp",
+    "variants": [
+      {
+        "url": "https://images.mertonmuseum.com/museum-notes/ancient-egypt/images/slam-2026/4793-4c147dbfb951.webp",
+        "width": 1087,
+        "height": 1450
+      }
+    ],
+    "crop": null,
+    "rotation": 0,
+    "sensitive": true,
+    "sha256": "4c147dbfb95125cd9e6990681b3aacf57e0f495774362eda480a754096ff908f"
+  },
+  "4794": {
+    "width": 1350,
+    "height": 1012,
+    "caption": "赫努特韦杰布木棺及木乃伊 · 现场展签",
+    "kind": "personal",
+    "credit": "Merton现场摄影",
+    "original_url": "https://images.mertonmuseum.com/museum-notes/ancient-egypt/images/slam-2026/4794-26f8344a5651.webp",
+    "variants": [
+      {
+        "url": "https://images.mertonmuseum.com/museum-notes/ancient-egypt/images/slam-2026/4794-26f8344a5651.webp",
+        "width": 1350,
+        "height": 1012
+      }
+    ],
+    "crop": null,
+    "rotation": 0,
+    "sensitive": false,
+    "sha256": "26f8344a5651894e6febb485dcdf747548fb2b784e24a9cb8534776afb15a48a"
+  },
+  "4795": {
+    "width": 1087,
+    "height": 1450,
+    "caption": "凯奈弗尔内费尔木乃伊面具 · 现场照片",
+    "kind": "personal",
+    "credit": "Merton现场摄影",
+    "original_url": "https://images.mertonmuseum.com/museum-notes/ancient-egypt/images/slam-2026/4795-d660ca17a051.webp",
+    "variants": [
+      {
+        "url": "https://images.mertonmuseum.com/museum-notes/ancient-egypt/images/slam-2026/4795-d660ca17a051.webp",
+        "width": 1087,
+        "height": 1450
+      }
+    ],
+    "crop": null,
+    "rotation": 0,
+    "sensitive": false,
+    "sha256": "d660ca17a0518f33f586418345b4c6ce6a366e76d0e3c7bc200a8844dc8dd1c1"
+  },
+  "4796": {
+    "width": 1350,
+    "height": 1012,
+    "caption": "凯奈弗尔内费尔木乃伊面具 · 现场展签",
+    "kind": "personal",
+    "credit": "Merton现场摄影",
+    "original_url": "https://images.mertonmuseum.com/museum-notes/ancient-egypt/images/slam-2026/4796-03cebbf9ac7f.webp",
+    "variants": [
+      {
+        "url": "https://images.mertonmuseum.com/museum-notes/ancient-egypt/images/slam-2026/4796-03cebbf9ac7f.webp",
+        "width": 1350,
+        "height": 1012
+      }
+    ],
+    "crop": null,
+    "rotation": 0,
+    "sensitive": false,
+    "sha256": "03cebbf9ac7f658045cb737adf5f9127ecff921b602cb06ae5924649a4fb3637"
+  },
+  "4797": {
+    "width": 1087,
+    "height": 1450,
+    "caption": "彩绘棺盖残片 · 现场照片",
+    "kind": "personal",
+    "credit": "Merton现场摄影",
+    "original_url": "https://images.mertonmuseum.com/museum-notes/ancient-egypt/images/slam-2026/4797-2b05de2150b5.webp",
+    "variants": [
+      {
+        "url": "https://images.mertonmuseum.com/museum-notes/ancient-egypt/images/slam-2026/4797-2b05de2150b5.webp",
+        "width": 1087,
+        "height": 1450
+      }
+    ],
+    "crop": null,
+    "rotation": 0,
+    "sensitive": false,
+    "sha256": "2b05de2150b506b09d59bc1a3f17520f75d604c0cebfe21434e51d5aa021324f"
+  },
+  "4798": {
+    "width": 1350,
+    "height": 1012,
+    "caption": "彩绘棺盖残片 · 现场展签",
+    "kind": "personal",
+    "credit": "Merton现场摄影",
+    "original_url": "https://images.mertonmuseum.com/museum-notes/ancient-egypt/images/slam-2026/4798-2d377f25ca1d.webp",
+    "variants": [
+      {
+        "url": "https://images.mertonmuseum.com/museum-notes/ancient-egypt/images/slam-2026/4798-2d377f25ca1d.webp",
+        "width": 1350,
+        "height": 1012
+      }
+    ],
+    "crop": null,
+    "rotation": 0,
+    "sensitive": false,
+    "sha256": "2d377f25ca1df29519330d83affe5a07f15749e154f9e8874137ae4453f94224"
+  },
+  "4799": {
+    "width": 1087,
+    "height": 1450,
+    "caption": "女性木板肖像 · 现场照片",
+    "kind": "personal",
+    "credit": "Merton现场摄影",
+    "original_url": "https://images.mertonmuseum.com/museum-notes/ancient-egypt/images/slam-2026/4799-f0356c504cb7.webp",
+    "variants": [
+      {
+        "url": "https://images.mertonmuseum.com/museum-notes/ancient-egypt/images/slam-2026/4799-f0356c504cb7.webp",
+        "width": 1087,
+        "height": 1450
+      }
+    ],
+    "crop": null,
+    "rotation": 0,
+    "sensitive": false,
+    "sha256": "f0356c504cb7196ab1b36c5849b8ede0e611708fb565b05cf5afb44f746ebc72"
+  },
+  "4800": {
+    "width": 1012,
+    "height": 1350,
+    "caption": "女性木板肖像 · 现场展签",
+    "kind": "personal",
+    "credit": "Merton现场摄影",
+    "original_url": "https://images.mertonmuseum.com/museum-notes/ancient-egypt/images/slam-2026/4800-75a74d177540.webp",
+    "variants": [
+      {
+        "url": "https://images.mertonmuseum.com/museum-notes/ancient-egypt/images/slam-2026/4800-75a74d177540.webp",
+        "width": 1012,
+        "height": 1350
+      }
+    ],
+    "crop": null,
+    "rotation": 0,
+    "sensitive": false,
+    "sha256": "75a74d177540314002799d06365f429c23f259bdaa2c837e7543616ded71f336"
+  },
+  "4801": {
+    "width": 1450,
+    "height": 1087,
+    "caption": "阿蒙奈斯塔维纳赫特木乃伊与彩绘外壳 · 现场照片",
+    "kind": "personal",
+    "credit": "Merton现场摄影",
+    "original_url": "https://images.mertonmuseum.com/museum-notes/ancient-egypt/images/slam-2026/4801-e40189c98492.webp",
+    "variants": [
+      {
+        "url": "https://images.mertonmuseum.com/museum-notes/ancient-egypt/images/slam-2026/4801-e40189c98492.webp",
+        "width": 1450,
+        "height": 1087
+      }
+    ],
+    "crop": null,
+    "rotation": 0,
+    "sensitive": true,
+    "sha256": "e40189c98492f5610cc024aae6800038fe1851a0ffdf0616fba728dc65792031"
+  },
+  "4803": {
+    "width": 1087,
+    "height": 1450,
+    "caption": "阿蒙奈斯塔维纳赫特木乃伊与彩绘外壳 · 现场照片",
+    "kind": "personal",
+    "credit": "Merton现场摄影",
+    "original_url": "https://images.mertonmuseum.com/museum-notes/ancient-egypt/images/slam-2026/4803-53e40a9416fb.webp",
+    "variants": [
+      {
+        "url": "https://images.mertonmuseum.com/museum-notes/ancient-egypt/images/slam-2026/4803-53e40a9416fb.webp",
+        "width": 1087,
+        "height": 1450
+      }
+    ],
+    "crop": null,
+    "rotation": 0,
+    "sensitive": true,
+    "sha256": "53e40a9416fb81facffcd22dabb1ccdf1c089f64d60e6535d503989a713772b5"
+  },
+  "4804": {
+    "width": 1350,
+    "height": 1012,
+    "caption": "阿蒙奈斯塔维纳赫特木乃伊与彩绘外壳 · 现场展签",
+    "kind": "personal",
+    "credit": "Merton现场摄影",
+    "original_url": "https://images.mertonmuseum.com/museum-notes/ancient-egypt/images/slam-2026/4804-0400b92e165b.webp",
+    "variants": [
+      {
+        "url": "https://images.mertonmuseum.com/museum-notes/ancient-egypt/images/slam-2026/4804-0400b92e165b.webp",
+        "width": 1350,
+        "height": 1012
+      }
+    ],
+    "crop": null,
+    "rotation": 0,
+    "sensitive": false,
+    "sha256": "0400b92e165be83a9f7f37f4b426b4a357403fa7ae51166383a138bb594b774d"
+  },
+  "4805": {
+    "width": 1450,
+    "height": 1087,
+    "caption": "帕迪梅内赫木棺与木乃伊 · 现场照片",
+    "kind": "personal",
+    "credit": "Merton现场摄影",
+    "original_url": "https://images.mertonmuseum.com/museum-notes/ancient-egypt/images/slam-2026/4805-f324c6f9bdbe.webp",
+    "variants": [
+      {
+        "url": "https://images.mertonmuseum.com/museum-notes/ancient-egypt/images/slam-2026/4805-f324c6f9bdbe.webp",
+        "width": 1450,
+        "height": 1087
+      }
+    ],
+    "crop": null,
+    "rotation": 0,
+    "sensitive": true,
+    "sha256": "f324c6f9bdbe8c22c9616222a0a1fc1b8f47146db31d395d1acf0346e41bc14c"
+  },
+  "4806": {
+    "width": 1087,
+    "height": 1450,
+    "caption": "帕迪梅内赫木棺与木乃伊 · 现场照片",
+    "kind": "personal",
+    "credit": "Merton现场摄影",
+    "original_url": "https://images.mertonmuseum.com/museum-notes/ancient-egypt/images/slam-2026/4806-008a0f23bd11.webp",
+    "variants": [
+      {
+        "url": "https://images.mertonmuseum.com/museum-notes/ancient-egypt/images/slam-2026/4806-008a0f23bd11.webp",
+        "width": 1087,
+        "height": 1450
+      }
+    ],
+    "crop": null,
+    "rotation": 0,
+    "sensitive": true,
+    "sha256": "008a0f23bd116a5ff53d5b73f40bac42ea07c98c47104a8f1e0e40cd661c7886"
+  },
+  "4807": {
+    "width": 1087,
+    "height": 1450,
+    "caption": "帕迪梅内赫木棺与木乃伊 · 现场照片",
+    "kind": "personal",
+    "credit": "Merton现场摄影",
+    "original_url": "https://images.mertonmuseum.com/museum-notes/ancient-egypt/images/slam-2026/4807-2a9d0576eb7d.webp",
+    "variants": [
+      {
+        "url": "https://images.mertonmuseum.com/museum-notes/ancient-egypt/images/slam-2026/4807-2a9d0576eb7d.webp",
+        "width": 1087,
+        "height": 1450
+      }
+    ],
+    "crop": null,
+    "rotation": 0,
+    "sensitive": true,
+    "sha256": "2a9d0576eb7d653da9b82088f7ab4a48e74f2300d581896855d363f66d28ebfe"
+  },
+  "4808": {
+    "width": 1087,
+    "height": 1450,
+    "caption": "帕迪梅内赫木棺与木乃伊 · 现场照片",
+    "kind": "personal",
+    "credit": "Merton现场摄影",
+    "original_url": "https://images.mertonmuseum.com/museum-notes/ancient-egypt/images/slam-2026/4808-d394e570f9f0.webp",
+    "variants": [
+      {
+        "url": "https://images.mertonmuseum.com/museum-notes/ancient-egypt/images/slam-2026/4808-d394e570f9f0.webp",
+        "width": 1087,
+        "height": 1450
+      }
+    ],
+    "crop": null,
+    "rotation": 0,
+    "sensitive": true,
+    "sha256": "d394e570f9f0c8b8f7f242f0a94fbdea1fc78988030aca669e60cadd27b543fb"
+  },
+  "4809": {
+    "width": 1350,
+    "height": 1012,
+    "caption": "帕迪梅内赫木棺与木乃伊 · 现场展签",
+    "kind": "personal",
+    "credit": "Merton现场摄影",
+    "original_url": "https://images.mertonmuseum.com/museum-notes/ancient-egypt/images/slam-2026/4809-dfe6d630c8e4.webp",
+    "variants": [
+      {
+        "url": "https://images.mertonmuseum.com/museum-notes/ancient-egypt/images/slam-2026/4809-dfe6d630c8e4.webp",
+        "width": 1350,
+        "height": 1012
+      }
+    ],
+    "crop": null,
+    "rotation": 0,
+    "sensitive": false,
+    "sha256": "dfe6d630c8e4ec2ad9d30eb9e4502806dcde2b94d886ae95fbce0f28a38cabd5"
   }
 }

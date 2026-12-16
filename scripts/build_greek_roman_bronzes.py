@@ -61,15 +61,18 @@ def build():
   if wid=='b12':body+='<p><a href="../../roman-sarcophagi/stories/#dionysus-india">从酒神立像，到石棺上的酒神队伍 →</a></p>'
   body+='</aside>'+footlinks();write(wid,body,w['title_zh'],1,w['cover'],n['lead'])
  # Home, limited to four full-height photographs; the catalogue remains independent.
- body='<div class="gb-hero"><header class="rs-title"><p class="eyebrow">GREEK &amp; ROMAN BRONZES</p><h1>希腊与罗马世界的青铜</h1><p class="subtitle">身体、权力与幸存</p><p class="rs-lead">一双停在膝上的手，一个向外伸展的姿势，一张失去嵌眼的脸。从博物馆里的亲见作品，走近铜所塑造的身体，也看它们怎样留到今天。</p><p><a href="b11/">从休息的拳击手开始 →</a></p></header>'+figure('1987',caption='休息的拳击手 · 罗马国家博物馆马西莫宫 · 1055',eager=True,maxwidth=460)+'</div>'
- body+='<nav class="rs-chapter-nav" aria-label="阅读线索">'+''.join(f'<a href="#{c["id"]}"><span>{i+1:02d}</span>{e(c["title"])}</a>' for i,c in enumerate(chapters))+'<a href="#afterlife">母狼：年代与后世</a></nav>'
- body+='<section class="rs-guide-entry"><p class="eyebrow">HISTORY &amp; LOOKING</p><h2>先看身体，再读它的来处</h2><p>现存铸件与希腊原型有什么区别？青铜原来有哪些颜色？从分铸、镶嵌和修复，读懂展签之外的细节。</p><div class="rs-link-row"><a href="history/">历史与观看 →</a><a href="compare/">四组并看 →</a><a href="atlas/">观看地图与年代图录 →</a></div></section>'
- for i,c in enumerate(chapters):
-  w=by[c['featured']];body+=f'<section class="rs-chapter" id="{c["id"]}"><div class="rs-section-title"><p class="eyebrow">{i+1:02d} / BRONZE</p><h2>{e(c["title"])}</h2><p>{e(c["intro"])}</p></div>'
-  if w['id']=='b11':body+='<div class="gb-feature-text"><h3><a href="b11/">拳击手：停下来的身体</a></h3><p>'+e(notes['b11']['memory'])+'</p><a href="b11/">读姿态、伤痕与红铜的颜色 →</a></div>'
-  else:body+='<div class="gb-feature">'+figure(w['cover'],caption=w['title_zh']+' · '+w['date_display'],maxwidth=460)+'<div><h3><a href="'+w['id']+'/">'+e(w['title_zh'])+'</a></h3><p>'+e(notes[w['id']]['lead'])+'</p><p class="gb-memory">'+e(notes[w['id']]['memory'])+'</p><a href="'+w['id']+'/">进入作品细读 →</a></div></div>'
-  body+='<div class="rs-grid">'+''.join(card(by[k]) for k in c['works'] if k!=w['id'])+'</div></section>'
- body+='<section class="gb-afterlife" id="afterlife"><p class="eyebrow">AN IMAGE AFTER ANTIQUITY</p><h2>罗马的象征，也有另一段时间</h2><div class="gb-feature">'+figure('1972',caption='卡比托利欧母狼 · 传统古代归属与中世纪测年之间',maxwidth=560)+'<div><h3><a href="b06/">母狼：年代怎样被重新讨论</a></h3><p>'+e(notes['b06']['lead'])+'</p><p>作为年代争议对照单列，保留旧展签、馆方题名与科学测年的不同证据。</p><a href="b06/">查看这组作品 →</a></div></div></section>'
+ body='<header class="rs-title gb-clean-title"><h1>希腊与罗马世界的青铜</h1><p class="rs-lead">从亲见的青铜造像，看身体、姿态与铸造。</p><p><a href="atlas/">完整图录与地图</a> · <a href="compare/">并看</a> · <a href="history/">历史与观看</a></p></header>'
+ picks=list(dict.fromkeys(c['featured'] for c in chapters))
+ def inline(w):
+  n=notes[w['id']]
+  extra=''.join(figure(i) for i in w['photo_order'] if i!=w['cover'])
+  labels=''.join(figure(i) for i in w['label_photos'])
+  return f'<article class="gb-clean-card" id="{w["id"]}">{figure(w["cover"],caption=w["title_zh"]) }<h3>{e(w["title_zh"])}</h3><p class="rs-meta">{e(w["date_display"])} · {e(w["viewing_museum"])}</p><p>{e(n["lead"])}</p><details><summary>详细资料与照片</summary>{facts(w)}{extra}{labels}<p><a href="{w["id"]}/">作品细读与来源 ↗</a></p></details></article>'
+ body+='<section class="gb-clean-gallery" id="selection"><h2>精选作品</h2><div class="gb-clean-grid">'+''.join(inline(by[k]) for k in picks)+'</div></section>'
+ body+='<section class="gb-clean-gallery" id="collection"><h2>更多亲见作品</h2>'
+ for c in chapters:
+  body+=f'<details id="{c["id"]}" class="gb-clean-fold"><summary>{e(c["title"])}</summary><p>{e(c["intro"])}</p><div class="gb-clean-grid">'+''.join(inline(by[k]) for k in c['works'] if k not in picks)+'</div></details>'
+ body+='<details class="gb-clean-fold" id="afterlife"><summary>母狼：年代与后世（研究对照）</summary>'+inline(by['b06'])+'</details></section>'
  body+=f'<section class="rs-atlas-entry"><h2>所见青铜</h2><p>{len(works)}组观看记录，来自{len(museums)}家博物馆。{len(works)-1}组古代雕塑与装饰，另有母狼年代争议对照。残件、成组构件和独立雕像，按各自关系整理。</p><div class="rs-link-row"><a href="atlas/">地图、年代与完整图录 →</a><a href="compare/">四组并看 →</a></div></section><section class="rs-guide-entry"><h2>从圆雕身体，到浮雕故事</h2><p>英雄与酒神也出现在罗马石棺上。换一种材料和用途，身体会怎样进入叙事？</p><a href="../roman-sarcophagi/">石棺上的故事 →</a></section><section class="rs-reading rs-documentation"><h2>照片与资料</h2><p>这一辑使用我的现场摄影：24张作品照与20张展签、背景说明，共44张原始照片。共享展牌只计一次；巨像残件和船饰的分件关系见各页。作品资料据现场展签、馆方目录与所列研究整理。</p><p>原图保留在图片查看器中；拍摄日期未有记录的作品，不从文件名推定到访时间。</p></section>'
  write('',body,'希腊与罗马世界的青铜：身体、权力与幸存')
  # Reading guide.

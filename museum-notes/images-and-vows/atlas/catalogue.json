@@ -499,6 +499,88 @@
       }
     },
     {
+      "id": "slam-505-shang-qi",
+      "title": "尚齐等八十人造像碑",
+      "title_en": "Votive Stela of Sakyamuni Buddha and Attendant Bodhisattvas",
+      "date": "505年",
+      "period": "北魏",
+      "year_start": 505,
+      "year_end": 505,
+      "date_kind": "exact",
+      "material": "石灰岩，灰泥底及彩绘痕迹",
+      "form": "造像碑",
+      "dimensions": "188 × 72.4 × 25.7 厘米（馆方）",
+      "iconography": "释迦、观音与大势至，背光中有七佛、莲瓣及天界形象。",
+      "owner": "圣路易斯美术馆",
+      "owner_city": "圣路易斯",
+      "viewing_museum": "圣路易斯美术馆",
+      "viewing_city": "圣路易斯",
+      "viewing_evidence": "作者2026年12月15日现场观看、展签与馆方碑背照片",
+      "accession": "38:1936",
+      "origin": "河南汲县崇礼村（据展签铭文所述施主籍贯，不等同出土地）",
+      "discovery": null,
+      "photos": [
+        {
+          "number": 4722,
+          "role": "front"
+        },
+        {
+          "number": 4723,
+          "role": "detail"
+        },
+        {
+          "number": 4724,
+          "role": "detail"
+        },
+        {
+          "number": 4725,
+          "role": "side"
+        },
+        {
+          "number": 4726,
+          "role": "detail"
+        },
+        {
+          "number": 4728,
+          "role": "label"
+        },
+        {
+          "number": 4729,
+          "role": "rubbing"
+        }
+      ],
+      "status": "confirmed",
+      "scope": "main",
+      "reading_url": null,
+      "museum_id": "slam",
+      "visit_date": "2026-12-15",
+      "hero": 4722,
+      "region": "北方",
+      "track": "北朝",
+      "date_note": "北魏宣武帝正始二年",
+      "catalogue_note": "现场尺度远胜照片，碑面尚有红色残彩；主尊与胁侍清瘦修长，令人联想到洛阳时期秀骨清像。未能直接观看碑背，展厅另有碑背图。",
+      "sources": [
+        {
+          "title": "圣路易斯美术馆：Votive Stela of Śākyamuni Buddha and Attendant Bodhisattvas (38:1936)",
+          "url": "https://www.slam.org/collection/objects/33892/"
+        }
+      ],
+      "city": "圣路易斯",
+      "museum": "圣路易斯美术馆",
+      "material_group": "石雕",
+      "form_group": "造像碑",
+      "date_kind_label": "明确纪年",
+      "group": "northern-wei",
+      "inscription": {
+        "status": "recorded",
+        "order": 55,
+        "focus": 4722,
+        "evidence": "现场展签：碑背铭刻河南汲县崇礼村尚齐及另外七十九位信众姓名，正始二年（505）。展厅碑背照片（非原碑直接观看）可作进一步研究线索。",
+        "era": "正始二年",
+        "donors": "尚齐等八十位信众"
+      }
+    },
+    {
       "id": "cd-511-wang",
       "title": "王州子与李慧女造释迦像",
       "date": "511年",
@@ -6628,6 +6710,153 @@
       "role": "label",
       "work_id": "scu-532-sengzhen",
       "original_filename": "Image_20261213010129_4212_19.jpg"
+    },
+    "4722": {
+      "number": 4722,
+      "original": "https://images.mertonmuseum.com/museum-notes/images-and-vows/images/slam-2026/4722-a5a43d2f083b.webp",
+      "file": "https://images.mertonmuseum.com/museum-notes/images-and-vows/images/slam-2026/4722-a5a43d2f083b.webp",
+      "variants": [
+        {
+          "file": "https://images.mertonmuseum.com/museum-notes/images-and-vows/images/slam-2026/4722-a5a43d2f083b.webp",
+          "width": 1087,
+          "height": 1450
+        }
+      ],
+      "width": 1087,
+      "height": 1450,
+      "sha256": "a5a43d2f083bc35ba5908ae78f602ba659f5ee2134593ba84c767af6d599763e",
+      "source_sha256": "7035c0081cc4f394890011aa000c1586259f4fbe4aefb24e7bea2e95fac40c58",
+      "rotation_ccw": 0,
+      "caption": "碑体全貌",
+      "role": "front",
+      "work_id": "slam-505-shang-qi",
+      "original_filename": "Image_20261215204441_4722_19.jpg"
+    },
+    "4723": {
+      "number": 4723,
+      "original": "https://images.mertonmuseum.com/museum-notes/images-and-vows/images/slam-2026/4723-eeca89ad78a6.webp",
+      "file": "https://images.mertonmuseum.com/museum-notes/images-and-vows/images/slam-2026/4723-eeca89ad78a6.webp",
+      "variants": [
+        {
+          "file": "https://images.mertonmuseum.com/museum-notes/images-and-vows/images/slam-2026/4723-eeca89ad78a6.webp",
+          "width": 1087,
+          "height": 1450
+        }
+      ],
+      "width": 1087,
+      "height": 1450,
+      "sha256": "eeca89ad78a666a62323c2b84e31fc56201e0b3c433bf9776fa62bcb6c11095e",
+      "source_sha256": "cb2eaa3b035d059b33802adc3600622dcf16f7b0d65ee0d26ff66de3417e4d08",
+      "rotation_ccw": 0,
+      "caption": "主尊面部",
+      "role": "detail",
+      "work_id": "slam-505-shang-qi",
+      "original_filename": "Image_20261215204441_4723_19.jpg"
+    },
+    "4724": {
+      "number": 4724,
+      "original": "https://images.mertonmuseum.com/museum-notes/images-and-vows/images/slam-2026/4724-1b88012e8ada.webp",
+      "file": "https://images.mertonmuseum.com/museum-notes/images-and-vows/images/slam-2026/4724-1b88012e8ada.webp",
+      "variants": [
+        {
+          "file": "https://images.mertonmuseum.com/museum-notes/images-and-vows/images/slam-2026/4724-1b88012e8ada.webp",
+          "width": 1087,
+          "height": 1450
+        }
+      ],
+      "width": 1087,
+      "height": 1450,
+      "sha256": "1b88012e8ada00a25769df863a431eee46d8748362d926e6d947fd990bea561f",
+      "source_sha256": "133df24b208c183f4c083ce19fe9bd4efe12665aafc6c8d0695eed41d4141ed1",
+      "rotation_ccw": 0,
+      "caption": "主尊、两胁侍及背光",
+      "role": "detail",
+      "work_id": "slam-505-shang-qi",
+      "original_filename": "Image_20261215204441_4724_19.jpg"
+    },
+    "4725": {
+      "number": 4725,
+      "original": "https://images.mertonmuseum.com/museum-notes/images-and-vows/images/slam-2026/4725-95a3c7221d9d.webp",
+      "file": "https://images.mertonmuseum.com/museum-notes/images-and-vows/images/slam-2026/4725-95a3c7221d9d.webp",
+      "variants": [
+        {
+          "file": "https://images.mertonmuseum.com/museum-notes/images-and-vows/images/slam-2026/4725-95a3c7221d9d.webp",
+          "width": 1087,
+          "height": 1450
+        }
+      ],
+      "width": 1087,
+      "height": 1450,
+      "sha256": "95a3c7221d9d72c7cc7244cc7ee2bab75dfce63281eacb2d7bfd0ed5bd40dbcf",
+      "source_sha256": "23e3ea9b378807bbad625fcc08e599e18d8e1665c235d7495dd7d2c28825167c",
+      "rotation_ccw": 0,
+      "caption": "碑体侧面",
+      "role": "side",
+      "work_id": "slam-505-shang-qi",
+      "original_filename": "Image_20261215204441_4725_19.jpg"
+    },
+    "4726": {
+      "number": 4726,
+      "original": "https://images.mertonmuseum.com/museum-notes/images-and-vows/images/slam-2026/4726-e8bdd94c0b7d.webp",
+      "file": "https://images.mertonmuseum.com/museum-notes/images-and-vows/images/slam-2026/4726-e8bdd94c0b7d.webp",
+      "variants": [
+        {
+          "file": "https://images.mertonmuseum.com/museum-notes/images-and-vows/images/slam-2026/4726-e8bdd94c0b7d.webp",
+          "width": 1450,
+          "height": 1087
+        }
+      ],
+      "width": 1450,
+      "height": 1087,
+      "sha256": "e8bdd94c0b7d56cd9cac460b190f53e4298ee7d3c47b6b2fdbcf68383eaac86d",
+      "source_sha256": "13f7f02b2bc5f46aa4b82552cd84c7fce1cc0a82333aacb0e86bcc1a7610c696",
+      "rotation_ccw": 0,
+      "caption": "台座与下部图像",
+      "role": "detail",
+      "work_id": "slam-505-shang-qi",
+      "original_filename": "Image_20261215204441_4726_19.jpg"
+    },
+    "4728": {
+      "number": 4728,
+      "original": "https://images.mertonmuseum.com/museum-notes/images-and-vows/images/slam-2026/4728-cc930bfcf2ac.webp",
+      "file": "https://images.mertonmuseum.com/museum-notes/images-and-vows/images/slam-2026/4728-cc930bfcf2ac.webp",
+      "variants": [
+        {
+          "file": "https://images.mertonmuseum.com/museum-notes/images-and-vows/images/slam-2026/4728-cc930bfcf2ac.webp",
+          "width": 1012,
+          "height": 1350
+        }
+      ],
+      "width": 1012,
+      "height": 1350,
+      "sha256": "cc930bfcf2aca374cb779e4a6efcbc26ca89db4196900f612273144dde4b4264",
+      "source_sha256": "0a5dfe8df75929df5e7cadf850a632192791117007d1bc32efed1b40c09408a8",
+      "rotation_ccw": 0,
+      "caption": "现场展签",
+      "role": "label",
+      "work_id": "slam-505-shang-qi",
+      "original_filename": "Image_20261215204441_4728_19.jpg"
+    },
+    "4729": {
+      "number": 4729,
+      "original": "https://images.mertonmuseum.com/museum-notes/images-and-vows/images/slam-2026/4729-fd20161fd05d.webp",
+      "file": "https://images.mertonmuseum.com/museum-notes/images-and-vows/images/slam-2026/4729-fd20161fd05d.webp",
+      "variants": [
+        {
+          "file": "https://images.mertonmuseum.com/museum-notes/images-and-vows/images/slam-2026/4729-fd20161fd05d.webp",
+          "width": 1087,
+          "height": 1450
+        }
+      ],
+      "width": 1087,
+      "height": 1450,
+      "sha256": "fd20161fd05d07338b27c26e7a9156266ce0768ce9c67e56e7c200f20bb24f22",
+      "source_sha256": "b876de9218ea8808d7c25822553aaa720c15b121b82c43a8142fea5cdddedd2a",
+      "rotation_ccw": 0,
+      "caption": "馆方展出的碑背照片（非现场直接拍摄碑背）",
+      "role": "rubbing",
+      "work_id": "slam-505-shang-qi",
+      "original_filename": "Image_20261215204441_4729_19.jpg"
     }
   },
   "museums": [
@@ -6774,6 +7003,16 @@
       "url": "https://sum.scu.edu.cn/",
       "coordinate_note": "成都市武侯区望江路19号，望江校区馆舍位置示意。",
       "coordinate_source": "https://mapcarta.com/W711177630"
+    },
+    {
+      "id": "slam",
+      "name": "圣路易斯美术馆",
+      "name_en": "Saint Louis Art Museum",
+      "city": "圣路易斯",
+      "lon": -90.294,
+      "lat": 38.639,
+      "url": "https://www.slam.org/",
+      "coordinate_note": "观看机构馆舍坐标"
     }
   ],
   "groups": [
@@ -6811,11 +7050,11 @@
     }
   ],
   "stats": {
-    "works": 35,
-    "photos": 143,
-    "museums": 14,
+    "works": 36,
+    "photos": 150,
+    "museums": 15,
     "readings": 14,
-    "exact": 28,
+    "exact": 29,
     "transcriptions": 12
   }
 }

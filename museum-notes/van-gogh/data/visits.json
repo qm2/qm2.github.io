@@ -1339,5 +1339,72 @@
       11,
       12
     ]
+  },
+  {
+    "id": "visit-vg-slam-4694",
+    "work_id": "vg-slam-4694",
+    "institution_key": "SLAM",
+    "status": "user_confirmed",
+    "date": "2026-12-15",
+    "date_approx": null,
+    "exhibition": null,
+    "exhibition_start": null,
+    "exhibition_end": null,
+    "source_url": null,
+    "photo_numbers": [
+      4694,
+      4697,
+      4698
+    ]
+  },
+  {
+    "id": "visit-vg-slam-4699",
+    "work_id": "vg-slam-4699",
+    "institution_key": "SLAM",
+    "status": "user_confirmed",
+    "date": "2026-12-15",
+    "date_approx": null,
+    "exhibition": null,
+    "exhibition_start": null,
+    "exhibition_end": null,
+    "source_url": null,
+    "photo_numbers": [
+      4699,
+      4700,
+      4702
+    ]
+  },
+  {
+    "id": "visit-vg-slam-4703",
+    "work_id": "vg-slam-4703",
+    "institution_key": "SLAM",
+    "status": "user_confirmed",
+    "date": "2026-12-15",
+    "date_approx": null,
+    "exhibition": null,
+    "exhibition_start": null,
+    "exhibition_end": null,
+    "source_url": null,
+    "photo_numbers": [
+      4703,
+      4704,
+      4707
+    ]
+  },
+  {
+    "id": "visit-vg-slam-4708",
+    "work_id": "vg-slam-4708",
+    "institution_key": "SLAM",
+    "status": "user_confirmed",
+    "date": "2026-12-15",
+    "date_approx": null,
+    "exhibition": null,
+    "exhibition_start": null,
+    "exhibition_end": null,
+    "source_url": null,
+    "photo_numbers": [
+      4708,
+      4709
+    ]
   }
 ]

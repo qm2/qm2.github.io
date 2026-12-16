@@ -1800,5 +1800,70 @@
     "track": "南朝",
     "date_note": "",
     "catalogue_note": ""
+  },
+  {
+    "id": "slam-505-shang-qi",
+    "title": "尚齐等八十人造像碑",
+    "title_en": "Votive Stela of Sakyamuni Buddha and Attendant Bodhisattvas",
+    "date": "505年",
+    "period": "北魏",
+    "year_start": 505,
+    "year_end": 505,
+    "date_kind": "exact",
+    "material": "石灰岩，灰泥底及彩绘痕迹",
+    "form": "造像碑",
+    "dimensions": "188 × 72.4 × 25.7 厘米（馆方）",
+    "iconography": "释迦、观音与大势至，背光中有七佛、莲瓣及天界形象。",
+    "owner": "圣路易斯美术馆",
+    "owner_city": "圣路易斯",
+    "viewing_museum": "圣路易斯美术馆",
+    "viewing_city": "圣路易斯",
+    "viewing_evidence": "作者2026年12月15日现场观看、展签与馆方碑背照片",
+    "accession": "38:1936",
+    "origin": "河南汲县崇礼村（据展签铭文所述施主籍贯，不等同出土地）",
+    "discovery": null,
+    "photos": [
+      {
+        "number": 4722,
+        "role": "front"
+      },
+      {
+        "number": 4723,
+        "role": "detail"
+      },
+      {
+        "number": 4724,
+        "role": "detail"
+      },
+      {
+        "number": 4725,
+        "role": "side"
+      },
+      {
+        "number": 4726,
+        "role": "detail"
+      },
+      {
+        "number": 4728,
+        "role": "label"
+      },
+      {
+        "number": 4729,
+        "role": "rubbing"
+      }
+    ],
+    "source_ids": [
+      "slam-stele-505"
+    ],
+    "status": "confirmed",
+    "scope": "main",
+    "reading_url": null,
+    "museum_id": "slam",
+    "visit_date": "2026-12-15",
+    "hero": 4722,
+    "region": "北方",
+    "track": "北朝",
+    "date_note": "北魏宣武帝正始二年",
+    "catalogue_note": "现场尺度远胜照片，碑面尚有红色残彩；主尊与胁侍清瘦修长，令人联想到洛阳时期秀骨清像。未能直接观看碑背，展厅另有碑背图。"
   }
 ]
