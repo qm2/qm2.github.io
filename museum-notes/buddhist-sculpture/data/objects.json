@@ -1892,21 +1892,21 @@
       ]
     },
     {
-      "photo": "https://images.mertonmuseum.com/museum-notes/buddhist-sculpture/images/slam-2026/4711-04476a5a0996.webp",
-      "original_url": "https://images.mertonmuseum.com/museum-notes/buddhist-sculpture/images/slam-2026/4711-04476a5a0996.webp",
-      "width": 1450,
-      "height": 1087,
+      "photo": "https://images.mertonmuseum.com/museum-notes/buddhist-sculpture/images/slam-2026/110-1947-front-2c99523dfa81.webp",
+      "original_url": "https://images.mertonmuseum.com/museum-notes/buddhist-sculpture/images/slam-2026/110-1947-front-2c99523dfa81.webp",
+      "width": 1200,
+      "height": 1600,
       "rotation": 0,
-      "caption": "水月观音正面",
+      "caption": "水月观音正面全貌",
       "kind": "photo",
-      "source_filename": "Image_20261215204441_4711_19.jpg",
-      "source_sha256": "fae751bc0aeb72487b9ab8468cb33fcfa449131973eded5da07a1bb9e4f3fb56",
-      "sha256": "04476a5a0996d4c1ac9d0664da03b3f55833734245a823e827433271288828c3",
+      "source_filename": "99b8a1bb603e766a82cb086d7d042f87.webp",
+      "source_sha256": "ad485f23af8b18be9fe816c6fc8f28a26621ed10047fd1d4614a0339d8a9d0c6",
+      "sha256": "2c99523dfa8192126b8a8f5e42f8917e09e5e285889137cac41d497150856b43",
       "variants": [
         {
-          "path": "https://images.mertonmuseum.com/museum-notes/buddhist-sculpture/images/slam-2026/4711-04476a5a0996.webp",
-          "width": 1450,
-          "height": 1087
+          "path": "https://images.mertonmuseum.com/museum-notes/buddhist-sculpture/images/slam-2026/110-1947-front-2c99523dfa81.webp",
+          "width": 1200,
+          "height": 1600
         }
       ],
       "id": "object-slam-110-1947",
@@ -1918,13 +1918,32 @@
       "material_group": "wood",
       "group": "seated",
       "accession": "110:1947",
-      "source_photo": "Image_20261215204441_4711_19.jpg",
+      "source_photo": "99b8a1bb603e766a82cb086d7d042f87.webp",
       "label_photos": [],
       "observation": "比想象中小，身形圆润，神情宁静而亲切。与纳尔逊那尊庄严华贵的观音相比，更有民间木雕的气息。",
-      "story": "2026年12月15日现场观看。陈列略高，仍能看清翘起的膝、垂下的手及裙摆残彩。现场展签以自在坐姿说明观音的从容。个人联想到山西民间寺庙造像；并非产地判断。",
-      "url": "https://www.slam.org/families-teens-youth/wee-wednesdays/",
-      "caveat": "现场展签定北宋11世纪；馆方另一公开介绍给出11—12世纪，辽、北宋或金。馆方介绍通高39英寸，约99厘米。保留两种断代。",
+      "story": "2026年12月15日，圣路易斯。展位有些高，仍能看清翘起的膝、垂下的手和裙摆上的残彩。展签说这是“自在坐”。抬头看着这尊观音，我想起了山西民间寺庙里的木雕。",
+      "url": "https://www.slam.org/collection/objects/36928/",
+      "caveat": "现场展签定为北宋11世纪。馆方线上图录将制作地列为山西，年代定在11—12世纪，辽、北宋或金。像高99.1厘米。",
       "related_photos": [
+        {
+          "photo": "https://images.mertonmuseum.com/museum-notes/buddhist-sculpture/images/slam-2026/4711-04476a5a0996.webp",
+          "original_url": "https://images.mertonmuseum.com/museum-notes/buddhist-sculpture/images/slam-2026/4711-04476a5a0996.webp",
+          "width": 1450,
+          "height": 1087,
+          "rotation": 0,
+          "caption": "正面近照",
+          "kind": "photo",
+          "source_filename": "Image_20261215204441_4711_19.jpg",
+          "source_sha256": "fae751bc0aeb72487b9ab8468cb33fcfa449131973eded5da07a1bb9e4f3fb56",
+          "sha256": "04476a5a0996d4c1ac9d0664da03b3f55833734245a823e827433271288828c3",
+          "variants": [
+            {
+              "path": "https://images.mertonmuseum.com/museum-notes/buddhist-sculpture/images/slam-2026/4711-04476a5a0996.webp",
+              "width": 1450,
+              "height": 1087
+            }
+          ]
+        },
         {
           "photo": "https://images.mertonmuseum.com/museum-notes/buddhist-sculpture/images/slam-2026/4713-c3a46ac87e88.webp",
           "original_url": "https://images.mertonmuseum.com/museum-notes/buddhist-sculpture/images/slam-2026/4713-c3a46ac87e88.webp",
@@ -2002,6 +2021,25 @@
           ]
         },
         {
+          "photo": "https://images.mertonmuseum.com/museum-notes/buddhist-sculpture/images/slam-2026/110-1947-gallery-07b2e6dc2059.webp",
+          "original_url": "https://images.mertonmuseum.com/museum-notes/buddhist-sculpture/images/slam-2026/110-1947-gallery-07b2e6dc2059.webp",
+          "width": 1200,
+          "height": 1600,
+          "rotation": 0,
+          "caption": "展厅里的水月观音与高展台",
+          "kind": "photo",
+          "source_filename": "083aca95afe227d314b2184e8c3d94c8.webp",
+          "source_sha256": "4cdcf05f6ac045b950044589a8a9998df649b9d8922fbfb5ad1c77708b31e14e",
+          "sha256": "07b2e6dc2059623a60a7db9fe0848be38e6166351dadba953c02408b878c1959",
+          "variants": [
+            {
+              "path": "https://images.mertonmuseum.com/museum-notes/buddhist-sculpture/images/slam-2026/110-1947-gallery-07b2e6dc2059.webp",
+              "width": 1200,
+              "height": 1600
+            }
+          ]
+        },
+        {
           "photo": "https://images.mertonmuseum.com/museum-notes/buddhist-sculpture/images/slam-2026/4721-eb928e3277e9.webp",
           "original_url": "https://images.mertonmuseum.com/museum-notes/buddhist-sculpture/images/slam-2026/4721-eb928e3277e9.webp",
           "width": 1012,
@@ -2021,7 +2059,13 @@
           ]
         }
       ],
-      "source_title": "馆方公开介绍（高度与另一断代）"
+      "source_title": "圣路易斯美术馆藏品与来源记录",
+      "note_sections": [
+        {
+          "title": "1947年入藏圣路易斯",
+          "text": "圣路易斯美术馆于1947年从卢芹斋（C. T. Loo）购入这尊观音。馆方列出两份档案，一份是6月4日的馆务会议记录，另一份是6月6日卢芹斋公司开具的发票。"
+        }
+      ]
     }
   ]
 }

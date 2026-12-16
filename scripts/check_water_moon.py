@@ -7,14 +7,14 @@ ROOT=Path(__file__).resolve().parents[1]
 BASE=ROOT/'museum-notes/water-moon-guanyin'
 class Page(HTMLParser):
     def __init__(self,path):
-        super().__init__();self.ids=[];self.works=[];self.images=[];self.links=[];self.map_links=[];self.feed(path.read_text())
+        super().__init__();self.ids=[];self.works=[];self.images=[];self.links=[];self.map_links=[];self.map_targets=[];self.feed(path.read_text())
     def handle_starttag(self,tag,attrs):
         a=dict(attrs)
         if 'id' in a:self.ids.append(a['id'])
         if tag=='article' and 'object-card' in a.get('class','').split():self.works.append(a['id'])
         if tag=='img' and a.get('id')!='lightbox-image':self.images.append(a);assert a.get('alt'),a
         if tag=='a' and 'href' in a:self.links.append(a['href'])
-        if 'data-museum-link' in a:self.map_links.append(a['data-museum-link'])
+        if 'data-museum-link' in a:self.map_links.append(a['data-museum-link']);self.map_targets.append(a['href'])
 g=json.loads((BASE/'data/guide.json').read_text());archive=json.loads((ROOT/'museum-notes/buddhist-sculpture/data/objects.json').read_text());by_id={o['id']:o for o in archive['objects']}
 parsed={p:Page(p) for p in [BASE/'index.html',BASE/'extended/index.html']}
 main,ext=parsed.values()
@@ -49,7 +49,7 @@ topic=next(t for t in metadata['topics'] if t['id']=='water-moon-guanyin')
 assert topic['ids']==g['core_ids']+g['extended_ids']
 assert topic['core_ids']==g['core_ids']
 assert all(by_id[w]['photo'] in (BASE/('index.html' if w in main.works else 'extended/index.html')).read_text() for w in main.works+ext.works)
-print('PASS: 9 main / 4 extension; canonical photos, museum map, provenance edges, local images, links, anchors and metadata.')
+print(f'PASS: {len(main.works)} main / {len(ext.works)} extension; canonical photos, museum map, provenance edges, local images, links, anchors and metadata.')
 
 assert 'object-199' not in main.works+ext.works
 assert by_id['object-194480']['museum']=='bma'
@@ -62,12 +62,32 @@ assert sum(p['role']=='main' for p in photos)==1
 assert sum(p['role']=='archived_alternate' for p in photos)==1
 print('PASS: BMA / Walters distinct, six photos accounted for, Guimet old anchors preserved.')
 
-assert len(main.works)==9 and len(ext.works)==4
+assert len(main.works) == len(g['core_ids']) and len(ext.works)==4
+assert 'object-slam-110-1947' in main.works
+for key, href in zip(main.map_links, main.map_targets):
+    assert href.startswith('#object-') and href[1:] in main.works
+    assert by_id[href[1:]]['museum'] == key
+    assert 'museum-'+key in main.ids
+assert set(main.map_targets) == {'#'+w for w in main.works}
+assert all(main.map_links.count(m['museum_id']) >= 2 for m in g['map']['museums'])
+src=(BASE/'index.html').read_text()
+assert 'wm-museum-result' not in src and 'data-museum-panel' not in src
+assert '九尊' not in src and 'NINE WOOD' not in src and '九尊' not in (BASE/'extended/index.html').read_text()
+slam=by_id['object-slam-110-1947']
+assert slam['accession']=='110:1947' and slam['height'] > slam['width']
+assert '110-1947-front-' in slam['photo']
+assert '4711-' in slam['related_photos'][0]['photo']
+assert any('110-1947-gallery-' in img['photo'] for img in slam['related_photos'])
+assert all(t in src for t in ['1947年','6月4日','6月6日','卢芹斋公司',slam['url']])
 assert main.works[-1]=='object-243'
 assert 'object-243' in ext.ids and 'object-243' not in ext.works
 assert '../#object-243' in ext.links
 assert by_id['object-243']['url']=='https://collections.penn.museum/collections/object/179391'
 assert by_id['object-243']['date']=='金或元'
-assert [len(d['records']) for d in g['dealers']]==[3,3,1]
+dealer_works={d['id']:{r['work'] for r in d['records']} for d in g['dealers']}
+assert {215,243,241,'slam-110-1947'} <= dealer_works['loo']
+assert {247,226,235} <= dealer_works['yamanaka'] and 195 in dealer_works['houo']
+assert all(len(dealer_works[d['id']]) == len(d['records']) for d in g['dealers'])
+assert any(r['work']=='slam-110-1947' and r['source']==slam['url'] for d in g['dealers'] if d['id']=='loo' for r in d['records'])
 assert not any('www.penn.museum/collections/object/179391' in href for page in parsed.values() for href in page.links)
-print('PASS: Penn main/legacy route, canonical URL, uncertain date and 3/3/1 dealer groups.')
+print('PASS: Penn main/legacy route, canonical URL, uncertain date and provenance groups. Saint Louis cover, acquisition and map links verified.')

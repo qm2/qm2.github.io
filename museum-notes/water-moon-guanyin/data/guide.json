@@ -35,8 +35,16 @@
         "longitude": -94.58,
         "latitude": 39.1,
         "region": "north-america",
-        "label_dx": 10,
-        "label_dy": 27
+        "label_dx": -16,
+        "label_dy": 31
+      },
+      {
+        "museum_id": "slam",
+        "longitude": -90.294,
+        "latitude": 38.639,
+        "region": "north-america",
+        "label_dx": 14,
+        "label_dy": 42
       },
       {
         "museum_id": "met",
@@ -101,14 +109,6 @@
         "region": "north-america",
         "label_dx": -68,
         "label_dy": 24
-      },
-      {
-        "museum_id": "slam",
-        "longitude": -90.294,
-        "latitude": 38.639,
-        "region": "north-america",
-        "label_dx": 15,
-        "label_dy": 46
       }
     ]
   },
@@ -117,8 +117,16 @@
       "id": "loo",
       "name": "卢芹斋",
       "english": "C. T. Loo / C. T. Loo & Co.",
-      "intro": "一尊进入堪萨斯城，一尊进入费城，另一尊先成为多丽丝·杜克的收藏。这些不同的经历，在馆方来源记录里遇到了同一个名字。",
+      "intro": "费城、堪萨斯城和圣路易斯的三尊木雕都曾经卢芹斋之手。沃尔特斯的干漆观音则由多丽丝·杜克向他购得。",
       "records": [
+        {
+          "work": 243,
+          "date": "1924年",
+          "role": "博物馆购自卢芹斋",
+          "text": "1924年，宾大博物馆从卢芹斋购入这尊大型木雕。同年馆刊介绍其构造，翌年又见于喜龙仁的雕塑图录；它很早便进入美国博物馆收藏和研究的视野。",
+          "source": "https://collections.penn.museum/collections/object/179391",
+          "source_title": "宾大藏品记录 · Credit Line"
+        },
         {
           "work": 215,
           "date": "至迟1933—1934年；1934年入馆",
@@ -129,12 +137,12 @@
           "access_note": "沿用本站此前核读记录；本轮官网连接超时。"
         },
         {
-          "work": 243,
-          "date": "1924年",
+          "work": "slam-110-1947",
+          "date": "1947年6月",
           "role": "博物馆购自卢芹斋",
-          "text": "1924年，宾大博物馆从卢芹斋购入这尊大型木雕。同年馆刊介绍其构造，翌年又见于喜龙仁的雕塑图录；它很早便进入美国博物馆收藏和研究的视野。",
-          "source": "https://collections.penn.museum/collections/object/179391",
-          "source_title": "宾大藏品记录 · Credit Line"
+          "text": "圣路易斯美术馆的入藏记录列有6月4日的馆务会议记录和6月6日卢芹斋公司（C. T. Loo & Co.）的发票。",
+          "source": "https://www.slam.org/collection/objects/36928/",
+          "source_title": "圣路易斯美术馆 · Provenance"
         },
         {
           "work": 241,
