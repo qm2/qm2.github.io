@@ -27,3 +27,9 @@
 .chola-issue h2 a::after{content:"";position:absolute;inset:0}
 .chola-issue nav{display:flex;gap:0 22px;flex-wrap:wrap}
 .chola-issue nav a{position:relative}
+
+.notebook-epigraph{margin-inline:0}
+.notebook-epigraph blockquote{margin:0}
+.notebook-epigraph figcaption{margin-top:.55em;font-size:.72em;letter-spacing:.05em}
+.notebook-epigraph cite{font-style:normal}
+@media(max-width:650px){.notebook-epigraph{font-size:min(19px,5.5vw)}}
