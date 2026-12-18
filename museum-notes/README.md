@@ -132,7 +132,7 @@ Six inputs from `/home/qingxi/museum/extra` are accounted for in `extra-2026-10-
 
 ## Islamic art / al-Jazari, 2026-10-08
 
-`islamic-art/` is now an active section, beginning with `al-jazari/`: three manuscript leaves photographed at Freer and MFAH, three independent detail pages and a comparison. `al-jazari/data/works.json` is the editorial source; the intake manifest pairs all three photos with their labels and records original hashes. See [the topic README](al-jazari/README.md) for identity evidence and unresolved manuscript relationships. The main museum builder also regenerates this unit and its entrances.
+`islamic-art/` houses the [Houston Islamic art catalogue](islamic-art/README.md) and links to `al-jazari/`, three manuscript leaves photographed at Freer and MFAH with individual detail pages and a comparison. The two projects have separate editorial data. See [the manuscript notes](al-jazari/README.md) for identity evidence. The main museum builder regenerates both and the homepage entrance.
 
 ## Penn luohan addition, 2026-10-08
 

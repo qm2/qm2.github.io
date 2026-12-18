@@ -1,7 +1,7 @@
 """Build the three photographed al-Jazari leaves and the Islamic art entrance."""
 from pathlib import Path
 from html import escape as e
-import json,re
+import json
 ROOT=Path(__file__).resolve().parents[1]
 LIGHTBOX='''<dialog id="art-lightbox" aria-labelledby="lightbox-caption"><div class="lightbox-tools"><button type="button" id="photo-prev" aria-label="上一张照片">←</button><button type="button" id="photo-next" aria-label="下一张照片">→</button><button type="button" id="zoom-toggle" aria-pressed="false">放大细看 ＋</button><a id="original-photo" href="#" target="_blank" rel="noopener">原图 ↗</a><button type="button" id="photo-close" aria-label="关闭大图">关闭 ×</button></div><div id="photo-stage" tabindex="0" aria-label="照片区域；放大后可滚动查看"><img id="large-photo" alt=""></div><p id="lightbox-caption"></p></dialog>'''
 def build():
@@ -34,12 +34,7 @@ def build():
  cells=''.join(f'<figure class="comparison-work">{photo(w,"../")}<figcaption><a href="../{w["id"]}/">{e(w["title"])} →</a><span>{e(w["date"])}</span><span>{e(w["visit"])}</span><span>{e(w["accession"])}</span></figcaption></figure>' for w in works)
  body=crumbs('并排细读',1)+f'''<header class="compare-header wrap"><p class="eyebrow">AL-JAZARI / SIDE BY SIDE</p><h1>水、人物与文字</h1><p>从人物的手开始，再沿着线条看向装置内部。</p><p class="source">图片未按实物尺寸比例排列。</p></header><div class="wrap"><section class="compare-group" id="three-leaves"><h2>三张书页，两种用途</h2><div class="comparison-grid" style="--columns:3">{cells}</div></section></div><aside class="editorial-note wrap"><h2>机械知识怎样进入画面</h2>{''.join('<p>'+e(p)+'</p>' for p in d['comparison'])}{citations(['freer-wash','freer-clock','sabah'])}</aside>'''
  (base/'compare').mkdir(exist_ok=True);(base/'compare/index.html').write_text(shell('并排细读 · 贾扎里的奇妙机械',body,1))
- parent=ROOT/'museum-notes/islamic-art';parent.mkdir(exist_ok=True)
- body=f'''<div class="wrap notebook-index"><p class="eyebrow">MUSEUM NOTES / ISLAMIC ART</p><h1>伊斯兰艺术</h1><p class="index-intro">从几张机械书页开始，<br>看图像、书写与器物之间的联系。</p><section><h2>第一辑</h2><a class="issue-link" href="../al-jazari/">{image(hero,'../al-jazari/')}<div><p class="eyebrow">001 / AL-JAZARI</p><h2>{e(d['title'])}</h2><p>{e(d['subtitle'])}中的洗手装置与水钟。</p><p class="issue-meta">3 张书页 · 3 张参观照片<br>弗利尔 / 休斯顿</p><span class="text-link">走进这一辑 →</span></div></a></section></div>'''
- (parent/'index.html').write_text(shell('伊斯兰艺术',body))
- home=ROOT/'museum-notes/index.html'
- s=re.sub(r'<!-- islamic-entry -->.*?<!-- /islamic-entry -->','',home.read_text(),flags=re.S)
- entry=f'''<!-- islamic-entry --><a class="issue-link" href="islamic-art/">{image(hero,'al-jazari/')}<div><p class="eyebrow">ISLAMIC ART</p><h2>伊斯兰艺术</h2><p>从贾扎里的机械书开始，看水怎样驱动人物，图像怎样解释装置。</p><p class="issue-meta">首辑：贾扎里的奇妙机械<br>3 张书页 / 作品细读 / 并排比较</p><span class="text-link">进入这个板块 →</span></div></a><!-- /islamic-entry -->'''
- anchor='</section>\n<section class="future-collections"';assert anchor in s;s=s.replace(anchor,entry+anchor,1);home.write_text(s)
- print('Built al-Jazari: 3 leaves, 3 unchanged photos, 6 pages including Islamic art entrance.')
+ from build_islamic_art import build as build_islamic_art
+ build_islamic_art()
+ print('Built al-Jazari: 3 leaves, 3 unchanged photos and comparison.')
 if __name__=='__main__':build()

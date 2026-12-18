@@ -1,0 +1,4482 @@
+{
+  "sources": {
+    "S": "萨巴赫收藏",
+    "A": "阿夫沙尔收藏",
+    "M": "休斯顿美术馆自藏",
+    "D": "Soudavar 收藏",
+    "U": "归属待核"
+  },
+  "categories": {
+    "1": "书籍与绘画",
+    "2": "陶瓷与建筑装饰",
+    "3": "金属器",
+    "4": "地毯与织物",
+    "5": "珠宝与珍玩",
+    "6": "科学与仪器"
+  },
+  "works": [
+    {
+      "id": "4993",
+      "name": "贾扎里《奇妙机械知识之书》执笔人水钟",
+      "source": "S",
+      "category": "6",
+      "featured": true,
+      "facts": "或伊拉克 · 1315年12月",
+      "material": "纸本墨彩描金",
+      "credit": [
+        "The al-Sabah Collection, Kuwait",
+        "LNS 17 MS"
+      ],
+      "note": "先看执笔人的手，再顺着笔尖找刻度。水从容器中渐渐流走，滑轮带动坐着的人转身，长笔便在圆盘上指出时刻。下方一点朱红，正好把目光从人引向藏在座下的装置。",
+      "photos": [
+        {
+          "file": "fa77d7fb40e5fe794592fd.webp",
+          "thumb": "25a374ff71f04fd897b80b.webp",
+          "caption": "现场全貌",
+          "width": 480,
+          "height": 640
+        }
+      ],
+      "labels": [
+        {
+          "file": "ca44cc8109d272f3aeb12c.webp",
+          "caption": "现场展签"
+        }
+      ],
+      "related": [
+        "5003",
+        "4931",
+        "4991",
+        "4989"
+      ],
+      "link": {
+        "url": "https://qm2.github.io/museum-notes/al-jazari/scribe-water-clock/",
+        "title": "细读执笔人水钟"
+      }
+    },
+    {
+      "id": "4973",
+      "name": "花树下的两人·米奈彩碗",
+      "source": "S",
+      "category": "2",
+      "featured": true,
+      "facts": "伊朗 · 12世纪末",
+      "material": "石英胎，釉上彩、描金",
+      "credit": [
+        "The al-Sabah Collection, Kuwait",
+        "LNS 161 C"
+      ],
+      "note": "碗底一株细树把画面分作两半。两人几乎等高，发式、衣色和手势却各不相同。米奈彩（mināʾī）容许陶工把细小的眉眼和衣纹留在釉面上。",
+      "photos": [
+        {
+          "file": "c8e672088e1bba81d8a569.webp",
+          "thumb": "f8f0874a27911b998cee5f.webp",
+          "caption": "现场全貌",
+          "width": 480,
+          "height": 640
+        }
+      ],
+      "labels": [
+        {
+          "file": "707791968f3f5575157040.webp",
+          "caption": "现场展签"
+        }
+      ],
+      "related": [
+        "5021",
+        "4975"
+      ]
+    },
+    {
+      "id": "5129",
+      "name": "《王书》比詹追击法鲁德",
+      "source": "A",
+      "category": "1",
+      "featured": true,
+      "facts": "伊朗，萨法维王朝 · 1520至1540年",
+      "material": "纸本墨彩、金银",
+      "credit": [
+        "The Hossein Afshar Collection"
+      ],
+      "note": "沙阿·塔赫玛斯普《王书》第234叶正面，画作传为阿迦·米拉克所绘。先在绚丽山石间找骑者，再看比詹的攻击落在哪里。遭到致命一击的是法鲁德的坐骑。画面一侧，细密的建筑纹样衬着激烈的追逐。",
+      "photos": [
+        {
+          "file": "7cb126b0f58d5bccf87c79.webp",
+          "thumb": "fec1ca78b267b53f075783.webp",
+          "caption": "现场全貌",
+          "width": 480,
+          "height": 640
+        }
+      ],
+      "labels": [
+        {
+          "file": "90af9007789dfb9e6618b7.webp",
+          "caption": "现场展签"
+        }
+      ],
+      "related": [
+        "5131",
+        "4995",
+        "5119"
+      ]
+    },
+    {
+      "id": "5131",
+      "name": "《王书》鲁达贝的双亲谈论女儿与扎尔的恋情",
+      "source": "A",
+      "category": "1",
+      "featured": true,
+      "facts": "伊朗，萨法维王朝 · 1520至1540年",
+      "material": "纸本墨彩、金银",
+      "credit": [
+        "The Hossein Afshar Collection"
+      ],
+      "note": "沙阿·塔赫玛斯普《王书》第77叶背面。画作传为阿卜杜勒·阿齐兹所绘，展签列苏丹·穆罕默德为指导。父母的私语被安放在层层楼阁之间，目光要穿过一道道门框才找到人物。",
+      "photos": [
+        {
+          "file": "f7aad54ef55fb99f5132fe.webp",
+          "thumb": "30acb19247ca555116f4f9.webp",
+          "caption": "现场全貌",
+          "width": 480,
+          "height": 640
+        }
+      ],
+      "labels": [
+        {
+          "file": "656a960c913c61a586faff.webp",
+          "caption": "现场展签"
+        }
+      ],
+      "related": [
+        "5129",
+        "4995",
+        "5119"
+      ]
+    },
+    {
+      "id": "5125",
+      "name": "《占卜书》地狱之火",
+      "source": "A",
+      "category": "1",
+      "featured": true,
+      "facts": "伊朗，萨法维王朝 · 1550年代中期至1560年代初",
+      "material": "纸本墨彩、金银",
+      "credit": [
+        "The Hossein Afshar Collection"
+      ],
+      "note": "求卜者随手翻开一页，图像和对页文字一起给出答复。这里火焰从下往上蹿，文字劝人暂缓原来的打算，少出行，少交谈。换到所罗门的宫廷，同一本书会给出截然不同的建议。",
+      "photos": [
+        {
+          "file": "d2fe476ae4f53a9139e7bc.webp",
+          "thumb": "66bdf652b9bdbe1d64a659.webp",
+          "caption": "现场全貌",
+          "width": 480,
+          "height": 640
+        }
+      ],
+      "labels": [
+        {
+          "file": "620deac356165e4cf30ac5.webp",
+          "caption": "现场展签"
+        }
+      ],
+      "related": [
+        "5127"
+      ],
+      "link": {
+        "url": "https://www.mfah.org/art/the-dragon-in-islamic-art",
+        "title": "馆方文章 · 伊斯兰艺术中的龙"
+      }
+    },
+    {
+      "id": "5127",
+      "name": "《占卜书》所罗门与比尔吉丝同坐王座",
+      "source": "A",
+      "category": "1",
+      "featured": true,
+      "facts": "伊朗，萨法维王朝 · 1550年代中期至1560年代初",
+      "material": "纸本墨彩、金银",
+      "credit": [
+        "The Hossein Afshar Collection"
+      ],
+      "note": "示巴女王比尔吉丝与所罗门居中，群臣、天使、精灵与动物围坐。和地狱页交错上升的火舌相比，这里一层层向中心聚拢。展签转述的卜辞说，旅行、买卖和结伴经营都可望顺利。",
+      "photos": [
+        {
+          "file": "4906573576b5ea0fc348c4.webp",
+          "thumb": "b2cedb9d59f8eb4227eb39.webp",
+          "caption": "现场全貌",
+          "width": 480,
+          "height": 640
+        }
+      ],
+      "labels": [
+        {
+          "file": "287c95eb8e84d545dcfaca.webp",
+          "caption": "现场展签"
+        }
+      ],
+      "related": [
+        "5125"
+      ],
+      "link": {
+        "url": "https://www.mfah.org/art/the-dragon-in-islamic-art",
+        "title": "馆方文章 · 伊斯兰艺术中的龙"
+      }
+    },
+    {
+      "id": "4840",
+      "name": "沙贾汗百穆赫尔赏赐金币",
+      "source": "S",
+      "category": "5",
+      "featured": true,
+      "facts": "莫卧儿印度，拉合尔 · 1639年",
+      "material": "金，重约1.09千克",
+      "credit": [
+        "The al-Sabah Collection, Kuwait",
+        "LNS 12376 N"
+      ],
+      "note": "把金币翻到另一面，中央的方框还在，四边的诗句却换了。币文说，为了一次赏出百枚金币，君王命人把一百枚铸作一枚。展签记面值为 100 muhurs，重约2.4磅，币上有伊斯兰历1048年及拉合尔铸地。",
+      "photos": [
+        {
+          "file": "fc8da41eb5a21732e569cf.webp",
+          "thumb": "fc5313c60038bff475dd78.webp",
+          "caption": "金币一面",
+          "width": 480,
+          "height": 640
+        },
+        {
+          "file": "9d3b6ef1988cce77a288aa.webp",
+          "thumb": "9d3b6ef1988cce77a288aa.webp",
+          "caption": "另一面",
+          "width": 1185,
+          "height": 1580
+        }
+      ],
+      "labels": [
+        {
+          "file": "b2c38da3ac2209841fbaf4.webp",
+          "caption": "金币一面 · 展签"
+        },
+        {
+          "file": "af12bee580d85c4cb49fc2.webp",
+          "caption": "币文说明"
+        }
+      ],
+      "related": [
+        "4951",
+        "4846",
+        "4848"
+      ]
+    },
+    {
+      "id": "4858",
+      "name": "红宝石嵌花耳塞一对",
+      "source": "S",
+      "category": "5",
+      "featured": true,
+      "facts": "印度 · 16世纪末至17世纪初",
+      "material": "金、红宝石、钻石、祖母绿、珍珠",
+      "credit": [
+        "The al-Sabah Collection, Kuwait",
+        "LNS 1809 J ab"
+      ],
+      "note": "大圆盘上嵌出一朵花，下方还垂着两座小穹顶。转到侧面，盘缘伸出的小花才显眼。背面金管穿过耳垂，展签提到同时代的细密画中也能看到这种戴法。",
+      "photos": [
+        {
+          "file": "f37e297f67cd329c011bd6.webp",
+          "thumb": "3bbce8256c69ce45180354.webp",
+          "caption": "现场全貌",
+          "width": 640,
+          "height": 480
+        }
+      ],
+      "labels": [
+        {
+          "file": "77c3e7af762d71a01800a9.webp",
+          "caption": "现场展签"
+        }
+      ],
+      "related": [
+        "4850",
+        "4856",
+        "4867",
+        "4844"
+      ]
+    },
+    {
+      "id": "4917",
+      "name": "猫科动物形香炉",
+      "source": "M",
+      "category": "3",
+      "featured": true,
+      "facts": "伊朗，塞尔柱时期 · 12世纪",
+      "material": "青铜，铸造、錾刻、镂空",
+      "credit": [
+        "The Museum of Fine Arts, Houston",
+        "2007.1301"
+      ],
+      "note": "要往炉里添香炭，先抬起兽首。头颈之间藏着铰链，躯干上密密的镂孔让烟透出来。从侧面看，四条直腿托起整个炉腹，像一只突然停步的兽。",
+      "photos": [
+        {
+          "file": "dcadf7a1b078a8ec191519.webp",
+          "thumb": "a04ee1a85dea83918ea4eb.webp",
+          "caption": "现场全貌",
+          "width": 480,
+          "height": 640
+        }
+      ],
+      "labels": [
+        {
+          "file": "af2a9429732b8b4bfb3e94.webp",
+          "caption": "现场展签"
+        }
+      ],
+      "related": [
+        "5091",
+        "4969",
+        "4911"
+      ],
+      "link": {
+        "url": "https://emuseum.mfah.org/objects/88473/incense-burner",
+        "title": "馆方藏品页"
+      }
+    },
+    {
+      "id": "5091",
+      "name": "伊斯兰历1016年诗铭水壶",
+      "source": "A",
+      "category": "3",
+      "featured": true,
+      "facts": "伊朗，萨法维王朝 · 1607至1608年",
+      "material": "黄铜，铸造、錾刻、填黑",
+      "credit": [
+        "The Hossein Afshar Collection"
+      ],
+      "note": "壶腹上的波斯诗写满盛爱之水的金壶。绕到背面，沿壶柄往下找，还能读到祝语、物主名和伊斯兰历1016年的纪年。三张照片分别留下了侧面、背面与壶肩。",
+      "photos": [
+        {
+          "file": "ac3ed59c140515842481aa.webp",
+          "thumb": "5edfb4ad91755386067d2f.webp",
+          "caption": "侧面",
+          "width": 480,
+          "height": 640
+        },
+        {
+          "file": "b069d484266f33b06b20b2.webp",
+          "thumb": "b069d484266f33b06b20b2.webp",
+          "caption": "背面",
+          "width": 1185,
+          "height": 1580
+        },
+        {
+          "file": "23428c8a3443a2c25a9044.webp",
+          "thumb": "23428c8a3443a2c25a9044.webp",
+          "caption": "壶肩铭文",
+          "width": 1185,
+          "height": 1580
+        }
+      ],
+      "labels": [
+        {
+          "file": "4ca42a2b2b718639d9feb9.webp",
+          "caption": "现场展签"
+        }
+      ],
+      "related": [
+        "4917",
+        "4969",
+        "4911"
+      ]
+    },
+    {
+      "id": "4901",
+      "name": "青花花口游鸭盘",
+      "source": "A",
+      "category": "2",
+      "featured": true,
+      "facts": "伊朗，帖木儿王朝 · 15世纪末",
+      "material": "石英胎，透明釉下蓝彩",
+      "credit": [
+        "The Hossein Afshar Collection"
+      ],
+      "note": "阔沿、浅腹和花口都让人想起元代青花大盘。再看水草间游动的鸭子，和圣安东尼奥所见的双鸭盘并看，水面被分成了很不一样的几圈。",
+      "photos": [
+        {
+          "file": "dc401413997aaf7dcfcdf7.webp",
+          "thumb": "f8d63db098f5917d2e3665.webp",
+          "caption": "现场全貌",
+          "width": 480,
+          "height": 640
+        }
+      ],
+      "labels": [
+        {
+          "file": "cd67fa217bebafce913d29.webp",
+          "caption": "现场展签"
+        }
+      ],
+      "related": [
+        "4897",
+        "4899",
+        "4927",
+        "5009"
+      ],
+      "link": {
+        "url": "https://qm2.github.io/museum-notes/yuan-blue-and-white/",
+        "title": "对照元青花大盘"
+      }
+    },
+    {
+      "id": "5027",
+      "name": "白地黑字库法体碗",
+      "source": "S",
+      "category": "2",
+      "featured": true,
+      "facts": "伊朗 · 10世纪",
+      "material": "陶胎，白化妆土上黑彩、透明釉",
+      "credit": [
+        "The al-Sabah Collection, Kuwait",
+        "LNS 2 C"
+      ],
+      "note": "几道黑色长笔顺着碗壁伸展，几乎把整个碗心留白。展签将这句库法体铭文译作「愿你得到丰厚的回报」。捧起碗的人，也是读到祝愿的人。",
+      "photos": [
+        {
+          "file": "a6df4492eb8840bef0d178.webp",
+          "thumb": "c514ab07fa3e86f7b39ffa.webp",
+          "caption": "现场全貌",
+          "width": 480,
+          "height": 640
+        }
+      ],
+      "labels": [
+        {
+          "file": "0bdfbb28429db96aa256a9.webp",
+          "caption": "现场展签"
+        }
+      ],
+      "related": [
+        "5013",
+        "5025",
+        "5029"
+      ]
+    },
+    {
+      "id": "5059",
+      "name": "花园与群兽地毯",
+      "source": "A",
+      "category": "4",
+      "featured": true,
+      "facts": "伊朗，萨法维王朝 · 16世纪末至17世纪初",
+      "material": "棉经纬、羊毛绒，左开不对称结",
+      "credit": [
+        "The Hossein Afshar Collection"
+      ],
+      "note": "先退到展厅入口，看边框怎样围住深蓝的毯心。再沿长边慢慢走，枝蔓之间不断露出鸟兽，靠近后才看清花丛里还有一层更小的花。下方几张照片沿毯边拍摄，保留了由远及近的尺度变化。",
+      "photos": [
+        {
+          "file": "4f1f8c2452e75835a5f75b.webp",
+          "thumb": "21a05820b1f0e27a8bf23b.webp",
+          "caption": "全貌",
+          "width": 480,
+          "height": 640
+        },
+        {
+          "file": "171bddc8c4762b2fa36e9c.webp",
+          "thumb": "171bddc8c4762b2fa36e9c.webp",
+          "caption": "展厅与展柜",
+          "width": 1580,
+          "height": 1185
+        },
+        {
+          "file": "73e8b0b308189cb4ec8cf8.webp",
+          "thumb": "73e8b0b308189cb4ec8cf8.webp",
+          "caption": "长边与转角",
+          "width": 1185,
+          "height": 1580
+        },
+        {
+          "file": "c8fac13c1f035f64183538.webp",
+          "thumb": "c8fac13c1f035f64183538.webp",
+          "caption": "边饰与毯心",
+          "width": 1185,
+          "height": 1580
+        },
+        {
+          "file": "d5c72c18dcb1d5688d9962.webp",
+          "thumb": "d5c72c18dcb1d5688d9962.webp",
+          "caption": "左下角",
+          "width": 1185,
+          "height": 1580
+        },
+        {
+          "file": "e2ab6bf10195f52adf7be3.webp",
+          "thumb": "e2ab6bf10195f52adf7be3.webp",
+          "caption": "另一端的转角",
+          "width": 1185,
+          "height": 1580
+        },
+        {
+          "file": "ea0c02e497a703c7b23319.webp",
+          "thumb": "ea0c02e497a703c7b23319.webp",
+          "caption": "花丛与中轴",
+          "width": 1580,
+          "height": 1185
+        },
+        {
+          "file": "560d97d23ee2585403b7e7.webp",
+          "thumb": "560d97d23ee2585403b7e7.webp",
+          "caption": "枝蔓与花叶",
+          "width": 1580,
+          "height": 1185
+        }
+      ],
+      "labels": [
+        {
+          "file": "68da5577c04be590a7e320.webp",
+          "caption": "现场展签"
+        }
+      ],
+      "related": [
+        "5085",
+        "5051",
+        "5073"
+      ]
+    },
+    {
+      "id": "5085",
+      "name": "翁贝托二世「波兰式」地毯",
+      "source": "A",
+      "category": "4",
+      "featured": true,
+      "facts": "伊朗，或伊斯法罕、卡尚，萨法维王朝 · 17世纪初",
+      "material": "棉丝经纬、丝绒、缠金属线，不对称结",
+      "credit": [
+        "The Hossein Afshar Collection"
+      ],
+      "note": "沿中轴看成对展开的枝叶，再凑近找红色的花瓣。丝绒会褪色，金属线也会失去光泽。如今柔淡的色调，与初织时闪动的表面已经相去很远。另一件同名毯来自萨巴赫收藏。",
+      "photos": [
+        {
+          "file": "cfa480d9a8ffa14ee97891.webp",
+          "thumb": "dfea30820edf1730a65a77.webp",
+          "caption": "全貌",
+          "width": 480,
+          "height": 640
+        },
+        {
+          "file": "120af159e798e406692b7b.webp",
+          "thumb": "120af159e798e406692b7b.webp",
+          "caption": "毯心",
+          "width": 1185,
+          "height": 1580
+        },
+        {
+          "file": "2f03f8e24875bb7e62208c.webp",
+          "thumb": "2f03f8e24875bb7e62208c.webp",
+          "caption": "花叶局部",
+          "width": 1185,
+          "height": 1580
+        }
+      ],
+      "labels": [
+        {
+          "file": "9243995087b54b0ea40fd1.webp",
+          "caption": "现场展签"
+        }
+      ],
+      "related": [
+        "5059",
+        "5051",
+        "5073"
+      ]
+    },
+    {
+      "id": "4834",
+      "name": "书法册页·鹿与花枝",
+      "source": "S",
+      "category": "1",
+      "featured": false,
+      "facts": "印度 · 17世纪",
+      "material": "纸本墨彩描金",
+      "credit": [
+        "The al-Sabah Collection, Kuwait",
+        "LNS 60 MS"
+      ],
+      "note": "米尔·阿里署名的波斯诗行斜入画心。先顺着字行看，再到页边的花枝间找鹿和鸟。",
+      "photos": [
+        {
+          "file": "4091d0ee47940beed02182.webp",
+          "thumb": "2d1123a6ce3287bef2619e.webp",
+          "caption": "现场全貌",
+          "width": 480,
+          "height": 640
+        }
+      ],
+      "labels": [
+        {
+          "file": "40ebf8d5af576ae17756d0.webp",
+          "caption": "现场展签"
+        }
+      ],
+      "related": []
+    },
+    {
+      "id": "4836",
+      "name": "吹笛的天使",
+      "source": "S",
+      "category": "1",
+      "featured": false,
+      "facts": "印度 · 约16世纪末",
+      "material": "纸本墨彩描金",
+      "credit": [
+        "The al-Sabah Collection, Kuwait",
+        "LNS 369 MS"
+      ],
+      "note": "一弯细月悬在翼尖上方。黑羚听笛，双鹭在一旁张望。展签把这一幕同印度乐调画里为鹿奏乐的女子相联系。",
+      "photos": [
+        {
+          "file": "dd3dfc633d1c33751228d3.webp",
+          "thumb": "958a64512346443da52001.webp",
+          "caption": "现场全貌",
+          "width": 480,
+          "height": 640
+        }
+      ],
+      "labels": [
+        {
+          "file": "80e10580d6f781d02ea2b8.webp",
+          "caption": "现场展签"
+        }
+      ],
+      "related": [
+        "4838"
+      ]
+    },
+    {
+      "id": "4838",
+      "name": "一对印度黑羚",
+      "source": "S",
+      "category": "1",
+      "featured": false,
+      "facts": "印度 · 17世纪中叶",
+      "material": "纸本墨彩描金",
+      "credit": [
+        "The al-Sabah Collection, Kuwait",
+        "LNS 107 MS"
+      ],
+      "note": "深色雄羚的长角呈螺旋状，浅褐色雌羚几乎融入山石。外缘一道蓝地金花把它们圈进册页。",
+      "photos": [
+        {
+          "file": "850f0c759203c90a7017ec.webp",
+          "thumb": "0522ba4dd3189cae194d42.webp",
+          "caption": "现场全貌",
+          "width": 480,
+          "height": 640
+        }
+      ],
+      "labels": [
+        {
+          "file": "3e20dd2cdf3d12bb679656.webp",
+          "caption": "现场展签"
+        }
+      ],
+      "related": [
+        "4836"
+      ]
+    },
+    {
+      "id": "4844",
+      "name": "《宝座经文》祖母绿",
+      "source": "S",
+      "category": "5",
+      "featured": false,
+      "facts": "北印度或德干 · 17世纪",
+      "material": "祖母绿，85.6克拉",
+      "credit": [
+        "The al-Sabah Collection, Kuwait",
+        "LNS 1766 J"
+      ],
+      "note": "经文随着长方形宝石转折。展签附有放大的刻字，可以对照实物上最细的笔画。",
+      "photos": [
+        {
+          "file": "b3d1fd1ff7be038409562f.webp",
+          "thumb": "b3d1fd1ff7be038409562f.webp",
+          "caption": "现场全貌",
+          "width": 1185,
+          "height": 1580
+        }
+      ],
+      "labels": [
+        {
+          "file": "ca6723b886fbafb18d8007.webp",
+          "caption": "现场展签"
+        }
+      ],
+      "related": [
+        "4858",
+        "4850",
+        "4856",
+        "4867"
+      ]
+    },
+    {
+      "id": "4846",
+      "name": "三代帝王铭文尖晶石",
+      "source": "S",
+      "category": "5",
+      "featured": false,
+      "facts": "莫卧儿印度 · 16世纪中叶至17世纪前期",
+      "material": "切磨、钻孔尖晶石",
+      "credit": [
+        "The al-Sabah Collection, Kuwait",
+        "LNS 2107 J a"
+      ],
+      "note": "一枚红色宝石留下阿克巴、贾汉吉尔和沙贾汗三代人的名字或尊号。最早一处纪年相当于1563至1564年，沙贾汗的题铭则在1628至1629年。对照展签右侧的显微照片，能看清弧面上的细字。",
+      "photos": [
+        {
+          "file": "2819508da623a49137476d.webp",
+          "thumb": "2819508da623a49137476d.webp",
+          "caption": "现场全貌",
+          "width": 1185,
+          "height": 1580
+        }
+      ],
+      "labels": [
+        {
+          "file": "6dd172a03665ab1b8f9d08.webp",
+          "caption": "现场展签"
+        }
+      ],
+      "related": [
+        "4840",
+        "4951",
+        "4848"
+      ]
+    },
+    {
+      "id": "4848",
+      "name": "沙贾汗侧面像吊坠",
+      "source": "S",
+      "category": "5",
+      "featured": false,
+      "facts": "印度，莫卧儿地区与德干 · 正面17世纪中叶，背面18世纪末至19世纪",
+      "material": "玛瑙浮雕、金、红宝石、银、乌银镶嵌",
+      "credit": [
+        "The al-Sabah Collection, Kuwait",
+        "LNS 43 J"
+      ],
+      "note": "白色侧脸从玛瑙底色里浮起。后来补配的银背，把德干的工艺也带进了这枚肖像。",
+      "photos": [
+        {
+          "file": "d740db9f9cee78ad106ad6.webp",
+          "thumb": "d740db9f9cee78ad106ad6.webp",
+          "caption": "现场全貌",
+          "width": 1185,
+          "height": 1580
+        }
+      ],
+      "labels": [
+        {
+          "file": "f384d9759ade02fd39e79a.webp",
+          "caption": "现场展签"
+        }
+      ],
+      "related": [
+        "4840",
+        "4951",
+        "4846"
+      ]
+    },
+    {
+      "id": "4850",
+      "name": "镶宝石鸟形坠",
+      "source": "S",
+      "category": "5",
+      "featured": false,
+      "facts": "印度 · 16世纪末至17世纪初",
+      "material": "金、红宝石、祖母绿、钻石、水晶、珍珠",
+      "credit": [
+        "The al-Sabah Collection, Kuwait",
+        "LNS 28 J"
+      ],
+      "note": "双翼展开，尾羽下悬着珍珠。鸟胸中央的浅色大石把两侧密集的红色分开。",
+      "photos": [
+        {
+          "file": "ec5a94a80f926b117ce419.webp",
+          "thumb": "ec5a94a80f926b117ce419.webp",
+          "caption": "现场全貌",
+          "width": 1185,
+          "height": 1580
+        }
+      ],
+      "labels": [
+        {
+          "file": "9e8f7d07e81cd362b940b4.webp",
+          "caption": "现场展签"
+        }
+      ],
+      "related": [
+        "4858",
+        "4856",
+        "4867",
+        "4844"
+      ]
+    },
+    {
+      "id": "4852",
+      "name": "羽形包头巾饰",
+      "source": "S",
+      "category": "5",
+      "featured": false,
+      "facts": "印度 · 17世纪",
+      "material": "金胎珐琅、祖母绿、钻石",
+      "credit": [
+        "The al-Sabah Collection, Kuwait",
+        "LNS 1767 J"
+      ],
+      "note": "先看向一侧弯下的绿色羽尖，再看两旁垂下的珠串和下方细长的插针。",
+      "photos": [
+        {
+          "file": "766e07fd2621f7fd504202.webp",
+          "thumb": "766e07fd2621f7fd504202.webp",
+          "caption": "现场全貌",
+          "width": 1185,
+          "height": 1580
+        }
+      ],
+      "labels": [
+        {
+          "file": "bfa14aecc51e2098c0e5a4.webp",
+          "caption": "现场展签"
+        }
+      ],
+      "related": [
+        "5089"
+      ]
+    },
+    {
+      "id": "4854",
+      "name": "瓜棱祖母绿项链",
+      "source": "S",
+      "category": "5",
+      "featured": false,
+      "facts": "印度 · 17世纪",
+      "material": "祖母绿，共103.8克拉",
+      "credit": [
+        "The al-Sabah Collection, Kuwait",
+        "LNS 30 HS"
+      ],
+      "note": "每颗珠子都切出纵棱。沿弧线看过去，珠粒由细渐粗，绿色也随之加深。",
+      "photos": [
+        {
+          "file": "0cb2514f04ed93d3a018c4.webp",
+          "thumb": "0cb2514f04ed93d3a018c4.webp",
+          "caption": "现场全貌",
+          "width": 1185,
+          "height": 1580
+        }
+      ],
+      "labels": [
+        {
+          "file": "1fcfb0a33fd1db5e4b3021.webp",
+          "caption": "现场展签"
+        }
+      ],
+      "related": []
+    },
+    {
+      "id": "4856",
+      "name": "可转动的鸟形戒指",
+      "source": "S",
+      "category": "5",
+      "featured": false,
+      "facts": "印度 · 17世纪初",
+      "material": "金、红宝石、祖母绿、金绿猫眼石、钻石",
+      "credit": [
+        "The al-Sabah Collection, Kuwait",
+        "LNS 751 J"
+      ],
+      "note": "鸟足装有铰链，能前后俯仰，整只鸟还能在戒台上旋转。最隐蔽的一颗钻石镶在戒台底面，戴上时正好贴着皮肤。",
+      "photos": [
+        {
+          "file": "76d504bc6ef87c9142ad89.webp",
+          "thumb": "76d504bc6ef87c9142ad89.webp",
+          "caption": "现场全貌",
+          "width": 1185,
+          "height": 1580
+        }
+      ],
+      "labels": [
+        {
+          "file": "ca12d2963c1da828cd2e90.webp",
+          "caption": "现场展签"
+        }
+      ],
+      "related": [
+        "4858",
+        "4850",
+        "4867",
+        "4844"
+      ]
+    },
+    {
+      "id": "4860",
+      "name": "珍珠串额饰",
+      "source": "S",
+      "category": "5",
+      "featured": false,
+      "facts": "印度 · 17世纪",
+      "material": "金、珍珠、红宝石、祖母绿、钻石",
+      "credit": [
+        "The al-Sabah Collection, Kuwait",
+        "LNS 2008 J"
+      ],
+      "note": "一列小珠由发际引向眉心，末端的红宝石和垂珠把视线留在额前。",
+      "photos": [
+        {
+          "file": "f3037753515068fb3e98d9.webp",
+          "thumb": "f3037753515068fb3e98d9.webp",
+          "caption": "现场全貌",
+          "width": 1185,
+          "height": 1580
+        }
+      ],
+      "labels": [
+        {
+          "file": "e1249f1c24e51ad36b6160.webp",
+          "caption": "现场展签"
+        }
+      ],
+      "related": []
+    },
+    {
+      "id": "4862",
+      "name": "缠丝玛瑙臂钏",
+      "source": "S",
+      "category": "5",
+      "featured": false,
+      "facts": "印度 · 16世纪末至17世纪初",
+      "material": "金、缠丝玛瑙、钻石",
+      "credit": [
+        "The al-Sabah Collection, Kuwait",
+        "LNS 753 J"
+      ],
+      "note": "中央玛瑙周围，每片花瓣上的白色条带都对准了花瓣中线。两侧镂空的活扣用来系绳。",
+      "photos": [
+        {
+          "file": "1f2be2516374cf327d071a.webp",
+          "thumb": "1f2be2516374cf327d071a.webp",
+          "caption": "现场全貌",
+          "width": 1185,
+          "height": 1580
+        }
+      ],
+      "labels": [
+        {
+          "file": "9980e801a5004955f26fd2.webp",
+          "caption": "现场展签"
+        }
+      ],
+      "related": []
+    },
+    {
+      "id": "4864",
+      "name": "嵌红色宝石的长柄器与盖筒",
+      "source": "U",
+      "category": "5",
+      "featured": false,
+      "facts": "产地待核 · 年代待考",
+      "material": "材质待核",
+      "credit": [
+        "待核"
+      ],
+      "note": "两支长柄和盖筒上都有菱格花纹。左端露出一束深色纤维。缺少对应展签，暂依外观记录。",
+      "photos": [
+        {
+          "file": "d0db393592132b8cde29ad.webp",
+          "thumb": "d0db393592132b8cde29ad.webp",
+          "caption": "现场全貌",
+          "width": 1580,
+          "height": 1185
+        }
+      ],
+      "labels": [],
+      "related": []
+    },
+    {
+      "id": "4865",
+      "name": "白玉油灯",
+      "source": "S",
+      "category": "5",
+      "featured": false,
+      "facts": "印度 · 17世纪",
+      "material": "软玉雕刻",
+      "credit": [
+        "The al-Sabah Collection, Kuwait",
+        "LNS 356 HS"
+      ],
+      "note": "灯口向上挑，腹下收成一圈小足。沿着莨苕叶的走向，可以找到卷起的把手和八瓣形的底足。",
+      "photos": [
+        {
+          "file": "b95c3048613c832a0d9a36.webp",
+          "thumb": "b95c3048613c832a0d9a36.webp",
+          "caption": "现场全貌",
+          "width": 960,
+          "height": 1280
+        }
+      ],
+      "labels": [
+        {
+          "file": "2b4a8ff806d71d60071fa5.webp",
+          "caption": "现场展签"
+        }
+      ],
+      "related": []
+    },
+    {
+      "id": "4867",
+      "name": "波斯诗铭祖母绿杯",
+      "source": "S",
+      "category": "5",
+      "featured": false,
+      "facts": "印度 · 16世纪末至17世纪初",
+      "material": "整块祖母绿雕成",
+      "credit": [
+        "The al-Sabah Collection, Kuwait",
+        "LNS 22 HS"
+      ],
+      "note": "一块天然晶体被琢成六面小杯，其中五面刻了波斯诗。前几句祝愿福运相随、繁荣如玫瑰常开，末句忽然转而诅咒敌人眼中生刺。",
+      "photos": [
+        {
+          "file": "17340e720211803e9cd25e.webp",
+          "thumb": "17340e720211803e9cd25e.webp",
+          "caption": "现场全貌",
+          "width": 1185,
+          "height": 1580
+        }
+      ],
+      "labels": [
+        {
+          "file": "b515907ababe223a37098d.webp",
+          "caption": "现场展签"
+        }
+      ],
+      "related": [
+        "4858",
+        "4850",
+        "4856",
+        "4844"
+      ]
+    },
+    {
+      "id": "4869",
+      "name": "金水烟壶座与托",
+      "source": "S",
+      "category": "3",
+      "featured": false,
+      "facts": "印度西部 · 17世纪初",
+      "material": "金，锤揲、錾刻、环点纹",
+      "credit": [
+        "The al-Sabah Collection, Kuwait",
+        "LNS 2174 J ab"
+      ],
+      "note": "枝叶在圆腹上盘绕，细密的环点衬出光滑的花纹。下方另配一圈向外撇的金托。",
+      "photos": [
+        {
+          "file": "63fa93fb90cd3be9c53a10.webp",
+          "thumb": "63fa93fb90cd3be9c53a10.webp",
+          "caption": "现场全貌",
+          "width": 1185,
+          "height": 1580
+        }
+      ],
+      "labels": [
+        {
+          "file": "55425e57e2928a3c83fc55.webp",
+          "caption": "现场展签"
+        }
+      ],
+      "related": [
+        "4889"
+      ]
+    },
+    {
+      "id": "4871",
+      "name": "花树纹帐帷",
+      "source": "S",
+      "category": "4",
+      "featured": false,
+      "facts": "印度 · 约17至18世纪",
+      "material": "红地绗缝棉布、丝线刺绣",
+      "credit": [
+        "The al-Sabah Collection, Kuwait",
+        "LNS 115 T a"
+      ],
+      "note": "两棵花树隔着竖边并立，最外一圈又排满小花。这样的帐帷随出行的宫廷移动。",
+      "photos": [
+        {
+          "file": "eff52109c60de69c165eed.webp",
+          "thumb": "eff52109c60de69c165eed.webp",
+          "caption": "现场全貌",
+          "width": 1185,
+          "height": 1580
+        }
+      ],
+      "labels": [
+        {
+          "file": "762eb89de3dd1c44c34bf2.webp",
+          "caption": "现场展签"
+        }
+      ],
+      "related": []
+    },
+    {
+      "id": "4873",
+      "name": "鹦鹉首玉柄匕首与鞘",
+      "source": "S",
+      "category": "3",
+      "featured": false,
+      "facts": "印度 · 17世纪",
+      "material": "玉、金、红宝石、祖母绿、钻石、花纹钢、丝绒木鞘",
+      "credit": [
+        "The al-Sabah Collection, Kuwait",
+        "LNS 12 HS"
+      ],
+      "note": "柄端弯作鸟喙。向下看，红宝石排成莲瓣，花心以凸起的钻石点亮。",
+      "photos": [
+        {
+          "file": "fd2ff8f2ff972820c51520.webp",
+          "thumb": "fd2ff8f2ff972820c51520.webp",
+          "caption": "现场全貌",
+          "width": 1185,
+          "height": 1580
+        }
+      ],
+      "labels": [
+        {
+          "file": "f32a42d6349c1695e03fbe.webp",
+          "caption": "现场展签"
+        }
+      ],
+      "related": []
+    },
+    {
+      "id": "4875",
+      "name": "横握匕首与鞘",
+      "source": "S",
+      "category": "3",
+      "featured": false,
+      "facts": "印度 · 17世纪",
+      "material": "金、红宝石、钻石、祖母绿、钢",
+      "credit": [
+        "The al-Sabah Collection, Kuwait",
+        "LNS 163 J"
+      ],
+      "note": "卡塔尔匕首（katar）的握柄横在两条平行护臂之间。握紧后，刃尖与前臂在同一条线上。",
+      "photos": [
+        {
+          "file": "6e4ed6ae5cb8f0cd54a302.webp",
+          "thumb": "6e4ed6ae5cb8f0cd54a302.webp",
+          "caption": "现场全貌",
+          "width": 1185,
+          "height": 1580
+        }
+      ],
+      "labels": [
+        {
+          "file": "adafc4fd5992c13b3cadd0.webp",
+          "caption": "现场展签"
+        }
+      ],
+      "related": []
+    },
+    {
+      "id": "4877",
+      "name": "摩羯首柄弯刀",
+      "source": "S",
+      "category": "3",
+      "featured": false,
+      "facts": "印度 · 18世纪",
+      "material": "铸钢、珐琅、花纹钢",
+      "credit": [
+        "The al-Sabah Collection, Kuwait",
+        "LNS 1124 M a"
+      ],
+      "note": "从柄端的水兽摩羯看到鞘上的鸟与山水，再顺着修长的弧线回到刀尖。",
+      "photos": [
+        {
+          "file": "24b79ea3a19a7b24eb122c.webp",
+          "thumb": "24b79ea3a19a7b24eb122c.webp",
+          "caption": "现场全貌",
+          "width": 1580,
+          "height": 1185
+        }
+      ],
+      "labels": [
+        {
+          "file": "7d49ab3e1a66a456284712.webp",
+          "caption": "现场展签"
+        }
+      ],
+      "related": []
+    },
+    {
+      "id": "4879",
+      "name": "比德里嵌银托盘",
+      "source": "S",
+      "category": "3",
+      "featured": false,
+      "facts": "印度，德干 · 17世纪",
+      "material": "锌铜合金发黑、嵌银",
+      "credit": [
+        "The al-Sabah Collection, Kuwait",
+        "LNS 822 M"
+      ],
+      "note": "从盘心的多瓣花向外数，三道水波间穿梭着鱼和鹤。比德里工艺让合金地色变深，银线从暗底中浮起。",
+      "photos": [
+        {
+          "file": "fe8147244ab2829637242d.webp",
+          "thumb": "fe8147244ab2829637242d.webp",
+          "caption": "现场全貌",
+          "width": 1185,
+          "height": 1580
+        }
+      ],
+      "labels": [
+        {
+          "file": "f81ddffbf8e6e3ba8c6113.webp",
+          "caption": "现场展签"
+        }
+      ],
+      "related": [
+        "4893",
+        "5005"
+      ]
+    },
+    {
+      "id": "4881",
+      "name": "花叶纹釉陶砖",
+      "source": "S",
+      "category": "2",
+      "featured": false,
+      "facts": "印度 · 16至17世纪",
+      "material": "施釉陶",
+      "credit": [
+        "The al-Sabah Collection, Kuwait",
+        "LNS 479 C"
+      ],
+      "note": "黄、绿两条横边夹着红地花枝，枝梢伸至砖边，暗示旁边还有接续的图案。",
+      "photos": [
+        {
+          "file": "af75f7d056990e8501e06d.webp",
+          "thumb": "af75f7d056990e8501e06d.webp",
+          "caption": "现场全貌",
+          "width": 1185,
+          "height": 1580
+        }
+      ],
+      "labels": [
+        {
+          "file": "b367f1cbf5c2d8c61d6b24.webp",
+          "caption": "现场展签"
+        }
+      ],
+      "related": []
+    },
+    {
+      "id": "4883",
+      "name": "腰带边饰残片",
+      "source": "S",
+      "category": "4",
+      "featured": false,
+      "facts": "印度，或克什米尔 · 19世纪",
+      "material": "斜纹毛织物",
+      "credit": [
+        "The al-Sabah Collection, Kuwait",
+        "LNS 1133 T b"
+      ],
+      "note": "上下两行弯尖纹大小不同。大的一排几乎顶住上边，小的一排在缝隙里继续转弯。",
+      "photos": [
+        {
+          "file": "20d25b0f00b32a26eb38a1.webp",
+          "thumb": "20d25b0f00b32a26eb38a1.webp",
+          "caption": "现场全貌",
+          "width": 1580,
+          "height": 1185
+        }
+      ],
+      "labels": [
+        {
+          "file": "c602d59ca11fb6efc8de89.webp",
+          "caption": "现场展签"
+        }
+      ],
+      "related": [
+        "4895"
+      ],
+      "link": {
+        "url": "https://qm2.github.io/museum-notes/indian-textiles/",
+        "title": "对照印度织物"
+      }
+    },
+    {
+      "id": "4885",
+      "name": "银槟榔盒",
+      "source": "S",
+      "category": "3",
+      "featured": false,
+      "facts": "印度，德干 · 16世纪末至17世纪初",
+      "material": "银，锤揲、刻花",
+      "credit": [
+        "The al-Sabah Collection, Kuwait",
+        "LNS 275 M"
+      ],
+      "note": "盒盖一旁斜放，露出浅浅的内底。这类 pāndān 用来放置制作蒌叶槟榔嚼料的材料。",
+      "photos": [
+        {
+          "file": "2f640f275772d7f73b85c6.webp",
+          "thumb": "2f640f275772d7f73b85c6.webp",
+          "caption": "现场全貌",
+          "width": 1580,
+          "height": 1185
+        }
+      ],
+      "labels": [
+        {
+          "file": "4eb87e51a8a9d97df37646.webp",
+          "caption": "现场展签"
+        }
+      ],
+      "related": []
+    },
+    {
+      "id": "4887",
+      "name": "棕榈叶形垛饰四件",
+      "source": "S",
+      "category": "3",
+      "featured": false,
+      "facts": "印度，或德干 · 17世纪",
+      "material": "钢地饰金",
+      "credit": [
+        "The al-Sabah Collection, Kuwait",
+        "LNS 117 M a-d"
+      ],
+      "note": "四枚叶形饰片并排，宽肩收成细颈，轮廓之间留下连续的负形。",
+      "photos": [
+        {
+          "file": "1d9b74be24393fc42e7fb4.webp",
+          "thumb": "1d9b74be24393fc42e7fb4.webp",
+          "caption": "现场全貌",
+          "width": 1580,
+          "height": 1185
+        }
+      ],
+      "labels": [
+        {
+          "file": "dc79f7790181384937b437.webp",
+          "caption": "现场展签"
+        }
+      ],
+      "related": []
+    },
+    {
+      "id": "4889",
+      "name": "蓝眼纹玻璃水烟壶",
+      "source": "S",
+      "category": "5",
+      "featured": false,
+      "facts": "印度 · 17世纪初",
+      "material": "吹制玻璃、珐琅、描金",
+      "credit": [
+        "The al-Sabah Collection, Kuwait",
+        "LNS 10 G"
+      ],
+      "note": "一圈圈蓝、白、金的小眼斑沿着圆腹错落排列。旁边的小画演示了壶上原来如何接管。",
+      "photos": [
+        {
+          "file": "9a93080d81b1f94bce9b9e.webp",
+          "thumb": "9a93080d81b1f94bce9b9e.webp",
+          "caption": "现场全貌",
+          "width": 960,
+          "height": 1280
+        }
+      ],
+      "labels": [
+        {
+          "file": "56f2c0b292820db3700a74.webp",
+          "caption": "现场展签"
+        }
+      ],
+      "related": [
+        "4869"
+      ]
+    },
+    {
+      "id": "4891",
+      "name": "织金丝绒地铺残片",
+      "source": "S",
+      "category": "4",
+      "featured": false,
+      "facts": "印度 · 17世纪",
+      "material": "丝绒、缠金属线",
+      "credit": [
+        "The al-Sabah Collection, Kuwait",
+        "LNS 109 T"
+      ],
+      "note": "长方形的残片上，深色纹样横向排开。靠近细看，丝绒里还织入了缠绕金属的线。",
+      "photos": [
+        {
+          "file": "ec6dba4dab43430de84938.webp",
+          "thumb": "ec6dba4dab43430de84938.webp",
+          "caption": "现场全貌",
+          "width": 1280,
+          "height": 960
+        }
+      ],
+      "labels": [
+        {
+          "file": "9ad91af73e3640355557ca.webp",
+          "caption": "现场展签"
+        }
+      ],
+      "related": []
+    },
+    {
+      "id": "4893",
+      "name": "绿松石釉游鱼碗",
+      "source": "A",
+      "category": "2",
+      "featured": false,
+      "facts": "伊朗，伊儿汗国 · 13世纪末至14世纪中叶",
+      "material": "石英胎，绿松石釉下黑彩",
+      "credit": [
+        "The Hossein Afshar Collection"
+      ],
+      "note": "沿着碗心转一圈，鱼群几乎首尾相接。碗壁把蓝釉围成一池水，若再注水，水面和釉面的反光会叠在一起。",
+      "photos": [
+        {
+          "file": "395c03fe9cb7a2e3229b30.webp",
+          "thumb": "395c03fe9cb7a2e3229b30.webp",
+          "caption": "现场全貌",
+          "width": 960,
+          "height": 1280
+        }
+      ],
+      "labels": [
+        {
+          "file": "af907fc04c7b1395519450.webp",
+          "caption": "现场展签"
+        }
+      ],
+      "related": [
+        "5005",
+        "4879"
+      ]
+    },
+    {
+      "id": "4895",
+      "name": "穆罕默德·巴基尔《舞女》",
+      "source": "M",
+      "category": "1",
+      "featured": false,
+      "facts": "伊朗，赞德王朝 · 1778至1779年",
+      "material": "布面油画",
+      "credit": [
+        "The Museum of Fine Arts, Houston",
+        "2015.65"
+      ],
+      "note": "手指间的响板引人先看双手，再看红色的克什米尔腰带。弯尖花纹随着带尾垂下，正好可以对照展柜里平铺的织物。",
+      "photos": [
+        {
+          "file": "53ed9b74858094c51ab17d.webp",
+          "thumb": "53ed9b74858094c51ab17d.webp",
+          "caption": "现场全貌",
+          "width": 1185,
+          "height": 1580
+        }
+      ],
+      "labels": [
+        {
+          "file": "6806e1e4229c1c466aa280.webp",
+          "caption": "现场展签"
+        }
+      ],
+      "related": [
+        "4883"
+      ],
+      "link": {
+        "url": "https://emuseum.mfah.org/objects/125914/dancer",
+        "title": "馆方藏品页"
+      }
+    },
+    {
+      "id": "4897",
+      "name": "青花麒麟纹碗",
+      "source": "A",
+      "category": "2",
+      "featured": false,
+      "facts": "伊朗，萨法维王朝 · 17世纪",
+      "material": "石英胎，透明釉下蓝黑彩",
+      "credit": [
+        "The Hossein Afshar Collection"
+      ],
+      "note": "放大碗心，辨出麒麟的角、蹄和尾巴。外圈一道窄窄的花边，把视线留给中央的瑞兽。",
+      "photos": [
+        {
+          "file": "a4fa7a601fd8d483ef3a69.webp",
+          "thumb": "a4fa7a601fd8d483ef3a69.webp",
+          "caption": "现场全貌",
+          "width": 1185,
+          "height": 1580
+        }
+      ],
+      "labels": [
+        {
+          "file": "37dfbcef842ebcc28403a9.webp",
+          "caption": "现场展签"
+        }
+      ],
+      "related": [
+        "4901",
+        "4899",
+        "4927",
+        "5009"
+      ]
+    },
+    {
+      "id": "4899",
+      "name": "青花水仙纹大盘",
+      "source": "A",
+      "category": "2",
+      "featured": false,
+      "facts": "伊朗，萨法维王朝 · 17世纪",
+      "material": "石英胎，透明釉下蓝彩",
+      "credit": [
+        "The Hossein Afshar Collection"
+      ],
+      "note": "盘心一束水仙向上舒展。展签把构图追溯到中国青花一把莲，到了伊朗陶工笔下，主花换了品种。",
+      "photos": [
+        {
+          "file": "b9edb7da6835d34045defe.webp",
+          "thumb": "b9edb7da6835d34045defe.webp",
+          "caption": "现场全貌",
+          "width": 1185,
+          "height": 1580
+        }
+      ],
+      "labels": [
+        {
+          "file": "801794dc6e3cf380f04421.webp",
+          "caption": "现场展签"
+        }
+      ],
+      "related": [
+        "4901",
+        "4897",
+        "4927",
+        "5009"
+      ]
+    },
+    {
+      "id": "4903",
+      "name": "葡萄藤与禽兽纹鎏金银罐",
+      "source": "A",
+      "category": "3",
+      "featured": false,
+      "facts": "伊朗，萨珊王朝 · 6世纪",
+      "material": "银，锤揲、錾刻、鎏金",
+      "credit": [
+        "The Hossein Afshar Collection"
+      ],
+      "note": "葡萄串从卷曲的藤蔓间垂下，鸟与熊藏在叶间。这件前伊斯兰时期的银器，给后来波斯金工里的花园和动物留了一个对照。",
+      "photos": [
+        {
+          "file": "128e363341e214d60ab3a1.webp",
+          "thumb": "128e363341e214d60ab3a1.webp",
+          "caption": "现场全貌",
+          "width": 1185,
+          "height": 1580
+        }
+      ],
+      "labels": [
+        {
+          "file": "25bede90563a3401a9a07b.webp",
+          "caption": "现场展签"
+        }
+      ],
+      "related": []
+    },
+    {
+      "id": "4905",
+      "name": "长颈金属执壶",
+      "source": "U",
+      "category": "3",
+      "featured": false,
+      "facts": "伊朗或阿富汗 · 8至11世纪",
+      "material": "青铜或黄铜，铸、焊、錾刻",
+      "credit": [
+        "待核"
+      ],
+      "note": "细颈下接鼓腹，腹面有凸起的叶形。照片中的展签合列一组执壶，未拍到这件的单独编号与归属。",
+      "photos": [
+        {
+          "file": "182abb7868d73ca1518aa9.webp",
+          "thumb": "182abb7868d73ca1518aa9.webp",
+          "caption": "现场全貌",
+          "width": 960,
+          "height": 1280
+        }
+      ],
+      "labels": [
+        {
+          "file": "4e4cf0327103ee6220aa45.webp",
+          "caption": "现场展签"
+        }
+      ],
+      "related": []
+    },
+    {
+      "id": "4907",
+      "name": "伊斯兰历607年诗铭金彩碗",
+      "source": "U",
+      "category": "2",
+      "featured": false,
+      "facts": "伊朗，花剌子模时期 · 1211年2至3月",
+      "material": "石英胎，乳白釉上金彩",
+      "credit": [
+        "待核"
+      ],
+      "note": "宽边上的波斯诗写思念与眼泪。顺着字带读到末尾，会遇见伊斯兰历607年斋月的题记，制碗的时间由此缩小到一个月。展签照片未见收藏行。",
+      "photos": [
+        {
+          "file": "70c3129da5ea85a603c193.webp",
+          "thumb": "70c3129da5ea85a603c193.webp",
+          "caption": "现场全貌",
+          "width": 1185,
+          "height": 1580
+        }
+      ],
+      "labels": [
+        {
+          "file": "6957149095f6187e57cf88.webp",
+          "caption": "现场展签"
+        }
+      ],
+      "related": []
+    },
+    {
+      "id": "4909",
+      "name": "所罗门宝座遗址龙凤铭文砖",
+      "source": "U",
+      "category": "2",
+      "featured": false,
+      "facts": "伊朗，伊儿汗国，塔赫特苏莱曼 · 13世纪后半叶",
+      "material": "石英胎，模制、釉上彩、描金",
+      "credit": [
+        "待核"
+      ],
+      "note": "这块蓝地大砖原属一条连续的铭文饰带。展签还指出了字间的龙凤，值得把视线从大字移到缝隙中。收藏归属待核。",
+      "photos": [
+        {
+          "file": "f74fa9727bc58c3d04e590.webp",
+          "thumb": "f74fa9727bc58c3d04e590.webp",
+          "caption": "现场全貌",
+          "width": 1185,
+          "height": 1580
+        }
+      ],
+      "labels": [
+        {
+          "file": "3fdab1294770aa1b34fb26.webp",
+          "caption": "现场展签"
+        }
+      ],
+      "related": [
+        "5121",
+        "5117"
+      ]
+    },
+    {
+      "id": "4911",
+      "name": "牛首双口执壶",
+      "source": "U",
+      "category": "2",
+      "featured": false,
+      "facts": "伊朗，塞尔柱时期 · 11世纪末至12世纪中叶",
+      "material": "石英胎，模制、透明釉下蓝彩",
+      "credit": [
+        "待核"
+      ],
+      "note": "两个壶嘴连成一个提手，液体从牛嘴的小孔流出，较大的口让空气进入，水流因而更平稳。展签未拍到收藏行。",
+      "photos": [
+        {
+          "file": "4cfe80ad96a35b2e326861.webp",
+          "thumb": "4cfe80ad96a35b2e326861.webp",
+          "caption": "现场全貌",
+          "width": 960,
+          "height": 1280
+        }
+      ],
+      "labels": [
+        {
+          "file": "0c1f3025a4797d543b77e9.webp",
+          "caption": "现场展签"
+        }
+      ],
+      "related": [
+        "4917",
+        "5091",
+        "4969"
+      ]
+    },
+    {
+      "id": "4913",
+      "name": "嵌金钢梨",
+      "source": "A",
+      "category": "3",
+      "featured": false,
+      "facts": "伊朗，卡扎尔王朝 · 19世纪",
+      "material": "钢、嵌金",
+      "credit": [
+        "The Hossein Afshar Collection"
+      ],
+      "note": "先看梨身上细密的金纹，再看果梗两侧翻起的叶片。沉重的钢做成了一枚熟果。",
+      "photos": [
+        {
+          "file": "cde0a208f5b5f56b4f2bad.webp",
+          "thumb": "cde0a208f5b5f56b4f2bad.webp",
+          "caption": "现场全貌",
+          "width": 1185,
+          "height": 1580
+        }
+      ],
+      "labels": [
+        {
+          "file": "716ed00879f27ee6189e71.webp",
+          "caption": "现场展签"
+        }
+      ],
+      "related": []
+    },
+    {
+      "id": "4915",
+      "name": "铭文铜盆",
+      "source": "M",
+      "category": "3",
+      "featured": false,
+      "facts": "埃及，马穆鲁克王朝 · 14世纪初",
+      "material": "黄铜，錾刻，原嵌银",
+      "credit": [
+        "The Museum of Fine Arts, Houston",
+        "2010.218"
+      ],
+      "note": "口沿之下，一周斜面像铺开的纸带。大字与圆形纹章在这条窄带上交替。",
+      "photos": [
+        {
+          "file": "baae7e59c4e0b0b5c6e244.webp",
+          "thumb": "baae7e59c4e0b0b5c6e244.webp",
+          "caption": "现场全貌",
+          "width": 1580,
+          "height": 1185
+        }
+      ],
+      "labels": [
+        {
+          "file": "0424aa2a87099dcbe301cc.webp",
+          "caption": "现场展签"
+        }
+      ],
+      "related": []
+    },
+    {
+      "id": "4919",
+      "name": "《莱拉与马杰农》釉砖画",
+      "source": "M",
+      "category": "2",
+      "featured": false,
+      "facts": "伊朗，萨法维王朝 · 17世纪",
+      "material": "石英胎，黑彩分隔多色釉",
+      "credit": [
+        "The Museum of Fine Arts, Houston",
+        "2017.423"
+      ],
+      "note": "找一找树下相对的恋人和围拢的动物。尼扎米《五卷诗》中的故事，从手中翻阅的书页走到了宫殿或花园亭阁的墙面上。细黑线隔开釉色，砖缝又把画面分成小格。",
+      "photos": [
+        {
+          "file": "51217e0372b481fce1634c.webp",
+          "thumb": "51217e0372b481fce1634c.webp",
+          "caption": "现场全貌",
+          "width": 1580,
+          "height": 1185
+        }
+      ],
+      "labels": [
+        {
+          "file": "55737dc5fe73555f54a86e.webp",
+          "caption": "现场展签"
+        }
+      ],
+      "related": [
+        "4933",
+        "4929",
+        "5001"
+      ]
+    },
+    {
+      "id": "4921",
+      "name": "红砂岩透雕窗屏",
+      "source": "M",
+      "category": "2",
+      "featured": false,
+      "facts": "印度，莫卧儿王朝 · 1605至1627年",
+      "material": "砂岩透雕",
+      "credit": [
+        "The Museum of Fine Arts, Houston",
+        "2013.83"
+      ],
+      "note": "尖拱下的细格是整块石头镂出来的。隔着几步看，密实的砂岩反而像薄纱。",
+      "photos": [
+        {
+          "file": "042df59eb70adedffc31d1.webp",
+          "thumb": "042df59eb70adedffc31d1.webp",
+          "caption": "现场全貌",
+          "width": 1185,
+          "height": 1580
+        }
+      ],
+      "labels": [
+        {
+          "file": "25e5c89d3508dc434d9ab1.webp",
+          "caption": "现场展签"
+        }
+      ],
+      "related": [],
+      "link": {
+        "url": "https://emuseum.mfah.org/objects/117115/jali",
+        "title": "馆方藏品页"
+      }
+    },
+    {
+      "id": "4923",
+      "name": "马林王朝《古兰经》",
+      "source": "M",
+      "category": "1",
+      "featured": false,
+      "facts": "摩洛哥，马林王朝 · 1318年",
+      "material": "羊皮纸，墨、水彩、金",
+      "credit": [
+        "The Museum of Fine Arts, Houston",
+        "2007.1303"
+      ],
+      "note": "从内侧密集的经文向外看，金色章饰一枚枚排到宽阔的页边。抄本的题记把年代留到了月份。",
+      "photos": [
+        {
+          "file": "f2dd96f7b1a746f081d757.webp",
+          "thumb": "f2dd96f7b1a746f081d757.webp",
+          "caption": "现场全貌",
+          "width": 1580,
+          "height": 1185
+        }
+      ],
+      "labels": [
+        {
+          "file": "b7823c931e91199701ebbb.webp",
+          "caption": "现场展签"
+        }
+      ],
+      "related": [
+        "4943",
+        "4941",
+        "4949",
+        "5107"
+      ]
+    },
+    {
+      "id": "4925",
+      "name": "巴尔巴特琴",
+      "source": "M",
+      "category": "5",
+      "featured": false,
+      "facts": "土耳其，奥斯曼帝国 · 19世纪末至20世纪初",
+      "material": "木、乌木、象牙、螺钿",
+      "credit": [
+        "The Museum of Fine Arts, Houston",
+        "2010.223"
+      ],
+      "note": "琴颈尽头突然折向一边，梨形音箱上镶出三个圆形音孔饰。展签用琴颈的长度辨别这一类拨弦乐器。",
+      "photos": [
+        {
+          "file": "04f8de6722ecf0862971ef.webp",
+          "thumb": "04f8de6722ecf0862971ef.webp",
+          "caption": "现场全貌",
+          "width": 1185,
+          "height": 1580
+        }
+      ],
+      "labels": [
+        {
+          "file": "a53c6b96075d1f2c7ff31d.webp",
+          "caption": "现场展签"
+        }
+      ],
+      "related": []
+    },
+    {
+      "id": "4927",
+      "name": "伊兹尼克螺旋纹宽沿盘",
+      "source": "M",
+      "category": "2",
+      "featured": false,
+      "facts": "土耳其，奥斯曼帝国 · 16世纪上半叶",
+      "material": "石英胎，透明釉下蓝彩",
+      "credit": [
+        "The Museum of Fine Arts, Houston",
+        "2007.1304"
+      ],
+      "note": "从盘心的凹处看到向外展开的宽沿，器形取自意大利 tondino。蓝白配色借自中国瓷器，细密的螺旋叶纹又与奥斯曼书籍装饰相通。",
+      "photos": [
+        {
+          "file": "baec3c3d4def020295d81e.webp",
+          "thumb": "baec3c3d4def020295d81e.webp",
+          "caption": "现场全貌",
+          "width": 1185,
+          "height": 1580
+        }
+      ],
+      "labels": [
+        {
+          "file": "8e92fabb818fb26657219e.webp",
+          "caption": "现场展签"
+        }
+      ],
+      "related": [
+        "4901",
+        "4897",
+        "4899",
+        "5009"
+      ],
+      "link": {
+        "url": "https://emuseum.mfah.org/objects/86590/tondino",
+        "title": "馆方藏品页"
+      }
+    },
+    {
+      "id": "4929",
+      "name": "萨迪《蔷薇园》两幅插图",
+      "source": "D",
+      "category": "1",
+      "featured": false,
+      "facts": "印度，阿尔瓦尔 · 19世纪",
+      "material": "纸本墨彩描金，阿迦·米尔扎书",
+      "credit": [
+        "The Nasrin and Abolala Soudavar Collection"
+      ],
+      "note": "第一幅里，穿蓝袍的萨迪请求与旅人同行，却因先前有陌生人行窃而被拒。另一幅画老王听到捷报，侍从还在给他揉腿。胜利并不能让他的身体年轻起来。",
+      "photos": [
+        {
+          "file": "ed40fc73d987dba3c69ea7.webp",
+          "thumb": "ed40fc73d987dba3c69ea7.webp",
+          "caption": "萨迪与旅人",
+          "width": 1580,
+          "height": 1185
+        },
+        {
+          "file": "c66f1d6d9bc9e78526159c.webp",
+          "thumb": "c66f1d6d9bc9e78526159c.webp",
+          "caption": "老王与报捷者",
+          "width": 1580,
+          "height": 1185
+        }
+      ],
+      "labels": [
+        {
+          "file": "40711551153c79670308da.webp",
+          "caption": "萨迪与旅人 · 展签"
+        },
+        {
+          "file": "25c0d64ab6265e27401289.webp",
+          "caption": "老王与报捷者 · 展签"
+        }
+      ],
+      "related": [
+        "4933",
+        "5001",
+        "4919"
+      ]
+    },
+    {
+      "id": "4931",
+      "name": "曼苏尔《人体解剖图谱》",
+      "source": "M",
+      "category": "6",
+      "featured": false,
+      "facts": "印度，莫卧儿时期 · 1797至1798年",
+      "material": "纸本墨彩，皮面装帧",
+      "credit": [
+        "The Museum of Fine Arts, Houston",
+        "2010.1504"
+      ],
+      "note": "把左页的线描和右页密集的文字并看。画中是孕妇与臀位胎儿。曼苏尔的医书写于14世纪，这册在印度抄成的本子比原著晚了四百多年。",
+      "photos": [
+        {
+          "file": "8c658d033c638ac6bcb035.webp",
+          "thumb": "8c658d033c638ac6bcb035.webp",
+          "caption": "现场全貌",
+          "width": 1580,
+          "height": 1185
+        }
+      ],
+      "labels": [
+        {
+          "file": "0bd4555c8aebccb145e3d2.webp",
+          "caption": "现场展签"
+        }
+      ],
+      "related": [
+        "4993",
+        "5003",
+        "4991",
+        "4989"
+      ]
+    },
+    {
+      "id": "4933",
+      "name": "卡希菲《穆赫辛道德论》",
+      "source": "A",
+      "category": "1",
+      "featured": false,
+      "facts": "乌兹别克斯坦，昔班尼王朝 · 1530至1531年",
+      "material": "纸本墨彩、金银，烫金皮面",
+      "credit": [
+        "The Hossein Afshar Collection"
+      ],
+      "note": "右页的蓝金题头与四周细框围住正文，左页另有较淡的印痕和题记。抄手为 Khalil bin Tahir bin Khalil。",
+      "photos": [
+        {
+          "file": "75314b04827aadc818d158.webp",
+          "thumb": "75314b04827aadc818d158.webp",
+          "caption": "现场全貌",
+          "width": 1580,
+          "height": 1185
+        }
+      ],
+      "labels": [
+        {
+          "file": "15154cc368f2bb362632b7.webp",
+          "caption": "现场展签"
+        }
+      ],
+      "related": [
+        "4929",
+        "5001",
+        "4919"
+      ]
+    },
+    {
+      "id": "4937",
+      "name": "拱龛式礼拜毯",
+      "source": "S",
+      "category": "4",
+      "featured": false,
+      "facts": "土耳其，奥斯曼帝国 · 17至18世纪",
+      "material": "羊毛结绒",
+      "credit": [
+        "The al-Sabah Collection, Kuwait",
+        "LNS 65 R"
+      ],
+      "note": "浅色拱龛里留出大片素地，四周层层花带把方向指向拱顶。展签称这一类为特兰西瓦尼亚式礼拜毯。",
+      "photos": [
+        {
+          "file": "8f1a5ac5ba383506b1c42e.webp",
+          "thumb": "8f1a5ac5ba383506b1c42e.webp",
+          "caption": "现场全貌",
+          "width": 1185,
+          "height": 1580
+        }
+      ],
+      "labels": [
+        {
+          "file": "97bf71972f30d7c64c3e56.webp",
+          "caption": "现场展签"
+        }
+      ],
+      "related": []
+    },
+    {
+      "id": "4939",
+      "name": "宫殿立面半朵花饰",
+      "source": "S",
+      "category": "2",
+      "featured": false,
+      "facts": "叙利亚 · 8世纪",
+      "material": "石灰岩雕刻",
+      "credit": [
+        "The al-Sabah Collection, Kuwait",
+        "LNS 63 S b"
+      ],
+      "note": "从半圆中心向外看，叶片一重压住一重。深凿的阴影让石叶像是从墙上翻出来。",
+      "photos": [
+        {
+          "file": "586eddbdd7fd712f79d718.webp",
+          "thumb": "586eddbdd7fd712f79d718.webp",
+          "caption": "现场全貌",
+          "width": 1580,
+          "height": 1185
+        }
+      ],
+      "labels": [
+        {
+          "file": "7cd23dca668c272891c21e.webp",
+          "caption": "现场展签"
+        }
+      ],
+      "related": []
+    },
+    {
+      "id": "4941",
+      "name": "《古兰经》筵席章章首",
+      "source": "S",
+      "category": "1",
+      "featured": false,
+      "facts": "伊朗，或马什哈德 · 11世纪",
+      "material": "纸本墨彩描金",
+      "credit": [
+        "The al-Sabah Collection, Kuwait",
+        "LNS 63 MS f"
+      ],
+      "note": "章题的白字横过卷枝，正文则由高耸的竖笔撑开。把这一页与横向羊皮纸写本并看，纸的方向、字的比例都变了。",
+      "photos": [
+        {
+          "file": "e9f58d2c2c89c3d60b5588.webp",
+          "thumb": "e9f58d2c2c89c3d60b5588.webp",
+          "caption": "现场全貌",
+          "width": 1185,
+          "height": 1580
+        }
+      ],
+      "labels": [
+        {
+          "file": "0fc688d66909cddc7e82dd.webp",
+          "caption": "现场展签"
+        }
+      ],
+      "related": [
+        "4943",
+        "4949",
+        "4923",
+        "5107"
+      ]
+    },
+    {
+      "id": "4943",
+      "name": "《古兰经》信士章残页",
+      "source": "S",
+      "category": "1",
+      "featured": false,
+      "facts": "大叙利亚或摩洛哥 · 8至9世纪",
+      "material": "羊皮纸，墨彩描金",
+      "credit": [
+        "The al-Sabah Collection, Kuwait",
+        "LNS 101 MS a"
+      ],
+      "note": "这一页保留第23章第64至71节。看长横怎样向行间伸展，再找散布在字旁的小色点。",
+      "photos": [
+        {
+          "file": "6bbeb342d5b4e05c6283ca.webp",
+          "thumb": "6bbeb342d5b4e05c6283ca.webp",
+          "caption": "现场全貌",
+          "width": 1185,
+          "height": 1580
+        }
+      ],
+      "labels": [
+        {
+          "file": "034913321aea54f8c1215d.webp",
+          "caption": "现场展签"
+        }
+      ],
+      "related": [
+        "4941",
+        "4949",
+        "4923",
+        "5107"
+      ]
+    },
+    {
+      "id": "4945",
+      "name": "《古兰经》波斯语行间译本",
+      "source": "S",
+      "category": "1",
+      "featured": false,
+      "facts": "中亚或印度 · 14世纪",
+      "material": "纸本墨彩描金",
+      "credit": [
+        "The al-Sabah Collection, Kuwait",
+        "LNS 83 MS"
+      ],
+      "note": "两行粗大的阿拉伯文之间，还能读到细小的波斯文。两种语言在同一个跨页里各有自己的节奏。",
+      "photos": [
+        {
+          "file": "73a6713f637016d8ad194c.webp",
+          "thumb": "73a6713f637016d8ad194c.webp",
+          "caption": "现场全貌",
+          "width": 1580,
+          "height": 1185
+        }
+      ],
+      "labels": [
+        {
+          "file": "90187a73c4f9e1855d5031.webp",
+          "caption": "现场展签"
+        }
+      ],
+      "related": []
+    },
+    {
+      "id": "4947",
+      "name": "袖珍《古兰经》",
+      "source": "S",
+      "category": "1",
+      "featured": false,
+      "facts": "西班牙，或瓦伦西亚 · 12至14世纪",
+      "material": "羊皮纸，墨彩描金",
+      "credit": [
+        "The al-Sabah Collection, Kuwait",
+        "LNS 121 MS"
+      ],
+      "note": "把画面放大，能看见细密的马格里布体绕过金色的标记。如此多的经文收在一册小书里。",
+      "photos": [
+        {
+          "file": "4034d7d0fd46b24dba0bff.webp",
+          "thumb": "4034d7d0fd46b24dba0bff.webp",
+          "caption": "现场全貌",
+          "width": 1580,
+          "height": 1185
+        }
+      ],
+      "labels": [
+        {
+          "file": "d23db2132c7f0c556f5acd.webp",
+          "caption": "现场展签"
+        }
+      ],
+      "related": []
+    },
+    {
+      "id": "4949",
+      "name": "《古兰经》金饰页",
+      "source": "S",
+      "category": "1",
+      "featured": false,
+      "facts": "北非，或凯鲁万 · 9至10世纪",
+      "material": "羊皮纸，墨彩描金",
+      "credit": [
+        "The al-Sabah Collection, Kuwait",
+        "LNS 65 MS"
+      ],
+      "note": "第94叶背面。长方形金框与圆形纹样相交，右边又伸出一枚圆饰，像把整页系在一点上。",
+      "photos": [
+        {
+          "file": "b04e4fed249beb5bebffa2.webp",
+          "thumb": "b04e4fed249beb5bebffa2.webp",
+          "caption": "现场全貌",
+          "width": 1276,
+          "height": 958
+        }
+      ],
+      "labels": [
+        {
+          "file": "25f8978da9adf61e2367b6.webp",
+          "caption": "现场展签"
+        }
+      ],
+      "related": [
+        "4943",
+        "4941",
+        "4923",
+        "5107"
+      ]
+    },
+    {
+      "id": "4951",
+      "name": "一第纳尔与十第纳尔金币",
+      "source": "S",
+      "category": "5",
+      "featured": false,
+      "facts": "倭马亚叙利亚与古尔王朝加兹尼 · 696至697年、1204至1205年",
+      "material": "金，分别重4.2克与44.6克",
+      "credit": [
+        "The al-Sabah Collection, Kuwait",
+        "LNS 251 N / LNS 12372 N"
+      ],
+      "note": "两枚金币并列，直径的差别一目了然。小币铸于伊斯兰历77年，大币铸于601年，相隔五百多年。",
+      "photos": [
+        {
+          "file": "cc52174ebbcb3cf8ac27de.webp",
+          "thumb": "cc52174ebbcb3cf8ac27de.webp",
+          "caption": "现场全貌",
+          "width": 1185,
+          "height": 1580
+        }
+      ],
+      "labels": [
+        {
+          "file": "de716859c971e518550fab.webp",
+          "caption": "现场展签"
+        }
+      ],
+      "related": [
+        "4840",
+        "4846",
+        "4848"
+      ]
+    },
+    {
+      "id": "4953",
+      "name": "尼沙普尔匠人署名木门",
+      "source": "S",
+      "category": "2",
+      "featured": false,
+      "facts": "伊朗 · 1411年11月",
+      "material": "木雕、描金、彩绘",
+      "credit": [
+        "The al-Sabah Collection, Kuwait",
+        "LNS 64 W"
+      ],
+      "note": "两扇门的上格刻下工匠库特卜丁的名字、父名与完工年月。顺着残存的金彩向下看，几何分格里又长出卷枝。",
+      "photos": [
+        {
+          "file": "33ae48bbc756afc04215ed.webp",
+          "thumb": "33ae48bbc756afc04215ed.webp",
+          "caption": "现场全貌",
+          "width": 1185,
+          "height": 1580
+        }
+      ],
+      "labels": [
+        {
+          "file": "4cce3e901662a3f640be29.webp",
+          "caption": "现场展签"
+        }
+      ],
+      "related": []
+    },
+    {
+      "id": "4955",
+      "name": "天花木雕饰板",
+      "source": "S",
+      "category": "2",
+      "featured": false,
+      "facts": "叙利亚 · 8世纪初",
+      "material": "木雕彩绘",
+      "credit": [
+        "The al-Sabah Collection, Kuwait",
+        "LNS 10 W"
+      ],
+      "note": "一段连续的弧线把花叶连起来。仰视天花时，深浅不同的浮雕会投下层层阴影。",
+      "photos": [
+        {
+          "file": "a97e3044767c152e3838a3.webp",
+          "thumb": "a97e3044767c152e3838a3.webp",
+          "caption": "现场全貌",
+          "width": 1580,
+          "height": 1185
+        }
+      ],
+      "labels": [
+        {
+          "file": "3361e832e852d74e16a175.webp",
+          "caption": "现场展签"
+        }
+      ],
+      "related": []
+    },
+    {
+      "id": "4957",
+      "name": "伊斯兰历300年铭文织物",
+      "source": "S",
+      "category": "4",
+      "featured": false,
+      "facts": "伊拉克 · 912年",
+      "material": "棉布、丝线刺绣",
+      "credit": [
+        "The al-Sabah Collection, Kuwait",
+        "LNS 19 T"
+      ],
+      "note": "长条题铭在素地上横向展开。这样的 ṭirāz 铭带与宫廷赐袍有关，缝线还留下了确切纪年。",
+      "photos": [
+        {
+          "file": "2435e45874c645f6463c3a.webp",
+          "thumb": "2435e45874c645f6463c3a.webp",
+          "caption": "现场全貌",
+          "width": 1580,
+          "height": 1185
+        }
+      ],
+      "labels": [
+        {
+          "file": "6d317dbc85342f1b4c14e0.webp",
+          "caption": "现场展签"
+        }
+      ],
+      "related": []
+    },
+    {
+      "id": "4959",
+      "name": "深紫色刻花玻璃碗",
+      "source": "S",
+      "category": "5",
+      "featured": false,
+      "facts": "大叙利亚 · 9至10世纪",
+      "material": "吹制玻璃，刻花",
+      "credit": [
+        "The al-Sabah Collection, Kuwait",
+        "LNS 318 G"
+      ],
+      "note": "斜看碗身，深紫玻璃上的花叶环带像蒙着一层银白。图案顺着弧面折向两边。",
+      "photos": [
+        {
+          "file": "2c98ba492edd50f059292a.webp",
+          "thumb": "2c98ba492edd50f059292a.webp",
+          "caption": "现场全貌",
+          "width": 1185,
+          "height": 1580
+        }
+      ],
+      "labels": [
+        {
+          "file": "f98898dac69e82e8083bf6.webp",
+          "caption": "现场展签"
+        }
+      ],
+      "related": []
+    },
+    {
+      "id": "4961",
+      "name": "三盏油灯",
+      "source": "S",
+      "category": "3",
+      "featured": false,
+      "facts": "叙利亚、大叙利亚与伊朗东部地区 · 约3至4世纪、7至8世纪、9至10世纪",
+      "material": "铸铜、模制无釉陶",
+      "credit": [
+        "The al-Sabah Collection, Kuwait",
+        "LNS 707 M b / LNS 257 C / LNS 118 M"
+      ],
+      "note": "从小小的灯嘴开始看。三件器物材质不同，却都要把灯芯引出盛油的容器。最早一盏在这里作为前史对照。",
+      "photos": [
+        {
+          "file": "390c2a9cb655123645b3e8.webp",
+          "thumb": "390c2a9cb655123645b3e8.webp",
+          "caption": "现场全貌",
+          "width": 960,
+          "height": 1280
+        }
+      ],
+      "labels": [
+        {
+          "file": "d37a3c6da905d60adb3a95.webp",
+          "caption": "现场展签"
+        }
+      ],
+      "related": []
+    },
+    {
+      "id": "4963",
+      "name": "缠丝玻璃小瓶两件",
+      "source": "S",
+      "category": "5",
+      "featured": false,
+      "facts": "埃及或大叙利亚 · 7至8世纪、12至13世纪",
+      "material": "吹制玻璃，贴丝滚压",
+      "credit": [
+        "The al-Sabah Collection, Kuwait",
+        "LNS 106 KG / LNS 112 KG"
+      ],
+      "note": "一件身上排满浅色小弧，另一件从肩到足缠着斜线。两只小瓶的年代相差数百年。",
+      "photos": [
+        {
+          "file": "20e3c9d654923b47d91f4e.webp",
+          "thumb": "20e3c9d654923b47d91f4e.webp",
+          "caption": "现场全貌",
+          "width": 1185,
+          "height": 1580
+        }
+      ],
+      "labels": [
+        {
+          "file": "8dd9711d8bf31e5b82d866.webp",
+          "caption": "现场展签"
+        }
+      ],
+      "related": []
+    },
+    {
+      "id": "4965",
+      "name": "浅绿玻璃高足杯",
+      "source": "S",
+      "category": "5",
+      "featured": false,
+      "facts": "埃及 · 7至8世纪",
+      "material": "吹制玻璃、贴饰",
+      "credit": [
+        "The al-Sabah Collection, Kuwait",
+        "LNS 85 G"
+      ],
+      "note": "杯沿外撇，浅绿色玻璃丝在下腹绕出一圈弧。透过杯壁还能见到背面的线条。",
+      "photos": [
+        {
+          "file": "c2d137492723814bfcf0cb.webp",
+          "thumb": "c2d137492723814bfcf0cb.webp",
+          "caption": "现场全貌",
+          "width": 960,
+          "height": 1280
+        }
+      ],
+      "labels": [
+        {
+          "file": "f07fb7dc8860a8a1affd74.webp",
+          "caption": "现场展签"
+        }
+      ],
+      "related": []
+    },
+    {
+      "id": "4967",
+      "name": "红金彩四瓣花碗",
+      "source": "S",
+      "category": "2",
+      "featured": false,
+      "facts": "或伊拉克 · 9世纪",
+      "material": "陶胎，乳白釉上金彩",
+      "credit": [
+        "The al-Sabah Collection, Kuwait",
+        "LNS 223 C"
+      ],
+      "note": "碗心四瓣花透出少见的深红色。含金属的彩料在缺氧窑火中再次烧成，红、黄、褐几种色泽在同一片釉面上浮动。",
+      "photos": [
+        {
+          "file": "678eb2453a7ed2e92534fa.webp",
+          "thumb": "678eb2453a7ed2e92534fa.webp",
+          "caption": "现场全貌",
+          "width": 1185,
+          "height": 1580
+        }
+      ],
+      "labels": [
+        {
+          "file": "be9df88e718b03bf038ba5.webp",
+          "caption": "现场展签"
+        }
+      ],
+      "related": []
+    },
+    {
+      "id": "4969",
+      "name": "细颈铜执壶",
+      "source": "S",
+      "category": "3",
+      "featured": false,
+      "facts": "伊朗 · 9世纪",
+      "material": "青铜，铸造、刻花",
+      "credit": [
+        "The al-Sabah Collection, Kuwait",
+        "LNS 32 M"
+      ],
+      "note": "壶柄从肩部升到口沿，柄顶小小的圆钮恰好落在拇指可以按住的位置。",
+      "photos": [
+        {
+          "file": "f74b54e9079176fdccae7d.webp",
+          "thumb": "f74b54e9079176fdccae7d.webp",
+          "caption": "现场全貌",
+          "width": 1185,
+          "height": 1580
+        }
+      ],
+      "labels": [
+        {
+          "file": "a4eff646e37da5e6ef1e7f.webp",
+          "caption": "现场展签"
+        }
+      ],
+      "related": [
+        "4917",
+        "5091",
+        "4911"
+      ]
+    },
+    {
+      "id": "4971",
+      "name": "嵌铜高灯架",
+      "source": "S",
+      "category": "3",
+      "featured": false,
+      "facts": "伊朗 · 12世纪末",
+      "material": "青铜，铸造、錾刻、嵌铜",
+      "credit": [
+        "The al-Sabah Collection, Kuwait",
+        "LNS 815 M"
+      ],
+      "note": "从三足底座沿柱身往上看，装饰带之间藏着接缝。灯架可以拆装，用来调节高度。镂空的柱身上还留着工匠马哈茂德的名字。",
+      "photos": [
+        {
+          "file": "bae30b1b70a7428fc475f4.webp",
+          "thumb": "bae30b1b70a7428fc475f4.webp",
+          "caption": "现场全貌",
+          "width": 1185,
+          "height": 1580
+        }
+      ],
+      "labels": [
+        {
+          "file": "69a39ae97438add33caaf7.webp",
+          "caption": "现场展签"
+        }
+      ],
+      "related": [
+        "5081",
+        "5041"
+      ]
+    },
+    {
+      "id": "4975",
+      "name": "三凤纹碗",
+      "source": "S",
+      "category": "2",
+      "featured": false,
+      "facts": "伊朗，伊儿汗国 · 13世纪末至14世纪初",
+      "material": "石英胎，釉下彩",
+      "credit": [
+        "The al-Sabah Collection, Kuwait",
+        "LNS 28 C"
+      ],
+      "note": "三只凤鸟在花叶间旋飞，长羽沿着碗壁转出一圈。图案可能取自中国织物，展签将这件碗归入苏丹纳巴德类型，或产于卡尚。",
+      "photos": [
+        {
+          "file": "0d418292e2175a2bf89128.webp",
+          "thumb": "0d418292e2175a2bf89128.webp",
+          "caption": "现场全貌",
+          "width": 1185,
+          "height": 1580
+        }
+      ],
+      "labels": [
+        {
+          "file": "1d5081297d45aac320d955.webp",
+          "caption": "现场展签"
+        }
+      ],
+      "related": [
+        "4973",
+        "5021"
+      ]
+    },
+    {
+      "id": "4977",
+      "name": "抱水囊的戴冠人形壶",
+      "source": "S",
+      "category": "2",
+      "featured": false,
+      "facts": "伊朗 · 13世纪后半叶",
+      "material": "石英胎，釉下彩、彩釉",
+      "credit": [
+        "The al-Sabah Collection, Kuwait",
+        "LNS 305 C"
+      ],
+      "note": "目光先落在头冠上，再看怀中抱着的水囊。真正的出水口就藏在水囊上，衣袍上还有成组三点纹。",
+      "photos": [
+        {
+          "file": "6de0e8f7401c0ebc157b0f.webp",
+          "thumb": "6de0e8f7401c0ebc157b0f.webp",
+          "caption": "现场全貌",
+          "width": 1185,
+          "height": 1580
+        }
+      ],
+      "labels": [
+        {
+          "file": "15b2373f6f35fa0ef0d08f.webp",
+          "caption": "现场展签"
+        }
+      ],
+      "related": []
+    },
+    {
+      "id": "4981",
+      "name": "墨盒与笔匣",
+      "source": "S",
+      "category": "3",
+      "featured": false,
+      "facts": "伊朗 · 13世纪初",
+      "material": "青铜，嵌银、嵌铜",
+      "credit": [
+        "The al-Sabah Collection, Kuwait",
+        "LNS 994 M / LNS 862 M"
+      ],
+      "note": "匠人沙迪（Shadhi al-Naqqash）在这套文具上留下了署名。放大边缘的祝颂铭文，长笔画的末端竟长出人头和兽首，匣盖的卷枝也在梢头化成动物。",
+      "photos": [
+        {
+          "file": "49ab150f75cca6fb353379.webp",
+          "thumb": "49ab150f75cca6fb353379.webp",
+          "caption": "现场全貌",
+          "width": 1185,
+          "height": 1580
+        }
+      ],
+      "labels": [
+        {
+          "file": "0e0c59a03a219792d8d8d6.webp",
+          "caption": "现场展签"
+        }
+      ],
+      "related": [
+        "5113"
+      ]
+    },
+    {
+      "id": "4983",
+      "name": "缠蓝丝玻璃执壶",
+      "source": "S",
+      "category": "5",
+      "featured": false,
+      "facts": "伊朗 · 11至12世纪",
+      "material": "吹制玻璃、贴饰",
+      "credit": [
+        "The al-Sabah Collection, Kuwait",
+        "LNS 81 G"
+      ],
+      "note": "深蓝玻璃丝在浅色壶腹绕成连续的折线，细颈与高把仍保留着金属壶的轮廓。",
+      "photos": [
+        {
+          "file": "2ac053f00e3582144fcc4a.webp",
+          "thumb": "2ac053f00e3582144fcc4a.webp",
+          "caption": "现场全貌",
+          "width": 1185,
+          "height": 1580
+        }
+      ],
+      "labels": [
+        {
+          "file": "c9851e07980cae7f0917a1.webp",
+          "caption": "现场展签"
+        }
+      ],
+      "related": []
+    },
+    {
+      "id": "4985",
+      "name": "翼狮与狮鹫纹丝织残片",
+      "source": "S",
+      "category": "4",
+      "featured": false,
+      "facts": "伊朗 · 约11世纪",
+      "material": "斜纹纬锦",
+      "credit": [
+        "The al-Sabah Collection, Kuwait",
+        "LNS 1199 T"
+      ],
+      "note": "从黄地里认出卷鬃的翼狮和狮鹫。把残片的缺口想象补齐，就能看出两边神兽分守生命树的排列。",
+      "photos": [
+        {
+          "file": "ac221722617b9c3fe6ba3c.webp",
+          "thumb": "ac221722617b9c3fe6ba3c.webp",
+          "caption": "现场全貌",
+          "width": 1185,
+          "height": 1580
+        }
+      ],
+      "labels": [
+        {
+          "file": "a604a11aa049f5d8d4cb29.webp",
+          "caption": "现场展签"
+        }
+      ],
+      "related": []
+    },
+    {
+      "id": "4987",
+      "name": "瓣形铜瓶一对·其一",
+      "source": "S",
+      "category": "3",
+      "featured": false,
+      "facts": "伊朗 · 12世纪",
+      "material": "青铜，嵌银、嵌铜",
+      "credit": [
+        "The al-Sabah Collection, Kuwait",
+        "LNS 1621 M / LNS 1622 M"
+      ],
+      "note": "展签把两件并列，照片里只见一件。腹部和高足都做成饱满的瓜棱，口沿则像花瓣一样向外开。",
+      "photos": [
+        {
+          "file": "3eda9273a1f81b5fb726dc.webp",
+          "thumb": "3eda9273a1f81b5fb726dc.webp",
+          "caption": "其中一件",
+          "width": 1185,
+          "height": 1580
+        }
+      ],
+      "labels": [
+        {
+          "file": "62b609e4f5928a63ed2d30.webp",
+          "caption": "现场展签"
+        }
+      ],
+      "related": []
+    },
+    {
+      "id": "4989",
+      "name": "《动物之用》鹦鹉图",
+      "source": "S",
+      "category": "6",
+      "featured": false,
+      "facts": "伊拉克或伊朗 · 14世纪初",
+      "material": "纸本墨彩描金",
+      "credit": [
+        "The al-Sabah Collection, Kuwait",
+        "LNS 30 MS"
+      ],
+      "note": "大字标题已经说到蝙蝠，画上却有三只鹦鹉。插图仍接着上文，两只在飞，第三只停在开花的树上。",
+      "photos": [
+        {
+          "file": "ced6cd77704982867aef44.webp",
+          "thumb": "ced6cd77704982867aef44.webp",
+          "caption": "现场全貌",
+          "width": 1185,
+          "height": 1580
+        }
+      ],
+      "labels": [
+        {
+          "file": "49413a60247c0239555950.webp",
+          "caption": "现场展签"
+        }
+      ],
+      "related": [
+        "4993",
+        "5003",
+        "4931",
+        "4991"
+      ]
+    },
+    {
+      "id": "4991",
+      "name": "《造物奇观》日轮",
+      "source": "S",
+      "category": "6",
+      "featured": false,
+      "facts": "印度，德干诸苏丹国 · 16世纪",
+      "material": "纸本墨彩描金",
+      "credit": [
+        "The al-Sabah Collection, Kuwait",
+        "LNS 97 MS a"
+      ],
+      "note": "卡兹维尼的博物著作中，一张正面的脸占据日轮中央。细长的光芒止于圆周，四周又接回文字。",
+      "photos": [
+        {
+          "file": "261eb985b7bf399b75dbe9.webp",
+          "thumb": "261eb985b7bf399b75dbe9.webp",
+          "caption": "现场全貌",
+          "width": 1185,
+          "height": 1580
+        }
+      ],
+      "labels": [
+        {
+          "file": "11dd6b1be9d2e06963d5ec.webp",
+          "caption": "现场展签"
+        }
+      ],
+      "related": [
+        "4993",
+        "5003",
+        "4931",
+        "4989"
+      ]
+    },
+    {
+      "id": "4995",
+      "name": "菲尔多西《王书》交战图",
+      "source": "S",
+      "category": "1",
+      "featured": false,
+      "facts": "伊朗大不里士或伊拉克巴格达 · 1320年代末至1330年代初",
+      "material": "纸本墨彩描金",
+      "credit": [
+        "The al-Sabah Collection, Kuwait",
+        "LNS 32 MS"
+      ],
+      "note": "细长的画面嵌在多栏诗行之间。画里的兵器彼此交错，落到下一行，整齐的竖栏又合起来。",
+      "photos": [
+        {
+          "file": "9b6ad0d8e090dfa661de0c.webp",
+          "thumb": "9b6ad0d8e090dfa661de0c.webp",
+          "caption": "现场全貌",
+          "width": 1185,
+          "height": 1580
+        }
+      ],
+      "labels": [
+        {
+          "file": "24e19546ed47b58c86515d.webp",
+          "caption": "现场展签"
+        }
+      ],
+      "related": [
+        "5129",
+        "5131",
+        "5119"
+      ]
+    },
+    {
+      "id": "4997",
+      "name": "欧洲服饰青年册页",
+      "source": "S",
+      "category": "1",
+      "featured": false,
+      "facts": "伊朗，萨法维王朝 · 约1640年",
+      "material": "纸本墨彩描金，裱于卡纸",
+      "credit": [
+        "The al-Sabah Collection, Kuwait",
+        "LNS 222 MS"
+      ],
+      "note": "宽檐黑帽、短上衣和红裤都集中在狭长的画心里。装饰华丽的页边反而比人物占去更多面积。",
+      "photos": [
+        {
+          "file": "6d7179fbe37708ea52c03c.webp",
+          "thumb": "6d7179fbe37708ea52c03c.webp",
+          "caption": "现场全貌",
+          "width": 1185,
+          "height": 1580
+        }
+      ],
+      "labels": [
+        {
+          "file": "6ed08c2b3eeb5a8b6361a5.webp",
+          "caption": "现场展签"
+        }
+      ],
+      "related": [
+        "5103",
+        "5099"
+      ]
+    },
+    {
+      "id": "4999",
+      "name": "贾米《虔诚者的念珠》插页",
+      "source": "S",
+      "category": "1",
+      "featured": false,
+      "facts": "或乌兹别克斯坦，布哈拉 · 约1564至1565年",
+      "material": "纸本墨彩描金",
+      "credit": [
+        "The al-Sabah Collection, Kuwait",
+        "LNS 16 MS a"
+      ],
+      "note": "一个人举臂旋舞，头顶的天使向下倾洒礼物。大门、墙面与地砖的直线环绕着他的身体。",
+      "photos": [
+        {
+          "file": "dad6e9afa2f27f3c676b09.webp",
+          "thumb": "dad6e9afa2f27f3c676b09.webp",
+          "caption": "现场全貌",
+          "width": 1185,
+          "height": 1580
+        }
+      ],
+      "labels": [
+        {
+          "file": "41d66318a137d86a7e3f32.webp",
+          "caption": "现场展签"
+        }
+      ],
+      "related": []
+    },
+    {
+      "id": "5001",
+      "name": "尼扎米《五卷诗》霍斯劳击狮",
+      "source": "S",
+      "category": "1",
+      "featured": false,
+      "facts": "伊朗 · 1486至1488年",
+      "material": "纸本墨彩描金",
+      "credit": [
+        "The al-Sabah Collection, Kuwait",
+        "LNS 28 MS"
+      ],
+      "note": "把视线从叙事的中心移向帐门。霍斯劳徒手击退闯入营地的狮子，希琳在门边目睹了这一幕。",
+      "photos": [
+        {
+          "file": "b5f15225a064407388f9b0.webp",
+          "thumb": "b5f15225a064407388f9b0.webp",
+          "caption": "现场全貌",
+          "width": 1185,
+          "height": 1580
+        }
+      ],
+      "labels": [
+        {
+          "file": "bfe2000dc170975adcd2f3.webp",
+          "caption": "现场展签"
+        }
+      ],
+      "related": [
+        "4933",
+        "4929",
+        "4919"
+      ]
+    },
+    {
+      "id": "5003",
+      "name": "《几何论集》十一种",
+      "source": "S",
+      "category": "6",
+      "featured": false,
+      "facts": "伊朗，大不里士，卡扎尔王朝 · 1813年",
+      "material": "纸本墨与彩色颜料",
+      "credit": [
+        "The al-Sabah Collection, Kuwait",
+        "LNS 201 MS"
+      ],
+      "note": "这册阿拉伯文抄本收入十一篇几何论著。长段正文旁，一小幅几何图只用几根线就把论证拉到纸面上。",
+      "photos": [
+        {
+          "file": "d35f08647f52aced6cf2d8.webp",
+          "thumb": "d35f08647f52aced6cf2d8.webp",
+          "caption": "现场全貌",
+          "width": 1580,
+          "height": 1185
+        }
+      ],
+      "labels": [
+        {
+          "file": "31a994c370fa03c90281c2.webp",
+          "caption": "现场展签"
+        }
+      ],
+      "related": [
+        "4993",
+        "4931",
+        "4991",
+        "4989"
+      ]
+    },
+    {
+      "id": "5005",
+      "name": "绿松石釉螺旋纹碗",
+      "source": "S",
+      "category": "2",
+      "featured": false,
+      "facts": "叙利亚 · 13世纪",
+      "material": "石英胎，绿松石釉下黑彩",
+      "credit": [
+        "The al-Sabah Collection, Kuwait",
+        "LNS 104 C"
+      ],
+      "note": "点列从碗心旋出，临近口沿忽然拉成长条。和游鱼碗放在一起，一只靠线点，一只靠鱼尾，都让蓝釉动了起来。",
+      "photos": [
+        {
+          "file": "17635ed133e092ecf803ca.webp",
+          "thumb": "17635ed133e092ecf803ca.webp",
+          "caption": "现场全貌",
+          "width": 1185,
+          "height": 1580
+        }
+      ],
+      "labels": [
+        {
+          "file": "e043b800b7a0c6fe7dc670.webp",
+          "caption": "现场展签"
+        }
+      ],
+      "related": [
+        "4893",
+        "4879"
+      ]
+    },
+    {
+      "id": "5007",
+      "name": "纳乌法尔长官铭文碗",
+      "source": "S",
+      "category": "2",
+      "featured": false,
+      "facts": "埃及，马穆鲁克王朝 · 14世纪初",
+      "material": "陶胎，化妆土彩绘、刻划",
+      "credit": [
+        "The al-Sabah Collection, Kuwait",
+        "LNS 15 C"
+      ],
+      "note": "粗大的苏鲁斯体铭文沿碗壁展开，碗心却只有一枚小徽记。展签将徽记读作笔匣，提示订烧者主管文书的身份。",
+      "photos": [
+        {
+          "file": "a4cf824622bef17b3ade64.webp",
+          "thumb": "a4cf824622bef17b3ade64.webp",
+          "caption": "现场全貌",
+          "width": 1185,
+          "height": 1580
+        }
+      ],
+      "labels": [
+        {
+          "file": "b1576977054d14500d53e3.webp",
+          "caption": "现场展签"
+        }
+      ],
+      "related": []
+    },
+    {
+      "id": "5009",
+      "name": "青花团花纹盘",
+      "source": "S",
+      "category": "2",
+      "featured": false,
+      "facts": "伊朗，萨法维王朝 · 17世纪",
+      "material": "石英胎，釉下彩",
+      "credit": [
+        "The al-Sabah Collection, Kuwait",
+        "LNS 101 C"
+      ],
+      "note": "盘心几朵小花各自为圆，连在一起又是一朵大花。外圈的连续花边跟着口沿起伏。",
+      "photos": [
+        {
+          "file": "46f35763807eb8368312d7.webp",
+          "thumb": "46f35763807eb8368312d7.webp",
+          "caption": "现场全貌",
+          "width": 1185,
+          "height": 1580
+        }
+      ],
+      "labels": [
+        {
+          "file": "a14b16aa7496ef534fb336.webp",
+          "caption": "现场展签"
+        }
+      ],
+      "related": [
+        "4901",
+        "4897",
+        "4899",
+        "4927"
+      ]
+    },
+    {
+      "id": "5011",
+      "name": "水草花心纹盘",
+      "source": "S",
+      "category": "2",
+      "featured": false,
+      "facts": "伊朗，萨法维王朝 · 17世纪初",
+      "material": "石英胎，釉下彩",
+      "credit": [
+        "The al-Sabah Collection, Kuwait",
+        "LNS 180 C"
+      ],
+      "note": "盘心一朵放射状花朵，四周水草盘旋。细线在内外两圈之间把盘壁分成一瓣一瓣。",
+      "photos": [
+        {
+          "file": "2b2a39903e61ee7ea879e3.webp",
+          "thumb": "2b2a39903e61ee7ea879e3.webp",
+          "caption": "现场全貌",
+          "width": 1185,
+          "height": 1580
+        }
+      ],
+      "labels": [
+        {
+          "file": "5751454b4653b636e3ddaf.webp",
+          "caption": "现场展签"
+        }
+      ],
+      "related": []
+    },
+    {
+      "id": "5013",
+      "name": "长角兽纹碗",
+      "source": "S",
+      "category": "2",
+      "featured": false,
+      "facts": "伊朗 · 10世纪",
+      "material": "陶胎，白化妆土上多色彩绘",
+      "credit": [
+        "The al-Sabah Collection, Kuwait",
+        "LNS 851 C"
+      ],
+      "note": "四条细腿托起一具格纹斑点相间的身体。角尖弯向碗沿，尾巴也顺着圆边卷起。",
+      "photos": [
+        {
+          "file": "f93a022ab03f8f354ee7ce.webp",
+          "thumb": "f93a022ab03f8f354ee7ce.webp",
+          "caption": "现场全貌",
+          "width": 1185,
+          "height": 1580
+        }
+      ],
+      "labels": [
+        {
+          "file": "ebed94f22995d316654bb6.webp",
+          "caption": "现场展签"
+        }
+      ],
+      "related": [
+        "5027",
+        "5025",
+        "5029"
+      ]
+    },
+    {
+      "id": "5017",
+      "name": "伊兹尼克花束纹盘",
+      "source": "S",
+      "category": "2",
+      "featured": false,
+      "facts": "土耳其，伊兹尼克 · 16世纪末",
+      "material": "石英胎，釉下彩",
+      "credit": [
+        "The al-Sabah Collection, Kuwait",
+        "LNS 102 C"
+      ],
+      "note": "从盘底的一簇蓝叶往上看，红蓝花枝向两侧散开，外圈又以小花重复盘中的颜色。",
+      "photos": [
+        {
+          "file": "29ed76004d3dc9c0855e1a.webp",
+          "thumb": "29ed76004d3dc9c0855e1a.webp",
+          "caption": "现场全貌",
+          "width": 1185,
+          "height": 1580
+        }
+      ],
+      "labels": [
+        {
+          "file": "ade0b6e654734d7487230c.webp",
+          "caption": "现场展签"
+        }
+      ],
+      "related": []
+    },
+    {
+      "id": "5019",
+      "name": "伊兹尼克三点纹瓶",
+      "source": "S",
+      "category": "2",
+      "featured": false,
+      "facts": "土耳其，伊兹尼克 · 16世纪上半叶",
+      "material": "石英胎，釉下彩",
+      "credit": [
+        "The al-Sabah Collection, Kuwait",
+        "LNS 327 C"
+      ],
+      "note": "深蓝地上密布错落的浅色纹样。从鼓腹移向细颈，找一找成组三点的 çintamani 纹。",
+      "photos": [
+        {
+          "file": "b96698c6a398af2a8de6a9.webp",
+          "thumb": "b96698c6a398af2a8de6a9.webp",
+          "caption": "现场全貌",
+          "width": 1185,
+          "height": 1580
+        }
+      ],
+      "labels": [
+        {
+          "file": "0537c5764d9df30fc38422.webp",
+          "caption": "现场展签"
+        }
+      ],
+      "related": []
+    },
+    {
+      "id": "5021",
+      "name": "骑者纹米奈彩碗",
+      "source": "S",
+      "category": "2",
+      "featured": false,
+      "facts": "伊朗 · 12世纪末至13世纪",
+      "material": "石英胎，釉上彩、描金",
+      "credit": [
+        "The al-Sabah Collection, Kuwait",
+        "LNS 306 C"
+      ],
+      "note": "正中的骑者头后有光环，四周小人物沿着圆周改变朝向。转动碗，边上的人物会依次端坐起来。",
+      "photos": [
+        {
+          "file": "767c1b7cbd5c81d69f947b.webp",
+          "thumb": "767c1b7cbd5c81d69f947b.webp",
+          "caption": "现场全貌",
+          "width": 1185,
+          "height": 1580
+        }
+      ],
+      "labels": [
+        {
+          "file": "b5e9de031abebe2869f744.webp",
+          "caption": "现场展签"
+        }
+      ],
+      "related": [
+        "4973",
+        "4975"
+      ]
+    },
+    {
+      "id": "5025",
+      "name": "放射叶纹彩陶碗",
+      "source": "S",
+      "category": "2",
+      "featured": false,
+      "facts": "伊朗 · 10世纪",
+      "material": "陶胎，白化妆土上多色彩绘、刻划",
+      "credit": [
+        "The al-Sabah Collection, Kuwait",
+        "LNS 278 C"
+      ],
+      "note": "从碗心的圆点出发，几道绿褐色的宽笔向外扫去，空白处又显出一圈尖叶。",
+      "photos": [
+        {
+          "file": "ea641cd339b89cb5787c58.webp",
+          "thumb": "ea641cd339b89cb5787c58.webp",
+          "caption": "现场全貌",
+          "width": 1185,
+          "height": 1580
+        }
+      ],
+      "labels": [
+        {
+          "file": "050e7a2b41550dd6a6a28c.webp",
+          "caption": "现场展签"
+        }
+      ],
+      "related": [
+        "5027",
+        "5013",
+        "5029"
+      ]
+    },
+    {
+      "id": "5029",
+      "name": "金彩大鸟纹碗",
+      "source": "S",
+      "category": "2",
+      "featured": false,
+      "facts": "伊朗 · 12世纪末",
+      "material": "石英胎，乳白釉上金彩",
+      "credit": [
+        "The al-Sabah Collection, Kuwait",
+        "LNS 406 C"
+      ],
+      "note": "鸟喙回转，翅羽压成几层弧线。白色鸟身几乎撑满碗心，褐色金彩从羽翼的空隙透出来。",
+      "photos": [
+        {
+          "file": "a341406ffa421da4248723.webp",
+          "thumb": "a341406ffa421da4248723.webp",
+          "caption": "现场全貌",
+          "width": 1185,
+          "height": 1580
+        }
+      ],
+      "labels": [
+        {
+          "file": "a5a47f825d799fa80579b5.webp",
+          "caption": "现场展签"
+        }
+      ],
+      "related": [
+        "5027",
+        "5013",
+        "5025"
+      ]
+    },
+    {
+      "id": "5031",
+      "name": "镂空龙首仪仗标",
+      "source": "S",
+      "category": "3",
+      "featured": false,
+      "facts": "伊朗，萨法维王朝 · 1712至1713年",
+      "material": "钢、黄铜，镂空、錾刻",
+      "credit": [
+        "The al-Sabah Collection, Kuwait",
+        "LNS 52 M"
+      ],
+      "note": "最大的金属片上刻有《古兰经》忠诚章和纪年。再沿两侧的外缘找龙首，原有四对，其中一个已佚。",
+      "photos": [
+        {
+          "file": "3c338cc0993fb6fb33b7ed.webp",
+          "thumb": "3c338cc0993fb6fb33b7ed.webp",
+          "caption": "现场全貌",
+          "width": 1185,
+          "height": 1580
+        }
+      ],
+      "labels": [
+        {
+          "file": "900cff599f9d9fc92a2efd.webp",
+          "caption": "现场展签"
+        }
+      ],
+      "related": [
+        "5079"
+      ]
+    },
+    {
+      "id": "5033",
+      "name": "古代棋子与骰子",
+      "source": "S",
+      "category": "5",
+      "featured": false,
+      "facts": "伊朗及周边地区 · 年代各异",
+      "material": "石、水晶、玻璃等",
+      "credit": [
+        "The al-Sabah Collection, Kuwait"
+      ],
+      "note": "展厅把不同材质和年代的棋子放进同一方格盘。对照展签中的位置图，辨认王、象、车和兵各自的轮廓。各件编号见展签。",
+      "photos": [
+        {
+          "file": "feb2caa7e93d6bbfe5f824.webp",
+          "thumb": "feb2caa7e93d6bbfe5f824.webp",
+          "caption": "现场全貌",
+          "width": 1580,
+          "height": 1185
+        }
+      ],
+      "labels": [
+        {
+          "file": "220b0c9e530f90393d96a2.webp",
+          "caption": "现场展签"
+        }
+      ],
+      "related": []
+    },
+    {
+      "id": "5035",
+      "name": "孔雀与水禽釉砖三联",
+      "source": "S",
+      "category": "2",
+      "featured": false,
+      "facts": "伊朗文化圈 · 17世纪",
+      "material": "施釉石英胎",
+      "credit": [
+        "The al-Sabah Collection, Kuwait",
+        "LNS 1026 C a-c"
+      ],
+      "note": "三块窄砖纵向相接，孔雀的长尾从上方垂到水禽身旁。原来的花园图还要更大。",
+      "photos": [
+        {
+          "file": "6a0157fbe3b1871599f644.webp",
+          "thumb": "6a0157fbe3b1871599f644.webp",
+          "caption": "现场全貌",
+          "width": 1185,
+          "height": 1580
+        }
+      ],
+      "labels": [
+        {
+          "file": "4ee34d54475bd02c90f8a8.webp",
+          "caption": "现场展签"
+        }
+      ],
+      "related": []
+    },
+    {
+      "id": "5037",
+      "name": "玫瑰与夜莺纹衣料残片",
+      "source": "S",
+      "category": "4",
+      "featured": false,
+      "facts": "伊朗，萨法维王朝 · 17世纪末",
+      "material": "丝、金属线",
+      "credit": [
+        "The al-Sabah Collection, Kuwait",
+        "LNS 13 T"
+      ],
+      "note": "花枝与栖鸟重复了三次。波斯诗里常常相伴的玫瑰与夜莺，在这里同郁金香和鸢尾一起织进衣料。",
+      "photos": [
+        {
+          "file": "19087aaf1d969189ba89fd.webp",
+          "thumb": "19087aaf1d969189ba89fd.webp",
+          "caption": "现场全貌",
+          "width": 1580,
+          "height": 1185
+        }
+      ],
+      "labels": [
+        {
+          "file": "a9a261a49c2f3ed2573509.webp",
+          "caption": "现场展签"
+        }
+      ],
+      "related": []
+    },
+    {
+      "id": "5039",
+      "name": "虎逐鹿纹织锦残片",
+      "source": "S",
+      "category": "4",
+      "featured": false,
+      "facts": "伊朗 · 18世纪",
+      "material": "丝、金属线",
+      "credit": [
+        "The al-Sabah Collection, Kuwait",
+        "LNS 7 T"
+      ],
+      "note": "林间有奔鹿、展翅的绿鹦鹉和扑向鹿的老虎。橙色大花几乎和动物一般高。",
+      "photos": [
+        {
+          "file": "1c405587d93c4e5706f920.webp",
+          "thumb": "1c405587d93c4e5706f920.webp",
+          "caption": "现场全貌",
+          "width": 1580,
+          "height": 1185
+        }
+      ],
+      "labels": [
+        {
+          "file": "7c63ea40e68eff8f766844.webp",
+          "caption": "现场展签"
+        }
+      ],
+      "related": []
+    },
+    {
+      "id": "5041",
+      "name": "铭文铜烛台",
+      "source": "S",
+      "category": "3",
+      "featured": false,
+      "facts": "土耳其，奥斯曼帝国 · 16世纪初",
+      "material": "青铜，铸造、錾刻、镂空",
+      "credit": [
+        "The al-Sabah Collection, Kuwait",
+        "LNS 592 M"
+      ],
+      "note": "宽大的覆钟形底座稳住长烛。腰间一圈铭文顺着器身起伏，字的竖笔互相呼应。",
+      "photos": [
+        {
+          "file": "d38737674dfc3cbd015d61.webp",
+          "thumb": "d38737674dfc3cbd015d61.webp",
+          "caption": "现场全貌",
+          "width": 1185,
+          "height": 1580
+        }
+      ],
+      "labels": [
+        {
+          "file": "a209951a1b445d4aaf8740.webp",
+          "caption": "现场展签"
+        }
+      ],
+      "related": [
+        "4971",
+        "5081"
+      ]
+    },
+    {
+      "id": "5043",
+      "name": "嵌宝玉柄镜",
+      "source": "S",
+      "category": "5",
+      "featured": false,
+      "facts": "土耳其，奥斯曼帝国 · 18世纪",
+      "material": "玉、银、绿松石、祖母绿、红宝石",
+      "credit": [
+        "The al-Sabah Collection, Kuwait",
+        "LNS 733 HS"
+      ],
+      "note": "从背面看镜子，细银叶片交织成网。叶间红绿宝石交替，镜柄末端也有一朵小花。",
+      "photos": [
+        {
+          "file": "1ead1bccc20ef0bad3199e.webp",
+          "thumb": "1ead1bccc20ef0bad3199e.webp",
+          "caption": "现场全貌",
+          "width": 1185,
+          "height": 1580
+        }
+      ],
+      "labels": [
+        {
+          "file": "92b903f9cd18dc96bbdcbe.webp",
+          "caption": "现场展签"
+        }
+      ],
+      "related": []
+    },
+    {
+      "id": "5045",
+      "name": "奥斯曼《世系书》",
+      "source": "S",
+      "category": "1",
+      "featured": false,
+      "facts": "土耳其，奥斯曼帝国 · 约1600年",
+      "material": "纸本墨彩描金",
+      "credit": [
+        "The al-Sabah Collection, Kuwait",
+        "LNS 66 MS"
+      ],
+      "note": "一列圆框各容一幅半身像。画框之间的连线和旁页的文字一起，把血缘变成可以顺着读的图。",
+      "photos": [
+        {
+          "file": "ef9cae53ce4a8748f179af.webp",
+          "thumb": "ef9cae53ce4a8748f179af.webp",
+          "caption": "现场全貌",
+          "width": 1580,
+          "height": 1185
+        }
+      ],
+      "labels": [
+        {
+          "file": "6be8268c798948c11d1218.webp",
+          "caption": "现场展签"
+        }
+      ],
+      "related": []
+    },
+    {
+      "id": "5047",
+      "name": "三珠虎纹妆花丝绒",
+      "source": "S",
+      "category": "4",
+      "featured": false,
+      "facts": "土耳其，奥斯曼帝国 · 16世纪中叶",
+      "material": "织金属线局部起绒丝织物",
+      "credit": [
+        "The al-Sabah Collection, Kuwait",
+        "LNS 11 T"
+      ],
+      "note": "三点为组的圆纹与成双的波带相间。红与浅金之间的凹凸，来自起绒与留地的交替。",
+      "photos": [
+        {
+          "file": "cde1ae9b01401eda45fe55.webp",
+          "thumb": "cde1ae9b01401eda45fe55.webp",
+          "caption": "现场全貌",
+          "width": 1185,
+          "height": 1580
+        }
+      ],
+      "labels": [
+        {
+          "file": "c423a5d481c6f97ea6767f.webp",
+          "caption": "现场展签"
+        }
+      ],
+      "related": []
+    },
+    {
+      "id": "5049",
+      "name": "压花描金皮书封",
+      "source": "S",
+      "category": "1",
+      "featured": false,
+      "facts": "土耳其，奥斯曼帝国 · 15世纪后半叶",
+      "material": "皮革，压印、烫金",
+      "credit": [
+        "The al-Sabah Collection, Kuwait",
+        "LNS 15 L"
+      ],
+      "note": "大面正中的团花到了右侧五边形护口，变成缩小的一枚。合书时，护口要折回去包住书页。",
+      "photos": [
+        {
+          "file": "fee7759eda79db1eb796cf.webp",
+          "thumb": "fee7759eda79db1eb796cf.webp",
+          "caption": "现场全貌",
+          "width": 1580,
+          "height": 1185
+        }
+      ],
+      "labels": [
+        {
+          "file": "2560ac6017fdfaf5bf3d10.webp",
+          "caption": "现场展签"
+        }
+      ],
+      "related": [
+        "5095"
+      ]
+    },
+    {
+      "id": "5051",
+      "name": "伊斯法罕「波兰式」地毯",
+      "source": "S",
+      "category": "4",
+      "featured": false,
+      "facts": "伊朗，伊斯法罕 · 17世纪初",
+      "material": "丝、棉、缠金属线",
+      "credit": [
+        "The al-Sabah Collection, Kuwait",
+        "LNS 86 R"
+      ],
+      "note": "顺着淡色卷枝寻找金属线。展签把「波兰式」这个名字追溯到欧洲展览中的纹章误认，产地仍在伊朗。",
+      "photos": [
+        {
+          "file": "23c348b962e253e6b39fff.webp",
+          "thumb": "23c348b962e253e6b39fff.webp",
+          "caption": "现场全貌",
+          "width": 1185,
+          "height": 1580
+        }
+      ],
+      "labels": [
+        {
+          "file": "25a1bcfd9124bcefb1189f.webp",
+          "caption": "现场展签"
+        }
+      ],
+      "related": [
+        "5059",
+        "5085",
+        "5073"
+      ]
+    },
+    {
+      "id": "5053",
+      "name": "大理石镶嵌壁龛",
+      "source": "S",
+      "category": "2",
+      "featured": false,
+      "facts": "埃及，马穆鲁克王朝 · 约14世纪末至15世纪初",
+      "material": "多色大理石，雕刻、镶嵌",
+      "credit": [
+        "The al-Sabah Collection, Kuwait",
+        "LNS 24 S"
+      ],
+      "note": "先看白色细带连成的星形，再看星形间的红、绿小块。抬头到拱顶，几何纹换成了枝叶。",
+      "photos": [
+        {
+          "file": "638dc085752d0652963b1b.webp",
+          "thumb": "638dc085752d0652963b1b.webp",
+          "caption": "现场全貌",
+          "width": 1185,
+          "height": 1580
+        }
+      ],
+      "labels": [
+        {
+          "file": "7494ee7321438249ba851a.webp",
+          "caption": "现场展签"
+        }
+      ],
+      "related": []
+    },
+    {
+      "id": "5055",
+      "name": "大理石水罐座",
+      "source": "S",
+      "category": "2",
+      "featured": false,
+      "facts": "埃及 · 11至12世纪",
+      "material": "大理石",
+      "credit": [
+        "The al-Sabah Collection, Kuwait",
+        "LNS 11 S"
+      ],
+      "note": "上面的凹口承放水罐，下面的小槽向前伸出。看清两层的位置，才容易想象取水时的动作。",
+      "photos": [
+        {
+          "file": "19c84857775a86bb9cabfe.webp",
+          "thumb": "19c84857775a86bb9cabfe.webp",
+          "caption": "现场全貌",
+          "width": 960,
+          "height": 1280
+        }
+      ],
+      "labels": [
+        {
+          "file": "7e22a92770e4a854712302.webp",
+          "caption": "现场展签"
+        }
+      ],
+      "related": []
+    },
+    {
+      "id": "5073",
+      "name": "红地绣银丝绒织幅",
+      "source": "A",
+      "category": "4",
+      "featured": false,
+      "facts": "伊朗，萨法维王朝 · 17世纪",
+      "material": "丝绒、缠银线刺绣",
+      "credit": [
+        "The Hossein Afshar Collection"
+      ],
+      "note": "中心纹样的两端各伸出扇形的石竹花。这件织物或许在夏天替代厚地毯铺在地上，也可能悬挂在墙上。",
+      "photos": [
+        {
+          "file": "aee5821496e43636a875be.webp",
+          "thumb": "aee5821496e43636a875be.webp",
+          "caption": "现场全貌",
+          "width": 1580,
+          "height": 1185
+        }
+      ],
+      "labels": [
+        {
+          "file": "bd3d7e58e14a1e26e98ec5.webp",
+          "caption": "现场展签"
+        }
+      ],
+      "related": [
+        "5059",
+        "5085",
+        "5051"
+      ]
+    },
+    {
+      "id": "5075",
+      "name": "镀锡铜盖盒",
+      "source": "A",
+      "category": "3",
+      "featured": false,
+      "facts": "伊朗，萨法维王朝 · 16至17世纪",
+      "material": "铜，镀锡、錾刻、填黑",
+      "credit": [
+        "The Hossein Afshar Collection"
+      ],
+      "note": "盒盖平缓，侧壁以圆形和尖瓣纹连续相接。原盖难得保存下来，盖上的波斯诗把盖与盒的关系比作天空覆盖大地。",
+      "photos": [
+        {
+          "file": "e4895b203ab8437d6adb09.webp",
+          "thumb": "e4895b203ab8437d6adb09.webp",
+          "caption": "现场全貌",
+          "width": 1185,
+          "height": 1580
+        }
+      ],
+      "labels": [
+        {
+          "file": "2f7bd148c494eed7a4c1a8.webp",
+          "caption": "现场展签"
+        }
+      ],
+      "related": [
+        "5077"
+      ]
+    },
+    {
+      "id": "5077",
+      "name": "诗铭黄铜盖盒",
+      "source": "A",
+      "category": "3",
+      "featured": false,
+      "facts": "伊朗，萨法维王朝 · 16世纪末至17世纪初",
+      "material": "黄铜，铸造、錾刻",
+      "credit": [
+        "The Hossein Afshar Collection"
+      ],
+      "note": "从盖顶的小钮向外，一圈套着一圈。萨迪等人的诗句被分段放进细长的开光，读的时候也得转动盒子。展签推测，里面装的或许只是食物。",
+      "photos": [
+        {
+          "file": "9221989c347c0f295caeb9.webp",
+          "thumb": "9221989c347c0f295caeb9.webp",
+          "caption": "现场全貌",
+          "width": 1185,
+          "height": 1580
+        }
+      ],
+      "labels": [
+        {
+          "file": "a1a0f5ae4fca39d17062a6.webp",
+          "caption": "现场展签"
+        }
+      ],
+      "related": [
+        "5075"
+      ]
+    },
+    {
+      "id": "5079",
+      "name": "法蒂玛之手仪仗标",
+      "source": "A",
+      "category": "3",
+      "featured": false,
+      "facts": "伊朗，卡扎尔王朝 · 18世纪末至19世纪初",
+      "material": "钢，镂空",
+      "credit": [
+        "The Hossein Afshar Collection"
+      ],
+      "note": "五根手指立在高杆上，掌心透出细密的字。五指在这里联想到穆罕默德、法蒂玛、阿里、哈桑和侯赛因五人。",
+      "photos": [
+        {
+          "file": "977cf1acd7870661e8de48.webp",
+          "thumb": "977cf1acd7870661e8de48.webp",
+          "caption": "现场全貌",
+          "width": 1185,
+          "height": 1580
+        }
+      ],
+      "labels": [
+        {
+          "file": "1b6abd1027c8701cd9797f.webp",
+          "caption": "现场展签"
+        }
+      ],
+      "related": [
+        "5031"
+      ]
+    },
+    {
+      "id": "5081",
+      "name": "柱形火炬座",
+      "source": "A",
+      "category": "3",
+      "featured": false,
+      "facts": "伊朗，萨法维王朝 · 16世纪",
+      "material": "黄铜，铸造、錾刻、填黑",
+      "credit": [
+        "The Hossein Afshar Collection"
+      ],
+      "note": "灯座从宽阔的底盘直立起来，一道道突棱将长筒隔成数层，题铭也随着圆柱转到身后。",
+      "photos": [
+        {
+          "file": "31401f904f32caff86460e.webp",
+          "thumb": "31401f904f32caff86460e.webp",
+          "caption": "现场全貌",
+          "width": 1185,
+          "height": 1580
+        }
+      ],
+      "labels": [
+        {
+          "file": "7973dd1b3c35819050e03d.webp",
+          "caption": "现场展签"
+        }
+      ],
+      "related": [
+        "4971",
+        "5041"
+      ]
+    },
+    {
+      "id": "5083",
+      "name": "阿巴斯·米尔扎与阿里沙两王子",
+      "source": "A",
+      "category": "1",
+      "featured": false,
+      "facts": "伊朗，卡扎尔王朝 · 约1800年",
+      "material": "布面油画",
+      "credit": [
+        "The Hossein Afshar Collection"
+      ],
+      "note": "左边的阿巴斯·米尔扎比弟弟大七岁，画家却给了他们几乎一样的面孔。后来兄长成为王储，先于父亲离世。1834年，弟弟曾与兄长之子争夺王位。",
+      "photos": [
+        {
+          "file": "e02620a618bc617e631050.webp",
+          "thumb": "e02620a618bc617e631050.webp",
+          "caption": "现场全貌",
+          "width": 1185,
+          "height": 1580
+        }
+      ],
+      "labels": [
+        {
+          "file": "7e895637524912fc1e187f.webp",
+          "caption": "现场展签"
+        }
+      ],
+      "related": []
+    },
+    {
+      "id": "5089",
+      "name": "莫卧儿王子像",
+      "source": "A",
+      "category": "1",
+      "featured": false,
+      "facts": "伊朗，卡扎尔王朝 · 18世纪末至19世纪初",
+      "material": "布面油画",
+      "credit": [
+        "The Hossein Afshar Collection"
+      ],
+      "note": "画作出自伊朗，画中人的身份却要从印度式头巾饰来辨认。展签推测这或许是一位理想中的王子。对照旁边的羽形宝石饰，可以想见它戴起来的样子。",
+      "photos": [
+        {
+          "file": "ef604b1f7083cdc9ffff24.webp",
+          "thumb": "ef604b1f7083cdc9ffff24.webp",
+          "caption": "现场全貌",
+          "width": 1185,
+          "height": 1580
+        }
+      ],
+      "labels": [
+        {
+          "file": "1e72717677070855b1b247.webp",
+          "caption": "现场展签"
+        }
+      ],
+      "related": [
+        "4852"
+      ]
+    },
+    {
+      "id": "5095",
+      "name": "《古兰经》书封护口三件",
+      "source": "A",
+      "category": "1",
+      "featured": false,
+      "facts": "伊朗，萨法维王朝 · 16世纪",
+      "material": "皮革、镀金纸镂花、压印",
+      "credit": [
+        "The Hossein Afshar Collection"
+      ],
+      "note": "三个护口并排，尖端的折角各不相同。把它们放回一整副书封中，正好能护住容易磨损的书口。",
+      "photos": [
+        {
+          "file": "df2cd33709f6f591a14ae0.webp",
+          "thumb": "df2cd33709f6f591a14ae0.webp",
+          "caption": "现场全貌",
+          "width": 1580,
+          "height": 1185
+        }
+      ],
+      "labels": [
+        {
+          "file": "f45853d750ed7e37e0e3a6.webp",
+          "caption": "现场展签"
+        }
+      ],
+      "related": [
+        "5049"
+      ]
+    },
+    {
+      "id": "5097",
+      "name": "蓝袍女子",
+      "source": "A",
+      "category": "1",
+      "featured": false,
+      "facts": "伊朗，或伊斯法罕，萨法维王朝 · 16世纪末至17世纪初",
+      "material": "纸本墨彩描金",
+      "credit": [
+        "The Hossein Afshar Collection"
+      ],
+      "note": "一身蓝袍把人物拉得修长。背面书法有苏丹·穆罕默德·努尔的署名，书写和绘画各有年代。",
+      "photos": [
+        {
+          "file": "b1290f1413714cd26e53d5.webp",
+          "thumb": "b1290f1413714cd26e53d5.webp",
+          "caption": "现场全貌",
+          "width": 1185,
+          "height": 1580
+        }
+      ],
+      "labels": [
+        {
+          "file": "d517076f9115ed1d3e9874.webp",
+          "caption": "现场展签"
+        }
+      ],
+      "related": []
+    },
+    {
+      "id": "5099",
+      "name": "戴格鲁吉亚帽的女子",
+      "source": "D",
+      "category": "1",
+      "featured": false,
+      "facts": "伊朗，或伊斯法罕，萨法维王朝 · 约1620年",
+      "material": "纸本墨彩描金",
+      "credit": [
+        "The Nasrin and Abolala Soudavar Collection"
+      ],
+      "note": "传为礼萨·阿巴西所绘。她一手举杯，一手整理面纱。再看她的左腿，衣料上竟有一只鸟栖在树枝上。袍上的风景与她身后的风景连在了一起。",
+      "photos": [
+        {
+          "file": "25af31fccc72566ae7d76e.webp",
+          "thumb": "25af31fccc72566ae7d76e.webp",
+          "caption": "现场全貌",
+          "width": 1185,
+          "height": 1580
+        }
+      ],
+      "labels": [
+        {
+          "file": "c8091934a517f71e243e6f.webp",
+          "caption": "现场展签"
+        }
+      ],
+      "related": [
+        "5103",
+        "4997"
+      ]
+    },
+    {
+      "id": "5101",
+      "name": "手持松开头巾的跪姿青年",
+      "source": "A",
+      "category": "1",
+      "featured": false,
+      "facts": "伊朗，或伊斯法罕，萨法维王朝 · 17世纪上半叶",
+      "material": "纸本墨彩描金",
+      "credit": [
+        "The Hossein Afshar Collection"
+      ],
+      "note": "头巾从头顶移到手中。弯起的双臂和跪坐的双腿把动作收在很小的范围内。",
+      "photos": [
+        {
+          "file": "70c6a6399717e38a0108b1.webp",
+          "thumb": "70c6a6399717e38a0108b1.webp",
+          "caption": "现场全貌",
+          "width": 1185,
+          "height": 1580
+        }
+      ],
+      "labels": [
+        {
+          "file": "75657196399e9986856d1a.webp",
+          "caption": "现场展签"
+        }
+      ],
+      "related": []
+    },
+    {
+      "id": "5103",
+      "name": "阿里·库利·贾巴达尔《欧洲女子》",
+      "source": "A",
+      "category": "1",
+      "featured": false,
+      "facts": "伊朗，加兹温，萨法维王朝 · 1674年10月",
+      "material": "纸本墨彩描金",
+      "credit": [
+        "The Hossein Afshar Collection"
+      ],
+      "note": "画上有画家署名与纪年。举杯女子取自波兰版画家耶雷米亚斯·法尔克的《秋》。画家在风景中央添了一条河，捧酒的人又让人想起波斯诗歌里的侍酒者。",
+      "photos": [
+        {
+          "file": "702bd3bc5c6e4fa71b74d1.webp",
+          "thumb": "702bd3bc5c6e4fa71b74d1.webp",
+          "caption": "现场全貌",
+          "width": 1185,
+          "height": 1580
+        }
+      ],
+      "labels": [
+        {
+          "file": "47368c6df845714951a466.webp",
+          "caption": "现场展签"
+        }
+      ],
+      "related": [
+        "4997",
+        "5099"
+      ]
+    },
+    {
+      "id": "5105",
+      "name": "马穆鲁克《古兰经》双叶",
+      "source": "M",
+      "category": "1",
+      "featured": false,
+      "facts": "埃及或叙利亚，马穆鲁克王朝 · 15世纪",
+      "material": "纸本墨彩描金",
+      "credit": [
+        "The Museum of Fine Arts, Houston",
+        "2011.604"
+      ],
+      "note": "翻到第21章《众先知》和第22章《朝觐》之间。横向的蓝金章题在大片经文间停住，页边又伸出一枚小圆饰。",
+      "photos": [
+        {
+          "file": "76cfd46e4d11a0ecf5b9ad.webp",
+          "thumb": "76cfd46e4d11a0ecf5b9ad.webp",
+          "caption": "现场全貌",
+          "width": 1580,
+          "height": 1185
+        }
+      ],
+      "labels": [
+        {
+          "file": "e8f0f9a0023114e13ad8b5.webp",
+          "caption": "现场展签"
+        }
+      ],
+      "related": []
+    },
+    {
+      "id": "5107",
+      "name": "努里署名《古兰经》",
+      "source": "M",
+      "category": "1",
+      "featured": false,
+      "facts": "伊朗，卡扎尔王朝 · 1865年1月",
+      "material": "纸本墨彩描金，彩绘描金漆封",
+      "credit": [
+        "The Museum of Fine Arts, Houston",
+        "2020.439"
+      ],
+      "note": "两页边框如镜像展开，正文只占中央一小块。抄手为 Mirza Abdullah Khan Mustawfi Nuri。展签注明由 Soudavar 夫妇捐赠，现归馆藏。",
+      "photos": [
+        {
+          "file": "20aa7e647536e5437734f3.webp",
+          "thumb": "20aa7e647536e5437734f3.webp",
+          "caption": "现场全貌",
+          "width": 1580,
+          "height": 1185
+        }
+      ],
+      "labels": [
+        {
+          "file": "a472ddbd52f5a0644c464d.webp",
+          "caption": "现场展签"
+        }
+      ],
+      "related": [
+        "4943",
+        "4941",
+        "4949",
+        "4923"
+      ]
+    },
+    {
+      "id": "5109",
+      "name": "布尔萨的法赫里书法页",
+      "source": "M",
+      "category": "1",
+      "featured": false,
+      "facts": "土耳其，奥斯曼帝国 · 16世纪末",
+      "material": "纸本墨彩描金",
+      "credit": [
+        "The Museum of Fine Arts, Houston",
+        "2017.490"
+      ],
+      "note": "从外缘涌动的金色叶纹移到中央，字行仿佛从层层不同颜色的纸面上浮出。",
+      "photos": [
+        {
+          "file": "4a960ce9f42033f03b8f3f.webp",
+          "thumb": "4a960ce9f42033f03b8f3f.webp",
+          "caption": "现场全貌",
+          "width": 1185,
+          "height": 1580
+        }
+      ],
+      "labels": [
+        {
+          "file": "fbd20a13fcb0b3796863c5.webp",
+          "caption": "现场展签"
+        }
+      ],
+      "related": []
+    },
+    {
+      "id": "5111",
+      "name": "阿卜杜勒·拉希德·戴拉米书法页",
+      "source": "A",
+      "category": "1",
+      "featured": false,
+      "facts": "印度，莫卧儿王朝 · 17世纪",
+      "material": "纸本墨彩描金",
+      "credit": [
+        "The Hossein Afshar Collection"
+      ],
+      "note": "一行行墨迹从右向左斜升，金色枝蔓填进字与字的空隙。书页保留了抄手的署名。",
+      "photos": [
+        {
+          "file": "36a923fa27046c24e82362.webp",
+          "thumb": "36a923fa27046c24e82362.webp",
+          "caption": "现场全貌",
+          "width": 1185,
+          "height": 1580
+        }
+      ],
+      "labels": [
+        {
+          "file": "93d3dc6c6977c0d813c10f.webp",
+          "caption": "现场展签"
+        }
+      ],
+      "related": []
+    },
+    {
+      "id": "5113",
+      "name": "伊斯兰历701年黄铜笔匣",
+      "source": "A",
+      "category": "3",
+      "featured": false,
+      "facts": "伊朗，伊儿汗国 · 1301年9至10月",
+      "material": "黄铜，錾刻，原嵌银",
+      "credit": [
+        "The Hossein Afshar Collection"
+      ],
+      "note": "打开长盖，内外都能看见纹饰。与另一套墨盒和笔匣并看，想象细长的芦管笔放进去会占多少地方。",
+      "photos": [
+        {
+          "file": "7507c454d188c1a619233c.webp",
+          "thumb": "7507c454d188c1a619233c.webp",
+          "caption": "现场全貌",
+          "width": 1580,
+          "height": 1185
+        }
+      ],
+      "labels": [
+        {
+          "file": "1bff8731a6c3c817c8a4c9.webp",
+          "caption": "现场展签"
+        }
+      ],
+      "related": [
+        "4981"
+      ]
+    },
+    {
+      "id": "5115",
+      "name": "内里兹书写的宗教文集",
+      "source": "M",
+      "category": "1",
+      "featured": false,
+      "facts": "伊朗，萨法维王朝 · 1721至1722年",
+      "material": "纸本墨彩描金，金色颜料、金属微粒、漆封",
+      "credit": [
+        "The Museum of Fine Arts, Houston",
+        "2012.470"
+      ],
+      "note": "书法出自艾哈迈德·内里兹。照片里书合着，只见漆面上密密的金色花枝，看不到书内的字。",
+      "photos": [
+        {
+          "file": "01c55efbc80d84adb59632.webp",
+          "thumb": "01c55efbc80d84adb59632.webp",
+          "caption": "现场全貌",
+          "width": 1580,
+          "height": 1185
+        }
+      ],
+      "labels": [
+        {
+          "file": "bea34547e785fa327c1692.webp",
+          "caption": "现场展签"
+        }
+      ],
+      "related": []
+    },
+    {
+      "id": "5117",
+      "name": "蓝字金彩浮雕砖",
+      "source": "A",
+      "category": "2",
+      "featured": false,
+      "facts": "伊朗，伊儿汗国 · 14世纪初",
+      "material": "模制石英胎，蓝彩、绿松石彩、金彩",
+      "credit": [
+        "The Hossein Afshar Collection"
+      ],
+      "note": "粗蓝字从细碎的花地上凸起。看圆孔边缘，笔画和花纹都在有意让开它。展签认为孔洞在设计之初已经留出，具体用途还没有定论。",
+      "photos": [
+        {
+          "file": "5455f4872835595bcc4155.webp",
+          "thumb": "5455f4872835595bcc4155.webp",
+          "caption": "现场全貌",
+          "width": 1580,
+          "height": 1185
+        }
+      ],
+      "labels": [
+        {
+          "file": "a0d5fcf1c212d2aece2047.webp",
+          "caption": "现场展签"
+        }
+      ],
+      "related": [
+        "5121",
+        "4909"
+      ]
+    },
+    {
+      "id": "5119",
+      "name": "《王书》诗句金彩砖",
+      "source": "A",
+      "category": "2",
+      "featured": false,
+      "facts": "伊朗，伊儿汗国 · 约1270年",
+      "material": "模制石英胎，蓝彩、绿松石彩、金彩",
+      "credit": [
+        "The Hossein Afshar Collection"
+      ],
+      "note": "三叶拱里藏着菲尔多西《王书》的诗句。展签提到其中一块写的是鲁斯塔姆与伊斯凡迪亚尔故事的开篇。诗行从纸页移上了伊儿汗王宫的墙壁。",
+      "photos": [
+        {
+          "file": "616e6a8d65f2fd42a2e84e.webp",
+          "thumb": "616e6a8d65f2fd42a2e84e.webp",
+          "caption": "现场全貌",
+          "width": 1185,
+          "height": 1580
+        }
+      ],
+      "labels": [
+        {
+          "file": "8e6355c610ae967f2363fe.webp",
+          "caption": "现场展签"
+        }
+      ],
+      "related": [
+        "5129",
+        "5131",
+        "4995"
+      ]
+    },
+    {
+      "id": "5121",
+      "name": "钴蓝铭文金彩砖",
+      "source": "A",
+      "category": "2",
+      "featured": false,
+      "facts": "伊朗，伊儿汗国 · 约1310年",
+      "material": "模制石英胎，蓝彩、绿松石彩、金彩",
+      "credit": [
+        "The Hossein Afshar Collection"
+      ],
+      "note": "蓝色大字占去砖面的大半，细小花叶从笔画的空隙中探出来。残文出自《古兰经》第48章《胜利》。",
+      "photos": [
+        {
+          "file": "e7bd9041fd9ccb9f6fb96f.webp",
+          "thumb": "e7bd9041fd9ccb9f6fb96f.webp",
+          "caption": "现场全貌",
+          "width": 1185,
+          "height": 1580
+        }
+      ],
+      "labels": [
+        {
+          "file": "b6863280cf257fd0e0b809.webp",
+          "caption": "现场展签"
+        }
+      ],
+      "related": [
+        "5117",
+        "4909"
+      ]
+    },
+    {
+      "id": "5123",
+      "name": "木雕铭文横梁",
+      "source": "M",
+      "category": "2",
+      "featured": false,
+      "facts": "伊朗，萨法维王朝 · 17世纪",
+      "material": "木雕彩绘",
+      "credit": [
+        "The Museum of Fine Arts, Houston",
+        "2022.371"
+      ],
+      "note": "一行长字从梁的一端延伸到另一端，竖画像一排细柱，底下又绕过曲折的连笔。",
+      "photos": [
+        {
+          "file": "7c6a320901b8135598c894.webp",
+          "thumb": "7c6a320901b8135598c894.webp",
+          "caption": "现场全貌",
+          "width": 1580,
+          "height": 1185
+        }
+      ],
+      "labels": [
+        {
+          "file": "da40e710f53b194e4fd334.webp",
+          "caption": "现场展签"
+        }
+      ],
+      "related": []
+    }
+  ],
+  "revisits": {
+    "4846": "从侧面补拍刻铭，避开展柜灯的白色反光。",
+    "4864": "补一张同时带有器物、底座和展签的照片，确认用途、材质与编号。",
+    "4891": "补一张从正面平视的全幅和一张织物近照。",
+    "4905": "拍全下层第9组执壶和展柜总签，核对单件归属。",
+    "4907": "补上层第6号碗的展柜总签，另拍口沿纪年。",
+    "4909": "补墙面第1号砖的整组藏家说明和两侧接缝。",
+    "4911": "补第2号执壶的展柜归属和牛首双口侧面。",
+    "4981": "俯拍笔匣全长，再拍祝铭末端的人首与兽首。",
+    "4987": "退一步把一对瓶放进同一画面，确认两件的排列。",
+    "5115": "若有翻页展出，补书内的书法。",
+    "5129": "靠近画心拍追逐和马匹，保留整张装框照。",
+    "5131": "补拍楼阁内交谈的一对人物。"
+  }
+}
