@@ -1,0 +1,26 @@
+/* Use the Water Moon notebook's existing grid, captions and map markers. */
+.thai .object-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:48px 40px}
+.thai .collection{padding-bottom:60px}
+.thai .object-card>.photo-link>img,.thai .hero-image img{object-fit:contain}
+.thai .wm-hawaii{display:flex;flex-direction:column;justify-content:center;grid-row:span 2}
+.thai .wm-dealer{margin-top:48px}
+.thai .wm-dealer>summary>span:first-child{transform:none}
+.thai .wm-dealer-body p{color:var(--ink)}
+.thai .object-grid>.object-card:last-child:nth-child(odd){grid-column:1/-1;display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:start}
+@media(max-width:950px){.thai .wm-hawaii{grid-column:1/-1;grid-row:auto}.thai .wm-hawaii svg{max-height:170px}}
+@media(max-width:650px){
+  .thai .object-grid{grid-template-columns:1fr;gap:35px}
+  .thai .object-grid>.object-card:last-child:nth-child(odd){display:block}
+  .thai .collection{padding-bottom:35px}
+  .thai .site-header nav{flex-wrap:wrap;gap:5px 12px}
+  .thai .hero h1{font-size:clamp(32px,9vw,48px)}
+  .thai .collection-heading h2{font-size:26px}
+}
+@media(max-width:950px){
+  .thai .wm-north-america svg{min-width:0}
+}
+@media(max-width:650px){
+  .thai .wm-north-america .wm-markers text{font-size:22px}
+  .thai .site-header nav a{display:inline}
+  .thai .site-header nav{justify-content:flex-end}
+}

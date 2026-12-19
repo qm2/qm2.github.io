@@ -207,5 +207,8 @@ from build_paintings import frame as painting_frame
 from build_indian_textiles import build as build_indian_textiles
 build_indian_textiles(painting_frame)
 
+from build_thai_buddhist_art import build as build_thai_buddhist_art
+build_thai_buddhist_art()
+
 from build_sitemap import build as build_sitemap
 build_sitemap()

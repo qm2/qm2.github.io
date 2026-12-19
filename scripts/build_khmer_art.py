@@ -79,6 +79,8 @@ def build():
   keys=re.findall(r'\[\[(S\d+)\]\]',json.dumps(a,ensure_ascii=False));b+=refs(keys)
   region='angkor' if a['map_site'] in ['west-mebon','bayon','preah-khan-angkor'] else 'southeast'
   b+='<nav class="ka-links"><a href="'+URL+'atlas/?view=origins&amp;region='+region+'&amp;site='+a['map_site']+'#map">在地图中看相关地点与作品</a><a href="'+URL+'#readings">回到五组细读</a></nav>'
+  if a['id']=='early-bronzes':
+   b+='<nav class="ka-links"><a href="/museum-notes/thai-buddhist-art/#bronzes">泰国佛教艺术 · 与同时期的陀罗钵地佛像并看 →</a></nav>'
   write(a['id'],a['title'],b,a['hero'])
  # All records get durable details, rather than expanding 118 files into independent works.
  for w in works:
