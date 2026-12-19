@@ -1,1056 +1,153 @@
 {
   "mode": "publish",
-  "batch_id": "0dce624583d24d80bde770bd5ac798e3",
+  "batch_id": "7818bea3e4024683bebc366b1daf72f5",
   "images": [
     {
-      "key": "museum-notes/islamic-art/images/c8e672088e1bba81d8a569.webp",
-      "size": 192726,
-      "sha256": "c8e672088e1bba81d8a56926442be2a7592666625e2a74e9a5bb4482dce8dff0",
+      "key": "museum-notes/thai-buddhist-art/images/cma-1969-56-720.webp",
+      "size": 106368,
+      "sha256": "4a01dbc5948803768af86c7d62efd2bca037258a76ebf7ca3b2cc8f153e6a316",
       "content_type": "image/webp",
-      "blob": "8d6938d07aa88f725ef59692d9f3212e65e3cec5"
+      "blob": "aaa6ca5b496a6fdcff5ad0d59c311e22d6fa7fa4"
     },
     {
-      "key": "museum-notes/islamic-art/images/707791968f3f5575157040.webp",
-      "size": 167420,
-      "sha256": "707791968f3f557515704080dc6f9e2617ab72259ca26428623b0b1b52a22391",
+      "key": "museum-notes/thai-buddhist-art/images/cma-1969-56-label.webp",
+      "size": 201844,
+      "sha256": "5fb905864261d8c713167c386d8896f0068b61ed9ea7dd46dc9f2581b8b1f39f",
       "content_type": "image/webp",
-      "blob": "fa71965cd40dfdf2dd048ff1216534e5098a2896"
+      "blob": "bc8db01ea3d989eb73dcbffc17c0ec1bf17ba48f"
     },
     {
-      "key": "museum-notes/islamic-art/images/7cb126b0f58d5bccf87c79.webp",
-      "size": 185846,
-      "sha256": "7cb126b0f58d5bccf87c798894dd7c28dd83537b1567f38b97392503ea3fe32e",
+      "key": "museum-notes/thai-buddhist-art/images/cma-1969-56.webp",
+      "size": 336948,
+      "sha256": "af04d2417898b0dfcae6d81f59275d88c68f25a7becde7e45c37afe7d9cb7122",
       "content_type": "image/webp",
-      "blob": "8b2bb7e929bc519bb5ce1c64819c3bef7ff8cc75"
+      "blob": "69760be395e88341d9eea4a1093455a8b8dd0c4c"
     },
     {
-      "key": "museum-notes/islamic-art/images/90af9007789dfb9e6618b7.webp",
-      "size": 157338,
-      "sha256": "90af9007789dfb9e6618b74849080ccab5b9d2ced9b331c221807961ee8ab4f0",
+      "key": "museum-notes/thai-buddhist-art/images/cma-1989-49-720.webp",
+      "size": 175048,
+      "sha256": "515a546550e01a9b1a6b388f8bd942541f19a9bfd5103352e3eea34f1827c906",
       "content_type": "image/webp",
-      "blob": "1f75eeb3e85435042404439e8dd922b642360155"
+      "blob": "3e836f2c14b004fe5249d2f8dd4cfd4033d7d6fc"
     },
     {
-      "key": "museum-notes/islamic-art/images/f7aad54ef55fb99f5132fe.webp",
-      "size": 196434,
-      "sha256": "f7aad54ef55fb99f5132fe468163a3c724a31d2f82950d1808d8c2494b9843fb",
-      "content_type": "image/webp",
-      "blob": "fd4fa1d6fc25c4ba96e3ca0f7c15c5147355c5fd"
-    },
-    {
-      "key": "museum-notes/islamic-art/images/30acb19247ca555116f4f9.webp",
-      "size": 32628,
-      "sha256": "30acb19247ca555116f4f9d8417beea0138fef191f6d18cf8f2b9ddd735eacb1",
-      "content_type": "image/webp",
-      "blob": "a8b51c403246405624cc95f6e27db2cc30ee17f2"
-    },
-    {
-      "key": "museum-notes/islamic-art/images/656a960c913c61a586faff.webp",
-      "size": 154638,
-      "sha256": "656a960c913c61a586faff250a7558776defac927d9f60b99668e067283e22f8",
-      "content_type": "image/webp",
-      "blob": "16d65a76474f2674c9639ea87e83984b5c8ec0d1"
-    },
-    {
-      "key": "museum-notes/islamic-art/images/d2fe476ae4f53a9139e7bc.webp",
-      "size": 201210,
-      "sha256": "d2fe476ae4f53a9139e7bc1876dfe718d4b2f542b4407094c8b38d551fc3e22a",
-      "content_type": "image/webp",
-      "blob": "203c30c3aceca9921825f49a6ed95aa8912a621c"
-    },
-    {
-      "key": "museum-notes/islamic-art/images/620deac356165e4cf30ac5.webp",
-      "size": 124384,
-      "sha256": "620deac356165e4cf30ac577a7723e89d3e3225fe34d7df657ad5d4177958f4c",
-      "content_type": "image/webp",
-      "blob": "2a077ca0f12f205de7786cfc048300b8e81fa315"
-    },
-    {
-      "key": "museum-notes/islamic-art/images/4906573576b5ea0fc348c4.webp",
-      "size": 192370,
-      "sha256": "4906573576b5ea0fc348c4b18aeda2113ae6a6e12a3183b6be84530e35fb46cf",
-      "content_type": "image/webp",
-      "blob": "375db01808e67377c6b004588862b539f4309c6d"
-    },
-    {
-      "key": "museum-notes/islamic-art/images/287c95eb8e84d545dcfaca.webp",
-      "size": 146658,
-      "sha256": "287c95eb8e84d545dcfacae90f83cdaf4f144d1c07ea57275403f1fe83ac21b4",
-      "content_type": "image/webp",
-      "blob": "a62e3c091449b30d67f9a3f845737f5a80118107"
-    },
-    {
-      "key": "museum-notes/islamic-art/images/fc5313c60038bff475dd78.webp",
-      "size": 53680,
-      "sha256": "fc5313c60038bff475dd78e267d669ecf7087990e576a80a5145768709fc6329",
-      "content_type": "image/webp",
-      "blob": "2f8c57ccba1ca069823b127eb1511e34d87f8cb7"
-    },
-    {
-      "key": "museum-notes/islamic-art/images/ac3ed59c140515842481aa.webp",
-      "size": 165336,
-      "sha256": "ac3ed59c140515842481aaddfc7fd3ab78b42516e79b65c7bf783c7466af8ebf",
-      "content_type": "image/webp",
-      "blob": "29c028eebc20ea8de7ea460e4a3db0f18d26ce4e"
-    },
-    {
-      "key": "museum-notes/islamic-art/images/b069d484266f33b06b20b2.webp",
-      "size": 151598,
-      "sha256": "b069d484266f33b06b20b276534dd8745698816db379cd29eb6ffcbbcf9a4e7b",
-      "content_type": "image/webp",
-      "blob": "0d680b9210e6fc4c3d79f29603e3febeba9db04b"
-    },
-    {
-      "key": "museum-notes/islamic-art/images/23428c8a3443a2c25a9044.webp",
-      "size": 305284,
-      "sha256": "23428c8a3443a2c25a90441a406ec9cc8a05f0196eca7b1b2dacfdf5e19b9f89",
-      "content_type": "image/webp",
-      "blob": "b4661af68db4f3a9ca696fe20dc1a25e63122a6b"
-    },
-    {
-      "key": "museum-notes/islamic-art/images/4ca42a2b2b718639d9feb9.webp",
-      "size": 155960,
-      "sha256": "4ca42a2b2b718639d9feb9b4ad082985f8aced1fc8b1bdf9758ba99bfea97419",
-      "content_type": "image/webp",
-      "blob": "41e934fa342a3b4d7c09a9ce9923bfdd49fba5c6"
-    },
-    {
-      "key": "museum-notes/islamic-art/images/a6df4492eb8840bef0d178.webp",
-      "size": 65932,
-      "sha256": "a6df4492eb8840bef0d178a8b0c3b0ccff41aa802f488d28245ca87a2b010987",
-      "content_type": "image/webp",
-      "blob": "528c7db0d9f024a3ad4e5481cf75e4949fcb4a6f"
-    },
-    {
-      "key": "museum-notes/islamic-art/images/0bdfbb28429db96aa256a9.webp",
-      "size": 94812,
-      "sha256": "0bdfbb28429db96aa256a91b181eda0e1691374d496dade57752b2e350dc2d03",
-      "content_type": "image/webp",
-      "blob": "44f7935b1d8fcba6b6a6c574cca3caba6b612357"
-    },
-    {
-      "key": "museum-notes/islamic-art/images/4f1f8c2452e75835a5f75b.webp",
-      "size": 608052,
-      "sha256": "4f1f8c2452e75835a5f75bb56cdeb87ea70e7e4521384c56fa62f8a25faf84ef",
-      "content_type": "image/webp",
-      "blob": "da5363f4e0244343c626d916ea3c21dd8ba29f0c"
-    },
-    {
-      "key": "museum-notes/islamic-art/images/171bddc8c4762b2fa36e9c.webp",
-      "size": 210202,
-      "sha256": "171bddc8c4762b2fa36e9c357d23db04e84fc75302f9add95f5441f3eb6e87ef",
-      "content_type": "image/webp",
-      "blob": "3025bbdbd17c615920bc8790d68edff3dc31f6ce"
-    },
-    {
-      "key": "museum-notes/islamic-art/images/73e8b0b308189cb4ec8cf8.webp",
-      "size": 604854,
-      "sha256": "73e8b0b308189cb4ec8cf8cd527f069d2fbc75677079f1719eec8b67c8eb238d",
-      "content_type": "image/webp",
-      "blob": "7ced8b862bad1cf8d19c7fcf4f85160ac31b0e63"
-    },
-    {
-      "key": "museum-notes/islamic-art/images/c8fac13c1f035f64183538.webp",
-      "size": 657220,
-      "sha256": "c8fac13c1f035f64183538692e95db7d543222b989dbdbb875efa74598d16e69",
-      "content_type": "image/webp",
-      "blob": "526fe12da07af25fb70ab5344b11a5830a2aa14b"
-    },
-    {
-      "key": "museum-notes/islamic-art/images/d5c72c18dcb1d5688d9962.webp",
-      "size": 663642,
-      "sha256": "d5c72c18dcb1d5688d99623079eeed17f9860f8ad053bd9e302098e097525600",
-      "content_type": "image/webp",
-      "blob": "c36fec24d93119f1232210857d09ca6ee953294b"
-    },
-    {
-      "key": "museum-notes/islamic-art/images/e2ab6bf10195f52adf7be3.webp",
-      "size": 602010,
-      "sha256": "e2ab6bf10195f52adf7be31c2bf5b2ba81d0c22815939504f362dac974a5a07f",
-      "content_type": "image/webp",
-      "blob": "2aae8632b1f0d3c205c54da1a50066ce753f04a9"
-    },
-    {
-      "key": "museum-notes/islamic-art/images/ea0c02e497a703c7b23319.webp",
-      "size": 684046,
-      "sha256": "ea0c02e497a703c7b23319d206298ca4d1f73724530de8fe15b91ecae5951ff5",
-      "content_type": "image/webp",
-      "blob": "291f0cd109cee58c1c5695a070a042ac0a788201"
-    },
-    {
-      "key": "museum-notes/islamic-art/images/560d97d23ee2585403b7e7.webp",
-      "size": 701022,
-      "sha256": "560d97d23ee2585403b7e7c0892f5c38735de02aa4ec24756be962ba9ddb919e",
-      "content_type": "image/webp",
-      "blob": "c26a7287519f8aaf869eddb7ad61a2ac7c54a54b"
-    },
-    {
-      "key": "museum-notes/islamic-art/images/68da5577c04be590a7e320.webp",
-      "size": 141080,
-      "sha256": "68da5577c04be590a7e320c1ea38b492df942ea4855af08e27aede1cdec2ae9f",
-      "content_type": "image/webp",
-      "blob": "445bbc75e4b07583be84ed776cfcf4ec86618a92"
-    },
-    {
-      "key": "museum-notes/islamic-art/images/cfa480d9a8ffa14ee97891.webp",
-      "size": 336770,
-      "sha256": "cfa480d9a8ffa14ee97891a8d65d21f62feed399b4d98587db1b837f3a03d5ea",
-      "content_type": "image/webp",
-      "blob": "2ceada855dafc5125209c4642cd9cc8e27ec9fe8"
-    },
-    {
-      "key": "museum-notes/islamic-art/images/120af159e798e406692b7b.webp",
-      "size": 524086,
-      "sha256": "120af159e798e406692b7bc464cb4872743970a02b622d040e28bf894e6c1277",
-      "content_type": "image/webp",
-      "blob": "5243381ec9bc45f5544deec3bb5667ff9564a553"
-    },
-    {
-      "key": "museum-notes/islamic-art/images/2f03f8e24875bb7e62208c.webp",
-      "size": 664450,
-      "sha256": "2f03f8e24875bb7e62208cd94e9129999b199e1a6e07d7974cfdb3bf8ac3be8d",
-      "content_type": "image/webp",
-      "blob": "e8dbe8b7c67fa8053d83a540004fc0455b8ab28c"
-    },
-    {
-      "key": "museum-notes/islamic-art/images/9243995087b54b0ea40fd1.webp",
-      "size": 148916,
-      "sha256": "9243995087b54b0ea40fd1f578910a9204bcca8d4638bb4341871f7ceec122b2",
-      "content_type": "image/webp",
-      "blob": "e02f215be3d824f63a910938ad73502e05ee3ec7"
-    },
-    {
-      "key": "museum-notes/islamic-art/images/2d1123a6ce3287bef2619e.webp",
-      "size": 64800,
-      "sha256": "2d1123a6ce3287bef2619eefbae67de494c810ec54c743a7dca69f32e505bcfa",
-      "content_type": "image/webp",
-      "blob": "478e6a5b5f821d78d55075d3cd005fa2a756e74e"
-    },
-    {
-      "key": "museum-notes/islamic-art/images/958a64512346443da52001.webp",
-      "size": 62054,
-      "sha256": "958a64512346443da520013ffefa9883f76afee42e7bc9f7cb5d4e45552e4045",
-      "content_type": "image/webp",
-      "blob": "723268e0b7d5faf7a978e6c00aaecacc4b8be506"
-    },
-    {
-      "key": "museum-notes/islamic-art/images/0522ba4dd3189cae194d42.webp",
-      "size": 51718,
-      "sha256": "0522ba4dd3189cae194d4256ed76a7702b4e154fd43502fabff225c0105bf1ae",
-      "content_type": "image/webp",
-      "blob": "c006c413d51dffcb42a168a0233e67b7592bc730"
-    },
-    {
-      "key": "museum-notes/islamic-art/images/c66f1d6d9bc9e78526159c.webp",
-      "size": 464308,
-      "sha256": "c66f1d6d9bc9e78526159c38b610f4edf5d91ac9cb51355dda5b025a2c1c4205",
-      "content_type": "image/webp",
-      "blob": "e5316ca2394ed5dff037299d068dff52c2334876"
-    },
-    {
-      "key": "museum-notes/islamic-art/images/40711551153c79670308da.webp",
-      "size": 119894,
-      "sha256": "40711551153c79670308da6d358da94f49d98784017b365bf0594c2bb0a424dd",
-      "content_type": "image/webp",
-      "blob": "dc7bc40269d9300f970244c5738c8c3b4d2dfb1e"
-    },
-    {
-      "key": "museum-notes/islamic-art/images/0bd4555c8aebccb145e3d2.webp",
-      "size": 131682,
-      "sha256": "0bd4555c8aebccb145e3d2269430eb649e0ebebd76445c0f6764c953b471fede",
-      "content_type": "image/webp",
-      "blob": "9b73f8f437f7a7af03eb9cda6caa291769d63c93"
-    },
-    {
-      "key": "museum-notes/islamic-art/images/8f1a5ac5ba383506b1c42e.webp",
-      "size": 409152,
-      "sha256": "8f1a5ac5ba383506b1c42e202abd531e802d9edbb3873bc5b1a6907c9d28e40d",
-      "content_type": "image/webp",
-      "blob": "628f9f6f758209ad3520dd192a3ed50540a3fc03"
-    },
-    {
-      "key": "museum-notes/islamic-art/images/586eddbdd7fd712f79d718.webp",
-      "size": 217168,
-      "sha256": "586eddbdd7fd712f79d7180aa29d74841a7e46221422a28236855cf621a4437c",
-      "content_type": "image/webp",
-      "blob": "68e90f8e4208e61fcdb56558ad22e4e49b676bb9"
-    },
-    {
-      "key": "museum-notes/islamic-art/images/7cd23dca668c272891c21e.webp",
-      "size": 167626,
-      "sha256": "7cd23dca668c272891c21ece4dcd41e4d84e8ba031238794ad021beedd9bc7b2",
-      "content_type": "image/webp",
-      "blob": "772ac9c270dc078310e0dcf048ae03844467bdcd"
-    },
-    {
-      "key": "museum-notes/islamic-art/images/e9f58d2c2c89c3d60b5588.webp",
-      "size": 203114,
-      "sha256": "e9f58d2c2c89c3d60b5588fd326b9b25973fa47671fb66979e185caee810c1cb",
-      "content_type": "image/webp",
-      "blob": "52c78d44ddfc0ef7c4109d687479a303d7561ab4"
-    },
-    {
-      "key": "museum-notes/islamic-art/images/0fc688d66909cddc7e82dd.webp",
-      "size": 174596,
-      "sha256": "0fc688d66909cddc7e82ddd692db6c25033dab9a3f38277fd2f5326aba00c3fa",
-      "content_type": "image/webp",
-      "blob": "010dd48bdc858c49c2c94c7662ce6ae901c1a96f"
-    },
-    {
-      "key": "museum-notes/islamic-art/images/6bbeb342d5b4e05c6283ca.webp",
-      "size": 124076,
-      "sha256": "6bbeb342d5b4e05c6283ca04ce604c2b83ceb1abc8aaaff3af68ab30f53be605",
-      "content_type": "image/webp",
-      "blob": "8425f0dca2fdc51dbb4282d033b215a9f243fee8"
-    },
-    {
-      "key": "museum-notes/islamic-art/images/034913321aea54f8c1215d.webp",
-      "size": 193308,
-      "sha256": "034913321aea54f8c1215dac758021e0b6bf458f9533d394410375b5e562a5f9",
-      "content_type": "image/webp",
-      "blob": "e2484db27e1b3f2e6357c9b09199ab36e4585c6b"
-    },
-    {
-      "key": "museum-notes/islamic-art/images/73a6713f637016d8ad194c.webp",
-      "size": 191782,
-      "sha256": "73a6713f637016d8ad194cdcc781f9c5346f7474dc9c2281640badebcbfa44d3",
-      "content_type": "image/webp",
-      "blob": "837e6572e46156e168e720179dd5e68c5302d1ba"
-    },
-    {
-      "key": "museum-notes/islamic-art/images/90187a73c4f9e1855d5031.webp",
-      "size": 46256,
-      "sha256": "90187a73c4f9e1855d5031705e7aee4f8644369c6f1fdfa977254dba68879e48",
-      "content_type": "image/webp",
-      "blob": "33b6da7d895c41736196df203e74b13ae7d92756"
-    },
-    {
-      "key": "museum-notes/islamic-art/images/4034d7d0fd46b24dba0bff.webp",
-      "size": 216824,
-      "sha256": "4034d7d0fd46b24dba0bffccaa263ef34a88f76139339acfc30cecfbcd2249f8",
-      "content_type": "image/webp",
-      "blob": "239a44b4b4019a5698f26ef3c7ed9e4b3850661f"
-    },
-    {
-      "key": "museum-notes/islamic-art/images/d23db2132c7f0c556f5acd.webp",
-      "size": 129116,
-      "sha256": "d23db2132c7f0c556f5acdda3c45b89965a8ce2f855f69f16b74dc704dc52c88",
-      "content_type": "image/webp",
-      "blob": "b2a309baa17e53c2cc2757f1b43d5091de8b7497"
-    },
-    {
-      "key": "museum-notes/islamic-art/images/b04e4fed249beb5bebffa2.webp",
-      "size": 66424,
-      "sha256": "b04e4fed249beb5bebffa230ddc8538715fdd1159ab6bce178b33f5e86431f49",
-      "content_type": "image/webp",
-      "blob": "7af12a0122b32c5924b2778e0ecbb0286fbcc8e8"
-    },
-    {
-      "key": "museum-notes/islamic-art/images/25f8978da9adf61e2367b6.webp",
-      "size": 101364,
-      "sha256": "25f8978da9adf61e2367b69e52e08868b2d48455adbbb92801f0a36c06fe52e1",
-      "content_type": "image/webp",
-      "blob": "babde6e8477e2ad30fb5f665fb5abf546ae880f6"
-    },
-    {
-      "key": "museum-notes/islamic-art/images/cc52174ebbcb3cf8ac27de.webp",
-      "size": 95344,
-      "sha256": "cc52174ebbcb3cf8ac27de15685590f49cf781a2ffc6ff69e5e4b08a3c55fcce",
-      "content_type": "image/webp",
-      "blob": "6b936fa6ed948c4aae86d647248ae4aadd0e9b7d"
-    },
-    {
-      "key": "museum-notes/islamic-art/images/de716859c971e518550fab.webp",
-      "size": 86444,
-      "sha256": "de716859c971e518550fab168c2d02a0aeb0c70077185c32a7fc72981ba63806",
-      "content_type": "image/webp",
-      "blob": "a3930d41e4d29dd1ea5948ff3802af8eeaa0ba1c"
-    },
-    {
-      "key": "museum-notes/islamic-art/images/33ae48bbc756afc04215ed.webp",
-      "size": 153274,
-      "sha256": "33ae48bbc756afc04215ed6eb5ed80032b41a9999c0c09cf0b24fa90dbff09cd",
-      "content_type": "image/webp",
-      "blob": "e14f5a1e0908140701f9e13e716bd0903a5798a1"
-    },
-    {
-      "key": "museum-notes/islamic-art/images/4cce3e901662a3f640be29.webp",
-      "size": 112594,
-      "sha256": "4cce3e901662a3f640be29084aef0bf1e68e3b7f3c295986b31a6d7ae366dd94",
-      "content_type": "image/webp",
-      "blob": "06e03677798b0a8811c01cffc9c0d765a3757fab"
-    },
-    {
-      "key": "museum-notes/islamic-art/images/a97e3044767c152e3838a3.webp",
-      "size": 238798,
-      "sha256": "a97e3044767c152e3838a392820c3e0d4f38974e98180e0769e12299bc6a0e2d",
-      "content_type": "image/webp",
-      "blob": "f9e598e5e1f7b74b1528c60d0d47a967adbf4979"
-    },
-    {
-      "key": "museum-notes/islamic-art/images/3361e832e852d74e16a175.webp",
-      "size": 141926,
-      "sha256": "3361e832e852d74e16a1759836044630459fb38ac907c389745862c0be7d7d81",
-      "content_type": "image/webp",
-      "blob": "bc9f1f791faa52e037435758ba597935c9ddd6fb"
-    },
-    {
-      "key": "museum-notes/islamic-art/images/2435e45874c645f6463c3a.webp",
-      "size": 148194,
-      "sha256": "2435e45874c645f6463c3a997b1d94352cc3ee6a5ca6f81672e246d8732bd862",
-      "content_type": "image/webp",
-      "blob": "80f0593cbbed739eb7a1b0388369dd9abf4aec71"
-    },
-    {
-      "key": "museum-notes/islamic-art/images/6d317dbc85342f1b4c14e0.webp",
-      "size": 112992,
-      "sha256": "6d317dbc85342f1b4c14e069653272f1c66cba6db64bd2c949cc4a1eb51f7bd1",
-      "content_type": "image/webp",
-      "blob": "8d640a749b0db471e5c7a72fb227da4b2e84f556"
-    },
-    {
-      "key": "museum-notes/islamic-art/images/2c98ba492edd50f059292a.webp",
-      "size": 113632,
-      "sha256": "2c98ba492edd50f059292ad429d2354b7f232825b9e6a9c34e17e781d0abba9f",
-      "content_type": "image/webp",
-      "blob": "ec3d266b5b8899bed6848bdb03dc4a523836ad2c"
-    },
-    {
-      "key": "museum-notes/islamic-art/images/f98898dac69e82e8083bf6.webp",
-      "size": 93150,
-      "sha256": "f98898dac69e82e8083bf6359afeb5a74c1930d82f9722d496b0435873d88770",
-      "content_type": "image/webp",
-      "blob": "48eeb3e959b30ada714a511e18ba879f5473c465"
-    },
-    {
-      "key": "museum-notes/islamic-art/images/390c2a9cb655123645b3e8.webp",
-      "size": 62070,
-      "sha256": "390c2a9cb655123645b3e8f2e03a8c77a482c1dc144d0cfb4dfc00bb030f0cb8",
-      "content_type": "image/webp",
-      "blob": "577369b4af8b36e21729aac045b737dd4427c28a"
-    },
-    {
-      "key": "museum-notes/islamic-art/images/d37a3c6da905d60adb3a95.webp",
-      "size": 109478,
-      "sha256": "d37a3c6da905d60adb3a95494f2cc430535339ff90c79b6a6e146ad9121740f0",
-      "content_type": "image/webp",
-      "blob": "0f634628c3fe8ad9e513e4b67e5a78a99bbc082e"
-    },
-    {
-      "key": "museum-notes/islamic-art/images/20e3c9d654923b47d91f4e.webp",
-      "size": 92784,
-      "sha256": "20e3c9d654923b47d91f4e56e0d873a84a46fa90fc038f0cab719f8b7ae7e423",
-      "content_type": "image/webp",
-      "blob": "37b5e7a28fca96b89b140d9e8ddf72d648c426eb"
-    },
-    {
-      "key": "museum-notes/islamic-art/images/8dd9711d8bf31e5b82d866.webp",
-      "size": 142296,
-      "sha256": "8dd9711d8bf31e5b82d8665898c05ccaa1dfd886db5a9fa36a65577d4d0dbe13",
-      "content_type": "image/webp",
-      "blob": "1b76bf4609368aa4374af3b0ab0f10b3a6d98402"
-    },
-    {
-      "key": "museum-notes/islamic-art/images/c2d137492723814bfcf0cb.webp",
-      "size": 55506,
-      "sha256": "c2d137492723814bfcf0cb1ab1ea6cb3d1895f3d36b98ee35d148440806e0b81",
-      "content_type": "image/webp",
-      "blob": "a8792df3ec002af3173425998e4666c24a64c26d"
-    },
-    {
-      "key": "museum-notes/islamic-art/images/f07fb7dc8860a8a1affd74.webp",
-      "size": 134076,
-      "sha256": "f07fb7dc8860a8a1affd7432930ef44fbcd28254f4cbc996f0cde205bd653881",
-      "content_type": "image/webp",
-      "blob": "0ea9412fb5a356c3ce3c3afccc600b06a7170a4a"
-    },
-    {
-      "key": "museum-notes/islamic-art/images/678eb2453a7ed2e92534fa.webp",
-      "size": 239536,
-      "sha256": "678eb2453a7ed2e92534faf39528b445d6994d256c38346f8977e532212b907c",
-      "content_type": "image/webp",
-      "blob": "ffc0b7a8518cb60886bbf1c90d02decd31259d3f"
-    },
-    {
-      "key": "museum-notes/islamic-art/images/be9df88e718b03bf038ba5.webp",
-      "size": 111276,
-      "sha256": "be9df88e718b03bf038ba556b9f5ed1644a114a6068f3bcfcfb05e1fae95d317",
-      "content_type": "image/webp",
-      "blob": "49b0832f89e88fad302d1952df9cffd6d479af7d"
-    },
-    {
-      "key": "museum-notes/islamic-art/images/f74b54e9079176fdccae7d.webp",
-      "size": 98760,
-      "sha256": "f74b54e9079176fdccae7def8c493c4f95728656d433d07d25034b0da7750930",
-      "content_type": "image/webp",
-      "blob": "280626e470058d0e9e30bd6d218afa8b42657a77"
-    },
-    {
-      "key": "museum-notes/islamic-art/images/a4eff646e37da5e6ef1e7f.webp",
-      "size": 116900,
-      "sha256": "a4eff646e37da5e6ef1e7fd9e712584bf0a84c3a27804d80a1bd2546e8a00bc8",
-      "content_type": "image/webp",
-      "blob": "862a4a538f058b8987af0a3b30dbcd18a6be5e48"
-    },
-    {
-      "key": "museum-notes/islamic-art/images/bae30b1b70a7428fc475f4.webp",
-      "size": 134964,
-      "sha256": "bae30b1b70a7428fc475f4c71f3b63dbaf03c925450884b1db77918ad7211c4d",
-      "content_type": "image/webp",
-      "blob": "5c7cf928b81f15e770269a82ca7ae5ae51af9f0d"
-    },
-    {
-      "key": "museum-notes/islamic-art/images/69a39ae97438add33caaf7.webp",
-      "size": 149942,
-      "sha256": "69a39ae97438add33caaf7af01beb19d534e98d86e35f9ffdc792869bd6f8ddf",
-      "content_type": "image/webp",
-      "blob": "8f6db550b795a1a899f67bd31a368973c263c5b3"
-    },
-    {
-      "key": "museum-notes/islamic-art/images/0d418292e2175a2bf89128.webp",
-      "size": 170180,
-      "sha256": "0d418292e2175a2bf891283764ee8169082256d973916c027c487339cab308f0",
-      "content_type": "image/webp",
-      "blob": "35ae3059a5a2f9d5d111e99398af21969794a809"
-    },
-    {
-      "key": "museum-notes/islamic-art/images/1d5081297d45aac320d955.webp",
-      "size": 90316,
-      "sha256": "1d5081297d45aac320d955e3e7a3408279bb2fec0514122cdd8317de5949dfb8",
-      "content_type": "image/webp",
-      "blob": "81545686d61c4525c4f124364d1c0c2831c1a621"
-    },
-    {
-      "key": "museum-notes/islamic-art/images/6de0e8f7401c0ebc157b0f.webp",
-      "size": 204978,
-      "sha256": "6de0e8f7401c0ebc157b0f031fc1be6e53ca22ed73bb8a74b309968f7eeb3bf4",
-      "content_type": "image/webp",
-      "blob": "29cde0e1c6de31f70c01e720f44fee9386dbb252"
-    },
-    {
-      "key": "museum-notes/islamic-art/images/15b2373f6f35fa0ef0d08f.webp",
-      "size": 105288,
-      "sha256": "15b2373f6f35fa0ef0d08f1f6f676014ce71028cfc5419a44fac2b5fd7f59beb",
-      "content_type": "image/webp",
-      "blob": "851dff6d1d4dd20a6a62f586da35d232e658650b"
-    },
-    {
-      "key": "museum-notes/islamic-art/images/49ab150f75cca6fb353379.webp",
-      "size": 83064,
-      "sha256": "49ab150f75cca6fb353379eba31fc916bb50f2ce4cd0bd5981daead8f12d5869",
-      "content_type": "image/webp",
-      "blob": "a21e08f3d16ae5329670439621161de319ce03fb"
-    },
-    {
-      "key": "museum-notes/islamic-art/images/ea641cd339b89cb5787c58.webp",
-      "size": 201014,
-      "sha256": "ea641cd339b89cb5787c58dc94f1e9877a4a9bd802f65d111e31f6ab8fd9b539",
-      "content_type": "image/webp",
-      "blob": "c270662fe3de3900020145e7302ffbe78f2767db"
-    },
-    {
-      "key": "museum-notes/islamic-art/images/a341406ffa421da4248723.webp",
-      "size": 192428,
-      "sha256": "a341406ffa421da4248723a05a1c45b667241bae6a7a62a5e71aa784ac38ef90",
-      "content_type": "image/webp",
-      "blob": "f4c91d0621c3e1346d6ea5547c5755d8ad8d1ead"
-    },
-    {
-      "key": "museum-notes/islamic-art/images/a5a47f825d799fa80579b5.webp",
-      "size": 128438,
-      "sha256": "a5a47f825d799fa80579b5ede4496767b4fbcc6788cfb05c06bc17b682e4f52f",
-      "content_type": "image/webp",
-      "blob": "c17a7a724e39c661788e2e43bdf4d8ffcff2a9a4"
-    },
-    {
-      "key": "museum-notes/islamic-art/images/3c338cc0993fb6fb33b7ed.webp",
-      "size": 220780,
-      "sha256": "3c338cc0993fb6fb33b7ed588ef39a6e772a72aba14a468395c30954a729875f",
-      "content_type": "image/webp",
-      "blob": "4b92e23c8f20206e7f293dd9d1c50db699eb1dd5"
-    },
-    {
-      "key": "museum-notes/islamic-art/images/900cff599f9d9fc92a2efd.webp",
-      "size": 121864,
-      "sha256": "900cff599f9d9fc92a2efd97475f9d70622191d76b0be088871890c1fec5df94",
-      "content_type": "image/webp",
-      "blob": "8bc3970d7806a025843a7b183b9a48afd639def4"
-    },
-    {
-      "key": "museum-notes/islamic-art/images/feb2caa7e93d6bbfe5f824.webp",
-      "size": 63542,
-      "sha256": "feb2caa7e93d6bbfe5f8247e646c00f025c3ec83649b117c8e81726d6005ec6f",
-      "content_type": "image/webp",
-      "blob": "c8e3d2e2617ca854885effe2a7c40ca61535bc81"
-    },
-    {
-      "key": "museum-notes/islamic-art/images/220b0c9e530f90393d96a2.webp",
-      "size": 255818,
-      "sha256": "220b0c9e530f90393d96a2340ab439325675d1dbcf03446275f316f7520d90e8",
-      "content_type": "image/webp",
-      "blob": "799a1918f09adfdf527e9f530141415351055095"
-    },
-    {
-      "key": "museum-notes/islamic-art/images/6a0157fbe3b1871599f644.webp",
-      "size": 193696,
-      "sha256": "6a0157fbe3b1871599f6444b030a6e607c4609c7a15e021e2b72477fcd2ea48c",
-      "content_type": "image/webp",
-      "blob": "c7d78f7292ff03ca295236ca9e486a55a4aa52f3"
-    },
-    {
-      "key": "museum-notes/islamic-art/images/4ee34d54475bd02c90f8a8.webp",
-      "size": 143874,
-      "sha256": "4ee34d54475bd02c90f8a8952aa589ba3ec50044ab082f7c94fb01dc61833df4",
-      "content_type": "image/webp",
-      "blob": "ba2437fa0f45c368f3b75a4afc0b5ca59cd7f5ce"
-    },
-    {
-      "key": "museum-notes/islamic-art/images/19087aaf1d969189ba89fd.webp",
-      "size": 268470,
-      "sha256": "19087aaf1d969189ba89fd31f918f71c385836e7ace46d1239d051992f867cbb",
-      "content_type": "image/webp",
-      "blob": "087d951aa82fabd45e0254913d4d37f53b288ea9"
-    },
-    {
-      "key": "museum-notes/islamic-art/images/a9a261a49c2f3ed2573509.webp",
-      "size": 161134,
-      "sha256": "a9a261a49c2f3ed257350994882cf0493898ca467ca2a0a07cfdc0a962727fae",
-      "content_type": "image/webp",
-      "blob": "23592020d256a5bfb04de1956bb8321794176ca0"
-    },
-    {
-      "key": "museum-notes/islamic-art/images/1c405587d93c4e5706f920.webp",
-      "size": 277984,
-      "sha256": "1c405587d93c4e5706f9206f1bee3984bc04cf68cd125160a3eca6166adcde2d",
-      "content_type": "image/webp",
-      "blob": "7b0306389f8410c5570d1409d9c9ae58417deed9"
-    },
-    {
-      "key": "museum-notes/islamic-art/images/7c63ea40e68eff8f766844.webp",
-      "size": 118090,
-      "sha256": "7c63ea40e68eff8f76684449a5f487ee0d63dbbb56dff3d173f7c0e7731a7af6",
-      "content_type": "image/webp",
-      "blob": "b84a2f615fee2f444a541d2e3745b5aedea55424"
-    },
-    {
-      "key": "museum-notes/islamic-art/images/d38737674dfc3cbd015d61.webp",
-      "size": 163684,
-      "sha256": "d38737674dfc3cbd015d61768fa7d14c126d299a90ae885bb61810a14d2c7afd",
-      "content_type": "image/webp",
-      "blob": "d9e15a2421da9776b87635973f3dd54d1f3fe950"
-    },
-    {
-      "key": "museum-notes/islamic-art/images/a209951a1b445d4aaf8740.webp",
-      "size": 105278,
-      "sha256": "a209951a1b445d4aaf8740337746588d38715d72a257e4274211a1793e0c2d36",
-      "content_type": "image/webp",
-      "blob": "f63b6b9954563d3badab328da2f68be6b56889f5"
-    },
-    {
-      "key": "museum-notes/islamic-art/images/1ead1bccc20ef0bad3199e.webp",
-      "size": 123146,
-      "sha256": "1ead1bccc20ef0bad3199eb6da447c846eee5db12a27aad4a6550ff79f9d3c8a",
-      "content_type": "image/webp",
-      "blob": "d90fe5a1e8ff72603d795cdaaa8acc43b4dbf5c1"
-    },
-    {
-      "key": "museum-notes/islamic-art/images/92b903f9cd18dc96bbdcbe.webp",
-      "size": 87780,
-      "sha256": "92b903f9cd18dc96bbdcbead6b1f16a0374b9dcede84f53b9491cbcd0464a344",
-      "content_type": "image/webp",
-      "blob": "e5f1c28742cdb1df329ac75a95f38b2223f2b951"
-    },
-    {
-      "key": "museum-notes/islamic-art/images/ef9cae53ce4a8748f179af.webp",
-      "size": 163286,
-      "sha256": "ef9cae53ce4a8748f179af02a0559fb0b3683475d4884a78cc2d008bcac9a3e6",
-      "content_type": "image/webp",
-      "blob": "dfc3f9252e6e1c359459a920e75c96ddb7e6fd6d"
-    },
-    {
-      "key": "museum-notes/islamic-art/images/6be8268c798948c11d1218.webp",
-      "size": 94324,
-      "sha256": "6be8268c798948c11d12180d5f4dd653eb104be385d9ae6215043ffa6ca5d3c8",
-      "content_type": "image/webp",
-      "blob": "edfc6a1d8b8cefdb45d39c278ba465ee1b73e974"
-    },
-    {
-      "key": "museum-notes/islamic-art/images/cde1ae9b01401eda45fe55.webp",
-      "size": 256418,
-      "sha256": "cde1ae9b01401eda45fe556809ffc8828ec185aae2cda3e71f305e10d027a566",
-      "content_type": "image/webp",
-      "blob": "8d72f4a4aa8bf5ef4dda314b1f25d2d9446bf031"
-    },
-    {
-      "key": "museum-notes/islamic-art/images/c423a5d481c6f97ea6767f.webp",
-      "size": 71036,
-      "sha256": "c423a5d481c6f97ea6767f4cef7a96405e8add83f0a7b5bf9141eb0e238016c5",
-      "content_type": "image/webp",
-      "blob": "7bd9e9d299f453de1bfc2b59e126d911bc4b2f3e"
-    },
-    {
-      "key": "museum-notes/islamic-art/images/fee7759eda79db1eb796cf.webp",
-      "size": 399052,
-      "sha256": "fee7759eda79db1eb796cf214cfb24a3f73747d2f0a7134dec7b7694d5bcb42f",
-      "content_type": "image/webp",
-      "blob": "2c0f82a90b08a205a2d5510952d7b7f85eabe02a"
-    },
-    {
-      "key": "museum-notes/islamic-art/images/2560ac6017fdfaf5bf3d10.webp",
-      "size": 89602,
-      "sha256": "2560ac6017fdfaf5bf3d10f099defd739fd1e37327e05430f6be2fdf1e7c02ba",
-      "content_type": "image/webp",
-      "blob": "2fe406364dac4affd9c938e62b77cd4896acda8b"
-    },
-    {
-      "key": "museum-notes/islamic-art/images/23c348b962e253e6b39fff.webp",
-      "size": 367798,
-      "sha256": "23c348b962e253e6b39fffe0880cccc5ce8e587dee4a0ee246affeb700c2d6b0",
-      "content_type": "image/webp",
-      "blob": "1ee54599da185a965b291358c175cd8c2e8ce8fe"
-    },
-    {
-      "key": "museum-notes/islamic-art/images/25a1bcfd9124bcefb1189f.webp",
-      "size": 167670,
-      "sha256": "25a1bcfd9124bcefb1189f7d553f9abffbc5d7225772d00f7ebe731b60a40be3",
-      "content_type": "image/webp",
-      "blob": "2e5e54bbcdd4e4c1cee1cd9ed8abdc80d718fb3f"
-    },
-    {
-      "key": "museum-notes/islamic-art/images/638dc085752d0652963b1b.webp",
-      "size": 193072,
-      "sha256": "638dc085752d0652963b1b5b5a23e651487dc9717f8e5c85fa1f701124d50cb7",
-      "content_type": "image/webp",
-      "blob": "76329d5c4f34ddd68b1bfe25bc0884c0652fe0df"
-    },
-    {
-      "key": "museum-notes/islamic-art/images/7494ee7321438249ba851a.webp",
-      "size": 120786,
-      "sha256": "7494ee7321438249ba851a4febb84ffd0b39291402c90cad6232176608d8c5db",
-      "content_type": "image/webp",
-      "blob": "ed1eb145f524d4e785e76cf48516436beb25f6dd"
-    },
-    {
-      "key": "museum-notes/islamic-art/images/19c84857775a86bb9cabfe.webp",
-      "size": 61368,
-      "sha256": "19c84857775a86bb9cabfe144be4f5b8df047a5f300fe49b1cf0b73614c1f21a",
-      "content_type": "image/webp",
-      "blob": "e1167263b2fa4abfee24f0487da700ecfc9be6a5"
-    },
-    {
-      "key": "museum-notes/islamic-art/images/7e22a92770e4a854712302.webp",
-      "size": 135632,
-      "sha256": "7e22a92770e4a8547123021583a9b4b1406e8e546fc6f626653513b121515f1b",
-      "content_type": "image/webp",
-      "blob": "9055a97195954fdc5080b805949784409b0311fb"
-    },
-    {
-      "key": "museum-notes/islamic-art/images/aee5821496e43636a875be.webp",
-      "size": 377804,
-      "sha256": "aee5821496e43636a875be3d53e48a1a1fa2d2185b5e7ebb37ed7be7eb56d768",
-      "content_type": "image/webp",
-      "blob": "185643851b66967df506a8e73fe8fde470e3e428"
-    },
-    {
-      "key": "museum-notes/islamic-art/images/bd3d7e58e14a1e26e98ec5.webp",
-      "size": 134758,
-      "sha256": "bd3d7e58e14a1e26e98ec5fa54d934666c4f7327973515ee7a84263aca8c3a03",
-      "content_type": "image/webp",
-      "blob": "38803322b64b9bbff8189feee9dfe2293101b9d0"
-    },
-    {
-      "key": "museum-notes/islamic-art/images/e4895b203ab8437d6adb09.webp",
-      "size": 215322,
-      "sha256": "e4895b203ab8437d6adb096460f3c37ccce1d3b3a9bf8418644b11dfd175fc20",
-      "content_type": "image/webp",
-      "blob": "a77f255528b5e14e214dec2a2e291d0784b4f389"
-    },
-    {
-      "key": "museum-notes/islamic-art/images/2f7bd148c494eed7a4c1a8.webp",
-      "size": 111582,
-      "sha256": "2f7bd148c494eed7a4c1a842ffacfeb056555a2b1bb3e7f68496249b31fccc21",
-      "content_type": "image/webp",
-      "blob": "bc16e4e25329dfe76323fae3f7e3b95172271dd9"
-    },
-    {
-      "key": "museum-notes/islamic-art/images/9221989c347c0f295caeb9.webp",
-      "size": 258800,
-      "sha256": "9221989c347c0f295caeb9181e561f7a159157d45583bfc24c9eddf9d8f59428",
-      "content_type": "image/webp",
-      "blob": "bcba6be53e57fccc428706a40715d409ea8f1031"
-    },
-    {
-      "key": "museum-notes/islamic-art/images/a1a0f5ae4fca39d17062a6.webp",
-      "size": 130772,
-      "sha256": "a1a0f5ae4fca39d17062a61376d39a678334da09334ff31fae9b6725bfc87ac7",
-      "content_type": "image/webp",
-      "blob": "8ced734217b2a9d75bc0dc7175e30a991233f903"
-    },
-    {
-      "key": "museum-notes/islamic-art/images/977cf1acd7870661e8de48.webp",
-      "size": 188572,
-      "sha256": "977cf1acd7870661e8de4860c03c952cd537f0f2b31d6253a0c4811dd2d2f3f6",
-      "content_type": "image/webp",
-      "blob": "51e740cd34f0fb95a4e822902c8acd4c393831e4"
-    },
-    {
-      "key": "museum-notes/islamic-art/images/1b6abd1027c8701cd9797f.webp",
-      "size": 68122,
-      "sha256": "1b6abd1027c8701cd9797f900c97bd57065afc925f4c076ac000af158ec81800",
-      "content_type": "image/webp",
-      "blob": "bc05d9020fce5cf29132fce937568c0c1bd7fcaf"
-    },
-    {
-      "key": "museum-notes/islamic-art/images/31401f904f32caff86460e.webp",
-      "size": 183114,
-      "sha256": "31401f904f32caff86460eac64cbc36cc0df812daee20e72c24e14136b5c8f25",
-      "content_type": "image/webp",
-      "blob": "8e0362a2f1cf00b084c63b4dffaf41fc52efac99"
-    },
-    {
-      "key": "museum-notes/islamic-art/images/7973dd1b3c35819050e03d.webp",
-      "size": 167140,
-      "sha256": "7973dd1b3c35819050e03dde81515227f47abb0af3e86e86f16161ca457b8a2d",
-      "content_type": "image/webp",
-      "blob": "cddba40b0cbc9367ae420c369be2c084e2315702"
-    },
-    {
-      "key": "museum-notes/islamic-art/images/e02620a618bc617e631050.webp",
-      "size": 203986,
-      "sha256": "e02620a618bc617e631050a1aa25f819411e6aa75720f8d182ed749c2367b777",
-      "content_type": "image/webp",
-      "blob": "70a239b32d155d10ddabf2043877b01684b44f63"
-    },
-    {
-      "key": "museum-notes/islamic-art/images/7e895637524912fc1e187f.webp",
-      "size": 130734,
-      "sha256": "7e895637524912fc1e187fd039aa50f417a40798e16ee136dcf290486759e58e",
-      "content_type": "image/webp",
-      "blob": "150c15163ccdea686cc0e5e02368ab2d045e7433"
-    },
-    {
-      "key": "museum-notes/islamic-art/images/ef604b1f7083cdc9ffff24.webp",
-      "size": 210802,
-      "sha256": "ef604b1f7083cdc9ffff243d2e274c7ca2a89958cdd0d56373b6070e36d77832",
-      "content_type": "image/webp",
-      "blob": "c872d7ab2269342715cfb4463f4e3e424561393d"
-    },
-    {
-      "key": "museum-notes/islamic-art/images/1e72717677070855b1b247.webp",
-      "size": 128190,
-      "sha256": "1e72717677070855b1b2479671e8863d13d38a7723ee4c2c9cc366955983c6c0",
-      "content_type": "image/webp",
-      "blob": "0641f608a3e38e902d3d44e0cf2113bc1ee509e0"
-    },
-    {
-      "key": "museum-notes/islamic-art/images/df2cd33709f6f591a14ae0.webp",
-      "size": 147306,
-      "sha256": "df2cd33709f6f591a14ae076b07b089d0d04a93a41db65eb51cca344b4b0c32c",
-      "content_type": "image/webp",
-      "blob": "d13968f390b19119fbea4e2a1557bea2438eb767"
-    },
-    {
-      "key": "museum-notes/islamic-art/images/f45853d750ed7e37e0e3a6.webp",
-      "size": 101208,
-      "sha256": "f45853d750ed7e37e0e3a65981467fb3500ebbf20b4b51770ae9d256cc250dbf",
-      "content_type": "image/webp",
-      "blob": "2c009f73aa64b164e9c8f91d7f6371a52c14973d"
-    },
-    {
-      "key": "museum-notes/islamic-art/images/b1290f1413714cd26e53d5.webp",
-      "size": 105318,
-      "sha256": "b1290f1413714cd26e53d5bbb5c63b4795c5365c33612aaa91a890a3741bb0e8",
-      "content_type": "image/webp",
-      "blob": "9fce0b0ae446104e333aa40b503d2a08f7546727"
-    },
-    {
-      "key": "museum-notes/islamic-art/images/d517076f9115ed1d3e9874.webp",
-      "size": 155700,
-      "sha256": "d517076f9115ed1d3e987441583126d7d80e58bc1d09572f1ffa76cbf19d35b7",
-      "content_type": "image/webp",
-      "blob": "6000149647be48e6705587a91ed3e447d128fa91"
-    },
-    {
-      "key": "museum-notes/islamic-art/images/25af31fccc72566ae7d76e.webp",
-      "size": 89562,
-      "sha256": "25af31fccc72566ae7d76ea02f83ef16a8df2eebcf896dd79297dd4fc9318d58",
-      "content_type": "image/webp",
-      "blob": "045f3302ddcc7393d9524ce73bc9b2f9ae9acbaa"
-    },
-    {
-      "key": "museum-notes/islamic-art/images/c8091934a517f71e243e6f.webp",
-      "size": 154172,
-      "sha256": "c8091934a517f71e243e6f7675ac9febf11eb4d388a57e6bd3b7f07b5f952ae2",
-      "content_type": "image/webp",
-      "blob": "98a9736150aab233e183d59a592cf03d42a6b685"
-    },
-    {
-      "key": "museum-notes/islamic-art/images/70c6a6399717e38a0108b1.webp",
-      "size": 139238,
-      "sha256": "70c6a6399717e38a0108b18503367f7e5e7b75bc27b55b44dfbdd84af466d46e",
-      "content_type": "image/webp",
-      "blob": "467411270b0bab1062ee17b2a3d1617d5dbe73a9"
-    },
-    {
-      "key": "museum-notes/islamic-art/images/75657196399e9986856d1a.webp",
-      "size": 151648,
-      "sha256": "75657196399e9986856d1acdb7495948de8784dc090267c8fa4a5a2f13712dd3",
-      "content_type": "image/webp",
-      "blob": "4a242d6a08aa06289a2cb2b461b3f5915fcd0c71"
-    },
-    {
-      "key": "museum-notes/islamic-art/images/702bd3bc5c6e4fa71b74d1.webp",
-      "size": 140332,
-      "sha256": "702bd3bc5c6e4fa71b74d1dfbb7583ca511cc57350d6d9cc65acc187badc5334",
-      "content_type": "image/webp",
-      "blob": "d0f33d5b90eadb07ec56c31ea4d6aa4e346b4a66"
-    },
-    {
-      "key": "museum-notes/islamic-art/images/47368c6df845714951a466.webp",
-      "size": 167724,
-      "sha256": "47368c6df845714951a46603668d0db5afcef574109eb1bddce405056dd665c7",
-      "content_type": "image/webp",
-      "blob": "1574d6339f8f0805d29ebecd37670bd1c58bf66b"
-    },
-    {
-      "key": "museum-notes/islamic-art/images/76cfd46e4d11a0ecf5b9ad.webp",
-      "size": 250832,
-      "sha256": "76cfd46e4d11a0ecf5b9adfe480a41787aef4604aa511b123be66b87c0668d7e",
-      "content_type": "image/webp",
-      "blob": "f303dbfd041bedb2312e2d7102188da3f8332c44"
-    },
-    {
-      "key": "museum-notes/islamic-art/images/e8f0f9a0023114e13ad8b5.webp",
-      "size": 112168,
-      "sha256": "e8f0f9a0023114e13ad8b57b3ea49db748b8be02ab641df9dfdbaa8b61536de7",
-      "content_type": "image/webp",
-      "blob": "c0257acc4cdd4e99ca4dd527c6486fc71a8fc463"
-    },
-    {
-      "key": "museum-notes/islamic-art/images/20aa7e647536e5437734f3.webp",
-      "size": 290416,
-      "sha256": "20aa7e647536e5437734f3f080820c3c82ec60f450d957468f1cc0d286062ae0",
-      "content_type": "image/webp",
-      "blob": "cd64d2fefabac35eb9b414fbd1c7f9b2b621634e"
-    },
-    {
-      "key": "museum-notes/islamic-art/images/a472ddbd52f5a0644c464d.webp",
-      "size": 156570,
-      "sha256": "a472ddbd52f5a0644c464d98f92ea1360652bfdc8ac30ec9f7e015e9b41e563a",
-      "content_type": "image/webp",
-      "blob": "1704e01c8bad400f19a6272bd2ddcebd6d2287ff"
-    },
-    {
-      "key": "museum-notes/islamic-art/images/4a960ce9f42033f03b8f3f.webp",
-      "size": 350052,
-      "sha256": "4a960ce9f42033f03b8f3f0855f55a7a43c8576ef0b57b49637a9c292905a544",
-      "content_type": "image/webp",
-      "blob": "8db9166af606de087520759dea0d65c09e17992d"
-    },
-    {
-      "key": "museum-notes/islamic-art/images/fbd20a13fcb0b3796863c5.webp",
-      "size": 147960,
-      "sha256": "fbd20a13fcb0b3796863c5fb046fd47916e0c467695a9414c430ee79bf9179f6",
-      "content_type": "image/webp",
-      "blob": "3228fd5088a10830502f8146addd9dcfa369e5e9"
-    },
-    {
-      "key": "museum-notes/islamic-art/images/36a923fa27046c24e82362.webp",
-      "size": 255754,
-      "sha256": "36a923fa27046c24e82362b249b68cb3e14e9985bd671c545743aa6f44deb835",
-      "content_type": "image/webp",
-      "blob": "90f4b1d4b0e6d40fbf4ddff4b38682126381dbf7"
-    },
-    {
-      "key": "museum-notes/islamic-art/images/93d3dc6c6977c0d813c10f.webp",
-      "size": 104140,
-      "sha256": "93d3dc6c6977c0d813c10f0479d0bbe5235f08212c36edc96d79aa1c7b6f5c48",
-      "content_type": "image/webp",
-      "blob": "7fba04b3f999555cdbdbeb6221bb73d7e0598dff"
-    },
-    {
-      "key": "museum-notes/islamic-art/images/7507c454d188c1a619233c.webp",
-      "size": 176326,
-      "sha256": "7507c454d188c1a619233c503ec992cdad56b21abfd05f658e80da2dabc8b253",
-      "content_type": "image/webp",
-      "blob": "df109cfd888d97d6937a4a190d102bcde131edec"
-    },
-    {
-      "key": "museum-notes/islamic-art/images/1bff8731a6c3c817c8a4c9.webp",
-      "size": 137630,
-      "sha256": "1bff8731a6c3c817c8a4c93b9128e5995a4d7f0eb13332e8ec7f1cd0bde89a10",
-      "content_type": "image/webp",
-      "blob": "d852a3ed4b8b7313d483b2fa1fae16a43fb3a021"
-    },
-    {
-      "key": "museum-notes/islamic-art/images/01c55efbc80d84adb59632.webp",
-      "size": 333900,
-      "sha256": "01c55efbc80d84adb596329c6e9f61919b507a1524de3242f6e79cca04daa35f",
-      "content_type": "image/webp",
-      "blob": "334697d6c980763b269bc6c0503de960d4342fc6"
-    },
-    {
-      "key": "museum-notes/islamic-art/images/bea34547e785fa327c1692.webp",
-      "size": 133106,
-      "sha256": "bea34547e785fa327c1692324eab396cc7e395310990779be1e8be4f9d670d14",
-      "content_type": "image/webp",
-      "blob": "f4baac2170d927128f7f73197d7a3eef0de09bd3"
-    },
-    {
-      "key": "museum-notes/islamic-art/images/5455f4872835595bcc4155.webp",
-      "size": 233284,
-      "sha256": "5455f4872835595bcc41559b3eb775283105a7bb2cc7a5903b460e2ebaac1d1e",
-      "content_type": "image/webp",
-      "blob": "3ec7b98247d21e95401b475f3f18e7c89c7cc086"
-    },
-    {
-      "key": "museum-notes/islamic-art/images/a0d5fcf1c212d2aece2047.webp",
-      "size": 129634,
-      "sha256": "a0d5fcf1c212d2aece20470b52f143fe79a646cbd588358ea759984fe8c8256e",
-      "content_type": "image/webp",
-      "blob": "df220e56e3d8602c17c644c73f82299129a42a97"
-    },
-    {
-      "key": "museum-notes/islamic-art/images/616e6a8d65f2fd42a2e84e.webp",
+      "key": "museum-notes/thai-buddhist-art/images/cma-1989-49-label.webp",
       "size": 298004,
-      "sha256": "616e6a8d65f2fd42a2e84e87aa436ab52b4688c3a204b3a1129bef44f22e10eb",
+      "sha256": "40b8e8036cc8b47f62a35d598f92259618c6033e5b73e612c4af7dddc86f60c0",
       "content_type": "image/webp",
-      "blob": "98fa377554792578e4ab78df154d615ba7f14a52"
+      "blob": "4e779de3211b46375d0653f931e8257f406d5264"
     },
     {
-      "key": "museum-notes/islamic-art/images/8e6355c610ae967f2363fe.webp",
-      "size": 134236,
-      "sha256": "8e6355c610ae967f2363fee42bc190de2e3a594fc9b5e9ec35d4e58afa325b40",
+      "key": "museum-notes/thai-buddhist-art/images/cma-1989-49.webp",
+      "size": 601444,
+      "sha256": "945834d99f4b6f4ba872a1bde9888e99839afa30bf322cdc1fa53daac9d3762c",
       "content_type": "image/webp",
-      "blob": "2eb251252d673f4ebd7eb4b522832909198a1d9d"
+      "blob": "3ecfa3b55021525c6525380b747ee9a54ed57b5c"
     },
     {
-      "key": "museum-notes/islamic-art/images/e7bd9041fd9ccb9f6fb96f.webp",
-      "size": 293020,
-      "sha256": "e7bd9041fd9ccb9f6fb96fdba29ed7c23a3a89e40577273571bef278f80fa0c9",
+      "key": "museum-notes/thai-buddhist-art/images/honolulu-6721-1-720.webp",
+      "size": 103506,
+      "sha256": "41224114d68f0f718bfffcf6894c43f8d40ba19f4620ed481a812d235645b7b6",
       "content_type": "image/webp",
-      "blob": "d50963aef457435df9e1de29ced34f18798f19fb"
+      "blob": "326502913250de365647b61d85ff7fce11151c88"
     },
     {
-      "key": "museum-notes/islamic-art/images/b6863280cf257fd0e0b809.webp",
-      "size": 147150,
-      "sha256": "b6863280cf257fd0e0b809a3267cb3cba1fe353459678344e520890cdc921a5b",
+      "key": "museum-notes/thai-buddhist-art/images/honolulu-6721-1-label.webp",
+      "size": 172988,
+      "sha256": "6ccd323becf13ecbc7d7f770b74721563e5aab041a5ca7a8d222dae72b98f75e",
       "content_type": "image/webp",
-      "blob": "c3e0e0a9c802742289766df5356f567cc23e40af"
+      "blob": "d7b237e87848d172bf72c2bf279afc0e11d80d8f"
     },
     {
-      "key": "museum-notes/islamic-art/images/7c6a320901b8135598c894.webp",
-      "size": 112422,
-      "sha256": "7c6a320901b8135598c894434ee2e656e7337b5de79d0398d082dd9a5f8aa86c",
+      "key": "museum-notes/thai-buddhist-art/images/honolulu-6721-1.webp",
+      "size": 354400,
+      "sha256": "478cc5d3d3f64af1cc9dc4e0f64764d5b89cbbd89759808af83bab4528832d40",
       "content_type": "image/webp",
-      "blob": "d1640dd026727cd8b8263642f21f49b83a0cab3d"
+      "blob": "f04bd73d2588b943f19dfa7fe47e76cef35addc9"
     },
     {
-      "key": "museum-notes/islamic-art/images/da40e710f53b194e4fd334.webp",
-      "size": 120850,
-      "sha256": "da40e710f53b194e4fd33445c1919375fa3c3907d5b2a5cb61eeddf0cc98283c",
+      "key": "museum-notes/thai-buddhist-art/images/nelson-35-33-720.webp",
+      "size": 82920,
+      "sha256": "fedaf8d032c87cdd8a597399997ee33d90af32e48445a639f649534effa1ad48",
       "content_type": "image/webp",
-      "blob": "d8e11b6e1200f782a72e51057cafd067aedf96ac"
+      "blob": "c6908275fa6455cd927a1d906116cb9e002d6bfc"
+    },
+    {
+      "key": "museum-notes/thai-buddhist-art/images/nelson-35-33-label.webp",
+      "size": 195680,
+      "sha256": "ece3435886ddc997e86fb9386c0d10c423f68e77cf6b4c3d644409be9d6fe71f",
+      "content_type": "image/webp",
+      "blob": "39f0ade0b8f18c6fbba37b3dd7ddb9b42f0e8330"
+    },
+    {
+      "key": "museum-notes/thai-buddhist-art/images/nelson-35-33.webp",
+      "size": 273870,
+      "sha256": "9622def212aa7a3008755ecb305f8d68797111f5dc3b5932db3405268de705dd",
+      "content_type": "image/webp",
+      "blob": "9f6daa4997abefa27215801145df0ffe9c8e67d8"
+    },
+    {
+      "key": "museum-notes/thai-buddhist-art/images/sam-46-47-720.webp",
+      "size": 65824,
+      "sha256": "bc27bdfa0f5ae081a21fb7e466305c8f0935612f38281cd5d03fb4d97df10afd",
+      "content_type": "image/webp",
+      "blob": "e095597ad3b95fe4538ceff918726a591fb8f9f7"
+    },
+    {
+      "key": "museum-notes/thai-buddhist-art/images/sam-46-47-label.webp",
+      "size": 180160,
+      "sha256": "cdc57d687705554ab42127b2c402bf68cd761c9934aae6ca78b7b22cf2ab6ad1",
+      "content_type": "image/webp",
+      "blob": "187c923d822121bf7313264b1ab53f313911caa2"
+    },
+    {
+      "key": "museum-notes/thai-buddhist-art/images/sam-46-47.webp",
+      "size": 199758,
+      "sha256": "5413d0fb6d614789325420e787cef4f2d9539dbf9bddc7a82d6af509e09a9752",
+      "content_type": "image/webp",
+      "blob": "14881beb50d46a9e959e249c0e02daf2530f3726"
+    },
+    {
+      "key": "museum-notes/thai-buddhist-art/images/walters-25-149-720.webp",
+      "size": 99300,
+      "sha256": "60d5a532cb30e57f9057dd06bc403c84174b08089a88f953d185ea776022f1b1",
+      "content_type": "image/webp",
+      "blob": "ead770bdb0f36f33341aed3720449a7ab6367049"
+    },
+    {
+      "key": "museum-notes/thai-buddhist-art/images/walters-25-149-label.webp",
+      "size": 217076,
+      "sha256": "a3d51fc400f428495bf3ddffe66b05b3527638ef5b0ff5046dcbb8177f8b2369",
+      "content_type": "image/webp",
+      "blob": "07c94efc7bab5af4fa61cfd4acbcf2b55b98d505"
+    },
+    {
+      "key": "museum-notes/thai-buddhist-art/images/walters-25-149.webp",
+      "size": 354710,
+      "sha256": "c3c8ac0531d16c6196945a9576e3a0b0db9af03ca1872c6bcaa4966ff83df3ff",
+      "content_type": "image/webp",
+      "blob": "02c3d822f86328f45d2a4c42b6b337d5129d5399"
+    },
+    {
+      "key": "museum-notes/thai-buddhist-art/images/walters-25-164-720.webp",
+      "size": 108360,
+      "sha256": "748e8cd34d6f29d60b1d82a4e220555c2bac95d8dab32d516338ee387dce0fd1",
+      "content_type": "image/webp",
+      "blob": "398f3e9896f8fb5f5e2f3bdbafbfc54f23c10714"
+    },
+    {
+      "key": "museum-notes/thai-buddhist-art/images/walters-25-164-label.webp",
+      "size": 176200,
+      "sha256": "3d0bcf22cbdbc6d6121edbabdc5fc9db56b5ee6694fc1888b4e3b849a3d3cb0c",
+      "content_type": "image/webp",
+      "blob": "1719a6a0f0b91e8c3db614c5dd3262edef5a8525"
+    },
+    {
+      "key": "museum-notes/thai-buddhist-art/images/walters-25-164.webp",
+      "size": 348346,
+      "sha256": "f404cb98cc7454f39a1093bdb589d18a37605ffc34925b8a30ac5cc98391c153",
+      "content_type": "image/webp",
+      "blob": "686d8a9c654c9b88d2344ae02da496677c86b956"
     }
   ]
 }
