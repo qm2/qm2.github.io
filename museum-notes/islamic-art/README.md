@@ -9,3 +9,10 @@
 - featured 为真的作品集中排在最前。同组内按数据文件顺序展示。新加入其他博物馆作品时，补充观看地点并同步更新本页的休斯顿范围说明及导言。
 - 在仓库根目录运行 python3 scripts/build_islamic_art.py 重建图录和首页入口。scripts/build_jazari.py 和 scripts/build_museum.py 也会调用它。布局、样式、交互分别在 template.html、catalogue.css、catalogue.js 中维护。
 - 发布前检查作品锚点与展签、放大和前后切换、手机排版、无脚本浏览，以及 ?view=all&source=S&category=6&text=LNS%2017%20MS 的单条结果。确认新图片已通过 R2 公网校验。
+
+## 作品细读
+
+- note 由形制或画面细节切入。可选的 reading 为若干组 [小标题, 段落]，在同一作品内展开。讲述史诗时区分原著、抄本与本页所画的时刻，保留传称和归属的限定语。
+- references 按顺序引用顶层 bibliography 的键，值为 [链接文字, HTTPS 地址]。同卷异页写明叶码和收藏机构，外部比较不增加图录计数。aliases 收录异译、原文或旧题供检索。
+- 作品题名采用《列王纪》，兼查《王书》。lustreware 采用虹彩陶，mīnāʾī 采用米纳伊陶，stonepaste 采用石英陶胎。按原件区分虹彩、釉上彩和描金。
+- 重选时通览全部记录，兼看史料、稀有性、工艺与照片中的看点。精选相邻两件在桌面同排，移动端顺次显示。保留落选作品的 id 和图像。

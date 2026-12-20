@@ -3,9 +3,10 @@
   const entries=[...root.querySelectorAll('article')];
   const fields=[...$('filters').querySelectorAll('fieldset button')];
   const view=$('viewer'), stage=$('stage'), large=$('large');
-  const clean=s=>s.toLowerCase().replace(/[\s·.,，、。]/g,'');
+  const clean=s=>s.normalize('NFD').toLowerCase().replace(/[\u0300-\u036f\s·.,，、。ʾ’'《》-]/g,'');
   for(const a of entries) {
-    a.searchText=clean([...a.querySelectorAll('.facts,.name,.credit,dl,.body p')].map(n=>n.textContent).join(' '));
+    const fields=[...a.querySelectorAll('.facts,.name,.credit,dl,.body p,.body h3')];
+    a.searchText=clean(fields.map(n=>n.textContent).join(' '))+' '+clean(a.dataset.aliases||'');
   }
   const initial=()=>({all:false,source:'',category:'',text:'',panel:false});
   let state=initial(), photos=[], index=0;

@@ -4,6 +4,7 @@ import re
 from html import escape as e
 from pathlib import Path
 from string import Template
+from urllib.parse import urlsplit
 
 MUSEUM = Path(__file__).resolve().parents[1] / "museum-notes"
 BASE = MUSEUM / "islamic-art"
@@ -29,6 +30,22 @@ def image(photo, alt, priority=False):
     mode = 'fetchpriority="high"' if priority else 'loading="lazy"'
     return (f'<img src="{url(photo["thumb"])}" alt="{e(alt)}" width="{int(photo["width"])}" '
             f'height="{int(photo["height"])}" {mode} decoding="async">')
+
+
+def reading(item, data):
+    paragraphs = []
+    for heading, text in item.get("reading", []):
+        paragraphs.append(f'<h3>{e(heading)}</h3><p>{e(text)}</p>')
+    refs = []
+    for key in item.get("references", []):
+        title, href = data["bibliography"][key]
+        parsed = urlsplit(href)
+        if parsed.scheme != 'https' or not parsed.hostname:
+            raise ValueError(href)
+        refs.append(f'<li><a href="{e(href)}">{e(title)} ↗</a></li>')
+    if refs:
+        paragraphs.append(f'<ul class="refs" aria-label="延伸阅读">{"".join(refs)}</ul>')
+    return "".join(paragraphs)
 
 
 def card(item, data, titles, priority):
@@ -61,10 +78,12 @@ def card(item, data, titles, priority):
         if not link["url"].startswith("https://"):
             raise ValueError(link["url"])
         more = f'<a class="more" href="{e(link["url"])}">{e(link["title"])} ↗</a>'
-    return f"""<article id="work-{work_id}" data-s="{e(src)}" data-c="{e(cat)}" data-p="{int(item['featured'])}">
+    keywords = e(" ".join(item.get("aliases", [])))
+    aliases = f' data-aliases="{keywords}"' if keywords else ''
+    return f"""<article id="work-{work_id}" data-s="{e(src)}" data-c="{e(cat)}" data-p="{int(item['featured'])}"{aliases}>
     {photos[0]}
     <details><summary><span class="facts">{e(item['facts'])}</span><span class="name">{e(name)}</span><span class="credit">{e(data['sources'][src])}</span><span class="expand" aria-hidden="true"></span></summary>
-    <div class="body"><p>{e(item['note'])}</p>
+    <div class="body"><p>{e(item['note'])}</p>{reading(item, data)}
     <dl>{material_line}<dt>类别</dt><dd>{e(data['categories'][cat])}</dd>{credit_line}</dl>
     <div class="morepics">{''.join(photos[1:])}</div><div class="signs">{signs}<a class="perma" href="#work-{work_id}">本件链接</a></div>{related}{more}
     <button type="button" class="fold js">收起 ↑</button></div></details></article>"""
@@ -89,7 +108,7 @@ def build():
     home = MUSEUM / "index.html"
     contents = home.read_text(encoding="utf-8")
     hero = image(cover, records[0]["name"] + " · 休斯顿美术馆 · Merton参观照片")
-    entry = f"""<!-- islamic-entry --><a class="issue-link" href="islamic-art/">{hero}<div><p class="eyebrow">ISLAMIC ART</p><h2>伊斯兰艺术</h2><p>从贾扎里的水钟到萨法维宫廷的《王书》，看休斯顿美术馆展出的萨巴赫与阿夫沙尔收藏。</p><p class="issue-meta">精选 {featured} 件 · 图录 {count} 条 · {len(data['categories'])} 个门类<br>贾扎里的奇妙机械 · 三张书页并看</p><span class="text-link">进入伊斯兰艺术 →</span></div></a><!-- /islamic-entry -->"""
+    entry = f"""<!-- islamic-entry --><a class="issue-link" href="islamic-art/">{hero}<div><p class="eyebrow">ISLAMIC ART</p><h2>伊斯兰艺术</h2><p>贾扎里的水钟、伊朗花丝金珠项链与塔赫玛斯普本《列王纪》。在休斯顿美术馆看萨巴赫与阿夫沙尔收藏。</p><p class="issue-meta">精选 {featured} 件 · 图录 {count} 条 · {len(data['categories'])} 个门类<br>贾扎里的奇妙机械 · 三张书页并看</p><span class="text-link">进入伊斯兰艺术 →</span></div></a><!-- /islamic-entry -->"""
     marker = r"<!-- islamic-entry -->.*?<!-- /islamic-entry -->"
     if "<!-- islamic-entry -->" in contents:
         contents, n = re.subn(marker, lambda _: entry, contents, flags=re.S)

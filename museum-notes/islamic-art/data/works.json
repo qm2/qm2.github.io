@@ -28,7 +28,7 @@
         "The al-Sabah Collection, Kuwait",
         "LNS 17 MS"
       ],
-      "note": "先看执笔人的手，再顺着笔尖找刻度。水从容器中渐渐流走，滑轮带动坐着的人转身，长笔便在圆盘上指出时刻。下方一点朱红，正好把目光从人引向藏在座下的装置。",
+      "note": "先看执笔人的手，再顺着笔尖找刻度。容器中的水位慢慢降低，滑轮带动坐着的人转身，长笔便在圆盘上指出时刻。下方一点朱红，正好把目光从人引向藏在座下的装置。",
       "photos": [
         {
           "file": "fa77d7fb40e5fe794592fd.webp",
@@ -45,6 +45,7 @@
         }
       ],
       "related": [
+        "5172",
         "5003",
         "4931",
         "4991",
@@ -53,112 +54,78 @@
       "link": {
         "url": "https://qm2.github.io/museum-notes/al-jazari/scribe-water-clock/",
         "title": "细读执笔人水钟"
-      }
-    },
-    {
-      "id": "4973",
-      "name": "花树下的两人·米奈彩碗",
-      "source": "S",
-      "category": "2",
-      "featured": true,
-      "facts": "伊朗 · 12世纪末",
-      "material": "石英胎，釉上彩、描金",
-      "credit": [
-        "The al-Sabah Collection, Kuwait",
-        "LNS 161 C"
+      },
+      "aliases": [
+        "科学仪器",
+        "al-Jazari",
+        "automata",
+        "水时计"
       ],
-      "note": "碗底一株细树把画面分作两半。两人几乎等高，发式、衣色和手势却各不相同。米奈彩（mināʾī）容许陶工把细小的眉眼和衣纹留在釉面上。",
-      "photos": [
-        {
-          "file": "c8e672088e1bba81d8a569.webp",
-          "thumb": "f8f0874a27911b998cee5f.webp",
-          "caption": "全貌",
-          "width": 480,
-          "height": 640
-        }
+      "reading": [
+        [
+          "用笔尖报时",
+          "执笔人是水钟的指针。容器里的水位变化得很慢，绳索与滑轮把升降变成转动。工匠把长笔放在人的手里，笔尖离转轴越远，同样的转角扫过的弧就越长，读数也就越清楚。"
+        ],
+        [
+          "一部书里的两种钟",
+          "贾扎里在1206年前后完成这部机械著作。眼前的图出自一个多世纪后的抄本。大都会艺术博物馆所藏1315年象钟图里，执笔人也坐在刻度盘前，这次他和驭象人、龙与飞鸟共同报时。"
+        ]
       ],
-      "labels": [
-        {
-          "file": "707791968f3f5575157040.webp",
-          "caption": "展签"
-        }
-      ],
-      "related": [
-        "5021",
-        "4975"
+      "references": [
+        "clock"
       ]
     },
     {
-      "id": "5129",
-      "name": "《王书》比詹追击法鲁德",
-      "source": "A",
-      "category": "1",
+      "id": "5172",
+      "name": "哈桑·阿里署名星盘",
+      "source": "S",
+      "category": "6",
       "featured": true,
-      "facts": "伊朗，萨法维王朝 · 1520至1540年",
-      "material": "纸本墨彩、金银",
+      "facts": "伊朗 · 17世纪末至18世纪",
+      "material": "黄铜，錾刻",
       "credit": [
-        "The Hossein Afshar Collection"
+        "The al-Sabah Collection, Kuwait",
+        "LNS 69 M"
       ],
-      "note": "沙阿·塔赫玛斯普《王书》第234叶正面，传为阿迦·米拉克所绘。右边穿橙衣的比詹策黑马追来，前方的法鲁德已经回身举起兵器。两人之间，法鲁德坐骑的背上迸出几缕鲜血。左上角，楼中的人正向外张望。",
+      "note": "提环下的圆盘内装有十一块盘片。转动镂空的星网，可将星位与刻度相对照。盘上分别留下制作者哈桑·阿里·伊本·哈利勒·穆罕默德和刻工穆罕默德·巴基尔·伊斯法哈尼的名字。",
       "photos": [
         {
-          "file": "7cb126b0f58d5bccf87c79.webp",
-          "thumb": "fec1ca78b267b53f075783.webp",
+          "file": "80aeb264911a865c3272cf.webp",
+          "thumb": "da28613a2c2bc15d575f4e.webp",
           "caption": "全貌",
           "width": 480,
           "height": 640
-        },
-        {
-          "file": "49f127e4f1c6059e274e55.webp",
-          "thumb": "49f127e4f1c6059e274e55.webp",
-          "caption": "两骑相逐",
-          "width": 1280,
-          "height": 1707
-        },
-        {
-          "file": "aa86ce4d7985fe083db900.webp",
-          "thumb": "aa86ce4d7985fe083db900.webp",
-          "caption": "比詹与黑马",
-          "width": 1280,
-          "height": 1707
-        },
-        {
-          "file": "1313fd892e75a339ba0199.webp",
-          "thumb": "1313fd892e75a339ba0199.webp",
-          "caption": "回身的法鲁德和负伤的坐骑",
-          "width": 1280,
-          "height": 1707
-        },
-        {
-          "file": "388d62188905d675c21050.webp",
-          "thumb": "388d62188905d675c21050.webp",
-          "caption": "楼窗与墙头的观者",
-          "width": 1280,
-          "height": 1707
-        },
-        {
-          "file": "bf973d96e9909b05e26148.webp",
-          "thumb": "bf973d96e9909b05e26148.webp",
-          "caption": "树下的五色山石",
-          "width": 1280,
-          "height": 1707
         }
       ],
       "labels": [
         {
-          "file": "90af9007789dfb9e6618b7.webp",
+          "file": "1f72e5863723707dbaef01.webp",
           "caption": "展签"
         }
       ],
       "related": [
-        "5131",
-        "4995",
-        "5119"
+        "4993",
+        "4991",
+        "5003"
+      ],
+      "aliases": [
+        "科学仪器",
+        "astrolabe",
+        "天文星盘"
+      ],
+      "reading": [
+        [
+          "把天空放在掌心",
+          "底盘上刻着地平线等曲线，镂空星网的尖端标出亮星的位置。转动星网，便能读出星辰在不同时刻相对于地平线的位置。换到另一个纬度观测，需要选用相应的盘片。"
+        ]
+      ],
+      "references": [
+        "astro"
       ]
     },
     {
       "id": "5131",
-      "name": "《王书》鲁达贝的双亲谈论女儿与扎尔的恋情",
+      "name": "《列王纪》鲁达贝的双亲谈论女儿的婚事",
       "source": "A",
       "category": "1",
       "featured": true,
@@ -167,7 +134,7 @@
       "credit": [
         "The Hossein Afshar Collection"
       ],
-      "note": "沙阿·塔赫玛斯普《王书》第77叶背面，传为阿卜杜勒·阿齐兹在苏丹·穆罕默德指导下绘制。楼下，米赫拉布和辛杜赫特谈起女儿鲁达贝与扎尔的恋情。楼上的人纷纷俯身，窗边有人探出半个身子。把目光移到楼外，右侧还有人俯身在花丛里劳作。",
+      "note": "塔赫玛斯普一世本，第77叶背面。传为阿卜杜勒·阿齐兹在苏丹·穆罕默德指导下绘制。楼下，喀布尔王后辛杜赫特正把女儿爱上扎尔的消息告诉国王米赫拉布。",
       "photos": [
         {
           "file": "f7aad54ef55fb99f5132fe.webp",
@@ -222,6 +189,164 @@
         "5129",
         "4995",
         "5119"
+      ],
+      "aliases": [
+        "萨非王朝",
+        "Safavid",
+        "王书",
+        "列王纪",
+        "沙纳玛",
+        "Shahnameh",
+        "Shahnama",
+        "菲尔多西",
+        "菲尔杜西",
+        "Firdawsi",
+        "Ferdowsi",
+        "Book of Kings",
+        "Shah Tahmasp",
+        "塔赫马斯普",
+        "塔赫玛斯普",
+        "波斯细密画",
+        "大不里士",
+        "Rudaba",
+        "Rudabeh",
+        "Zal",
+        "Mihrab",
+        "Sindukht",
+        "77v",
+        "鲁达贝的双亲谈论女儿与扎尔的恋情"
+      ],
+      "reading": [
+        [
+          "一桩婚事险些引发战争",
+          "扎尔的家族世代效忠伊朗国王，鲁达贝却是喀布尔的公主。母亲平息了父亲最初的怒气，伊朗国王又下令出兵讨伐喀布尔。直到贤士和占星家预言两人的孩子将成为勇士，婚事才获准。这个孩子就是史诗中的英雄鲁斯塔姆。"
+        ],
+        [
+          "从寝室到楼窗",
+          "楼下的蓝白尖拱把夫妇二人圈在一处。沿着同一条中轴往上，第二道拱里却挤满了人，侧窗又探出半个身子。画家把一段私语安放在众目睽睽的宫室里。右边花园里，一个人仍低头在花丛间劳作。"
+        ],
+        [
+          "散藏各处的宫廷写本",
+          "菲尔多西的《列王纪》又译《王书》。这一叶出自16世纪大不里士宫廷作坊为塔赫玛斯普一世制作的豪华抄本。全书759叶，绘有258幅插图，书法、彩饰与绘画由多位名家合作完成。原册后来拆散，今天仍可循叶码接续这段故事。"
+        ]
+      ],
+      "references": [
+        "war",
+        "marry",
+        "rud",
+        "arts"
+      ]
+    },
+    {
+      "id": "5129",
+      "name": "《列王纪》比詹追击法鲁德",
+      "source": "A",
+      "category": "1",
+      "featured": true,
+      "facts": "伊朗，萨法维王朝 · 1520至1540年",
+      "material": "纸本墨彩、金银",
+      "credit": [
+        "The Hossein Afshar Collection"
+      ],
+      "note": "塔赫玛斯普一世本，第234叶正面，传为阿迦·米拉克所绘。右边身穿橙衣的比詹策黑马追来，法鲁德已回身举起兵器。看两骑之间溅出的几缕鲜血，受伤的是法鲁德的坐骑。",
+      "photos": [
+        {
+          "file": "7cb126b0f58d5bccf87c79.webp",
+          "thumb": "fec1ca78b267b53f075783.webp",
+          "caption": "全貌",
+          "width": 480,
+          "height": 640
+        },
+        {
+          "file": "49f127e4f1c6059e274e55.webp",
+          "thumb": "49f127e4f1c6059e274e55.webp",
+          "caption": "两骑相逐",
+          "width": 1280,
+          "height": 1707
+        },
+        {
+          "file": "aa86ce4d7985fe083db900.webp",
+          "thumb": "aa86ce4d7985fe083db900.webp",
+          "caption": "比詹与黑马",
+          "width": 1280,
+          "height": 1707
+        },
+        {
+          "file": "1313fd892e75a339ba0199.webp",
+          "thumb": "1313fd892e75a339ba0199.webp",
+          "caption": "回身的法鲁德和负伤的坐骑",
+          "width": 1280,
+          "height": 1707
+        },
+        {
+          "file": "388d62188905d675c21050.webp",
+          "thumb": "388d62188905d675c21050.webp",
+          "caption": "楼窗与墙头的观者",
+          "width": 1280,
+          "height": 1707
+        },
+        {
+          "file": "bf973d96e9909b05e26148.webp",
+          "thumb": "bf973d96e9909b05e26148.webp",
+          "caption": "树下的五色山石",
+          "width": 1280,
+          "height": 1707
+        }
+      ],
+      "labels": [
+        {
+          "file": "90af9007789dfb9e6618b7.webp",
+          "caption": "展签"
+        }
+      ],
+      "related": [
+        "5131",
+        "4995",
+        "5119"
+      ],
+      "aliases": [
+        "萨非王朝",
+        "Safavid",
+        "王书",
+        "列王纪",
+        "沙纳玛",
+        "Shahnameh",
+        "Shahnama",
+        "菲尔多西",
+        "菲尔杜西",
+        "Firdawsi",
+        "Ferdowsi",
+        "Book of Kings",
+        "Shah Tahmasp",
+        "塔赫马斯普",
+        "塔赫玛斯普",
+        "波斯细密画",
+        "大不里士",
+        "Bizhan",
+        "Bijan",
+        "Farud",
+        "Forud",
+        "Aqa Mirak",
+        "234r"
+      ],
+      "reading": [
+        [
+          "伊朗军队为何追赶王子",
+          "法鲁德与伊朗国王凯·霍斯鲁同父异母。伊朗军队出征，要为两人的父亲报仇。法鲁德原想同行，统帅图斯却不肯听从劝告，双方接连交锋。画中法鲁德正退向城堡，后来他身负重伤，死在母亲身边。"
+        ],
+        [
+          "城头的目光",
+          "两匹马从右向左疾驰，法鲁德回转的上身却把视线带回追兵。左上角，城头一排人的目光也朝向两骑。沿着台墙往下，马头前方就是一道拱门。画家用这短短一段路，画出了离家如此之近的险境。"
+        ],
+        [
+          "从第234叶读到第236叶",
+          "这幅画与鲁达贝的故事同出一部萨法维宫廷写本，原册有258幅插图。1568年，波斯使团将这部书作为贺礼献给奥斯曼苏丹塞利姆二世。如今纽约大都会艺术博物馆藏有其中78幅画页。翻过两叶，第236叶正面画的正是伊朗人哀悼法鲁德和他的母亲。"
+        ]
+      ],
+      "references": [
+        "mourn",
+        "far",
+        "shah"
       ]
     },
     {
@@ -235,7 +360,7 @@
       "credit": [
         "The Hossein Afshar Collection"
       ],
-      "note": "求卜者随手翻开一页，图像和对页文字一起给出答复。这里火焰从下往上蹿，文字劝人暂缓原来的打算，少出行，少交谈。换到所罗门的宫廷，同一本书会给出截然不同的建议。",
+      "note": "两位天使横持一条红带，金色火舌从黑地里卷起。循着火尖往下看，红蓝两色的恶魔之间，几个苍白的人影显得格外小。",
       "photos": [
         {
           "file": "d2fe476ae4f53a9139e7bc.webp",
@@ -278,7 +403,25 @@
       "link": {
         "url": "https://www.mfah.org/art/the-dragon-in-islamic-art",
         "title": "馆方文章 · 伊斯兰艺术中的龙"
-      }
+      },
+      "aliases": [
+        "萨非王朝",
+        "Safavid",
+        "Falnama",
+        "Book of Omens",
+        "波斯细密画",
+        "占卜书"
+      ],
+      "reading": [
+        [
+          "翻到这一页，要等多久",
+          "在萨法维时期的伊朗，占卜者会随手翻开《占卜书》（Fālnāma），把整页图画和对页的卜辞一起解读。这一页劝求问者暂缓原定计划，避免出游，并在四十天内少与人交谈。"
+        ],
+        [
+          "同一条龙的两种角色",
+          "休斯顿美术馆的研究指出，地狱里的龙喷火加重刑罚。换到所罗门的宫廷，龙却与凤凰一道前来朝拜。两页图里的异兽，也随各自的卜辞改变了意味。"
+        ]
+      ]
     },
     {
       "id": "5127",
@@ -291,7 +434,7 @@
       "credit": [
         "The Hossein Afshar Collection"
       ],
-      "note": "示巴女王比尔吉丝与所罗门居中，群臣、天使、精灵与动物围坐。和地狱页交错上升的火舌相比，这里一层层向中心聚拢。展签转述的卜辞说，旅行、买卖和结伴经营都可望顺利。",
+      "note": "所罗门与示巴女王比尔吉丝同坐王座。飞鸟在上，群兽在下，天使、精灵和臣属从四周围拢过来。顺着前排动物的朝向，视线会落到高出地面的宝座上。",
       "photos": [
         {
           "file": "4906573576b5ea0fc348c4.webp",
@@ -334,100 +477,249 @@
       "link": {
         "url": "https://www.mfah.org/art/the-dragon-in-islamic-art",
         "title": "馆方文章 · 伊斯兰艺术中的龙"
-      }
+      },
+      "aliases": [
+        "萨非王朝",
+        "Safavid",
+        "Falnama",
+        "Book of Omens",
+        "波斯细密画",
+        "占卜书"
+      ],
+      "reading": [
+        [
+          "一幅宫廷图怎样预示吉兆",
+          "在伊斯兰传统中，所罗门是能够统御人类与精灵的先知君王。画家把飞禽走兽和传说中的龙凤也请到了御前，让看不见的权力有了形状。此页卜辞预示忧愁消散，适宜远行、买卖或合伙经营。"
+        ],
+        [
+          "两种卜兆",
+          "史诗插图沿故事次序展开，《占卜书》的读者却可能从任意一幅开始。这里取同一写本的一吉一凶并看，尤其能体会两幅画的节奏。宫廷里万物各有位置，地狱里火焰把人影冲散。"
+        ]
+      ]
     },
     {
-      "id": "4840",
-      "name": "沙贾汗百穆赫尔赏赐金币",
+      "id": "5191",
+      "name": "花丝金珠项链",
       "source": "S",
       "category": "5",
       "featured": true,
-      "facts": "莫卧儿印度，拉合尔 · 1639年",
-      "material": "金，重约1.09千克",
+      "facts": "伊朗 · 11至12世纪",
+      "material": "金片、金丝、金粒",
       "credit": [
         "The al-Sabah Collection, Kuwait",
-        "LNS 12376 N"
+        "LNS 851 J"
       ],
-      "note": "把金币翻到另一面，中央的方框还在，四边的诗句却换了。币文说，为了一次赏出百枚金币，君王命人把一百枚铸作一枚。展签记面值为 100 muhurs，重约2.4磅，币上有伊斯兰历1048年及拉合尔铸地。",
+      "note": "从最上方的三角形金饰往下看，两侧各有三列椭圆金珠。到第一对水滴形饰片处，向内另引出一道较短的珠串。再向下，三道弧线层层展开。",
       "photos": [
         {
-          "file": "fc8da41eb5a21732e569cf.webp",
-          "thumb": "fc5313c60038bff475dd78.webp",
-          "caption": "金币一面",
+          "file": "82e063eaa6d43fd3747d8e.webp",
+          "thumb": "1186f242be399bbf26feed.webp",
+          "caption": "全貌",
           "width": 480,
-          "height": 640
-        },
+          "height": 360
+        }
+      ],
+      "labels": [
         {
-          "file": "9d3b6ef1988cce77a288aa.webp",
-          "thumb": "9d3b6ef1988cce77a288aa.webp",
-          "caption": "另一面",
+          "file": "dc0e0ef4a38c53e63c2dac.webp",
+          "caption": "展签"
+        }
+      ],
+      "related": [
+        "5221",
+        "5230",
+        "5206"
+      ],
+      "aliases": [
+        "花丝金珠项链",
+        "塞尔柱",
+        "Seljuq",
+        "filigree",
+        "granulation",
+        "多股金项链",
+        "四重金珠项链",
+        "四道金珠项链"
+      ],
+      "reading": [
+        [
+          "水滴形金饰怎样连接四道珠串",
+          "沿最下一道弧线数去，椭圆珠之间还垂着一圈更小的金坠。侧面的饰片斜指上方，中间的一枚则沿中轴垂下。细金丝盘出轮廓，微小的金粒排在其间。整条项链的层次，取决于这些指尖大小的接点。"
+        ],
+        [
+          "难得保留下来的组合",
+          "金饰可以熔化改制，单看一颗金珠，很难推知它原来在整套首饰里的位置。休斯顿的展签将这组项链列为极罕见的实例。今天仍能看到多道珠串、连接饰片和小坠之间的关系。现今的穿系顺序是否与初制时完全相同，尚难确定。"
+        ]
+      ],
+      "references": [
+        "neck",
+        "brace"
+      ]
+    },
+    {
+      "id": "5206",
+      "name": "菱形扣金镯一对",
+      "source": "S",
+      "category": "5",
+      "featured": true,
+      "facts": "叙利亚 · 11世纪",
+      "material": "金片、金丝、金粒，锤揲",
+      "credit": [
+        "The al-Sabah Collection, Kuwait",
+        "LNS 7 J ab"
+      ],
+      "note": "两片三角形扣面合成菱形，接缝正好平分左右两组花纹。绞成双股的细金丝沿花叶转折，叶片之间缀满金粒。",
+      "photos": [
+        {
+          "file": "7375371953f826119c752d.webp",
+          "thumb": "33830f25d1a22095921b93.webp",
+          "caption": "全貌",
+          "width": 480,
+          "height": 360
+        }
+      ],
+      "labels": [
+        {
+          "file": "9bd04e5b7697028f8ddce6.webp",
+          "caption": "展签"
+        }
+      ],
+      "related": [
+        "5208",
+        "5219",
+        "5191"
+      ],
+      "aliases": [
+        "Kufic",
+        "库菲体",
+        "法蒂玛",
+        "Fatimid",
+        "filigree",
+        "granulation"
+      ],
+      "reading": [
+        [
+          "从手背看到腕侧",
+          "正面靠细丝与金粒做出凹凸，转向两侧，工匠又从金片背后锤出鸟纹与库法体祝铭。花丝、金粒与锤揲在一对腕饰上交替出现。多哈伊斯兰艺术博物馆藏有同一时期的另一对金镯，镯身也用锤揲做出连续的叶纹。"
+        ]
+      ],
+      "references": [
+        "brace"
+      ]
+    },
+    {
+      "id": "4967",
+      "name": "四瓣花纹红色虹彩陶碗",
+      "source": "S",
+      "category": "2",
+      "featured": true,
+      "facts": "或伊拉克 · 9世纪",
+      "material": "陶胎，乳白釉上虹彩",
+      "credit": [
+        "The al-Sabah Collection, Kuwait",
+        "LNS 223 C"
+      ],
+      "note": "碗心一朵四瓣花，花瓣间又点入少量黄色。边沿还看得到红宝石般的深红。9世纪伊拉克陶工尝试在一件器物上烧出数种虹彩，红色是这只碗最醒目的一笔。",
+      "photos": [
+        {
+          "file": "678eb2453a7ed2e92534fa.webp",
+          "thumb": "678eb2453a7ed2e92534fa.webp",
+          "caption": "全貌",
           "width": 1185,
           "height": 1580
         }
       ],
       "labels": [
         {
-          "file": "b2c38da3ac2209841fbaf4.webp",
-          "caption": "金币一面 · 展签"
-        },
-        {
-          "file": "af12bee580d85c4cb49fc2.webp",
-          "caption": "币文说明"
-        }
-      ],
-      "related": [
-        "4951",
-        "4846",
-        "4848"
-      ]
-    },
-    {
-      "id": "4858",
-      "name": "红宝石嵌花耳塞一对",
-      "source": "S",
-      "category": "5",
-      "featured": true,
-      "facts": "印度 · 16世纪末至17世纪初",
-      "material": "金、红宝石、钻石、祖母绿、珍珠",
-      "credit": [
-        "The al-Sabah Collection, Kuwait",
-        "LNS 1809 J ab"
-      ],
-      "note": "大圆盘上嵌出一朵花，下方还垂着两座小穹顶。转到侧面，盘缘伸出的小花才显眼。背面金管穿过耳垂，展签提到同时代的细密画中也能看到这种戴法。",
-      "photos": [
-        {
-          "file": "f37e297f67cd329c011bd6.webp",
-          "thumb": "3bbce8256c69ce45180354.webp",
-          "caption": "全貌",
-          "width": 640,
-          "height": 480
-        },
-        {
-          "file": "0148bedcdeebde20ffab32.webp",
-          "thumb": "0148bedcdeebde20ffab32.webp",
-          "caption": "花形镶座与珠坠 · 其一",
-          "width": 1280,
-          "height": 1707
-        },
-        {
-          "file": "37604f4e283c19c4e03b57.webp",
-          "thumb": "37604f4e283c19c4e03b57.webp",
-          "caption": "花形镶座与珠坠 · 其二",
-          "width": 1280,
-          "height": 1707
-        }
-      ],
-      "labels": [
-        {
-          "file": "77c3e7af762d71a01800a9.webp",
+          "file": "be9df88e718b03bf038ba5.webp",
           "caption": "展签"
         }
       ],
       "related": [
-        "4850",
-        "4856",
-        "4867",
-        "4844"
+        "4973",
+        "5029"
+      ],
+      "reading": [
+        [
+          "釉上为什么会泛出金属光",
+          "先烧成白釉陶碗，再用含铜、银等金属化合物的彩料绘画，放回窑里，在氧气不足的还原气氛中低温复烧。釉面近处形成极薄的含金属微粒的彩层，转动器物，反光会随角度而变。呈现金色光泽并不意味着用过金粉。"
+        ]
+      ],
+      "references": [
+        "ruby",
+        "cer"
+      ],
+      "aliases": [
+        "金彩陶",
+        "金彩",
+        "虹彩陶",
+        "虹彩釉",
+        "拉斯特彩",
+        "lustreware",
+        "lusterware",
+        "lustware",
+        "lustre",
+        "luster"
+      ]
+    },
+    {
+      "id": "4973",
+      "name": "花树双人纹米纳伊陶碗",
+      "source": "S",
+      "category": "2",
+      "featured": true,
+      "facts": "伊朗 · 12世纪末",
+      "material": "石英陶胎，釉上彩、描金",
+      "credit": [
+        "The al-Sabah Collection, Kuwait",
+        "LNS 161 C"
+      ],
+      "note": "一株花树把碗心分成两半。左边的绿袍布满圆斑，右边的长衣缀着竖条纹。再看袖口和手指，极细的线条将两个人不同的手势交代得很清楚。",
+      "photos": [
+        {
+          "file": "c8e672088e1bba81d8a569.webp",
+          "thumb": "f8f0874a27911b998cee5f.webp",
+          "caption": "全貌",
+          "width": 480,
+          "height": 640
+        }
+      ],
+      "labels": [
+        {
+          "file": "707791968f3f5575157040.webp",
+          "caption": "展签"
+        }
+      ],
+      "related": [
+        "4967",
+        "5029",
+        "5021",
+        "4975"
+      ],
+      "aliases": [
+        "石英胎",
+        "砂玻陶",
+        "stonepaste",
+        "fritware",
+        "米奈陶",
+        "米奈彩",
+        "米纳伊彩",
+        "米纳伊陶",
+        "米纳伊彩釉",
+        "米奈彩碗",
+        "花树下的两人",
+        "minai",
+        "mīnāʾī",
+        "haft rang"
+      ],
+      "reading": [
+        [
+          "多色彩绘与金属光泽",
+          "12世纪后期，伊朗陶工把不同温度下烧成的彩料用在同一件器物上。部分颜色随釉烧成，细部再用釉上彩低温复烧，有时还加描金。米纳伊陶尤其适合描画人物。与四瓣花碗并看，一边看各色如何勾画衣纹，一边看金属光泽怎样浮在釉上。"
+        ]
+      ],
+      "references": [
+        "cer",
+        "cn"
       ]
     },
     {
@@ -459,6 +751,7 @@
         }
       ],
       "related": [
+        "5242",
         "5091",
         "4969",
         "4911",
@@ -467,125 +760,186 @@
       "link": {
         "url": "https://emuseum.mfah.org/objects/88473/incense-burner",
         "title": "馆方藏品页"
-      }
+      },
+      "reading": [
+        [
+          "香烟怎样穿过兽身",
+          "塞尔柱时期，香料也用来迎客。香炉被带到客人近旁，烟从镂空处散出。这里的兽身做成容器，颈部关节兼作炉盖的开合处。烟气一动，金属表面看似静止的纹样就有了生命。"
+        ]
+      ],
+      "references": [
+        "cat"
+      ]
     },
     {
-      "id": "5091",
-      "name": "伊斯兰历1016年诗铭水壶",
-      "source": "A",
+      "id": "5242",
+      "name": "黄道十二宫纹嵌银执壶",
+      "source": "S",
       "category": "3",
       "featured": true,
-      "facts": "伊朗，萨法维王朝 · 1607至1608年",
-      "material": "黄铜，铸造、錾刻、填黑",
+      "facts": "伊朗 · 1205年3至4月",
+      "material": "青铜，锤制、錾刻、嵌银",
       "credit": [
-        "The Hossein Afshar Collection"
+        "The al-Sabah Collection, Kuwait",
+        "LNS 1118 M"
       ],
-      "note": "壶腹上的波斯诗写满盛爱之水的金壶。绕到背面，沿壶柄往下找，还能读到祝语、物主名和伊斯兰历1016年的纪年。",
+      "note": "壶腹的圆形开光内饰黄道十二宫。铭文记伊斯兰历601年8月，折合公元1205年3至4月，并称器主贾伊希·伊本·穆罕默德深受君王与苏丹信任。",
       "photos": [
         {
-          "file": "ac3ed59c140515842481aa.webp",
-          "thumb": "5edfb4ad91755386067d2f.webp",
-          "caption": "侧面",
+          "file": "953914470659601352aaa9.webp",
+          "thumb": "56e76fc7c6072f7feff4fc.webp",
+          "caption": "全貌",
           "width": 480,
           "height": 640
-        },
-        {
-          "file": "b069d484266f33b06b20b2.webp",
-          "thumb": "b069d484266f33b06b20b2.webp",
-          "caption": "背面",
-          "width": 1185,
-          "height": 1580
-        },
-        {
-          "file": "23428c8a3443a2c25a9044.webp",
-          "thumb": "23428c8a3443a2c25a9044.webp",
-          "caption": "壶肩铭文",
-          "width": 1185,
-          "height": 1580
         }
       ],
       "labels": [
         {
-          "file": "4ca42a2b2b718639d9feb9.webp",
+          "file": "770ca8808c17510cc0a9e9.webp",
           "caption": "展签"
         }
       ],
       "related": [
         "4917",
-        "4969",
-        "4911"
+        "4987",
+        "5258",
+        "5091"
+      ],
+      "reading": [
+        [
+          "两种时间刻在一把壶上",
+          "壶口下是一圈铭文，壶腹则被凸棱分成一瓣一瓣的长格。十二宫让人想到太阳一年间循行的路径，铭文则记下了这把壶制成的月份。器主的姓名与颂词一同保存下来，也为同类无纪年的金属器提供了断代参照。"
+        ]
+      ],
+      "aliases": [
+        "Zodiac",
+        "Sha’ban",
+        "舍尔邦月",
+        "十二星座"
+      ],
+      "references": [
+        "jug"
       ]
     },
     {
-      "id": "4901",
-      "name": "青花花口游鸭盘",
-      "source": "A",
-      "category": "2",
-      "featured": true,
-      "facts": "伊朗，帖木儿王朝 · 15世纪末",
-      "material": "石英胎，透明釉下蓝彩",
-      "credit": [
-        "The Hossein Afshar Collection"
-      ],
-      "note": "阔沿、浅腹和花口都让人想起元代青花大盘。再看水草间游动的鸭子，和圣安东尼奥所见的双鸭盘并看，水面被分成了很不一样的几圈。",
-      "photos": [
-        {
-          "file": "dc401413997aaf7dcfcdf7.webp",
-          "thumb": "f8d63db098f5917d2e3665.webp",
-          "caption": "全貌",
-          "width": 480,
-          "height": 640
-        }
-      ],
-      "labels": [
-        {
-          "file": "cd67fa217bebafce913d29.webp",
-          "caption": "展签"
-        }
-      ],
-      "related": [
-        "4897",
-        "4899",
-        "4927",
-        "5009"
-      ],
-      "link": {
-        "url": "https://qm2.github.io/museum-notes/yuan-blue-and-white/",
-        "title": "对照元青花大盘"
-      }
-    },
-    {
-      "id": "5027",
-      "name": "白地黑字库法体碗",
+      "id": "4951",
+      "name": "倭马亚一第纳尔与古尔十第纳尔金币",
       "source": "S",
-      "category": "2",
+      "category": "5",
       "featured": true,
-      "facts": "伊朗 · 10世纪",
-      "material": "陶胎，白化妆土上黑彩、透明釉",
+      "facts": "倭马亚王朝，叙利亚 · 696至697年／古尔王朝，加兹尼 · 1204至1205年",
+      "material": "金，分别重4.2克与44.6克",
       "credit": [
         "The al-Sabah Collection, Kuwait",
-        "LNS 2 C"
+        "LNS 251 N / LNS 12372 N"
       ],
-      "note": "几道黑色长笔顺着碗壁伸展，几乎把整个碗心留白。展签将这句库法体铭文译作「愿你得到丰厚的回报」。捧起碗的人，也是读到祝愿的人。",
+      "note": "左侧的小金币重约4.2克，铸于伊斯兰历77年。右侧的古尔王朝金币重44.6克，铸于伊斯兰历601年。两枚都有阿拉伯文铭文，字与边框的排列却已大不相同。",
       "photos": [
         {
-          "file": "a6df4492eb8840bef0d178.webp",
-          "thumb": "c514ab07fa3e86f7b39ffa.webp",
+          "file": "cc52174ebbcb3cf8ac27de.webp",
+          "thumb": "cc52174ebbcb3cf8ac27de.webp",
           "caption": "全貌",
-          "width": 480,
-          "height": 640
+          "width": 1185,
+          "height": 1580
+        },
+        {
+          "file": "688d344e68c7b4b50ee040.webp",
+          "thumb": "688d344e68c7b4b50ee040.webp",
+          "caption": "一第纳尔金币",
+          "width": 1280,
+          "height": 1707
+        },
+        {
+          "file": "893035a97338bfe1dcb0f7.webp",
+          "thumb": "893035a97338bfe1dcb0f7.webp",
+          "caption": "十第纳尔金币",
+          "width": 1280,
+          "height": 1707
         }
       ],
       "labels": [
         {
-          "file": "0bdfbb28429db96aa256a9.webp",
+          "file": "de716859c971e518550fab.webp",
           "caption": "展签"
         }
       ],
       "related": [
-        "5013",
-        "5025",
-        "5029"
+        "4840",
+        "4846",
+        "4848"
+      ],
+      "reading": [
+        [
+          "小金币上的转折",
+          "倭马亚哈里发阿卜杜勒·麦立克在伊斯兰历77年推行金币改革。这枚第纳尔正铸于改革当年。此前的一些金币仍有君主形象，新币则由信仰宣言和经文占据币面。把图放大，读文字的次序也成了看钱币的次序。"
+        ]
+      ],
+      "aliases": [
+        "dinar",
+        "Umayyad",
+        "伍麦叶",
+        "币制改革"
+      ],
+      "references": [
+        "coin"
+      ]
+    },
+    {
+      "id": "4840",
+      "name": "沙贾汗百穆赫尔赏赐金币",
+      "source": "S",
+      "category": "5",
+      "featured": true,
+      "facts": "莫卧儿印度，拉合尔 · 1639年",
+      "material": "金，重约1.09千克",
+      "credit": [
+        "The al-Sabah Collection, Kuwait",
+        "LNS 12376 N"
+      ],
+      "note": "金币中央有一方框。翻到另一面，方框还在，四边的诗句却换了。币上刻有伊斯兰历1048年与铸地拉合尔，展签记面值为一百穆赫尔（muhur）。",
+      "photos": [
+        {
+          "file": "fc8da41eb5a21732e569cf.webp",
+          "thumb": "fc5313c60038bff475dd78.webp",
+          "caption": "金币一面",
+          "width": 480,
+          "height": 640
+        },
+        {
+          "file": "9d3b6ef1988cce77a288aa.webp",
+          "thumb": "9d3b6ef1988cce77a288aa.webp",
+          "caption": "另一面",
+          "width": 1185,
+          "height": 1580
+        }
+      ],
+      "labels": [
+        {
+          "file": "b2c38da3ac2209841fbaf4.webp",
+          "caption": "金币一面 · 展签"
+        },
+        {
+          "file": "af12bee580d85c4cb49fc2.webp",
+          "caption": "币文说明"
+        }
+      ],
+      "related": [
+        "4951",
+        "4846",
+        "4848"
+      ],
+      "reading": [
+        [
+          "把一次赏赐铸成一件物品",
+          "展签提到，文献记载君主以大额金币赏赐显贵，今天却极少能见到这样的实物。币上的诗说，沙贾汗想一次赏出百枚金币，便命人把一百枚的分量铸作一枚。受赏者接过这枚重逾一公斤的金币时，也收下了一件有君王名号、铸地与纪年的宫廷礼物。"
+        ]
+      ],
+      "aliases": [
+        "mohur",
+        "muhur",
+        "Shah Jahan",
+        "莫卧儿",
+        "百莫赫尔"
       ]
     },
     {
@@ -599,7 +953,7 @@
       "credit": [
         "The Hossein Afshar Collection"
       ],
-      "note": "先退到展厅入口，看边框怎样围住深蓝的毯心。再沿长边慢慢走，枝蔓之间不断露出鸟兽，靠近后才看清花丛里还有一层更小的花。",
+      "note": "宽阔的边饰围住深蓝的毯心。沿着长边看过去，枝蔓之间不断露出鸟兽，靠近后才看清花丛里还有一层更小的花。",
       "photos": [
         {
           "file": "4f1f8c2452e75835a5f75b.webp",
@@ -668,6 +1022,16 @@
         "5085",
         "5051",
         "5073"
+      ],
+      "aliases": [
+        "萨非王朝",
+        "Safavid"
+      ],
+      "reading": [
+        [
+          "花园没有尽头",
+          "大花、卷枝与鸟兽共享一块深蓝色的地。沿一条枝蔓往前看，它从一朵花底下穿过，又牵出另一朵。萨法维时代的观者也能从常开的花和出没其间的动物，联想到四季常春的乐园。"
+        ]
       ]
     },
     {
@@ -715,6 +1079,216 @@
         "5059",
         "5051",
         "5073"
+      ],
+      "aliases": [
+        "萨非王朝",
+        "Safavid",
+        "Polonaise",
+        "波兰毯",
+        "波洛奈兹"
+      ],
+      "reading": [
+        [
+          "一张波斯毯的两个欧洲名字",
+          "1878年巴黎展出的一件同类地毯带有被认作波兰纹章的图案，因而一度被归到波兰。后来产地厘清为伊朗，「波兰式」的名称却保留下来。这件毯另以意大利末代国王翁贝托二世命名，展签记载它曾属萨伏依王室。"
+        ]
+      ],
+      "references": [
+        "pol"
+      ]
+    },
+    {
+      "id": "4858",
+      "name": "红宝石嵌花耳塞一对",
+      "source": "S",
+      "category": "5",
+      "featured": false,
+      "facts": "印度 · 16世纪末至17世纪初",
+      "material": "金、红宝石、钻石、祖母绿、珍珠",
+      "credit": [
+        "The al-Sabah Collection, Kuwait",
+        "LNS 1809 J ab"
+      ],
+      "note": "大圆盘上嵌出一朵花，下方还垂着两座小穹顶。转到侧面，盘缘伸出的小花才显眼。背面金管穿过耳垂，展签提到同时代的细密画中也能看到这种戴法。",
+      "photos": [
+        {
+          "file": "f37e297f67cd329c011bd6.webp",
+          "thumb": "3bbce8256c69ce45180354.webp",
+          "caption": "全貌",
+          "width": 640,
+          "height": 480
+        },
+        {
+          "file": "0148bedcdeebde20ffab32.webp",
+          "thumb": "0148bedcdeebde20ffab32.webp",
+          "caption": "花形镶座与珠坠 · 其一",
+          "width": 1280,
+          "height": 1707
+        },
+        {
+          "file": "37604f4e283c19c4e03b57.webp",
+          "thumb": "37604f4e283c19c4e03b57.webp",
+          "caption": "花形镶座与珠坠 · 其二",
+          "width": 1280,
+          "height": 1707
+        }
+      ],
+      "labels": [
+        {
+          "file": "77c3e7af762d71a01800a9.webp",
+          "caption": "展签"
+        }
+      ],
+      "related": [
+        "4850",
+        "4856",
+        "4867",
+        "4844"
+      ]
+    },
+    {
+      "id": "5091",
+      "name": "伊斯兰历1016年诗铭水壶",
+      "source": "A",
+      "category": "3",
+      "featured": false,
+      "facts": "伊朗，萨法维王朝 · 1607至1608年",
+      "material": "黄铜，铸造、錾刻、填黑",
+      "credit": [
+        "The Hossein Afshar Collection"
+      ],
+      "note": "壶腹上的波斯诗写满盛爱之水的金壶。绕到背面，沿壶柄往下找，还能读到祝语、物主名和伊斯兰历1016年的纪年。",
+      "photos": [
+        {
+          "file": "ac3ed59c140515842481aa.webp",
+          "thumb": "5edfb4ad91755386067d2f.webp",
+          "caption": "侧面",
+          "width": 480,
+          "height": 640
+        },
+        {
+          "file": "b069d484266f33b06b20b2.webp",
+          "thumb": "b069d484266f33b06b20b2.webp",
+          "caption": "背面",
+          "width": 1185,
+          "height": 1580
+        },
+        {
+          "file": "23428c8a3443a2c25a9044.webp",
+          "thumb": "23428c8a3443a2c25a9044.webp",
+          "caption": "壶肩铭文",
+          "width": 1185,
+          "height": 1580
+        }
+      ],
+      "labels": [
+        {
+          "file": "4ca42a2b2b718639d9feb9.webp",
+          "caption": "展签"
+        }
+      ],
+      "related": [
+        "4917",
+        "4969",
+        "4911"
+      ],
+      "aliases": [
+        "萨非王朝",
+        "Safavid"
+      ]
+    },
+    {
+      "id": "4901",
+      "name": "青花花口游鸭陶盘",
+      "source": "A",
+      "category": "2",
+      "featured": false,
+      "facts": "伊朗，帖木儿王朝 · 15世纪末",
+      "material": "石英陶胎，透明釉下蓝彩",
+      "credit": [
+        "The Hossein Afshar Collection"
+      ],
+      "note": "阔沿、浅腹和花口都让人想起元代青花大盘。再看水草间游动的鸭子，和圣安东尼奥所见的双鸭盘并看，水面被分成了很不一样的几圈。",
+      "photos": [
+        {
+          "file": "dc401413997aaf7dcfcdf7.webp",
+          "thumb": "f8d63db098f5917d2e3665.webp",
+          "caption": "全貌",
+          "width": 480,
+          "height": 640
+        }
+      ],
+      "labels": [
+        {
+          "file": "cd67fa217bebafce913d29.webp",
+          "caption": "展签"
+        }
+      ],
+      "related": [
+        "4897",
+        "4899",
+        "4927",
+        "5009"
+      ],
+      "link": {
+        "url": "https://qm2.github.io/museum-notes/yuan-blue-and-white/",
+        "title": "对照元青花大盘"
+      },
+      "aliases": [
+        "石英胎",
+        "砂玻陶",
+        "stonepaste",
+        "fritware",
+        "青花花口游鸭盘"
+      ]
+    },
+    {
+      "id": "5027",
+      "name": "白地黑字库法体碗",
+      "source": "S",
+      "category": "2",
+      "featured": false,
+      "facts": "伊朗 · 10世纪",
+      "material": "陶胎，白化妆土上黑彩、透明釉",
+      "credit": [
+        "The al-Sabah Collection, Kuwait",
+        "LNS 2 C"
+      ],
+      "note": "几道黑色长笔顺着碗壁伸展，几乎把整个碗心留白。展签将这句库法体铭文译作「愿你得到丰厚的回报」。捧起碗的人，也是读到祝愿的人。",
+      "photos": [
+        {
+          "file": "a6df4492eb8840bef0d178.webp",
+          "thumb": "c514ab07fa3e86f7b39ffa.webp",
+          "caption": "全貌",
+          "width": 480,
+          "height": 640
+        }
+      ],
+      "labels": [
+        {
+          "file": "0bdfbb28429db96aa256a9.webp",
+          "caption": "展签"
+        }
+      ],
+      "related": [
+        "5013",
+        "5025",
+        "5029"
+      ],
+      "aliases": [
+        "Kufic",
+        "库菲体",
+        "萨曼王朝",
+        "Samanid"
+      ],
+      "reading": [
+        [
+          "书法随碗壁展开",
+          "白色化妆土先把陶胎的本色遮住，黑字写在白地上，再罩透明釉。字的长笔随碗壁倾斜，字与字之间留下的空白也成了装饰。10世纪伊朗东部和中亚的萨曼王朝陶器中常见这种处理。"
+        ]
+      ],
+      "references": [
+        "call"
       ]
     },
     {
@@ -926,6 +1500,10 @@
         "4840",
         "4951",
         "4846"
+      ],
+      "aliases": [
+        "niello",
+        "乌银镶嵌"
       ]
     },
     {
@@ -1594,7 +2172,7 @@
       "category": "2",
       "featured": false,
       "facts": "伊朗，伊儿汗国 · 13世纪末至14世纪中叶",
-      "material": "石英胎，绿松石釉下黑彩",
+      "material": "石英陶胎，绿松石釉下黑彩",
       "credit": [
         "The Hossein Afshar Collection"
       ],
@@ -1617,6 +2195,14 @@
       "related": [
         "5005",
         "4879"
+      ],
+      "aliases": [
+        "石英胎",
+        "砂玻陶",
+        "stonepaste",
+        "fritware",
+        "伊尔汗国",
+        "Ilkhanid"
       ]
     },
     {
@@ -1657,12 +2243,12 @@
     },
     {
       "id": "4897",
-      "name": "青花麒麟纹碗",
+      "name": "青花麒麟纹陶碗",
       "source": "A",
       "category": "2",
       "featured": false,
       "facts": "伊朗，萨法维王朝 · 17世纪",
-      "material": "石英胎，透明釉下蓝黑彩",
+      "material": "石英陶胎，透明釉下蓝黑彩",
       "credit": [
         "The Hossein Afshar Collection"
       ],
@@ -1687,16 +2273,25 @@
         "4899",
         "4927",
         "5009"
+      ],
+      "aliases": [
+        "石英胎",
+        "砂玻陶",
+        "stonepaste",
+        "fritware",
+        "萨非王朝",
+        "Safavid",
+        "青花麒麟纹碗"
       ]
     },
     {
       "id": "4899",
-      "name": "青花水仙纹大盘",
+      "name": "青花水仙纹大陶盘",
       "source": "A",
       "category": "2",
       "featured": false,
       "facts": "伊朗，萨法维王朝 · 17世纪",
-      "material": "石英胎，透明釉下蓝彩",
+      "material": "石英陶胎，透明釉下蓝彩",
       "credit": [
         "The Hossein Afshar Collection"
       ],
@@ -1721,6 +2316,15 @@
         "4897",
         "4927",
         "5009"
+      ],
+      "aliases": [
+        "石英胎",
+        "砂玻陶",
+        "stonepaste",
+        "fritware",
+        "萨非王朝",
+        "Safavid",
+        "青花水仙纹大盘"
       ]
     },
     {
@@ -1806,14 +2410,14 @@
     },
     {
       "id": "4909",
-      "name": "所罗门宝座遗址龙凤铭文砖",
+      "name": "所罗门宝座遗址龙凤纹描金铭文砖",
       "source": "U",
       "category": "2",
       "featured": false,
       "facts": "伊朗，伊儿汗国，塔赫特苏莱曼 · 13世纪后半叶",
-      "material": "石英胎，模制、釉上彩、描金",
+      "material": "石英陶胎，模制、釉上彩、描金",
       "credit": [],
-      "note": "这块蓝地大砖原属一条连续的铭文饰带。字画之间的空隙里，龙凤与枝叶相互穿插。",
+      "note": "这块蓝地大砖原属一条连续的铭文饰带。笔画之间，龙凤与枝叶相互穿插。",
       "photos": [
         {
           "file": "f74fa9727bc58c3d04e590.webp",
@@ -1830,8 +2434,26 @@
         }
       ],
       "related": [
+        "5119",
         "5121",
         "5117"
+      ],
+      "aliases": [
+        "石英胎",
+        "砂玻陶",
+        "stonepaste",
+        "fritware",
+        "伊尔汗国",
+        "Ilkhanid",
+        "lajvardina",
+        "Takht-i Sulayman",
+        "塔赫特苏莱曼"
+      ],
+      "reading": [
+        [
+          "蓝地上的描金",
+          "这种在深蓝釉面上绘彩、施金的陶器称为 lājvardīna。与三叶拱内题诗的虹彩砖并看，两者都为伊儿汗国宫室增添金色，所用工艺却各有不同。"
+        ]
       ]
     },
     {
@@ -1841,7 +2463,7 @@
       "category": "2",
       "featured": false,
       "facts": "伊朗，塞尔柱时期 · 11世纪末至12世纪中叶",
-      "material": "石英胎，模制、透明釉下蓝彩",
+      "material": "石英陶胎，模制、透明釉下蓝彩",
       "credit": [],
       "note": "两个壶嘴连成一个提手。液体从牛嘴的小孔流出，较大的口让空气进入，水流因而更平稳。",
       "photos": [
@@ -1863,6 +2485,12 @@
         "4917",
         "5091",
         "4969"
+      ],
+      "aliases": [
+        "石英胎",
+        "砂玻陶",
+        "stonepaste",
+        "fritware"
       ]
     },
     {
@@ -1922,21 +2550,25 @@
           "caption": "展签"
         }
       ],
-      "related": []
+      "related": [],
+      "aliases": [
+        "马木留克",
+        "Mamluk"
+      ]
     },
     {
       "id": "4919",
-      "name": "《莱拉与马杰农》釉砖画",
+      "name": "《蕾莉与马杰农》釉砖画",
       "source": "M",
       "category": "2",
       "featured": false,
       "facts": "伊朗，萨法维王朝 · 17世纪",
-      "material": "石英胎，黑彩分隔多色釉",
+      "material": "石英陶胎，黑彩分隔多色釉",
       "credit": [
         "The Museum of Fine Arts, Houston",
         "2017.423"
       ],
-      "note": "找一找树下相对的恋人和围拢的动物。尼扎米《五卷诗》中的故事，从手中翻阅的书页走到了宫殿或花园亭阁的墙面上。细黑线隔开釉色，砖缝又把画面分成小格。",
+      "note": "找一找树下相对的恋人和围拢的动物。内扎米《五卷诗》中的故事，从手中翻阅的书页走到了宫殿或花园亭阁的墙面上。细黑线隔开釉色，砖缝又把画面分成小格。",
       "photos": [
         {
           "file": "51217e0372b481fce1634c.webp",
@@ -1956,6 +2588,21 @@
         "4933",
         "4929",
         "5001"
+      ],
+      "aliases": [
+        "石英胎",
+        "砂玻陶",
+        "stonepaste",
+        "fritware",
+        "萨非王朝",
+        "Safavid",
+        "尼扎米",
+        "莱拉与马杰农",
+        "莱伊丽和马季农",
+        "Nizami",
+        "Layla",
+        "Majnun",
+        "Khamsa"
       ]
     },
     {
@@ -2066,7 +2713,7 @@
       "category": "2",
       "featured": false,
       "facts": "土耳其，奥斯曼帝国 · 16世纪上半叶",
-      "material": "石英胎，透明釉下蓝彩",
+      "material": "石英陶胎，透明釉下蓝彩",
       "credit": [
         "The Museum of Fine Arts, Houston",
         "2007.1304"
@@ -2096,7 +2743,13 @@
       "link": {
         "url": "https://emuseum.mfah.org/objects/86590/tondino",
         "title": "馆方藏品页"
-      }
+      },
+      "aliases": [
+        "石英胎",
+        "砂玻陶",
+        "stonepaste",
+        "fritware"
+      ]
     },
     {
       "id": "4929",
@@ -2437,56 +3090,8 @@
       ]
     },
     {
-      "id": "4951",
-      "name": "一第纳尔与十第纳尔金币",
-      "source": "S",
-      "category": "5",
-      "featured": false,
-      "facts": "倭马亚叙利亚与古尔王朝加兹尼 · 696至697年、1204至1205年",
-      "material": "金，分别重4.2克与44.6克",
-      "credit": [
-        "The al-Sabah Collection, Kuwait",
-        "LNS 251 N / LNS 12372 N"
-      ],
-      "note": "两枚金币并列，直径的差别一目了然。小币铸于伊斯兰历77年，大币铸于601年，相隔五百多年。",
-      "photos": [
-        {
-          "file": "cc52174ebbcb3cf8ac27de.webp",
-          "thumb": "cc52174ebbcb3cf8ac27de.webp",
-          "caption": "全貌",
-          "width": 1185,
-          "height": 1580
-        },
-        {
-          "file": "688d344e68c7b4b50ee040.webp",
-          "thumb": "688d344e68c7b4b50ee040.webp",
-          "caption": "一第纳尔金币",
-          "width": 1280,
-          "height": 1707
-        },
-        {
-          "file": "893035a97338bfe1dcb0f7.webp",
-          "thumb": "893035a97338bfe1dcb0f7.webp",
-          "caption": "十第纳尔金币",
-          "width": 1280,
-          "height": 1707
-        }
-      ],
-      "labels": [
-        {
-          "file": "de716859c971e518550fab.webp",
-          "caption": "展签"
-        }
-      ],
-      "related": [
-        "4840",
-        "4846",
-        "4848"
-      ]
-    },
-    {
       "id": "4953",
-      "name": "尼沙普尔匠人署名木门",
+      "name": "内沙布尔匠人署名木门",
       "source": "S",
       "category": "2",
       "featured": false,
@@ -2496,7 +3101,7 @@
         "The al-Sabah Collection, Kuwait",
         "LNS 64 W"
       ],
-      "note": "两扇门的上格刻下工匠库特卜丁的名字、父名与完工年月。顺着残存的金彩向下看，几何分格里又长出卷枝。",
+      "note": "两扇门的上格刻下匠人库特卜丁、父亲阿里和完工的年月。沿描金的痕迹向下看，几何分格里又长出卷枝。匠人署名中的「内沙布里」表示他与内沙布尔的渊源。",
       "photos": [
         {
           "file": "34205db24c66270b42a1b4.webp",
@@ -2521,6 +3126,12 @@
       ],
       "related": [
         "5160"
+      ],
+      "aliases": [
+        "尼沙普尔",
+        "尼沙布尔",
+        "Nishapur",
+        "Nishabur"
       ]
     },
     {
@@ -2704,36 +3315,6 @@
       "related": []
     },
     {
-      "id": "4967",
-      "name": "红金彩四瓣花碗",
-      "source": "S",
-      "category": "2",
-      "featured": false,
-      "facts": "或伊拉克 · 9世纪",
-      "material": "陶胎，乳白釉上金彩",
-      "credit": [
-        "The al-Sabah Collection, Kuwait",
-        "LNS 223 C"
-      ],
-      "note": "碗心四瓣花透出少见的深红色。含金属的彩料在缺氧窑火中再次烧成，红、黄、褐几种色泽在同一片釉面上浮动。",
-      "photos": [
-        {
-          "file": "678eb2453a7ed2e92534fa.webp",
-          "thumb": "678eb2453a7ed2e92534fa.webp",
-          "caption": "全貌",
-          "width": 1185,
-          "height": 1580
-        }
-      ],
-      "labels": [
-        {
-          "file": "be9df88e718b03bf038ba5.webp",
-          "caption": "展签"
-        }
-      ],
-      "related": []
-    },
-    {
       "id": "4969",
       "name": "细颈铜执壶",
       "source": "S",
@@ -2807,7 +3388,7 @@
       "category": "2",
       "featured": false,
       "facts": "伊朗，伊儿汗国 · 13世纪末至14世纪初",
-      "material": "石英胎，釉下彩",
+      "material": "石英陶胎，釉下彩",
       "credit": [
         "The al-Sabah Collection, Kuwait",
         "LNS 28 C"
@@ -2831,6 +3412,14 @@
       "related": [
         "4973",
         "5021"
+      ],
+      "aliases": [
+        "石英胎",
+        "砂玻陶",
+        "stonepaste",
+        "fritware",
+        "伊尔汗国",
+        "Ilkhanid"
       ]
     },
     {
@@ -2840,7 +3429,7 @@
       "category": "2",
       "featured": false,
       "facts": "伊朗 · 13世纪后半叶",
-      "material": "石英胎，釉下彩、彩釉",
+      "material": "石英陶胎，釉下彩、彩釉",
       "credit": [
         "The al-Sabah Collection, Kuwait",
         "LNS 305 C"
@@ -2861,7 +3450,13 @@
           "caption": "展签"
         }
       ],
-      "related": []
+      "related": [],
+      "aliases": [
+        "石英胎",
+        "砂玻陶",
+        "stonepaste",
+        "fritware"
+      ]
     },
     {
       "id": "4981",
@@ -3098,7 +3693,7 @@
     },
     {
       "id": "4995",
-      "name": "菲尔多西《王书》交战图",
+      "name": "菲尔多西《列王纪》交战图",
       "source": "S",
       "category": "1",
       "featured": false,
@@ -3108,7 +3703,7 @@
         "The al-Sabah Collection, Kuwait",
         "LNS 32 MS"
       ],
-      "note": "细长的画面嵌在多栏诗行之间。画里的兵器彼此交错，落到下一行，整齐的竖栏又合起来。",
+      "note": "这幅交战图出自伊儿汗国时期的《列王纪》抄本，比塔赫玛斯普本早约两个世纪。兵器交错的战场被压进一道横长的画幅，上下两端，诗句仍分栏整齐地抄写。",
       "photos": [
         {
           "file": "9b6ad0d8e090dfa661de0c.webp",
@@ -3128,6 +3723,24 @@
         "5129",
         "5131",
         "5119"
+      ],
+      "aliases": [
+        "王书",
+        "列王纪",
+        "沙纳玛",
+        "Shahnameh",
+        "Shahnama",
+        "菲尔多西",
+        "菲尔杜西",
+        "Firdawsi",
+        "Ferdowsi",
+        "Book of Kings"
+      ],
+      "reading": [
+        [
+          "同一部史诗，不同的书页",
+          "与比詹追击法鲁德的一页并看。这里，诗行规定了画面的宽度。到了16世纪那一叶，城墙从左边伸出文字栏，城头的观者也有了立足之处。"
+        ]
       ]
     },
     {
@@ -3161,6 +3774,10 @@
       "related": [
         "5103",
         "5099"
+      ],
+      "aliases": [
+        "萨非王朝",
+        "Safavid"
       ]
     },
     {
@@ -3195,7 +3812,7 @@
     },
     {
       "id": "5001",
-      "name": "尼扎米《五卷诗》霍斯劳击狮",
+      "name": "内扎米《五卷诗》霍斯鲁击狮",
       "source": "S",
       "category": "1",
       "featured": false,
@@ -3205,7 +3822,7 @@
         "The al-Sabah Collection, Kuwait",
         "LNS 28 MS"
       ],
-      "note": "把视线从叙事的中心移向帐门。霍斯劳徒手击退闯入营地的狮子，希琳在门边目睹了这一幕。",
+      "note": "波斯诗人内扎米的《五卷诗》中，第二部长诗讲述霍斯鲁与西琳的爱情。霍斯鲁徒手击退闯入营地的狮子。把视线从人狮搏斗处移向帐门，西琳正站在那里，目睹这一幕。",
       "photos": [
         {
           "file": "b5f15225a064407388f9b0.webp",
@@ -3225,6 +3842,15 @@
         "4933",
         "4929",
         "4919"
+      ],
+      "aliases": [
+        "尼扎米",
+        "霍斯劳",
+        "希琳",
+        "Khusraw",
+        "Shirin",
+        "Nizami",
+        "Khamsa"
       ]
     },
     {
@@ -3270,7 +3896,7 @@
       "category": "2",
       "featured": false,
       "facts": "叙利亚 · 13世纪",
-      "material": "石英胎，绿松石釉下黑彩",
+      "material": "石英陶胎，绿松石釉下黑彩",
       "credit": [
         "The al-Sabah Collection, Kuwait",
         "LNS 104 C"
@@ -3294,6 +3920,12 @@
       "related": [
         "4893",
         "4879"
+      ],
+      "aliases": [
+        "石英胎",
+        "砂玻陶",
+        "stonepaste",
+        "fritware"
       ]
     },
     {
@@ -3324,16 +3956,22 @@
           "caption": "展签"
         }
       ],
-      "related": []
+      "related": [],
+      "aliases": [
+        "马木留克",
+        "Mamluk",
+        "三一体",
+        "thuluth"
+      ]
     },
     {
       "id": "5009",
-      "name": "青花团花纹盘",
+      "name": "青花团花纹陶盘",
       "source": "S",
       "category": "2",
       "featured": false,
       "facts": "伊朗，萨法维王朝 · 17世纪",
-      "material": "石英胎，釉下彩",
+      "material": "石英陶胎，釉下彩",
       "credit": [
         "The al-Sabah Collection, Kuwait",
         "LNS 101 C"
@@ -3359,6 +3997,15 @@
         "4897",
         "4899",
         "4927"
+      ],
+      "aliases": [
+        "石英胎",
+        "砂玻陶",
+        "stonepaste",
+        "fritware",
+        "萨非王朝",
+        "Safavid",
+        "青花团花纹盘"
       ]
     },
     {
@@ -3368,7 +4015,7 @@
       "category": "2",
       "featured": false,
       "facts": "伊朗，萨法维王朝 · 17世纪初",
-      "material": "石英胎，釉下彩",
+      "material": "石英陶胎，釉下彩",
       "credit": [
         "The al-Sabah Collection, Kuwait",
         "LNS 180 C"
@@ -3389,7 +4036,15 @@
           "caption": "展签"
         }
       ],
-      "related": []
+      "related": [],
+      "aliases": [
+        "石英胎",
+        "砂玻陶",
+        "stonepaste",
+        "fritware",
+        "萨非王朝",
+        "Safavid"
+      ]
     },
     {
       "id": "5013",
@@ -3432,7 +4087,7 @@
       "category": "2",
       "featured": false,
       "facts": "土耳其，伊兹尼克 · 16世纪末",
-      "material": "石英胎，釉下彩",
+      "material": "石英陶胎，釉下彩",
       "credit": [
         "The al-Sabah Collection, Kuwait",
         "LNS 102 C"
@@ -3453,7 +4108,13 @@
           "caption": "展签"
         }
       ],
-      "related": []
+      "related": [],
+      "aliases": [
+        "石英胎",
+        "砂玻陶",
+        "stonepaste",
+        "fritware"
+      ]
     },
     {
       "id": "5019",
@@ -3462,7 +4123,7 @@
       "category": "2",
       "featured": false,
       "facts": "土耳其，伊兹尼克 · 16世纪上半叶",
-      "material": "石英胎，釉下彩",
+      "material": "石英陶胎，釉下彩",
       "credit": [
         "The al-Sabah Collection, Kuwait",
         "LNS 327 C"
@@ -3485,16 +4146,22 @@
       ],
       "related": [
         "5162"
+      ],
+      "aliases": [
+        "石英胎",
+        "砂玻陶",
+        "stonepaste",
+        "fritware"
       ]
     },
     {
       "id": "5021",
-      "name": "骑者纹米奈彩碗",
+      "name": "骑者纹米纳伊陶碗",
       "source": "S",
       "category": "2",
       "featured": false,
       "facts": "伊朗 · 12世纪末至13世纪",
-      "material": "石英胎，釉上彩、描金",
+      "material": "石英陶胎，釉上彩、描金",
       "credit": [
         "The al-Sabah Collection, Kuwait",
         "LNS 306 C"
@@ -3516,8 +4183,34 @@
         }
       ],
       "related": [
+        "5029",
         "4973",
         "4975"
+      ],
+      "aliases": [
+        "石英胎",
+        "砂玻陶",
+        "stonepaste",
+        "fritware",
+        "米奈陶",
+        "米奈彩",
+        "米纳伊彩",
+        "米纳伊陶",
+        "米纳伊彩釉",
+        "米奈彩碗",
+        "骑者纹米奈彩碗",
+        "minai",
+        "mīnāʾī",
+        "haft rang"
+      ],
+      "reading": [
+        [
+          "碗沿有两种书体",
+          "围坐的六个人将骑者环在中央。展签指出，内沿以库法体反复书写一个词，外壁则以纳斯赫体书写较长的句子。沿口内外两圈，文字也有疏密两种节奏。"
+        ]
+      ],
+      "references": [
+        "cer"
       ]
     },
     {
@@ -3556,17 +4249,17 @@
     },
     {
       "id": "5029",
-      "name": "金彩大鸟纹碗",
+      "name": "大鸟纹虹彩陶碗",
       "source": "S",
       "category": "2",
       "featured": false,
       "facts": "伊朗 · 12世纪末",
-      "material": "石英胎，乳白釉上金彩",
+      "material": "石英陶胎，乳白釉上虹彩",
       "credit": [
         "The al-Sabah Collection, Kuwait",
         "LNS 406 C"
       ],
-      "note": "鸟喙回转，翅羽压成几层弧线。白色鸟身几乎撑满碗心，褐色金彩从羽翼的空隙透出来。",
+      "note": "鸟首回转，翅膀张开。白色鸟身几乎撑满碗心，褐色虹彩从羽翼的空隙透出来。顺着白釉留出的轮廓看，几道弧线就分出了层叠的羽毛。",
       "photos": [
         {
           "file": "a341406ffa421da4248723.webp",
@@ -3583,9 +4276,38 @@
         }
       ],
       "related": [
+        "5021",
+        "4967",
+        "4973",
         "5027",
         "5013",
         "5025"
+      ],
+      "aliases": [
+        "石英胎",
+        "砂玻陶",
+        "stonepaste",
+        "fritware",
+        "金彩陶",
+        "金彩",
+        "虹彩陶",
+        "虹彩釉",
+        "拉斯特彩",
+        "lustreware",
+        "lusterware",
+        "lustware",
+        "lustre",
+        "luster"
+      ],
+      "reading": [
+        [
+          "一只小碗里的大形象",
+          "展签将它归入伊朗卡尚的虹彩陶传统。与9世纪四瓣花碗相比，这只碗以一种主色衬出大块白地，鸟的剪影在几步之外也清楚。埃及和伊拉克陶器上也见回首展翅的鸟。"
+        ]
+      ],
+      "references": [
+        "wing",
+        "cer"
       ]
     },
     {
@@ -3618,6 +4340,10 @@
       ],
       "related": [
         "5079"
+      ],
+      "aliases": [
+        "萨非王朝",
+        "Safavid"
       ]
     },
     {
@@ -3656,7 +4382,7 @@
       "category": "2",
       "featured": false,
       "facts": "伊朗文化圈 · 17世纪",
-      "material": "施釉石英胎",
+      "material": "施釉石英陶胎",
       "credit": [
         "The al-Sabah Collection, Kuwait",
         "LNS 1026 C a-c"
@@ -3677,7 +4403,13 @@
           "caption": "展签"
         }
       ],
-      "related": []
+      "related": [],
+      "aliases": [
+        "石英胎",
+        "砂玻陶",
+        "stonepaste",
+        "fritware"
+      ]
     },
     {
       "id": "5037",
@@ -3707,7 +4439,11 @@
           "caption": "展签"
         }
       ],
-      "related": []
+      "related": [],
+      "aliases": [
+        "萨非王朝",
+        "Safavid"
+      ]
     },
     {
       "id": "5039",
@@ -3942,6 +4678,14 @@
         "5059",
         "5085",
         "5073"
+      ],
+      "references": [
+        "pol"
+      ],
+      "aliases": [
+        "Polonaise",
+        "波兰毯",
+        "波洛奈兹"
       ]
     },
     {
@@ -3972,7 +4716,11 @@
           "caption": "展签"
         }
       ],
-      "related": []
+      "related": [],
+      "aliases": [
+        "马木留克",
+        "Mamluk"
+      ]
     },
     {
       "id": "5055",
@@ -4035,6 +4783,10 @@
         "5059",
         "5085",
         "5051"
+      ],
+      "aliases": [
+        "萨非王朝",
+        "Safavid"
       ]
     },
     {
@@ -4066,6 +4818,10 @@
       ],
       "related": [
         "5077"
+      ],
+      "aliases": [
+        "萨非王朝",
+        "Safavid"
       ]
     },
     {
@@ -4097,6 +4853,10 @@
       ],
       "related": [
         "5075"
+      ],
+      "aliases": [
+        "萨非王朝",
+        "Safavid"
       ]
     },
     {
@@ -4161,6 +4921,10 @@
       "related": [
         "4971",
         "5041"
+      ],
+      "aliases": [
+        "萨非王朝",
+        "Safavid"
       ]
     },
     {
@@ -4252,6 +5016,10 @@
       ],
       "related": [
         "5049"
+      ],
+      "aliases": [
+        "萨非王朝",
+        "Safavid"
       ]
     },
     {
@@ -4281,7 +5049,11 @@
           "caption": "展签"
         }
       ],
-      "related": []
+      "related": [],
+      "aliases": [
+        "萨非王朝",
+        "Safavid"
+      ]
     },
     {
       "id": "5099",
@@ -4313,6 +5085,10 @@
       "related": [
         "5103",
         "4997"
+      ],
+      "aliases": [
+        "萨非王朝",
+        "Safavid"
       ]
     },
     {
@@ -4342,7 +5118,11 @@
           "caption": "展签"
         }
       ],
-      "related": []
+      "related": [],
+      "aliases": [
+        "萨非王朝",
+        "Safavid"
+      ]
     },
     {
       "id": "5103",
@@ -4374,6 +5154,10 @@
       "related": [
         "4997",
         "5099"
+      ],
+      "aliases": [
+        "萨非王朝",
+        "Safavid"
       ]
     },
     {
@@ -4404,7 +5188,11 @@
           "caption": "展签"
         }
       ],
-      "related": []
+      "related": [],
+      "aliases": [
+        "马木留克",
+        "Mamluk"
+      ]
     },
     {
       "id": "5107",
@@ -4530,6 +5318,10 @@
       "related": [
         "4981",
         "5284"
+      ],
+      "aliases": [
+        "伊尔汗国",
+        "Ilkhanid"
       ]
     },
     {
@@ -4560,16 +5352,20 @@
           "caption": "展签"
         }
       ],
-      "related": []
+      "related": [],
+      "aliases": [
+        "萨非王朝",
+        "Safavid"
+      ]
     },
     {
       "id": "5117",
-      "name": "蓝字金彩浮雕砖",
+      "name": "蓝彩铭文浮雕虹彩陶砖",
       "source": "A",
       "category": "2",
       "featured": false,
       "facts": "伊朗，伊儿汗国 · 14世纪初",
-      "material": "模制石英胎，蓝彩、绿松石彩、金彩",
+      "material": "模制石英陶胎，蓝彩、绿松石彩、虹彩",
       "credit": [
         "The Hossein Afshar Collection"
       ],
@@ -4593,20 +5389,40 @@
         "5121",
         "4909",
         "5293"
+      ],
+      "aliases": [
+        "石英胎",
+        "砂玻陶",
+        "stonepaste",
+        "fritware",
+        "伊尔汗国",
+        "Ilkhanid",
+        "金彩陶",
+        "金彩",
+        "虹彩陶",
+        "虹彩釉",
+        "拉斯特彩",
+        "lustreware",
+        "lusterware",
+        "lustware",
+        "lustre",
+        "luster",
+        "金彩砖",
+        "虹彩砖"
       ]
     },
     {
       "id": "5119",
-      "name": "《王书》诗句金彩砖",
+      "name": "《列王纪》诗句虹彩陶砖",
       "source": "A",
       "category": "2",
       "featured": false,
       "facts": "伊朗，伊儿汗国 · 约1270年",
-      "material": "模制石英胎，蓝彩、绿松石彩、金彩",
+      "material": "模制石英陶胎，蓝彩、绿松石彩、虹彩",
       "credit": [
         "The Hossein Afshar Collection"
       ],
-      "note": "三叶拱里藏着菲尔多西《王书》的诗句。展签提到其中一块写的是鲁斯塔姆与伊斯凡迪亚尔故事的开篇。诗行从纸页移上了伊儿汗王宫的墙壁。",
+      "note": "两块虹彩陶砖原用于伊儿汗国的宫殿或季节性行宫。其中一块摘录鲁斯塔姆与伊斯凡迪亚尔故事的开篇，嵌在三叶拱内。",
       "photos": [
         {
           "file": "616e6a8d65f2fd42a2e84e.webp",
@@ -4623,19 +5439,56 @@
         }
       ],
       "related": [
+        "4909",
         "5129",
         "5131",
         "4995"
+      ],
+      "aliases": [
+        "石英胎",
+        "砂玻陶",
+        "stonepaste",
+        "fritware",
+        "伊尔汗国",
+        "Ilkhanid",
+        "王书",
+        "列王纪",
+        "沙纳玛",
+        "Shahnameh",
+        "Shahnama",
+        "菲尔多西",
+        "菲尔杜西",
+        "Firdawsi",
+        "Ferdowsi",
+        "Book of Kings",
+        "金彩陶",
+        "金彩",
+        "虹彩陶",
+        "虹彩釉",
+        "拉斯特彩",
+        "lustreware",
+        "lusterware",
+        "lustware",
+        "lustre",
+        "luster",
+        "金彩砖",
+        "虹彩砖"
+      ],
+      "reading": [
+        [
+          "从纸上读到墙上",
+          "在塔赫玛斯普本问世约两个半世纪前，《列王纪》已经进入伊儿汗宫廷的建筑装饰。蓝字横过三叶拱，拱肩的枝条末端又化成兽首。靠近看才能分辨出这些细节，退远时先看见的是连成一带的诗句。"
+        ]
       ]
     },
     {
       "id": "5121",
-      "name": "钴蓝铭文金彩砖",
+      "name": "钴蓝铭文虹彩陶砖",
       "source": "A",
       "category": "2",
       "featured": false,
       "facts": "伊朗，伊儿汗国 · 约1310年",
-      "material": "模制石英胎，蓝彩、绿松石彩、金彩",
+      "material": "模制石英陶胎，蓝彩、绿松石彩、虹彩",
       "credit": [
         "The Hossein Afshar Collection"
       ],
@@ -4658,6 +5511,26 @@
       "related": [
         "5117",
         "4909"
+      ],
+      "aliases": [
+        "石英胎",
+        "砂玻陶",
+        "stonepaste",
+        "fritware",
+        "伊尔汗国",
+        "Ilkhanid",
+        "金彩陶",
+        "金彩",
+        "虹彩陶",
+        "虹彩釉",
+        "拉斯特彩",
+        "lustreware",
+        "lusterware",
+        "lustware",
+        "lustre",
+        "luster",
+        "金彩砖",
+        "虹彩砖"
       ]
     },
     {
@@ -4690,6 +5563,10 @@
       ],
       "related": [
         "5301"
+      ],
+      "aliases": [
+        "萨非王朝",
+        "Safavid"
       ]
     },
     {
@@ -4764,7 +5641,7 @@
       "category": "2",
       "featured": false,
       "facts": "伊朗，萨法维王朝 · 17世纪",
-      "material": "石英胎，彩釉",
+      "material": "石英陶胎，彩釉",
       "credit": [
         "The al-Sabah Collection, Kuwait",
         "LNS 1024 C"
@@ -4788,6 +5665,14 @@
       "related": [
         "5035",
         "4919"
+      ],
+      "aliases": [
+        "石英胎",
+        "砂玻陶",
+        "stonepaste",
+        "fritware",
+        "萨非王朝",
+        "Safavid"
       ]
     },
     {
@@ -4830,7 +5715,7 @@
       "category": "2",
       "featured": false,
       "facts": "土耳其，奥斯曼时期 · 16世纪末",
-      "material": "石英胎，釉下彩",
+      "material": "石英陶胎，釉下彩",
       "credit": [
         "The al-Sabah Collection, Kuwait",
         "LNS 16 C / LNS 164 C"
@@ -4861,6 +5746,12 @@
       "related": [
         "5047",
         "5019"
+      ],
+      "aliases": [
+        "石英胎",
+        "砂玻陶",
+        "stonepaste",
+        "fritware"
       ]
     },
     {
@@ -4870,7 +5761,7 @@
       "category": "2",
       "featured": false,
       "facts": "土耳其，奥斯曼时期 · 16世纪初",
-      "material": "石英胎，透明釉下蓝彩",
+      "material": "石英陶胎，透明釉下蓝彩",
       "credit": [
         "The al-Sabah Collection, Kuwait",
         "LNS 78 C a–b"
@@ -4894,6 +5785,12 @@
       "related": [
         "5019",
         "4927"
+      ],
+      "aliases": [
+        "石英胎",
+        "砂玻陶",
+        "stonepaste",
+        "fritware"
       ]
     },
     {
@@ -4927,6 +5824,10 @@
       "related": [
         "5170",
         "5123"
+      ],
+      "aliases": [
+        "Kufic",
+        "库菲体"
       ]
     },
     {
@@ -4960,40 +5861,10 @@
       "related": [
         "5169",
         "5289"
-      ]
-    },
-    {
-      "id": "5172",
-      "name": "哈桑·阿里署名星盘",
-      "source": "S",
-      "category": "6",
-      "featured": true,
-      "facts": "伊朗 · 17世纪末至18世纪",
-      "material": "黄铜，錾刻",
-      "credit": [
-        "The al-Sabah Collection, Kuwait",
-        "LNS 69 M"
       ],
-      "note": "提环下的圆盘内装有十一片盘片。转动镂空的星网，可将星位与刻度相对照。盘上分别留下制作者哈桑·阿里·伊本·哈利勒·穆罕默德和刻工穆罕默德·巴基尔·伊斯法哈尼的名字。",
-      "photos": [
-        {
-          "file": "80aeb264911a865c3272cf.webp",
-          "thumb": "da28613a2c2bc15d575f4e.webp",
-          "caption": "全貌",
-          "width": 480,
-          "height": 640
-        }
-      ],
-      "labels": [
-        {
-          "file": "1f72e5863723707dbaef01.webp",
-          "caption": "展签"
-        }
-      ],
-      "related": [
-        "4991",
-        "5003",
-        "4993"
+      "aliases": [
+        "Kufic",
+        "库菲体"
       ]
     },
     {
@@ -5160,39 +6031,12 @@
       "related": [
         "5176",
         "5180"
-      ]
-    },
-    {
-      "id": "5191",
-      "name": "花丝金珠项链",
-      "source": "S",
-      "category": "5",
-      "featured": false,
-      "facts": "伊朗 · 11至12世纪",
-      "material": "金片、金丝、金珠",
-      "credit": [
-        "The al-Sabah Collection, Kuwait",
-        "LNS 851 J"
       ],
-      "note": "沿两侧的水滴形金饰往下数，椭圆珠串分作四道，最低处又垂下一枚小坠。单枚金饰上的花丝和细珠，把整条项链的节奏缩到指尖大小。",
-      "photos": [
-        {
-          "file": "82e063eaa6d43fd3747d8e.webp",
-          "thumb": "1186f242be399bbf26feed.webp",
-          "caption": "全貌",
-          "width": 480,
-          "height": 360
-        }
-      ],
-      "labels": [
-        {
-          "file": "dc0e0ef4a38c53e63c2dac.webp",
-          "caption": "展签"
-        }
-      ],
-      "related": [
-        "5230",
-        "5221"
+      "aliases": [
+        "Kufic",
+        "库菲体",
+        "三一体",
+        "thuluth"
       ]
     },
     {
@@ -5226,6 +6070,16 @@
       "related": [
         "5230",
         "5236"
+      ],
+      "aliases": [
+        "niello",
+        "乌银镶嵌"
+      ],
+      "reading": [
+        [
+          "换一种看法",
+          "先沿两侧的躯干各看一头兽，再把目光定在两张脸相接的地方。左右两只眼睛此时同属一张脸，垂叶的尖端也刚好收在下巴的位置。沿新月的侧边另刻有一圈向佩戴者致福的库法体铭文。"
+        ]
       ]
     },
     {
@@ -5259,6 +6113,10 @@
       "related": [
         "5200",
         "5202"
+      ],
+      "aliases": [
+        "niello",
+        "乌银镶嵌"
       ]
     },
     {
@@ -5325,6 +6183,10 @@
       "related": [
         "5198",
         "5210"
+      ],
+      "aliases": [
+        "Kufic",
+        "库菲体"
       ]
     },
     {
@@ -5361,39 +6223,6 @@
       ]
     },
     {
-      "id": "5206",
-      "name": "菱形扣金镯一对",
-      "source": "S",
-      "category": "5",
-      "featured": false,
-      "facts": "叙利亚 · 11世纪",
-      "material": "金片、金丝、金珠，锤揲",
-      "credit": [
-        "The al-Sabah Collection, Kuwait",
-        "LNS 7 J ab"
-      ],
-      "note": "宽大的三角形扣面合成菱形，细金丝绞成双股，在金珠之间勾出花叶。向腕侧延伸的部分还饰有鸟纹和库法体祝铭。",
-      "photos": [
-        {
-          "file": "7375371953f826119c752d.webp",
-          "thumb": "33830f25d1a22095921b93.webp",
-          "caption": "全貌",
-          "width": 480,
-          "height": 360
-        }
-      ],
-      "labels": [
-        {
-          "file": "9bd04e5b7697028f8ddce6.webp",
-          "caption": "展签"
-        }
-      ],
-      "related": [
-        "5208",
-        "5219"
-      ]
-    },
-    {
       "id": "5208",
       "name": "嵌尖晶石金镯一对",
       "source": "S",
@@ -5422,9 +6251,19 @@
         }
       ],
       "related": [
-        "5219",
         "5206",
+        "5219",
         "4846"
+      ],
+      "aliases": [
+        "niello",
+        "乌银镶嵌"
+      ],
+      "reading": [
+        [
+          "扣在腕内的鸟",
+          "镯身上有猫科动物，铰链旁又伸出一对兽首。最隐秘的一处在盒形扣底面，深色的嵌饰衬出一只鸟，戴上后便贴着手腕。旁边的银镯采用相近的结构，盒扣却光素得多。"
+        ]
       ]
     },
     {
@@ -5434,7 +6273,7 @@
       "category": "5",
       "featured": false,
       "facts": "埃及 · 11世纪",
-      "material": "金、金丝、金珠",
+      "material": "金、金丝、金粒",
       "credit": [
         "The al-Sabah Collection, Kuwait",
         "LNS 42 J"
@@ -5458,6 +6297,14 @@
       "related": [
         "5202",
         "5212"
+      ],
+      "aliases": [
+        "Kufic",
+        "库菲体",
+        "法蒂玛",
+        "Fatimid",
+        "filigree",
+        "granulation"
       ]
     },
     {
@@ -5491,6 +6338,16 @@
       "related": [
         "5210",
         "5214"
+      ],
+      "aliases": [
+        "niello",
+        "乌银镶嵌"
+      ],
+      "reading": [
+        [
+          "一颗不圆的珍珠",
+          "展签特别指出，在这一时期的伊朗戒指上，硕大的异形珍珠颇为少见。戒台没有把它包严，珍珠起伏的轮廓恰好露在工整的缠枝纹之上。"
+        ]
       ]
     },
     {
@@ -5564,6 +6421,10 @@
       "related": [
         "5204",
         "4963"
+      ],
+      "aliases": [
+        "Kufic",
+        "库菲体"
       ]
     },
     {
@@ -5595,8 +6456,13 @@
         }
       ],
       "related": [
+        "5206",
         "5208",
         "5204"
+      ],
+      "aliases": [
+        "niello",
+        "乌银镶嵌"
       ]
     },
     {
@@ -5606,7 +6472,7 @@
       "category": "5",
       "featured": false,
       "facts": "伊朗 · 11世纪",
-      "material": "金片、金丝、金珠",
+      "material": "金片、金丝、金粒",
       "credit": [
         "The al-Sabah Collection, Kuwait",
         "LNS 2260 J ab"
@@ -5639,7 +6505,7 @@
       "category": "5",
       "featured": false,
       "facts": "伊朗 · 11至12世纪",
-      "material": "水晶、金丝、金珠",
+      "material": "水晶、金丝、金粒",
       "credit": [
         "The al-Sabah Collection, Kuwait",
         "LNS 2311 J"
@@ -5696,6 +6562,16 @@
       "related": [
         "5230",
         "5221"
+      ],
+      "reading": [
+        [
+          "从晚期古代到倭马亚时期",
+          "这枚耳饰与中国唐代前期同时。展签将外围的珠边和装饰母题追溯到伊斯兰兴起以前。再看鸟身与枝叶相接的地方，工匠把一树双鸟收进左右对称的半棕榈叶中，已经显出早期伊斯兰装饰的特点。"
+        ]
+      ],
+      "aliases": [
+        "Umayyad",
+        "倭马亚"
       ]
     },
     {
@@ -5705,7 +6581,7 @@
       "category": "5",
       "featured": false,
       "facts": "伊朗 · 12至13世纪",
-      "material": "金片、金丝、金珠，嵌乌银、尖晶石与绿松石",
+      "material": "金片、金丝、金粒，嵌乌银、尖晶石与绿松石",
       "credit": [
         "The al-Sabah Collection, Kuwait",
         "LNS 4390 J"
@@ -5729,6 +6605,10 @@
       "related": [
         "5223",
         "5194"
+      ],
+      "aliases": [
+        "niello",
+        "乌银镶嵌"
       ]
     },
     {
@@ -5738,7 +6618,7 @@
       "category": "5",
       "featured": false,
       "facts": "埃及或叙利亚 · 11世纪",
-      "material": "金丝、金珠",
+      "material": "金丝、金粒",
       "credit": [
         "The al-Sabah Collection, Kuwait",
         "LNS 45 J"
@@ -5767,9 +6647,25 @@
         }
       ],
       "related": [
+        "5191",
+        "5221",
         "5225",
-        "5194",
-        "5191"
+        "5194"
+      ],
+      "aliases": [
+        "法蒂玛",
+        "Fatimid",
+        "filigree",
+        "granulation"
+      ],
+      "reading": [
+        [
+          "从侧面看新月",
+          "正面的一粒粒凸起，侧看各是一座覆满金粒的小穹顶。边沿的空环原可穿缀珍珠。大都会艺术博物馆所藏的埃及耳饰也留有这类小环。新月形是法蒂玛时期流行的式样，细看弧边、侧壁和背面，才会发现花丝几乎绕遍了整件耳饰。"
+        ]
+      ],
+      "references": [
+        "ear"
       ]
     },
     {
@@ -5779,7 +6675,7 @@
       "category": "2",
       "featured": false,
       "facts": "伊朗 · 12世纪",
-      "material": "石英胎，雕刻、绿松石釉",
+      "material": "石英陶胎，雕刻、绿松石釉",
       "credit": [
         "The al-Sabah Collection, Kuwait",
         "LNS 756 C"
@@ -5803,6 +6699,12 @@
       "related": [
         "5234",
         "4887"
+      ],
+      "aliases": [
+        "石英胎",
+        "砂玻陶",
+        "stonepaste",
+        "fritware"
       ]
     },
     {
@@ -5869,6 +6771,10 @@
       "related": [
         "5194",
         "4985"
+      ],
+      "aliases": [
+        "Kufic",
+        "库菲体"
       ]
     },
     {
@@ -5878,7 +6784,7 @@
       "category": "2",
       "featured": false,
       "facts": "伊朗 · 12世纪末至13世纪初",
-      "material": "石英胎，绿松石釉",
+      "material": "石英陶胎，绿松石釉",
       "credit": [
         "The al-Sabah Collection, Kuwait",
         "LNS 549 C"
@@ -5902,6 +6808,12 @@
       "related": [
         "5240",
         "5005"
+      ],
+      "aliases": [
+        "石英胎",
+        "砂玻陶",
+        "stonepaste",
+        "fritware"
       ]
     },
     {
@@ -5938,47 +6850,13 @@
       ]
     },
     {
-      "id": "5242",
-      "name": "黄道十二宫纹嵌银执壶",
-      "source": "S",
-      "category": "3",
-      "featured": false,
-      "facts": "伊朗 · 1205年3至4月",
-      "material": "青铜，锤制、錾刻、嵌银",
-      "credit": [
-        "The al-Sabah Collection, Kuwait",
-        "LNS 1118 M"
-      ],
-      "note": "壶腹以凸棱分瓣，器身饰黄道十二宫。铭文纪年为伊斯兰历601年舍尔邦月，称壶主贾伊希·伊本·穆罕默德深受君王与苏丹的信任。",
-      "photos": [
-        {
-          "file": "953914470659601352aaa9.webp",
-          "thumb": "56e76fc7c6072f7feff4fc.webp",
-          "caption": "全貌",
-          "width": 480,
-          "height": 640
-        }
-      ],
-      "labels": [
-        {
-          "file": "770ca8808c17510cc0a9e9.webp",
-          "caption": "展签"
-        }
-      ],
-      "related": [
-        "4987",
-        "5258",
-        "5091"
-      ]
-    },
-    {
       "id": "5244",
       "name": "蓝白六角釉砖三件",
       "source": "S",
       "category": "2",
       "featured": false,
       "facts": "叙利亚或埃及，马穆鲁克时期 · 15世纪初",
-      "material": "石英胎，透明釉下蓝彩",
+      "material": "石英陶胎，透明釉下蓝彩",
       "credit": [
         "The al-Sabah Collection, Kuwait",
         "LNS 140 C / LNS 489 C d / LNS 914 C"
@@ -6002,6 +6880,14 @@
       "related": [
         "5162",
         "5295"
+      ],
+      "aliases": [
+        "石英胎",
+        "砂玻陶",
+        "stonepaste",
+        "fritware",
+        "马木留克",
+        "Mamluk"
       ]
     },
     {
@@ -6075,6 +6961,10 @@
       "related": [
         "4985",
         "5236"
+      ],
+      "aliases": [
+        "马木留克",
+        "Mamluk"
       ]
     },
     {
@@ -6356,7 +7246,7 @@
       "category": "2",
       "featured": false,
       "facts": "伊朗，帖木儿时期 · 14世纪末",
-      "material": "石英胎，红黑线隔彩釉、描金",
+      "material": "石英陶胎，红黑线隔彩釉、描金",
       "credit": [
         "The Hossein Afshar Collection"
       ],
@@ -6379,20 +7269,26 @@
       "related": [
         "5234",
         "5293"
+      ],
+      "aliases": [
+        "石英胎",
+        "砂玻陶",
+        "stonepaste",
+        "fritware"
       ]
     },
     {
       "id": "5293",
-      "name": "蓝字金彩礼拜龛砖残片",
+      "name": "礼拜龛形虹彩陶砖残片",
       "source": "A",
       "category": "2",
       "featured": false,
       "facts": "伊朗 · 12世纪末至14世纪初",
-      "material": "石英胎，乳白釉上蓝彩、绿松石彩与金彩",
+      "material": "石英陶胎，乳白釉上蓝彩、绿松石彩与虹彩",
       "credit": [
         "The Hossein Afshar Collection"
       ],
-      "note": "蓝色经文间有三条凸起的吊索，原来可能连着下方的一盏陶制清真寺灯。左右两根柱子则向上延伸，承托龛顶的拱。",
+      "note": "蓝色铭文下方，三道凸起的吊索原来可能连着一盏清真寺灯。两旁的柱子向上延伸，托起拱顶。展签据此推测，残片原属一组呈礼拜龛形的壁面装饰。",
       "photos": [
         {
           "file": "6a05314ed29e661b7536d2.webp",
@@ -6412,6 +7308,24 @@
         "5117",
         "5121",
         "5291"
+      ],
+      "aliases": [
+        "石英胎",
+        "砂玻陶",
+        "stonepaste",
+        "fritware",
+        "金彩陶",
+        "金彩",
+        "虹彩陶",
+        "虹彩釉",
+        "拉斯特彩",
+        "lustreware",
+        "lusterware",
+        "lustware",
+        "lustre",
+        "luster",
+        "金彩砖",
+        "虹彩砖"
       ]
     },
     {
@@ -6421,7 +7335,7 @@
       "category": "2",
       "featured": false,
       "facts": "叙利亚，大马士革，奥斯曼时期 · 16世纪",
-      "material": "石英胎，透明釉下彩绘",
+      "material": "石英陶胎，透明釉下彩绘",
       "credit": [
         "The Museum of Fine Arts, Houston",
         "2013.64",
@@ -6446,6 +7360,12 @@
       "related": [
         "5244",
         "5291"
+      ],
+      "aliases": [
+        "石英胎",
+        "砂玻陶",
+        "stonepaste",
+        "fritware"
       ]
     },
     {
@@ -6513,7 +7433,97 @@
       "related": [
         "5123",
         "5289"
+      ],
+      "aliases": [
+        "萨非王朝",
+        "Safavid"
       ]
     }
-  ]
+  ],
+  "bibliography": {
+    "shah": [
+      "大都会艺术博物馆 · 塔赫玛斯普本的绘制与流传",
+      "https://www.metmuseum.org/essays/the-shahnama-of-shah-tahmasp"
+    ],
+    "arts": [
+      "大都会艺术博物馆 · 大不里士宫廷画坊",
+      "https://www.metmuseum.org/learn/educators/curriculum-resources/art-of-the-islamic-world/unit-five/chapter-three/the-shahnama-of-shah-tahmasp"
+    ],
+    "marry": [
+      "大都会藏同卷第86叶背面 · 贤士赞成扎尔的婚事",
+      "https://www.metmuseum.org/art/collection/search/452122"
+    ],
+    "war": [
+      "大都会藏同卷第80叶背面 · 国王下令讨伐米赫拉布",
+      "https://www.metmuseum.org/art/collection/search/452118"
+    ],
+    "mourn": [
+      "大都会藏同卷第236叶正面 · 伊朗人哀悼法鲁德母子",
+      "https://www.metmuseum.org/art/collection/search/452144"
+    ],
+    "rud": [
+      "《伊朗百科全书》· 鲁达贝",
+      "https://www.iranicaonline.org/articles/rudaba/"
+    ],
+    "far": [
+      "《列王纪》故事索引 · 法鲁德",
+      "https://theshahnameh.org/characters/forud/"
+    ],
+    "cer": [
+      "大都会艺术博物馆 · 塞尔柱时期的制陶技术",
+      "https://www.metmuseum.org/essays/stonepaste-12-century"
+    ],
+    "ruby": [
+      "大都会艺术博物馆 · 9世纪红色虹彩陶碗",
+      "https://www.metmuseum.org/art/collection/search/447463"
+    ],
+    "wing": [
+      "大都会艺术博物馆 · 翼马纹虹彩陶碗",
+      "https://www.metmuseum.org/zh/art/collection/search/446860"
+    ],
+    "cn": [
+      "四川大学博物馆 · 波斯文化艺术展",
+      "https://sum.scu.edu.cn/info/1172/2515.htm"
+    ],
+    "call": [
+      "大都会艺术博物馆 · 阿拉伯文铭文碗",
+      "https://www.metmuseum.org/zh/art/collection/search/451802"
+    ],
+    "neck": [
+      "大都会艺术博物馆 · 11世纪金珠项链",
+      "https://www.metmuseum.org/art/collection/search/452414"
+    ],
+    "ear": [
+      "大都会艺术博物馆 · 埃及新月形金耳饰",
+      "https://www.metmuseum.org/art/collection/search/448403"
+    ],
+    "brace": [
+      "多哈伊斯兰艺术博物馆 · 11世纪金镯一对",
+      "https://islamicart.museumwnf.org/database_item.php?id=object%3BEPM%3Bqt%3BMus21%3B18%3Ben"
+    ],
+    "pol": [
+      "大都会艺术博物馆 · 「波兰式」地毯的得名",
+      "https://www.metmuseum.org/art/collection/search/451027"
+    ],
+    "coin": [
+      "大都会艺术博物馆 · 倭马亚王朝的币制改革",
+      "https://www.metmuseum.org/art/collection/search/453447"
+    ],
+    "jug": [
+      "大都会艺术博物馆 · 黄道十二宫纹执壶",
+      "https://www.metmuseum.org/art/collection/search/450513"
+    ],
+    "cat": [
+      "大都会艺术博物馆 · 同时期的鸟形香炉",
+      "https://www.metmuseum.org/art/collection/search/451003"
+    ],
+    "astro": [
+      "大都会艺术博物馆 · 星盘的构造",
+      "https://www.metmuseum.org/learn/educators/curriculum-resources/art-of-the-islamic-world/unit-four/featured-works-of-art/image-16"
+    ],
+    "clock": [
+      "大都会艺术博物馆 · 1315年抄本中的象钟",
+      "https://www.metmuseum.org/art/collection/search/451402"
+    ]
+  }
 }
