@@ -182,6 +182,9 @@ build_gusu()
 from build_japanese_wood import build as build_japanese_wood
 build_japanese_wood()
 
+from build_japanese_buddhist_painting import build as build_japanese_buddhist_painting
+build_japanese_buddhist_painting()
+
 from build_pala_stone import build as build_pala_stone
 build_pala_stone()
 
