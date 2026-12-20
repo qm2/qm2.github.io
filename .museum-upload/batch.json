@@ -1,38 +1,395 @@
 {
   "mode": "publish",
-  "batch_id": "0cfd629353e249acb3a3d0943e489a1a",
+  "batch_id": "c7e9c79722d7426b85d9d3adee050665",
   "images": [
     {
-      "key": "museum-notes/japanese-zen/images/j21-detail.webp",
-      "size": 482232,
-      "sha256": "68b64bd71a8bf8dee332d5a6fe9b6002c10770535c815a3c1fb9005cddcba4f8",
+      "key": "museum-notes/japanese-buddhist-painting/images/5310-720.webp",
+      "size": 61228,
+      "sha256": "775ad52e05eb808a058b3f1aaca3d8f695c82dcf76d625461a01eeff397ac414",
       "content_type": "image/webp"
     },
     {
-      "key": "museum-notes/japanese-zen/images/j21-full.webp",
-      "size": 241308,
-      "sha256": "195ccc230873f6e20ee11b640cbdb6d52efab9e2268b744a01c59c73438e171a",
+      "key": "museum-notes/japanese-buddhist-painting/images/5310.webp",
+      "size": 364492,
+      "sha256": "78eb37b730df282f1e6130f994775c82654e5d8d7520406c457d1ca84fc2d661",
       "content_type": "image/webp"
     },
     {
-      "key": "museum-notes/japanese-zen/images/j21-label.webp",
-      "size": 173480,
-      "sha256": "30266d2be0a50069b8fe41f0cd7123890f5f70ce8caea6199e0b6d7a9e755872",
+      "key": "museum-notes/japanese-buddhist-painting/images/5311.webp",
+      "size": 70558,
+      "sha256": "2315eb49f1deef3fc06ba07983817738bcfdfff3abe69444be2cb6c508dc637d",
       "content_type": "image/webp"
     },
     {
-      "key": "museum-notes/japanese-zen/images/j21-thumb.webp",
-      "size": 37020,
-      "sha256": "0e03720aa679a25c1667dd0cc68f7460ee67ec80338667ab7d23e5772922b10c",
+      "key": "museum-notes/japanese-buddhist-painting/images/5312.webp",
+      "size": 256012,
+      "sha256": "b3afbf46099d0b31592e2057e5f6cb09f041d40fe8bd277b80f910706add3aea",
+      "content_type": "image/webp"
+    },
+    {
+      "key": "museum-notes/japanese-buddhist-painting/images/5313-720.webp",
+      "size": 152286,
+      "sha256": "f6326ba953bb767f3e31ada5e0440a8f49dbc841fe7ac2f627a674786b606647",
+      "content_type": "image/webp"
+    },
+    {
+      "key": "museum-notes/japanese-buddhist-painting/images/5313.webp",
+      "size": 871372,
+      "sha256": "dcbb5afc4ee3d0d4070a308199d267825f5dc2753131fc867c953ac90844fdf4",
+      "content_type": "image/webp"
+    },
+    {
+      "key": "museum-notes/japanese-buddhist-painting/images/5314.webp",
+      "size": 70430,
+      "sha256": "f221733f1bb9e7a35b2156d8219e714c0288990a44b7afc7a926d0d220f19820",
+      "content_type": "image/webp"
+    },
+    {
+      "key": "museum-notes/japanese-buddhist-painting/images/5315-720.webp",
+      "size": 55732,
+      "sha256": "0f73d4e692c6d303d640403701558669b37b46ce420d7b22aed8abc856c85530",
+      "content_type": "image/webp"
+    },
+    {
+      "key": "museum-notes/japanese-buddhist-painting/images/5315.webp",
+      "size": 305808,
+      "sha256": "3f966d2bdc17cb7c8bda5f06ab407f49e1b72a7b25a99916e1cdbdca33562f3a",
+      "content_type": "image/webp"
+    },
+    {
+      "key": "museum-notes/japanese-buddhist-painting/images/5316.webp",
+      "size": 473332,
+      "sha256": "fffbb79c56ebf5126f9bdf5715db79c1bab046862c6b21fcb1842b5cf21a7465",
+      "content_type": "image/webp"
+    },
+    {
+      "key": "museum-notes/japanese-buddhist-painting/images/5317.webp",
+      "size": 512216,
+      "sha256": "14bd69513ee28c413dd3b7253efd600e49d163cd54c2865f096b12a8c9300fc9",
+      "content_type": "image/webp"
+    },
+    {
+      "key": "museum-notes/japanese-buddhist-painting/images/5318.webp",
+      "size": 77580,
+      "sha256": "a25e32e648a983b99bcae4214951e155fb4968b271af990a8bbba7cdddaf3b1a",
+      "content_type": "image/webp"
+    },
+    {
+      "key": "museum-notes/japanese-buddhist-painting/images/5319-720.webp",
+      "size": 52568,
+      "sha256": "1342c52d9f339d675747bb5cddf0c690cfa7557883d00dddbb9762f1a96ae76b",
+      "content_type": "image/webp"
+    },
+    {
+      "key": "museum-notes/japanese-buddhist-painting/images/5319.webp",
+      "size": 247802,
+      "sha256": "e12f617f46266f20b01b577673337a61ed4cab5845f2f2805417c19b2eb052bc",
+      "content_type": "image/webp"
+    },
+    {
+      "key": "museum-notes/japanese-buddhist-painting/images/5320.webp",
+      "size": 132024,
+      "sha256": "85ca5256777e781b3e784fcb23c89fa1cb1c7bf85002dbabe8dea965c1b7064d",
+      "content_type": "image/webp"
+    },
+    {
+      "key": "museum-notes/japanese-buddhist-painting/images/5329-720.webp",
+      "size": 80186,
+      "sha256": "23fb513e7c07d850fa8b81aeb07c71a7b3b976603b6794292aaffa64c0db96e1",
+      "content_type": "image/webp"
+    },
+    {
+      "key": "museum-notes/japanese-buddhist-painting/images/5329.webp",
+      "size": 380114,
+      "sha256": "04b6b865040199af77f7919a1440fdba4f03a251c6d3bbe1fbf013824d49550a",
+      "content_type": "image/webp"
+    },
+    {
+      "key": "museum-notes/japanese-buddhist-painting/images/5330.webp",
+      "size": 382550,
+      "sha256": "0ed780fe36c04efbbb132974d3d1b278ce30f1996d998cc1f8a19a2adacb92d3",
+      "content_type": "image/webp"
+    },
+    {
+      "key": "museum-notes/japanese-buddhist-painting/images/5331.webp",
+      "size": 368452,
+      "sha256": "711d454c6625a7fe51e17b8365f21d0c6a9b8afb7de717e1dca910f8a9bdf77b",
+      "content_type": "image/webp"
+    },
+    {
+      "key": "museum-notes/japanese-buddhist-painting/images/5332.webp",
+      "size": 711356,
+      "sha256": "689bcb36e64dbad35e75eb6d3ce35117f65ea77bc1596679a9e67a5db0c76722",
+      "content_type": "image/webp"
+    },
+    {
+      "key": "museum-notes/japanese-buddhist-painting/images/5333.webp",
+      "size": 740222,
+      "sha256": "30bf01266b14f824cf6379cb1c9fba77d0c06bedfa7da75ae23b5098ee2c88ca",
+      "content_type": "image/webp"
+    },
+    {
+      "key": "museum-notes/japanese-buddhist-painting/images/5334.webp",
+      "size": 148836,
+      "sha256": "06c2ac5e7d1296fcbb23da4b5788bfa39fb9bf479e52885bba0fc2afa53e9a87",
+      "content_type": "image/webp"
+    },
+    {
+      "key": "museum-notes/japanese-buddhist-painting/images/5335.webp",
+      "size": 272162,
+      "sha256": "06eedd3a8393133e04f0d14a43f0ca9da09b9763d3d16e0c42d942316539b9b5",
+      "content_type": "image/webp"
+    },
+    {
+      "key": "museum-notes/japanese-buddhist-painting/images/5336-720.webp",
+      "size": 103412,
+      "sha256": "f66fdd0da63a15a14309fb3ab9bf98ff7d66bcc98eb54d1d2c4f2e7e09fb7c49",
+      "content_type": "image/webp"
+    },
+    {
+      "key": "museum-notes/japanese-buddhist-painting/images/5336.webp",
+      "size": 682990,
+      "sha256": "7a513e429abb5c6a18bf46082d7d2b2573f39f58205175847dcf418f7b75ebcd",
+      "content_type": "image/webp"
+    },
+    {
+      "key": "museum-notes/japanese-buddhist-painting/images/5337.webp",
+      "size": 553636,
+      "sha256": "815ba44a168168df1b32ff801739d57ab0ad44a4ed2052808dc146b1bb7f4c17",
+      "content_type": "image/webp"
+    },
+    {
+      "key": "museum-notes/japanese-buddhist-painting/images/5338.webp",
+      "size": 601290,
+      "sha256": "eaa1f2ecc80643d7909d827a0e1aeb30fcda6ba0bcbc94128e8d96b671743d20",
+      "content_type": "image/webp"
+    },
+    {
+      "key": "museum-notes/japanese-buddhist-painting/images/5339.webp",
+      "size": 99526,
+      "sha256": "ca0f1b0622e3a31178bb3c1c46b5dbab83c2c01db807dda33c9948b03a0dc5f7",
+      "content_type": "image/webp"
+    },
+    {
+      "key": "museum-notes/japanese-buddhist-painting/images/5340.webp",
+      "size": 231366,
+      "sha256": "dd38a05168f22d99b03e50e5ddf04f534ad273756880457bdae19eff1f7c6a4c",
+      "content_type": "image/webp"
+    },
+    {
+      "key": "museum-notes/japanese-buddhist-painting/images/5341-720.webp",
+      "size": 65130,
+      "sha256": "90be0f5cd4ea0f3024cbcfb43e5f6f7b1f126c4dd78ff0df26a773111f9326c7",
+      "content_type": "image/webp"
+    },
+    {
+      "key": "museum-notes/japanese-buddhist-painting/images/5341.webp",
+      "size": 371100,
+      "sha256": "8f6cbbfa989e8fa0c073b1e1746a34f94720d6f60071e844160d53623aba2a71",
+      "content_type": "image/webp"
+    },
+    {
+      "key": "museum-notes/japanese-buddhist-painting/images/5342.webp",
+      "size": 633906,
+      "sha256": "b74084f52d210efe9e588e2fd54e5b2fcc0e21ee5756dbd8f952e774b84e41bd",
+      "content_type": "image/webp"
+    },
+    {
+      "key": "museum-notes/japanese-buddhist-painting/images/5343.webp",
+      "size": 493288,
+      "sha256": "5626ff95ef10c2320cc39460758bb19b23e6405819b2bbc063db8356092a6ef6",
+      "content_type": "image/webp"
+    },
+    {
+      "key": "museum-notes/japanese-buddhist-painting/images/5344.webp",
+      "size": 453444,
+      "sha256": "93990bac877aaa69dcf3c1c7b2c107f3f128af3ab3b9b6f193d59c0f6c8d1b61",
+      "content_type": "image/webp"
+    },
+    {
+      "key": "museum-notes/japanese-buddhist-painting/images/5346.webp",
+      "size": 638194,
+      "sha256": "3189bb071d0996a2c5da2bd9b90d2d6aa474d9fbca965ab4d67096ea25870097",
+      "content_type": "image/webp"
+    },
+    {
+      "key": "museum-notes/japanese-buddhist-painting/images/5347.webp",
+      "size": 102860,
+      "sha256": "f297d6c138a670335cae91571cb8593f4d0a5bc8f0184ab6b626ae9617db72d6",
+      "content_type": "image/webp"
+    },
+    {
+      "key": "museum-notes/japanese-buddhist-painting/images/5348.webp",
+      "size": 186548,
+      "sha256": "09ac37fe412fed8a204b8781ffd1046333ab9c38c932ec73bd1f4ff44ba7db6a",
+      "content_type": "image/webp"
+    },
+    {
+      "key": "museum-notes/japanese-buddhist-painting/images/5349.webp",
+      "size": 247308,
+      "sha256": "fbdc73a6c2e350a95ac967a7c8d709bd02f27215728185ee93ede1e1a4f54139",
+      "content_type": "image/webp"
+    },
+    {
+      "key": "museum-notes/japanese-buddhist-painting/images/5350.webp",
+      "size": 265940,
+      "sha256": "051e2bc0271250e68c1bf06e86fcc09883db686fe781b7372934253bcf9430de",
+      "content_type": "image/webp"
+    },
+    {
+      "key": "museum-notes/japanese-buddhist-painting/images/5352-720.webp",
+      "size": 51474,
+      "sha256": "3a5e63adf4fe8e32efd07f4b5c37e73770ee057d3e96b83cc0f81f506be0cb76",
+      "content_type": "image/webp"
+    },
+    {
+      "key": "museum-notes/japanese-buddhist-painting/images/5352.webp",
+      "size": 275168,
+      "sha256": "90ea024fddd166e08efd7fc6768a578a348330d307f547c3fb2cbb2326a2d199",
+      "content_type": "image/webp"
+    },
+    {
+      "key": "museum-notes/japanese-buddhist-painting/images/5353.webp",
+      "size": 250102,
+      "sha256": "8abc0127ac853a18487722b9e64ad482381900c48a16dd4b80fd2a850ac88484",
+      "content_type": "image/webp"
+    },
+    {
+      "key": "museum-notes/japanese-buddhist-painting/images/5354.webp",
+      "size": 293730,
+      "sha256": "2aa41f915b874b1c5094dc8977745d6089e163c6bf83d95e48f84d6b28c1f280",
+      "content_type": "image/webp"
+    },
+    {
+      "key": "museum-notes/japanese-buddhist-painting/images/5355.webp",
+      "size": 424978,
+      "sha256": "4f90a94c395ef9715402d609812fb1e6c044e08904fd60ecc86f0acf46eb573c",
+      "content_type": "image/webp"
+    },
+    {
+      "key": "museum-notes/japanese-buddhist-painting/images/5356.webp",
+      "size": 370434,
+      "sha256": "9aaba0fd0d6a97b948e549c8a7c27ec609b8f9c75fb121afd81b127b26a19985",
+      "content_type": "image/webp"
+    },
+    {
+      "key": "museum-notes/japanese-buddhist-painting/images/5357.webp",
+      "size": 140374,
+      "sha256": "19b375025a740b3a869fc449ac8e31c15db7d37b509e95e246a5a69ad05f4215",
+      "content_type": "image/webp"
+    },
+    {
+      "key": "museum-notes/japanese-buddhist-painting/images/5358.webp",
+      "size": 145106,
+      "sha256": "6782876b575247bffbf5178d1afab00ac585dc1fe26d9835fdd657df06e3c249",
+      "content_type": "image/webp"
+    },
+    {
+      "key": "museum-notes/japanese-buddhist-painting/images/5359.webp",
+      "size": 136176,
+      "sha256": "bdbbe5edc9056b2eeee2ef22c15cc22b31d7e46e2189c58b01de719277285a28",
+      "content_type": "image/webp"
+    },
+    {
+      "key": "museum-notes/japanese-buddhist-painting/images/5360-720.webp",
+      "size": 121560,
+      "sha256": "f842f34a20a4422db71017cb66c667b050e03e280f28253b903a6fbd8f64a077",
+      "content_type": "image/webp"
+    },
+    {
+      "key": "museum-notes/japanese-buddhist-painting/images/5360.webp",
+      "size": 672322,
+      "sha256": "030c04b31a872b3e455b72175adf94af08d8c24ffaf3efb8c97ee31c5014251f",
+      "content_type": "image/webp"
+    },
+    {
+      "key": "museum-notes/japanese-buddhist-painting/images/5361.webp",
+      "size": 559234,
+      "sha256": "5fdb3c03d14311522a629173353d6ab0b7f1432d862dbb31c0d0eca28c39c219",
+      "content_type": "image/webp"
+    },
+    {
+      "key": "museum-notes/japanese-buddhist-painting/images/5362.webp",
+      "size": 353368,
+      "sha256": "865f7908a28acb2e984bd44a0b048f3d3e41b603820dcf49caca995e03e82000",
+      "content_type": "image/webp"
+    },
+    {
+      "key": "museum-notes/japanese-buddhist-painting/images/5363.webp",
+      "size": 169504,
+      "sha256": "7824bdad4a72d20b574ae75a22bef435b6cf64e22d39d56fdfcd7e1519670068",
+      "content_type": "image/webp"
+    },
+    {
+      "key": "museum-notes/japanese-buddhist-painting/images/5364-720.webp",
+      "size": 98456,
+      "sha256": "2190c4bad2c1e5b4d1c30acc40c958453fdb4d4d66ca58ce0256f067280202e4",
+      "content_type": "image/webp"
+    },
+    {
+      "key": "museum-notes/japanese-buddhist-painting/images/5364.webp",
+      "size": 508886,
+      "sha256": "f4ca5b2648b9024e579e344c1db01916e90ae1b69f131f828389c8eab63b6988",
+      "content_type": "image/webp"
+    },
+    {
+      "key": "museum-notes/japanese-buddhist-painting/images/5365.webp",
+      "size": 218212,
+      "sha256": "08edc014882e06ae0d740de2fc0fe229c7f61c4109a898be6ef06cb7961819db",
       "content_type": "image/webp"
     }
   ],
   "format": "packed-v1",
   "packs": [
     {
-      "size": 934040,
-      "sha256": "c67006561794e041d0b6cc5f338ea62d8ef87a287e3df286d97d9e915f790d23",
-      "blob": "205a304d5bfe51703fd8f19e5c5cf0f962f4badb"
+      "size": 1902110,
+      "sha256": "1156abe447b37701f04dbb44a130709fae80a04a0e9233c44ef61f4ab743fd19",
+      "blob": "11542af9cf9b5ce7c22487a767d9594ca9e13f10"
+    },
+    {
+      "size": 1881516,
+      "sha256": "dfd45118d04b0a04aa925118808e6b43242111d2889c28ea0d6e47f4a8b83695",
+      "blob": "a9e62e131339c66ba8c9af339b0c861b951acc98"
+    },
+    {
+      "size": 1842472,
+      "sha256": "e4a8abdad8fe0e601abd0dc749f5f9916f111af6762c12c076be558f857fe0ab",
+      "blob": "81b00a3d30f97b439029286ba70912b75ce3adf4"
+    },
+    {
+      "size": 1947622,
+      "sha256": "4dae8126e3babe256f9c72a44b51c51a476f6d5b79aa9e99c57c6d42ed9bf1d4",
+      "blob": "9ce6cf1ca498901b3a27fa7044b879c67090ee46"
+    },
+    {
+      "size": 1922048,
+      "sha256": "a94ea47165324fec88ae95d3ae6125a3c31bcbea5b3742297869bc23be27ebcd",
+      "blob": "142f5e25ff2cce0c92804cbef0714326740315ca"
+    },
+    {
+      "size": 1580638,
+      "sha256": "b9ea1993f2df30f90427708145cb6d1b7b2286695794b27df21419c08ff506ed",
+      "blob": "2f3b9b37ec81af501b45b8401aa047802a785570"
+    },
+    {
+      "size": 2017594,
+      "sha256": "df9a25a8cf94c2b315c84a6e138269a430521190a065c23517796bfe6f5d4531",
+      "blob": "9d02f151482fd57ef0aa60c6f412c139d63259d9"
+    },
+    {
+      "size": 1632358,
+      "sha256": "53d60e25bcb211dafc2a8104917dfb9c4e804a26621e270143837f8ec3faa1f0",
+      "blob": "45d5dffe7e756163ee25cce316db8bba43a7ed70"
+    },
+    {
+      "size": 1852884,
+      "sha256": "0d2beb85e6209b729990635aadf23ac2bfccfaf7ecec192622d0556b28efdfdf",
+      "blob": "fca5038aba972ffbe9999a48dd154d1aeef7f8bc"
+    },
+    {
+      "size": 727098,
+      "sha256": "9e8eb48c700b4f16adf5978cb6085cac8f2b1fa6743618d902d8f7370d982b81",
+      "blob": "c7cdf4a304d8c2ca7c585134fa537b1ae88fd956"
     }
   ]
 }
