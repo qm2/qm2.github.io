@@ -421,5 +421,68 @@
     "support": "“师云露”一则的问答及一字关之名。",
     "checked_date": "2026-12-19",
     "evidence_origin": "CBETA"
+  },
+  {
+    "id": "S48",
+    "title": "Bradley Bailey · Revealed，Gitter–Yelen 收藏图录第 37 号，休斯顿美术馆",
+    "url": "https://emuseum.mfah.org/catalogues/gitter-yelen-collection/objects/149604/revealed?ctx=fccba489e6e2d811a75b5d9769b82bc2727a2812&idx=2",
+    "access_status": "page_read",
+    "support": "题款英译、云门公案及水滴意象。",
+    "checked_date": "2026-12-19",
+    "evidence_origin": "museum"
+  },
+  {
+    "id": "S49",
+    "title": "东隆真《月舟宗胡》 · 《日本大百科全书》",
+    "url": "https://kotobank.jp/word/%E6%9C%88%E8%88%9F%E5%AE%97%E8%83%A1-59606",
+    "access_status": "page_read",
+    "support": "向隐元、道者参学，嗣法白峰玄滴，刊行清规及门人。",
+    "checked_date": "2026-12-19",
+    "evidence_origin": "encyclopedia"
+  },
+  {
+    "id": "S50",
+    "title": "月舟宗胡《七言绝句》 · Google Arts & Culture 作品解说",
+    "url": "https://artsandculture.google.com/asset/%E4%B8%83%E8%A8%80%E7%B5%B6%E5%8F%A5/rgHql4WSGjp-sg?hl=ja",
+    "access_status": "page_read",
+    "support": "1671 年出任大乘寺第二十六世住持及清规改革。",
+    "checked_date": "2026-12-19",
+    "evidence_origin": "collection"
+  },
+  {
+    "id": "S51",
+    "title": "曹洞宗 · Menju（面授），第 2 页",
+    "url": "https://www.sotozen.com/eng/library/key_terms/pdf/key_terms20.pdf#page=2",
+    "access_status": "page_read",
+    "support": "伽蓝法、一师印证与面授嗣法。",
+    "checked_date": "2026-12-19",
+    "evidence_origin": "Soto Zen"
+  },
+  {
+    "id": "S52",
+    "title": "Passing on the Dharma of Dogen Zenji · 宗统复古与 1703 年的裁定",
+    "url": "https://sotozen.es/en/zendodigital/tradicion/transmitir-dharma-dogen-zenji/",
+    "access_status": "page_read",
+    "support": "幕府认可改革主张，也容许两种传承方式并存。",
+    "checked_date": "2026-12-19",
+    "evidence_origin": "Soto Zen"
+  },
+  {
+    "id": "S53",
+    "title": "丁福保《佛学大辞典》“云门露字”条 · 法鼓文理学院",
+    "url": "https://glossaries.dila.edu.tw/search?g=DFB&term=%E9%9B%B2%E9%96%80",
+    "access_status": "page_read",
+    "support": "显露与忏悔的一种解释。",
+    "checked_date": "2026-12-19",
+    "evidence_origin": "dictionary"
+  },
+  {
+    "id": "S54",
+    "title": "《大慧普觉禅师语录》卷二十四〈示成机宜〉 · 《大正藏》卷四十七，第 912 页上栏",
+    "url": "https://deerpark.app/cbeta/T1998A/24",
+    "access_status": "page_read",
+    "support": "大慧举云门露字，教人在日用中提起话头。",
+    "checked_date": "2026-12-19",
+    "evidence_origin": "CBETA"
   }
 ]

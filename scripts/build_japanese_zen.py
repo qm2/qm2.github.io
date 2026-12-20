@@ -43,6 +43,8 @@ def build():
   body+='<article class="jz-prose"><h2>画前细读</h2>'
   inline_photos=w.get('paragraph_photos',{})
   for i,p in enumerate(w['paragraphs']):
+   heading=w.get('paragraph_headings',{}).get(str(i))
+   if heading:body+='<h2>'+e(heading)+'</h2>'
    keys=w['paragraph_sources'][i]
    citation=''.join(f' <a class="jz-cite" href="#ref-{sid}" aria-label="{e(sources[sid]["title"])}">[{w["source_ids"].index(sid)+1}]</a>' for sid in keys)
    body+='<p>'+e(p)+citation+'</p>'
