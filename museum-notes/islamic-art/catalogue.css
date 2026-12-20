@@ -9,6 +9,33 @@ button,input{border:none;background:transparent;color:inherit;padding:0;border-r
 .lead h1{font-size:clamp(41px,5.2vw,65px);margin:0;line-height:1.3;letter-spacing:.12em}
 .lead>div+div{padding-right:3%;font:17px/1.9 var(--serif)}.lead p{margin:0}
 .lead a,.more{color:var(--accent);font:13px/2 var(--sans);text-decoration:none;display:inline-block;margin-top:8px}
+#collectors summary{display:flex;align-items:center;justify-content:flex-start;gap:18px;padding:12px 0;font:18px/1.6 var(--serif);color:var(--ink)}
+#collectors summary span:first-child{font:13px var(--sans);letter-spacing:.1em;color:var(--copper)}
+#collectors .expand{position:static;margin-left:auto;font-size:20px}
+#collectors summary:hover,.history a,#close-history{color:var(--accent)}
+.history{padding:22px 0 26px;font:16px/1.95 var(--serif)}
+.history h2{font-size:clamp(24px,2.2vw,30px);margin:0 0 15px}
+.history h3{margin:24px 0 8px;color:var(--copper);font-size:20px}
+.history p{margin:0 0 12px}
+.history a{text-decoration-color:var(--line);text-underline-offset:4px}
+.history a:hover{color:var(--copper);text-decoration-color:currentColor}
+.origins{display:grid;grid-template-columns:minmax(0,1fr) 38%;column-gap:5%;align-items:center}
+.origins figure{grid-area:1/2;margin:0}
+.carpets{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+.carpets img{width:100%;height:auto;display:block}
+.carpets a{text-decoration:none;font:13px/1.6 var(--sans);text-align:center}
+.carpets span{display:block;padding:9px 0 3px}
+.story{max-width:46em}
+.history-end{margin-top:24px;border-top:1px dotted var(--line)}
+.history-end .refs{display:flex;gap:8px 20px;flex-wrap:wrap;max-width:800px}
+#close-history{font:13px/2 var(--sans);padding:4px 0}
+@media(max-width:840px){
+ #collectors summary{gap:12px;font-size:16px}
+ .history{padding:6px 0 18px;font-size:15px}
+ .origins{display:block}
+ .origins figure{max-width:410px;margin:0 auto 24px}
+ .history h3{font-size:18px}
+}
 .navrow,.endnav,.subrow,.searchrow,.signs,.tools{display:flex;align-items:center;gap:24px}
 .navrow{border-block:1px solid var(--line)}
 .navrow button{padding:13px 0;position:relative;color:var(--muted)}

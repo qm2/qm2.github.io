@@ -54,6 +54,17 @@ def image(photo, alt, priority=False):
             f'height="{int(photo["height"])}" {mode} decoding="async">')
 
 
+def carpet_pair(data, records):
+    by_id = {item["id"]: item for item in records}
+    links = []
+    for key in ("5051", "5085"):
+        item = by_id[key]
+        photo = image(item["photos"][0], item["name"])
+        source = e(data["sources"][item["source"]])
+        links.append(f'<a href="#work-{key}">{photo}<span>{source} ↓</span></a>')
+    return "".join(links)
+
+
 def reading(item, data):
     paragraphs = []
     for heading, text in item.get("reading", []):
@@ -125,7 +136,7 @@ def build():
     cards = "\n".join(card(w, data, titles, i < 2) for i, w in enumerate(records))
     page = Template((BASE / "template.html").read_text(encoding="utf-8")).substitute(
         count=count, featured=featured, cover=cover["file"], cards=cards, filters=panels,
-        picks=selection_links(data, records))
+        picks=selection_links(data, records), carpets=carpet_pair(data, records))
     (BASE / "index.html").write_text(page, encoding="utf-8")
 
     home = MUSEUM / "index.html"

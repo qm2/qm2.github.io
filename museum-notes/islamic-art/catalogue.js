@@ -103,7 +103,7 @@
     render();
     const id=location.hash.slice(1);
     if(!id)return;
-    if(id==='about')$(id).open=true;
+    if(id==='about'||id==='collectors')$(id).open=true;
     const a=$(id);
     if(!a||!a.matches('article'))return;
     if(a.hidden){
@@ -115,6 +115,12 @@
   }
   window.addEventListener('popstate',restore);
   window.addEventListener('hashchange',restore);
+  $('close-history').onclick=()=>{
+    const panel=$('collectors');
+    panel.open=false;
+    panel.querySelector('summary').focus({preventScroll:true});
+    panel.scrollIntoView({block:'start'});
+  };
   document.addEventListener('click',e=>{
     if(e.ctrlKey||e.metaKey||e.shiftKey||e.altKey)return;
     const a=e.target.closest('a');
