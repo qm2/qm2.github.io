@@ -35,13 +35,22 @@ def card(work, pics, museum, index, featured, wide):
     key = work['key']
     tag = '精选 · ' if featured else ''
     mark = ' wide' if wide else ''
-    notes = ''.join('<h4>'+esc(title)+'</h4>'+''.join(f'<p>{esc(p)}</p>' for p in paras)
-                    for title, *paras in work['notes'])
     refs = ''.join(f'<a href="{esc(url)}" target="_blank" rel="noopener">{esc(title)} ↗</a>'
                    for title, url in work['refs'])
     labels = [p for p in pics if '展签' in p[3]]
     extra = [p for p in pics[1:] if p not in labels]
     assert labels and len(labels) + len(extra) + 1 == len(pics)
+    # A list inside a note groups existing detail photographs at that point in the text.
+    remaining = {p[0]: p for p in extra}
+    parts = []
+    for title, *paragraphs in work['notes']:
+        parts.append(f'<h4>{esc(title)}</h4>')
+        for block in paragraphs:
+            if isinstance(block, list):
+                parts.append(gallery([remaining.pop(number) for number in block]))
+            else:
+                parts.append(f'<p>{esc(block)}</p>')
+    notes = ''.join(parts)
     return f'''<article id="{key}" class="object-card compare-group{mark}">
 {photo(pics[0], True)}
 <div class="object-body">
@@ -51,7 +60,7 @@ def card(work, pics, museum, index, featured, wide):
 <details class="record"><summary><span>详细资料</span><span class="fold">收起资料</span></summary>
 <div class="notes"><dl><div><dt>原题</dt><dd lang="ja">{esc(work['orig'])}</dd></div>
 <div><dt>材质</dt><dd>{work['medium']}</dd></div><div><dt>编号</dt><dd>{work['no']}</dd></div></dl>
-{gallery(extra) if extra else ''}{notes}
+{gallery(remaining.values()) if remaining else ''}{notes}
 <details class="labels"><summary>现场展签 · {len(labels)}</summary>{gallery(labels)}</details>
 <div class="refs">{refs}</div><a class="return" href="#{key}">回到作品 ↑</a></div>
 </details></div></article>'''
