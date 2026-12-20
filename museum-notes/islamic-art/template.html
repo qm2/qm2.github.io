@@ -1,13 +1,13 @@
 <!doctype html>
 <html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>伊斯兰艺术 · 休斯顿所见 | Merton · 博物馆札记</title>
-<meta name="description" content="在休斯顿美术馆看伊斯兰艺术。萨巴赫与阿夫沙尔收藏、馆藏及其他借展的 ${count} 条现场记录，附展签与同题对照。">
+<meta name="description" content="在休斯顿美术馆看伊斯兰艺术。萨巴赫与阿夫沙尔收藏、馆藏及其他借展的 ${count} 条作品与组合记录，附展签与同题对照。">
 <link rel="canonical" href="https://qm2.github.io/museum-notes/islamic-art/">
 <meta property="og:image" content="https://images.mertonmuseum.com/museum-notes/islamic-art/images/$cover">
 
 <link rel="stylesheet" href="../museum.css">
 <link rel="stylesheet" href="catalogue.css">
-<script defer src="catalogue.js"></script>
+<script defer src="catalogue.js?v=2"></script>
 </head>
 <body id="top"><a class="skip-link" href="#main">跳至正文</a><header class="site-header"><a class="signature" href="../">Merton</a><nav aria-label="主导航"><a href="../">博物馆札记</a><a href="#collection">图录</a><a href="../al-jazari/">贾扎里的奇妙机械</a></nav></header>
 <main id="main" class="wrap">
@@ -21,13 +21,12 @@ $filters
 <div class="searchrow"><input type="search" aria-label="检索作品" id="query" placeholder="名称、地区、王朝、材质或编号"><button id="reset">清除筛选</button></div></div>
 <div class="subrow"><span id="status" role="status">休斯顿美术馆 · $count 条记录</span><span>点照片放大，点标题看资料与展签</span></div>
 <noscript>前 $featured 件为个人精选，其后为其他记录。使用浏览器页内查找可以检索藏品。</noscript>
-<section id="works" aria-label="现场图录">$cards</section>
+<section id="works" aria-label="作品图录">$cards</section>
 <p id="empty" hidden>没有符合条件的作品。请减少筛选条件或更换关键词。</p>
 <div class="endnav js"><button id="switch">查看全部 $count 条记录 ↓</button><a href="#collection">回到图录 ↑</a></div>
 </div>
 <aside class="notes">
-<details id="visits"><summary>重访清单 <small>$visit_count 项</small></summary><ol>$visits</ol></details>
-<details id="about"><summary>收藏与著录</summary><p>照片均摄于休斯顿美术馆。以当日展签为据，收藏与展出地点分列。萨巴赫收藏的编号以 LNS 开头。阿夫沙尔展厅也陈列馆藏和其他借展，未见收藏信息的暂列待核。</p>
+<details id="about"><summary>收藏与著录</summary><p>照片均摄于休斯顿美术馆。以当日展签为据，收藏与展出地点分列。萨巴赫收藏的编号以 LNS 开头。阿夫沙尔展厅也陈列馆藏和其他借展，另列 Vahid Kooros 收藏的书法与装帧用具。</p>
 <p>同一作品的多张照片合并，一组器物、同一写本的两幅《蔷薇园》插图各计一条。分散展出的《王书》和《占卜书》独立书页逐页著录。前伊斯兰时期的银罐和油灯作为前史对照。年代采用公元纪年，有疑问之处保留展签的推测。</p>
 <p>图录以主要用途或材质归类。科学写本列入科学与仪器，玻璃器、棋子和乐器列入珠宝与珍玩。题名为中文简译，未见原题的依画面描述。各图按自身比例展示，大小不代表实物尺寸。</p>
 <p><a href="https://www.mfah.org/art/galleries/arts-of-islamic-lands-selections-from-the-al-sabah-collection-kuwait">萨巴赫收藏 ↗</a>　<a href="https://www.mfah.org/art/galleries/galleries-art-islamic-worlds">阿夫沙尔展厅 ↗</a></p></details>

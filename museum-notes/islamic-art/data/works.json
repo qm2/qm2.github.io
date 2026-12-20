@@ -4,7 +4,8 @@
     "A": "阿夫沙尔收藏",
     "M": "休斯顿美术馆自藏",
     "D": "Soudavar 收藏",
-    "U": "归属待核"
+    "K": "Vahid Kooros 收藏",
+    "U": "其他展品"
   },
   "categories": {
     "1": "书籍与绘画",
@@ -32,7 +33,7 @@
         {
           "file": "fa77d7fb40e5fe794592fd.webp",
           "thumb": "25a374ff71f04fd897b80b.webp",
-          "caption": "现场全貌",
+          "caption": "全貌",
           "width": 480,
           "height": 640
         }
@@ -40,7 +41,7 @@
       "labels": [
         {
           "file": "ca44cc8109d272f3aeb12c.webp",
-          "caption": "现场展签"
+          "caption": "展签"
         }
       ],
       "related": [
@@ -71,7 +72,7 @@
         {
           "file": "c8e672088e1bba81d8a569.webp",
           "thumb": "f8f0874a27911b998cee5f.webp",
-          "caption": "现场全貌",
+          "caption": "全貌",
           "width": 480,
           "height": 640
         }
@@ -79,7 +80,7 @@
       "labels": [
         {
           "file": "707791968f3f5575157040.webp",
-          "caption": "现场展签"
+          "caption": "展签"
         }
       ],
       "related": [
@@ -98,20 +99,55 @@
       "credit": [
         "The Hossein Afshar Collection"
       ],
-      "note": "沙阿·塔赫玛斯普《王书》第234叶正面，画作传为阿迦·米拉克所绘。先在绚丽山石间找骑者，再看比詹的攻击落在哪里。遭到致命一击的是法鲁德的坐骑。画面一侧，细密的建筑纹样衬着激烈的追逐。",
+      "note": "沙阿·塔赫玛斯普《王书》第234叶正面，传为阿迦·米拉克所绘。右边穿橙衣的比詹策黑马追来，前方的法鲁德已经回身举起兵器。两人之间，法鲁德坐骑的背上迸出几缕鲜血。左上角，楼中的人正向外张望。",
       "photos": [
         {
           "file": "7cb126b0f58d5bccf87c79.webp",
           "thumb": "fec1ca78b267b53f075783.webp",
-          "caption": "现场全貌",
+          "caption": "全貌",
           "width": 480,
           "height": 640
+        },
+        {
+          "file": "49f127e4f1c6059e274e55.webp",
+          "thumb": "49f127e4f1c6059e274e55.webp",
+          "caption": "两骑相逐",
+          "width": 1280,
+          "height": 1707
+        },
+        {
+          "file": "aa86ce4d7985fe083db900.webp",
+          "thumb": "aa86ce4d7985fe083db900.webp",
+          "caption": "比詹与黑马",
+          "width": 1280,
+          "height": 1707
+        },
+        {
+          "file": "1313fd892e75a339ba0199.webp",
+          "thumb": "1313fd892e75a339ba0199.webp",
+          "caption": "回身的法鲁德和负伤的坐骑",
+          "width": 1280,
+          "height": 1707
+        },
+        {
+          "file": "388d62188905d675c21050.webp",
+          "thumb": "388d62188905d675c21050.webp",
+          "caption": "楼窗与墙头的观者",
+          "width": 1280,
+          "height": 1707
+        },
+        {
+          "file": "bf973d96e9909b05e26148.webp",
+          "thumb": "bf973d96e9909b05e26148.webp",
+          "caption": "树下的五色山石",
+          "width": 1280,
+          "height": 1707
         }
       ],
       "labels": [
         {
           "file": "90af9007789dfb9e6618b7.webp",
-          "caption": "现场展签"
+          "caption": "展签"
         }
       ],
       "related": [
@@ -131,20 +167,55 @@
       "credit": [
         "The Hossein Afshar Collection"
       ],
-      "note": "沙阿·塔赫玛斯普《王书》第77叶背面。画作传为阿卜杜勒·阿齐兹所绘，展签列苏丹·穆罕默德为指导。父母的私语被安放在层层楼阁之间，目光要穿过一道道门框才找到人物。",
+      "note": "沙阿·塔赫玛斯普《王书》第77叶背面，传为阿卜杜勒·阿齐兹在苏丹·穆罕默德指导下绘制。楼下，米赫拉布和辛杜赫特谈起女儿鲁达贝与扎尔的恋情。楼上的人纷纷俯身，窗边有人探出半个身子。把目光移到楼外，右侧还有人俯身在花丛里劳作。",
       "photos": [
         {
           "file": "f7aad54ef55fb99f5132fe.webp",
           "thumb": "30acb19247ca555116f4f9.webp",
-          "caption": "现场全貌",
+          "caption": "全貌",
           "width": 480,
           "height": 640
+        },
+        {
+          "file": "f515023588e3f3500e264e.webp",
+          "thumb": "f515023588e3f3500e264e.webp",
+          "caption": "米赫拉布与辛杜赫特",
+          "width": 1280,
+          "height": 1707
+        },
+        {
+          "file": "26e4f9b18a63259fd50114.webp",
+          "thumb": "26e4f9b18a63259fd50114.webp",
+          "caption": "床前的米赫拉布与门边侍者",
+          "width": 1280,
+          "height": 1707
+        },
+        {
+          "file": "99cb722fc4ca9a057fe76c.webp",
+          "thumb": "99cb722fc4ca9a057fe76c.webp",
+          "caption": "楼上围坐的人群",
+          "width": 1280,
+          "height": 1707
+        },
+        {
+          "file": "07f8dab39d600c9f647a82.webp",
+          "thumb": "07f8dab39d600c9f647a82.webp",
+          "caption": "探出窗外的身影",
+          "width": 1280,
+          "height": 1707
+        },
+        {
+          "file": "42b3754f7c50ed2f9dff64.webp",
+          "thumb": "42b3754f7c50ed2f9dff64.webp",
+          "caption": "花丛中劳作的人",
+          "width": 1280,
+          "height": 1707
         }
       ],
       "labels": [
         {
           "file": "656a960c913c61a586faff.webp",
-          "caption": "现场展签"
+          "caption": "展签"
         }
       ],
       "related": [
@@ -169,15 +240,36 @@
         {
           "file": "d2fe476ae4f53a9139e7bc.webp",
           "thumb": "66bdf652b9bdbe1d64a659.webp",
-          "caption": "现场全貌",
+          "caption": "全貌",
           "width": 480,
           "height": 640
+        },
+        {
+          "file": "368ce1f0b075f7a46b21cd.webp",
+          "thumb": "368ce1f0b075f7a46b21cd.webp",
+          "caption": "火焰中的红蓝恶魔",
+          "width": 1702,
+          "height": 1276
+        },
+        {
+          "file": "be4ef1ba8a71c6c013aed0.webp",
+          "thumb": "be4ef1ba8a71c6c013aed0.webp",
+          "caption": "火焰上方的双翼天使",
+          "width": 1707,
+          "height": 1280
+        },
+        {
+          "file": "45266cc042088d93568c52.webp",
+          "thumb": "45266cc042088d93568c52.webp",
+          "caption": "金焰间的白色人影",
+          "width": 1702,
+          "height": 1276
         }
       ],
       "labels": [
         {
           "file": "620deac356165e4cf30ac5.webp",
-          "caption": "现场展签"
+          "caption": "展签"
         }
       ],
       "related": [
@@ -204,15 +296,36 @@
         {
           "file": "4906573576b5ea0fc348c4.webp",
           "thumb": "b2cedb9d59f8eb4227eb39.webp",
-          "caption": "现场全貌",
+          "caption": "全貌",
           "width": 480,
           "height": 640
+        },
+        {
+          "file": "f440aed3e93a588bc5355b.webp",
+          "thumb": "f440aed3e93a588bc5355b.webp",
+          "caption": "所罗门与比尔吉丝",
+          "width": 1280,
+          "height": 1707
+        },
+        {
+          "file": "b3d6074e65531458aaf1e3.webp",
+          "thumb": "b3d6074e65531458aaf1e3.webp",
+          "caption": "飞鸟与精灵",
+          "width": 1707,
+          "height": 1280
+        },
+        {
+          "file": "ad1f77a0a0d33256000638.webp",
+          "thumb": "ad1f77a0a0d33256000638.webp",
+          "caption": "王座前的群兽与臣属",
+          "width": 1280,
+          "height": 1707
         }
       ],
       "labels": [
         {
           "file": "287c95eb8e84d545dcfaca.webp",
-          "caption": "现场展签"
+          "caption": "展签"
         }
       ],
       "related": [
@@ -285,15 +398,29 @@
         {
           "file": "f37e297f67cd329c011bd6.webp",
           "thumb": "3bbce8256c69ce45180354.webp",
-          "caption": "现场全貌",
+          "caption": "全貌",
           "width": 640,
           "height": 480
+        },
+        {
+          "file": "0148bedcdeebde20ffab32.webp",
+          "thumb": "0148bedcdeebde20ffab32.webp",
+          "caption": "花形镶座与珠坠 · 其一",
+          "width": 1280,
+          "height": 1707
+        },
+        {
+          "file": "37604f4e283c19c4e03b57.webp",
+          "thumb": "37604f4e283c19c4e03b57.webp",
+          "caption": "花形镶座与珠坠 · 其二",
+          "width": 1280,
+          "height": 1707
         }
       ],
       "labels": [
         {
           "file": "77c3e7af762d71a01800a9.webp",
-          "caption": "现场展签"
+          "caption": "展签"
         }
       ],
       "related": [
@@ -320,7 +447,7 @@
         {
           "file": "dcadf7a1b078a8ec191519.webp",
           "thumb": "a04ee1a85dea83918ea4eb.webp",
-          "caption": "现场全貌",
+          "caption": "全貌",
           "width": 480,
           "height": 640
         }
@@ -328,13 +455,14 @@
       "labels": [
         {
           "file": "af2a9429732b8b4bfb3e94.webp",
-          "caption": "现场展签"
+          "caption": "展签"
         }
       ],
       "related": [
         "5091",
         "4969",
-        "4911"
+        "4911",
+        "5240"
       ],
       "link": {
         "url": "https://emuseum.mfah.org/objects/88473/incense-burner",
@@ -352,7 +480,7 @@
       "credit": [
         "The Hossein Afshar Collection"
       ],
-      "note": "壶腹上的波斯诗写满盛爱之水的金壶。绕到背面，沿壶柄往下找，还能读到祝语、物主名和伊斯兰历1016年的纪年。三张照片分别留下了侧面、背面与壶肩。",
+      "note": "壶腹上的波斯诗写满盛爱之水的金壶。绕到背面，沿壶柄往下找，还能读到祝语、物主名和伊斯兰历1016年的纪年。",
       "photos": [
         {
           "file": "ac3ed59c140515842481aa.webp",
@@ -379,7 +507,7 @@
       "labels": [
         {
           "file": "4ca42a2b2b718639d9feb9.webp",
-          "caption": "现场展签"
+          "caption": "展签"
         }
       ],
       "related": [
@@ -404,7 +532,7 @@
         {
           "file": "dc401413997aaf7dcfcdf7.webp",
           "thumb": "f8d63db098f5917d2e3665.webp",
-          "caption": "现场全貌",
+          "caption": "全貌",
           "width": 480,
           "height": 640
         }
@@ -412,7 +540,7 @@
       "labels": [
         {
           "file": "cd67fa217bebafce913d29.webp",
-          "caption": "现场展签"
+          "caption": "展签"
         }
       ],
       "related": [
@@ -443,7 +571,7 @@
         {
           "file": "a6df4492eb8840bef0d178.webp",
           "thumb": "c514ab07fa3e86f7b39ffa.webp",
-          "caption": "现场全貌",
+          "caption": "全貌",
           "width": 480,
           "height": 640
         }
@@ -451,7 +579,7 @@
       "labels": [
         {
           "file": "0bdfbb28429db96aa256a9.webp",
-          "caption": "现场展签"
+          "caption": "展签"
         }
       ],
       "related": [
@@ -471,7 +599,7 @@
       "credit": [
         "The Hossein Afshar Collection"
       ],
-      "note": "先退到展厅入口，看边框怎样围住深蓝的毯心。再沿长边慢慢走，枝蔓之间不断露出鸟兽，靠近后才看清花丛里还有一层更小的花。下方几张照片沿毯边拍摄，保留了由远及近的尺度变化。",
+      "note": "先退到展厅入口，看边框怎样围住深蓝的毯心。再沿长边慢慢走，枝蔓之间不断露出鸟兽，靠近后才看清花丛里还有一层更小的花。",
       "photos": [
         {
           "file": "4f1f8c2452e75835a5f75b.webp",
@@ -533,7 +661,7 @@
       "labels": [
         {
           "file": "68da5577c04be590a7e320.webp",
-          "caption": "现场展签"
+          "caption": "展签"
         }
       ],
       "related": [
@@ -580,7 +708,7 @@
       "labels": [
         {
           "file": "9243995087b54b0ea40fd1.webp",
-          "caption": "现场展签"
+          "caption": "展签"
         }
       ],
       "related": [
@@ -606,7 +734,7 @@
         {
           "file": "4091d0ee47940beed02182.webp",
           "thumb": "2d1123a6ce3287bef2619e.webp",
-          "caption": "现场全貌",
+          "caption": "全貌",
           "width": 480,
           "height": 640
         }
@@ -614,7 +742,7 @@
       "labels": [
         {
           "file": "40ebf8d5af576ae17756d0.webp",
-          "caption": "现场展签"
+          "caption": "展签"
         }
       ],
       "related": []
@@ -636,7 +764,7 @@
         {
           "file": "dd3dfc633d1c33751228d3.webp",
           "thumb": "958a64512346443da52001.webp",
-          "caption": "现场全貌",
+          "caption": "全貌",
           "width": 480,
           "height": 640
         }
@@ -644,7 +772,7 @@
       "labels": [
         {
           "file": "80e10580d6f781d02ea2b8.webp",
-          "caption": "现场展签"
+          "caption": "展签"
         }
       ],
       "related": [
@@ -668,7 +796,7 @@
         {
           "file": "850f0c759203c90a7017ec.webp",
           "thumb": "0522ba4dd3189cae194d42.webp",
-          "caption": "现场全貌",
+          "caption": "全貌",
           "width": 480,
           "height": 640
         }
@@ -676,7 +804,7 @@
       "labels": [
         {
           "file": "3e20dd2cdf3d12bb679656.webp",
-          "caption": "现场展签"
+          "caption": "展签"
         }
       ],
       "related": [
@@ -700,7 +828,7 @@
         {
           "file": "b3d1fd1ff7be038409562f.webp",
           "thumb": "b3d1fd1ff7be038409562f.webp",
-          "caption": "现场全貌",
+          "caption": "全貌",
           "width": 1185,
           "height": 1580
         }
@@ -708,7 +836,7 @@
       "labels": [
         {
           "file": "ca6723b886fbafb18d8007.webp",
-          "caption": "现场展签"
+          "caption": "展签"
         }
       ],
       "related": [
@@ -735,15 +863,29 @@
         {
           "file": "2819508da623a49137476d.webp",
           "thumb": "2819508da623a49137476d.webp",
-          "caption": "现场全貌",
+          "caption": "全貌",
           "width": 1185,
           "height": 1580
+        },
+        {
+          "file": "59f13b3ab358aa3b537379.webp",
+          "thumb": "59f13b3ab358aa3b537379.webp",
+          "caption": "弧面铭文与钻孔",
+          "width": 1280,
+          "height": 1707
+        },
+        {
+          "file": "61233c941c597e3298d7b5.webp",
+          "thumb": "61233c941c597e3298d7b5.webp",
+          "caption": "尖晶石另一侧",
+          "width": 1280,
+          "height": 1707
         }
       ],
       "labels": [
         {
           "file": "6dd172a03665ab1b8f9d08.webp",
-          "caption": "现场展签"
+          "caption": "展签"
         }
       ],
       "related": [
@@ -769,7 +911,7 @@
         {
           "file": "d740db9f9cee78ad106ad6.webp",
           "thumb": "d740db9f9cee78ad106ad6.webp",
-          "caption": "现场全貌",
+          "caption": "全貌",
           "width": 1185,
           "height": 1580
         }
@@ -777,7 +919,7 @@
       "labels": [
         {
           "file": "f384d9759ade02fd39e79a.webp",
-          "caption": "现场展签"
+          "caption": "展签"
         }
       ],
       "related": [
@@ -803,7 +945,7 @@
         {
           "file": "ec5a94a80f926b117ce419.webp",
           "thumb": "ec5a94a80f926b117ce419.webp",
-          "caption": "现场全貌",
+          "caption": "全貌",
           "width": 1185,
           "height": 1580
         }
@@ -811,7 +953,7 @@
       "labels": [
         {
           "file": "9e8f7d07e81cd362b940b4.webp",
-          "caption": "现场展签"
+          "caption": "展签"
         }
       ],
       "related": [
@@ -838,7 +980,7 @@
         {
           "file": "766e07fd2621f7fd504202.webp",
           "thumb": "766e07fd2621f7fd504202.webp",
-          "caption": "现场全貌",
+          "caption": "全貌",
           "width": 1185,
           "height": 1580
         }
@@ -846,7 +988,7 @@
       "labels": [
         {
           "file": "bfa14aecc51e2098c0e5a4.webp",
-          "caption": "现场展签"
+          "caption": "展签"
         }
       ],
       "related": [
@@ -870,7 +1012,7 @@
         {
           "file": "0cb2514f04ed93d3a018c4.webp",
           "thumb": "0cb2514f04ed93d3a018c4.webp",
-          "caption": "现场全貌",
+          "caption": "全貌",
           "width": 1185,
           "height": 1580
         }
@@ -878,7 +1020,7 @@
       "labels": [
         {
           "file": "1fcfb0a33fd1db5e4b3021.webp",
-          "caption": "现场展签"
+          "caption": "展签"
         }
       ],
       "related": []
@@ -900,7 +1042,7 @@
         {
           "file": "76d504bc6ef87c9142ad89.webp",
           "thumb": "76d504bc6ef87c9142ad89.webp",
-          "caption": "现场全貌",
+          "caption": "全貌",
           "width": 1185,
           "height": 1580
         }
@@ -908,7 +1050,7 @@
       "labels": [
         {
           "file": "ca12d2963c1da828cd2e90.webp",
-          "caption": "现场展签"
+          "caption": "展签"
         }
       ],
       "related": [
@@ -935,7 +1077,7 @@
         {
           "file": "f3037753515068fb3e98d9.webp",
           "thumb": "f3037753515068fb3e98d9.webp",
-          "caption": "现场全貌",
+          "caption": "全貌",
           "width": 1185,
           "height": 1580
         }
@@ -943,7 +1085,7 @@
       "labels": [
         {
           "file": "e1249f1c24e51ad36b6160.webp",
-          "caption": "现场展签"
+          "caption": "展签"
         }
       ],
       "related": []
@@ -965,7 +1107,7 @@
         {
           "file": "1f2be2516374cf327d071a.webp",
           "thumb": "1f2be2516374cf327d071a.webp",
-          "caption": "现场全貌",
+          "caption": "全貌",
           "width": 1185,
           "height": 1580
         }
@@ -973,28 +1115,26 @@
       "labels": [
         {
           "file": "9980e801a5004955f26fd2.webp",
-          "caption": "现场展签"
+          "caption": "展签"
         }
       ],
       "related": []
     },
     {
       "id": "4864",
-      "name": "嵌红色宝石的长柄器与盖筒",
+      "name": "菱格纹长柄器与盖筒",
       "source": "U",
       "category": "5",
       "featured": false,
-      "facts": "产地待核 · 年代待考",
-      "material": "材质待核",
-      "credit": [
-        "待核"
-      ],
-      "note": "两支长柄和盖筒上都有菱格花纹。左端露出一束深色纤维。缺少对应展签，暂依外观记录。",
+      "facts": "菱格纹镶饰",
+      "material": "",
+      "credit": [],
+      "note": "两支长柄和盖筒都嵌有红色菱格纹。盖筒顶端逐级收窄，与横放的长柄交叠。",
       "photos": [
         {
           "file": "d0db393592132b8cde29ad.webp",
           "thumb": "d0db393592132b8cde29ad.webp",
-          "caption": "现场全貌",
+          "caption": "全貌",
           "width": 1580,
           "height": 1185
         }
@@ -1019,7 +1159,7 @@
         {
           "file": "b95c3048613c832a0d9a36.webp",
           "thumb": "b95c3048613c832a0d9a36.webp",
-          "caption": "现场全貌",
+          "caption": "全貌",
           "width": 960,
           "height": 1280
         }
@@ -1027,7 +1167,7 @@
       "labels": [
         {
           "file": "2b4a8ff806d71d60071fa5.webp",
-          "caption": "现场展签"
+          "caption": "展签"
         }
       ],
       "related": []
@@ -1049,7 +1189,7 @@
         {
           "file": "17340e720211803e9cd25e.webp",
           "thumb": "17340e720211803e9cd25e.webp",
-          "caption": "现场全貌",
+          "caption": "全貌",
           "width": 1185,
           "height": 1580
         }
@@ -1057,7 +1197,7 @@
       "labels": [
         {
           "file": "b515907ababe223a37098d.webp",
-          "caption": "现场展签"
+          "caption": "展签"
         }
       ],
       "related": [
@@ -1084,7 +1224,7 @@
         {
           "file": "63fa93fb90cd3be9c53a10.webp",
           "thumb": "63fa93fb90cd3be9c53a10.webp",
-          "caption": "现场全貌",
+          "caption": "全貌",
           "width": 1185,
           "height": 1580
         }
@@ -1092,7 +1232,7 @@
       "labels": [
         {
           "file": "55425e57e2928a3c83fc55.webp",
-          "caption": "现场展签"
+          "caption": "展签"
         }
       ],
       "related": [
@@ -1116,7 +1256,7 @@
         {
           "file": "eff52109c60de69c165eed.webp",
           "thumb": "eff52109c60de69c165eed.webp",
-          "caption": "现场全貌",
+          "caption": "全貌",
           "width": 1185,
           "height": 1580
         }
@@ -1124,7 +1264,7 @@
       "labels": [
         {
           "file": "762eb89de3dd1c44c34bf2.webp",
-          "caption": "现场展签"
+          "caption": "展签"
         }
       ],
       "related": []
@@ -1146,7 +1286,7 @@
         {
           "file": "fd2ff8f2ff972820c51520.webp",
           "thumb": "fd2ff8f2ff972820c51520.webp",
-          "caption": "现场全貌",
+          "caption": "全貌",
           "width": 1185,
           "height": 1580
         }
@@ -1154,7 +1294,7 @@
       "labels": [
         {
           "file": "f32a42d6349c1695e03fbe.webp",
-          "caption": "现场展签"
+          "caption": "展签"
         }
       ],
       "related": []
@@ -1176,7 +1316,7 @@
         {
           "file": "6e4ed6ae5cb8f0cd54a302.webp",
           "thumb": "6e4ed6ae5cb8f0cd54a302.webp",
-          "caption": "现场全貌",
+          "caption": "全貌",
           "width": 1185,
           "height": 1580
         }
@@ -1184,7 +1324,7 @@
       "labels": [
         {
           "file": "adafc4fd5992c13b3cadd0.webp",
-          "caption": "现场展签"
+          "caption": "展签"
         }
       ],
       "related": []
@@ -1206,7 +1346,7 @@
         {
           "file": "24b79ea3a19a7b24eb122c.webp",
           "thumb": "24b79ea3a19a7b24eb122c.webp",
-          "caption": "现场全貌",
+          "caption": "全貌",
           "width": 1580,
           "height": 1185
         }
@@ -1214,7 +1354,7 @@
       "labels": [
         {
           "file": "7d49ab3e1a66a456284712.webp",
-          "caption": "现场展签"
+          "caption": "展签"
         }
       ],
       "related": []
@@ -1236,7 +1376,7 @@
         {
           "file": "fe8147244ab2829637242d.webp",
           "thumb": "fe8147244ab2829637242d.webp",
-          "caption": "现场全貌",
+          "caption": "全貌",
           "width": 1185,
           "height": 1580
         }
@@ -1244,7 +1384,7 @@
       "labels": [
         {
           "file": "f81ddffbf8e6e3ba8c6113.webp",
-          "caption": "现场展签"
+          "caption": "展签"
         }
       ],
       "related": [
@@ -1269,7 +1409,7 @@
         {
           "file": "af75f7d056990e8501e06d.webp",
           "thumb": "af75f7d056990e8501e06d.webp",
-          "caption": "现场全貌",
+          "caption": "全貌",
           "width": 1185,
           "height": 1580
         }
@@ -1277,7 +1417,7 @@
       "labels": [
         {
           "file": "b367f1cbf5c2d8c61d6b24.webp",
-          "caption": "现场展签"
+          "caption": "展签"
         }
       ],
       "related": []
@@ -1299,7 +1439,7 @@
         {
           "file": "20d25b0f00b32a26eb38a1.webp",
           "thumb": "20d25b0f00b32a26eb38a1.webp",
-          "caption": "现场全貌",
+          "caption": "全貌",
           "width": 1580,
           "height": 1185
         }
@@ -1307,7 +1447,7 @@
       "labels": [
         {
           "file": "c602d59ca11fb6efc8de89.webp",
-          "caption": "现场展签"
+          "caption": "展签"
         }
       ],
       "related": [
@@ -1335,7 +1475,7 @@
         {
           "file": "2f640f275772d7f73b85c6.webp",
           "thumb": "2f640f275772d7f73b85c6.webp",
-          "caption": "现场全貌",
+          "caption": "全貌",
           "width": 1580,
           "height": 1185
         }
@@ -1343,7 +1483,7 @@
       "labels": [
         {
           "file": "4eb87e51a8a9d97df37646.webp",
-          "caption": "现场展签"
+          "caption": "展签"
         }
       ],
       "related": []
@@ -1365,7 +1505,7 @@
         {
           "file": "1d9b74be24393fc42e7fb4.webp",
           "thumb": "1d9b74be24393fc42e7fb4.webp",
-          "caption": "现场全貌",
+          "caption": "全貌",
           "width": 1580,
           "height": 1185
         }
@@ -1373,7 +1513,7 @@
       "labels": [
         {
           "file": "dc79f7790181384937b437.webp",
-          "caption": "现场展签"
+          "caption": "展签"
         }
       ],
       "related": []
@@ -1393,9 +1533,16 @@
       "note": "一圈圈蓝、白、金的小眼斑沿着圆腹错落排列。旁边的小画演示了壶上原来如何接管。",
       "photos": [
         {
+          "file": "916ff5ab0da9047f6ae10b.webp",
+          "thumb": "916ff5ab0da9047f6ae10b.webp",
+          "caption": "蓝眼纹与壶口",
+          "width": 960,
+          "height": 1280
+        },
+        {
           "file": "9a93080d81b1f94bce9b9e.webp",
           "thumb": "9a93080d81b1f94bce9b9e.webp",
-          "caption": "现场全貌",
+          "caption": "侧面",
           "width": 960,
           "height": 1280
         }
@@ -1403,7 +1550,7 @@
       "labels": [
         {
           "file": "56f2c0b292820db3700a74.webp",
-          "caption": "现场展签"
+          "caption": "展签"
         }
       ],
       "related": [
@@ -1427,7 +1574,7 @@
         {
           "file": "ec6dba4dab43430de84938.webp",
           "thumb": "ec6dba4dab43430de84938.webp",
-          "caption": "现场全貌",
+          "caption": "全貌",
           "width": 1280,
           "height": 960
         }
@@ -1435,7 +1582,7 @@
       "labels": [
         {
           "file": "9ad91af73e3640355557ca.webp",
-          "caption": "现场展签"
+          "caption": "展签"
         }
       ],
       "related": []
@@ -1456,7 +1603,7 @@
         {
           "file": "395c03fe9cb7a2e3229b30.webp",
           "thumb": "395c03fe9cb7a2e3229b30.webp",
-          "caption": "现场全貌",
+          "caption": "全貌",
           "width": 960,
           "height": 1280
         }
@@ -1464,7 +1611,7 @@
       "labels": [
         {
           "file": "af907fc04c7b1395519450.webp",
-          "caption": "现场展签"
+          "caption": "展签"
         }
       ],
       "related": [
@@ -1489,7 +1636,7 @@
         {
           "file": "53ed9b74858094c51ab17d.webp",
           "thumb": "53ed9b74858094c51ab17d.webp",
-          "caption": "现场全貌",
+          "caption": "全貌",
           "width": 1185,
           "height": 1580
         }
@@ -1497,7 +1644,7 @@
       "labels": [
         {
           "file": "6806e1e4229c1c466aa280.webp",
-          "caption": "现场展签"
+          "caption": "展签"
         }
       ],
       "related": [
@@ -1524,7 +1671,7 @@
         {
           "file": "a4fa7a601fd8d483ef3a69.webp",
           "thumb": "a4fa7a601fd8d483ef3a69.webp",
-          "caption": "现场全貌",
+          "caption": "全貌",
           "width": 1185,
           "height": 1580
         }
@@ -1532,7 +1679,7 @@
       "labels": [
         {
           "file": "37dfbcef842ebcc28403a9.webp",
-          "caption": "现场展签"
+          "caption": "展签"
         }
       ],
       "related": [
@@ -1558,7 +1705,7 @@
         {
           "file": "b9edb7da6835d34045defe.webp",
           "thumb": "b9edb7da6835d34045defe.webp",
-          "caption": "现场全貌",
+          "caption": "全貌",
           "width": 1185,
           "height": 1580
         }
@@ -1566,7 +1713,7 @@
       "labels": [
         {
           "file": "801794dc6e3cf380f04421.webp",
-          "caption": "现场展签"
+          "caption": "展签"
         }
       ],
       "related": [
@@ -1592,7 +1739,7 @@
         {
           "file": "128e363341e214d60ab3a1.webp",
           "thumb": "128e363341e214d60ab3a1.webp",
-          "caption": "现场全貌",
+          "caption": "全貌",
           "width": 1185,
           "height": 1580
         }
@@ -1600,7 +1747,7 @@
       "labels": [
         {
           "file": "25bede90563a3401a9a07b.webp",
-          "caption": "现场展签"
+          "caption": "展签"
         }
       ],
       "related": []
@@ -1613,15 +1760,13 @@
       "featured": false,
       "facts": "伊朗或阿富汗 · 8至11世纪",
       "material": "青铜或黄铜，铸、焊、錾刻",
-      "credit": [
-        "待核"
-      ],
-      "note": "细颈下接鼓腹，腹面有凸起的叶形。照片中的展签合列一组执壶，未拍到这件的单独编号与归属。",
+      "credit": [],
+      "note": "壶颈下方垂着一对长叶形饰，顶端各开一朵小花。腹部凸起的纹样在下方合成尖角，与圆鼓的器身相映。",
       "photos": [
         {
           "file": "182abb7868d73ca1518aa9.webp",
           "thumb": "182abb7868d73ca1518aa9.webp",
-          "caption": "现场全貌",
+          "caption": "全貌",
           "width": 960,
           "height": 1280
         }
@@ -1629,39 +1774,35 @@
       "labels": [
         {
           "file": "4e4cf0327103ee6220aa45.webp",
-          "caption": "现场展签"
+          "caption": "展签"
         }
       ],
       "related": []
     },
     {
       "id": "4907",
-      "name": "伊斯兰历607年诗铭金彩碗",
+      "name": "团花铭文碗",
       "source": "U",
       "category": "2",
       "featured": false,
-      "facts": "伊朗，花剌子模时期 · 1211年2至3月",
-      "material": "石英胎，乳白釉上金彩",
-      "credit": [
-        "待核"
-      ],
-      "note": "宽边上的波斯诗写思念与眼泪。顺着字带读到末尾，会遇见伊斯兰历607年斋月的题记，制碗的时间由此缩小到一个月。展签照片未见收藏行。",
+      "facts": "花卉与铭文",
+      "material": "釉陶",
+      "credit": [],
+      "note": "碗心的花瓣向外辐射，内壁的一圈高直笔画也跟着层层展开。最外一周字带沿口缘连绵起伏。",
       "photos": [
         {
           "file": "70c3129da5ea85a603c193.webp",
           "thumb": "70c3129da5ea85a603c193.webp",
-          "caption": "现场全貌",
+          "caption": "全貌",
           "width": 1185,
           "height": 1580
         }
       ],
-      "labels": [
-        {
-          "file": "6957149095f6187e57cf88.webp",
-          "caption": "现场展签"
-        }
-      ],
-      "related": []
+      "labels": [],
+      "related": [
+        "5029",
+        "5027"
+      ]
     },
     {
       "id": "4909",
@@ -1671,15 +1812,13 @@
       "featured": false,
       "facts": "伊朗，伊儿汗国，塔赫特苏莱曼 · 13世纪后半叶",
       "material": "石英胎，模制、釉上彩、描金",
-      "credit": [
-        "待核"
-      ],
-      "note": "这块蓝地大砖原属一条连续的铭文饰带。展签还指出了字间的龙凤，值得把视线从大字移到缝隙中。收藏归属待核。",
+      "credit": [],
+      "note": "这块蓝地大砖原属一条连续的铭文饰带。字画之间的空隙里，龙凤与枝叶相互穿插。",
       "photos": [
         {
           "file": "f74fa9727bc58c3d04e590.webp",
           "thumb": "f74fa9727bc58c3d04e590.webp",
-          "caption": "现场全貌",
+          "caption": "全貌",
           "width": 1185,
           "height": 1580
         }
@@ -1687,7 +1826,7 @@
       "labels": [
         {
           "file": "3fdab1294770aa1b34fb26.webp",
-          "caption": "现场展签"
+          "caption": "展签"
         }
       ],
       "related": [
@@ -1703,15 +1842,13 @@
       "featured": false,
       "facts": "伊朗，塞尔柱时期 · 11世纪末至12世纪中叶",
       "material": "石英胎，模制、透明釉下蓝彩",
-      "credit": [
-        "待核"
-      ],
-      "note": "两个壶嘴连成一个提手，液体从牛嘴的小孔流出，较大的口让空气进入，水流因而更平稳。展签未拍到收藏行。",
+      "credit": [],
+      "note": "两个壶嘴连成一个提手。液体从牛嘴的小孔流出，较大的口让空气进入，水流因而更平稳。",
       "photos": [
         {
           "file": "4cfe80ad96a35b2e326861.webp",
           "thumb": "4cfe80ad96a35b2e326861.webp",
-          "caption": "现场全貌",
+          "caption": "全貌",
           "width": 960,
           "height": 1280
         }
@@ -1719,7 +1856,7 @@
       "labels": [
         {
           "file": "0c1f3025a4797d543b77e9.webp",
-          "caption": "现场展签"
+          "caption": "展签"
         }
       ],
       "related": [
@@ -1744,7 +1881,7 @@
         {
           "file": "cde0a208f5b5f56b4f2bad.webp",
           "thumb": "cde0a208f5b5f56b4f2bad.webp",
-          "caption": "现场全貌",
+          "caption": "全貌",
           "width": 1185,
           "height": 1580
         }
@@ -1752,7 +1889,7 @@
       "labels": [
         {
           "file": "716ed00879f27ee6189e71.webp",
-          "caption": "现场展签"
+          "caption": "展签"
         }
       ],
       "related": []
@@ -1774,7 +1911,7 @@
         {
           "file": "baae7e59c4e0b0b5c6e244.webp",
           "thumb": "baae7e59c4e0b0b5c6e244.webp",
-          "caption": "现场全貌",
+          "caption": "全貌",
           "width": 1580,
           "height": 1185
         }
@@ -1782,7 +1919,7 @@
       "labels": [
         {
           "file": "0424aa2a87099dcbe301cc.webp",
-          "caption": "现场展签"
+          "caption": "展签"
         }
       ],
       "related": []
@@ -1804,7 +1941,7 @@
         {
           "file": "51217e0372b481fce1634c.webp",
           "thumb": "51217e0372b481fce1634c.webp",
-          "caption": "现场全貌",
+          "caption": "全貌",
           "width": 1580,
           "height": 1185
         }
@@ -1812,7 +1949,7 @@
       "labels": [
         {
           "file": "55737dc5fe73555f54a86e.webp",
-          "caption": "现场展签"
+          "caption": "展签"
         }
       ],
       "related": [
@@ -1838,7 +1975,7 @@
         {
           "file": "042df59eb70adedffc31d1.webp",
           "thumb": "042df59eb70adedffc31d1.webp",
-          "caption": "现场全貌",
+          "caption": "全貌",
           "width": 1185,
           "height": 1580
         }
@@ -1846,10 +1983,12 @@
       "labels": [
         {
           "file": "25e5c89d3508dc434d9ab1.webp",
-          "caption": "现场展签"
+          "caption": "展签"
         }
       ],
-      "related": [],
+      "related": [
+        "5264"
+      ],
       "link": {
         "url": "https://emuseum.mfah.org/objects/117115/jali",
         "title": "馆方藏品页"
@@ -1872,7 +2011,7 @@
         {
           "file": "f2dd96f7b1a746f081d757.webp",
           "thumb": "f2dd96f7b1a746f081d757.webp",
-          "caption": "现场全貌",
+          "caption": "全貌",
           "width": 1580,
           "height": 1185
         }
@@ -1880,7 +2019,7 @@
       "labels": [
         {
           "file": "b7823c931e91199701ebbb.webp",
-          "caption": "现场展签"
+          "caption": "展签"
         }
       ],
       "related": [
@@ -1907,7 +2046,7 @@
         {
           "file": "04f8de6722ecf0862971ef.webp",
           "thumb": "04f8de6722ecf0862971ef.webp",
-          "caption": "现场全貌",
+          "caption": "全貌",
           "width": 1185,
           "height": 1580
         }
@@ -1915,7 +2054,7 @@
       "labels": [
         {
           "file": "a53c6b96075d1f2c7ff31d.webp",
-          "caption": "现场展签"
+          "caption": "展签"
         }
       ],
       "related": []
@@ -1937,7 +2076,7 @@
         {
           "file": "baec3c3d4def020295d81e.webp",
           "thumb": "baec3c3d4def020295d81e.webp",
-          "caption": "现场全貌",
+          "caption": "全貌",
           "width": 1185,
           "height": 1580
         }
@@ -1945,7 +2084,7 @@
       "labels": [
         {
           "file": "8e92fabb818fb26657219e.webp",
-          "caption": "现场展签"
+          "caption": "展签"
         }
       ],
       "related": [
@@ -2020,7 +2159,7 @@
         {
           "file": "8c658d033c638ac6bcb035.webp",
           "thumb": "8c658d033c638ac6bcb035.webp",
-          "caption": "现场全貌",
+          "caption": "全貌",
           "width": 1580,
           "height": 1185
         }
@@ -2028,14 +2167,15 @@
       "labels": [
         {
           "file": "0bd4555c8aebccb145e3d2.webp",
-          "caption": "现场展签"
+          "caption": "展签"
         }
       ],
       "related": [
         "4993",
         "5003",
         "4991",
-        "4989"
+        "4989",
+        "5178"
       ]
     },
     {
@@ -2054,7 +2194,7 @@
         {
           "file": "75314b04827aadc818d158.webp",
           "thumb": "75314b04827aadc818d158.webp",
-          "caption": "现场全貌",
+          "caption": "全貌",
           "width": 1580,
           "height": 1185
         }
@@ -2062,7 +2202,7 @@
       "labels": [
         {
           "file": "15154cc368f2bb362632b7.webp",
-          "caption": "现场展签"
+          "caption": "展签"
         }
       ],
       "related": [
@@ -2088,7 +2228,7 @@
         {
           "file": "8f1a5ac5ba383506b1c42e.webp",
           "thumb": "8f1a5ac5ba383506b1c42e.webp",
-          "caption": "现场全貌",
+          "caption": "全貌",
           "width": 1185,
           "height": 1580
         }
@@ -2096,7 +2236,7 @@
       "labels": [
         {
           "file": "97bf71972f30d7c64c3e56.webp",
-          "caption": "现场展签"
+          "caption": "展签"
         }
       ],
       "related": []
@@ -2118,7 +2258,7 @@
         {
           "file": "586eddbdd7fd712f79d718.webp",
           "thumb": "586eddbdd7fd712f79d718.webp",
-          "caption": "现场全貌",
+          "caption": "全貌",
           "width": 1580,
           "height": 1185
         }
@@ -2126,7 +2266,7 @@
       "labels": [
         {
           "file": "7cd23dca668c272891c21e.webp",
-          "caption": "现场展签"
+          "caption": "展签"
         }
       ],
       "related": []
@@ -2148,7 +2288,7 @@
         {
           "file": "e9f58d2c2c89c3d60b5588.webp",
           "thumb": "e9f58d2c2c89c3d60b5588.webp",
-          "caption": "现场全貌",
+          "caption": "全貌",
           "width": 1185,
           "height": 1580
         }
@@ -2156,7 +2296,7 @@
       "labels": [
         {
           "file": "0fc688d66909cddc7e82dd.webp",
-          "caption": "现场展签"
+          "caption": "展签"
         }
       ],
       "related": [
@@ -2183,7 +2323,7 @@
         {
           "file": "6bbeb342d5b4e05c6283ca.webp",
           "thumb": "6bbeb342d5b4e05c6283ca.webp",
-          "caption": "现场全貌",
+          "caption": "全貌",
           "width": 1185,
           "height": 1580
         }
@@ -2191,7 +2331,7 @@
       "labels": [
         {
           "file": "034913321aea54f8c1215d.webp",
-          "caption": "现场展签"
+          "caption": "展签"
         }
       ],
       "related": [
@@ -2218,7 +2358,7 @@
         {
           "file": "73a6713f637016d8ad194c.webp",
           "thumb": "73a6713f637016d8ad194c.webp",
-          "caption": "现场全貌",
+          "caption": "全貌",
           "width": 1580,
           "height": 1185
         }
@@ -2226,7 +2366,7 @@
       "labels": [
         {
           "file": "90187a73c4f9e1855d5031.webp",
-          "caption": "现场展签"
+          "caption": "展签"
         }
       ],
       "related": []
@@ -2248,7 +2388,7 @@
         {
           "file": "4034d7d0fd46b24dba0bff.webp",
           "thumb": "4034d7d0fd46b24dba0bff.webp",
-          "caption": "现场全貌",
+          "caption": "全貌",
           "width": 1580,
           "height": 1185
         }
@@ -2256,7 +2396,7 @@
       "labels": [
         {
           "file": "d23db2132c7f0c556f5acd.webp",
-          "caption": "现场展签"
+          "caption": "展签"
         }
       ],
       "related": []
@@ -2278,7 +2418,7 @@
         {
           "file": "b04e4fed249beb5bebffa2.webp",
           "thumb": "b04e4fed249beb5bebffa2.webp",
-          "caption": "现场全貌",
+          "caption": "全貌",
           "width": 1276,
           "height": 958
         }
@@ -2286,7 +2426,7 @@
       "labels": [
         {
           "file": "25f8978da9adf61e2367b6.webp",
-          "caption": "现场展签"
+          "caption": "展签"
         }
       ],
       "related": [
@@ -2313,15 +2453,29 @@
         {
           "file": "cc52174ebbcb3cf8ac27de.webp",
           "thumb": "cc52174ebbcb3cf8ac27de.webp",
-          "caption": "现场全貌",
+          "caption": "全貌",
           "width": 1185,
           "height": 1580
+        },
+        {
+          "file": "688d344e68c7b4b50ee040.webp",
+          "thumb": "688d344e68c7b4b50ee040.webp",
+          "caption": "一第纳尔金币",
+          "width": 1280,
+          "height": 1707
+        },
+        {
+          "file": "893035a97338bfe1dcb0f7.webp",
+          "thumb": "893035a97338bfe1dcb0f7.webp",
+          "caption": "十第纳尔金币",
+          "width": 1280,
+          "height": 1707
         }
       ],
       "labels": [
         {
           "file": "de716859c971e518550fab.webp",
-          "caption": "现场展签"
+          "caption": "展签"
         }
       ],
       "related": [
@@ -2345,9 +2499,16 @@
       "note": "两扇门的上格刻下工匠库特卜丁的名字、父名与完工年月。顺着残存的金彩向下看，几何分格里又长出卷枝。",
       "photos": [
         {
+          "file": "34205db24c66270b42a1b4.webp",
+          "thumb": "d9cd297c6223973d78ad1b.webp",
+          "caption": "门扇、铭文与门环",
+          "width": 480,
+          "height": 640
+        },
+        {
           "file": "33ae48bbc756afc04215ed.webp",
           "thumb": "33ae48bbc756afc04215ed.webp",
-          "caption": "现场全貌",
+          "caption": "双扇木门与展厅",
           "width": 1185,
           "height": 1580
         }
@@ -2355,10 +2516,12 @@
       "labels": [
         {
           "file": "4cce3e901662a3f640be29.webp",
-          "caption": "现场展签"
+          "caption": "展签"
         }
       ],
-      "related": []
+      "related": [
+        "5160"
+      ]
     },
     {
       "id": "4955",
@@ -2377,7 +2540,7 @@
         {
           "file": "a97e3044767c152e3838a3.webp",
           "thumb": "a97e3044767c152e3838a3.webp",
-          "caption": "现场全貌",
+          "caption": "全貌",
           "width": 1580,
           "height": 1185
         }
@@ -2385,7 +2548,7 @@
       "labels": [
         {
           "file": "3361e832e852d74e16a175.webp",
-          "caption": "现场展签"
+          "caption": "展签"
         }
       ],
       "related": []
@@ -2407,7 +2570,7 @@
         {
           "file": "2435e45874c645f6463c3a.webp",
           "thumb": "2435e45874c645f6463c3a.webp",
-          "caption": "现场全貌",
+          "caption": "全貌",
           "width": 1580,
           "height": 1185
         }
@@ -2415,7 +2578,7 @@
       "labels": [
         {
           "file": "6d317dbc85342f1b4c14e0.webp",
-          "caption": "现场展签"
+          "caption": "展签"
         }
       ],
       "related": []
@@ -2437,7 +2600,7 @@
         {
           "file": "2c98ba492edd50f059292a.webp",
           "thumb": "2c98ba492edd50f059292a.webp",
-          "caption": "现场全貌",
+          "caption": "全貌",
           "width": 1185,
           "height": 1580
         }
@@ -2445,7 +2608,7 @@
       "labels": [
         {
           "file": "f98898dac69e82e8083bf6.webp",
-          "caption": "现场展签"
+          "caption": "展签"
         }
       ],
       "related": []
@@ -2467,7 +2630,7 @@
         {
           "file": "390c2a9cb655123645b3e8.webp",
           "thumb": "390c2a9cb655123645b3e8.webp",
-          "caption": "现场全貌",
+          "caption": "全貌",
           "width": 960,
           "height": 1280
         }
@@ -2475,7 +2638,7 @@
       "labels": [
         {
           "file": "d37a3c6da905d60adb3a95.webp",
-          "caption": "现场展签"
+          "caption": "展签"
         }
       ],
       "related": []
@@ -2497,7 +2660,7 @@
         {
           "file": "20e3c9d654923b47d91f4e.webp",
           "thumb": "20e3c9d654923b47d91f4e.webp",
-          "caption": "现场全貌",
+          "caption": "全貌",
           "width": 1185,
           "height": 1580
         }
@@ -2505,7 +2668,7 @@
       "labels": [
         {
           "file": "8dd9711d8bf31e5b82d866.webp",
-          "caption": "现场展签"
+          "caption": "展签"
         }
       ],
       "related": []
@@ -2527,7 +2690,7 @@
         {
           "file": "c2d137492723814bfcf0cb.webp",
           "thumb": "c2d137492723814bfcf0cb.webp",
-          "caption": "现场全貌",
+          "caption": "全貌",
           "width": 960,
           "height": 1280
         }
@@ -2535,7 +2698,7 @@
       "labels": [
         {
           "file": "f07fb7dc8860a8a1affd74.webp",
-          "caption": "现场展签"
+          "caption": "展签"
         }
       ],
       "related": []
@@ -2557,7 +2720,7 @@
         {
           "file": "678eb2453a7ed2e92534fa.webp",
           "thumb": "678eb2453a7ed2e92534fa.webp",
-          "caption": "现场全貌",
+          "caption": "全貌",
           "width": 1185,
           "height": 1580
         }
@@ -2565,7 +2728,7 @@
       "labels": [
         {
           "file": "be9df88e718b03bf038ba5.webp",
-          "caption": "现场展签"
+          "caption": "展签"
         }
       ],
       "related": []
@@ -2587,7 +2750,7 @@
         {
           "file": "f74b54e9079176fdccae7d.webp",
           "thumb": "f74b54e9079176fdccae7d.webp",
-          "caption": "现场全貌",
+          "caption": "全貌",
           "width": 1185,
           "height": 1580
         }
@@ -2595,7 +2758,7 @@
       "labels": [
         {
           "file": "a4eff646e37da5e6ef1e7f.webp",
-          "caption": "现场展签"
+          "caption": "展签"
         }
       ],
       "related": [
@@ -2621,7 +2784,7 @@
         {
           "file": "bae30b1b70a7428fc475f4.webp",
           "thumb": "bae30b1b70a7428fc475f4.webp",
-          "caption": "现场全貌",
+          "caption": "全貌",
           "width": 1185,
           "height": 1580
         }
@@ -2629,7 +2792,7 @@
       "labels": [
         {
           "file": "69a39ae97438add33caaf7.webp",
-          "caption": "现场展签"
+          "caption": "展签"
         }
       ],
       "related": [
@@ -2654,7 +2817,7 @@
         {
           "file": "0d418292e2175a2bf89128.webp",
           "thumb": "0d418292e2175a2bf89128.webp",
-          "caption": "现场全貌",
+          "caption": "全貌",
           "width": 1185,
           "height": 1580
         }
@@ -2662,7 +2825,7 @@
       "labels": [
         {
           "file": "1d5081297d45aac320d955.webp",
-          "caption": "现场展签"
+          "caption": "展签"
         }
       ],
       "related": [
@@ -2687,7 +2850,7 @@
         {
           "file": "6de0e8f7401c0ebc157b0f.webp",
           "thumb": "6de0e8f7401c0ebc157b0f.webp",
-          "caption": "现场全貌",
+          "caption": "全貌",
           "width": 1185,
           "height": 1580
         }
@@ -2695,7 +2858,7 @@
       "labels": [
         {
           "file": "15b2373f6f35fa0ef0d08f.webp",
-          "caption": "现场展签"
+          "caption": "展签"
         }
       ],
       "related": []
@@ -2717,19 +2880,35 @@
         {
           "file": "49ab150f75cca6fb353379.webp",
           "thumb": "49ab150f75cca6fb353379.webp",
-          "caption": "现场全貌",
+          "caption": "全貌",
           "width": 1185,
           "height": 1580
+        },
+        {
+          "file": "64efd2de06a2c117d1c727.webp",
+          "thumb": "64efd2de06a2c117d1c727.webp",
+          "caption": "笔匣上盖与侧面铭文",
+          "width": 1702,
+          "height": 1276
+        },
+        {
+          "file": "80487ca19dccc617aeacb1.webp",
+          "thumb": "80487ca19dccc617aeacb1.webp",
+          "caption": "墨盒与提钮",
+          "width": 1280,
+          "height": 1707
         }
       ],
       "labels": [
         {
           "file": "0e0c59a03a219792d8d8d6.webp",
-          "caption": "现场展签"
+          "caption": "展签"
         }
       ],
       "related": [
-        "5113"
+        "5113",
+        "5204",
+        "5284"
       ]
     },
     {
@@ -2749,7 +2928,7 @@
         {
           "file": "2ac053f00e3582144fcc4a.webp",
           "thumb": "2ac053f00e3582144fcc4a.webp",
-          "caption": "现场全貌",
+          "caption": "全貌",
           "width": 1185,
           "height": 1580
         }
@@ -2757,7 +2936,7 @@
       "labels": [
         {
           "file": "c9851e07980cae7f0917a1.webp",
-          "caption": "现场展签"
+          "caption": "展签"
         }
       ],
       "related": []
@@ -2779,7 +2958,7 @@
         {
           "file": "ac221722617b9c3fe6ba3c.webp",
           "thumb": "ac221722617b9c3fe6ba3c.webp",
-          "caption": "现场全貌",
+          "caption": "全貌",
           "width": 1185,
           "height": 1580
         }
@@ -2787,14 +2966,14 @@
       "labels": [
         {
           "file": "a604a11aa049f5d8d4cb29.webp",
-          "caption": "现场展签"
+          "caption": "展签"
         }
       ],
       "related": []
     },
     {
       "id": "4987",
-      "name": "瓣形铜瓶一对·其一",
+      "name": "嵌银铜花口瓶一对",
       "source": "S",
       "category": "3",
       "featured": false,
@@ -2804,12 +2983,33 @@
         "The al-Sabah Collection, Kuwait",
         "LNS 1621 M / LNS 1622 M"
       ],
-      "note": "展签把两件并列，照片里只见一件。腹部和高足都做成饱满的瓜棱，口沿则像花瓣一样向外开。",
+      "note": "两瓶的腹部与高足都有饱满的瓜棱，宽口如花瓣外翻。左瓶的棱上点缀圆形纹饰，右瓶的长条纹带一直垂到腹底。棱上的纳斯赫体铭文为主人祝福。",
       "photos": [
+        {
+          "file": "030d3e64d6b64347b8f775.webp",
+          "thumb": "eb4b18aa18497e0dab71c8.webp",
+          "caption": "双瓶并置",
+          "width": 480,
+          "height": 360
+        },
+        {
+          "file": "40b386200fc92f98d9eec7.webp",
+          "thumb": "40b386200fc92f98d9eec7.webp",
+          "caption": "左瓶 · 腹部团饰",
+          "width": 960,
+          "height": 1280
+        },
+        {
+          "file": "148bc377d38f8a55f755f9.webp",
+          "thumb": "148bc377d38f8a55f755f9.webp",
+          "caption": "右瓶 · 瓣形高足",
+          "width": 960,
+          "height": 1280
+        },
         {
           "file": "3eda9273a1f81b5fb726dc.webp",
           "thumb": "3eda9273a1f81b5fb726dc.webp",
-          "caption": "其中一件",
+          "caption": "口沿与瓜棱腹",
           "width": 1185,
           "height": 1580
         }
@@ -2817,10 +3017,13 @@
       "labels": [
         {
           "file": "62b609e4f5928a63ed2d30.webp",
-          "caption": "现场展签"
+          "caption": "展签"
         }
       ],
-      "related": []
+      "related": [
+        "5242",
+        "5240"
+      ]
     },
     {
       "id": "4989",
@@ -2839,7 +3042,7 @@
         {
           "file": "ced6cd77704982867aef44.webp",
           "thumb": "ced6cd77704982867aef44.webp",
-          "caption": "现场全貌",
+          "caption": "全貌",
           "width": 1185,
           "height": 1580
         }
@@ -2847,7 +3050,7 @@
       "labels": [
         {
           "file": "49413a60247c0239555950.webp",
-          "caption": "现场展签"
+          "caption": "展签"
         }
       ],
       "related": [
@@ -2874,7 +3077,7 @@
         {
           "file": "261eb985b7bf399b75dbe9.webp",
           "thumb": "261eb985b7bf399b75dbe9.webp",
-          "caption": "现场全貌",
+          "caption": "全貌",
           "width": 1185,
           "height": 1580
         }
@@ -2882,14 +3085,15 @@
       "labels": [
         {
           "file": "11dd6b1be9d2e06963d5ec.webp",
-          "caption": "现场展签"
+          "caption": "展签"
         }
       ],
       "related": [
         "4993",
         "5003",
         "4931",
-        "4989"
+        "4989",
+        "5172"
       ]
     },
     {
@@ -2909,7 +3113,7 @@
         {
           "file": "9b6ad0d8e090dfa661de0c.webp",
           "thumb": "9b6ad0d8e090dfa661de0c.webp",
-          "caption": "现场全貌",
+          "caption": "全貌",
           "width": 1185,
           "height": 1580
         }
@@ -2917,7 +3121,7 @@
       "labels": [
         {
           "file": "24e19546ed47b58c86515d.webp",
-          "caption": "现场展签"
+          "caption": "展签"
         }
       ],
       "related": [
@@ -2943,7 +3147,7 @@
         {
           "file": "6d7179fbe37708ea52c03c.webp",
           "thumb": "6d7179fbe37708ea52c03c.webp",
-          "caption": "现场全貌",
+          "caption": "全貌",
           "width": 1185,
           "height": 1580
         }
@@ -2951,7 +3155,7 @@
       "labels": [
         {
           "file": "6ed08c2b3eeb5a8b6361a5.webp",
-          "caption": "现场展签"
+          "caption": "展签"
         }
       ],
       "related": [
@@ -2976,7 +3180,7 @@
         {
           "file": "dad6e9afa2f27f3c676b09.webp",
           "thumb": "dad6e9afa2f27f3c676b09.webp",
-          "caption": "现场全貌",
+          "caption": "全貌",
           "width": 1185,
           "height": 1580
         }
@@ -2984,7 +3188,7 @@
       "labels": [
         {
           "file": "41d66318a137d86a7e3f32.webp",
-          "caption": "现场展签"
+          "caption": "展签"
         }
       ],
       "related": []
@@ -3006,7 +3210,7 @@
         {
           "file": "b5f15225a064407388f9b0.webp",
           "thumb": "b5f15225a064407388f9b0.webp",
-          "caption": "现场全貌",
+          "caption": "全貌",
           "width": 1185,
           "height": 1580
         }
@@ -3014,7 +3218,7 @@
       "labels": [
         {
           "file": "bfe2000dc170975adcd2f3.webp",
-          "caption": "现场展签"
+          "caption": "展签"
         }
       ],
       "related": [
@@ -3040,7 +3244,7 @@
         {
           "file": "d35f08647f52aced6cf2d8.webp",
           "thumb": "d35f08647f52aced6cf2d8.webp",
-          "caption": "现场全貌",
+          "caption": "全貌",
           "width": 1580,
           "height": 1185
         }
@@ -3048,14 +3252,15 @@
       "labels": [
         {
           "file": "31a994c370fa03c90281c2.webp",
-          "caption": "现场展签"
+          "caption": "展签"
         }
       ],
       "related": [
         "4993",
         "4931",
         "4991",
-        "4989"
+        "4989",
+        "5172"
       ]
     },
     {
@@ -3075,7 +3280,7 @@
         {
           "file": "17635ed133e092ecf803ca.webp",
           "thumb": "17635ed133e092ecf803ca.webp",
-          "caption": "现场全貌",
+          "caption": "全貌",
           "width": 1185,
           "height": 1580
         }
@@ -3083,7 +3288,7 @@
       "labels": [
         {
           "file": "e043b800b7a0c6fe7dc670.webp",
-          "caption": "现场展签"
+          "caption": "展签"
         }
       ],
       "related": [
@@ -3108,7 +3313,7 @@
         {
           "file": "a4cf824622bef17b3ade64.webp",
           "thumb": "a4cf824622bef17b3ade64.webp",
-          "caption": "现场全貌",
+          "caption": "全貌",
           "width": 1185,
           "height": 1580
         }
@@ -3116,7 +3321,7 @@
       "labels": [
         {
           "file": "b1576977054d14500d53e3.webp",
-          "caption": "现场展签"
+          "caption": "展签"
         }
       ],
       "related": []
@@ -3138,7 +3343,7 @@
         {
           "file": "46f35763807eb8368312d7.webp",
           "thumb": "46f35763807eb8368312d7.webp",
-          "caption": "现场全貌",
+          "caption": "全貌",
           "width": 1185,
           "height": 1580
         }
@@ -3146,7 +3351,7 @@
       "labels": [
         {
           "file": "a14b16aa7496ef534fb336.webp",
-          "caption": "现场展签"
+          "caption": "展签"
         }
       ],
       "related": [
@@ -3173,7 +3378,7 @@
         {
           "file": "2b2a39903e61ee7ea879e3.webp",
           "thumb": "2b2a39903e61ee7ea879e3.webp",
-          "caption": "现场全貌",
+          "caption": "全貌",
           "width": 1185,
           "height": 1580
         }
@@ -3181,7 +3386,7 @@
       "labels": [
         {
           "file": "5751454b4653b636e3ddaf.webp",
-          "caption": "现场展签"
+          "caption": "展签"
         }
       ],
       "related": []
@@ -3203,7 +3408,7 @@
         {
           "file": "f93a022ab03f8f354ee7ce.webp",
           "thumb": "f93a022ab03f8f354ee7ce.webp",
-          "caption": "现场全貌",
+          "caption": "全貌",
           "width": 1185,
           "height": 1580
         }
@@ -3211,7 +3416,7 @@
       "labels": [
         {
           "file": "ebed94f22995d316654bb6.webp",
-          "caption": "现场展签"
+          "caption": "展签"
         }
       ],
       "related": [
@@ -3237,7 +3442,7 @@
         {
           "file": "29ed76004d3dc9c0855e1a.webp",
           "thumb": "29ed76004d3dc9c0855e1a.webp",
-          "caption": "现场全貌",
+          "caption": "全貌",
           "width": 1185,
           "height": 1580
         }
@@ -3245,7 +3450,7 @@
       "labels": [
         {
           "file": "ade0b6e654734d7487230c.webp",
-          "caption": "现场展签"
+          "caption": "展签"
         }
       ],
       "related": []
@@ -3267,7 +3472,7 @@
         {
           "file": "b96698c6a398af2a8de6a9.webp",
           "thumb": "b96698c6a398af2a8de6a9.webp",
-          "caption": "现场全貌",
+          "caption": "全貌",
           "width": 1185,
           "height": 1580
         }
@@ -3275,10 +3480,12 @@
       "labels": [
         {
           "file": "0537c5764d9df30fc38422.webp",
-          "caption": "现场展签"
+          "caption": "展签"
         }
       ],
-      "related": []
+      "related": [
+        "5162"
+      ]
     },
     {
       "id": "5021",
@@ -3297,7 +3504,7 @@
         {
           "file": "767c1b7cbd5c81d69f947b.webp",
           "thumb": "767c1b7cbd5c81d69f947b.webp",
-          "caption": "现场全貌",
+          "caption": "全貌",
           "width": 1185,
           "height": 1580
         }
@@ -3305,7 +3512,7 @@
       "labels": [
         {
           "file": "b5e9de031abebe2869f744.webp",
-          "caption": "现场展签"
+          "caption": "展签"
         }
       ],
       "related": [
@@ -3330,7 +3537,7 @@
         {
           "file": "ea641cd339b89cb5787c58.webp",
           "thumb": "ea641cd339b89cb5787c58.webp",
-          "caption": "现场全貌",
+          "caption": "全貌",
           "width": 1185,
           "height": 1580
         }
@@ -3338,7 +3545,7 @@
       "labels": [
         {
           "file": "050e7a2b41550dd6a6a28c.webp",
-          "caption": "现场展签"
+          "caption": "展签"
         }
       ],
       "related": [
@@ -3364,7 +3571,7 @@
         {
           "file": "a341406ffa421da4248723.webp",
           "thumb": "a341406ffa421da4248723.webp",
-          "caption": "现场全貌",
+          "caption": "全貌",
           "width": 1185,
           "height": 1580
         }
@@ -3372,7 +3579,7 @@
       "labels": [
         {
           "file": "a5a47f825d799fa80579b5.webp",
-          "caption": "现场展签"
+          "caption": "展签"
         }
       ],
       "related": [
@@ -3398,7 +3605,7 @@
         {
           "file": "3c338cc0993fb6fb33b7ed.webp",
           "thumb": "3c338cc0993fb6fb33b7ed.webp",
-          "caption": "现场全貌",
+          "caption": "全貌",
           "width": 1185,
           "height": 1580
         }
@@ -3406,7 +3613,7 @@
       "labels": [
         {
           "file": "900cff599f9d9fc92a2efd.webp",
-          "caption": "现场展签"
+          "caption": "展签"
         }
       ],
       "related": [
@@ -3429,7 +3636,7 @@
         {
           "file": "feb2caa7e93d6bbfe5f824.webp",
           "thumb": "feb2caa7e93d6bbfe5f824.webp",
-          "caption": "现场全貌",
+          "caption": "全貌",
           "width": 1580,
           "height": 1185
         }
@@ -3437,7 +3644,7 @@
       "labels": [
         {
           "file": "220b0c9e530f90393d96a2.webp",
-          "caption": "现场展签"
+          "caption": "展签"
         }
       ],
       "related": []
@@ -3459,7 +3666,7 @@
         {
           "file": "6a0157fbe3b1871599f644.webp",
           "thumb": "6a0157fbe3b1871599f644.webp",
-          "caption": "现场全貌",
+          "caption": "全貌",
           "width": 1185,
           "height": 1580
         }
@@ -3467,7 +3674,7 @@
       "labels": [
         {
           "file": "4ee34d54475bd02c90f8a8.webp",
-          "caption": "现场展签"
+          "caption": "展签"
         }
       ],
       "related": []
@@ -3489,7 +3696,7 @@
         {
           "file": "19087aaf1d969189ba89fd.webp",
           "thumb": "19087aaf1d969189ba89fd.webp",
-          "caption": "现场全貌",
+          "caption": "全貌",
           "width": 1580,
           "height": 1185
         }
@@ -3497,7 +3704,7 @@
       "labels": [
         {
           "file": "a9a261a49c2f3ed2573509.webp",
-          "caption": "现场展签"
+          "caption": "展签"
         }
       ],
       "related": []
@@ -3519,7 +3726,7 @@
         {
           "file": "1c405587d93c4e5706f920.webp",
           "thumb": "1c405587d93c4e5706f920.webp",
-          "caption": "现场全貌",
+          "caption": "全貌",
           "width": 1580,
           "height": 1185
         }
@@ -3527,7 +3734,7 @@
       "labels": [
         {
           "file": "7c63ea40e68eff8f766844.webp",
-          "caption": "现场展签"
+          "caption": "展签"
         }
       ],
       "related": []
@@ -3549,7 +3756,7 @@
         {
           "file": "d38737674dfc3cbd015d61.webp",
           "thumb": "d38737674dfc3cbd015d61.webp",
-          "caption": "现场全貌",
+          "caption": "全貌",
           "width": 1185,
           "height": 1580
         }
@@ -3557,7 +3764,7 @@
       "labels": [
         {
           "file": "a209951a1b445d4aaf8740.webp",
-          "caption": "现场展签"
+          "caption": "展签"
         }
       ],
       "related": [
@@ -3582,7 +3789,7 @@
         {
           "file": "1ead1bccc20ef0bad3199e.webp",
           "thumb": "1ead1bccc20ef0bad3199e.webp",
-          "caption": "现场全貌",
+          "caption": "全貌",
           "width": 1185,
           "height": 1580
         }
@@ -3590,7 +3797,7 @@
       "labels": [
         {
           "file": "92b903f9cd18dc96bbdcbe.webp",
-          "caption": "现场展签"
+          "caption": "展签"
         }
       ],
       "related": []
@@ -3612,7 +3819,7 @@
         {
           "file": "ef9cae53ce4a8748f179af.webp",
           "thumb": "ef9cae53ce4a8748f179af.webp",
-          "caption": "现场全貌",
+          "caption": "全貌",
           "width": 1580,
           "height": 1185
         }
@@ -3620,7 +3827,7 @@
       "labels": [
         {
           "file": "6be8268c798948c11d1218.webp",
-          "caption": "现场展签"
+          "caption": "展签"
         }
       ],
       "related": []
@@ -3642,7 +3849,7 @@
         {
           "file": "cde1ae9b01401eda45fe55.webp",
           "thumb": "cde1ae9b01401eda45fe55.webp",
-          "caption": "现场全貌",
+          "caption": "全貌",
           "width": 1185,
           "height": 1580
         }
@@ -3650,10 +3857,12 @@
       "labels": [
         {
           "file": "c423a5d481c6f97ea6767f.webp",
-          "caption": "现场展签"
+          "caption": "展签"
         }
       ],
-      "related": []
+      "related": [
+        "5162"
+      ]
     },
     {
       "id": "5049",
@@ -3672,7 +3881,7 @@
         {
           "file": "fee7759eda79db1eb796cf.webp",
           "thumb": "fee7759eda79db1eb796cf.webp",
-          "caption": "现场全貌",
+          "caption": "全貌",
           "width": 1580,
           "height": 1185
         }
@@ -3680,7 +3889,7 @@
       "labels": [
         {
           "file": "2560ac6017fdfaf5bf3d10.webp",
-          "caption": "现场展签"
+          "caption": "展签"
         }
       ],
       "related": [
@@ -3704,15 +3913,29 @@
         {
           "file": "23c348b962e253e6b39fff.webp",
           "thumb": "23c348b962e253e6b39fff.webp",
-          "caption": "现场全貌",
+          "caption": "全貌",
           "width": 1185,
           "height": 1580
+        },
+        {
+          "file": "135009ef1ad31e0189166f.webp",
+          "thumb": "135009ef1ad31e0189166f.webp",
+          "caption": "毯心的卷枝与花叶",
+          "width": 1280,
+          "height": 1707
+        },
+        {
+          "file": "68d158c1441d88a6ce8fcf.webp",
+          "thumb": "68d158c1441d88a6ce8fcf.webp",
+          "caption": "下缘与蓝色边饰",
+          "width": 1707,
+          "height": 1280
         }
       ],
       "labels": [
         {
           "file": "25a1bcfd9124bcefb1189f.webp",
-          "caption": "现场展签"
+          "caption": "展签"
         }
       ],
       "related": [
@@ -3738,7 +3961,7 @@
         {
           "file": "638dc085752d0652963b1b.webp",
           "thumb": "638dc085752d0652963b1b.webp",
-          "caption": "现场全貌",
+          "caption": "全貌",
           "width": 1185,
           "height": 1580
         }
@@ -3746,7 +3969,7 @@
       "labels": [
         {
           "file": "7494ee7321438249ba851a.webp",
-          "caption": "现场展签"
+          "caption": "展签"
         }
       ],
       "related": []
@@ -3768,7 +3991,7 @@
         {
           "file": "19c84857775a86bb9cabfe.webp",
           "thumb": "19c84857775a86bb9cabfe.webp",
-          "caption": "现场全貌",
+          "caption": "全貌",
           "width": 960,
           "height": 1280
         }
@@ -3776,7 +3999,7 @@
       "labels": [
         {
           "file": "7e22a92770e4a854712302.webp",
-          "caption": "现场展签"
+          "caption": "展签"
         }
       ],
       "related": []
@@ -3797,7 +4020,7 @@
         {
           "file": "aee5821496e43636a875be.webp",
           "thumb": "aee5821496e43636a875be.webp",
-          "caption": "现场全貌",
+          "caption": "全貌",
           "width": 1580,
           "height": 1185
         }
@@ -3805,7 +4028,7 @@
       "labels": [
         {
           "file": "bd3d7e58e14a1e26e98ec5.webp",
-          "caption": "现场展签"
+          "caption": "展签"
         }
       ],
       "related": [
@@ -3830,7 +4053,7 @@
         {
           "file": "e4895b203ab8437d6adb09.webp",
           "thumb": "e4895b203ab8437d6adb09.webp",
-          "caption": "现场全貌",
+          "caption": "全貌",
           "width": 1185,
           "height": 1580
         }
@@ -3838,7 +4061,7 @@
       "labels": [
         {
           "file": "2f7bd148c494eed7a4c1a8.webp",
-          "caption": "现场展签"
+          "caption": "展签"
         }
       ],
       "related": [
@@ -3861,7 +4084,7 @@
         {
           "file": "9221989c347c0f295caeb9.webp",
           "thumb": "9221989c347c0f295caeb9.webp",
-          "caption": "现场全貌",
+          "caption": "全貌",
           "width": 1185,
           "height": 1580
         }
@@ -3869,7 +4092,7 @@
       "labels": [
         {
           "file": "a1a0f5ae4fca39d17062a6.webp",
-          "caption": "现场展签"
+          "caption": "展签"
         }
       ],
       "related": [
@@ -3892,7 +4115,7 @@
         {
           "file": "977cf1acd7870661e8de48.webp",
           "thumb": "977cf1acd7870661e8de48.webp",
-          "caption": "现场全貌",
+          "caption": "全貌",
           "width": 1185,
           "height": 1580
         }
@@ -3900,11 +4123,12 @@
       "labels": [
         {
           "file": "1b6abd1027c8701cd9797f.webp",
-          "caption": "现场展签"
+          "caption": "展签"
         }
       ],
       "related": [
-        "5031"
+        "5031",
+        "5299"
       ]
     },
     {
@@ -3923,7 +4147,7 @@
         {
           "file": "31401f904f32caff86460e.webp",
           "thumb": "31401f904f32caff86460e.webp",
-          "caption": "现场全貌",
+          "caption": "全貌",
           "width": 1185,
           "height": 1580
         }
@@ -3931,7 +4155,7 @@
       "labels": [
         {
           "file": "7973dd1b3c35819050e03d.webp",
-          "caption": "现场展签"
+          "caption": "展签"
         }
       ],
       "related": [
@@ -3955,7 +4179,7 @@
         {
           "file": "e02620a618bc617e631050.webp",
           "thumb": "e02620a618bc617e631050.webp",
-          "caption": "现场全貌",
+          "caption": "全貌",
           "width": 1185,
           "height": 1580
         }
@@ -3963,7 +4187,7 @@
       "labels": [
         {
           "file": "7e895637524912fc1e187f.webp",
-          "caption": "现场展签"
+          "caption": "展签"
         }
       ],
       "related": []
@@ -3984,7 +4208,7 @@
         {
           "file": "ef604b1f7083cdc9ffff24.webp",
           "thumb": "ef604b1f7083cdc9ffff24.webp",
-          "caption": "现场全貌",
+          "caption": "全貌",
           "width": 1185,
           "height": 1580
         }
@@ -3992,7 +4216,7 @@
       "labels": [
         {
           "file": "1e72717677070855b1b247.webp",
-          "caption": "现场展签"
+          "caption": "展签"
         }
       ],
       "related": [
@@ -4015,7 +4239,7 @@
         {
           "file": "df2cd33709f6f591a14ae0.webp",
           "thumb": "df2cd33709f6f591a14ae0.webp",
-          "caption": "现场全貌",
+          "caption": "全貌",
           "width": 1580,
           "height": 1185
         }
@@ -4023,7 +4247,7 @@
       "labels": [
         {
           "file": "f45853d750ed7e37e0e3a6.webp",
-          "caption": "现场展签"
+          "caption": "展签"
         }
       ],
       "related": [
@@ -4046,7 +4270,7 @@
         {
           "file": "b1290f1413714cd26e53d5.webp",
           "thumb": "b1290f1413714cd26e53d5.webp",
-          "caption": "现场全貌",
+          "caption": "全貌",
           "width": 1185,
           "height": 1580
         }
@@ -4054,7 +4278,7 @@
       "labels": [
         {
           "file": "d517076f9115ed1d3e9874.webp",
-          "caption": "现场展签"
+          "caption": "展签"
         }
       ],
       "related": []
@@ -4075,7 +4299,7 @@
         {
           "file": "25af31fccc72566ae7d76e.webp",
           "thumb": "25af31fccc72566ae7d76e.webp",
-          "caption": "现场全貌",
+          "caption": "全貌",
           "width": 1185,
           "height": 1580
         }
@@ -4083,7 +4307,7 @@
       "labels": [
         {
           "file": "c8091934a517f71e243e6f.webp",
-          "caption": "现场展签"
+          "caption": "展签"
         }
       ],
       "related": [
@@ -4107,7 +4331,7 @@
         {
           "file": "70c6a6399717e38a0108b1.webp",
           "thumb": "70c6a6399717e38a0108b1.webp",
-          "caption": "现场全貌",
+          "caption": "全貌",
           "width": 1185,
           "height": 1580
         }
@@ -4115,7 +4339,7 @@
       "labels": [
         {
           "file": "75657196399e9986856d1a.webp",
-          "caption": "现场展签"
+          "caption": "展签"
         }
       ],
       "related": []
@@ -4136,7 +4360,7 @@
         {
           "file": "702bd3bc5c6e4fa71b74d1.webp",
           "thumb": "702bd3bc5c6e4fa71b74d1.webp",
-          "caption": "现场全貌",
+          "caption": "全貌",
           "width": 1185,
           "height": 1580
         }
@@ -4144,7 +4368,7 @@
       "labels": [
         {
           "file": "47368c6df845714951a466.webp",
-          "caption": "现场展签"
+          "caption": "展签"
         }
       ],
       "related": [
@@ -4169,7 +4393,7 @@
         {
           "file": "76cfd46e4d11a0ecf5b9ad.webp",
           "thumb": "76cfd46e4d11a0ecf5b9ad.webp",
-          "caption": "现场全貌",
+          "caption": "全貌",
           "width": 1580,
           "height": 1185
         }
@@ -4177,7 +4401,7 @@
       "labels": [
         {
           "file": "e8f0f9a0023114e13ad8b5.webp",
-          "caption": "现场展签"
+          "caption": "展签"
         }
       ],
       "related": []
@@ -4199,7 +4423,7 @@
         {
           "file": "20aa7e647536e5437734f3.webp",
           "thumb": "20aa7e647536e5437734f3.webp",
-          "caption": "现场全貌",
+          "caption": "全貌",
           "width": 1580,
           "height": 1185
         }
@@ -4207,7 +4431,7 @@
       "labels": [
         {
           "file": "a472ddbd52f5a0644c464d.webp",
-          "caption": "现场展签"
+          "caption": "展签"
         }
       ],
       "related": [
@@ -4234,7 +4458,7 @@
         {
           "file": "4a960ce9f42033f03b8f3f.webp",
           "thumb": "4a960ce9f42033f03b8f3f.webp",
-          "caption": "现场全貌",
+          "caption": "全貌",
           "width": 1185,
           "height": 1580
         }
@@ -4242,7 +4466,7 @@
       "labels": [
         {
           "file": "fbd20a13fcb0b3796863c5.webp",
-          "caption": "现场展签"
+          "caption": "展签"
         }
       ],
       "related": []
@@ -4263,7 +4487,7 @@
         {
           "file": "36a923fa27046c24e82362.webp",
           "thumb": "36a923fa27046c24e82362.webp",
-          "caption": "现场全貌",
+          "caption": "全貌",
           "width": 1185,
           "height": 1580
         }
@@ -4271,7 +4495,7 @@
       "labels": [
         {
           "file": "93d3dc6c6977c0d813c10f.webp",
-          "caption": "现场展签"
+          "caption": "展签"
         }
       ],
       "related": []
@@ -4292,7 +4516,7 @@
         {
           "file": "7507c454d188c1a619233c.webp",
           "thumb": "7507c454d188c1a619233c.webp",
-          "caption": "现场全貌",
+          "caption": "全貌",
           "width": 1580,
           "height": 1185
         }
@@ -4300,11 +4524,12 @@
       "labels": [
         {
           "file": "1bff8731a6c3c817c8a4c9.webp",
-          "caption": "现场展签"
+          "caption": "展签"
         }
       ],
       "related": [
-        "4981"
+        "4981",
+        "5284"
       ]
     },
     {
@@ -4319,12 +4544,12 @@
         "The Museum of Fine Arts, Houston",
         "2012.470"
       ],
-      "note": "书法出自艾哈迈德·内里兹。照片里书合着，只见漆面上密密的金色花枝，看不到书内的字。",
+      "note": "文集由艾哈迈德·内里兹书写，以《古兰经》〈胜利章〉开篇，另收日常祷文。漆面书封上，金色花枝在深褐色地子上铺开，四边环绕着细密的金字。",
       "photos": [
         {
           "file": "01c55efbc80d84adb59632.webp",
           "thumb": "01c55efbc80d84adb59632.webp",
-          "caption": "现场全貌",
+          "caption": "漆面书封",
           "width": 1580,
           "height": 1185
         }
@@ -4332,7 +4557,7 @@
       "labels": [
         {
           "file": "bea34547e785fa327c1692.webp",
-          "caption": "现场展签"
+          "caption": "展签"
         }
       ],
       "related": []
@@ -4353,7 +4578,7 @@
         {
           "file": "5455f4872835595bcc4155.webp",
           "thumb": "5455f4872835595bcc4155.webp",
-          "caption": "现场全貌",
+          "caption": "全貌",
           "width": 1580,
           "height": 1185
         }
@@ -4361,12 +4586,13 @@
       "labels": [
         {
           "file": "a0d5fcf1c212d2aece2047.webp",
-          "caption": "现场展签"
+          "caption": "展签"
         }
       ],
       "related": [
         "5121",
-        "4909"
+        "4909",
+        "5293"
       ]
     },
     {
@@ -4385,7 +4611,7 @@
         {
           "file": "616e6a8d65f2fd42a2e84e.webp",
           "thumb": "616e6a8d65f2fd42a2e84e.webp",
-          "caption": "现场全貌",
+          "caption": "全貌",
           "width": 1185,
           "height": 1580
         }
@@ -4393,7 +4619,7 @@
       "labels": [
         {
           "file": "8e6355c610ae967f2363fe.webp",
-          "caption": "现场展签"
+          "caption": "展签"
         }
       ],
       "related": [
@@ -4418,7 +4644,7 @@
         {
           "file": "e7bd9041fd9ccb9f6fb96f.webp",
           "thumb": "e7bd9041fd9ccb9f6fb96f.webp",
-          "caption": "现场全貌",
+          "caption": "全貌",
           "width": 1185,
           "height": 1580
         }
@@ -4426,7 +4652,7 @@
       "labels": [
         {
           "file": "b6863280cf257fd0e0b809.webp",
-          "caption": "现场展签"
+          "caption": "展签"
         }
       ],
       "related": [
@@ -4451,7 +4677,7 @@
         {
           "file": "7c6a320901b8135598c894.webp",
           "thumb": "7c6a320901b8135598c894.webp",
-          "caption": "现场全貌",
+          "caption": "全貌",
           "width": 1580,
           "height": 1185
         }
@@ -4459,24 +4685,1835 @@
       "labels": [
         {
           "file": "da40e710f53b194e4fd334.webp",
-          "caption": "现场展签"
+          "caption": "展签"
         }
       ],
-      "related": []
+      "related": [
+        "5301"
+      ]
+    },
+    {
+      "id": "5154",
+      "name": "双鸟纹青铜马镫",
+      "source": "S",
+      "category": "3",
+      "featured": false,
+      "facts": "伊朗 · 约12至14世纪",
+      "material": "青铜",
+      "credit": [
+        "The al-Sabah Collection, Kuwait",
+        "LNS 79 M"
+      ],
+      "note": "穿带处两侧各立一只鸟。宽阔的踏板布满凸钉，镂空的孔洞也减轻了马镫的重量。",
+      "photos": [
+        {
+          "file": "fcc9e9dfa10b3ed226c683.webp",
+          "thumb": "0b9f3aeae72881bd040cd1.webp",
+          "caption": "全貌",
+          "width": 480,
+          "height": 640
+        }
+      ],
+      "labels": [
+        {
+          "file": "f6c47d379be66781783caa.webp",
+          "caption": "展签"
+        }
+      ],
+      "related": [
+        "5156"
+      ]
+    },
+    {
+      "id": "5156",
+      "name": "射箭扳指五枚",
+      "source": "S",
+      "category": "5",
+      "featured": false,
+      "facts": "叙利亚、阿富汗、印度 · 约11至18世纪",
+      "material": "青铜、银、银鎏金珐琅、缠丝玛瑙",
+      "credit": [
+        "The al-Sabah Collection, Kuwait",
+        "LNS 3298 J / LNS 323 M / LNS 1446 J / LNS 2269 J / LNS 747 J"
+      ],
+      "note": "以拇指钩弦时，弓弦恰好抵在扳指突出的唇缘上。从素面青铜到缠丝玛瑙，五枚扳指都保留了这一处弧面。",
+      "photos": [
+        {
+          "file": "9b55bf8f1b1167c6a6745d.webp",
+          "thumb": "615bf608a7729808dd1b44.webp",
+          "caption": "全貌",
+          "width": 480,
+          "height": 360
+        }
+      ],
+      "labels": [
+        {
+          "file": "9d40bfc01bfccab53eac9a.webp",
+          "caption": "展签"
+        }
+      ],
+      "related": [
+        "5154",
+        "4856"
+      ]
+    },
+    {
+      "id": "5158",
+      "name": "蓝地骑者彩釉砖",
+      "source": "S",
+      "category": "2",
+      "featured": false,
+      "facts": "伊朗，萨法维王朝 · 17世纪",
+      "material": "石英胎，彩釉",
+      "credit": [
+        "The al-Sabah Collection, Kuwait",
+        "LNS 1024 C"
+      ],
+      "note": "骑者把一根手指抵在唇边。在伊朗绘画中，这个手势常用来表示惊讶。衣袖和马背上的轮廓线一直伸到砖边。",
+      "photos": [
+        {
+          "file": "049a3cee4e4942c968c25e.webp",
+          "thumb": "7812db44561731564630e1.webp",
+          "caption": "全貌",
+          "width": 480,
+          "height": 640
+        }
+      ],
+      "labels": [
+        {
+          "file": "ab49220f445a24c85d7b49.webp",
+          "caption": "展签"
+        }
+      ],
+      "related": [
+        "5035",
+        "4919"
+      ]
+    },
+    {
+      "id": "5160",
+      "name": "八角星纹木门板",
+      "source": "S",
+      "category": "2",
+      "featured": false,
+      "facts": "西班牙或摩洛哥 · 14至15世纪",
+      "material": "木雕，金属合页",
+      "credit": [
+        "The al-Sabah Collection, Kuwait",
+        "LNS 193 W"
+      ],
+      "note": "八角星向四面延展，星与星之间嵌入大小不等的多边形。各块木饰以榫卯咬合，棕榈叶纹恰好填满那些夹角。",
+      "photos": [
+        {
+          "file": "1ba20121e9bfa3073713c7.webp",
+          "thumb": "d8553118b30c0758be35b4.webp",
+          "caption": "全貌",
+          "width": 480,
+          "height": 640
+        }
+      ],
+      "labels": [
+        {
+          "file": "8ee843bdaf2b4be3f0d5ab.webp",
+          "caption": "展签"
+        }
+      ],
+      "related": [
+        "4953",
+        "5264"
+      ]
+    },
+    {
+      "id": "5162",
+      "name": "三珠虎纹与圆斑纹釉砖两件",
+      "source": "S",
+      "category": "2",
+      "featured": false,
+      "facts": "土耳其，奥斯曼时期 · 16世纪末",
+      "material": "石英胎，釉下彩",
+      "credit": [
+        "The al-Sabah Collection, Kuwait",
+        "LNS 16 C / LNS 164 C"
+      ],
+      "note": "六角砖把三点豹斑与波状虎纹排在一起。方砖把圆斑放大，红点偏在一侧，衬出一弯绿月。把这两种纹样和丝绒上的三珠虎纹并看，能认出相同的母题。",
+      "photos": [
+        {
+          "file": "05f2eae008b547184f4c0b.webp",
+          "thumb": "2f07a98d7a38c078ccec55.webp",
+          "caption": "三珠虎纹六角砖",
+          "width": 480,
+          "height": 640
+        },
+        {
+          "file": "928c6b8bb1d552aa9bd682.webp",
+          "thumb": "928c6b8bb1d552aa9bd682.webp",
+          "caption": "圆斑纹方砖",
+          "width": 960,
+          "height": 1280
+        }
+      ],
+      "labels": [
+        {
+          "file": "fe0d3c181f2ba1402cdbfd.webp",
+          "caption": "展签"
+        }
+      ],
+      "related": [
+        "5047",
+        "5019"
+      ]
+    },
+    {
+      "id": "5165",
+      "name": "蓝白卷叶纹边饰砖",
+      "source": "S",
+      "category": "2",
+      "featured": false,
+      "facts": "土耳其，奥斯曼时期 · 16世纪初",
+      "material": "石英胎，透明釉下蓝彩",
+      "credit": [
+        "The al-Sabah Collection, Kuwait",
+        "LNS 78 C a–b"
+      ],
+      "note": "分叉的叶片向两侧翻卷，在中央结成花结，左右各留出水滴形的开光。这种细密的蓝白装饰常称为巴巴·纳卡什式。",
+      "photos": [
+        {
+          "file": "98d3b7ae67cb2436c54534.webp",
+          "thumb": "33c688c6ae86f65601b495.webp",
+          "caption": "全貌",
+          "width": 480,
+          "height": 360
+        }
+      ],
+      "labels": [
+        {
+          "file": "43c83c827c822688996a81.webp",
+          "caption": "展签"
+        }
+      ],
+      "related": [
+        "5019",
+        "4927"
+      ]
+    },
+    {
+      "id": "5169",
+      "name": "花叶库法体经文木饰带",
+      "source": "S",
+      "category": "2",
+      "featured": false,
+      "facts": "埃及 · 约11世纪",
+      "material": "木雕、彩绘",
+      "credit": [
+        "The al-Sabah Collection, Kuwait",
+        "LNS 237 W"
+      ],
+      "note": "横向延伸的经文讲述真主在六日内创造天地。高低错落的字画之间又生出花叶，原有的蓝色地子衬托着凸起的文字。",
+      "photos": [
+        {
+          "file": "f4c4638eec8f80d0826a15.webp",
+          "thumb": "c88bf260def02e90841529.webp",
+          "caption": "上方为木饰带，下方为砂岩墓碑",
+          "width": 480,
+          "height": 360
+        }
+      ],
+      "labels": [
+        {
+          "file": "aa0bd9b72a25db8744fa36.webp",
+          "caption": "组合展签"
+        }
+      ],
+      "related": [
+        "5170",
+        "5123"
+      ]
+    },
+    {
+      "id": "5170",
+      "name": "贾莉拉夫人墓碑",
+      "source": "S",
+      "category": "2",
+      "featured": false,
+      "facts": "叙利亚 · 约12世纪",
+      "material": "砂岩",
+      "credit": [
+        "The al-Sabah Collection, Kuwait",
+        "LNS 201 S"
+      ],
+      "note": "三行花叶库法体碑铭刻下贾莉拉夫人的名字，也为她祈求宽恕。竖笔之间的空隙里，卷曲的棕榈叶与字母连成一片。",
+      "photos": [
+        {
+          "file": "cdcba194eb537ab71be645.webp",
+          "thumb": "d3232e34c1f395cabb3660.webp",
+          "caption": "全貌",
+          "width": 480,
+          "height": 360
+        }
+      ],
+      "labels": [
+        {
+          "file": "aa0bd9b72a25db8744fa36.webp",
+          "caption": "组合展签"
+        }
+      ],
+      "related": [
+        "5169",
+        "5289"
+      ]
+    },
+    {
+      "id": "5172",
+      "name": "哈桑·阿里署名星盘",
+      "source": "S",
+      "category": "6",
+      "featured": true,
+      "facts": "伊朗 · 17世纪末至18世纪",
+      "material": "黄铜，錾刻",
+      "credit": [
+        "The al-Sabah Collection, Kuwait",
+        "LNS 69 M"
+      ],
+      "note": "提环下的圆盘内装有十一片盘片。转动镂空的星网，可将星位与刻度相对照。盘上分别留下制作者哈桑·阿里·伊本·哈利勒·穆罕默德和刻工穆罕默德·巴基尔·伊斯法哈尼的名字。",
+      "photos": [
+        {
+          "file": "80aeb264911a865c3272cf.webp",
+          "thumb": "da28613a2c2bc15d575f4e.webp",
+          "caption": "全貌",
+          "width": 480,
+          "height": 640
+        }
+      ],
+      "labels": [
+        {
+          "file": "1f72e5863723707dbaef01.webp",
+          "caption": "展签"
+        }
+      ],
+      "related": [
+        "4991",
+        "5003",
+        "4993"
+      ]
+    },
+    {
+      "id": "5174",
+      "name": "铭文医药箱",
+      "source": "S",
+      "category": "6",
+      "featured": false,
+      "facts": "叙利亚或摩洛哥（推测） · 15世纪",
+      "material": "青铜，铸造、錾刻",
+      "credit": [
+        "The al-Sabah Collection, Kuwait",
+        "LNS 582 M"
+      ],
+      "note": "箱盖刻有物主穆斯塔法·贾瓦赫的名字。盖与箱身各有一圈细密的纹带，正面的搭扣横跨两道边饰。这类小箱可能用来携带医疗器械。",
+      "photos": [
+        {
+          "file": "3ca07be3ea6816c2914a89.webp",
+          "thumb": "29d492577db028ab767cbc.webp",
+          "caption": "全貌",
+          "width": 480,
+          "height": 360
+        }
+      ],
+      "labels": [
+        {
+          "file": "8dd58925a799b6e9ed3ac0.webp",
+          "caption": "展签"
+        }
+      ],
+      "related": [
+        "5178",
+        "5176"
+      ]
+    },
+    {
+      "id": "5176",
+      "name": "带柄小药臼",
+      "source": "S",
+      "category": "6",
+      "featured": false,
+      "facts": "伊朗 · 10至12世纪",
+      "material": "铸造青铜",
+      "credit": [
+        "The al-Sabah Collection, Kuwait",
+        "LNS 341 M"
+      ],
+      "note": "小臼的一侧伸出长柄，便于握持。除了研磨药材，还可能用来研碎矿石，调和油脂制成描眼用的粉膏。",
+      "photos": [
+        {
+          "file": "48c6331c385702bb2a8c17.webp",
+          "thumb": "48c6331c385702bb2a8c17.webp",
+          "caption": "全貌",
+          "width": 1276,
+          "height": 958
+        }
+      ],
+      "labels": [
+        {
+          "file": "f558ec92c7fe05d5d1e607.webp",
+          "caption": "展签"
+        }
+      ],
+      "related": [
+        "5182",
+        "5174"
+      ]
+    },
+    {
+      "id": "5178",
+      "name": "青铜医用器具一组",
+      "source": "S",
+      "category": "6",
+      "featured": false,
+      "facts": "或埃及 · 9至14世纪",
+      "material": "青铜",
+      "credit": [
+        "The al-Sabah Collection, Kuwait",
+        "LNS 265 M c / LNS 267 M b / LNS 553 M s / LNS 557 M v / LNS 712 M m"
+      ],
+      "note": "器具包括压舌板、刮片、导管和小匙。圆环上另悬小刀、镊子和针，几种细小工具可以随身携带。",
+      "photos": [
+        {
+          "file": "d3f765a8f49d24b9cc5978.webp",
+          "thumb": "d3f765a8f49d24b9cc5978.webp",
+          "caption": "全貌",
+          "width": 1280,
+          "height": 1707
+        }
+      ],
+      "labels": [
+        {
+          "file": "cdd2c7c7174c378ac93dad.webp",
+          "caption": "展签"
+        }
+      ],
+      "related": [
+        "5174",
+        "5180",
+        "4931"
+      ]
+    },
+    {
+      "id": "5180",
+      "name": "玻璃放血杯与蒸馏器",
+      "source": "S",
+      "category": "6",
+      "featured": false,
+      "facts": "伊朗 · 9至12世纪",
+      "material": "玻璃，吹制、附加装饰",
+      "credit": [
+        "The al-Sabah Collection, Kuwait",
+        "LNS 90 G / LNS 427 G"
+      ],
+      "note": "两件玻璃器都伸出细管。小杯的管口用来抽气，大件则罩在受热的容器上方，蒸气冷凝后沿长管流入承接器。",
+      "photos": [
+        {
+          "file": "66d4d9138135765fe27649.webp",
+          "thumb": "dbeae8c8a3852305b9df48.webp",
+          "caption": "全貌",
+          "width": 480,
+          "height": 360
+        }
+      ],
+      "labels": [
+        {
+          "file": "1be1b876aa4d0deee0e3ca.webp",
+          "caption": "展签"
+        }
+      ],
+      "related": [
+        "5178",
+        "5182"
+      ]
+    },
+    {
+      "id": "5182",
+      "name": "铭文药臼与杵",
+      "source": "S",
+      "category": "6",
+      "featured": false,
+      "facts": "伊朗 · 12至13世纪",
+      "material": "铸造青铜",
+      "credit": [
+        "The al-Sabah Collection, Kuwait",
+        "LNS 398 M a, b"
+      ],
+      "note": "臼壁上的库法体铭文和杵身两道苏鲁斯体铭文都向主人致以祝福。臼腹伸出两排水滴形凸饰，与平滑的杵身相映。",
+      "photos": [
+        {
+          "file": "e1f8c8c62f90720874352e.webp",
+          "thumb": "dfb4f84142c7484daf58f1.webp",
+          "caption": "全貌",
+          "width": 480,
+          "height": 360
+        }
+      ],
+      "labels": [
+        {
+          "file": "890abb03da8a274355785f.webp",
+          "caption": "展签"
+        }
+      ],
+      "related": [
+        "5176",
+        "5180"
+      ]
+    },
+    {
+      "id": "5191",
+      "name": "花丝金珠项链",
+      "source": "S",
+      "category": "5",
+      "featured": false,
+      "facts": "伊朗 · 11至12世纪",
+      "material": "金片、金丝、金珠",
+      "credit": [
+        "The al-Sabah Collection, Kuwait",
+        "LNS 851 J"
+      ],
+      "note": "沿两侧的水滴形金饰往下数，椭圆珠串分作四道，最低处又垂下一枚小坠。单枚金饰上的花丝和细珠，把整条项链的节奏缩到指尖大小。",
+      "photos": [
+        {
+          "file": "82e063eaa6d43fd3747d8e.webp",
+          "thumb": "1186f242be399bbf26feed.webp",
+          "caption": "全貌",
+          "width": 480,
+          "height": 360
+        }
+      ],
+      "labels": [
+        {
+          "file": "dc0e0ef4a38c53e63c2dac.webp",
+          "caption": "展签"
+        }
+      ],
+      "related": [
+        "5230",
+        "5221"
+      ]
+    },
+    {
+      "id": "5194",
+      "name": "人面狮身纹新月形银坠",
+      "source": "S",
+      "category": "5",
+      "featured": false,
+      "facts": "伊朗 · 11至12世纪",
+      "material": "银，錾刻、嵌乌银",
+      "credit": [
+        "The al-Sabah Collection, Kuwait",
+        "LNS 32 J"
+      ],
+      "note": "两头人面狮身兽相对，侧脸合成一张正面的王者面孔，口中垂下的叶片恰似胡须。背面则以圆形开光环绕一只鸟。",
+      "photos": [
+        {
+          "file": "e8ac8494355e9f2496884b.webp",
+          "thumb": "f1630c52e064a997fe9aad.webp",
+          "caption": "全貌",
+          "width": 480,
+          "height": 360
+        }
+      ],
+      "labels": [
+        {
+          "file": "42e973394c93daf104a0f2.webp",
+          "caption": "展签"
+        }
+      ],
+      "related": [
+        "5230",
+        "5236"
+      ]
+    },
+    {
+      "id": "5198",
+      "name": "嵌红玉髓印面金戒",
+      "source": "S",
+      "category": "5",
+      "featured": false,
+      "facts": "伊朗 · 12世纪",
+      "material": "金，嵌乌银、红玉髓",
+      "credit": [
+        "The al-Sabah Collection, Kuwait",
+        "LNS 3917 J"
+      ],
+      "note": "高耸的戒台托着一方带有姓名的印面。宽阔的金面让工匠有地方排下祝语，嵌入的乌银将字形衬得分明。",
+      "photos": [
+        {
+          "file": "b695a666db8c972ec27901.webp",
+          "thumb": "25c0324a1e700d2b37fe08.webp",
+          "caption": "全貌",
+          "width": 480,
+          "height": 640
+        }
+      ],
+      "labels": [
+        {
+          "file": "f5465e3fdc6332cd121f2f.webp",
+          "caption": "展签"
+        }
+      ],
+      "related": [
+        "5200",
+        "5202"
+      ]
+    },
+    {
+      "id": "5200",
+      "name": "嵌红玉髓银戒",
+      "source": "S",
+      "category": "5",
+      "featured": false,
+      "facts": "伊朗 · 约11世纪",
+      "material": "银、红玉髓",
+      "credit": [
+        "The al-Sabah Collection, Kuwait",
+        "LNS 853 J"
+      ],
+      "note": "横放的红玉髓远宽于指环。戒面边缘磨出斜坡，原由四爪固定，从侧面正好看见戒台如何从指环向外张开。",
+      "photos": [
+        {
+          "file": "93745186fdba748c514f58.webp",
+          "thumb": "a6fb4804fe323c1936b165.webp",
+          "caption": "全貌",
+          "width": 480,
+          "height": 640
+        }
+      ],
+      "labels": [
+        {
+          "file": "11682c51a3771f84481abd.webp",
+          "caption": "展签"
+        }
+      ],
+      "related": [
+        "5198",
+        "5214"
+      ]
+    },
+    {
+      "id": "5202",
+      "name": "库法体铭文玉戒",
+      "source": "S",
+      "category": "5",
+      "featured": false,
+      "facts": "伊朗 · 13至14世纪",
+      "material": "玉，琢刻",
+      "credit": [
+        "The al-Sabah Collection, Kuwait",
+        "LNS 1835 J"
+      ],
+      "note": "指环与宽阔的戒面由同一块玉琢成。戒上的库法体铭文向真主祈求扶助，呼告在忧患最深时给予支援的护佑者。",
+      "photos": [
+        {
+          "file": "8102cfb448cf27fc3e59e0.webp",
+          "thumb": "8102cfb448cf27fc3e59e0.webp",
+          "caption": "全貌",
+          "width": 1280,
+          "height": 1707
+        }
+      ],
+      "labels": [
+        {
+          "file": "9ad69278ee1b98528fb036.webp",
+          "caption": "展签"
+        }
+      ],
+      "related": [
+        "5198",
+        "5210"
+      ]
+    },
+    {
+      "id": "5204",
+      "name": "鸟纹银镯",
+      "source": "S",
+      "category": "5",
+      "featured": false,
+      "facts": "伊朗 · 12世纪末至13世纪",
+      "material": "银片，锤揲、錾刻",
+      "credit": [
+        "The al-Sabah Collection, Kuwait",
+        "LNS 2556 J"
+      ],
+      "note": "圆形开光里，一只长尾鸟回旋于枝叶之间。两旁祝颂铭文的长笔画末端化作人脸，与同一时期铜笔匣上的书法相呼应。",
+      "photos": [
+        {
+          "file": "055ef57af7602bf4538ed8.webp",
+          "thumb": "85e2fd77a7ab17c614a02b.webp",
+          "caption": "全貌",
+          "width": 480,
+          "height": 640
+        }
+      ],
+      "labels": [
+        {
+          "file": "4a328c3fa0a3c7e2310269.webp",
+          "caption": "展签"
+        }
+      ],
+      "related": [
+        "4981",
+        "5219"
+      ]
+    },
+    {
+      "id": "5206",
+      "name": "菱形扣金镯一对",
+      "source": "S",
+      "category": "5",
+      "featured": false,
+      "facts": "叙利亚 · 11世纪",
+      "material": "金片、金丝、金珠，锤揲",
+      "credit": [
+        "The al-Sabah Collection, Kuwait",
+        "LNS 7 J ab"
+      ],
+      "note": "宽大的三角形扣面合成菱形，细金丝绞成双股，在金珠之间勾出花叶。向腕侧延伸的部分还饰有鸟纹和库法体祝铭。",
+      "photos": [
+        {
+          "file": "7375371953f826119c752d.webp",
+          "thumb": "33830f25d1a22095921b93.webp",
+          "caption": "全貌",
+          "width": 480,
+          "height": 360
+        }
+      ],
+      "labels": [
+        {
+          "file": "9bd04e5b7697028f8ddce6.webp",
+          "caption": "展签"
+        }
+      ],
+      "related": [
+        "5208",
+        "5219"
+      ]
+    },
+    {
+      "id": "5208",
+      "name": "嵌尖晶石金镯一对",
+      "source": "S",
+      "category": "5",
+      "featured": false,
+      "facts": "伊朗 · 11至12世纪",
+      "material": "金，铸造、錾刻、嵌乌银及尖晶石",
+      "credit": [
+        "The al-Sabah Collection, Kuwait",
+        "LNS 1748 J ab"
+      ],
+      "note": "一只正对宝石，另一只露出镯内侧。镯身插入盒形扣中，铰链两旁有兽首，扣底还藏着一只鸟。",
+      "photos": [
+        {
+          "file": "79276563e02dcf90c52d5b.webp",
+          "thumb": "85c5e40a44ffa10324a4d1.webp",
+          "caption": "全貌",
+          "width": 480,
+          "height": 360
+        }
+      ],
+      "labels": [
+        {
+          "file": "11c131a1f8ca0a519f6a0d.webp",
+          "caption": "展签"
+        }
+      ],
+      "related": [
+        "5219",
+        "5206",
+        "4846"
+      ]
+    },
+    {
+      "id": "5210",
+      "name": "花丝金戒",
+      "source": "S",
+      "category": "5",
+      "featured": false,
+      "facts": "埃及 · 11世纪",
+      "material": "金、金丝、金珠",
+      "credit": [
+        "The al-Sabah Collection, Kuwait",
+        "LNS 42 J"
+      ],
+      "note": "戒圈上的花丝卷枝延伸到戒面，排列成库法体的真主之名。翻到戒面背后，还有绞金丝绕出的星形。",
+      "photos": [
+        {
+          "file": "d6f6b780130893a3fc741f.webp",
+          "thumb": "1f35cf253582ed3e58d3ae.webp",
+          "caption": "全貌",
+          "width": 480,
+          "height": 640
+        }
+      ],
+      "labels": [
+        {
+          "file": "9581a3b1e519aa88cda944.webp",
+          "caption": "展签"
+        }
+      ],
+      "related": [
+        "5202",
+        "5212"
+      ]
+    },
+    {
+      "id": "5212",
+      "name": "嵌珍珠金戒",
+      "source": "S",
+      "category": "5",
+      "featured": false,
+      "facts": "伊朗 · 约11世纪",
+      "material": "金，嵌乌银及珍珠",
+      "credit": [
+        "The al-Sabah Collection, Kuwait",
+        "LNS 4394 J"
+      ],
+      "note": "饱满而不规则的珍珠高出戒台。戒圈上另贴缠枝纹小金片，卷叶间的深色嵌饰衬出金线的起伏。",
+      "photos": [
+        {
+          "file": "a4070197665fa0f3356a57.webp",
+          "thumb": "a4070197665fa0f3356a57.webp",
+          "caption": "全貌",
+          "width": 1280,
+          "height": 1707
+        }
+      ],
+      "labels": [
+        {
+          "file": "4f0bd2051d56c8c35516c2.webp",
+          "caption": "展签"
+        }
+      ],
+      "related": [
+        "5210",
+        "5214"
+      ]
+    },
+    {
+      "id": "5214",
+      "name": "嵌绿松石金戒",
+      "source": "S",
+      "category": "5",
+      "featured": false,
+      "facts": "伊朗或埃及 · 11世纪",
+      "material": "金，錾刻、嵌绿松石",
+      "credit": [
+        "The al-Sabah Collection, Kuwait",
+        "LNS 1871 J"
+      ],
+      "note": "绿松石周围环绕一圈祝语，指环两肩高耸，托起宽阔的戒台。台下另刻棕榈叶和小鸟。",
+      "photos": [
+        {
+          "file": "0db57cf5598d76f25782e5.webp",
+          "thumb": "0db57cf5598d76f25782e5.webp",
+          "caption": "全貌",
+          "width": 960,
+          "height": 1280
+        }
+      ],
+      "labels": [
+        {
+          "file": "b8fba441897c0778f831f5.webp",
+          "caption": "展签"
+        }
+      ],
+      "related": [
+        "5212",
+        "5200"
+      ]
+    },
+    {
+      "id": "5216",
+      "name": "彩色玻璃铭文镯",
+      "source": "S",
+      "category": "5",
+      "featured": false,
+      "facts": "叙利亚 · 11至12世纪",
+      "material": "玻璃，镶拼、滚压成纹",
+      "credit": [
+        "The al-Sabah Collection, Kuwait",
+        "LNS 62 G"
+      ],
+      "note": "红、白、黄三色组成连续的库法体字带。边缘的细线朝两个方向斜斜拉开，像羽毛的细枝。",
+      "photos": [
+        {
+          "file": "2c82694ca364b43ffaf07d.webp",
+          "thumb": "2c82694ca364b43ffaf07d.webp",
+          "caption": "全貌",
+          "width": 1702,
+          "height": 1276
+        },
+        {
+          "file": "3a91aff5e8c7bae09df5a9.webp",
+          "thumb": "3a91aff5e8c7bae09df5a9.webp",
+          "caption": "弧面上的玻璃纹带",
+          "width": 1702,
+          "height": 1276
+        }
+      ],
+      "labels": [
+        {
+          "file": "f458b6d4649f5a69fc57c7.webp",
+          "caption": "展签"
+        }
+      ],
+      "related": [
+        "5204",
+        "4963"
+      ]
+    },
+    {
+      "id": "5219",
+      "name": "嵌尖晶石银镯",
+      "source": "S",
+      "category": "5",
+      "featured": false,
+      "facts": "伊朗 · 12世纪",
+      "material": "银片，錾刻、嵌乌银及尖晶石",
+      "credit": [
+        "The al-Sabah Collection, Kuwait",
+        "LNS 2641 J"
+      ],
+      "note": "盒形搭扣、铰链旁的兽首与金镯相近。这件银镯把装饰集中在镯身，乌银嵌出的祝语沿腕部延展。",
+      "photos": [
+        {
+          "file": "b7b87c65b11dd00773f369.webp",
+          "thumb": "be5b0d6089dd7572006a32.webp",
+          "caption": "全貌",
+          "width": 480,
+          "height": 640
+        }
+      ],
+      "labels": [
+        {
+          "file": "72596bbad8fef9cbea48ab.webp",
+          "caption": "展签"
+        }
+      ],
+      "related": [
+        "5208",
+        "5204"
+      ]
+    },
+    {
+      "id": "5221",
+      "name": "垂链金耳饰一对",
+      "source": "S",
+      "category": "5",
+      "featured": false,
+      "facts": "伊朗 · 11世纪",
+      "material": "金片、金丝、金珠",
+      "credit": [
+        "The al-Sabah Collection, Kuwait",
+        "LNS 2260 J ab"
+      ],
+      "note": "上端的六枚小球围成一圈，下面垂下六条细链。每一节金丝环扣入前一节，末端再接小小的圆形金坠。",
+      "photos": [
+        {
+          "file": "86d70c7b076b1958a9565e.webp",
+          "thumb": "2765326f87bccd709ac3a7.webp",
+          "caption": "全貌",
+          "width": 480,
+          "height": 640
+        }
+      ],
+      "labels": [
+        {
+          "file": "1e4a8da40409f57bb8254e.webp",
+          "caption": "展签"
+        }
+      ],
+      "related": [
+        "5191",
+        "5230"
+      ]
+    },
+    {
+      "id": "5223",
+      "name": "金饰水晶坠",
+      "source": "S",
+      "category": "5",
+      "featured": false,
+      "facts": "伊朗 · 11至12世纪",
+      "material": "水晶、金丝、金珠",
+      "credit": [
+        "The al-Sabah Collection, Kuwait",
+        "LNS 2311 J"
+      ],
+      "note": "两端锥形金帽顺着弯曲的水晶向上收拢。顶端的小环由金丝绞成，可以随佩戴角度转动。",
+      "photos": [
+        {
+          "file": "4a1cc44bbd7eed697414f1.webp",
+          "thumb": "4a1cc44bbd7eed697414f1.webp",
+          "caption": "全貌",
+          "width": 960,
+          "height": 1280
+        }
+      ],
+      "labels": [
+        {
+          "file": "70d6ae55ffb73a43994a18.webp",
+          "caption": "展签"
+        }
+      ],
+      "related": [
+        "5227",
+        "5194"
+      ]
+    },
+    {
+      "id": "5225",
+      "name": "生命树纹水滴形金耳饰",
+      "source": "S",
+      "category": "5",
+      "featured": false,
+      "facts": "或叙利亚 · 7世纪末至8世纪初",
+      "material": "金片，锤揲",
+      "credit": [
+        "The al-Sabah Collection, Kuwait",
+        "LNS 55 J"
+      ],
+      "note": "一棵生命树从下方的半片棕榈叶中长出，枝叶间藏着成对的鸟。细密的珠边顺着水滴的轮廓绕了一周。",
+      "photos": [
+        {
+          "file": "84ffb2deb677d6ea73be24.webp",
+          "thumb": "478b4e23156d5200931bd1.webp",
+          "caption": "全貌",
+          "width": 480,
+          "height": 640
+        }
+      ],
+      "labels": [
+        {
+          "file": "5268e148c7112271d010d8.webp",
+          "caption": "展签"
+        }
+      ],
+      "related": [
+        "5230",
+        "5221"
+      ]
+    },
+    {
+      "id": "5227",
+      "name": "嵌尖晶石与绿松石长方坠",
+      "source": "S",
+      "category": "5",
+      "featured": false,
+      "facts": "伊朗 · 12至13世纪",
+      "material": "金片、金丝、金珠，嵌乌银、尖晶石与绿松石",
+      "credit": [
+        "The al-Sabah Collection, Kuwait",
+        "LNS 4390 J"
+      ],
+      "note": "两端作多面体，横长的坠身镶着红蓝两色宝石。此类坠饰往往能从一端开启，内藏写有经文或护佑文字的小纸卷。",
+      "photos": [
+        {
+          "file": "e87e6412313abe7bbe863f.webp",
+          "thumb": "2237441dc0160ab80e0102.webp",
+          "caption": "全貌",
+          "width": 480,
+          "height": 640
+        }
+      ],
+      "labels": [
+        {
+          "file": "9f69e1f06ac7d4eed8f7d7.webp",
+          "caption": "展签"
+        }
+      ],
+      "related": [
+        "5223",
+        "5194"
+      ]
+    },
+    {
+      "id": "5230",
+      "name": "花丝新月形金耳饰",
+      "source": "S",
+      "category": "5",
+      "featured": false,
+      "facts": "埃及或叙利亚 · 11世纪",
+      "material": "金丝、金珠",
+      "credit": [
+        "The al-Sabah Collection, Kuwait",
+        "LNS 45 J"
+      ],
+      "note": "细金丝盘出彼此相接的卷叶，叶间嵌入布满金珠的小穹顶。从侧面看，新月有相当的厚度，沿边的一列小环原可穿缀珍珠。",
+      "photos": [
+        {
+          "file": "a6e5e1c2dd27cd5d57223f.webp",
+          "thumb": "277ef2374c7e688358885b.webp",
+          "caption": "全貌",
+          "width": 480,
+          "height": 640
+        },
+        {
+          "file": "af7a4b99ead90ae3f77d05.webp",
+          "thumb": "af7a4b99ead90ae3f77d05.webp",
+          "caption": "侧缘的花丝与金珠",
+          "width": 1280,
+          "height": 1707
+        }
+      ],
+      "labels": [
+        {
+          "file": "2a1ae48e560d2b9fb8851c.webp",
+          "caption": "展签"
+        }
+      ],
+      "related": [
+        "5225",
+        "5194",
+        "5191"
+      ]
+    },
+    {
+      "id": "5232",
+      "name": "绿松石釉垛饰砖",
+      "source": "S",
+      "category": "2",
+      "featured": false,
+      "facts": "伊朗 · 12世纪",
+      "material": "石英胎，雕刻、绿松石釉",
+      "credit": [
+        "The al-Sabah Collection, Kuwait",
+        "LNS 756 C"
+      ],
+      "note": "沿中央直脊向两侧看，一对卷叶在边缘翻起。作为墙顶的垛饰，这样的尖瓣轮廓本身就是纹样的一部分。",
+      "photos": [
+        {
+          "file": "a42636b1abed027cc777c0.webp",
+          "thumb": "9780a279deb8b15b792a72.webp",
+          "caption": "全貌",
+          "width": 480,
+          "height": 640
+        }
+      ],
+      "labels": [
+        {
+          "file": "4afae2473b7d154051f9bb.webp",
+          "caption": "展签"
+        }
+      ],
+      "related": [
+        "5234",
+        "4887"
+      ]
+    },
+    {
+      "id": "5234",
+      "name": "绿松石釉卷叶纹砖残片",
+      "source": "S",
+      "category": "2",
+      "featured": false,
+      "facts": "中亚 · 14世纪",
+      "material": "陶胎，雕刻、施釉",
+      "credit": [
+        "The al-Sabah Collection, Kuwait",
+        "LNS 737 C"
+      ],
+      "note": "枝叶高出底面，釉色在凹处转深。撒马尔罕沙希津达陵墓群可见同类装饰，展签推测这块残片可能也来自那里。",
+      "photos": [
+        {
+          "file": "2d9c64daf95ea366195148.webp",
+          "thumb": "8ecb1686aeb775967d59c6.webp",
+          "caption": "全貌",
+          "width": 480,
+          "height": 640
+        }
+      ],
+      "labels": [
+        {
+          "file": "c0a901b0152c16741c54e6.webp",
+          "caption": "展签"
+        }
+      ],
+      "related": [
+        "5232",
+        "5291"
+      ]
+    },
+    {
+      "id": "5236",
+      "name": "双翼兽纹铜镜",
+      "source": "S",
+      "category": "3",
+      "featured": false,
+      "facts": "伊朗 · 13世纪",
+      "material": "铸造青铜",
+      "credit": [
+        "The al-Sabah Collection, Kuwait",
+        "LNS 102 M"
+      ],
+      "note": "镜背的两头人面翼兽背向而立，却同时回首中央的生命树。尾巴如蝎尾般上卷，外圈的库法体铭文为镜主人祈福。",
+      "photos": [
+        {
+          "file": "55b930fffb6b884ce54c65.webp",
+          "thumb": "265f2bf4a48657601ce37a.webp",
+          "caption": "全貌",
+          "width": 480,
+          "height": 640
+        }
+      ],
+      "labels": [
+        {
+          "file": "38a0111f4784c17420f4b0.webp",
+          "caption": "展签"
+        }
+      ],
+      "related": [
+        "5194",
+        "4985"
+      ]
+    },
+    {
+      "id": "5238",
+      "name": "绿松石釉长颈瓶",
+      "source": "S",
+      "category": "2",
+      "featured": false,
+      "facts": "伊朗 · 12世纪末至13世纪初",
+      "material": "石英胎，绿松石釉",
+      "credit": [
+        "The al-Sabah Collection, Kuwait",
+        "LNS 549 C"
+      ],
+      "note": "杯形大口便于注水，细颈又能控制倒出的水流。器形取法金属器，展签推测出自卡尚窑场。",
+      "photos": [
+        {
+          "file": "36cf1082f48dc7c0234201.webp",
+          "thumb": "36cf1082f48dc7c0234201.webp",
+          "caption": "全貌",
+          "width": 960,
+          "height": 1280
+        }
+      ],
+      "labels": [
+        {
+          "file": "96c2d7a04281a4a40603f9.webp",
+          "caption": "展签"
+        }
+      ],
+      "related": [
+        "5240",
+        "5005"
+      ]
+    },
+    {
+      "id": "5240",
+      "name": "狮纹铜洒香瓶",
+      "source": "S",
+      "category": "3",
+      "featured": false,
+      "facts": "伊朗 · 12世纪末至13世纪初",
+      "material": "青铜，锤制、錾刻",
+      "credit": [
+        "The al-Sabah Collection, Kuwait",
+        "LNS 594 M"
+      ],
+      "note": "细长的瓶颈下聚着十二头凸起的狮子，卷曲的鬃毛与旋动的尾巴彼此衔接。宾客抵达时，主人可用这种细颈瓶洒香水迎客。",
+      "photos": [
+        {
+          "file": "78d93490c7e15defe7cbd5.webp",
+          "thumb": "d80556ac218ad6935d9126.webp",
+          "caption": "全貌",
+          "width": 480,
+          "height": 640
+        }
+      ],
+      "labels": [
+        {
+          "file": "a500895efda968788ed4bf.webp",
+          "caption": "展签"
+        }
+      ],
+      "related": [
+        "5238",
+        "4917"
+      ]
+    },
+    {
+      "id": "5242",
+      "name": "黄道十二宫纹嵌银执壶",
+      "source": "S",
+      "category": "3",
+      "featured": false,
+      "facts": "伊朗 · 1205年3至4月",
+      "material": "青铜，锤制、錾刻、嵌银",
+      "credit": [
+        "The al-Sabah Collection, Kuwait",
+        "LNS 1118 M"
+      ],
+      "note": "壶腹以凸棱分瓣，器身饰黄道十二宫。铭文纪年为伊斯兰历601年舍尔邦月，称壶主贾伊希·伊本·穆罕默德深受君王与苏丹的信任。",
+      "photos": [
+        {
+          "file": "953914470659601352aaa9.webp",
+          "thumb": "56e76fc7c6072f7feff4fc.webp",
+          "caption": "全貌",
+          "width": 480,
+          "height": 640
+        }
+      ],
+      "labels": [
+        {
+          "file": "770ca8808c17510cc0a9e9.webp",
+          "caption": "展签"
+        }
+      ],
+      "related": [
+        "4987",
+        "5258",
+        "5091"
+      ]
+    },
+    {
+      "id": "5244",
+      "name": "蓝白六角釉砖三件",
+      "source": "S",
+      "category": "2",
+      "featured": false,
+      "facts": "叙利亚或埃及，马穆鲁克时期 · 15世纪初",
+      "material": "石英胎，透明釉下蓝彩",
+      "credit": [
+        "The al-Sabah Collection, Kuwait",
+        "LNS 140 C / LNS 489 C d / LNS 914 C"
+      ],
+      "note": "同样的六角轮廓，分别容纳一朵莲花、一对带柄花瓶和一只枝间小鸟。沿着叶尖的走势看，植物纹恰好填满六个角。",
+      "photos": [
+        {
+          "file": "26af08836bb376f62f7ac9.webp",
+          "thumb": "2e508b26aebca7f2814b4d.webp",
+          "caption": "全貌",
+          "width": 480,
+          "height": 360
+        }
+      ],
+      "labels": [
+        {
+          "file": "4d678d7d3fd87b36af8143.webp",
+          "caption": "展签"
+        }
+      ],
+      "related": [
+        "5162",
+        "5295"
+      ]
+    },
+    {
+      "id": "5246",
+      "name": "马穆鲁克王公铭文嵌银铜盆",
+      "source": "S",
+      "category": "3",
+      "featured": false,
+      "facts": "埃及或叙利亚 · 14世纪上半叶",
+      "material": "青铜，嵌银",
+      "credit": [
+        "The al-Sabah Collection, Kuwait",
+        "LNS 109 M"
+      ],
+      "note": "盆底正中一朵团花，外面套着六芒星，交织的弧线之间散布飞鸟。转到侧面，宽阔的铭文带称颂一位效忠纳绥尔·穆罕默德苏丹的王公。",
+      "photos": [
+        {
+          "file": "e81e8327c55f9e5cf47819.webp",
+          "thumb": "4b5dfe289598a4faacf3ea.webp",
+          "caption": "盆底的六芒星与团花",
+          "width": 480,
+          "height": 640
+        },
+        {
+          "file": "f5e3eb6e84cfbe661b03e4.webp",
+          "thumb": "f5e3eb6e84cfbe661b03e4.webp",
+          "caption": "盆壁铭文",
+          "width": 1280,
+          "height": 1707
+        }
+      ],
+      "labels": [
+        {
+          "file": "cf2ca179bc18e077faa78c.webp",
+          "caption": "展签"
+        }
+      ],
+      "related": [
+        "4915",
+        "5255"
+      ]
+    },
+    {
+      "id": "5249",
+      "name": "翼兽纹珐琅玻璃座",
+      "source": "S",
+      "category": "5",
+      "featured": false,
+      "facts": "埃及或叙利亚，马穆鲁克时期 · 14世纪",
+      "material": "吹制玻璃，珐琅彩",
+      "credit": [
+        "The al-Sabah Collection, Kuwait",
+        "LNS 4 G"
+      ],
+      "note": "沿着座足绕行的五头翼兽中，有独角兽、狮鹫、人面狮身兽和两只猎犬。兽群上方另有一圈狭窄的蓝地纹带。",
+      "photos": [
+        {
+          "file": "545ac3d46366473fbb3616.webp",
+          "thumb": "d80bc79057f1f1399c63f2.webp",
+          "caption": "全貌",
+          "width": 480,
+          "height": 640
+        }
+      ],
+      "labels": [
+        {
+          "file": "8a738767d3799b8f2f87af.webp",
+          "caption": "展签"
+        }
+      ],
+      "related": [
+        "4985",
+        "5236"
+      ]
+    },
+    {
+      "id": "5251",
+      "name": "金地鸟纹衣缘残片",
+      "source": "S",
+      "category": "4",
+      "featured": false,
+      "facts": "伊朗 · 12世纪末至13世纪初",
+      "material": "丝、金属线，缂织",
+      "credit": [
+        "The al-Sabah Collection, Kuwait",
+        "LNS 549 T"
+      ],
+      "note": "一只只彩鸟沿着金地依次出现。围住它们的线条像延长的字画，把狭长的衣缘分成连续的小格。",
+      "photos": [
+        {
+          "file": "0222bdca0c7ddfccf33604.webp",
+          "thumb": "f23af38524461823cf281c.webp",
+          "caption": "全貌",
+          "width": 480,
+          "height": 360
+        }
+      ],
+      "labels": [
+        {
+          "file": "8e0d8df92af50dbf180bea.webp",
+          "caption": "展签"
+        }
+      ],
+      "related": [
+        "4985",
+        "4883"
+      ]
+    },
+    {
+      "id": "5253",
+      "name": "人物与奔兔纹铜托盘",
+      "source": "S",
+      "category": "3",
+      "featured": false,
+      "facts": "伊朗 · 12世纪",
+      "material": "青铜，锤揲浮雕",
+      "credit": [
+        "The al-Sabah Collection, Kuwait",
+        "LNS 956 M"
+      ],
+      "note": "两端各有一名盘腿持杯的人物，朝向相反。顺着斜壁可以追出一列奔兔，最外缘再围一周祝颂铭文。",
+      "photos": [
+        {
+          "file": "770cecdb0b555ba3c399e7.webp",
+          "thumb": "1ba57ccee18723677c9beb.webp",
+          "caption": "全貌",
+          "width": 480,
+          "height": 640
+        }
+      ],
+      "labels": [
+        {
+          "file": "15e6d04f714e74722a4eb9.webp",
+          "caption": "展签"
+        }
+      ],
+      "related": [
+        "5255",
+        "5258"
+      ]
+    },
+    {
+      "id": "5255",
+      "name": "连环圆纹铜碗",
+      "source": "S",
+      "category": "3",
+      "featured": false,
+      "facts": "伊朗 · 11至12世纪",
+      "material": "青铜，锤制、錾刻",
+      "credit": [
+        "The al-Sabah Collection, Kuwait",
+        "LNS 800 M"
+      ],
+      "note": "外壁的圆纹逐层缩小，一根波状线绕过圆边，把各层串在一起。碗内另有鱼纹与新月纹，内外各成一套图案。",
+      "photos": [
+        {
+          "file": "8cbf0b0a5e4725d23845aa.webp",
+          "thumb": "2765919b3217053208530b.webp",
+          "caption": "口沿与碗内纹饰",
+          "width": 480,
+          "height": 360
+        },
+        {
+          "file": "a179467359ab7ddbd9ae4e.webp",
+          "thumb": "a179467359ab7ddbd9ae4e.webp",
+          "caption": "外壁的连环圆纹",
+          "width": 1280,
+          "height": 1707
+        }
+      ],
+      "labels": [
+        {
+          "file": "0e39c165be3de171ca36b0.webp",
+          "caption": "展签"
+        }
+      ],
+      "related": [
+        "5253",
+        "5246"
+      ]
+    },
+    {
+      "id": "5258",
+      "name": "赫拉特工匠铭文嵌铜提桶",
+      "source": "S",
+      "category": "3",
+      "featured": false,
+      "facts": "伊朗 · 12世纪",
+      "material": "青铜，铸造、嵌铜",
+      "credit": [
+        "The al-Sabah Collection, Kuwait",
+        "LNS 1608 M"
+      ],
+      "note": "器身铭文留下阿布·伯克尔·哈拉维的名字与赫拉特地名。交织的带纹围出一排圆框，框中有乐师、持杯人和花卉。有学者推测这类桶用来装盛出入浴室的随身用品。",
+      "photos": [
+        {
+          "file": "fb5f58de29ca1f1b7b853b.webp",
+          "thumb": "542247e5a10bd748d7dd8b.webp",
+          "caption": "全貌",
+          "width": 480,
+          "height": 640
+        },
+        {
+          "file": "b1d96f4d5d5c3140ebbb86.webp",
+          "thumb": "b1d96f4d5d5c3140ebbb86.webp",
+          "caption": "侧面的圆框与人物",
+          "width": 1280,
+          "height": 1707
+        },
+        {
+          "file": "20a41730fe6236c5cbb8ca.webp",
+          "thumb": "20a41730fe6236c5cbb8ca.webp",
+          "caption": "桶口与提梁座",
+          "width": 1280,
+          "height": 1707
+        }
+      ],
+      "labels": [
+        {
+          "file": "ce3a1476e62f2c303acf45.webp",
+          "caption": "展签"
+        }
+      ],
+      "related": [
+        "5242",
+        "5253"
+      ]
+    },
+    {
+      "id": "5264",
+      "name": "几何纹木格窗屏",
+      "source": "S",
+      "category": "2",
+      "featured": false,
+      "facts": "摩洛哥 · 或15世纪",
+      "material": "木，雕刻、车制",
+      "credit": [
+        "The al-Sabah Collection, Kuwait",
+        "LNS 1 W a–f"
+      ],
+      "note": "格孔有疏有密，中央小格与四周的斜向纹带层层相套。这类木格窗屏称作 mashrabiya，既遮挡街上的视线，也让空气与光线进入室内。",
+      "photos": [
+        {
+          "file": "b564b477e4a95839b57a8f.webp",
+          "thumb": "cf1fb245bc37d653ece790.webp",
+          "caption": "全貌",
+          "width": 480,
+          "height": 360
+        }
+      ],
+      "labels": [
+        {
+          "file": "e4780f78e50829a4a12ef3.webp",
+          "caption": "展签"
+        }
+      ],
+      "related": [
+        "4921",
+        "5160"
+      ]
+    },
+    {
+      "id": "5284",
+      "name": "书法与装帧用具一组",
+      "source": "K",
+      "category": "1",
+      "featured": false,
+      "facts": "奥斯曼土耳其、伊朗、印度及欧洲 · 17至20世纪",
+      "material": "金属、木、石、象牙、螺钿、陶瓷等",
+      "credit": [
+        "Collection of Vahid Kooros"
+      ],
+      "note": "书写之前先把纸面砑光，再将芦管搁在削笔托上切出笔锋。柜中从砑光器、削笔刀到笔匣、墨盒与剪刀，可循着书写的次序逐件辨认。其中一件伊朗漆笔匣纪年为1906至1907年。",
+      "photos": [
+        {
+          "file": "3c9812eeeb9bec8cd3a289.webp",
+          "thumb": "3569649686f0a2ac3f3234.webp",
+          "caption": "书法与装帧用具",
+          "width": 480,
+          "height": 640
+        },
+        {
+          "file": "91dc3bd07110f0181fe938.webp",
+          "thumb": "91dc3bd07110f0181fe938.webp",
+          "caption": "砑光器与笔匣",
+          "width": 1707,
+          "height": 1280
+        },
+        {
+          "file": "75299743db9502023ab057.webp",
+          "thumb": "75299743db9502023ab057.webp",
+          "caption": "笔与削笔托",
+          "width": 1702,
+          "height": 1276
+        },
+        {
+          "file": "aaab4a67c8b35735d4197c.webp",
+          "thumb": "aaab4a67c8b35735d4197c.webp",
+          "caption": "墨盒、剪刀与撒砂器",
+          "width": 1707,
+          "height": 1280
+        }
+      ],
+      "labels": [
+        {
+          "file": "827f03a91a73dc41e05b87.webp",
+          "caption": "组合展签"
+        }
+      ],
+      "related": [
+        "4981",
+        "5113",
+        "5111"
+      ]
+    },
+    {
+      "id": "5289",
+      "name": "穆罕默德·沙阿墓上纪念棺端板",
+      "source": "A",
+      "category": "2",
+      "featured": false,
+      "facts": "伊朗，帖木儿时期 · 1452年以后",
+      "material": "木雕、彩绘",
+      "credit": [
+        "The Hossein Afshar Collection"
+      ],
+      "note": "几何分格外围有阿拉伯文与波斯文铭刻，追念优素福之子穆罕默德·沙阿。铭文把死亡比作人人要饮的一杯水，把坟墓比作人人要经过的一扇门。",
+      "photos": [
+        {
+          "file": "f053dcdfae46460cf59d1f.webp",
+          "thumb": "0ccf8c1a64494b02e650c3.webp",
+          "caption": "全貌",
+          "width": 480,
+          "height": 360
+        }
+      ],
+      "labels": [
+        {
+          "file": "63878563b63ae5398254bc.webp",
+          "caption": "展签"
+        }
+      ],
+      "related": [
+        "5170",
+        "5301"
+      ]
+    },
+    {
+      "id": "5291",
+      "name": "蓝地白字彩釉铭文砖饰带",
+      "source": "A",
+      "category": "2",
+      "featured": false,
+      "facts": "伊朗，帖木儿时期 · 14世纪末",
+      "material": "石英胎，红黑线隔彩釉、描金",
+      "credit": [
+        "The Hossein Afshar Collection"
+      ],
+      "note": "白色长笔贯穿蓝地，其间穿插细小的花叶和另一行文字。红黑色的界线把各色釉分开，远处仍可辨认大字的起落。",
+      "photos": [
+        {
+          "file": "515c48d420d2bf8da7dac4.webp",
+          "thumb": "d0fa8b893a25421a322662.webp",
+          "caption": "全貌",
+          "width": 480,
+          "height": 360
+        }
+      ],
+      "labels": [
+        {
+          "file": "07ac12f548377b028602d7.webp",
+          "caption": "展签"
+        }
+      ],
+      "related": [
+        "5234",
+        "5293"
+      ]
+    },
+    {
+      "id": "5293",
+      "name": "蓝字金彩礼拜龛砖残片",
+      "source": "A",
+      "category": "2",
+      "featured": false,
+      "facts": "伊朗 · 12世纪末至14世纪初",
+      "material": "石英胎，乳白釉上蓝彩、绿松石彩与金彩",
+      "credit": [
+        "The Hossein Afshar Collection"
+      ],
+      "note": "蓝色经文间有三条凸起的吊索，原来可能连着下方的一盏陶制清真寺灯。左右两根柱子则向上延伸，承托龛顶的拱。",
+      "photos": [
+        {
+          "file": "6a05314ed29e661b7536d2.webp",
+          "thumb": "54487f887db496806a84c6.webp",
+          "caption": "全貌",
+          "width": 480,
+          "height": 360
+        }
+      ],
+      "labels": [
+        {
+          "file": "fc6f6d61238929a77bade7.webp",
+          "caption": "展签"
+        }
+      ],
+      "related": [
+        "5117",
+        "5121",
+        "5291"
+      ]
+    },
+    {
+      "id": "5295",
+      "name": "清真言圆形釉砖",
+      "source": "M",
+      "category": "2",
+      "featured": false,
+      "facts": "叙利亚，大马士革，奥斯曼时期 · 16世纪",
+      "material": "石英胎，透明釉下彩绘",
+      "credit": [
+        "The Museum of Fine Arts, Houston",
+        "2013.64",
+        "Museum purchase funded by the 2013 Art of the Islamic Worlds Gala"
+      ],
+      "note": "一道横线将圆面分成上下两部分，两行清真言紧贴圆弧展开。大马士革的制陶匠在奥斯曼时期延续了马穆鲁克的建筑用砖传统。",
+      "photos": [
+        {
+          "file": "5b60a6ceeab6a60c24fe4c.webp",
+          "thumb": "d692d8256accab68dd5843.webp",
+          "caption": "全貌",
+          "width": 480,
+          "height": 640
+        }
+      ],
+      "labels": [
+        {
+          "file": "4cd0020f96054878a19d18.webp",
+          "caption": "展签"
+        }
+      ],
+      "related": [
+        "5244",
+        "5291"
+      ]
+    },
+    {
+      "id": "5299",
+      "name": "双尖镂空钢制仪仗标",
+      "source": "M",
+      "category": "3",
+      "featured": false,
+      "facts": "伊朗 · 17世纪",
+      "material": "钢，镂空",
+      "credit": [
+        "The Museum of Fine Arts, Houston",
+        "Gift of Vahid and Cathy Kooros"
+      ],
+      "note": "双尖的轮廓让人联想到阿里的双尖剑。这类仪仗标称作 ʿalam，常用于穆哈兰姆月纪念侯赛因殉难的游行。",
+      "photos": [
+        {
+          "file": "f2901ab8c6de0344762c9a.webp",
+          "thumb": "31a760900fd6a47d48aa53.webp",
+          "caption": "全貌",
+          "width": 480,
+          "height": 640
+        }
+      ],
+      "labels": [
+        {
+          "file": "32859ff25269a3837c7bb6.webp",
+          "caption": "展签"
+        }
+      ],
+      "related": [
+        "5079",
+        "5031"
+      ]
+    },
+    {
+      "id": "5301",
+      "name": "阿拉伯文颂词木雕板",
+      "source": "M",
+      "category": "2",
+      "featured": false,
+      "facts": "伊朗，萨法维王朝 · 17世纪",
+      "material": "木雕",
+      "credit": [
+        "The Museum of Fine Arts, Houston",
+        "2022.366",
+        "Gift of Nazrin and Abdala Soudavar"
+      ],
+      "note": "两行颂词赞美真主的荣光与权能。横长的木板原来可能与其他饰板相接，组成纪念棺、门框或墙上的铭文带。",
+      "photos": [
+        {
+          "file": "6bb0feb238b10a2c2fc8a6.webp",
+          "thumb": "34efe510c94b79b6dd4f02.webp",
+          "caption": "全貌",
+          "width": 480,
+          "height": 360
+        }
+      ],
+      "labels": [
+        {
+          "file": "32a14fb5961f4f9acbe2d2.webp",
+          "caption": "展签"
+        }
+      ],
+      "related": [
+        "5123",
+        "5289"
+      ]
     }
-  ],
-  "revisits": {
-    "4846": "从侧面补拍刻铭，避开展柜灯的白色反光。",
-    "4864": "补一张同时带有器物、底座和展签的照片，确认用途、材质与编号。",
-    "4891": "补一张从正面平视的全幅和一张织物近照。",
-    "4905": "拍全下层第9组执壶和展柜总签，核对单件归属。",
-    "4907": "补上层第6号碗的展柜总签，另拍口沿纪年。",
-    "4909": "补墙面第1号砖的整组藏家说明和两侧接缝。",
-    "4911": "补第2号执壶的展柜归属和牛首双口侧面。",
-    "4981": "俯拍笔匣全长，再拍祝铭末端的人首与兽首。",
-    "4987": "退一步把一对瓶放进同一画面，确认两件的排列。",
-    "5115": "若有翻页展出，补书内的书法。",
-    "5129": "靠近画心拍追逐和马匹，保留整张装框照。",
-    "5131": "补拍楼阁内交谈的一对人物。"
-  }
+  ]
 }

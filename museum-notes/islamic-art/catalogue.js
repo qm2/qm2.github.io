@@ -68,7 +68,7 @@
     render();
     const id=location.hash.slice(1);
     if(!id)return;
-    if(id==='visits'||id==='about')$(id).open=true;
+    if(id==='about')$(id).open=true;
     const a=$(id);
     if(!a||!a.matches('article'))return;
     if(a.hidden){

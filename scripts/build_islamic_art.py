@@ -36,6 +36,8 @@ def card(item, data, titles, priority):
     src, cat = item["source"], item["category"]
     name = item["name"]
     credit = "<br>".join(map(e, item["credit"]))
+    material_line = f'<dt>材质</dt><dd>{e(item["material"])}</dd>' if item["material"] else ""
+    credit_line = f"<dt>收藏</dt><dd>{credit}</dd>" if credit else ""
     photos = []
     for i, photo in enumerate(item["photos"]):
         caption = name + " · " + photo["caption"]
@@ -48,7 +50,7 @@ def card(item, data, titles, priority):
     signs = "".join(
         f'<a class="photo sign" href="{url(label["file"])}" '
         f'data-t="{e(name)} · {e(label["caption"])}">{e(label["caption"])} ↗</a>'
-        for label in item["labels"]) or "<span>展签待补</span>"
+        for label in item["labels"])
     related = ""
     if item["related"]:
         links = "".join(f'<a href="#work-{key}">{e(titles[key])}</a>' for key in item["related"])
@@ -63,7 +65,7 @@ def card(item, data, titles, priority):
     {photos[0]}
     <details><summary><span class="facts">{e(item['facts'])}</span><span class="name">{e(name)}</span><span class="credit">{e(data['sources'][src])}</span><span class="expand" aria-hidden="true"></span></summary>
     <div class="body"><p>{e(item['note'])}</p>
-    <dl><dt>材质</dt><dd>{e(item['material'])}</dd><dt>类别</dt><dd>{e(data['categories'][cat])}</dd><dt>收藏</dt><dd>{credit}</dd></dl>
+    <dl>{material_line}<dt>类别</dt><dd>{e(data['categories'][cat])}</dd>{credit_line}</dl>
     <div class="morepics">{''.join(photos[1:])}</div><div class="signs">{signs}<a class="perma" href="#work-{work_id}">本件链接</a></div>{related}{more}
     <button type="button" class="fold js">收起 ↑</button></div></details></article>"""
 
@@ -80,11 +82,8 @@ def build():
     panels = (filters("收藏", "source", data["sources"], records) + "\n" +
               filters("门类", "category", data["categories"], records))
     cards = "\n".join(card(w, data, titles, i < 2) for i, w in enumerate(records))
-    visits = "".join(f'<li><a href="#work-{key}">{e(titles[key])}</a><span>{e(note)}</span></li>'
-                     for key, note in data["revisits"].items())
     page = Template((BASE / "template.html").read_text(encoding="utf-8")).substitute(
-        count=count, featured=featured, cover=cover["file"], cards=cards, filters=panels,
-        visits=visits, visit_count=len(data["revisits"]))
+        count=count, featured=featured, cover=cover["file"], cards=cards, filters=panels)
     (BASE / "index.html").write_text(page, encoding="utf-8")
 
     home = MUSEUM / "index.html"
