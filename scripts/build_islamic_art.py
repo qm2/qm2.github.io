@@ -9,6 +9,28 @@ from urllib.parse import urlsplit
 MUSEUM = Path(__file__).resolve().parents[1] / "museum-notes"
 BASE = MUSEUM / "islamic-art"
 DOMAIN = "https://images.mertonmuseum.com/museum-notes/islamic-art/images/"
+PICK_KEYS = {"1": "books", "2": "ceramics", "3": "metalwork",
+             "4": "textiles", "5": "jewelry", "6": "science"}
+
+
+def selection_links(data, records):
+    by_id = {w["id"]: w for w in records}
+    picks = data["selections"]
+    if set(picks) != set(data["categories"]) or set(picks) != set(PICK_KEYS):
+        raise ValueError("Expected one selection per category")
+    mixed = [w["id"] for w in records if w["featured"]]
+    groups = [("mixed", "六类合看", mixed)]
+    for key, label in data["categories"].items():
+        ids = picks[key]
+        if not ids or len(ids) != len(set(ids)) or any(by_id[i]["category"] != key for i in ids):
+            raise ValueError(f"Check selection for {label}")
+        groups.append((PICK_KEYS[key], label, ids))
+    if not mixed or any(i not in picks[by_id[i]["category"]] for i in mixed):
+        raise ValueError("Overall highlights must belong to their category selections")
+    return "\n".join(
+        f'<a href="?pick={slug}#collection" data-pick="{slug}" data-ids="{" ".join(ids)}">'
+        f'<span>{e(label)}</span><small>{len(ids)}</small></a>'
+        for slug, label, ids in groups)
 
 
 def url(file):
@@ -102,13 +124,14 @@ def build():
               filters("门类", "category", data["categories"], records))
     cards = "\n".join(card(w, data, titles, i < 2) for i, w in enumerate(records))
     page = Template((BASE / "template.html").read_text(encoding="utf-8")).substitute(
-        count=count, featured=featured, cover=cover["file"], cards=cards, filters=panels)
+        count=count, featured=featured, cover=cover["file"], cards=cards, filters=panels,
+        picks=selection_links(data, records))
     (BASE / "index.html").write_text(page, encoding="utf-8")
 
     home = MUSEUM / "index.html"
     contents = home.read_text(encoding="utf-8")
     hero = image(cover, records[0]["name"] + " · 休斯顿美术馆 · Merton参观照片")
-    entry = f"""<!-- islamic-entry --><a class="issue-link" href="islamic-art/">{hero}<div><p class="eyebrow">ISLAMIC ART</p><h2>伊斯兰艺术</h2><p>贾扎里的水钟、伊朗花丝金珠项链与塔赫玛斯普本《列王纪》。在休斯顿美术馆看萨巴赫与阿夫沙尔收藏。</p><p class="issue-meta">精选 {featured} 件 · 图录 {count} 条 · {len(data['categories'])} 个门类<br>贾扎里的奇妙机械 · 三张书页并看</p><span class="text-link">进入伊斯兰艺术 →</span></div></a><!-- /islamic-entry -->"""
+    entry = f"""<!-- islamic-entry --><a class="issue-link" href="islamic-art/">{hero}<div><p class="eyebrow">ISLAMIC ART</p><h2>伊斯兰艺术</h2><p>贾扎里的水钟、伊朗花丝金珠项链与塔赫玛斯普本《列王纪》。在休斯顿美术馆看萨巴赫与阿夫沙尔收藏。</p><p class="issue-meta">六类合看 {featured} 件 · 分类精选 · 图录 {count} 条<br>贾扎里的奇妙机械 · 三张书页并看</p><span class="text-link">进入伊斯兰艺术 →</span></div></a><!-- /islamic-entry -->"""
     marker = r"<!-- islamic-entry -->.*?<!-- /islamic-entry -->"
     if "<!-- islamic-entry -->" in contents:
         contents, n = re.subn(marker, lambda _: entry, contents, flags=re.S)

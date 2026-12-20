@@ -76,3 +76,21 @@ fieldset{padding-left:35px}fieldset button{padding-inline:6px;font-size:13px;mar
 .tools{justify-content:space-evenly;font-size:13px}.endnav{font-size:13px}}
 
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+
+.ready .js[hidden]{display:none!important}
+.picks{border-bottom:1px solid var(--line);justify-content:space-between;gap:8px 14px;flex-wrap:wrap}
+.picks a{display:flex;align-items:center;justify-content:center;gap:3px;min-height:48px;text-decoration:none;font:14px/1.5 var(--sans);color:var(--muted)}
+.picks small{font-size:13px}
+.picks a:is(:hover,[aria-current]){color:var(--accent)}
+.picks [aria-current]{font-weight:600;box-shadow:inset 0 -2px currentColor}
+@media(max-width:980px){
+ .ready .picks.js:not([hidden]){display:grid!important;grid-template-columns:repeat(3,1fr);gap:0 6px;padding:5px 0}
+ .picks a:first-child{grid-column:1/-1;justify-self:center;padding:0 14px}
+ .picks a{min-height:42px;font-size:13px}
+ .picks small{font-size:12px;margin:0}
+ .picks [aria-current]{box-shadow:none;background:#e5ede8}
+}
+@media(max-width:438px){
+ .ready .picks.js:not([hidden]){grid-template-columns:repeat(2,1fr)}
+ .picks a:first-child{justify-self:stretch}
+}
