@@ -1251,5 +1251,59 @@
         "height": 1200
       }
     ]
+  },
+  "j21-full": {
+    "work_id": "j21",
+    "role": "artwork",
+    "rotation": 0,
+    "width": 1200,
+    "height": 1600,
+    "caption": "露 · 立轴全貌",
+    "variants": [
+      {
+        "file": "https://images.mertonmuseum.com/museum-notes/japanese-zen/images/j21-thumb.webp",
+        "width": 540,
+        "height": 720,
+        "sha256": "0e03720aa679a25c1667dd0cc68f7460ee67ec80338667ab7d23e5772922b10c"
+      },
+      {
+        "file": "https://images.mertonmuseum.com/museum-notes/japanese-zen/images/j21-full.webp",
+        "width": 1200,
+        "height": 1600,
+        "sha256": "195ccc230873f6e20ee11b640cbdb6d52efab9e2268b744a01c59c73438e171a"
+      }
+    ]
+  },
+  "j21-detail": {
+    "work_id": "j21",
+    "role": "artwork",
+    "rotation": 0,
+    "width": 1200,
+    "height": 1600,
+    "caption": "露 · 画心与两侧题款（局部）",
+    "variants": [
+      {
+        "file": "https://images.mertonmuseum.com/museum-notes/japanese-zen/images/j21-detail.webp",
+        "width": 1200,
+        "height": 1600,
+        "sha256": "68b64bd71a8bf8dee332d5a6fe9b6002c10770535c815a3c1fb9005cddcba4f8"
+      }
+    ]
+  },
+  "j21-label": {
+    "work_id": "j21",
+    "role": "label",
+    "rotation": 0,
+    "width": 1600,
+    "height": 1200,
+    "caption": "露 · 现场展签",
+    "variants": [
+      {
+        "file": "https://images.mertonmuseum.com/museum-notes/japanese-zen/images/j21-label.webp",
+        "width": 1600,
+        "height": 1200,
+        "sha256": "30266d2be0a50069b8fe41f0cd7123890f5f70ce8caea6199e0b6d7a9e755872"
+      }
+    ]
   }
 }

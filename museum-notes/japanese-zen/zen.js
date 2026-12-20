@@ -11,13 +11,16 @@
   window.addEventListener('hashchange', reveal);
   if (location.hash) reveal();
   const input = document.getElementById('zen-search');
-  if (input) input.addEventListener('input', () => {
+  if (!input) return;
+  input.closest(".jz-filter").hidden = false;
+  const entries = [...document.querySelectorAll("[data-search]")];
+  input.addEventListener('input', () => {
     const terms=input.value.trim().toLocaleLowerCase().split(/\s+/).filter(Boolean);
     let count=0;
-    document.querySelectorAll('[data-search]').forEach(item => {
+    entries.forEach(item => {
       item.hidden = !terms.every(term => item.dataset.search.toLocaleLowerCase().includes(term));
       if (!item.hidden) count++;
     });
-    document.getElementById('zen-count').textContent = `${count} / 19 件／组`;
+    document.getElementById('zen-count').textContent = `${count} / ${entries.length} 件／组`;
   });
 })();

@@ -394,5 +394,32 @@
     "support": "直接阅读展览介绍；用于池大雅与蕪村的南画背景、中国画谱及笔墨实践。不据此推定本件使用指画或属于某一创作阶段。",
     "checked_date": "2026-11-19",
     "evidence_origin": "direct official museum record"
+  },
+  {
+    "id": "S45",
+    "title": "休斯顿美术馆 · Revealed，2021.233",
+    "url": "https://emuseum.mfah.org/objects/149604/revealed",
+    "access_status": "page_read",
+    "support": "作者、年代、形制、尺寸、来源与购藏。",
+    "checked_date": "2026-12-19",
+    "evidence_origin": "museum"
+  },
+  {
+    "id": "S46",
+    "title": "驹泽大学禅文化历史博物馆 · 禅の傑僧 月舟宗胡墨蹟展",
+    "url": "https://www.komazawa-u.ac.jp/facilities/museum/overview/exhibition-room/2004/1004-1838.html",
+    "access_status": "page_read",
+    "support": "月舟的生卒、曹洞宗背景与书法。",
+    "checked_date": "2026-12-19",
+    "evidence_origin": "museum"
+  },
+  {
+    "id": "S47",
+    "title": "《人天眼目》卷二 · 云门一字关（《大正藏》卷四十八，第2006号）",
+    "url": "https://deerpark.app/cbeta/T2006/2",
+    "access_status": "page_read",
+    "support": "“师云露”一则的问答及一字关之名。",
+    "checked_date": "2026-12-19",
+    "evidence_origin": "CBETA"
   }
 ]

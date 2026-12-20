@@ -11,11 +11,17 @@ def parse(path):return Tags(path.read_text()).tags
 ROOT=Path(__file__).resolve().parents[1];BASE=ROOT/'museum-notes/japanese-zen'
 load=lambda n:json.loads((BASE/'data'/n).read_text())
 works=load('works.json');photos=load('photos.json');ed=load('editorial.json')
-assert len(works)==20 and len(photos)==48
+assert len(works)==21 and len(photos)==51
 assert len({w['id'] for w in works})==len(works)
 assert sorted(w['id'] for w in works)==sorted(x for g in ed['groups'] for x in g['works'])
-assert sum(bool(w['inscription_original']) for w in works)==7
-assert all(w['visit_date'] is None for w in works)
+assert sum(bool(w['inscription_original']) for w in works)==8
+assert {w['id']:w['visit_date'] for w in works if w['visit_date']}=={'j21':'2026-12-19'}
+assert next(w for w in works if w['id']=='j21')['accession']=='2021.233'
+front=parse(BASE/'index.html')
+ids={a.get('id') for t,a in front}
+for w in works:
+ assert {w['id'],w['id']+'-record',w['id']+'-labels'}<=ids
+ assert {w['id']+'-ref-'+sid for sid in w['source_ids']}<=ids
 assert all(w['museum'] for w in works)
 for w in works:
  assert len(w['labels'])==1
@@ -26,6 +32,12 @@ assert 'j20' in next(w for w in works if w['id']=='j13')['related']
 for w in works:
  assert set(w.get('paragraph_photos',{}).values()).issubset(w['photos'][1:])
 for p in photos.values():
+ if 'original' not in p:
+  for v in p['variants']:
+   assert v['file'].startswith('https://images.mertonmuseum.com/museum-notes/japanese-zen/images/')
+   assert len(v['sha256'])==64
+   assert any(a.get('href')==v['file'] or v['file'] in a.get('srcset','') for t,a in front)
+  continue
  assert hashlib.sha256((BASE/p['original']).read_bytes()).hexdigest()==p['sha256']
  assert all((BASE/v['file']).exists() for v in p['variants'])
 assert photos['1732']['rotation']==90
@@ -46,5 +58,5 @@ for w in works:
  path=BASE/w['id']/'index.html';tags=parse(path)
  assert sum(t=='a' and 'data-photo' in a for t,a in tags)==len(w['photos'])+len(w['labels'])
  assert ('纸上的文字' in path.read_text())==bool(w['inscription_original'])
-assert len(list((BASE/'images/originals').glob('*.jpg')))==len(photos)
-print('PASS: 20 identities, 48 original hashes, 7 sourced inscriptions, 5 groups, all local images/links/anchors, no visit dates inferred.')
+assert len(list((BASE/'images/originals').glob('*.jpg')))==sum('original' in p for p in photos.values())
+print('PASS: 21 works, 51 photographs, 8 inscriptions, inline sources, local images, links and anchors.')

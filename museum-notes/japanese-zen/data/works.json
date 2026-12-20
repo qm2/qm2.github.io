@@ -32,7 +32,8 @@
     "notes": "展签将珠光生年写作1453；人物介绍采用庆应著录的1423年。中文题名据展签译出。",
     "related": [
       "j16",
-      "j12"
+      "j12",
+      "j21"
     ],
     "inscription_note": null,
     "paragraph_sources": [
@@ -444,7 +445,8 @@
     "notes": "隐元生卒年为1592—1673；旧展签中的1573为误记。该句更早的作者归属未确认。",
     "related": [
       "j11",
-      "j12"
+      "j12",
+      "j21"
     ],
     "inscription_note": "据大都会公布题字。",
     "paragraph_sources": [
@@ -641,7 +643,8 @@
     "notes": "豪潮生平参照庆应所藏另一件一行书的作者资料；本件年代与购藏依据为现场展签及馆方公开索引。",
     "related": [
       "j03",
-      "j19"
+      "j19",
+      "j21"
     ],
     "inscription_note": null,
     "paragraph_sources": [
@@ -938,5 +941,66 @@
     "inscription_source_ids": [],
     "inscription_note": null,
     "title_note": null
+  },
+  {
+    "id": "j21",
+    "title": "露",
+    "title_en": "Revealed",
+    "title_original": "露",
+    "author": "月舟宗胡 Gesshū Sōko（1618—1696）",
+    "date": "17世纪（江户时代）",
+    "material": "纸本水墨，立轴",
+    "museum": "休斯顿美术馆",
+    "accession": "2021.233",
+    "museum_evidence": "现场展签与馆藏记录",
+    "visit_date": "2026-12-19",
+    "dimensions": "画心 32.1 × 50.3 厘米，装裱后 114.3 × 57.8 × 2.5 厘米。",
+    "photos": [
+      "j21-full",
+      "j21-detail"
+    ],
+    "labels": [
+      "j21-label"
+    ],
+    "short_introduction": "右边细细一行引出云门的话。读到答语，笔锋忽然铺开，一个“露”字几乎撑满整张横纸。",
+    "paragraphs": [
+      "“露”字上端落墨厚重，向右回转时，笔毫散开，纸色从墨里透出几条细弧。再往下看，斜笔穿过字心，兜了一个窄圈。两边的题字都很轻，尤其衬出中间这一笔的分量。",
+      "展签将右侧小字解作“云门说”，左侧为月舟自署。云门文偃是十世纪的中国禅师。七百多年后，日本曹洞宗僧人月舟宗胡把云门的一句答语写在纸上，省去了发问的人和问题。",
+      "《人天眼目》卷二记下一则问答，正好补出前半截。僧人问“杀父杀母，佛前忏悔。杀佛杀祖，甚处忏悔？”云门只答“露”。问的是“何处”，答语却没有指出一个地方。云门常用一个字接引学人，禅林称为“一字关”。",
+      "馆方英文题名 Revealed 取“显露”之义。展签还从一滴清水读出“露”的另一层意思。退远一些，横幅上下的织锦和长长的素绢才一起入眼。馆方据装裱推测，藏家曾有意将它挂在茶席上。"
+    ],
+    "paragraph_sources": [
+      [],
+      [
+        "S46"
+      ],
+      [
+        "S47"
+      ],
+      [
+        "S45"
+      ]
+    ],
+    "paragraph_photos": {
+      "0": "j21-detail"
+    },
+    "collection_history": "出自 Gitter–Yelen 收藏。休斯顿美术馆以 Brown Foundation Accessions Endowment 资助购藏，馆藏号 2021.233。同馆的《影达摩》也出自这批收藏。",
+    "notes": "两侧小字据现场展签意译。上引问答据《人天眼目》，只取其中“露”字作为本幅正文。",
+    "source_ids": [
+      "S45",
+      "S46",
+      "S47"
+    ],
+    "related": [
+      "j10",
+      "j14",
+      "j01"
+    ],
+    "inscription_original": "露",
+    "inscription_source_ids": [
+      "S47"
+    ],
+    "inscription_note": "画心大字。右侧引云门语，左侧署款。",
+    "title_note": "中文题名取自画心，馆方题作 Revealed。"
   }
 ]
