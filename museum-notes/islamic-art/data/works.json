@@ -1318,7 +1318,8 @@
       "related": [
         "4917",
         "4969",
-        "4911"
+        "4911",
+        "5464"
       ],
       "aliases": [
         "萨非王朝",
@@ -1344,19 +1345,32 @@
           "caption": "全貌",
           "width": 480,
           "height": 640
+        },
+        {
+          "file": "b5bb64926a4a2de2c51970.webp",
+          "thumb": "b5bb64926a4a2de2c51970.webp",
+          "caption": "青花器同柜 · 右上",
+          "width": 1280,
+          "height": 1707
         }
       ],
       "labels": [
         {
           "file": "cd67fa217bebafce913d29.webp",
           "caption": "展签"
+        },
+        {
+          "file": "6de50ab2fe8b73b490b8ba.webp",
+          "caption": "伊朗与中国的青花 · 总说明"
         }
       ],
       "related": [
         "4897",
         "4899",
         "4927",
-        "5009"
+        "5009",
+        "5380",
+        "5395"
       ],
       "link": {
         "url": "https://qm2.github.io/museum-notes/yuan-blue-and-white/",
@@ -1942,7 +1956,8 @@
         }
       ],
       "related": [
-        "4889"
+        "4889",
+        "5376"
       ]
     },
     {
@@ -2260,7 +2275,8 @@
         }
       ],
       "related": [
-        "4869"
+        "4869",
+        "5388"
       ]
     },
     {
@@ -2388,19 +2404,32 @@
           "caption": "全貌",
           "width": 1185,
           "height": 1580
+        },
+        {
+          "file": "9e544ca30a10ae06ccfc7a.webp",
+          "thumb": "9e544ca30a10ae06ccfc7a.webp",
+          "caption": "青花器同柜 · 下层中央",
+          "width": 1280,
+          "height": 1707
         }
       ],
       "labels": [
         {
           "file": "37dfbcef842ebcc28403a9.webp",
           "caption": "展签"
+        },
+        {
+          "file": "6de50ab2fe8b73b490b8ba.webp",
+          "caption": "伊朗与中国的青花 · 总说明"
         }
       ],
       "related": [
         "4901",
         "4899",
         "4927",
-        "5009"
+        "5009",
+        "5395",
+        "5374"
       ],
       "aliases": [
         "石英胎",
@@ -2431,19 +2460,32 @@
           "caption": "全貌",
           "width": 1185,
           "height": 1580
+        },
+        {
+          "file": "b5bb64926a4a2de2c51970.webp",
+          "thumb": "b5bb64926a4a2de2c51970.webp",
+          "caption": "青花器同柜 · 下层中央",
+          "width": 1280,
+          "height": 1707
         }
       ],
       "labels": [
         {
           "file": "801794dc6e3cf380f04421.webp",
           "caption": "展签"
+        },
+        {
+          "file": "6de50ab2fe8b73b490b8ba.webp",
+          "caption": "伊朗与中国的青花 · 总说明"
         }
       ],
       "related": [
         "4901",
         "4897",
         "4927",
-        "5009"
+        "5009",
+        "5378",
+        "5397"
       ],
       "aliases": [
         "石英胎",
@@ -2462,7 +2504,7 @@
       "category": "3",
       "featured": false,
       "facts": "伊朗，萨珊王朝 · 6世纪",
-      "material": "银，锤揲、錾刻、鎏金",
+      "material": "银，锤揲、捶凸、錾刻、汞鎏金",
       "credit": [
         "The Hossein Afshar Collection"
       ],
@@ -2474,6 +2516,27 @@
           "caption": "全貌",
           "width": 1185,
           "height": 1580
+        },
+        {
+          "file": "a7b49213b319cd63da0802.webp",
+          "thumb": "a7b49213b319cd63da0802.webp",
+          "caption": "卷藤、葡萄与飞鸟",
+          "width": 1280,
+          "height": 1707
+        },
+        {
+          "file": "0283055c59034b4162f7a6.webp",
+          "thumb": "0283055c59034b4162f7a6.webp",
+          "caption": "卷叶间的长喙鸟",
+          "width": 1280,
+          "height": 1707
+        },
+        {
+          "file": "37025667526aa509e0e96a.webp",
+          "thumb": "37025667526aa509e0e96a.webp",
+          "caption": "长尾鸟与吃葡萄的熊",
+          "width": 1280,
+          "height": 1707
         }
       ],
       "labels": [
@@ -2482,7 +2545,11 @@
           "caption": "展签"
         }
       ],
-      "related": []
+      "related": [
+        "5458",
+        "5460",
+        "5459"
+      ]
     },
     {
       "id": "4905",
@@ -2564,7 +2631,8 @@
       "related": [
         "5119",
         "5121",
-        "5117"
+        "5117",
+        "5438"
       ],
       "aliases": [
         "石英胎",
@@ -7389,7 +7457,8 @@
       "related": [
         "4981",
         "5113",
-        "5111"
+        "5111",
+        "5392"
       ]
     },
     {
@@ -7623,6 +7692,2188 @@
         "萨非王朝",
         "Safavid"
       ]
+    },
+    {
+      "id": "5368",
+      "name": "阿萨杜拉·侯赛尼《花园池中的天鹅》",
+      "source": "A",
+      "category": "1",
+      "featured": false,
+      "facts": "伊朗，卡扎尔王朝 · 约1885年",
+      "material": "布面油画",
+      "credit": [
+        "The Hossein Afshar Collection"
+      ],
+      "note": "一列白树干倒映在池水里，几只天鹅从倒影间划过。远山留有积雪，树冠却还带着暖色。画上有阿萨杜拉·侯赛尼的署名。",
+      "photos": [
+        {
+          "file": "721c6372615893419f71e5.webp",
+          "thumb": "c3206dead1a9b1130a0bc5.webp",
+          "caption": "全貌",
+          "width": 640,
+          "height": 480
+        }
+      ],
+      "labels": [
+        {
+          "file": "f23a044ab24f68a899180a.webp",
+          "caption": "展签"
+        }
+      ],
+      "related": [
+        "5083",
+        "5382"
+      ],
+      "aliases": [
+        "Asadullah al-Husayni",
+        "A Garden Pool with Swans",
+        "Qajar"
+      ]
+    },
+    {
+      "id": "5372",
+      "name": "青花翼龙纹大陶盘",
+      "source": "A",
+      "category": "2",
+      "featured": false,
+      "facts": "伊朗，萨法维王朝 · 17世纪",
+      "material": "石英陶胎，透明釉下蓝彩",
+      "credit": [
+        "The Hossein Afshar Collection"
+      ],
+      "note": "盘心的龙藏在密匝匝的缠枝花里。先找一对羽翼，再顺着弯曲的躯干去找龙首。宽阔的白圈把这团繁密的蓝花和外沿分开。",
+      "photos": [
+        {
+          "file": "b0af3bdae6168092ba5582.webp",
+          "thumb": "c89999249b2115f10360fb.webp",
+          "caption": "全貌",
+          "width": 480,
+          "height": 640
+        },
+        {
+          "file": "b5bb64926a4a2de2c51970.webp",
+          "thumb": "b5bb64926a4a2de2c51970.webp",
+          "caption": "同柜青花器 · 左上",
+          "width": 1280,
+          "height": 1707
+        }
+      ],
+      "labels": [
+        {
+          "file": "8a56f9a685d8f1e586424f.webp",
+          "caption": "展签"
+        },
+        {
+          "file": "6de50ab2fe8b73b490b8ba.webp",
+          "caption": "伊朗与中国的青花 · 总说明"
+        }
+      ],
+      "related": [
+        "5376",
+        "5395",
+        "4899"
+      ],
+      "aliases": [
+        "飞鱼纹",
+        "feiyu",
+        "Charger",
+        "萨非王朝",
+        "Safavid",
+        "石英胎",
+        "砂玻陶",
+        "stonepaste",
+        "fritware",
+        "blue and white"
+      ],
+      "reading": [
+        [
+          "龙还是飞鱼",
+          "展签将这条有羽翼的龙与中国的飞鱼纹相联系，推测17世纪后半叶的伊朗陶工取法于明代早期的器物。比起整盘花纹，翅膀更能提示图样的来路。"
+        ]
+      ]
+    },
+    {
+      "id": "5374",
+      "name": "青花高士图哈菲兹诗铭陶碗",
+      "source": "A",
+      "category": "2",
+      "featured": false,
+      "facts": "伊朗，萨法维王朝 · 17世纪",
+      "material": "石英陶胎，透明釉下蓝黑彩",
+      "credit": [
+        "The Hossein Afshar Collection"
+      ],
+      "note": "蓝袍人坐在树石之间，碗沿四处留白，分段写入哈菲兹咏情人与酒杯的诗句。画中人静坐树下，读诗却得把碗转上一圈。",
+      "photos": [
+        {
+          "file": "11a5b331c4052eb0d77e00.webp",
+          "thumb": "804a47dd699ff0e73b5922.webp",
+          "caption": "全貌",
+          "width": 480,
+          "height": 640
+        }
+      ],
+      "labels": [
+        {
+          "file": "169a1861d4d98178458338.webp",
+          "caption": "展签"
+        }
+      ],
+      "related": [
+        "5399",
+        "5474",
+        "4897"
+      ],
+      "aliases": [
+        "Hafiz",
+        "Hafez",
+        "哈菲斯",
+        "波斯诗",
+        "萨非王朝",
+        "Safavid",
+        "石英胎",
+        "砂玻陶",
+        "stonepaste",
+        "fritware",
+        "blue and white"
+      ]
+    },
+    {
+      "id": "5376",
+      "name": "盘龙形青花水烟壶座",
+      "source": "A",
+      "category": "2",
+      "featured": false,
+      "facts": "伊朗，萨法维王朝 · 17世纪初",
+      "material": "石英陶胎，透明釉下蓝黑彩",
+      "credit": [
+        "The Hossein Afshar Collection"
+      ],
+      "note": "龙身绕壶腹一周，白色脊背从密布的青花云纹里凸起，头部昂到壶肩以上。水烟升起时，张口的龙也像在吐烟。",
+      "photos": [
+        {
+          "file": "718c785b8b0a42aa1f9d2c.webp",
+          "thumb": "7b7b1387ab3e9b78b4c479.webp",
+          "caption": "全貌",
+          "width": 480,
+          "height": 640
+        }
+      ],
+      "labels": [
+        {
+          "file": "2bd0f5c9bd4697c3fa8d91.webp",
+          "caption": "展签"
+        }
+      ],
+      "related": [
+        "5372",
+        "5388",
+        "5401",
+        "4869"
+      ],
+      "aliases": [
+        "萨非王朝",
+        "Safavid",
+        "石英胎",
+        "砂玻陶",
+        "stonepaste",
+        "fritware",
+        "胡卡",
+        "huqqa",
+        "qalyan",
+        "blue and white"
+      ]
+    },
+    {
+      "id": "5378",
+      "name": "青花团花纹花口陶盘",
+      "source": "A",
+      "category": "2",
+      "featured": false,
+      "facts": "伊朗，帖木儿或萨法维王朝 · 15世纪末至16世纪初",
+      "material": "石英陶胎，透明釉下蓝彩",
+      "credit": [
+        "The Hossein Afshar Collection"
+      ],
+      "note": "盘心一朵大花，细枝从花瓣之间探出。往外数，花头排成一圈，最外层的卷浪随盘沿起伏。和同柜的四花盘相比，蓝彩集中在正中。",
+      "photos": [
+        {
+          "file": "e93f284c4673cb77d7d88c.webp",
+          "thumb": "88be33c4673ffbf0405cf1.webp",
+          "caption": "全貌",
+          "width": 480,
+          "height": 640
+        }
+      ],
+      "labels": [
+        {
+          "file": "3e65deb7117870770c4d70.webp",
+          "caption": "展签"
+        }
+      ],
+      "related": [
+        "5380",
+        "4901",
+        "4899"
+      ],
+      "aliases": [
+        "Two Dishes",
+        "萨非王朝",
+        "Safavid",
+        "Timurid",
+        "石英胎",
+        "砂玻陶",
+        "stonepaste",
+        "fritware",
+        "blue and white"
+      ]
+    },
+    {
+      "id": "5380",
+      "name": "青花四花纹花口陶盘",
+      "source": "A",
+      "category": "2",
+      "featured": false,
+      "facts": "伊朗，帖木儿或萨法维王朝 · 15世纪末至16世纪初",
+      "material": "石英陶胎，透明釉下蓝彩",
+      "credit": [
+        "The Hossein Afshar Collection"
+      ],
+      "note": "四朵团花围着中央的小花旋转，枝叶间留下大片白地。盘壁反过来用浓蓝衬出白花，远看像一条宽阔的蓝带。",
+      "photos": [
+        {
+          "file": "bf17af20915d2263d24036.webp",
+          "thumb": "4930c47a0e12265d783643.webp",
+          "caption": "全貌",
+          "width": 480,
+          "height": 640
+        }
+      ],
+      "labels": [
+        {
+          "file": "511dfecb73b59f9d45c529.webp",
+          "caption": "展签"
+        }
+      ],
+      "related": [
+        "5378",
+        "4901",
+        "5395"
+      ],
+      "aliases": [
+        "Two Dishes",
+        "萨非王朝",
+        "Safavid",
+        "Timurid",
+        "石英胎",
+        "砂玻陶",
+        "stonepaste",
+        "fritware",
+        "blue and white"
+      ]
+    },
+    {
+      "id": "5382",
+      "name": "玫瑰与夜莺纹彩绘漆书封",
+      "source": "A",
+      "category": "1",
+      "featured": false,
+      "facts": "伊朗，卡扎尔王朝 · 1831至1832年",
+      "material": "纸本，墨、不透明水彩与金，纸胎彩绘、贴金髹漆",
+      "credit": [
+        "The Hossein Afshar Collection"
+      ],
+      "note": "花朵几乎挤满封面，夜莺藏在枝叶之间。在波斯诗里，夜莺为玫瑰歌唱，带刺的玫瑰却未必回应。画家把恋人之间的这段故事留在翻书之前。",
+      "photos": [
+        {
+          "file": "904f567a4c4680e5e67b4e.webp",
+          "thumb": "f75acbeb5ac06d6f9af293.webp",
+          "caption": "全貌",
+          "width": 480,
+          "height": 640
+        }
+      ],
+      "labels": [
+        {
+          "file": "9cea5057e0491009ecaeb7.webp",
+          "caption": "展签"
+        }
+      ],
+      "related": [
+        "5392a",
+        "5095",
+        "5368"
+      ],
+      "aliases": [
+        "gul u bulbul",
+        "伊斯兰历1247年",
+        "Binding",
+        "Qajar"
+      ]
+    },
+    {
+      "id": "5384",
+      "name": "青花十二瓣花口陶杯",
+      "source": "A",
+      "category": "2",
+      "featured": false,
+      "facts": "伊朗，萨法维王朝 · 17世纪",
+      "material": "石英陶胎，透明釉下蓝彩",
+      "credit": [
+        "The Hossein Afshar Collection"
+      ],
+      "note": "杯壁折成十二瓣，每一道凸棱都留白。隔一瓣画花叶，隔一瓣填网格，转到最后恰好合拢。",
+      "photos": [
+        {
+          "file": "53c27bde12b63ee0a55bfa.webp",
+          "thumb": "b1484567f1ca614b903ab1.webp",
+          "caption": "全貌",
+          "width": 480,
+          "height": 640
+        }
+      ],
+      "labels": [
+        {
+          "file": "93ae7a8ed05ee9cfb49b6f.webp",
+          "caption": "展签"
+        }
+      ],
+      "related": [
+        "5422",
+        "5386",
+        "5460"
+      ],
+      "aliases": [
+        "莲花式杯",
+        "萨非王朝",
+        "Safavid",
+        "石英胎",
+        "砂玻陶",
+        "stonepaste",
+        "fritware",
+        "blue and white"
+      ]
+    },
+    {
+      "id": "5386",
+      "name": "青花花叶纹小陶瓶",
+      "source": "A",
+      "category": "2",
+      "featured": false,
+      "facts": "伊朗，萨法维王朝 · 17世纪",
+      "material": "石英陶胎，透明釉下蓝彩",
+      "credit": [
+        "The Hossein Afshar Collection"
+      ],
+      "note": "一对长茎顺着梨形瓶腹分开，花叶疏落，颈下的细瓣却排得很紧。这样的细颈瓶常同小杯一起带到园中野宴。",
+      "photos": [
+        {
+          "file": "777f5e4e991bb1d71cdfe4.webp",
+          "thumb": "0d05b32bd792fba0340942.webp",
+          "caption": "全貌",
+          "width": 480,
+          "height": 640
+        }
+      ],
+      "labels": [
+        {
+          "file": "98c2c636c350f92117b6a9.webp",
+          "caption": "展签"
+        }
+      ],
+      "related": [
+        "5384",
+        "5422",
+        "5418"
+      ],
+      "aliases": [
+        "萨非王朝",
+        "Safavid",
+        "石英胎",
+        "砂玻陶",
+        "stonepaste",
+        "fritware",
+        "blue and white"
+      ]
+    },
+    {
+      "id": "5388",
+      "name": "青花人物纹方形水烟壶座",
+      "source": "A",
+      "category": "2",
+      "featured": false,
+      "facts": "伊朗，萨法维王朝 · 17世纪",
+      "material": "石英陶胎，透明釉下蓝黑彩",
+      "credit": [
+        "The Hossein Afshar Collection"
+      ],
+      "note": "人物身披宽袍，头后带圆光，坐在方瓶最宽的一面。再看收窄的肩部，那里另开小孔供插烟管。",
+      "photos": [
+        {
+          "file": "2ee725ec034215871e1cc5.webp",
+          "thumb": "c5891f953886538a6c4c4c.webp",
+          "caption": "全貌",
+          "width": 480,
+          "height": 640
+        }
+      ],
+      "labels": [
+        {
+          "file": "1df2e1ebb44e463a031928.webp",
+          "caption": "展签"
+        }
+      ],
+      "related": [
+        "5376",
+        "5403",
+        "4889"
+      ],
+      "aliases": [
+        "克拉克瓷",
+        "Kraak",
+        "萨非王朝",
+        "Safavid",
+        "石英胎",
+        "砂玻陶",
+        "stonepaste",
+        "fritware",
+        "胡卡",
+        "huqqa",
+        "qalyan",
+        "blue and white"
+      ]
+    },
+    {
+      "id": "5390",
+      "name": "金色镂花饰件与彩绘漆笔匣",
+      "source": "A",
+      "category": "1",
+      "featured": false,
+      "facts": "伊朗，赞德或卡扎尔王朝 · 18世纪中后期",
+      "material": "笔匣为纸板胎，水彩、金色颜料、漆",
+      "credit": [
+        "The Hossein Afshar Collection"
+      ],
+      "note": "圆头饰件上，交叠的小弧排成鳞片，末端一朵花以蓝绿色圆饰点心。展签另述笔匣上的人物画，持十字杖的白须长者是辨认基督教题材的线索。",
+      "photos": [
+        {
+          "file": "14dbc09cf411a99bad1cf1.webp",
+          "thumb": "0e9eabda6544375e522339.webp",
+          "caption": "金色饰件局部",
+          "width": 480,
+          "height": 640
+        }
+      ],
+      "labels": [
+        {
+          "file": "bad96a75c69c1769b6dd08.webp",
+          "caption": "展签"
+        }
+      ],
+      "related": [
+        "5392",
+        "5392a",
+        "5284"
+      ],
+      "aliases": [
+        "Muhammad Sadiq",
+        "Zand",
+        "Pen case",
+        "Qajar",
+        "笔盒",
+        "qalamdan"
+      ]
+    },
+    {
+      "id": "5392",
+      "name": "人物山水纹彩绘漆笔匣",
+      "source": "K",
+      "category": "1",
+      "featured": false,
+      "facts": "伊朗，卡扎尔王朝 · 1843至1844年",
+      "material": "纸胎，水彩、漆",
+      "credit": [
+        "Collection of Vahid Kooros"
+      ],
+      "note": "前方圆头笔匣的侧面嵌入两幅椭圆肖像。两人之间，骑者穿过山水。到右端，画面沿着抽屉的曲折接缝转了过去。",
+      "photos": [
+        {
+          "file": "0cce8dc51352fa78791933.webp",
+          "thumb": "06b46d79dbf08cededb734.webp",
+          "caption": "前方人物山水纹笔匣",
+          "width": 640,
+          "height": 480
+        }
+      ],
+      "labels": [
+        {
+          "file": "463993849b417b1f7d3872.webp",
+          "caption": "人物山水纹笔匣展签"
+        }
+      ],
+      "related": [
+        "5392a",
+        "5390",
+        "5284"
+      ],
+      "aliases": [
+        "伊斯兰历1259年",
+        "AH 1259",
+        "Qajar",
+        "笔盒",
+        "qalamdan"
+      ]
+    },
+    {
+      "id": "5392a",
+      "name": "红地金花纹漆笔匣",
+      "source": "A",
+      "category": "1",
+      "featured": false,
+      "facts": "伊朗，卡扎尔王朝 · 19世纪",
+      "material": "纸板胎，水彩、金色颜料、漆",
+      "credit": [
+        "The Hossein Afshar Collection"
+      ],
+      "note": "后方长方笔匣用两道细线围出狭长的红地，花枝从中间向两端伸展。对照前方圆头笔匣，能看出匠人如何在同样窄长的画面里安排花枝与人物。",
+      "photos": [
+        {
+          "file": "0cce8dc51352fa78791933.webp",
+          "thumb": "06b46d79dbf08cededb734.webp",
+          "caption": "后方红地花卉纹笔匣",
+          "width": 640,
+          "height": 480
+        }
+      ],
+      "labels": [
+        {
+          "file": "7ea636a4f355c5fe4ea7f5.webp",
+          "caption": "红地花卉纹笔匣展签"
+        }
+      ],
+      "related": [
+        "5392",
+        "5382",
+        "5390"
+      ],
+      "aliases": [
+        "Qajar",
+        "笔盒",
+        "qalamdan"
+      ]
+    },
+    {
+      "id": "5395",
+      "name": "青花狮子花卉纹花口陶盘",
+      "source": "A",
+      "category": "2",
+      "featured": false,
+      "facts": "伊朗，帖木儿王朝 · 15世纪后半叶",
+      "material": "石英陶胎，透明釉下蓝彩",
+      "credit": [
+        "The Hossein Afshar Collection"
+      ],
+      "note": "狮子迈步向右，一朵圆花恰好悬在背上。展签把它和波斯的狮日纹相联系，通常升起太阳的地方，这里盛开着一朵花。",
+      "photos": [
+        {
+          "file": "b8036df46da6c293dc2361.webp",
+          "thumb": "2933cd4877e12cb79e59ac.webp",
+          "caption": "全貌",
+          "width": 480,
+          "height": 640
+        },
+        {
+          "file": "9e544ca30a10ae06ccfc7a.webp",
+          "thumb": "9e544ca30a10ae06ccfc7a.webp",
+          "caption": "同柜青花器 · 右上",
+          "width": 1280,
+          "height": 1707
+        }
+      ],
+      "labels": [
+        {
+          "file": "0a55197a683eb62a94c710.webp",
+          "caption": "展签"
+        },
+        {
+          "file": "6de50ab2fe8b73b490b8ba.webp",
+          "caption": "伊朗与中国的青花 · 总说明"
+        }
+      ],
+      "related": [
+        "5372",
+        "4901",
+        "5380",
+        "5401"
+      ],
+      "aliases": [
+        "狮日纹",
+        "狮子与太阳",
+        "Dish with Lion",
+        "Timurid",
+        "石英胎",
+        "砂玻陶",
+        "stonepaste",
+        "fritware",
+        "blue and white"
+      ],
+      "reading": [
+        [
+          "盘沿与盘心",
+          "从起伏的花口向内看，卷浪和环绕的花枝都让人想到明代青花。到了正中，陶工用同样的花叶重新安排了波斯王权的象征。"
+        ]
+      ]
+    },
+    {
+      "id": "5397",
+      "name": "青花缠枝花卉纹陶碗",
+      "source": "A",
+      "category": "2",
+      "featured": false,
+      "facts": "伊朗，萨法维王朝 · 17世纪中叶",
+      "material": "石英陶胎，透明釉下蓝彩",
+      "credit": [
+        "The Hossein Afshar Collection"
+      ],
+      "note": "碗心的花束收在双圈里，碗壁的细藤却舒展开来。花头之间有长长一段留白，正好看清一笔画出的卷须。",
+      "photos": [
+        {
+          "file": "ff65b1e1fda56a35a4466a.webp",
+          "thumb": "3fd7a748ea2fdb26ed3f4c.webp",
+          "caption": "全貌",
+          "width": 480,
+          "height": 640
+        }
+      ],
+      "labels": [
+        {
+          "file": "85852618a932be9fefb8f8.webp",
+          "caption": "展签"
+        }
+      ],
+      "related": [
+        "4899",
+        "5378",
+        "5399"
+      ],
+      "aliases": [
+        "萨非王朝",
+        "Safavid",
+        "石英胎",
+        "砂玻陶",
+        "stonepaste",
+        "fritware",
+        "blue and white"
+      ]
+    },
+    {
+      "id": "5399",
+      "name": "青花山水纹波斯诗铭陶盘",
+      "source": "A",
+      "category": "2",
+      "featured": false,
+      "facts": "伊朗，萨法维王朝，可能出自克尔曼 · 或为1654至1655年",
+      "material": "石英陶胎，透明釉下蓝黑彩",
+      "credit": [
+        "The Hossein Afshar Collection"
+      ],
+      "note": "盘中有山石、楼阁与拂水长柳。山水外一圈波斯诗却写到吃食，诗人看见深蓝天幕上的金黄太阳，想起青金石色盘中的藏红花饭。",
+      "photos": [
+        {
+          "file": "70867589676938c8278923.webp",
+          "thumb": "d212085b6cf68240d0ba3e.webp",
+          "caption": "全貌",
+          "width": 480,
+          "height": 640
+        }
+      ],
+      "labels": [
+        {
+          "file": "4ff0782a39e265f71fdf43.webp",
+          "caption": "展签"
+        },
+        {
+          "file": "6de50ab2fe8b73b490b8ba.webp",
+          "caption": "伊朗与中国的青花 · 总说明"
+        }
+      ],
+      "related": [
+        "5374",
+        "5403",
+        "5420",
+        "5416"
+      ],
+      "aliases": [
+        "Kirman",
+        "Kerman",
+        "Dish with Landscape",
+        "A’tima",
+        "阿提玛",
+        "青花山水盘",
+        "萨非王朝",
+        "Safavid",
+        "石英胎",
+        "砂玻陶",
+        "stonepaste",
+        "fritware",
+        "blue and white"
+      ],
+      "reading": [
+        [
+          "盘中的天色",
+          "把圆盘当作一片天空，诗里的比喻便落回了眼前的器物。展签将诗句归给以咏食著称的波斯诗人阿提玛。"
+        ],
+        [
+          "铭文中的「65」",
+          "若把数字补读为伊斯兰历1065年，便相当于公元1654至1655年。展签也保留了另一种解释，这可能是清点器物时记下的编号。"
+        ]
+      ]
+    },
+    {
+      "id": "5401",
+      "name": "青花狮戏球纹军持式水烟壶座",
+      "source": "A",
+      "category": "2",
+      "featured": false,
+      "facts": "伊朗，萨法维王朝 · 17世纪中叶",
+      "material": "石英陶胎，透明釉下蓝黑彩",
+      "credit": [
+        "The Hossein Afshar Collection"
+      ],
+      "note": "狮子追逐绣球，云头绕着四足翻卷。壶肩上伸出一只短流，形状沿用军持，在这里却用来接烟管。",
+      "photos": [
+        {
+          "file": "018fefe083572716106a3d.webp",
+          "thumb": "475838229c16bd06a2f81e.webp",
+          "caption": "全貌",
+          "width": 480,
+          "height": 640
+        }
+      ],
+      "labels": [
+        {
+          "file": "7ea5479b87b95a0a8285c7.webp",
+          "caption": "展签"
+        }
+      ],
+      "related": [
+        "5403",
+        "5376",
+        "5395"
+      ],
+      "aliases": [
+        "Kendi",
+        "军持",
+        "净瓶",
+        "萨非王朝",
+        "Safavid",
+        "石英胎",
+        "砂玻陶",
+        "stonepaste",
+        "fritware",
+        "胡卡",
+        "huqqa",
+        "qalyan",
+        "blue and white"
+      ],
+      "reading": [
+        [
+          "从水器到烟具",
+          "按展签所述，长颈上安放烟锅，腹中盛水，吸烟者从侧管吸入经过水的烟气。与山水纹一件对看，壶肩短流最能说明器物用途的变化。"
+        ]
+      ]
+    },
+    {
+      "id": "5403",
+      "name": "青花山水纹军持式水烟壶座",
+      "source": "A",
+      "category": "2",
+      "featured": false,
+      "facts": "伊朗，萨法维王朝 · 17世纪中叶",
+      "material": "石英陶胎，透明釉下蓝黑彩",
+      "credit": [
+        "The Hossein Afshar Collection"
+      ],
+      "note": "柳树与楼阁沿扁圆的壶腹铺开。肩上的短流和狮戏球纹一件相近，展签将这类造型追溯至明代万历年间大量外销的军持。",
+      "photos": [
+        {
+          "file": "7db68e52d814131467ff3c.webp",
+          "thumb": "61461988eb66dbb6f3fbe7.webp",
+          "caption": "全貌",
+          "width": 480,
+          "height": 640
+        }
+      ],
+      "labels": [
+        {
+          "file": "084ddeca7b4a3c6d5198f7.webp",
+          "caption": "展签"
+        }
+      ],
+      "related": [
+        "5401",
+        "5399",
+        "5388"
+      ],
+      "aliases": [
+        "Kendi",
+        "军持",
+        "净瓶",
+        "萨非王朝",
+        "Safavid",
+        "石英胎",
+        "砂玻陶",
+        "stonepaste",
+        "fritware",
+        "胡卡",
+        "huqqa",
+        "qalyan",
+        "blue and white"
+      ]
+    },
+    {
+      "id": "5406",
+      "name": "白釉刻花陶碗",
+      "source": "A",
+      "category": "2",
+      "featured": false,
+      "facts": "伊朗，萨法维王朝 · 17世纪",
+      "material": "石英陶胎，刻花、施透明釉",
+      "credit": [
+        "The Hossein Afshar Collection"
+      ],
+      "note": "花纹和碗壁几乎同色。沿着口沿往里看，成组的细线向碗心收拢，只有积釉较深的地方稍显暗影。",
+      "photos": [
+        {
+          "file": "5da2feaa711de3dbe024a4.webp",
+          "thumb": "3051ad7af47991e010355c.webp",
+          "caption": "全貌",
+          "width": 480,
+          "height": 640
+        }
+      ],
+      "labels": [
+        {
+          "file": "5e6d11bfdb7b6e924ce78b.webp",
+          "caption": "展签"
+        }
+      ],
+      "related": [
+        "5408",
+        "5410"
+      ],
+      "aliases": [
+        "萨非王朝",
+        "Safavid",
+        "石英胎",
+        "砂玻陶",
+        "stonepaste",
+        "fritware"
+      ]
+    },
+    {
+      "id": "5408",
+      "name": "白釉连环纹陶碗",
+      "source": "A",
+      "category": "2",
+      "featured": false,
+      "facts": "伊朗，萨法维王朝 · 17世纪",
+      "material": "石英陶胎，刻花、施透明釉",
+      "credit": [
+        "The Hossein Afshar Collection"
+      ],
+      "note": "从侧面看，口沿下两排弧线交叠，接连形成小小的菱形。下半部光素，只留一道柔缓的弧线通向圈足。",
+      "photos": [
+        {
+          "file": "4b8000788a262f3377f6bc.webp",
+          "thumb": "40544fcfada705535d49a1.webp",
+          "caption": "全貌",
+          "width": 480,
+          "height": 640
+        }
+      ],
+      "labels": [
+        {
+          "file": "eae8389ed04a7dd24ccb7e.webp",
+          "caption": "展签"
+        }
+      ],
+      "related": [
+        "5406",
+        "5410"
+      ],
+      "aliases": [
+        "萨非王朝",
+        "Safavid",
+        "石英胎",
+        "砂玻陶",
+        "stonepaste",
+        "fritware"
+      ]
+    },
+    {
+      "id": "5410",
+      "name": "白地蓝黑彩镂孔陶碗",
+      "source": "A",
+      "category": "2",
+      "featured": false,
+      "facts": "伊朗，萨法维或赞德王朝 · 17世纪中叶至18世纪",
+      "material": "石英陶胎，镂孔、透明釉下蓝黑彩",
+      "credit": [
+        "The Hossein Afshar Collection"
+      ],
+      "note": "碗心的蓝花向三个方向抽出黑枝。把目光移到碗壁，细小的镂孔排成斜格，借透光效果模仿中国瓷器的轻薄。",
+      "photos": [
+        {
+          "file": "fece34d52b5263538f0777.webp",
+          "thumb": "a79316079081435c68ff47.webp",
+          "caption": "全貌",
+          "width": 480,
+          "height": 640
+        }
+      ],
+      "labels": [
+        {
+          "file": "f4bf84b3e281c04779753d.webp",
+          "caption": "展签"
+        }
+      ],
+      "related": [
+        "5408",
+        "5406",
+        "5422"
+      ],
+      "aliases": [
+        "Gombroon ware",
+        "阿巴斯港",
+        "玲珑",
+        "Zand",
+        "萨非王朝",
+        "Safavid",
+        "石英胎",
+        "砂玻陶",
+        "stonepaste",
+        "fritware"
+      ],
+      "reading": [
+        [
+          "港口留下的名字",
+          "这类器物在欧洲常称 Gombroon ware。Gombroon 是波斯湾港口阿巴斯港的旧称，英国与荷兰东印度公司曾从这里运出陶器。"
+        ]
+      ]
+    },
+    {
+      "id": "5412",
+      "name": "青花双鹿纹长八角陶托盘",
+      "source": "A",
+      "category": "2",
+      "featured": false,
+      "facts": "伊朗，萨法维王朝 · 17世纪",
+      "material": "石英陶胎，透明釉下蓝彩",
+      "credit": [
+        "The Hossein Afshar Collection"
+      ],
+      "note": "两只鹿都向右跃起，身下的花枝却向两边展开。四角截短，沿边一排蓝色竖条把横长的画面框了起来。",
+      "photos": [
+        {
+          "file": "ce26f804b5205d452e78b8.webp",
+          "thumb": "b550db3e5ee33bfbd53469.webp",
+          "caption": "全貌",
+          "width": 640,
+          "height": 480
+        }
+      ],
+      "labels": [
+        {
+          "file": "49ef16206e6c397f688ed0.webp",
+          "caption": "展签"
+        }
+      ],
+      "related": [
+        "5414",
+        "5418",
+        "5420"
+      ],
+      "aliases": [
+        "Tray",
+        "八角盘",
+        "萨非王朝",
+        "Safavid",
+        "石英胎",
+        "砂玻陶",
+        "stonepaste",
+        "fritware",
+        "blue and white"
+      ]
+    },
+    {
+      "id": "5414",
+      "name": "蓝红彩开光花卉纹八角陶托盘",
+      "source": "A",
+      "category": "2",
+      "featured": false,
+      "facts": "伊朗，萨法维王朝 · 17世纪",
+      "material": "石英陶胎，透明釉下多彩",
+      "credit": [
+        "The Hossein Afshar Collection"
+      ],
+      "note": "中心是一枚红色四瓣开光。蓝色枝叶沿外缘攀上四角，间隙露出白地。这样的开光也见于波斯书封和写本装饰。",
+      "photos": [
+        {
+          "file": "05cefafc00470b5173020f.webp",
+          "thumb": "7059b85b1ce2bd1b0d2769.webp",
+          "caption": "全貌",
+          "width": 480,
+          "height": 640
+        }
+      ],
+      "labels": [
+        {
+          "file": "1746715207cbd95362f5d6.webp",
+          "caption": "展签"
+        }
+      ],
+      "related": [
+        "5412",
+        "5416",
+        "5420"
+      ],
+      "aliases": [
+        "Tray",
+        "八角盘",
+        "青花",
+        "萨非王朝",
+        "Safavid",
+        "石英胎",
+        "砂玻陶",
+        "stonepaste",
+        "fritware"
+      ]
+    },
+    {
+      "id": "5416",
+      "name": "克尔曼蓝红彩卷叶纹陶瓶",
+      "source": "A",
+      "category": "2",
+      "featured": false,
+      "facts": "伊朗，萨法维王朝，克尔曼 · 17世纪",
+      "material": "石英陶胎，透明釉下多彩",
+      "credit": [
+        "The Hossein Afshar Collection"
+      ],
+      "note": "细长瓶颈接着圆鼓的腹部，腹上红色开光由几层弧线叠成。开光里的卷叶如同书封上的花纹，顺着曲面向两边舒展。",
+      "photos": [
+        {
+          "file": "f7f8bf5cf09f40bfccd4f2.webp",
+          "thumb": "395b83c6b9303e1a8c61b1.webp",
+          "caption": "全貌",
+          "width": 480,
+          "height": 640
+        }
+      ],
+      "labels": [
+        {
+          "file": "1f233fbb6a55a6189df529.webp",
+          "caption": "展签"
+        }
+      ],
+      "related": [
+        "5420",
+        "5414",
+        "5418"
+      ],
+      "aliases": [
+        "Kirman",
+        "Kerman",
+        "青花",
+        "萨非王朝",
+        "Safavid",
+        "石英胎",
+        "砂玻陶",
+        "stonepaste",
+        "fritware"
+      ]
+    },
+    {
+      "id": "5418",
+      "name": "青花山水鹿纹金属装口陶瓶",
+      "source": "A",
+      "category": "2",
+      "featured": false,
+      "facts": "伊朗，萨法维王朝 · 17世纪后半叶",
+      "material": "石英陶胎，透明釉下蓝黑彩，金属配件",
+      "credit": [
+        "The Hossein Afshar Collection"
+      ],
+      "note": "金属长颈以下，一圈圈细密的边饰收住瓶肩。腹部忽然开阔，鹿群散在山坡与草木之间。",
+      "photos": [
+        {
+          "file": "f5742c2789c2fa6fd4a2b7.webp",
+          "thumb": "95d0d24a71adea06ffdec6.webp",
+          "caption": "全貌",
+          "width": 480,
+          "height": 640
+        }
+      ],
+      "labels": [
+        {
+          "file": "6ac1dd15521b9c8d3560c3.webp",
+          "caption": "展签"
+        }
+      ],
+      "related": [
+        "5412",
+        "5386",
+        "5416"
+      ],
+      "aliases": [
+        "Bottle",
+        "萨非王朝",
+        "Safavid",
+        "石英胎",
+        "砂玻陶",
+        "stonepaste",
+        "fritware",
+        "blue and white"
+      ]
+    },
+    {
+      "id": "5420",
+      "name": "蓝红彩山水纹陶罐",
+      "source": "A",
+      "category": "2",
+      "featured": false,
+      "facts": "伊朗，萨法维王朝 · 17世纪",
+      "material": "石英陶胎，透明釉下多彩",
+      "credit": [
+        "The Hossein Afshar Collection"
+      ],
+      "note": "蓝色屋宇和远山之间插入一枚红色开光。与克尔曼瓶并看，同样的卷叶纹从细长的瓶腹移到矮罐上，几乎占满了肩与足之间的高度。",
+      "photos": [
+        {
+          "file": "90c6d4145b4bda135889c4.webp",
+          "thumb": "406ddef10441ae39ef97eb.webp",
+          "caption": "全貌",
+          "width": 480,
+          "height": 640
+        }
+      ],
+      "labels": [
+        {
+          "file": "4b09f3c7d42680ff9bcfbb.webp",
+          "caption": "展签"
+        }
+      ],
+      "related": [
+        "5416",
+        "5414",
+        "5399"
+      ],
+      "aliases": [
+        "Jar with Landscape",
+        "青花",
+        "萨非王朝",
+        "Safavid",
+        "石英胎",
+        "砂玻陶",
+        "stonepaste",
+        "fritware"
+      ]
+    },
+    {
+      "id": "5422",
+      "name": "青花、彩绘与单色釉小杯一组",
+      "source": "A",
+      "category": "2",
+      "featured": false,
+      "facts": "伊朗等地 · 13至17世纪",
+      "material": "石英陶胎，釉下彩、蓝釉等，部分或为瓷胎",
+      "credit": [
+        "The Hossein Afshar Collection"
+      ],
+      "note": "九只杯中，有的正面朝外，有的露出圈足。先看正中花瓣向四周放射的大杯，再找下排中央的卡尚小杯，几笔蓝彩便占满了杯心。",
+      "photos": [
+        {
+          "file": "ac2dc7902c660cb977455b.webp",
+          "thumb": "8cd50399ead7de2a770860.webp",
+          "caption": "九杯合观",
+          "width": 640,
+          "height": 480
+        }
+      ],
+      "labels": [
+        {
+          "file": "50740027ffcb8a45739ec2.webp",
+          "caption": "杯 · 中央花卉纹"
+        },
+        {
+          "file": "a809a5f277a36066f23806.webp",
+          "caption": "杯 · 几何花纹"
+        },
+        {
+          "file": "c3a7c7f6ba930768295a0e.webp",
+          "caption": "杯 · 卡尚蓝彩"
+        },
+        {
+          "file": "cd3a30de8ff5968ec6eefe.webp",
+          "caption": "杯 · 釉下多彩"
+        },
+        {
+          "file": "d0516c4202f428808b3b6b.webp",
+          "caption": "杯 · 花鸟蝴蝶纹"
+        },
+        {
+          "file": "a77816ec194ef485f7b967.webp",
+          "caption": "杯 · 帖木儿时期"
+        },
+        {
+          "file": "829a8a1662c641426a325b.webp",
+          "caption": "杯 · 蓝釉"
+        },
+        {
+          "file": "f9070eaa61e14f2f687318.webp",
+          "caption": "杯 · 内蓝外褐釉"
+        },
+        {
+          "file": "6de50ab2fe8b73b490b8ba.webp",
+          "caption": "伊朗与中国的青花 · 总说明"
+        }
+      ],
+      "related": [
+        "5384",
+        "5386",
+        "5410"
+      ],
+      "aliases": [
+        "卡尚",
+        "卡尚窑",
+        "Kashan",
+        "伊儿汗国",
+        "帖木儿",
+        "萨法维",
+        "青花杯",
+        "茶杯",
+        "石英胎",
+        "砂玻陶",
+        "stonepaste",
+        "fritware",
+        "blue and white"
+      ],
+      "reading": [
+        [
+          "一抹蓝色的几种来路",
+          "卡尚杯属13世纪伊儿汗国时期。几何纹和花卉纹杯还跨越帖木儿与萨法维两朝。内蓝外褐的一件尤其难定，展签兼列萨法维伊朗与清代中国两种可能，年代或在17世纪。"
+        ]
+      ]
+    },
+    {
+      "id": "5434",
+      "name": "彩釉拱龛形装饰砖三件",
+      "source": "A",
+      "category": "2",
+      "featured": false,
+      "facts": "伊朗，帖木儿王朝 · 14世纪末至15世纪",
+      "material": "石英陶胎，雕刻，施多色釉或绿松石釉",
+      "credit": [
+        "The Hossein Afshar Collection"
+      ],
+      "note": "三件都像小小的拱门，凹面向内收。想象这些小龛逐层错落相叠，便能看出穹顶或壁龛下方蜂窝状装饰的构成。",
+      "photos": [
+        {
+          "file": "e29146c4c690f89310e999.webp",
+          "thumb": "7274f8bc2b4ab447a88d1e.webp",
+          "caption": "全貌",
+          "width": 480,
+          "height": 640
+        },
+        {
+          "file": "723d8d1e959009a492509c.webp",
+          "thumb": "723d8d1e959009a492509c.webp",
+          "caption": "绿松石釉砖与器皿",
+          "width": 1280,
+          "height": 1707
+        }
+      ],
+      "labels": [
+        {
+          "file": "272fc9f58be384eb324e0f.webp",
+          "caption": "展签"
+        }
+      ],
+      "related": [
+        "5443",
+        "5436",
+        "5053"
+      ],
+      "aliases": [
+        "muqarnas",
+        "穆卡纳斯",
+        "钟乳拱",
+        "Timurid",
+        "石英胎",
+        "砂玻陶",
+        "stonepaste",
+        "fritware",
+        "孔雀蓝釉",
+        "turquoise"
+      ]
+    },
+    {
+      "id": "5436",
+      "name": "十角星彩釉砖",
+      "source": "A",
+      "category": "2",
+      "featured": false,
+      "facts": "伊朗，帖木儿王朝 · 15世纪",
+      "material": "石英陶胎，黑线蜡防分隔多色釉",
+      "credit": [
+        "The Hossein Afshar Collection"
+      ],
+      "note": "先沿外缘数出十个尖角，再往里看，白线折回，彼此穿插，围成更小的星花。黑色细线将相邻的釉色隔开。",
+      "photos": [
+        {
+          "file": "3f02e71caa55f43e6abedc.webp",
+          "thumb": "25d101c5281bfae7b8a414.webp",
+          "caption": "全貌",
+          "width": 480,
+          "height": 640
+        }
+      ],
+      "labels": [
+        {
+          "file": "4ee0b66e55518109e7f86e.webp",
+          "caption": "展签"
+        },
+        {
+          "file": "272fc9f58be384eb324e0f.webp",
+          "caption": "绿松石釉砖与器皿 · 总说明"
+        }
+      ],
+      "related": [
+        "5434",
+        "5443",
+        "5438"
+      ],
+      "aliases": [
+        "Star Tile",
+        "cuerda seca",
+        "干绳法",
+        "蜡防法",
+        "Timurid",
+        "石英胎",
+        "砂玻陶",
+        "stonepaste",
+        "fritware"
+      ]
+    },
+    {
+      "id": "5438",
+      "name": "所罗门宝座遗址蓝绿彩釉六角砖",
+      "source": "A",
+      "category": "2",
+      "featured": false,
+      "facts": "伊朗，伊儿汗国，塔赫特苏莱曼 · 约1270至1280年",
+      "material": "石英陶胎，模制，局部施蓝釉与绿松石釉",
+      "credit": [
+        "The Hossein Afshar Collection"
+      ],
+      "note": "六角砖上，深蓝的叶形纹嵌在一片绿松石色圆点中间。凸起的胎地没有施釉，暖色的筋络把每一小块釉面分开。",
+      "photos": [
+        {
+          "file": "21968ec34f0ffce4eaa4e8.webp",
+          "thumb": "d93223717fdb354bd77a19.webp",
+          "caption": "全貌",
+          "width": 480,
+          "height": 640
+        }
+      ],
+      "labels": [
+        {
+          "file": "02ccf6b2591fc3952cc1c0.webp",
+          "caption": "展签"
+        },
+        {
+          "file": "272fc9f58be384eb324e0f.webp",
+          "caption": "绿松石釉砖与器皿 · 总说明"
+        }
+      ],
+      "related": [
+        "4909",
+        "5119",
+        "5436"
+      ],
+      "aliases": [
+        "Takht-i Sulayman",
+        "阿八哈",
+        "伊尔汗国",
+        "Ilkhanid",
+        "石英胎",
+        "砂玻陶",
+        "stonepaste",
+        "fritware",
+        "孔雀蓝釉",
+        "turquoise"
+      ],
+      "reading": [
+        [
+          "同一座夏宫",
+          "展签把这块砖与伊儿汗阿八哈的夏宫相联系。和同址龙凤纹砖并看，一块靠模压和局部施釉构成连续纹样，另一块让龙凤、铭文与金彩挤在一道横长的画面里。"
+        ]
+      ]
+    },
+    {
+      "id": "5440",
+      "name": "绿松石釉黑彩放射花纹敞口碗",
+      "source": "A",
+      "category": "2",
+      "featured": false,
+      "facts": "伊朗，花剌子模王朝 · 12世纪末至13世纪初",
+      "material": "石英陶胎，绿松石釉下黑彩",
+      "credit": [
+        "The Hossein Afshar Collection"
+      ],
+      "note": "从碗心向外，一枝枝黑色花叶绕成圆环。靠近口沿的短线整齐排开，像给花纹添了一圈齿边。",
+      "photos": [
+        {
+          "file": "efe6424d3832bcca606d1d.webp",
+          "thumb": "6297f4feb8019fe7149727.webp",
+          "caption": "全貌",
+          "width": 480,
+          "height": 640
+        }
+      ],
+      "labels": [
+        {
+          "file": "283ea84cbbbf7b9572e1b0.webp",
+          "caption": "组合展签"
+        },
+        {
+          "file": "272fc9f58be384eb324e0f.webp",
+          "caption": "绿松石釉砖与器皿 · 总说明"
+        }
+      ],
+      "related": [
+        "5441",
+        "4893",
+        "5449"
+      ],
+      "aliases": [
+        "Khwarazmian",
+        "放射纹",
+        "石英胎",
+        "砂玻陶",
+        "stonepaste",
+        "fritware",
+        "孔雀蓝釉",
+        "turquoise"
+      ]
+    },
+    {
+      "id": "5441",
+      "name": "绿松石釉黑彩放射花纹直壁碗",
+      "source": "A",
+      "category": "2",
+      "featured": false,
+      "facts": "伊朗，花剌子模王朝 · 12世纪末至13世纪初",
+      "material": "石英陶胎，绿松石釉下黑彩",
+      "credit": [
+        "The Hossein Afshar Collection"
+      ],
+      "note": "同一圈黑色卷叶用在两种碗形上。展签指出，直壁一式取法金属器，外撇的一式从上方就能看清口沿纹带。",
+      "photos": [
+        {
+          "file": "3b7d5667bcd4edf433bd61.webp",
+          "thumb": "9d753a25e5def7f0560d5c.webp",
+          "caption": "全貌",
+          "width": 480,
+          "height": 640
+        }
+      ],
+      "labels": [
+        {
+          "file": "283ea84cbbbf7b9572e1b0.webp",
+          "caption": "组合展签"
+        }
+      ],
+      "related": [
+        "5440",
+        "5447",
+        "5450"
+      ],
+      "aliases": [
+        "Khwarazmian",
+        "放射纹",
+        "石英胎",
+        "砂玻陶",
+        "stonepaste",
+        "fritware",
+        "孔雀蓝釉",
+        "turquoise"
+      ]
+    },
+    {
+      "id": "5443",
+      "name": "几何开光雕花彩釉砖残件",
+      "source": "A",
+      "category": "2",
+      "featured": false,
+      "facts": "伊朗，帖木儿王朝 · 14至15世纪",
+      "material": "石英陶胎，雕刻、施多色釉",
+      "credit": [
+        "The Hossein Afshar Collection"
+      ],
+      "note": "浅色宽带几次折转，把砖面分成大小不同的多边形。绿松石色的卷叶雕得很深，凹下去的地方几乎成了黑线。",
+      "photos": [
+        {
+          "file": "59a8a0655b11328953f793.webp",
+          "thumb": "b02b3d5f43f89429357348.webp",
+          "caption": "全貌",
+          "width": 640,
+          "height": 480
+        }
+      ],
+      "labels": [
+        {
+          "file": "d4b19a12c9571967c9977b.webp",
+          "caption": "展签"
+        }
+      ],
+      "related": [
+        "5434",
+        "5436",
+        "5234"
+      ],
+      "aliases": [
+        "Timurid",
+        "石英胎",
+        "砂玻陶",
+        "stonepaste",
+        "fritware"
+      ]
+    },
+    {
+      "id": "5445",
+      "name": "绿松石釉黑彩铭文小器（或为墨水罐）",
+      "source": "A",
+      "category": "2",
+      "featured": false,
+      "facts": "伊朗，伊儿汗国 · 13世纪",
+      "material": "石英陶胎，绿松石釉下黑彩",
+      "credit": [
+        "The Hossein Afshar Collection"
+      ],
+      "note": "小口向下迅速放宽，底部收得很低。器腹一圈长短相间的笔画已很难辨读，墨水罐的判断主要来自器形。",
+      "photos": [
+        {
+          "file": "7897bd3ff5be62aaf282ff.webp",
+          "thumb": "782fcb61adf7dd220195c8.webp",
+          "caption": "全貌",
+          "width": 480,
+          "height": 640
+        }
+      ],
+      "labels": [
+        {
+          "file": "bc0f8e5d1339bdb000fadd.webp",
+          "caption": "展签"
+        }
+      ],
+      "related": [
+        "5113",
+        "4981",
+        "5447"
+      ],
+      "aliases": [
+        "Inkwell",
+        "墨盒",
+        "伊尔汗国",
+        "Ilkhanid",
+        "石英胎",
+        "砂玻陶",
+        "stonepaste",
+        "fritware",
+        "孔雀蓝釉",
+        "turquoise"
+      ]
+    },
+    {
+      "id": "5447",
+      "name": "绿松石釉蓝黑彩放射带纹陶碗",
+      "source": "A",
+      "category": "2",
+      "featured": false,
+      "facts": "伊朗，伊儿汗国 · 13世纪",
+      "material": "石英陶胎，绿松石釉下蓝黑彩",
+      "credit": [
+        "The Hossein Afshar Collection"
+      ],
+      "note": "四道深色宽带从碗心伸向口沿，间隔处填入卷枝。宽带中反复出现的阿拉伯文字，展签试释为「赞颂」。",
+      "photos": [
+        {
+          "file": "2c68e8845a14ead089d24a.webp",
+          "thumb": "b8c744cc1acd2d9e3811af.webp",
+          "caption": "全貌",
+          "width": 480,
+          "height": 640
+        }
+      ],
+      "labels": [
+        {
+          "file": "295529cda615eaa0952ceb.webp",
+          "caption": "展签"
+        }
+      ],
+      "related": [
+        "5445",
+        "5440",
+        "5449"
+      ],
+      "aliases": [
+        "Bowl with Radiating Bands",
+        "伊尔汗国",
+        "Ilkhanid",
+        "石英胎",
+        "砂玻陶",
+        "stonepaste",
+        "fritware",
+        "孔雀蓝釉",
+        "turquoise"
+      ]
+    },
+    {
+      "id": "5449",
+      "name": "绿松石釉黑彩五瓣花纹陶碗",
+      "source": "A",
+      "category": "2",
+      "featured": false,
+      "facts": "伊朗，帖木儿王朝 · 15世纪后半叶",
+      "material": "石英陶胎，绿松石釉下黑彩",
+      "credit": [
+        "The Hossein Afshar Collection"
+      ],
+      "note": "五瓣花形占满碗心与内壁，每瓣里再添一朵花。和透明釉的一件对照，莲花与卷草依旧清晰，整片白地却变成了蓝绿色。",
+      "photos": [
+        {
+          "file": "629c31a655cd195290f2d0.webp",
+          "thumb": "b03e168fa1008f00939dbe.webp",
+          "caption": "全貌",
+          "width": 480,
+          "height": 640
+        },
+        {
+          "file": "a5add2335013a506052f4d.webp",
+          "thumb": "a5add2335013a506052f4d.webp",
+          "caption": "两种釉色与泼彩盘",
+          "width": 1707,
+          "height": 1280
+        }
+      ],
+      "labels": [
+        {
+          "file": "9e6f02f51783589059dd6c.webp",
+          "caption": "组合展签"
+        },
+        {
+          "file": "272fc9f58be384eb324e0f.webp",
+          "caption": "绿松石釉砖与器皿 · 总说明"
+        }
+      ],
+      "related": [
+        "5450",
+        "5440",
+        "5452"
+      ],
+      "aliases": [
+        "磁州窑",
+        "Cizhou",
+        "Timurid",
+        "石英胎",
+        "砂玻陶",
+        "stonepaste",
+        "fritware",
+        "孔雀蓝釉",
+        "turquoise"
+      ],
+      "reading": [
+        [
+          "颜色从哪里来",
+          "两件都用黑彩画花。透明釉里加入铜，烧后便呈绿松石色。展签将花瓣分区和莲花卷草联系到元明瓷器，又把釉下黑彩的传统追溯至12世纪的伊朗。"
+        ]
+      ]
+    },
+    {
+      "id": "5450",
+      "name": "透明釉黑彩五瓣花纹陶碗",
+      "source": "A",
+      "category": "2",
+      "featured": false,
+      "facts": "伊朗，帖木儿王朝 · 15世纪后半叶",
+      "material": "石英陶胎，透明釉下黑彩",
+      "credit": [
+        "The Hossein Afshar Collection"
+      ],
+      "note": "少了绿松石色的覆盖，可以细看花瓣边的细密卷线。五处小花围着中央圆心，瓣与瓣之间的空隙也填满了纹样。",
+      "photos": [
+        {
+          "file": "fd29cc39c4a309e5692c50.webp",
+          "thumb": "58468e01e4eeda5cda1b6c.webp",
+          "caption": "全貌",
+          "width": 480,
+          "height": 640
+        }
+      ],
+      "labels": [
+        {
+          "file": "9e6f02f51783589059dd6c.webp",
+          "caption": "组合展签"
+        }
+      ],
+      "related": [
+        "5449",
+        "5380",
+        "5441"
+      ],
+      "aliases": [
+        "磁州窑",
+        "Cizhou",
+        "Timurid",
+        "石英胎",
+        "砂玻陶",
+        "stonepaste",
+        "fritware"
+      ]
+    },
+    {
+      "id": "5452",
+      "name": "绿松石釉泼黑彩陶盘",
+      "source": "A",
+      "category": "2",
+      "featured": false,
+      "facts": "伊朗，萨法维王朝 · 17世纪",
+      "material": "石英陶胎，绿松石釉下泼黑彩",
+      "credit": [
+        "The Hossein Afshar Collection"
+      ],
+      "note": "黑斑有的聚成大片，有的细如针尖。与两侧分瓣画花的碗放在一起，同样的绿松石色在这里没有线条划定的边界。",
+      "photos": [
+        {
+          "file": "024ff4d4ebbe20b23ee382.webp",
+          "thumb": "1864c87e66c56b0429c06c.webp",
+          "caption": "全貌",
+          "width": 480,
+          "height": 640
+        }
+      ],
+      "labels": [
+        {
+          "file": "c9e730189f999c83d4b0e2.webp",
+          "caption": "展签"
+        },
+        {
+          "file": "272fc9f58be384eb324e0f.webp",
+          "caption": "绿松石釉砖与器皿 · 总说明"
+        }
+      ],
+      "related": [
+        "5449",
+        "5450",
+        "4893"
+      ],
+      "aliases": [
+        "泼彩盘",
+        "萨非王朝",
+        "Safavid",
+        "石英胎",
+        "砂玻陶",
+        "stonepaste",
+        "fritware",
+        "孔雀蓝釉",
+        "turquoise"
+      ]
+    },
+    {
+      "id": "5458",
+      "name": "衔珠鸟纹鎏金银盘",
+      "source": "A",
+      "category": "3",
+      "featured": false,
+      "facts": "伊朗，萨珊王朝 · 5至7世纪",
+      "material": "银，鎏金",
+      "credit": [
+        "The Hossein Afshar Collection"
+      ],
+      "note": "圆盘中心只刻一只侧身的鸟。顺着喙尖看，有一圈垂下的饰物。展签依据鸟喙所衔的三珠项圈，推测它可能是波斯神话中的神鸟 Chamrosh。",
+      "photos": [
+        {
+          "file": "192a7af25d7f9578eef1b0.webp",
+          "thumb": "31b98708f75584a552de04.webp",
+          "caption": "全貌",
+          "width": 480,
+          "height": 640
+        }
+      ],
+      "labels": [
+        {
+          "file": "6b0983d52d81978bb641d5.webp",
+          "caption": "组合展签 · 参见衔珠鸟纹说明"
+        }
+      ],
+      "related": [
+        "5460",
+        "4903",
+        "5459"
+      ],
+      "aliases": [
+        "Chamrosh",
+        "Dish",
+        "Sasanian",
+        "Sassanian"
+      ]
+    },
+    {
+      "id": "5459",
+      "name": "高足曲柄鎏金银执壶",
+      "source": "A",
+      "category": "3",
+      "featured": false,
+      "facts": "伊朗，阿拔斯王朝 · 8世纪",
+      "material": "银，鎏金",
+      "credit": [
+        "The Hossein Afshar Collection"
+      ],
+      "note": "长柄从口沿高高拱起，沿卵形壶腹向下回折，与另一侧前伸的壶嘴相对。这样的酒宴用壶从萨珊晚期一直流行到伊斯兰早期。",
+      "photos": [
+        {
+          "file": "d4062cefbb77d4ce9b745d.webp",
+          "thumb": "f327972751672969b42a77.webp",
+          "caption": "全貌",
+          "width": 480,
+          "height": 640
+        },
+        {
+          "file": "b6e7e222e8fa4338a6e29c.webp",
+          "thumb": "b6e7e222e8fa4338a6e29c.webp",
+          "caption": "萨珊与阿拔斯银器",
+          "width": 1702,
+          "height": 1276
+        }
+      ],
+      "labels": [
+        {
+          "file": "6b0983d52d81978bb641d5.webp",
+          "caption": "组合展签 · 银执壶"
+        }
+      ],
+      "related": [
+        "5460",
+        "5458",
+        "4905",
+        "4903"
+      ],
+      "aliases": [
+        "Abbasid",
+        "Ewer",
+        "bazm"
+      ]
+    },
+    {
+      "id": "5460",
+      "name": "多瓣舟形鎏金银碗",
+      "source": "A",
+      "category": "3",
+      "featured": false,
+      "facts": "伊朗，萨珊王朝 · 6至7世纪",
+      "material": "银，鎏金",
+      "credit": [
+        "The Hossein Afshar Collection"
+      ],
+      "note": "沿着碗口看，两端伸长如舟，中段一瓣一瓣向外鼓起，金色弧带也跟着起伏。展签推测这类近东舟形器可能用作酒杯。",
+      "photos": [
+        {
+          "file": "c59352b9177dc923d799fa.webp",
+          "thumb": "65362d16b66e507b7ecbbd.webp",
+          "caption": "全貌",
+          "width": 640,
+          "height": 480
+        }
+      ],
+      "labels": [
+        {
+          "file": "6b0983d52d81978bb641d5.webp",
+          "caption": "组合展签 · 参见舟形器说明"
+        }
+      ],
+      "related": [
+        "5458",
+        "5459",
+        "4903"
+      ],
+      "aliases": [
+        "舟形杯",
+        "polylobed boat",
+        "Sasanian",
+        "Sassanian"
+      ]
+    },
+    {
+      "id": "5464",
+      "name": "云带卷叶纹波斯诗铭铜盆",
+      "source": "A",
+      "category": "3",
+      "featured": false,
+      "facts": "伊朗，萨法维王朝 · 17世纪",
+      "material": "铜，铸造、錾刻、填黑",
+      "credit": [
+        "The Hossein Afshar Collection"
+      ],
+      "note": "口沿下的波斯诗环绕一周，腹部的卷叶和云带却向下垂落。诗先祝主人忘却烦忧，末了转向席上的客人，叮咛他别忘了向主人道谢。",
+      "photos": [
+        {
+          "file": "db9ac35047fb95a84915b1.webp",
+          "thumb": "1ad6cde432c07f82709afa.webp",
+          "caption": "全貌",
+          "width": 640,
+          "height": 480
+        },
+        {
+          "file": "c15e6522240dc7cec01431.webp",
+          "thumb": "c15e6522240dc7cec01431.webp",
+          "caption": "颈部诗铭与垂饰",
+          "width": 1702,
+          "height": 1276
+        },
+        {
+          "file": "dba51a5eedd630a7ff98f4.webp",
+          "thumb": "dba51a5eedd630a7ff98f4.webp",
+          "caption": "另一面诗铭",
+          "width": 1707,
+          "height": 1280
+        },
+        {
+          "file": "ee08b467847cbdb1eb4499.webp",
+          "thumb": "ee08b467847cbdb1eb4499.webp",
+          "caption": "口沿与腹部纹饰",
+          "width": 1702,
+          "height": 1276
+        },
+        {
+          "file": "35e4ce7e965eae71580ed6.webp",
+          "thumb": "35e4ce7e965eae71580ed6.webp",
+          "caption": "两件铜盆并观",
+          "width": 1702,
+          "height": 1276
+        }
+      ],
+      "labels": [
+        {
+          "file": "99efde87a4d65301832843.webp",
+          "caption": "展签"
+        }
+      ],
+      "related": [
+        "5468",
+        "5091",
+        "5374"
+      ],
+      "aliases": [
+        "Basin",
+        "Muhamad bin Jubayr al-Hasani al-Madani",
+        "萨非王朝",
+        "Safavid"
+      ],
+      "reading": [
+        [
+          "一桌人的诗",
+          "把太阳想作苍天掷出的骰子，是诗里最奇特的比喻。只要天空还在抛掷这枚骰子，诗人便祝愿主人从盆中尝到的一切都有益安康。口沿上另刻物主姓名。"
+        ]
+      ]
+    },
+    {
+      "id": "5468",
+      "name": "物主铭镀锡铜盆",
+      "source": "A",
+      "category": "3",
+      "featured": false,
+      "facts": "伊朗，萨法维王朝 · 约1500年",
+      "material": "铜，镀锡、铸造、錾刻、填黑",
+      "credit": [
+        "The Hossein Afshar Collection"
+      ],
+      "note": "两排花形开光上下错开，细长的尖端几乎相接。颈部的波斯诗把眼前的盆与天穹相比，祈求神恩永不枯竭。一处开光内还刻有物主名。",
+      "photos": [
+        {
+          "file": "55144ce30dfbcf60a48e2e.webp",
+          "thumb": "11d13719e82775a63526d1.webp",
+          "caption": "全貌",
+          "width": 640,
+          "height": 480
+        }
+      ],
+      "labels": [
+        {
+          "file": "c6599d8657977c02c98ff0.webp",
+          "caption": "展签"
+        }
+      ],
+      "related": [
+        "5464",
+        "5075",
+        "5091"
+      ],
+      "aliases": [
+        "Qazvini",
+        "Basin",
+        "Sultan Ali",
+        "萨非王朝",
+        "Safavid"
+      ]
+    },
+    {
+      "id": "5472",
+      "name": "伊斯兰历855年嵌银青铜饮壶",
+      "source": "A",
+      "category": "3",
+      "featured": false,
+      "facts": "阿富汗，帖木儿王朝，可能出自赫拉特 · 1451至1452年",
+      "material": "青铜，铸造、刻划、嵌银、填黑",
+      "credit": [
+        "The Hossein Afshar Collection"
+      ],
+      "note": "壶柄弯成一个瘦长的弧，上端的兽首紧贴口沿。颈上的大字清晰疏朗，壶腹的几道铭文则挤在稠密的花叶之间。",
+      "photos": [
+        {
+          "file": "db86befd5c362041803f6d.webp",
+          "thumb": "97dbcb57f231cb00c284e0.webp",
+          "caption": "全貌",
+          "width": 480,
+          "height": 640
+        },
+        {
+          "file": "5bbbc39f3f0c7295303829.webp",
+          "thumb": "5bbbc39f3f0c7295303829.webp",
+          "caption": "三件饮器 · 左前方为纪年器",
+          "width": 1702,
+          "height": 1276
+        }
+      ],
+      "labels": [
+        {
+          "file": "6762eb72654351b0002a07.webp",
+          "caption": "组合展签"
+        }
+      ],
+      "related": [
+        "5473",
+        "5474",
+        "5113",
+        "5242"
+      ],
+      "aliases": [
+        "Mashraba",
+        "Herat",
+        "AH 855",
+        "青铜壶",
+        "赫拉特",
+        "Timurid"
+      ],
+      "reading": [
+        [
+          "可以定年的饮器",
+          "三件同形器中，这一件有伊斯兰历855年的纪年。年代可以确定到相应的公历年份，制作地点则只推定为赫拉特。"
+        ],
+        [
+          "怎样使用",
+          "展签称此类器物为 mashraba，宴席上用来直接饮酒。顺着外撇的口沿看一圈，便能察觉它与另有长流的注酒壶之间的差别。"
+        ]
+      ]
+    },
+    {
+      "id": "5473",
+      "name": "穹顶盖嵌金银黄铜饮壶",
+      "source": "A",
+      "category": "3",
+      "featured": false,
+      "facts": "阿富汗，帖木儿王朝，可能出自赫拉特 · 15世纪末至16世纪初",
+      "material": "黄铜，铸造、车削、錾刻、嵌金银、填黑",
+      "credit": [
+        "The Hossein Afshar Collection"
+      ],
+      "note": "壶盖微微隆起，顶端立一枚瓜棱小钮，细密的花叶从盖面延续到颈腹。按展签所述，同类饮器能保留原配穹顶盖的十分少见。",
+      "photos": [
+        {
+          "file": "ccae4b00f087df3542ddb4.webp",
+          "thumb": "2e62928f854ae8813df7a2.webp",
+          "caption": "全貌",
+          "width": 480,
+          "height": 640
+        }
+      ],
+      "labels": [
+        {
+          "file": "6762eb72654351b0002a07.webp",
+          "caption": "组合展签"
+        }
+      ],
+      "related": [
+        "5472",
+        "5474",
+        "5075"
+      ],
+      "aliases": [
+        "Mashraba",
+        "Herat",
+        "原盖",
+        "赫拉特",
+        "Timurid"
+      ]
+    },
+    {
+      "id": "5474",
+      "name": "哈菲兹诗铭嵌金银黄铜饮壶",
+      "source": "A",
+      "category": "3",
+      "featured": false,
+      "facts": "阿富汗，帖木儿王朝，可能出自赫拉特 · 15世纪末至16世纪初",
+      "material": "黄铜，铸造、车削、錾刻、嵌金银、填黑",
+      "credit": [
+        "The Hossein Afshar Collection"
+      ],
+      "note": "远看，壶身像罩着一层金色细网。走近才看得出，花纹间穿插着两种文字，波斯语写酒，阿拉伯语颂神。",
+      "photos": [
+        {
+          "file": "3bfaa6eadafd549e4fc37a.webp",
+          "thumb": "870ae59e62351f29277fff.webp",
+          "caption": "全貌",
+          "width": 480,
+          "height": 640
+        }
+      ],
+      "labels": [
+        {
+          "file": "6762eb72654351b0002a07.webp",
+          "caption": "组合展签"
+        }
+      ],
+      "related": [
+        "5472",
+        "5473",
+        "5374"
+      ],
+      "aliases": [
+        "Mashraba",
+        "Herat",
+        "Hafiz",
+        "Hafez",
+        "哈菲斯",
+        "赫拉特",
+        "Timurid"
+      ],
+      "reading": [
+        [
+          "同一壶上的两种声音",
+          "哈菲兹诗里的饮者求一杯足以使人倾倒的酒，好暂时忘记世间的纷扰。相邻的阿拉伯文却把荣耀、力量与胜利归于真主。展签指出，这样的并置在帖木儿时期的饮壶上并不罕见。"
+        ]
+      ]
     }
   ],
   "bibliography": {
@@ -7818,7 +10069,9 @@
       "4909",
       "5119",
       "4953",
-      "5170"
+      "5170",
+      "5395",
+      "5399"
     ],
     "3": [
       "5242",
@@ -7830,7 +10083,9 @@
       "5113",
       "5246",
       "5031",
-      "4869"
+      "4869",
+      "5472",
+      "5473"
     ],
     "4": [
       "5059",
