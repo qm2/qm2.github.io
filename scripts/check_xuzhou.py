@@ -26,7 +26,8 @@ archive=json.loads((base/'data/archived-neighbors.json').read_text())
 assert {w['id'] for w in archive}=={'n01','n02'}
 assert all(not (base/w['id']/'index.html').exists() for w in archive)
 assert '1049' in ws['x26']['detail_photos'] and '木座' in ws['x25']['record_note']
-assert len(d['features'])==8
+from xuzhou_selection import PICKS
+assert len(PICKS)==8 and set(PICKS)<=set(ws)
 for w in ws.values():
  assert w['visit_date'] is None and len(w['notes'])>=2
  assert w['evidence']['independent_full_resolution_label_review']
@@ -41,7 +42,7 @@ for n,p in original_inventory.items():
 html=(base/'index.html').read_text();assert html.count('class="xz-card"')==28 and html.count('class="xz-feature"')==8
 assert 'neighbors' not in html and '邻展' not in html
 assert 'xuzhou/' in (ROOT/'museum-notes/index.html').read_text()
-print('PASS Xuzhou: 28 collection identities, 2 unpublished archived records, 115 SHA-256 originals, 230 uncropped derivatives, labels, source IDs, 8 readings, 29 collection pages.')
+print('PASS Xuzhou: 28 collection identities, 2 unpublished archived records, 115 SHA-256 originals, 230 uncropped derivatives, labels, source IDs, 8 selections, 29 collection pages.')
 x22=ws['x22'];x22_html=(base/'x22/index.html').read_text()
 assert x22['main_photo']=='x22-revisit-full' and x22['label_photo']=='1029'
 assert {'1027','1028'}<=set(x22['detail_photos'])
