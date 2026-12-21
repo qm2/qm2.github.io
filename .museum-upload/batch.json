@@ -1,115 +1,593 @@
 {
   "mode": "publish",
-  "batch_id": "c77c083b914a4cb38a97da270ff2072f",
+  "batch_id": "b8bd7c32115845dd8d6efaf836e37834",
   "images": [
     {
-      "key": "museum-notes/xuzhou/details/20261220/view-01-480.webp",
-      "size": 67506,
-      "sha256": "b12f20054c263f6e5cc60826b7eafc9e62eaabf7b7a88cea3d685157a1b09e17",
+      "key": "museum-notes/jain-art/images/work-c43edecf7374dd.webp",
+      "size": 450910,
+      "sha256": "c43edecf7374dd46e54d650fb353d5bcf85e05bc0b0ffe864b77881de0adb76f",
       "content_type": "image/webp"
     },
     {
-      "key": "museum-notes/xuzhou/details/20261220/view-01-1280.webp",
-      "size": 300010,
-      "sha256": "9532a60636b9730bc45041149d1868b8e35ac925ac35c4dd0f9e92cb97da259f",
+      "key": "museum-notes/jain-art/images/label-24a8883e73aa8f.webp",
+      "size": 101880,
+      "sha256": "24a8883e73aa8f3d0251f6010aa7ca296453bfe394afe739173bf48d07cb6a6a",
       "content_type": "image/webp"
     },
     {
-      "key": "museum-notes/xuzhou/details/20261220/view-02-1280.webp",
-      "size": 392990,
-      "sha256": "0e5b86007494b5d40b772c6b1050b87f79b7c599470f9a6cb259df7a01022ce9",
+      "key": "museum-notes/jain-art/images/work-2bd30fb1a1cebe.webp",
+      "size": 356166,
+      "sha256": "2bd30fb1a1cebe4915bbdf48507e711e91e381ce4e48a1a5af605c99f8321748",
       "content_type": "image/webp"
     },
     {
-      "key": "museum-notes/xuzhou/details/20261220/view-03-1280.webp",
-      "size": 274526,
-      "sha256": "48f5a9a2b0e1e7a2ca3b45fffa5589a9a5eac71467af85987fed467b6c5c40f9",
+      "key": "museum-notes/jain-art/images/label-7b17157e9b3771.webp",
+      "size": 276632,
+      "sha256": "7b17157e9b3771d8beb7ea3219b6fc572a0fca33d08d52f8abdb63c463ca7954",
       "content_type": "image/webp"
     },
     {
-      "key": "museum-notes/xuzhou/details/20261220/view-04-1280.webp",
-      "size": 215972,
-      "sha256": "8248cc7d6e58a1e6e53d3079d62a7e840feef5894b8d8f7c7650b2f42d5ccfbb",
+      "key": "museum-notes/jain-art/images/work-e8b9e29a47eaae.webp",
+      "size": 406108,
+      "sha256": "e8b9e29a47eaaec2937ccae35feacf22001ef740931259bbe875b02a3938e520",
       "content_type": "image/webp"
     },
     {
-      "key": "museum-notes/xuzhou/details/20261220/view-05-480.webp",
-      "size": 61730,
-      "sha256": "a7a30890bf7a26dc919f04b797869370f9684cba652e0e80542f5ffc7434d702",
+      "key": "museum-notes/jain-art/images/label-d87d2d13d1a5ff.webp",
+      "size": 230182,
+      "sha256": "d87d2d13d1a5ff0cd88f3ec259eba5de62661c112576b23da9f6883ac928a4a4",
       "content_type": "image/webp"
     },
     {
-      "key": "museum-notes/xuzhou/details/20261220/view-05-1280.webp",
-      "size": 313176,
-      "sha256": "a66fda831e63849c579b4785e79644cd350ab4d9c077cf78c42a132a6528b1d7",
+      "key": "museum-notes/jain-art/images/work-b850db07f33b00.webp",
+      "size": 74748,
+      "sha256": "b850db07f33b007942174d23e95d2b444be212e4c16235efc4398f7225db1a83",
       "content_type": "image/webp"
     },
     {
-      "key": "museum-notes/xuzhou/details/20261220/view-06-1280.webp",
-      "size": 276766,
-      "sha256": "924d77e0e960a4ca4764c4842dd01fef80dcf5ec8344227d8b555d615e40e5bd",
+      "key": "museum-notes/jain-art/images/label-14d240a16946b1.webp",
+      "size": 211538,
+      "sha256": "14d240a16946b13a9525744ec273558dc40cddc457d40ed858dbe6717a914808",
       "content_type": "image/webp"
     },
     {
-      "key": "museum-notes/xuzhou/details/20261220/view-07-1280.webp",
-      "size": 283948,
-      "sha256": "a4a238357fd4c6ad534b2ab298c4570309ef7b2d2a5b662fef249f36123d1fae",
+      "key": "museum-notes/jain-art/images/work-a1b08f26683529.webp",
+      "size": 197048,
+      "sha256": "a1b08f26683529bcc4653203fa04c81904207ae6b4929e178a1cf3dd407b1dfa",
       "content_type": "image/webp"
     },
     {
-      "key": "museum-notes/xuzhou/details/20261220/view-08-480.webp",
-      "size": 80336,
-      "sha256": "b60cbc6305874b5d439410a4c7fd4e3b6a7d424748f602df7a5a8c8116e35f9a",
+      "key": "museum-notes/jain-art/images/label-4273dfcf0b173c.webp",
+      "size": 175702,
+      "sha256": "4273dfcf0b173cf805a2ca5143ce9d6538cffb9e472efbab4620ae36d24edbf8",
       "content_type": "image/webp"
     },
     {
-      "key": "museum-notes/xuzhou/details/20261220/view-08-1280.webp",
-      "size": 271920,
-      "sha256": "04d48e6883e81a953a17fe5449405214a61ecca549c39be6ca9f535f4358f146",
+      "key": "museum-notes/jain-art/images/work-b63ccb8bc8927f.webp",
+      "size": 133264,
+      "sha256": "b63ccb8bc8927f1a595a180a62afbc6879da95b1a1828787dc0d14e6b499f365",
       "content_type": "image/webp"
     },
     {
-      "key": "museum-notes/xuzhou/details/20261220/view-09-1280.webp",
-      "size": 375384,
-      "sha256": "b1c192a51e2f57eb9de70929c6af5110bd32ba9997b4b6d823c0ada5854940d7",
+      "key": "museum-notes/jain-art/images/label-0a1d788eafcae8.webp",
+      "size": 209172,
+      "sha256": "0a1d788eafcae81ffe2c55f42596d45e4d7b99efe3878e8fb08404e4a9426407",
       "content_type": "image/webp"
     },
     {
-      "key": "museum-notes/xuzhou/details/20261220/view-10-480.webp",
-      "size": 53442,
-      "sha256": "6e44ea6b479cd9019e06135bd9c7f8ac7a25ab41eb4a1c7787c776c2cf35fbbd",
+      "key": "museum-notes/jain-art/images/work-a57e33d6689300.webp",
+      "size": 180392,
+      "sha256": "a57e33d6689300672739856dbbcf1258cc0f3072b279a305fbc67755a27f922e",
       "content_type": "image/webp"
     },
     {
-      "key": "museum-notes/xuzhou/details/20261220/view-10-1280.webp",
-      "size": 185242,
-      "sha256": "affb91a8c5e4f18c9a1b71705f518e2e8f8dcbc23c5e17174eece15185f316a5",
+      "key": "museum-notes/jain-art/images/label-1f88514614c7c2.webp",
+      "size": 252536,
+      "sha256": "1f88514614c7c2f5290abdb5db42baecbb5edb4f1ab6cc1e6ab1e8810455d1ea",
       "content_type": "image/webp"
     },
     {
-      "key": "museum-notes/xuzhou/details/20261220/view-11-1280.webp",
-      "size": 230546,
-      "sha256": "05656bc0bb788dd2c42eb208c41d6b287589aeef5bacc007d0547d9ef42a2bba",
+      "key": "museum-notes/jain-art/images/work-000a68b014c2a0.webp",
+      "size": 163674,
+      "sha256": "000a68b014c2a0010de2b79107885d52bfcc9464d4605635cfec92464524c8dc",
       "content_type": "image/webp"
     },
     {
-      "key": "museum-notes/xuzhou/details/20261220/view-12-1280.webp",
-      "size": 197820,
-      "sha256": "251879b48fcbc69fba736927724d450ee8e00cf0614c5dc10372944c0b1b8b3e",
+      "key": "museum-notes/jain-art/images/label-e043d2bbc592e7.webp",
+      "size": 237470,
+      "sha256": "e043d2bbc592e760421e1a387457194fc8637e4001d2af175d74ca3d16ab819e",
+      "content_type": "image/webp"
+    },
+    {
+      "key": "museum-notes/jain-art/images/work-6d8dfe08f3eb67.webp",
+      "size": 272310,
+      "sha256": "6d8dfe08f3eb679e24decc4cb3ef0f3e353784fd17542485a09ecc7f01255c79",
+      "content_type": "image/webp"
+    },
+    {
+      "key": "museum-notes/jain-art/images/label-45fe1d0e199370.webp",
+      "size": 155894,
+      "sha256": "45fe1d0e199370ed7ad3b7d76e5e7f95a81152a3b3f6dcadc4679ae63c98b7c6",
+      "content_type": "image/webp"
+    },
+    {
+      "key": "museum-notes/jain-art/images/work-ab08ddb2cddbe2.webp",
+      "size": 201186,
+      "sha256": "ab08ddb2cddbe255a1f6b79f08c2853088f0b8437b7eadcc98e66ac76908db29",
+      "content_type": "image/webp"
+    },
+    {
+      "key": "museum-notes/jain-art/images/label-5ecbaa337d4709.webp",
+      "size": 188902,
+      "sha256": "5ecbaa337d4709142826fc3cd5d10e697c714a42837fad4540ad683781e3ceac",
+      "content_type": "image/webp"
+    },
+    {
+      "key": "museum-notes/jain-art/images/work-734a11168de026.webp",
+      "size": 219106,
+      "sha256": "734a11168de026b84224fdd9fa1f29a6033b4cd601ec263265665c747a90f7b9",
+      "content_type": "image/webp"
+    },
+    {
+      "key": "museum-notes/jain-art/images/label-1da5fa6b35b00b.webp",
+      "size": 280912,
+      "sha256": "1da5fa6b35b00ba5a09685ce1446a280059c101e366db9af9de6e49af100ffab",
+      "content_type": "image/webp"
+    },
+    {
+      "key": "museum-notes/jain-art/images/work-f776e991d78660.webp",
+      "size": 145836,
+      "sha256": "f776e991d78660bcb15cd5bddb855844acd15b92e822f1b9d3dea22df79667d0",
+      "content_type": "image/webp"
+    },
+    {
+      "key": "museum-notes/jain-art/images/label-c6dcf0cc9f7681.webp",
+      "size": 127344,
+      "sha256": "c6dcf0cc9f7681205ee8779c400a808fbfe2520aed71abfa32e13e500605077a",
+      "content_type": "image/webp"
+    },
+    {
+      "key": "museum-notes/jain-art/images/work-95e8fb5b595464.webp",
+      "size": 215768,
+      "sha256": "95e8fb5b595464ba58fab22c5ab8f284ea7e299d141b65d7e2e496e5314027e1",
+      "content_type": "image/webp"
+    },
+    {
+      "key": "museum-notes/jain-art/images/label-72f115fe23e4ed.webp",
+      "size": 300244,
+      "sha256": "72f115fe23e4ed4cb62437491553652d88e4979588a404537af72f2626c3bcc3",
+      "content_type": "image/webp"
+    },
+    {
+      "key": "museum-notes/jain-art/images/work-e01456e8dc4592.webp",
+      "size": 171850,
+      "sha256": "e01456e8dc45924d557a20e9cab8e39c4de3d10e51c47dcf829ec86e8e35c727",
+      "content_type": "image/webp"
+    },
+    {
+      "key": "museum-notes/jain-art/images/label-f2af527de9350c.webp",
+      "size": 241176,
+      "sha256": "f2af527de9350c6220f7a5a9e78c719248ac27ca46b45d86379513dd492be577",
+      "content_type": "image/webp"
+    },
+    {
+      "key": "museum-notes/jain-art/images/work-66962eb611babb.webp",
+      "size": 249498,
+      "sha256": "66962eb611babbaa1ce8cacd8ef4d1474aeb30b93574d9e710bcdf3b4efab739",
+      "content_type": "image/webp"
+    },
+    {
+      "key": "museum-notes/jain-art/images/label-ff16d73be60554.webp",
+      "size": 336180,
+      "sha256": "ff16d73be60554430526b23ef7e91d5454887a9f92ab9fe5b57a7ec42311d398",
+      "content_type": "image/webp"
+    },
+    {
+      "key": "museum-notes/jain-art/images/work-b43258c9b66792.webp",
+      "size": 115898,
+      "sha256": "b43258c9b6679296cdd0760674d26911db357f62d19a1d146d482fc61d9bb94a",
+      "content_type": "image/webp"
+    },
+    {
+      "key": "museum-notes/jain-art/images/label-b0f26a314e29c3.webp",
+      "size": 240440,
+      "sha256": "b0f26a314e29c30592b308ebbbbb702f77eda74e4f963d6fa334c1a79b8b7ee0",
+      "content_type": "image/webp"
+    },
+    {
+      "key": "museum-notes/jain-art/images/work-79e353a1ee9284.webp",
+      "size": 444982,
+      "sha256": "79e353a1ee92844430add5157ed277836fa1c5c8011d0ab32ebc84655fcfd3cb",
+      "content_type": "image/webp"
+    },
+    {
+      "key": "museum-notes/jain-art/images/label-25f3cad53544c3.webp",
+      "size": 321376,
+      "sha256": "25f3cad53544c33cece90bc6411b2fd9360a462bbd0539a322c91d7be68d527e",
+      "content_type": "image/webp"
+    },
+    {
+      "key": "museum-notes/jain-art/images/work-d284b024de939b.webp",
+      "size": 233332,
+      "sha256": "d284b024de939b581addd9877c777e016167bd6977c6adad2237e216822eeae8",
+      "content_type": "image/webp"
+    },
+    {
+      "key": "museum-notes/jain-art/images/label-7a0a82a8a4baf8.webp",
+      "size": 317952,
+      "sha256": "7a0a82a8a4baf87266ff443c11d8e8fe5c3055a23b487db49800d5a5d88d0bd0",
+      "content_type": "image/webp"
+    },
+    {
+      "key": "museum-notes/jain-art/images/work-7c4eee1a0ae862.webp",
+      "size": 92570,
+      "sha256": "7c4eee1a0ae86270c2231e51d77223b3e47ea7d406e1f184babb48de80383719",
+      "content_type": "image/webp"
+    },
+    {
+      "key": "museum-notes/jain-art/images/label-ef769d748d0cc4.webp",
+      "size": 173190,
+      "sha256": "ef769d748d0cc444820175994450d4a17e8e6a3212d177c6166d5a2343f7c217",
+      "content_type": "image/webp"
+    },
+    {
+      "key": "museum-notes/jain-art/images/work-d8466a41e7d40b.webp",
+      "size": 239054,
+      "sha256": "d8466a41e7d40b891fade65a1063497617826f8baa04f8bd9a49f807ef153c1d",
+      "content_type": "image/webp"
+    },
+    {
+      "key": "museum-notes/jain-art/images/label-2d8a3afaf91b80.webp",
+      "size": 176098,
+      "sha256": "2d8a3afaf91b80e1ba62abe6d9a24683af31e6deb09cadf2bb3d416656070c03",
+      "content_type": "image/webp"
+    },
+    {
+      "key": "museum-notes/jain-art/images/work-eccf2b4950bcd0.webp",
+      "size": 132562,
+      "sha256": "eccf2b4950bcd05a07a6fbac872cd117c09360d7c0329554727e331368efdf7a",
+      "content_type": "image/webp"
+    },
+    {
+      "key": "museum-notes/jain-art/images/label-12f507638b4439.webp",
+      "size": 117366,
+      "sha256": "12f507638b44397073cbd029e1d23c5fc5759fbc07f70511040e0974c1c3e34c",
+      "content_type": "image/webp"
+    },
+    {
+      "key": "museum-notes/jain-art/images/work-11923ffb13e6df.webp",
+      "size": 112218,
+      "sha256": "11923ffb13e6dfb1b96aa825693a9104878c470b452a1155aae71a4eea7964bc",
+      "content_type": "image/webp"
+    },
+    {
+      "key": "museum-notes/jain-art/images/label-c7f21420698287.webp",
+      "size": 86786,
+      "sha256": "c7f21420698287ee99e3db1d7dd17b9d245cabd24e65ce9156fe1bdd567adda0",
+      "content_type": "image/webp"
+    },
+    {
+      "key": "museum-notes/jain-art/images/work-aefa68c87ed226.webp",
+      "size": 188822,
+      "sha256": "aefa68c87ed2263514fdc03f5c756e5eecc184d823f430b395a86f6491d15826",
+      "content_type": "image/webp"
+    },
+    {
+      "key": "museum-notes/jain-art/images/label-96a7b75f5091d2.webp",
+      "size": 106858,
+      "sha256": "96a7b75f5091d228ad77bc0f04d3f0bef4018d6c13c200af702fb860ae86a415",
+      "content_type": "image/webp"
+    },
+    {
+      "key": "museum-notes/jain-art/images/work-1d4d984f471211.webp",
+      "size": 190516,
+      "sha256": "1d4d984f47121159c3fe67026ba68371f8b333ac4adb07adc546c46d46ccb434",
+      "content_type": "image/webp"
+    },
+    {
+      "key": "museum-notes/jain-art/images/label-fe02911c37414f.webp",
+      "size": 185428,
+      "sha256": "fe02911c37414f614c576ed78c1ddb11b4b1c5e325040ac05fd432bd232523cb",
+      "content_type": "image/webp"
+    },
+    {
+      "key": "museum-notes/jain-art/images/view-fa3ded7eac667c.webp",
+      "size": 151738,
+      "sha256": "fa3ded7eac667cdd840c66eaf2b9dcd4079f07c62d38e320ae9ae49e54cc6c1c",
+      "content_type": "image/webp"
+    },
+    {
+      "key": "museum-notes/jain-art/images/work-868b9ce4d34e10.webp",
+      "size": 278802,
+      "sha256": "868b9ce4d34e102811d5aed82e0bb752c74c1b5a24e2dc627ed6fb96f62c492a",
+      "content_type": "image/webp"
+    },
+    {
+      "key": "museum-notes/jain-art/images/work-d5951d8d681b62.webp",
+      "size": 222450,
+      "sha256": "d5951d8d681b620783231be952c20ad8c58780ef8cca9abae7e47f5c2030cf35",
+      "content_type": "image/webp"
+    },
+    {
+      "key": "museum-notes/jain-art/images/label-51161ad67b6d82.webp",
+      "size": 80804,
+      "sha256": "51161ad67b6d8285972008139ef21eba681f231a7a0e96e1c46b0d7ac6969247",
+      "content_type": "image/webp"
+    },
+    {
+      "key": "museum-notes/jain-art/images/label-b8f8779b67e724.webp",
+      "size": 95696,
+      "sha256": "b8f8779b67e724ce3c46325ff42da93622b5c42a8ade465238cf1d04e654cddd",
+      "content_type": "image/webp"
+    },
+    {
+      "key": "museum-notes/jain-art/images/work-e27842258a863d.webp",
+      "size": 367862,
+      "sha256": "e27842258a863db19c710c1ff380e37e98545b260e0aa9264a4ba2d0e8397913",
+      "content_type": "image/webp"
+    },
+    {
+      "key": "museum-notes/jain-art/images/label-7aac3754478bcb.webp",
+      "size": 112856,
+      "sha256": "7aac3754478bcb9103b6c27d6321b50831121a338b8e453e86907100c2e14223",
+      "content_type": "image/webp"
+    },
+    {
+      "key": "museum-notes/jain-art/images/work-b29ea5d0473c5b.webp",
+      "size": 82096,
+      "sha256": "b29ea5d0473c5b08647d8b65713c7195f15292fe5e0fb09eafc25dd9defd58e8",
+      "content_type": "image/webp"
+    },
+    {
+      "key": "museum-notes/jain-art/images/label-5beee189e5f190.webp",
+      "size": 150368,
+      "sha256": "5beee189e5f190845be82e89b5d3586a3d5d28184f97bac445c7e4a123c2da24",
+      "content_type": "image/webp"
+    },
+    {
+      "key": "museum-notes/jain-art/images/work-6662fbed070fec.webp",
+      "size": 181406,
+      "sha256": "6662fbed070feccb1e49b4e182669775c1a06eeb455069367b1b82e7575f70cd",
+      "content_type": "image/webp"
+    },
+    {
+      "key": "museum-notes/jain-art/images/label-cf4b8f1cc1ec5b.webp",
+      "size": 132778,
+      "sha256": "cf4b8f1cc1ec5b974f7ad1e385c7e05cd63949490fe07a6a91ec8b9592d72526",
+      "content_type": "image/webp"
+    },
+    {
+      "key": "museum-notes/jain-art/images/work-95276be6a004fc.webp",
+      "size": 283846,
+      "sha256": "95276be6a004fced7e1f8757c7a7b1397d7d84c145e2beabf7cab92db18114ff",
+      "content_type": "image/webp"
+    },
+    {
+      "key": "museum-notes/jain-art/images/label-0708a5b936f509.webp",
+      "size": 142386,
+      "sha256": "0708a5b936f509c495296229d6a26f01d95c727c29d1880ad07a07c83494e043",
+      "content_type": "image/webp"
+    },
+    {
+      "key": "museum-notes/jain-art/images/work-d77bcf909d80c5.webp",
+      "size": 318504,
+      "sha256": "d77bcf909d80c5df2f597aa6ef76becc183606759245881aef4dadb92cef402c",
+      "content_type": "image/webp"
+    },
+    {
+      "key": "museum-notes/jain-art/images/label-d406c1e1e94989.webp",
+      "size": 215564,
+      "sha256": "d406c1e1e94989159fed1d15f9d2fa4f70ee6f1121669e464fb0e77a4ffe1b75",
+      "content_type": "image/webp"
+    },
+    {
+      "key": "museum-notes/jain-art/images/work-e79f0ddcf0f5b8.webp",
+      "size": 566520,
+      "sha256": "e79f0ddcf0f5b84c8b0796d844d9202b43bee49a3c6fb6a048fd7307d4eb2462",
+      "content_type": "image/webp"
+    },
+    {
+      "key": "museum-notes/jain-art/images/label-179ed40db0330c.webp",
+      "size": 26638,
+      "sha256": "179ed40db0330cd7b69c31168f0f4690673bef33621306f706b34cf5fbcec0e5",
+      "content_type": "image/webp"
+    },
+    {
+      "key": "museum-notes/jain-art/images/work-1b03b1cc810586.webp",
+      "size": 154822,
+      "sha256": "1b03b1cc810586905de9e7f2ccf6cba7dd2e0da7788ffebd6f6112a2eccc649d",
+      "content_type": "image/webp"
+    },
+    {
+      "key": "museum-notes/jain-art/images/label-ce969f1eea94ef.webp",
+      "size": 142358,
+      "sha256": "ce969f1eea94ef9f928e3b7a4b5edaa9514ac5bb5f9e2d2ed102a8c58e11781f",
+      "content_type": "image/webp"
+    },
+    {
+      "key": "museum-notes/jain-art/images/work-4cbb4375ce34b2.webp",
+      "size": 254212,
+      "sha256": "4cbb4375ce34b22caabf33060bffff4a3650400b98ea842e8f13c998650fa2c0",
+      "content_type": "image/webp"
+    },
+    {
+      "key": "museum-notes/jain-art/images/label-a01d680d55a650.webp",
+      "size": 157766,
+      "sha256": "a01d680d55a65071dfab0a40af4d3a8005bf121bec395476693d39d1028558fc",
+      "content_type": "image/webp"
+    },
+    {
+      "key": "museum-notes/jain-art/images/work-3b4dfafc047c7e.webp",
+      "size": 286720,
+      "sha256": "3b4dfafc047c7e59e9c6b440428072ac7848c01367989cb1dc217c86cce5d557",
+      "content_type": "image/webp"
+    },
+    {
+      "key": "museum-notes/jain-art/images/label-d7234e5980b4c9.webp",
+      "size": 262546,
+      "sha256": "d7234e5980b4c947cd14e698a988b283ee2f53dcc4caf6c892393d5101dd332f",
+      "content_type": "image/webp"
+    },
+    {
+      "key": "museum-notes/jain-art/images/work-472ee472aa147e.webp",
+      "size": 245428,
+      "sha256": "472ee472aa147edcd3b07ce720cd4c913f81361b1cf04633a0d3da69154d7cd7",
+      "content_type": "image/webp"
+    },
+    {
+      "key": "museum-notes/jain-art/images/label-3bd4b642f2f3c3.webp",
+      "size": 195540,
+      "sha256": "3bd4b642f2f3c3c97f4a07b259394bf9db4a634b5aebe2cb1056b6fcde7f1716",
+      "content_type": "image/webp"
+    },
+    {
+      "key": "museum-notes/jain-art/images/work-64014a47c9e5ba.webp",
+      "size": 138082,
+      "sha256": "64014a47c9e5ba4c4dd57bd38c08ee76eeaf3c2f227159d16a739105079dfb27",
+      "content_type": "image/webp"
+    },
+    {
+      "key": "museum-notes/jain-art/images/label-c9374c17aa6b82.webp",
+      "size": 158786,
+      "sha256": "c9374c17aa6b82079e803bd93ca69ae97d02dde6386015089a0ef97532c5d56b",
+      "content_type": "image/webp"
+    },
+    {
+      "key": "museum-notes/jain-art/images/work-3b57441312e0de.webp",
+      "size": 484074,
+      "sha256": "3b57441312e0de8bd1fffbacd693c094dbe170f15d64038008e802a7cb06fa75",
+      "content_type": "image/webp"
+    },
+    {
+      "key": "museum-notes/jain-art/images/label-5f1e58bb0baa88.webp",
+      "size": 161478,
+      "sha256": "5f1e58bb0baa88b435905eddf7d5f2e766733af86ee5ff1546b288be94f4a375",
+      "content_type": "image/webp"
+    },
+    {
+      "key": "museum-notes/jain-art/images/work-2c25d348a464a0.webp",
+      "size": 384578,
+      "sha256": "2c25d348a464a00ff7f0d4f0eb3870caf967b3e1e073c51cd3f6b01561ca77ca",
+      "content_type": "image/webp"
+    },
+    {
+      "key": "museum-notes/jain-art/images/label-4be5fc5a7ae3d1.webp",
+      "size": 272630,
+      "sha256": "4be5fc5a7ae3d1dafd809adb76e8cc2e5b524132e2e57c4e1f07ad00bb6d594d",
+      "content_type": "image/webp"
+    },
+    {
+      "key": "museum-notes/jain-art/images/work-360c4735b023c6.webp",
+      "size": 232394,
+      "sha256": "360c4735b023c6960d37a90993f75a2f3948a7db0d49fc5120628e44590c2c55",
+      "content_type": "image/webp"
+    },
+    {
+      "key": "museum-notes/jain-art/images/label-d6efec8912d1b6.webp",
+      "size": 81318,
+      "sha256": "d6efec8912d1b69fb4c50d92750819e9132266f3e601c6ed42d1ae3de2b1bc60",
+      "content_type": "image/webp"
+    },
+    {
+      "key": "museum-notes/jain-art/images/work-220a08f8cd57f7.webp",
+      "size": 266480,
+      "sha256": "220a08f8cd57f7292fd2ffc0a6ba5d5b8046566de94501d6d072e6f2e1065dc4",
+      "content_type": "image/webp"
+    },
+    {
+      "key": "museum-notes/jain-art/images/label-ad24cf1b745432.webp",
+      "size": 71316,
+      "sha256": "ad24cf1b745432c791d8053448de00f8839e4ab2fd3d5a998637cf86cb842b30",
+      "content_type": "image/webp"
+    },
+    {
+      "key": "museum-notes/jain-art/images/work-c489703961f3ea.webp",
+      "size": 265550,
+      "sha256": "c489703961f3ea954273c0a5ba88692de75e8c9d3f36f82a86804e80357717c6",
+      "content_type": "image/webp"
+    },
+    {
+      "key": "museum-notes/jain-art/images/label-3411e6712dcdd5.webp",
+      "size": 148200,
+      "sha256": "3411e6712dcdd56bdd933173df357b8ac8ffc6e94c696102023b05d2fb8dccaa",
+      "content_type": "image/webp"
+    },
+    {
+      "key": "museum-notes/jain-art/images/work-8b2dccd7f6bdcb.webp",
+      "size": 424698,
+      "sha256": "8b2dccd7f6bdcbd1b8cfb784c1a81eed3f90a3e00978d3c321ebd54a9385ad92",
+      "content_type": "image/webp"
+    },
+    {
+      "key": "museum-notes/jain-art/images/label-0f7690039ec4d1.webp",
+      "size": 208150,
+      "sha256": "0f7690039ec4d17614ed358090251119e73614ee494aa9b2e6a88e8f57936c9c",
+      "content_type": "image/webp"
+    },
+    {
+      "key": "museum-notes/jain-art/images/work-75ceee19a0d4b2.webp",
+      "size": 272328,
+      "sha256": "75ceee19a0d4b2d67be860228b79b4b75877b86937e934de1196ada70a18334b",
+      "content_type": "image/webp"
+    },
+    {
+      "key": "museum-notes/jain-art/images/label-623342adc5003e.webp",
+      "size": 205692,
+      "sha256": "623342adc5003eeda43f520e2640665c0d8c2b79741e82fb313773bf100d8a6d",
       "content_type": "image/webp"
     }
   ],
   "format": "packed-v1",
   "packs": [
     {
-      "size": 1902676,
-      "sha256": "7a9c12a5e93a07fbd5370e9e60ff22682fec3a49f6eff041c2be1310ee2f1198",
-      "blob": "43ebc38e4567836f219bae113b5ca4390b26d190"
+      "size": 1896626,
+      "sha256": "6c94a1ea47595cb50a080e3dd1407366a92378ab636a37ea3411af0a67e916b4",
+      "blob": "72e3dba3402ea0b2b69ce3513e54653f21dad158"
     },
     {
-      "size": 1678638,
-      "sha256": "5835b6d5af5599a1f271810c2bd9d09b2ee43278f2bbefd7ea2b895646f0c6c6",
-      "blob": "177ead47f58a4e696a35b423705579bb2e09e5ec"
+      "size": 2033106,
+      "sha256": "730f44ead35b696a7eb4e7d9726afe1ae39ed3c43bcf4cfb38719e4588a619a4",
+      "blob": "7cded416f078ef13349044e0c2ed0fc1cb7e08d1"
+    },
+    {
+      "size": 2007042,
+      "sha256": "3e9abfa153fdb4ab3f3115faa2bc310773bb67c35f38118081416ac405537afd",
+      "blob": "098f9d8e9c09c7cf2b2e9baed5d1109d807546c0"
+    },
+    {
+      "size": 1949550,
+      "sha256": "9c771bde72b57bda58e5916d2ab9c227c4aa6cbdc7b264f7d6dd4138e21b1370",
+      "blob": "0e9ef5dd0f42be878e982a776e37dc28dcb3867b"
+    },
+    {
+      "size": 1976808,
+      "sha256": "09a95727d8639634ede47631c8b24d779aaee32458edc2c14b7301ffdecd4bab",
+      "blob": "e938389ec18507d2880c26c1313f696ee6127e22"
+    },
+    {
+      "size": 1918616,
+      "sha256": "896eb13423d6adc316bff702b32ec6613fe15365356c271615d9df947bae1dd5",
+      "blob": "82f08c13693b6ee888fe260d2cf19134d2b8968c"
+    },
+    {
+      "size": 2022464,
+      "sha256": "fa16136165f3f899be7f3799580cb8cfb708667a8704255e49010e5bd028bee6",
+      "blob": "d14aac08b0cbe9a40e5cdf3f13f4f1f356e2248c"
+    },
+    {
+      "size": 1841438,
+      "sha256": "c570b926a28bbeaf62f15438371fd3f74be9408a6b7aeab3b95efbf3f53ef7c4",
+      "blob": "a4bed1b8992560c2fa9dc0f7fe473f29355e17fd"
+    },
+    {
+      "size": 1954268,
+      "sha256": "1d9df3a5fc33fc3a763cc6f0c46d5f0be744e009dac21d1257dc07c02c55d4bc",
+      "blob": "8bd5f977e1b8c2aa3d89e1685886af66a6390363"
+    },
+    {
+      "size": 1524618,
+      "sha256": "63719ffe7dd3829387e3c785d018e8bdf20361cbadc23835088ea0eafe590256",
+      "blob": "c4d858d69fdcbb017a108b09c80372487394bbab"
     }
   ]
 }
