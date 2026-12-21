@@ -521,64 +521,101 @@
       ]
     },
     {
-      "id": "4973",
-      "name": "花树双人纹米纳伊陶碗",
-      "source": "S",
+      "id": "5395",
+      "name": "青花狮子花卉纹花口陶盘",
+      "source": "A",
       "category": "2",
       "featured": true,
-      "facts": "伊朗 · 12世纪末",
-      "material": "石英陶胎，釉上彩、描金",
+      "facts": "伊朗，帖木儿时期 · 15世纪后半叶",
+      "material": "石英陶胎，透明釉下蓝彩",
       "credit": [
-        "The al-Sabah Collection, Kuwait",
-        "LNS 161 C"
+        "The Hossein Afshar Collection"
       ],
-      "note": "一株花树把碗心分成两半。左边的绿袍布满圆斑，右边的长衣缀着竖条纹。再看袖口和手指，极细的线条将两个人不同的手势交代得很清楚。",
+      "note": "沿花口转一圈，浪尖一朵接一朵。再看狮背上方那朵圆花，中央的花瓣特意留白，外面围着深浅两层钴蓝。满盘都是花，唯独这一朵像一轮升起的太阳。",
       "photos": [
         {
-          "file": "c8e672088e1bba81d8a569.webp",
-          "thumb": "f8f0874a27911b998cee5f.webp",
+          "file": "b8036df46da6c293dc2361.webp",
+          "thumb": "2933cd4877e12cb79e59ac.webp",
           "caption": "全貌",
           "width": 480,
           "height": 640
+        },
+        {
+          "file": "9e544ca30a10ae06ccfc7a.webp",
+          "thumb": "9e544ca30a10ae06ccfc7a.webp",
+          "caption": "同柜青花器 · 右上",
+          "width": 1280,
+          "height": 1707
         }
       ],
       "labels": [
         {
-          "file": "707791968f3f5575157040.webp",
+          "file": "0a55197a683eb62a94c710.webp",
           "caption": "展签"
+        },
+        {
+          "file": "6de50ab2fe8b73b490b8ba.webp",
+          "caption": "伊朗与中国的青花 · 总说明"
         }
       ],
       "related": [
-        "4967",
-        "5029",
-        "5021",
-        "4975"
+        "5401",
+        "5399",
+        "5376",
+        "5372",
+        "4901",
+        "5380"
       ],
       "aliases": [
+        "狮日纹",
+        "狮子与太阳",
+        "Dish with Lion",
+        "Timurid",
         "石英胎",
         "砂玻陶",
         "stonepaste",
         "fritware",
-        "米奈陶",
-        "米奈彩",
-        "米纳伊彩",
-        "米纳伊陶",
-        "米纳伊彩釉",
-        "米奈彩碗",
-        "花树下的两人",
-        "minai",
-        "mīnāʾī",
-        "haft rang"
+        "blue and white",
+        "狮子盘",
+        "狮子纹大盘",
+        "狮子纹青花大盘",
+        "Lion and Sun",
+        "Shir-o Khorshid",
+        "Aq Qoyunlu",
+        "白羊王朝",
+        "Tabriz",
+        "Georges Fuchs",
+        "精绘类",
+        "Bestowing Beauty",
+        "TR:1268-2015"
       ],
       "reading": [
         [
-          "多色彩绘与金属光泽",
-          "12世纪后期，伊朗陶工把不同温度下烧成的彩料用在同一件器物上。部分颜色随釉烧成，细部再用釉上彩低温复烧，有时还加描金。米纳伊陶尤其适合描画人物。与四瓣花碗并看，一边看各色如何勾画衣纹，一边看金属光泽怎样浮在釉上。"
+          "一头波斯狮子",
+          "卷浪、花口和缠枝都能在元明青花瓷上找到近似的画法。盘心的狮子却体格紧凑，张口向前，神态近于赫拉特和大不里士的细密画。与军持式水烟壶座上卷鬃戏球的狮子对看，差别尤其清楚。"
+        ],
+        [
+          "花朵代替了日轮吗",
+          "在波斯的狮日纹中，日轮从狮背后升起，常与王权相联系。策展人艾梅·弗鲁姆（Aimée Froom）认为，画工可能借圆花的位置与配色暗示这一图像。2020 年，她以这面盘作为《海天之间》一文的首图，也记下了它如何启发整场展览。"
+        ],
+        [
+          "精绘类与产地",
+          "盘径 34.9 厘米。外壁和盘壁上的团花卷枝、清晰细密的钴蓝线条，是学者归入「精绘类」（Precise group）的依据。这类大盘少见，本件尤以盘心的狮与花组合见长。伦敦维多利亚与艾尔伯特博物馆的花鸟盘（C.30-1960）可资比较。"
+        ],
+        [
+          "两种时代标注",
+          "展签将本件列在帖木儿时期。弗鲁姆进一步推测，它出自 15 世纪末白羊王朝统治下的大不里士。这组陶器的产地尚有争论，单凭相近的画法，难以断定出自同一窑场。"
+        ],
+        [
+          "从富克斯旧藏到阿夫沙尔收藏",
+          "据劳尔·苏斯蒂埃尔（Laure Soustiel）2022 年图录，这面盘曾归乔治·富克斯（Georges Fuchs）收藏，1985 年已有著录（第 248 页，图 281）。2019 年休斯顿美术馆《美的馈赠》图录列为第 71 号，页 214–215。其间何时、经谁转入阿夫沙尔收藏，尚未查明。"
         ]
       ],
       "references": [
-        "cer",
-        "cn"
+        "blueFig1",
+        "blueFuchs",
+        "blueExhibit",
+        "blueGuide"
       ]
     },
     {
@@ -1337,7 +1374,7 @@
       "credit": [
         "The Hossein Afshar Collection"
       ],
-      "note": "阔沿、浅腹和花口都让人想起元代青花大盘。再看水草间游动的鸭子，和圣安东尼奥所见的双鸭盘并看，水面被分成了很不一样的几圈。",
+      "note": "乍看是一面花卉盘。先找正中的花，再沿着外面一圈水草慢慢转，便能看见花叶之间藏着的小鸭。",
       "photos": [
         {
           "file": "dc401413997aaf7dcfcdf7.webp",
@@ -1365,12 +1402,12 @@
         }
       ],
       "related": [
+        "5395",
+        "5380",
         "4897",
         "4899",
         "4927",
-        "5009",
-        "5380",
-        "5395"
+        "5009"
       ],
       "link": {
         "url": "https://qm2.github.io/museum-notes/yuan-blue-and-white/",
@@ -1381,7 +1418,26 @@
         "砂玻陶",
         "stonepaste",
         "fritware",
-        "青花花口游鸭盘"
+        "青花花口游鸭盘",
+        "莲池鸳鸯盘",
+        "游鸭盘",
+        "圣安东尼奥",
+        "TR:327-2015"
+      ],
+      "reading": [
+        [
+          "两面盘中的池塘",
+          "圣安东尼奥美术馆的元青花莲池鸳鸯盘（2008.21.30）把双鸟放在开阔的盘心。这面伊朗陶盘直径 32.8 厘米，水禽绕着中心花纹游动。两面盘都有波折的花口，池塘里的景物却各有次序。"
+        ],
+        [
+          "从景德镇到莫卧儿宫廷",
+          "2020 年休斯顿《海天之间》特展借来圣安东尼奥的元青花盘。那件瓷器的圈足外侧还刻着印度莫卧儿皇帝沙贾汗的名字和伊斯兰历 1043 年（1633 至 1634 年）。弗鲁姆文章图 15、16 刊出全貌和铭文，图 20 则是这里的伊朗陶盘。"
+        ]
+      ],
+      "references": [
+        "blueFig20",
+        "blueExhibit",
+        "blueChina"
       ]
     },
     {
@@ -2396,7 +2452,7 @@
       "credit": [
         "The Hossein Afshar Collection"
       ],
-      "note": "放大碗心，辨出麒麟的角、蹄和尾巴。外圈一道窄窄的花边，把视线留给中央的瑞兽。",
+      "note": "从口沿那一周翻卷的浪尖往下看，大片白地把视线留给碗心的瑞兽。细看分趾的蹄、火焰般的双翼和蓬松的尾巴。",
       "photos": [
         {
           "file": "a4fa7a601fd8d483ef3a69.webp",
@@ -2438,7 +2494,25 @@
         "fritware",
         "萨非王朝",
         "Safavid",
-        "青花麒麟纹碗"
+        "青花麒麟纹碗",
+        "麒麟碗",
+        "qilin",
+        "TKS 993",
+        "TR:1454-2015"
+      ],
+      "reading": [
+        [
+          "一只碗里的两代图样",
+          "这件深碗口径 36.4 厘米，高 18 厘米。碗心的麒麟与伊斯坦布尔托普卡帕宫所藏 16 世纪中叶中国瓷器（TKS 993）相近，外壁的缠枝莲却能在更早的明代器物上找到近似画法。"
+        ],
+        [
+          "另外两只麒麟碗",
+          "弗鲁姆列举牛津阿什莫林博物馆（EA1978.1777）和伦敦维多利亚与艾尔伯特博物馆（1468-1876）的同类器。图 24 上下两幅照片可以对读内壁的疏朗和外壁的繁密。"
+        ]
+      ],
+      "references": [
+        "blueFig24",
+        "blueChina"
       ]
     },
     {
@@ -4306,6 +4380,67 @@
         "砂玻陶",
         "stonepaste",
         "fritware"
+      ]
+    },
+    {
+      "id": "4973",
+      "name": "花树双人纹米纳伊陶碗",
+      "source": "S",
+      "category": "2",
+      "featured": false,
+      "facts": "伊朗 · 12世纪末",
+      "material": "石英陶胎，釉上彩、描金",
+      "credit": [
+        "The al-Sabah Collection, Kuwait",
+        "LNS 161 C"
+      ],
+      "note": "一株花树把碗心分成两半。左边的绿袍布满圆斑，右边的长衣缀着竖条纹。再看袖口和手指，极细的线条将两个人不同的手势交代得很清楚。",
+      "photos": [
+        {
+          "file": "c8e672088e1bba81d8a569.webp",
+          "thumb": "f8f0874a27911b998cee5f.webp",
+          "caption": "全貌",
+          "width": 480,
+          "height": 640
+        }
+      ],
+      "labels": [
+        {
+          "file": "707791968f3f5575157040.webp",
+          "caption": "展签"
+        }
+      ],
+      "related": [
+        "4967",
+        "5029",
+        "5021",
+        "4975"
+      ],
+      "aliases": [
+        "石英胎",
+        "砂玻陶",
+        "stonepaste",
+        "fritware",
+        "米奈陶",
+        "米奈彩",
+        "米纳伊彩",
+        "米纳伊陶",
+        "米纳伊彩釉",
+        "米奈彩碗",
+        "花树下的两人",
+        "minai",
+        "mīnāʾī",
+        "haft rang"
+      ],
+      "reading": [
+        [
+          "多色彩绘与金属光泽",
+          "12世纪后期，伊朗陶工把不同温度下烧成的彩料用在同一件器物上。部分颜色随釉烧成，细部再用釉上彩低温复烧，有时还加描金。米纳伊陶尤其适合描画人物。与四瓣花碗并看，一边看各色如何勾画衣纹，一边看金属光泽怎样浮在釉上。"
+        ]
+      ],
+      "references": [
+        "cer",
+        "cn"
       ]
     },
     {
@@ -7789,7 +7924,15 @@
         [
           "龙还是飞鱼",
           "展签将这条有羽翼的龙与中国的飞鱼纹相联系，推测17世纪后半叶的伊朗陶工取法于明代早期的器物。比起整盘花纹，翅膀更能提示图样的来路。"
+        ],
+        [
+          "龙在盘中，也在壶上",
+          "大都会艺术博物馆一面约 1640 年的克尔曼青花盘上，两条龙在细密的波浪里相缠。再看阿夫沙尔收藏的水烟壶座，龙身从平面的云纹里凸了出来，张开的嘴就在壶口旁。"
         ]
+      ],
+      "references": [
+        "blueMet",
+        "blueGuide"
       ]
     },
     {
@@ -7803,7 +7946,7 @@
       "credit": [
         "The Hossein Afshar Collection"
       ],
-      "note": "蓝袍人坐在树石之间，碗沿四处留白，分段写入哈菲兹咏情人与酒杯的诗句。画中人静坐树下，读诗却得把碗转上一圈。",
+      "note": "蓝袍高士身旁有一株屈曲的松树。四段波斯诗写在口沿的白地上，讲的是情人举杯、诗人倾倒的故事。读完一首诗，恰好把碗转了一圈。",
       "photos": [
         {
           "file": "11a5b331c4052eb0d77e00.webp",
@@ -7835,7 +7978,22 @@
         "砂玻陶",
         "stonepaste",
         "fritware",
-        "blue and white"
+        "blue and white",
+        "Isfahan",
+        "TR:310-2015"
+      ],
+      "reading": [
+        [
+          "从一株松树辨认产地",
+          "松枝末端的针叶聚成一簇簇尖刺，口沿又有成片的鱼鳞纹。弗鲁姆把这两处细节与皇家安大略博物馆一件做过胎体分析的陶盘相比较，推测本件可能产于伊斯法罕。"
+        ],
+        [
+          "题诗和画面",
+          "波斯诗人哈菲兹的抒情诗也见于金属饮器。碗中画的是中国式高士，诗里的情人却没有在画中出现。再看同藏的黄铜饮壶，诗句又与另一种饮酒情境相遇。"
+        ]
+      ],
+      "references": [
+        "blueFig27"
       ]
     },
     {
@@ -7845,11 +8003,11 @@
       "category": "2",
       "featured": false,
       "facts": "伊朗，萨法维王朝 · 17世纪初",
-      "material": "石英陶胎，透明釉下蓝黑彩",
+      "material": "石英陶胎，模制、透明釉下蓝黑彩",
       "credit": [
         "The Hossein Afshar Collection"
       ],
-      "note": "龙身绕壶腹一周，白色脊背从密布的青花云纹里凸起，头部昂到壶肩以上。水烟升起时，张口的龙也像在吐烟。",
+      "note": "从底部展翅的鸟向上看，龙腹从云纹间隆起，折回肩头，最后在壶颈旁张开大口。画工在龙身上只点了稀疏的斑纹，四周的卷云却密得几乎不见白地。",
       "photos": [
         {
           "file": "718c785b8b0a42aa1f9d2c.webp",
@@ -7867,8 +8025,9 @@
       ],
       "related": [
         "5372",
-        "5388",
         "5401",
+        "5395",
+        "5388",
         "4869"
       ],
       "aliases": [
@@ -7881,7 +8040,33 @@
         "胡卡",
         "huqqa",
         "qalyan",
-        "blue and white"
+        "blue and white",
+        "盘龙水烟壶座",
+        "盘龙壶",
+        "Bonhams",
+        "Lot 103",
+        "模制盘龙陶瓶",
+        "Dragon",
+        "Base of a Huqqa"
+      ],
+      "reading": [
+        [
+          "从画龙到塑龙",
+          "青花盘上常能见到画出来的龙。这件罕见之处在于龙身随模具立体成形，盘绕多棱形的器腹，昂起的头又紧贴颈口。休斯顿美术馆将它定为水烟壶座。设想使用时烟雾升起，张口的龙也仿佛在吐烟。"
+        ],
+        [
+          "伦敦拍卖图录中的线索",
+          "2014 年 10 月 7 日，伦敦邦瀚斯第 103 号拍品题作萨法维模制盘龙陶瓶，定为 17 世纪初。图录记高 18.8 厘米，来自法国私人收藏，估价 4,000 至 6,000 英镑。以上尺寸、来源与估价均据该拍品记录。"
+        ],
+        [
+          "可能是同一件吗",
+          "把图录第 92 页与此面并看，龙身弯折处两枚不规则的大斑、下颌的卷线、腹下飞鸟的翼尖和周围几处云头都很吻合。两图很可能拍到同一件器物。尚无从拍卖到阿夫沙尔入藏的连续记录，法国旧藏仍是一条待证的线索。"
+        ]
+      ],
+      "references": [
+        "blueBonhams",
+        "blueDragon",
+        "blueMet"
       ]
     },
     {
@@ -7926,6 +8111,16 @@
         "stonepaste",
         "fritware",
         "blue and white"
+      ],
+      "reading": [
+        [
+          "在同一种花口里换主花",
+          "两件花口盘的外圈都有起伏的水浪。一件将枝叶拢向盘心的一朵大花，另一件将四朵花分开。展签提到菊花、牡丹与莲花几种可能，花瓣经过反复变形，已经很难单凭轮廓定名。"
+        ]
+      ],
+      "references": [
+        "blueGuide",
+        "blueChina"
       ]
     },
     {
@@ -7969,7 +8164,19 @@
         "砂玻陶",
         "stonepaste",
         "fritware",
-        "blue and white"
+        "blue and white",
+        "永乐",
+        "景德镇"
+      ],
+      "reading": [
+        [
+          "永乐青花的四朵花",
+          "圣安东尼奥美术馆的明永乐青花花卉盘（85.135.7）也把四朵花排在盘心。沿着盘壁看，中国瓷盘上的花枝连成一圈，这面伊朗陶盘则用浓蓝隔出一朵朵白花。弗鲁姆文章图 17、18 另列一组中伊对照。"
+        ]
+      ],
+      "references": [
+        "blueEssay",
+        "blueExhibit"
       ]
     },
     {
@@ -8124,8 +8331,9 @@
         }
       ],
       "related": [
-        "5376",
         "5403",
+        "5401",
+        "5376",
         "4889"
       ],
       "aliases": [
@@ -8141,6 +8349,16 @@
         "huqqa",
         "qalyan",
         "blue and white"
+      ],
+      "reading": [
+        [
+          "方瓶怎样变成烟具",
+          "窄侧的花草和分格纹样让人想起明代外销的克拉克瓷。展签指出，把常见的方瓶收成便于手握的曲面，再在肩上开孔，是少见的改法。与身旁两件军持式壶座对看，后者恰好已有现成的短流。"
+        ]
+      ],
+      "references": [
+        "blueGuide",
+        "blueTrade"
       ]
     },
     {
@@ -8263,68 +8481,6 @@
       ]
     },
     {
-      "id": "5395",
-      "name": "青花狮子花卉纹花口陶盘",
-      "source": "A",
-      "category": "2",
-      "featured": false,
-      "facts": "伊朗，帖木儿王朝 · 15世纪后半叶",
-      "material": "石英陶胎，透明釉下蓝彩",
-      "credit": [
-        "The Hossein Afshar Collection"
-      ],
-      "note": "狮子迈步向右，一朵圆花恰好悬在背上。展签把它和波斯的狮日纹相联系，通常升起太阳的地方，这里盛开着一朵花。",
-      "photos": [
-        {
-          "file": "b8036df46da6c293dc2361.webp",
-          "thumb": "2933cd4877e12cb79e59ac.webp",
-          "caption": "全貌",
-          "width": 480,
-          "height": 640
-        },
-        {
-          "file": "9e544ca30a10ae06ccfc7a.webp",
-          "thumb": "9e544ca30a10ae06ccfc7a.webp",
-          "caption": "同柜青花器 · 右上",
-          "width": 1280,
-          "height": 1707
-        }
-      ],
-      "labels": [
-        {
-          "file": "0a55197a683eb62a94c710.webp",
-          "caption": "展签"
-        },
-        {
-          "file": "6de50ab2fe8b73b490b8ba.webp",
-          "caption": "伊朗与中国的青花 · 总说明"
-        }
-      ],
-      "related": [
-        "5372",
-        "4901",
-        "5380",
-        "5401"
-      ],
-      "aliases": [
-        "狮日纹",
-        "狮子与太阳",
-        "Dish with Lion",
-        "Timurid",
-        "石英胎",
-        "砂玻陶",
-        "stonepaste",
-        "fritware",
-        "blue and white"
-      ],
-      "reading": [
-        [
-          "盘沿与盘心",
-          "从起伏的花口向内看，卷浪和环绕的花枝都让人想到明代青花。到了正中，陶工用同样的花叶重新安排了波斯王权的象征。"
-        ]
-      ]
-    },
-    {
       "id": "5397",
       "name": "青花缠枝花卉纹陶碗",
       "source": "A",
@@ -8372,12 +8528,12 @@
       "source": "A",
       "category": "2",
       "featured": false,
-      "facts": "伊朗，萨法维王朝，可能出自克尔曼 · 或为1654至1655年",
+      "facts": "伊朗，萨法维王朝，或出自克尔曼 · 17世纪中叶至后半叶",
       "material": "石英陶胎，透明釉下蓝黑彩",
       "credit": [
         "The Hossein Afshar Collection"
       ],
-      "note": "盘中有山石、楼阁与拂水长柳。山水外一圈波斯诗却写到吃食，诗人看见深蓝天幕上的金黄太阳，想起青金石色盘中的藏红花饭。",
+      "note": "楼阁与垂柳围着水面，山水外的六处黑地开光里写着一首咏食诗。诗人看见深蓝天幕上的金黄太阳，便想起青金石色盘中的藏红花饭。",
       "photos": [
         {
           "file": "70867589676938c8278923.webp",
@@ -8399,6 +8555,7 @@
       ],
       "related": [
         "5374",
+        "5395",
         "5403",
         "5420",
         "5416"
@@ -8416,17 +8573,47 @@
         "砂玻陶",
         "stonepaste",
         "fritware",
-        "blue and white"
+        "blue and white",
+        "藏红花饭诗铭盘",
+        "藏红花饭盘",
+        "ZZZ.30",
+        "Sotheby’s",
+        "Lot 130",
+        "Saffron rice",
+        "黑带纹盘",
+        "Bushaq Shirazi",
+        "TR:1717-2015"
       ],
       "reading": [
         [
-          "盘中的天色",
-          "把圆盘当作一片天空，诗里的比喻便落回了眼前的器物。展签将诗句归给以咏食著称的波斯诗人阿提玛。"
+          "盘里的天空",
+          "这面盘直径只有 22.2 厘米。想象盘中盛上金黄的米饭，蓝色的盘沿恰好成了诗里的天空。诗句是传为 15 世纪设拉子诗人阿布·伊沙克所作的一首诗的变体。他以咏食闻名，别号「阿提玛」。"
         ],
         [
-          "铭文中的「65」",
-          "若把数字补读为伊斯兰历1065年，便相当于公元1654至1655年。展签也保留了另一种解释，这可能是清点器物时记下的编号。"
+          "克尔曼的黑带纹盘",
+          "沿着山水外的深色环带看，浅色字迹是从深色泥浆层中划出来的。翻看弗鲁姆文章的图 26，还能见到底心的流苏形款记和外壁仿克拉克瓷的分格。几处特征合在一起，指向克尔曼作坊。"
+        ],
+        [
+          "一组九件，七件涉及纪年",
+          "弗鲁姆将本件列入一组九件黑带纹盘。丽莎·戈隆贝克（Lisa Golombek）在专著中列出七件带纪年或疑似纪年的比较例，本件编号 ZZZ.30。九件是这组研究的范围，实际传世数量尚难确定。"
+        ],
+        [
+          "「65」会把年代提前多久",
+          "展签将「65」试补为伊斯兰历 1065 年（1654 至 1655 年）。按此读法，它比组内下一件纪年盘早了十余年，画法却已经相当成熟。戈隆贝克因此怀疑首位数字或为「8」，提出 1085 年（1674 至 1675 年）的可能。"
+        ],
+        [
+          "尚未定论的数字",
+          "弗鲁姆另列「75」的读法，即 1075 年（1664 至 1665 年）。数字也可能只是清点器物的编号。它之所以值得细读，正因为对一笔的判断会影响整组陶盘的年代排序。"
+        ],
+        [
+          "1978 年伦敦苏富比",
+          "戈隆贝克在专著第 99 页注 72 引用 1978 年 10 月 10 日伦敦苏富比第 130 号拍品。她当时未能得知新藏家，也无从复核数字细部。弗鲁姆后来将这条记录与阿夫沙尔收藏的本盘相联系。此后转手经过和确切入藏年份仍不详。"
         ]
+      ],
+      "references": [
+        "blueFig26",
+        "blueGolombekAlt",
+        "blueGolombek"
       ]
     },
     {
@@ -8458,8 +8645,8 @@
       ],
       "related": [
         "5403",
-        "5376",
-        "5395"
+        "5395",
+        "5376"
       ],
       "aliases": [
         "Kendi",
@@ -8474,13 +8661,25 @@
         "胡卡",
         "huqqa",
         "qalyan",
-        "blue and white"
+        "blue and white",
+        "狮子戏绣球",
+        "克尔曼",
+        "仿款",
+        "TR:439-2015"
       ],
       "reading": [
         [
           "从水器到烟具",
           "按展签所述，长颈上安放烟锅，腹中盛水，吸烟者从侧管吸入经过水的烟气。与山水纹一件对看，壶肩短流最能说明器物用途的变化。"
+        ],
+        [
+          "器底的小方框",
+          "弗鲁姆文章图 21 把器身与底款并列。底心方框内的笔画借用了中国瓷器年款的样子，却读不出朝代和年号。与山水纹一件并看，两枚仿款各不相同，研究者据此将它们与克尔曼的作坊相联系。"
         ]
+      ],
+      "references": [
+        "blueFig21",
+        "blueGuide"
       ]
     },
     {
@@ -8528,7 +8727,25 @@
         "胡卡",
         "huqqa",
         "qalyan",
-        "blue and white"
+        "blue and white",
+        "克尔曼",
+        "仿款",
+        "TR:832-2015"
+      ],
+      "reading": [
+        [
+          "一条短流的去向",
+          "军持在南亚、东南亚有悠久的使用传统，景德镇曾为海外市场大量烧制。盛水器用以倒水的短流，到了伊朗水烟壶上成了接烟管的地方。"
+        ],
+        [
+          "从山水看到底款",
+          "将壶腹与诗铭盘并看，柳树、楼阁与坡岸一样能在曲面上铺开。弗鲁姆文章图 22 另刊器底，方框内几格弯曲的笔画，保留着仿中国年款的痕迹。"
+        ]
+      ],
+      "references": [
+        "blueFig22",
+        "blueGuide",
+        "blueTrade"
       ]
     },
     {
@@ -8704,6 +8921,16 @@
         "stonepaste",
         "fritware",
         "blue and white"
+      ],
+      "reading": [
+        [
+          "为什么把四角截短",
+          "托盘的长边给两只奔鹿留出前后追逐的余地。17 世纪，荷兰商人将伊朗青花陶运往欧洲，八角器也见于订货记录。和同藏的蓝红彩八角盘对看，可以看到相近的轮廓怎样容纳不同的画面。"
+        ]
+      ],
+      "references": [
+        "blueTrade",
+        "blueEssay"
       ]
     },
     {
@@ -8747,7 +8974,25 @@
         "石英胎",
         "砂玻陶",
         "stonepaste",
-        "fritware"
+        "fritware",
+        "克尔曼",
+        "Kirman",
+        "流苏款",
+        "TR:1291-2015"
+      ],
+      "reading": [
+        [
+          "盘底的流苏",
+          "弗鲁姆文章图 30 同时刊出正反两面。翻到底部，几笔细线垂成流苏。结合盘沿的卷叶锦地，研究者推测这面宽约 16 厘米的小托盘出自 17 世纪中叶的克尔曼。"
+        ],
+        [
+          "谁会订制八角盘",
+          "荷兰东印度公司的档案里，欧洲顾客曾订购八角形盘、杯等器物。明清之际中国外销瓷供应一度受阻，伊朗陶器也随荷兰商船远行。这笔订单说明当时的市场趣味，本盘的订制者仍不详。"
+        ]
+      ],
+      "references": [
+        "blueFig30",
+        "blueTrade"
       ]
     },
     {
@@ -8791,7 +9036,17 @@
         "石英胎",
         "砂玻陶",
         "stonepaste",
-        "fritware"
+        "fritware",
+        "TR:989-2015"
+      ],
+      "reading": [
+        [
+          "书页上的卷叶",
+          "红线在白地上折成对称的尖瓣，蓝色花枝从两侧包围上来。这一内一外，两套纹样分别让人想起波斯写本的彩饰和中国青花瓷。瓶腹微扁，展签还把它的轮廓同金属水瓶相联系。"
+        ]
+      ],
+      "references": [
+        "blueFig29"
       ]
     },
     {
@@ -8834,7 +9089,17 @@
         "砂玻陶",
         "stonepaste",
         "fritware",
-        "blue and white"
+        "blue and white",
+        "TR:1716-2015"
+      ],
+      "reading": [
+        [
+          "瓶肩下的风景",
+          "把鹿群上方的一圈如意头和下方的草木分开看，便能看出画工怎样用几道横带，把风景留给最鼓的一段瓶腹。图 23 还刊出了底部的方框款。展签断为 17 世纪后半叶，弗鲁姆文中则取世纪中叶。"
+        ]
+      ],
+      "references": [
+        "blueFig23"
       ]
     },
     {
@@ -8877,7 +9142,19 @@
         "石英胎",
         "砂玻陶",
         "stonepaste",
-        "fritware"
+        "fritware",
+        "克尔曼",
+        "Kirman",
+        "TR:515-2017"
+      ],
+      "reading": [
+        [
+          "同一枚开光的三种位置",
+          "罐上，红色开光隔开了左右两段山水。把它与长颈瓶和八角托盘并看，同一种书封式装饰可以纵向串联，也可以单独占据盘心。弗鲁姆把三件都归在 17 世纪中叶的克尔曼。"
+        ]
+      ],
+      "references": [
+        "blueFig28"
       ]
     },
     {
@@ -8963,7 +9240,16 @@
         [
           "一抹蓝色的几种来路",
           "卡尚杯属13世纪伊儿汗国时期。几何纹和花卉纹杯还跨越帖木儿与萨法维两朝。内蓝外褐的一件尤其难定，展签兼列萨法维伊朗与清代中国两种可能，年代或在17世纪。"
+        ],
+        [
+          "从白釉到白胎",
+          "9 世纪伊拉克陶工在陶胎上覆一层不透明白釉，再以钴蓝写字。到了 12 至 13 世纪，伊朗卡尚的陶工已能用石英、玻璃熔块与少量黏土配出白胎，隔着透明釉也能显出蓝色笔触。下排中央的小杯，正可用来回看这段早于元青花成熟的历史。"
         ]
+      ],
+      "references": [
+        "blueMetBowl",
+        "blueEssay",
+        "blueChina"
       ]
     },
     {
@@ -10044,6 +10330,98 @@
     "polNY": [
       "待考 · 纽约佳士得 2015 年第 94 号，附早期著录",
       "https://www.christies.com/en/lot/lot-5899962"
+    ],
+    "blueEssay": [
+      "Aimée Froom · 《海天之间》，《Arts of Asia》2020 年第 9–10 月刊",
+      "https://artsofasia.com/between-sea-and-sky-blue-and-white-ceramics-from-persia-and-beyond-at-the-museum-of-fine-arts-houston-2/"
+    ],
+    "blueExhibit": [
+      "休斯顿美术馆 · 2020–2021 年《海天之间》特展",
+      "https://www.mfah.org/art/exhibitions/between-sea-sky-blue-white-ceramics-persia-beyond"
+    ],
+    "blueGuide": [
+      "休斯顿美术馆 · 《海天之间》展览导览（PDF）",
+      "https://static.mfah.com/documents/mfah-between-sea-and-sky-gallery-guide.3513386940815144129.pdf"
+    ],
+    "blueFuchs": [
+      "Laure Soustiel · 《L’Orient des collectionneurs》，第 38 页，富克斯旧藏及同类器（PDF）",
+      "https://www.lauresoustiel.com/wp-content/uploads/2022/09/SOUSTIEL_Catalogue_L_Orient_des_collectionneurs.pdf#page=40"
+    ],
+    "blueBonhams": [
+      "伦敦邦瀚斯 · 2014 年 10 月 7 日，第 103 号，图录第 92 页（疑为本件，PDF）",
+      "https://images1.bonhams.com/original?src=Images%2Flive%2F2014-09%2F24%2FS-21722-0-2.pdf#page=94"
+    ],
+    "blueDragon": [
+      "休斯顿美术馆 · 龙年导览中的盘龙水烟壶座（PDF）",
+      "https://static.mfah.com/documents/year-of-the-dragon-scavenger-hunt.14160492282912197598.pdf"
+    ],
+    "blueGolombek": [
+      "Lisa Golombek · 《Persian Pottery in the First Global Age》第 2 章，出版方书目",
+      "https://doi.org/10.1163/9789004260924_004"
+    ],
+    "blueGolombekAlt": [
+      "1978 年伦敦苏富比第 130 号 · 见 Golombek 第 99 页注 72（Academia.edu）",
+      "https://www.academia.edu/47664928/Dominant_Fashions_and_Distinctive_Styles"
+    ],
+    "blueChina": [
+      "《伊朗百科全书》· 中国与波斯陶瓷的相互影响",
+      "https://www.iranicaonline.org/articles/chinese-iranian-xi/"
+    ],
+    "blueMet": [
+      "纽约大都会艺术博物馆 · 约 1640 年伊朗青花双龙纹盘",
+      "https://www.metmuseum.org/art/collection/search/451804"
+    ],
+    "blueMetBowl": [
+      "纽约大都会艺术博物馆 · 9 世纪伊拉克白釉钴蓝铭文碗",
+      "https://www.metmuseum.org/art/collection/search/451715"
+    ],
+    "blueTrade": [
+      "《伊朗百科全书》· 萨法维时期的中伊贸易与瓷器",
+      "https://www.iranicaonline.org/articles/chinese-iranian-iv/"
+    ],
+    "blueFig1": [
+      "Aimée Froom · 《海天之间》图 1，TR:1268-2015",
+      "https://artsofasia.com/between-sea-and-sky-blue-and-white-ceramics-from-persia-and-beyond-at-the-museum-of-fine-arts-houston-2/#:~:text=TR%3A1268%2D2015"
+    ],
+    "blueFig26": [
+      "Aimée Froom · 《海天之间》图 26，TR:1717-2015",
+      "https://artsofasia.com/between-sea-and-sky-blue-and-white-ceramics-from-persia-and-beyond-at-the-museum-of-fine-arts-houston-2/#:~:text=TR%3A1717%2D2015"
+    ],
+    "blueFig20": [
+      "Aimée Froom · 《海天之间》图 20，TR:327-2015",
+      "https://artsofasia.com/between-sea-and-sky-blue-and-white-ceramics-from-persia-and-beyond-at-the-museum-of-fine-arts-houston-2/#:~:text=TR%3A327%2D2015"
+    ],
+    "blueFig27": [
+      "Aimée Froom · 《海天之间》图 27，TR:310-2015",
+      "https://artsofasia.com/between-sea-and-sky-blue-and-white-ceramics-from-persia-and-beyond-at-the-museum-of-fine-arts-houston-2/#:~:text=TR%3A310%2D2015"
+    ],
+    "blueFig21": [
+      "Aimée Froom · 《海天之间》图 21，TR:439-2015",
+      "https://artsofasia.com/between-sea-and-sky-blue-and-white-ceramics-from-persia-and-beyond-at-the-museum-of-fine-arts-houston-2/#:~:text=TR%3A439%2D2015"
+    ],
+    "blueFig22": [
+      "Aimée Froom · 《海天之间》图 22，TR:832-2015",
+      "https://artsofasia.com/between-sea-and-sky-blue-and-white-ceramics-from-persia-and-beyond-at-the-museum-of-fine-arts-houston-2/#:~:text=TR%3A832%2D2015"
+    ],
+    "blueFig24": [
+      "Aimée Froom · 《海天之间》图 24，TR:1454-2015",
+      "https://artsofasia.com/between-sea-and-sky-blue-and-white-ceramics-from-persia-and-beyond-at-the-museum-of-fine-arts-houston-2/#:~:text=TR%3A1454%2D2015"
+    ],
+    "blueFig23": [
+      "Aimée Froom · 《海天之间》图 23，TR:1716-2015",
+      "https://artsofasia.com/between-sea-and-sky-blue-and-white-ceramics-from-persia-and-beyond-at-the-museum-of-fine-arts-houston-2/#:~:text=TR%3A1716%2D2015"
+    ],
+    "blueFig28": [
+      "Aimée Froom · 《海天之间》图 28，TR:515-2017",
+      "https://artsofasia.com/between-sea-and-sky-blue-and-white-ceramics-from-persia-and-beyond-at-the-museum-of-fine-arts-houston-2/#:~:text=TR%3A515%2D2017"
+    ],
+    "blueFig29": [
+      "Aimée Froom · 《海天之间》图 29，TR:989-2015",
+      "https://artsofasia.com/between-sea-and-sky-blue-and-white-ceramics-from-persia-and-beyond-at-the-museum-of-fine-arts-houston-2/#:~:text=TR%3A989%2D2015"
+    ],
+    "blueFig30": [
+      "Aimée Froom · 《海天之间》图 30，TR:1291-2015",
+      "https://artsofasia.com/between-sea-and-sky-blue-and-white-ceramics-from-persia-and-beyond-at-the-museum-of-fine-arts-houston-2/#:~:text=TR%3A1291%2D2015"
     ]
   },
   "selections": {
