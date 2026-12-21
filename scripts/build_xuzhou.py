@@ -2,14 +2,14 @@
 from pathlib import Path
 from html import escape as e
 import json,re
-from build_paintings import frame
+from painting_layout import frame
 from build_xuzhou_map import entry as map_entry, render as map_page
 from museum_assets import asset_url
 from build_xuzhou_comparisons import render as illustrated_comparisons
 from build_xuzhou_study import render as sri_lanka_study, notes as study_notes
 ROOT=Path(__file__).resolve().parents[1]
 BASE=ROOT/'museum-notes/xuzhou'
-from xuzhou_selection import READ, selected, close_views
+from xuzhou_selection import selected, close_views, PICKS
 def build():
  d=json.loads((BASE/'data/works.json').read_text());photos=json.loads((BASE/'data/photos.json').read_text());works=d['works'];byid={w['id']:w for w in works}
  photos.update(json.loads((BASE/'data/revisits.json').read_text())['photos'])
@@ -37,7 +37,7 @@ def build():
   return f'<article class="xz-card" id="{w["id"]}" data-region="{w["region_group"]}"><a href="{prefix}{w["id"]}/">{photo(w["main_photo"],w["title"]+" · "+w["region_label"],prefix,card=True)}<h3>{e(w["title"])}</h3></a><p class="xz-meta">{e(w["region_label"])} · {e(w["date_display"])}</p><p class="xz-material">{e(w["material_label"])}</p><p>{e(w["short"])}</p></article>'
  body=f'<div class="wrap xz-heading"><p class="eyebrow">THE XUZHOU COLLECTION / HOUSTON</p><h1>{d["title"]}</h1><nav class="xz-nav" aria-label="专题章节"><a href="#reading">精选</a><a href="#catalogue">全部图录</a></nav></div>'
  intro_paragraphs=''.join('<p>'+e(t)+'</p>' for t in d['intro'])
- body+=f'<section class="wrap xz-intro"><p>两三年来，我几乎每周都会走进休斯顿美术馆。一次次重逢之间，这些来自遥远年代与不同地域的造像，渐渐成了我在这座城市里熟悉的陪伴。</p><details><summary>展厅与自序</summary>'+f'<figure class="xz-hero">{photo(d["hero"],"休斯顿美术馆的虚舟收藏展厅 · 中央为智慧佛立像",eager=True)}<figcaption>休斯顿美术馆 · 展厅中央的智慧佛与周围造像 · Merton摄</figcaption></figure><section class="xz-preface"><blockquote class="xz-epigraph"><p>“{e(d["epigraph"]["text"])}”</p><footer>——{e(d["epigraph"]["source"])}</footer></blockquote>{intro_paragraphs}<p class="xz-meta">{e(d["brief"])} <a href="#about">关于这份收藏 ↓</a></p></section></details>'+READ+'</section>'
+ body+=f'<figure class="wrap xz-hero">{photo(d["hero"],"休斯顿美术馆的虚舟收藏展厅 · 中央为智慧佛立像",eager=True)}<figcaption>休斯顿美术馆 · 展厅中央的智慧佛与周围造像 · Merton摄</figcaption></figure><section class="wrap xz-intro"><blockquote class="xz-epigraph"><p>“{e(d["epigraph"]["text"])}”</p><footer>——{e(d["epigraph"]["source"])}</footer></blockquote>{intro_paragraphs}<p class="xz-meta">{e(d["brief"])} <a href="#about">关于这份收藏 ↓</a></p></section>'
  body+=selected(byid,photo)
  body+='<section class="wrap xz-section" id="catalogue"><p class="eyebrow">THE NOTEBOOK / 28 WORKS</p><h2>全部图录</h2><p>按地区翻看，也从一尊像走向相近的姿态、材料或故事。</p><div class="xz-filters" hidden aria-label="按地区筛选"><button type="button" data-region-filter="all" aria-pressed="true">全部</button>'+''.join(f'<button type="button" data-region-filter="{k}" aria-pressed="false">{e(t)}</button>' for k,t in d['groups'])+'</div><p class="xz-count" role="status" aria-live="polite">28件虚舟收藏作品</p>'
  for k,t in d['groups']:
@@ -164,5 +164,5 @@ def build():
  p=photos[d['hero']];v=p['variants'][0]
  entry=f'<a class="issue-link" href="xuzhou/"><img src="xuzhou/images/{v["file"]}" alt="休斯顿美术馆虚舟收藏展厅" width="{p["width"]}" height="{p["height"]}" loading="lazy"><div><p class="eyebrow">THE XUZHOU COLLECTION / HOUSTON</p><h2>虚舟收藏</h2><blockquote class="xz-entry-epigraph"><p>“{e(d["epigraph"]["text"])}”</p><cite>——{e(d["epigraph"]["source"])}</cite></blockquote><p class="issue-meta">28件虚舟造像<br>南亚 / 东南亚 / 喜马拉雅 / 东亚</p><span class="text-link">进入这个专题 →</span></div></a>'
  home.write_text(s.replace(anchor,'<!-- xuzhou-entry -->'+entry+'<!-- /xuzhou-entry -->'+anchor,1))
- print('Built Xuzhou: 28 collection works; 8 selections; map guide; 30 pages.')
+ print(f'Built Xuzhou: 28 collection works; {len(PICKS)} selections; map guide; 30 pages.')
 if __name__=='__main__':build()

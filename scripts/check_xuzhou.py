@@ -2,7 +2,7 @@
 from pathlib import Path
 from collections import Counter
 from PIL import Image
-import hashlib,json
+import hashlib,json,re
 ROOT=Path(__file__).resolve().parents[1];base=ROOT/'museum-notes/xuzhou'
 d=json.loads((base/'data/works.json').read_text());ps=json.loads((base/'data/photos.json').read_text());ws={w['id']:w for w in d['works']}
 assert len(ws)==28 and all(w['collection']=='xuzhou' for w in ws.values())
@@ -27,7 +27,7 @@ assert {w['id'] for w in archive}=={'n01','n02'}
 assert all(not (base/w['id']/'index.html').exists() for w in archive)
 assert '1049' in ws['x26']['detail_photos'] and '木座' in ws['x25']['record_note']
 from xuzhou_selection import PICKS
-assert len(PICKS)==8 and set(PICKS)<=set(ws)
+assert len(PICKS)==12 and set(PICKS)<=set(ws)
 for w in ws.values():
  assert w['visit_date'] is None and len(w['notes'])>=2
  assert w['evidence']['independent_full_resolution_label_review']
@@ -39,10 +39,11 @@ for n,p in original_inventory.items():
  original=base/'images'/p['original'];assert hashlib.sha256(original.read_bytes()).hexdigest()==p['sha256']
  for v in p['variants']:
   with Image.open(base/'images'/v['file']) as im:assert im.size==(v['width'],v['height']) and im.width<=p['width']
-html=(base/'index.html').read_text();assert html.count('class="xz-card"')==28 and html.count('class="xz-feature"')==8
+html=(base/'index.html').read_text();assert html.count('class="xz-card"')==28 and html.count('class="xz-feature"')==len(PICKS)
+assert re.findall(r'<article class="xz-feature"><a href="(x\d+)/">',html)==list(PICKS)
 assert 'neighbors' not in html and '邻展' not in html
 assert 'xuzhou/' in (ROOT/'museum-notes/index.html').read_text()
-print('PASS Xuzhou: 28 collection identities, 2 unpublished archived records, 115 SHA-256 originals, 230 uncropped derivatives, labels, source IDs, 8 selections, 29 collection pages.')
+print('PASS Xuzhou: 28 collection identities, 2 unpublished archived records, 115 SHA-256 originals, 230 uncropped derivatives, labels, source IDs, 12 selections, 29 collection pages.')
 x22=ws['x22'];x22_html=(base/'x22/index.html').read_text()
 assert x22['main_photo']=='x22-revisit-full' and x22['label_photo']=='1029'
 assert {'1027','1028'}<=set(x22['detail_photos'])

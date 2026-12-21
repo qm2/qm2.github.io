@@ -1,5 +1,4 @@
 """Selected works and close views for the Xuzhou catalogue."""
-import re
 
 BASE_URL = 'https://images.mertonmuseum.com/museum-notes/xuzhou/details/20261220/'
 VIEWS = {
@@ -9,32 +8,27 @@ VIEWS = {
  'x23': (10, ['正面看银身与局部鎏金','侧面看发髻与垂至膝前的手','斜侧看臂钏、肩侧花朵与裙纹'])
 }
 PICKS = {
- 'x14':'我总在这双眼睛前停下来。眼睑压住一线银光，嘴角似乎含笑，神情里却有几分忧郁。',
- 'x15':'右手食指将近未近脸颊，另一边，一枝未开的莲花贴着肩头。',
- 'x22':'莲花在肩侧盛开。观音低首向右，一手撑座，一手向前摊开。',
- 'x23':'金色沿着项圈、臂钏和裙裾铺开，衬出银质面庞上细细的眉眼。',
- 'x17':'方座上的题记，把造像的比丘、父母和师长留在了一起。',
- 'x07':'水晶嵌入双眼，薄衣贴着宽阔的肩背落下。',
- 'x27':'皇兴四年，王钟夫妇把与观音共生一处的心愿刻在像座上。',
- 'x28':'一层层漆布塑出眼睑和唇线。移去泥芯，留下中空的佛首。'
+    'x01': '起初经过它时，我没有停留很久。读过它的身世，再来看，才从低垂的眉眼，一直看到背后敞开的像身。',
+    'x24': '沿着层层垂下的衣摆，目光落到双狮之间的石座上。比丘法兴把父母、眷属和一切众生都写进了愿文。',
+    'x28': '头顶的发纹多已脱落，额际还留着几缕细线。薄薄的漆布塑出了饱满的面颊与微垂的眼睑。',
+    'x02': '魔罗持弓，魔军举臂俯身。越是看遍两侧翻腾的面孔，越能感到中央那张脸的安静。',
+    'x05': '灰泥塑出的衣褶从领口一层层垂到相叠的双手，在膝前又聚成几道深折。',
+    'x07': '薄衣贴着肩背，胸前几乎看不见褶皱。双眼嵌入的水晶接住了展柜里的光。',
+    'x04': '从嵌银的双眼看到越过膝头的指尖，下面两层莲瓣一仰一覆。',
+    'x22': '一手撑座，一手向前摊开。头微微低下，手却向人伸出。',
+    'x26': '绕到背光之后，还能看见一位树下沉思的菩萨。座上刻着为父母发下的愿。',
+    'x27': '莲花升到肩旁。王钟夫妇在像座上写下心愿，愿与观音菩萨共生一处。',
+    'x25': '从高冠、窄腰到垂直的裙纹，双手一高一低，打破了修长身形的对称。',
+    'x17': '层层衣褶之下，方座上的铭文留下了一位比丘的名字，也提到了他的父母与师长。',
 }
-READ = """<details class="xz-texts"><summary>经与像 · 从《法华经》读起</summary>
-<p>鸠摩罗什译《妙法莲华经》的开头，弥勒见佛放光，向文殊问起眼前的瑞相。回到展柜，一边是<a href="x14/">可能表现弥勒的垂足佛</a>，一边是<a href="x23/">童子相文殊</a>。经中一问一答的两位菩萨，在相隔数百年的两件造像中各有面貌。</p>
-<p>读到〈观世音菩萨普门品〉，经文写的是众生在危难中称念观音名号。<a href="x27/">北魏的发愿铭</a>留下了具体的祈愿。再看<a href="x15/">斯瓦特</a>与<a href="x22/">尼泊尔</a>，同一枝莲花在一尊像上含苞，在另一尊像上盛开。</p>
-<p>这些作品可以和经文对读，尚不足以认定它们依据同一部经典制作。沿着地图看僧侣与译本的行迹，再回到各地的造像。</p>
-<p class="source"><a href="https://cbetaonline.dila.edu.tw/zh/T0262_001">〈序品〉 ↗</a> · <a href="https://cbetaonline.dila.edu.tw/zh/T0262_007">〈普门品〉 ↗</a> · <a href="map/">山海之间 · 传播地图 →</a></p></details>"""
+
 
 def selected(byid, photo):
     parts = ['<section class="wrap xz-section" id="reading"><p class="eyebrow">SELECTED WORKS</p><h2>精选</h2><div class="xz-reading-grid">']
     for key, note in PICKS.items():
         w = byid[key]
         title = w['title']
-        if key in VIEWS:
-            start, captions = VIEWS[key]
-            src = BASE_URL + f'view-{start:02}-'
-            pic = f'<span class="image-box"><img src="{src}480.webp" srcset="{src}480.webp 480w, {src}1280.webp 1280w" sizes="(max-width:700px) 90vw, 480px" alt="{captions[0]}" loading="lazy"></span>'
-        else:
-            pic = photo(w['main_photo'], title, card=True)
+        pic = photo(w['main_photo'], title + ' · ' + w['region_label'], card=True)
         parts.append(f'<article class="xz-feature"><a href="{key}/">{pic}<h3>{title}</h3></a><p class="xz-meta">{w["region_label"]} · {w["date_display"]}</p><p>{note}</p></article>')
     return ''.join(parts) + '</div></section>'
 
