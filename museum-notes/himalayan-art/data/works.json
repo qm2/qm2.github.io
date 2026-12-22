@@ -1268,7 +1268,7 @@
   },
   {
     "work_id": "w1506",
-    "title_zh": "佛与二菩萨禅定像",
+    "title_zh": "斯瓦特佛与二菩萨浮雕",
     "title_en": "Meditating Buddha Attended by Two Bodhisattvas",
     "date_label": "7—8世纪",
     "date_start": 600,
@@ -1335,11 +1335,111 @@
     "alternate_photos": [],
     "object_type": "sculpture",
     "map_enabled": true,
-    "image_alt_zh": "佛与二菩萨禅定像 · 7—8世纪 · Merton现场摄影",
+    "image_alt_zh": "斯瓦特佛与二菩萨浮雕 · 7—8世纪 · Merton现场摄影",
     "primary_path": "images/originals/h1506.jpg",
     "thumbnail_path": "images/h1506-400.webp",
     "reader_notes": [],
-    "shelf": "northwest"
+    "shelf": "northwest",
+    "standalone_note": true,
+    "site_links": [],
+    "dimensions_display": "高 56.5 厘米，宽 57.8 厘米，厚 12.7 厘米",
+    "search_aliases": [
+      "佛与二菩萨禅定像",
+      "禅定印",
+      "施愿印",
+      "狮座",
+      "供养人",
+      "Kronos",
+      "Kossak",
+      "乌仗那"
+    ],
+    "catalogue_sections": [
+      {
+        "title": "五个人物，三种大小",
+        "paragraphs": [
+          {
+            "text": "这块大理石接近正方形。佛陀结跏趺坐，双手在腹前相叠，结禅定印。两旁的菩萨虽然站着，头顶也远低于坐佛。再往下看，座脚两侧还各有一个更小的人。",
+            "source_ids": [
+              "S02",
+              "S196"
+            ]
+          },
+          {
+            "text": "主尊的面容已经磨损，头光两边仍能看见一簇簇向上翻卷的火焰。两位菩萨都垂下右手，掌心向外，作施愿印。中央的佛双手安放在膝上，两侧菩萨的手却伸向座旁的人。",
+            "source_ids": [
+              "S02",
+              "S183"
+            ]
+          }
+        ]
+      },
+      {
+        "title": "双狮和跪在两旁的人",
+        "paragraphs": [
+          {
+            "text": "沿着佛陀盘起的双腿向下看，座面下方有两头正面朝外的狮子。狮身残损，乍看很像两根短柱。最外侧的两个人转身朝向中央，画面右下角还看得出屈膝跪坐的轮廓。",
+            "source_ids": [
+              "S196"
+            ]
+          },
+          {
+            "text": "大都会推测这两人是供养这块浮雕的人，具体身份不详。馆方还指出，双狮承托佛座的做法，也见于吉尔吉特勃律王朝的金属造像。两地的工匠用不同的材料，刻画了相近的狮座。",
+            "source_ids": [
+              "S02"
+            ]
+          }
+        ],
+        "detail_box": [
+          57,
+          1010,
+          1160,
+          382
+        ],
+        "detail_caption": "座下的双狮和两端朝向中央的小像"
+      },
+      {
+        "title": "胸前的衣纹与菩萨手中的花",
+        "paragraphs": [
+          {
+            "text": "佛陀两肩的衣褶斜向下垂，在胸腹间连成一层套一层的弧线。大都会策展人 Kurt Behrendt 在研究犍陀罗造像对亚洲各地的影响时，特意选了这件浮雕，指出这种 U 形衣纹也是东亚「优填王造像」一类佛像的特征。相传优填王曾请工匠为在世的释迦牟尼造像，后世又不断摹制。衣纹的相似之处还不足以证明这件浮雕就是摹本。",
+            "source_ids": [
+              "S194"
+            ]
+          },
+          {
+            "text": "两侧菩萨究竟是谁，辨认起来就困难些。研究斯瓦特石刻的 Anna Filigenzi 注意到，右侧菩萨手里的东西可能是一枝长茎莲花，形状却不太寻常。仅凭残存的轮廓，很难确定菩萨的名号。",
+            "source_ids": [
+              "S195"
+            ]
+          }
+        ]
+      },
+      {
+        "title": "从斯瓦特河谷到纽约",
+        "paragraphs": [
+          {
+            "text": "斯瓦特河谷古称乌仗那。在河谷的交通要道旁，许多同类佛像直接刻在巨石上。这件是一块厚约 13 厘米的大理石浮雕，馆方没有公布确切出土地，也无法确定它原先供奉在什么地方。",
+            "source_ids": [
+              "S02",
+              "S194"
+            ]
+          },
+          {
+            "text": "最迟在 1986 年，纽约收藏家 Evelyn Kranes Kossak 已经收藏了它，并从这一年起借给大都会展出。九年后，她将这件 Kronos 旧藏正式捐给博物馆。馆藏号开头的 1995，记的就是捐赠年份。",
+            "source_ids": [
+              "S02"
+            ]
+          },
+          {
+            "text": "2012 至 2013 年，大都会又将它选入「丝绸之路上的佛教」展览。",
+            "source_ids": [
+              "S02"
+            ]
+          }
+        ]
+      }
+    ],
+    "region_display": "今巴基斯坦北部，斯瓦特河谷"
   },
   {
     "work_id": "w1508",
@@ -3124,7 +3224,7 @@
   },
   {
     "work_id": "w1546",
-    "title_zh": "曾由西藏王族僧人供奉的克什米尔佛",
+    "title_zh": "克什米尔佛立像",
     "title_en": "Standing Buddha",
     "date_label": "约900年",
     "date_start": 875,
@@ -3204,19 +3304,142 @@
     "alternate_photos": [],
     "object_type": "sculpture",
     "map_enabled": true,
-    "image_alt_zh": "曾由西藏王族僧人供奉的克什米尔佛 · 约900年 · Merton现场摄影",
+    "image_alt_zh": "克什米尔佛立像 · 约900年 · Merton现场摄影",
     "primary_path": "images/originals/h1546.jpg",
     "thumbnail_path": "images/h1546-400.webp",
     "reader_notes": [],
-    "site_links": [
-      {
-        "href": "../w4469/",
-        "label": "对看 · 克什米尔观音坐像"
-      }
-    ],
+    "site_links": [],
     "shelf": "northwest",
     "pick_region": "克什米尔",
-    "pick_note": "左手拈起衣角，一足微微探出莲座。"
+    "pick_note": "右足探出莲座，方台上刻着古格王子那嘎拉咱的名字。",
+    "standalone_note": true,
+    "dimensions_display": "通高 98.1 厘米",
+    "search_aliases": [
+      "曾由西藏王族僧人供奉的克什米尔佛",
+      "那嘎拉咱",
+      "Nāgarāja",
+      "Nagaraja",
+      "古格",
+      "益西沃",
+      "释迦牟尼",
+      "施无畏印",
+      "藏文"
+    ],
+    "catalogue_sections": [
+      {
+        "title": "伸出莲座的右脚",
+        "paragraphs": [
+          {
+            "text": "佛的左脚稳稳踩在莲座上，右脚却向外斜伸，脚趾越过了莲瓣的边缘。膝盖微屈，腰身随之向一旁弯去。从斜侧面看，像是下一步就要走下莲台。",
+            "source_ids": [
+              "S10"
+            ]
+          },
+          {
+            "text": "右手抬到胸前，掌心向外，作施无畏印。左手垂下，指尖捏住衣角。薄薄的袈裟贴着双腿，身后却垂下宽阔的一片。再往外，带有火焰纹的弧形边框是残存的背光。",
+            "source_ids": [
+              "S10",
+              "S190"
+            ]
+          }
+        ],
+        "photos": [
+          "h4405",
+          "h4410"
+        ]
+      },
+      {
+        "title": "衣纹为什么这么浅",
+        "paragraphs": [
+          {
+            "text": "胸前几道衣纹一直垂到腹部，起伏已经很浅。手掌、鼻尖和膝头也显得格外光滑。克利夫兰美术馆把这种磨损与克什米尔的浴佛仪式联系起来。供奉时，人们会把水等液体浇在像身上。",
+            "source_ids": [
+              "S10"
+            ]
+          },
+          {
+            "text": "这些磨痕能帮助我们理解佛像曾经怎样受到礼拜。要知道谁曾供奉它，还得看莲座下的方台。",
+            "source_ids": []
+          }
+        ],
+        "photos": [
+          "h4411"
+        ]
+      },
+      {
+        "title": "方座上刻着谁的名字",
+        "paragraphs": [
+          {
+            "text": "方台正面刻着一行很浅的藏文。Amy Heller 在论文注释中录下了这行字，转写为 lha btsun na ga ra dza’i thugs dam，意思是「王族僧人那嘎拉咱的个人供像」。",
+            "source_ids": [
+              "S189"
+            ]
+          },
+          {
+            "text": "那嘎拉咱（Nāgarāja）是古格国王益西沃的儿子，约在 11 世纪初活动。开头的 lha btsun 表明他出身王室，后来出家。",
+            "source_ids": [
+              "S191",
+              "S189"
+            ]
+          },
+          {
+            "text": "末尾的 thugs dam 尤其值得留意。Yannick Laurent 比较了九尊刻有王子名字的造像，其中只有三尊用了这个词。它指王子本人修持时所供奉的圣像。这行字没有说明谁出资铸造，也没有给出铸造年份。",
+            "source_ids": [
+              "S190"
+            ]
+          }
+        ],
+        "photos": [
+          "h4409"
+        ],
+        "detail_photo": "h4409",
+        "detail_box": [
+          400,
+          556,
+          920,
+          155
+        ],
+        "detail_caption": "方台正中的藏文，末尾是 thugs dam"
+      },
+      {
+        "title": "约 900 年，还是约 1000 年",
+        "paragraphs": [
+          {
+            "text": "馆方将这尊立佛定在约 900 年。按这个年代推算，王子得到它时，佛像已经有近百年历史。Christian Luczanits 和 Laurent 则将它定在 10 世纪末至 11 世纪初，与王子的生活年代相近。Laurent 列出的依据包括金属成分分析、造型风格和藏文题记。",
+            "source_ids": [
+              "S10",
+              "S191",
+              "S190"
+            ]
+          },
+          {
+            "text": "伸向前方的脚也引出了另一种解释。藏文文献里有一类立像叫「释迦牟尼入城像」。Laurent 推测，身体微屈、左手提着衣角的这尊佛，可能就属于这一类。他也提醒，这个名称在当时或许泛指左手提衣的立佛。",
+            "source_ids": [
+              "S190"
+            ]
+          }
+        ]
+      },
+      {
+        "title": "从古格王室到克利夫兰",
+        "paragraphs": [
+          {
+            "text": "王子供奉之后，这尊立佛曾在哪座寺院保存，又怎样离开喜马拉雅地区，目前仍不清楚。馆方公布的近现代记录从纽约古董商 J. J. Klejman 开始。1966 年，克利夫兰美术馆以 John L. Severance 基金向他购入此像。",
+            "source_ids": [
+              "S192"
+            ]
+          },
+          {
+            "text": "同年秋天，立佛参加了该馆建馆五十周年新藏品展。次年，馆长 Sherman E. Lee 在馆刊发表克什米尔雕塑研究，刊出这尊立佛的照片。",
+            "source_ids": [
+              "S192",
+              "S193"
+            ]
+          }
+        ]
+      }
+    ],
+    "region_display": "克什米尔，古格王室旧藏"
   },
   {
     "work_id": "w1548",
@@ -13575,8 +13798,8 @@
   },
   {
     "work_id": "w4760",
-    "title_zh": "克什米尔自在坐观音（带马头）",
-    "title_en": "Seated Lokesvara",
+    "title_zh": "三面四臂观音坐像",
+    "title_en": "Seated Lokeśvara",
     "date_label": "8—9世纪",
     "date_start": 700,
     "date_end": 899,
@@ -13592,9 +13815,9 @@
       "h4763"
     ],
     "detail_photos": [
-      "h4761",
       "h4762",
-      "h4763"
+      "h4763",
+      "h4761"
     ],
     "label_photos": [
       "h4764"
@@ -13603,9 +13826,11 @@
     "scope": "himalayan",
     "metadata_basis": "museum_label",
     "verification_status": "label_checked",
-    "source_ids": [],
+    "source_ids": [
+      "S184"
+    ],
     "public": true,
-    "materials_display": "黄铜，银与铜镶嵌，残彩",
+    "materials_display": "黄铜嵌银、红铜，残留彩绘",
     "reading_unit_ids": [],
     "chapter_ids": [],
     "map_associations": [
@@ -13622,12 +13847,8 @@
     "has_shared_frame": false,
     "object_type": "sculpture",
     "map_enabled": true,
-    "image_alt_zh": "克什米尔莲华自在观音 · Merton现场摄影",
+    "image_alt_zh": "三面四臂观音坐像 · 8—9世纪 · Merton现场摄影",
     "reader_notes": [],
-    "catalogue_paragraphs": [
-      "现场看异常精致，眼、唇与胸前镶嵌格外醒目。展签指出，此像虽为寂静相自在观音（Lokeśvara），却带有马头、两侧忿怒面及金刚杵等特征；冠上还有阿弥陀佛小像。",
-      "年代与材质据现场展签；2026年12月15日观看。"
-    ],
     "site_links": [],
     "primary_photo": "h4760",
     "default_gallery_photos": [
@@ -13640,9 +13861,112 @@
     "primary_path": "https://images.mertonmuseum.com/museum-notes/himalayan-art/images/slam-2026/4760-74ee05c83d7d.webp",
     "thumbnail_path": "https://images.mertonmuseum.com/museum-notes/himalayan-art/images/slam-2026/4760-74ee05c83d7d.webp",
     "shelf": "northwest",
-    "dimensions_display": "",
+    "dimensions_display": "高 21.3 厘米，宽 12.4 厘米，深 8.7 厘米",
     "public_label_photos": [
       "h4764"
+    ],
+    "standalone_note": true,
+    "search_aliases": [
+      "克什米尔自在坐观音（带马头）",
+      "马头观音",
+      "自在观音",
+      "Hayagriva",
+      "Lokesvara",
+      "Davis",
+      "阿弥陀佛"
+    ],
+    "catalogue_sections": [
+      {
+        "title": "马头下还有一尊小佛",
+        "paragraphs": [
+          {
+            "text": "从马鼻向下看，宝冠正中坐着一尊小小的阿弥陀佛。再往下，观音双眼微垂，两侧却各伸出一张蓄须的脸，眉头紧锁，朝向左右。侧过来看，马颈从冠后升起，马头向前探出。",
+            "source_ids": [
+              "S185",
+              "S186"
+            ]
+          },
+          {
+            "text": "马头和金刚杵让人想到马头观音（Hayagrīva）。据展签解释，马头也暗示观音的声音如马嘶一般响亮，令人畏惧。造像正面却很安静，右手掌心朝外，顺着膝头垂下。",
+            "source_ids": [
+              "S185"
+            ]
+          }
+        ],
+        "photos": [
+          "h4762",
+          "h4763"
+        ]
+      },
+      {
+        "title": "为什么有两种题名",
+        "paragraphs": [
+          {
+            "text": "圣路易斯美术馆用的是「观音坐像」（Seated Lokeśvara）。Ian Alsop 则在图版中题作 Hayagriva Lokesvara，强调冠顶的马头。",
+            "source_ids": [
+              "S184",
+              "S186"
+            ]
+          },
+          {
+            "text": "2013 年，Robert Linrothe 在圣路易斯讲到这尊像时，提出了另一种观看顺序。在西藏西部的信众眼里，冠中那尊阿弥陀佛或许更醒目。凭这尊小佛，就能认出观音。",
+            "source_ids": [
+              "S185"
+            ]
+          }
+        ]
+      },
+      {
+        "title": "两层莲瓣之间",
+        "paragraphs": [
+          {
+            "text": "观音右腿盘起，左腿从座前垂下。上层莲瓣向上托住身体，下层宽大的莲瓣向下铺开。两层之间收得很细，垂下的左腿正好跨过这道凹槽。",
+            "source_ids": [
+              "S187"
+            ]
+          },
+          {
+            "text": "眼白、嘴唇和胸前的细小亮点用了银和红铜镶嵌。深色的黄铜表面衬得眼睛尤其明亮，连转到侧面的两张脸也能看清目光的方向。",
+            "source_ids": []
+          },
+          {
+            "text": "馆方将它定为 8 至 9 世纪的克什米尔作品。Alsop 的图版给出的年代较晚，约为 9 世纪中叶至 11 世纪初。他在正文中还注意到串珠项链和双层莲座，提出制作地也可能在斯瓦特。",
+            "source_ids": [
+              "S184",
+              "S186",
+              "S187"
+            ]
+          }
+        ],
+        "photos": [
+          "h4761"
+        ]
+      },
+      {
+        "title": "一张旧照片认出了这尊观音",
+        "paragraphs": [
+          {
+            "text": "1949 年，圣路易斯收藏家 J. Lionberger Davis 在阿姆斯特丹买下这尊像。次年，他把它借给洛杉矶的《The Art of Greater India》展览。第 143 号展品名为 Brahma-Griva，图录把它归到尼泊尔，年代定在 13 至 15 世纪。",
+            "source_ids": [
+              "S188"
+            ]
+          },
+          {
+            "text": "旧图录记高约 27.6 厘米，后来的测量只有 21.3 厘米。题名、产地、年代和尺寸都变了。2024 年，Alisha Sijapati 和 Erin L. Thompson 在论文中解释，她们能把两份记录对上，靠的是旧图录里那张照片。",
+            "source_ids": [
+              "S188",
+              "S186"
+            ]
+          },
+          {
+            "text": "Davis 于 1955 年将它捐给圣路易斯美术馆。2015 年，它又参加了鲁宾艺术博物馆的克什米尔佛教艺术展。它在抵达阿姆斯特丹以前的经历，仍缺少可靠记录。",
+            "source_ids": [
+              "S188",
+              "S184"
+            ]
+          }
+        ]
+      }
     ]
   },
   {

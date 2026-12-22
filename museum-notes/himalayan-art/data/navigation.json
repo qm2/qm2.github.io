@@ -493,7 +493,7 @@
     {
       "shelf": "northwest",
       "work_id": "w1506",
-      "title_zh": "佛与二菩萨禅定像",
+      "title_zh": "斯瓦特佛与二菩萨浮雕",
       "title_en": "Meditating Buddha Attended by Two Bodhisattvas",
       "date_start": 600,
       "date_end": 799,
@@ -517,12 +517,10 @@
         "c1"
       ],
       "collection": "纽约大都会艺术博物馆",
-      "search": "佛与二菩萨禅定像 Meditating Buddha Attended by Two Bodhisattvas 1995.570.2 大理石 纽约大都会艺术博物馆 纽约大都会艺术博物馆  斯瓦特河谷",
+      "search": "斯瓦特佛与二菩萨浮雕 Meditating Buddha Attended by Two Bodhisattvas 1995.570.2 大理石 纽约大都会艺术博物馆 纽约大都会艺术博物馆 今巴基斯坦北部，斯瓦特河谷 斯瓦特河谷 佛与二菩萨禅定像 禅定印 施愿印 狮座 供养人 Kronos Kossak 乌仗那",
       "material": "石",
       "theme": "佛",
-      "reading_unit_ids": [
-        "u01"
-      ]
+      "reading_unit_ids": []
     },
     {
       "shelf": "court",
@@ -963,7 +961,7 @@
     {
       "shelf": "northwest",
       "work_id": "w1546",
-      "title_zh": "曾由西藏王族僧人供奉的克什米尔佛",
+      "title_zh": "克什米尔佛立像",
       "title_en": "Standing Buddha",
       "date_start": 875,
       "date_end": 925,
@@ -987,12 +985,10 @@
         "c1"
       ],
       "collection": "克利夫兰美术馆",
-      "search": "曾由西藏王族僧人供奉的克什米尔佛 Standing Buddha 1966.30 黄铜嵌银与铜 克利夫兰美术馆 克利夫兰美术馆  克什米尔",
+      "search": "克什米尔佛立像 Standing Buddha 1966.30 黄铜嵌银与铜 克利夫兰美术馆 克利夫兰美术馆 克什米尔，古格王室旧藏 克什米尔 曾由西藏王族僧人供奉的克什米尔佛 那嘎拉咱 Nāgarāja Nagaraja 古格 益西沃 释迦牟尼 施无畏印 藏文",
       "material": "金属",
       "theme": "佛",
-      "reading_unit_ids": [
-        "u02"
-      ]
+      "reading_unit_ids": []
     },
     {
       "shelf": "painting",
@@ -4881,8 +4877,8 @@
     {
       "shelf": "northwest",
       "work_id": "w4760",
-      "title_zh": "克什米尔自在坐观音（带马头）",
-      "title_en": "Seated Lokesvara",
+      "title_zh": "三面四臂观音坐像",
+      "title_en": "Seated Lokeśvara",
       "date_start": 700,
       "date_end": 899,
       "date_label": "8—9世纪",
@@ -4903,7 +4899,7 @@
       "thumbnail_path": "https://images.mertonmuseum.com/museum-notes/himalayan-art/images/slam-2026/4760-74ee05c83d7d.webp",
       "chapter_ids": [],
       "collection": "圣路易斯美术馆",
-      "search": "克什米尔自在坐观音（带马头） Seated Lokesvara 256:1955 黄铜，银与铜镶嵌，残彩 圣路易斯美术馆 圣路易斯美术馆 克什米尔 克什米尔",
+      "search": "三面四臂观音坐像 Seated Lokeśvara 256:1955 黄铜嵌银、红铜，残留彩绘 圣路易斯美术馆 圣路易斯美术馆 克什米尔 克什米尔 克什米尔自在坐观音（带马头） 马头观音 自在观音 Hayagriva Lokesvara Davis 阿弥陀佛",
       "material": "金属",
       "theme": "观音",
       "reading_unit_ids": []
@@ -4964,7 +4960,6 @@
       "id": "u01",
       "title": "一位王后留下的名字",
       "works": [
-        "w1506",
         "w1715"
       ]
     },
@@ -4972,7 +4967,6 @@
       "id": "u02",
       "title": "克什米尔的身体，与藏文的痕迹",
       "works": [
-        "w1546",
         "w1526"
       ]
     },

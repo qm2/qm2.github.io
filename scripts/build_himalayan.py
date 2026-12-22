@@ -133,7 +133,9 @@ def build(base=BASE, integrate=True):
             out+='<section><h2>'+e(section['title'])+'</h2>'
             if 'detail_box' in section:
                 # Display a detail of the existing full photograph, without a new asset.
-                m=manifest[w['primary_photo']]
+                photo=section.get('detail_photo',w['primary_photo'])
+                assert photo==w['primary_photo'] or photo in section.get('photos',[])
+                m=manifest[photo]
                 x,y,width,height=section['detail_box']
                 assert 0<=x<x+width<=m['width'] and 0<=y<y+height<=m['height']
                 cap=e(section['detail_caption'])
@@ -143,11 +145,12 @@ def build(base=BASE, integrate=True):
                 assert set(para.get('source_ids',[]))<=sources.keys()
             out+=paragraphs(section['paragraphs'],seen)
             if section.get('photos'):
-                out+='<div class="ha-plates">'
+                paired=len(section['photos'])>1
+                if paired:out+='<div class="ha-plates">'
                 for n in section['photos']:
                     assert n in w['detail_photos']
                     out+=fig(n,caps[n],'../')
-                out+='</div>'
+                if paired:out+='</div>'
             out+='</section>'
         assert [n for section in w['catalogue_sections'] for n in section.get('photos',[])]==w['detail_photos']
         return out+'</article>',list(dict.fromkeys(w['source_ids']+seen))

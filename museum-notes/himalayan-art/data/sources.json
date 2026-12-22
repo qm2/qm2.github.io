@@ -15,13 +15,13 @@
   {
     "source_id": "S02",
     "url": "https://www.metmuseum.org/art/collection/search/38640",
-    "title": "Meditating Buddha Attended by Two Bodhisattvas",
+    "title": "纽约大都会艺术博物馆 · 作品说明、来源及展览记录（1995.570.2）",
     "work_ids": [
       "w1506"
     ],
-    "claims": "7—8世纪，斯瓦特，大理石，1995.570.2。",
+    "claims": "题名、断代、尺寸、手印、狮座与供养人，1986年起借展、1995年捐赠及2012年展览。",
     "kind": "museum_record",
-    "checked_on": "2026-11-03",
+    "checked_on": "2026-12-22",
     "retrieval_ref": "turn56search4",
     "primary": true
   },
@@ -118,13 +118,13 @@
   {
     "source_id": "S10",
     "url": "https://www.clevelandart.org/art/1966.30",
-    "title": "Standing Buddha",
+    "title": "克利夫兰美术馆 · 佛立像（1966.30）",
     "work_ids": [
       "w1546"
     ],
-    "claims": "约900年，克什米尔；黄铜嵌银与铜；藏文题铭涉及王族僧人Nagaraja。",
+    "claims": "馆方断代、材质、姿态、磨损及藏文题记。",
     "kind": "museum_record",
-    "checked_on": "2026-11-03",
+    "checked_on": "2026-12-22",
     "retrieval_ref": "turn52view3",
     "primary": true
   },
@@ -1838,6 +1838,162 @@
     "claims": "手印名称与含义。",
     "work_ids": [
       "w1520"
+    ],
+    "kind": "research",
+    "checked_on": "2026-12-22",
+    "primary": true
+  },
+  {
+    "source_id": "S184",
+    "title": "鲁宾艺术博物馆 · 2015 年《Collecting Paradise》展览资料，第 2 页",
+    "url": "https://defunct.rubinmuseum.org/wp-content/uploads/snippetimages/Collecting_Paradise_Press_Release_FINAL.pdf#page=2",
+    "claims": "题名、时代、馆藏号与捐赠人。",
+    "work_ids": [
+      "w4760"
+    ],
+    "kind": "exhibition",
+    "checked_on": "2026-12-22",
+    "primary": true
+  },
+  {
+    "source_id": "S185",
+    "title": "华盛顿大学肯珀美术馆 · Robert Linrothe 在圣路易斯的讲座记录（2013）",
+    "url": "https://mlkemperartmuseum.wordpress.com/2013/10/18/16th-annual-nelson-wu-memorial-lecture-collecting-kashmir/",
+    "claims": "马头与冠中化佛引出的两种读法。",
+    "work_ids": [
+      "w4760"
+    ],
+    "kind": "research",
+    "checked_on": "2026-12-22",
+    "primary": true
+  },
+  {
+    "source_id": "S186",
+    "title": "Ian Alsop · 图 8.28，马头观音坐像及尺寸",
+    "url": "https://www.asianart.com/articles/10karmapa/10thKarmapa-Images.pdf#page=29",
+    "claims": "异名、断代、尺寸、捐赠与馆藏号。",
+    "work_ids": [
+      "w4760"
+    ],
+    "kind": "research",
+    "checked_on": "2026-12-22",
+    "primary": true
+  },
+  {
+    "source_id": "S187",
+    "title": "Ian Alsop · 克什米尔与斯瓦特的双层莲座，见图 8.28 附近的讨论",
+    "url": "https://asianart.com/articles/10karmapa/index.html",
+    "claims": "项链、双层莲座和地区归属。",
+    "work_ids": [
+      "w4760"
+    ],
+    "kind": "research",
+    "checked_on": "2026-12-22",
+    "primary": true
+  },
+  {
+    "source_id": "S188",
+    "title": "Alisha Sijapati、Erin L. Thompson · 《尼泊尔艺术》展览与收藏史研究（2024），第 7 页注 28",
+    "url": "https://www.law.berkeley.edu/wp-content/uploads/2026/11/Sijipati-and-Thompson_Making-a-Market-for-%E2%80%98The-Art-of-Nepal-Tracing-the-Flow-of-Nepali-Cultural-Property-into-the-United-States.pdf#page=7",
+    "claims": "据1950年图录第143号插图追认，记述1949年购藏、旧定名与1955年捐赠。",
+    "work_ids": [
+      "w4760"
+    ],
+    "kind": "research",
+    "checked_on": "2026-12-22",
+    "primary": true
+  },
+  {
+    "source_id": "S189",
+    "title": "Amy Heller · 藏文题记研究，第 108 页注 6，录本像原文和英译",
+    "url": "https://d1i1jdw69xsqx0.cloudfront.net/digitalhimalaya/collections/journals/ret/pdf/ret_14_08.pdf#page=2",
+    "claims": "藏文转写、译意和王族僧人身份。",
+    "work_ids": [
+      "w1546"
+    ],
+    "kind": "research",
+    "checked_on": "2026-12-22",
+    "primary": true
+  },
+  {
+    "source_id": "S190",
+    "title": "Yannick Laurent · Of Images and Inscriptions（2026），第 223–227 页，表 6.1、图 6.11",
+    "url": "https://www.academia.edu/170718932/Of_Images_and_Inscriptions_Inscribed_Bronzes_from_the_Later_Dissemination_of_Buddhism_2026_",
+    "claims": "题记分组、私人供像的含义、断代与入城佛的推测。",
+    "work_ids": [
+      "w1546"
+    ],
+    "kind": "research",
+    "checked_on": "2026-12-22",
+    "primary": true
+  },
+  {
+    "source_id": "S191",
+    "title": "Christian Luczanits · 古格王室收藏的克什米尔铜像，见图 5 及上下文",
+    "url": "https://rubinmuseum.org/projecthimalayanart/essays/buddha-on-the-cosmic-mountain/",
+    "claims": "王子与益西沃的关系，题记与断代。",
+    "work_ids": [
+      "w1546"
+    ],
+    "kind": "research",
+    "checked_on": "2026-12-22",
+    "primary": true
+  },
+  {
+    "source_id": "S192",
+    "title": "克利夫兰美术馆 · 来源、历次展览及著录（完整记录）",
+    "url": "https://www.clevelandart.org/print/art/1966.30",
+    "claims": "纽约古董商、购藏基金、1966年展览及1967年刊载记录。",
+    "work_ids": [
+      "w1546"
+    ],
+    "kind": "museum_record",
+    "checked_on": "2026-12-22",
+    "primary": true
+  },
+  {
+    "source_id": "S193",
+    "title": "Sherman E. Lee · Clothed in the Sun（1967），第 42–63 页，图 3（JSTOR）",
+    "url": "https://www.jstor.org/stable/25152142",
+    "claims": "本像早期出版，图版索引据馆方书目。",
+    "work_ids": [
+      "w1546"
+    ],
+    "kind": "research",
+    "checked_on": "2026-12-22",
+    "primary": true
+  },
+  {
+    "source_id": "S194",
+    "title": "Kurt A. Behrendt · 犍陀罗造像在亚洲的传播，第 115 页，图 14",
+    "url": "https://www.carc.ox.ac.uk/XDB/DMS/rediscoveryAndReceptionOfGandharanArt.pdf#page=131",
+    "claims": "主尊胸前的弧形衣纹。",
+    "work_ids": [
+      "w1506"
+    ],
+    "kind": "research",
+    "checked_on": "2026-12-22",
+    "primary": true
+  },
+  {
+    "source_id": "S195",
+    "title": "Anna Filigenzi · Art and Landscape（2015），第 184 页注 11",
+    "url": "https://austriaca.at/7241-3inhalt/000_Filigenzi_Kern100_001-352.pdf#page=184",
+    "claims": "座形、右侧菩萨持物及其辨认的疑点。",
+    "work_ids": [
+      "w1506"
+    ],
+    "kind": "research",
+    "checked_on": "2026-12-22",
+    "primary": true
+  },
+  {
+    "source_id": "S196",
+    "title": "Doris M. Srinivasan、Luca M. Olivieri、Giuseppe Salemi · 斯瓦特石雕研究，图 3 及注 1",
+    "url": "https://www.researchgate.net/publication/365198076_The_Eight-Armed_Devi_from_Guligram_Swat_c_8th_century_CE_A_study_in_three_parts_dedicated_to_the_memory_of_Harald_Hauptmann",
+    "claims": "图3为本件，文中辨认火焰头光、正面双狮和两位跪姿供养人。",
+    "work_ids": [
+      "w1506"
     ],
     "kind": "research",
     "checked_on": "2026-12-22",

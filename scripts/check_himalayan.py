@@ -58,7 +58,11 @@ for p in photos:
     if p.get('remote_media'):
         m=read('standing_media')[p['remote_media']]
         assert m['sha256']==p['sha256'] and m['original']==p['path']
-        if '/images/dec26/' in p['path']:
+        if '/images/slam-2026/' in p['path']:
+            # Saint Louis photographs reuse one public WebP at its native size.
+            assert p['path'].startswith('https://images.mertonmuseum.com/') and p['sha256'][:12] in p['path']
+            assert m['variants']==[{key:p[key] for key in ('path','width','height')}]
+        elif '/images/dec26/' in p['path']:
             widths=[v['width'] for v in m['variants']]
             assert widths==([400,p['width']] if p['default_use']=='primary' else [p['width']])
             assert all(v['path'].startswith('https://images.mertonmuseum.com/') for v in m['variants'])
@@ -89,7 +93,11 @@ for track in history['tracks']:
         assert n['review']['remember']
         for p in n['review']['points']:assert set(p['source_ids'])<=sources
         for r in n['related']:
-            assert f'../history/#{n["id"]}' in (BASE/r['work_id']/'index.html').read_text()
+            page=(BASE/r['work_id']/'index.html').read_text()
+            if wb[r['work_id']].get('standalone_note'):
+                assert 'id="object-note"' in page and 'class="ha-history-return' not in page
+            else:
+                assert f'../history/#{n["id"]}' in page
 for u in units:
     for section in u.get('sections',[])+u.get('notes',[]):
         for p in section['paragraphs']:assert set(p['source_ids'])<=sources
