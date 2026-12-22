@@ -18,6 +18,7 @@ function render(){
  const needle=search.value.trim().toLowerCase().split(/\s+/);
  const ordered=cards.slice();
  const curated=tab==='pick';
+ grid.classList.toggle('curated',curated);
  pairs.forEach(el=>el.remove());
  $('.filter-fields').hidden=curated;
  $('.results-line').hidden=curated;

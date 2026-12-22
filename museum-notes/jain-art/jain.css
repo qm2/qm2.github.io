@@ -52,6 +52,13 @@ summary:after{content:'＋';font:18px var(--sans)}details[open]>summary:after{co
 .pair{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:4vw;margin:10px 0 24px}
 .pair{max-width:950px;margin-inline:auto;gap:22px}
 .pair img{height:auto;aspect-ratio:3/4}.comparison>p{margin:17px auto 32px}
+@media(min-width:820px){
+.object-grid.curated{grid-template-columns:34.2% 1fr 1fr 34.2%;column-gap:5%}
+.curated>.object-card{grid-column:span 2}
+.curated>.landscape{grid-column:span 3}
+.curated>.portrait{grid-column:span 1}
+.curated>.landscape>.photo-link img{aspect-ratio:4/3}
+}
 .preface{font:clamp(17px,1.38vw,20px)/2.05 var(--serif);color:var(--ink);max-width:25em;text-wrap:pretty}
 .preface p{margin:0 0 .7em}
 .pair-title{grid-column:1/-1;display:flex;align-items:center;gap:15px;margin:5px 0 -32px;font:22px/1.6 var(--serif);letter-spacing:.05em}
