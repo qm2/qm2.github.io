@@ -93,7 +93,7 @@
             "Gilgit"
           ],
           "summary": "印度河上游山地的河谷中心。金属像上的供养铭文，与当地写本一起留下了王室佛教的线索。",
-          "remember": "铭文把一尊佛像，接到一个可考的供养人。",
+          "remember": "狮座上刻着王后的名字，写经题记里还有国王的名字。",
           "related": [
             {
               "work_id": "w1520",
@@ -121,10 +121,9 @@
               "title": "从王后到写本",
               "paragraphs": [
                 {
-                  "text": "大都会这尊约600年的佛像，台座梵文铭文记下王后Mangalahamsika。馆方借助写本记录，将她联系到Patola Shahi王室的Vajraditayanandi。约600年及其后的这批王室供养金属像，为重建地方历史提供了锚点；鲁宾另一件7世纪初狮子座的铭文，也属于这种研究材料。",
+                  "text": "大都会这尊坐佛的狮座上刻着勃律王后的名字。吉尔吉特出土的写经题记中也有她的名字，旁边还记着国王。两处文字合起来，才有了这尊佛像约公元 600 年的断代。",
                   "source_ids": [
-                    "S01",
-                    "S78"
+                    "S01"
                   ]
                 }
               ]
@@ -157,7 +156,7 @@
           ],
           "clues": [],
           "photo_work_id": "w1520",
-          "display_names": "Gilgit；王室名见Patola／Palola Shahi两种拼写",
+          "display_names": "吉尔吉特（Gilgit） · 勃律王朝（Palola Ṣāhi，亦作 Patola Shahi）",
           "keywords": [
             "Patola Shahi",
             "Palola Shahi",
