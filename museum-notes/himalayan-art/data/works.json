@@ -1702,7 +1702,7 @@
   },
   {
     "work_id": "w1520",
-    "title_zh": "王后供养的施愿佛",
+    "title_zh": "勃律王后供养的佛坐像",
     "title_en": "Enthroned Buddha Granting Boons",
     "date_label": "约600年",
     "date_start": 575,
@@ -1722,7 +1722,7 @@
     "tier": "focus",
     "scope": "himalayan",
     "religious_context": "Buddhist",
-    "editorial_notes": "王后Mangalahamsika供养，帕托拉沙希；与早期佛教专题6世纪边界作交叉链接。",
+    "editorial_notes": "勃律王后 Maṅgalahaṃsikā 供养。",
     "metadata_basis": "photographed_label",
     "verification_status": "official_record_checked",
     "source_ids": [
@@ -1735,7 +1735,7 @@
     "label_source_ids": [
       "L_h1521"
     ],
-    "materials_display": "鎏金黄铜嵌银与铜",
+    "materials_display": "黄铜鎏金，眼嵌银，唇嵌铜",
     "material_status": "reviewed",
     "reading_unit_ids": [
       "u01"
@@ -1750,7 +1750,7 @@
     "origin_note": "按照片展签的地域／风格归属登记；不是完整来源史。",
     "scope_basis": "regional_tradition",
     "style_region_ids": [],
-    "research_state": "reading_draft",
+    "research_state": "object_note",
     "map_associations": [
       {
         "place_id": "gilgit",
@@ -1769,12 +1769,102 @@
     "alternate_photos": [],
     "object_type": "sculpture",
     "map_enabled": true,
-    "image_alt_zh": "王后供养的施愿佛 · 约600年 · Merton现场摄影",
+    "image_alt_zh": "勃律王后供养的佛坐像 · 约600年 · Merton现场摄影",
     "primary_path": "images/originals/h1520.jpg",
     "thumbnail_path": "images/h1520-400.webp",
     "reader_notes": [],
     "shelf": "northwest",
-    "pick_region": "吉尔吉特"
+    "pick_region": "吉尔吉特",
+    "dimensions_display": "高 24.4 × 宽 15.2 × 深 8.9 厘米",
+    "standalone_note": true,
+    "catalogue_sections": [
+      {
+        "title": "双狮之间的铭文",
+        "paragraphs": [
+          {
+            "text": "佛的右手垂到狮子头旁，掌心朝外，五指舒展。这是施愿印，也叫与愿印，表示满足众生的心愿。左手轻轻提起衣角。",
+            "source_ids": [
+              "S01",
+              "S183"
+            ]
+          },
+          {
+            "text": "两头狮子之间有一块上宽下窄的平面，边上围着一圈小圆花。王后的名字就刻在这里。照片里很难看清字迹，下面的解读依据梵文学家封兴伯发表的铭文。",
+            "source_ids": [
+              "S182"
+            ]
+          }
+        ],
+        "detail_box": [
+          215,
+          805,
+          780,
+          425
+        ],
+        "detail_caption": "两狮之间的小圆花围出了刻字的位置"
+      },
+      {
+        "title": "一个名字，连着两句话",
+        "paragraphs": [
+          {
+            "text": "三行梵文中，第二行刻着王后的名字 Maṅgalahaṃsikā。她的尊号 Paramadevī 表明她在王后中地位最高。",
+            "source_ids": [
+              "S01",
+              "S182"
+            ]
+          },
+          {
+            "text": "封兴伯发现，王后的名字只刻了一次，却要读两次。连着前一句读，是说王后供养了这尊佛。连着后一句读，又说明是她请人铸造了这尊佛。",
+            "source_ids": [
+              "S182"
+            ]
+          },
+          {
+            "text": "大都会策展人约翰·盖伊还提出一种可能。作坊先把佛像和狮座铸好，留出中间这块地方，等买主选定后再刻名字。这个推测来自座上的布局，铭文本身并没有交代制作顺序。",
+            "source_ids": [
+              "S178"
+            ]
+          }
+        ]
+      },
+      {
+        "title": "为什么定在公元 600 年前后",
+        "paragraphs": [
+          {
+            "text": "这尊佛来自今天巴基斯坦北部的吉尔吉特，当时由勃律王朝统治。座上没刻年份。研究者在吉尔吉特出土的一页佛经写本上找到了这位王后和国王共同供养的记录。根据国王在位的大致时间，大都会把佛像定在公元 600 年前后。",
+            "source_ids": [
+              "S01",
+              "S182"
+            ]
+          },
+          {
+            "text": "它是吉尔吉特最早能确定大致年代的几件金属造像之一。佛衣、双狮和整排莲瓣都保存得很完整。这些细节为研究当地早期造像的年代提供了参照。",
+            "source_ids": [
+              "S177"
+            ]
+          }
+        ]
+      },
+      {
+        "title": "从伦敦到纽约",
+        "paragraphs": [
+          {
+            "text": "20 世纪 60 年代，伦敦古董商 Spink & Son 将佛像卖给藏家 Leonidas Goulandris。2011 年，佛像经纽约古董商 Carlton Rochell 转手，由大都会购入。更早的收藏经历，馆刊没有记载。",
+            "source_ids": [
+              "S177"
+            ]
+          }
+        ]
+      }
+    ],
+    "region_display": "吉尔吉特（今巴基斯坦北部），勃律王朝（Patola Shahi）",
+    "search_aliases": [
+      "王后供养的施愿佛",
+      "与愿印",
+      "施愿印",
+      "Maṅgalahaṃsikā",
+      "Mangalahamsika"
+    ]
   },
   {
     "work_id": "w1522",
@@ -2490,7 +2580,7 @@
     "origin_note": "按照片展签的地域／风格归属登记；不是完整来源史。",
     "scope_basis": "regional_tradition",
     "style_region_ids": [],
-    "research_state": "catalogued",
+    "research_state": "object_note",
     "map_associations": [
       {
         "place_id": "kashmir",
@@ -2520,7 +2610,87 @@
     "retired_photos": [
       "h1538"
     ],
-    "shelf": "northwest"
+    "shelf": "northwest",
+    "dimensions_display": "高 50.4 厘米",
+    "standalone_note": true,
+    "catalogue_sections": [
+      {
+        "title": "肩上的两朵花",
+        "paragraphs": [
+          {
+            "text": "从正面看，太阳神两肩各有一件圆形装饰。顺着手指往上看，才发现那是他手里的两朵莲花。花茎从指间向外弯，花朵正好贴着肩头。侧面照片里，花瓣一层层翻了出来。",
+            "source_ids": [
+              "S50",
+              "S181"
+            ]
+          },
+          {
+            "text": "高冠上也有大朵的花。冠下的双眼嵌银，嘴唇嵌铜，唇上还有两撇细胡子。眉心留下几个小坑，原来的镶嵌物已经脱落。",
+            "source_ids": [
+              "S50",
+              "S181"
+            ]
+          }
+        ],
+        "photos": [
+          "h4472",
+          "h4474"
+        ]
+      },
+      {
+        "title": "从腰带看到靴尖",
+        "paragraphs": [
+          {
+            "text": "一条花纹带从领口穿过腰带，直通下摆。交错的斜线围出菱格，每格里刻一朵小花。到了下摆，花纹又沿着两边往上走。",
+            "source_ids": []
+          },
+          {
+            "text": "衣摆边上有一排凸起的小圆珠。再看下面的靴子，同样的珠纹绕着靴口走了一圈，又顺着靴筒一直垂到脚背。",
+            "source_ids": []
+          }
+        ],
+        "photos": [
+          "h4475",
+          "h4476"
+        ]
+      },
+      {
+        "title": "太阳神为什么穿靴子",
+        "paragraphs": [
+          {
+            "text": "束腰长衣和高靴适合骑马。馆方把这身打扮追溯到中亚草原。中亚和西亚有悠久的太阳崇拜传统，印度的工匠在塑造太阳神时，也保留了这套北方服饰。",
+            "source_ids": [
+              "S50"
+            ]
+          },
+          {
+            "text": "研究印度宗教的学者 Patricia Sauthoff 在博士论文中专门谈到了这尊像。她研究的仪式文献里，太阳神有三只眼、四条手臂，拿着金刚杵和缰绳。这里的苏利耶只有两只眼、两条手臂，双手各持一朵莲花。眉心原来有镶嵌，未必就代表第三只眼。",
+            "source_ids": [
+              "S181"
+            ]
+          }
+        ]
+      },
+      {
+        "title": "收藏与出版",
+        "paragraphs": [
+          {
+            "text": "1965 年，Katharine Holden Thayer 从纽约古董商 William H. Wolff 手中买下这尊像，赠给克利夫兰美术馆。次年秋天，它参加了美术馆的五十周年纪念展。馆方没有列出更早的藏家。",
+            "source_ids": [
+              "S179"
+            ]
+          },
+          {
+            "text": "1967 年，时任馆长李雪曼在馆刊上发表专文。第 48 页的图 5 和图 6 都是这尊太阳神。根据馆方书目，还可以在《Bronzes of Kashmir》（1975 年，第 82 页图 17）和《Himalayan Bronzes》（1997 年，第 154 页图 K41）找到它。",
+            "source_ids": [
+              "S179",
+              "S180"
+            ]
+          }
+        ]
+      }
+    ],
+    "region_display": "克什米尔，印度教太阳神（Sūrya）"
   },
   {
     "work_id": "w1540",
@@ -2577,7 +2747,7 @@
     "origin_note": "按照片展签的地域／风格归属登记；不是完整来源史。",
     "scope_basis": "regional_tradition",
     "style_region_ids": [],
-    "research_state": "reading_draft",
+    "research_state": "object_note",
     "map_associations": [
       {
         "place_id": "kashmir",
@@ -2602,7 +2772,82 @@
     "primary_path": "images/originals/h1540.jpg",
     "thumbnail_path": "images/h1540-400.webp",
     "reader_notes": [],
-    "shelf": "northwest"
+    "shelf": "northwest",
+    "dimensions_display": "高 15.6 厘米",
+    "standalone_note": true,
+    "catalogue_sections": [
+      {
+        "title": "狮子的脸和爪子",
+        "paragraphs": [
+          {
+            "text": "连座只有 15.6 厘米高。两头狮子的脸已经磨得很圆，前爪的脚趾却还能一根根数清。换到斜侧面看，狮头向前探出，托住座面。两狮之间的梯形平面往里收，下面一排莲瓣的尖端朝下。",
+            "source_ids": [
+              "S40"
+            ]
+          },
+          {
+            "text": "佛的额头和脸颊也磨得很光滑，眼睛和嘴唇只剩几道深色的线。肘弯里不容易碰到的地方，还能看到较深的衣纹。馆方认为，信徒长期为佛像沐浴，逐渐磨平了这些细节。",
+            "source_ids": [
+              "S40"
+            ]
+          }
+        ]
+      },
+      {
+        "title": "胸前的尖角",
+        "paragraphs": [
+          {
+            "text": "佛的双手掌心向上，叠放在膝间。往上看，颈下的饰带弯成两道弧线。外面还有两排小珠子，从肩头斜着向下，在双手上方合成一个尖角。",
+            "source_ids": []
+          },
+          {
+            "text": "这个尖角是披肩的一角。学者 Rebecca L. Twist 研究过这类披肩，四个角分别垂在胸前、背后和两肩。馆方指出，公元 700 年前后，从今天的阿富汗到克什米尔一带，都能见到这种装束。",
+            "source_ids": [
+              "S176",
+              "S40"
+            ]
+          }
+        ],
+        "photos": [
+          "h4466",
+          "h4467"
+        ]
+      },
+      {
+        "title": "戴着宝冠的是哪一位佛",
+        "paragraphs": [
+          {
+            "text": "宝冠、项饰和披肩让佛看起来像一位君王。有的学者把这身装束和转轮王联系起来。转轮王是佛经中统治天下的理想君王。也有学者认为，它表现的是佛修行圆满后显现的庄严形象，佛教称为“报身”。",
+            "source_ids": [
+              "S176"
+            ]
+          },
+          {
+            "text": "克利夫兰美术馆认为，这可能是较早表现佛超越时间和空间的造像之一。仅凭宝冠和双手的姿势，还不能认定他就是毗卢遮那佛。",
+            "source_ids": [
+              "S40"
+            ]
+          }
+        ]
+      },
+      {
+        "title": "从新德里到克利夫兰",
+        "paragraphs": [
+          {
+            "text": "馆方最早列出的经手人是新德里的 B. R. Sharma。1966 年，克利夫兰的 Severance 和 Greta Millikin 夫妇收藏了这尊佛。1989 年，Millikin 夫人将它遗赠给克利夫兰美术馆。",
+            "source_ids": [
+              "S175"
+            ]
+          },
+          {
+            "text": "1990 年夏天，馆方举办了这对夫妇的收藏展。这尊小佛在展览图录中排第 182 号。",
+            "source_ids": [
+              "S175"
+            ]
+          }
+        ]
+      }
+    ]
   },
   {
     "work_id": "w1542",
@@ -6631,8 +6876,8 @@
   },
   {
     "work_id": "w1637",
-    "title_zh": "说法印佛坐像",
-    "title_en": "Buddha Shakyamuni in Dharmachakra Mudra",
+    "title_zh": "转法轮印释迦牟尼坐像",
+    "title_en": "Buddha Shakyamuni",
     "date_label": "8世纪末—9世纪初",
     "date_start": 775,
     "date_end": 825,
@@ -6653,8 +6898,10 @@
     "religious_context": "Buddhist",
     "editorial_notes": "保留印度或巴基斯坦的宽地域表述，不把现代国界当古代工坊线。",
     "metadata_basis": "photographed_label",
-    "verification_status": "photo_label_checked",
-    "source_ids": [],
+    "verification_status": "official_record_checked",
+    "source_ids": [
+      "S172"
+    ],
     "uncertainties": [],
     "input_group_id": "seattle",
     "public": true,
@@ -6662,8 +6909,8 @@
     "label_source_ids": [
       "L_h1638"
     ],
-    "materials_display": "铜合金嵌银与铜",
-    "material_status": "photographed_label_checked",
+    "materials_display": "高锌黄铜，饰银与铜",
+    "material_status": "reviewed",
     "reading_unit_ids": [],
     "chapter_ids": [
       "c1"
@@ -6672,10 +6919,10 @@
     "date_values_usage": "date_start/end仅用于宽年代筛选；以date_label及date_history呈现学术断代，不作为精确制作年。",
     "date_history": [],
     "origin_status": "region_only",
-    "origin_note": "按照片展签的地域／风格归属登记；不是完整来源史。",
+    "origin_note": "西雅图艺术博物馆归为克什米尔制作。",
     "scope_basis": "regional_tradition",
     "style_region_ids": [],
-    "research_state": "catalogued",
+    "research_state": "object_note",
     "map_associations": [
       {
         "place_id": "kashmir",
@@ -6685,7 +6932,7 @@
     ],
     "collection_museum_id": "seattle",
     "display_museum_id": "seattle",
-    "collection_label": "西雅图亚洲艺术博物馆／SAM",
+    "collection_label": "西雅图艺术博物馆藏，西雅图亚洲艺术博物馆展出",
     "museum_label": "西雅图亚洲艺术博物馆／SAM",
     "has_shared_frame": false,
     "default_gallery_photos": [
@@ -6694,11 +6941,90 @@
     "alternate_photos": [],
     "object_type": "sculpture",
     "map_enabled": true,
-    "image_alt_zh": "说法印佛坐像 · 8世纪末—9世纪初 · Merton现场摄影",
+    "image_alt_zh": "转法轮印释迦牟尼坐像 · 8世纪末—9世纪初 · Merton现场摄影",
     "primary_path": "images/originals/h1637.jpg",
     "thumbnail_path": "images/h1637-400.webp",
     "reader_notes": [],
-    "shelf": "northwest"
+    "shelf": "northwest",
+    "dimensions_display": "高 38.6 厘米",
+    "standalone_note": true,
+    "catalogue_sections": [
+      {
+        "title": "先看佛的手，再看座下的手",
+        "paragraphs": [
+          {
+            "text": "释迦牟尼把双手举到胸前，拇指和食指各围成一个小圈，两圈相扣。这个说法的手势叫转法轮印，让人想起佛陀在鹿野苑第一次讲法。",
+            "source_ids": [
+              "S172"
+            ]
+          },
+          {
+            "text": "顺着胸前一圈圈的衣纹往下看，佛座正中也有个盘腿坐着的小人。他的双臂向上弯，手掌托着横梁。两边的狮子把前爪稳稳踩在下沿，只有他的双腿伸出了框外。",
+            "source_ids": []
+          }
+        ]
+      },
+      {
+        "title": "镂空的狮座",
+        "paragraphs": [
+          {
+            "text": "两端的狮子面朝前方，靠近小人肘弯的两只小兽却各自转向一侧。仔细看它们翘起的前肢和卷曲的尾巴，轮廓之间都留着空隙。",
+            "source_ids": []
+          }
+        ],
+        "detail_box": [
+          175,
+          1260,
+          920,
+          365
+        ],
+        "detail_caption": "双狮、小兽和中央托座的人物"
+      },
+      {
+        "title": "佛像为什么会“流泪”",
+        "paragraphs": [
+          {
+            "text": "2009 年，修复师在佛像背后发现几道白色的流痕。早在 1988 年，馆方就处理过同样的问题。白痕是金属腐蚀后留下的碱式氯化锌。",
+            "source_ids": [
+              "S173"
+            ]
+          },
+          {
+            "text": "检测发现，佛身的黄铜含锌达 34% 至 39%，在克什米尔造像中也很少见。遇到水分和氯化物，含锌较多的部分容易腐蚀。水分带着腐蚀产物从铸件的细孔里渗出来，在背上留下了白痕。",
+            "source_ids": [
+              "S173"
+            ]
+          },
+          {
+            "text": "佛身内部还留着铸造用的内芯，表面又有银和铜的装饰，很难整件浸洗。修复师先用玻璃钟罩和干燥剂保护它。2020 年重新展出时，馆方为它定做了密封展柜，目标是把柜内相对湿度控制在 5% 以下。",
+            "source_ids": [
+              "S174"
+            ]
+          }
+        ]
+      },
+      {
+        "title": "购藏与展览",
+        "paragraphs": [
+          {
+            "text": "西雅图艺术博物馆用 Floyd A. Naramore 纪念基金购入此像，未公布此前的收藏记录。1990 年，它在西雅图参加《印度佛教雕塑》展。2009 至 2010 年的日本巡展图录《Luminous Jewels》把它列为第 97 号。",
+            "source_ids": [
+              "S172"
+            ]
+          },
+          {
+            "text": "2020 年西雅图亚洲艺术博物馆重新开放，这尊佛像在《Boundless》展出。同年《Orientations》第 51 卷第 3 期也刊登了照片。翻到第 58 至 59 页，图 18 是展厅，图 19 就是这尊坐佛。",
+            "source_ids": [
+              "S172"
+            ]
+          }
+        ]
+      }
+    ],
+    "search_aliases": [
+      "说法印佛坐像",
+      "Dharmachakra Mudra"
+    ]
   },
   {
     "work_id": "w1639",

@@ -1698,5 +1698,149 @@
     "kind": "museum_record",
     "primary": true,
     "checked_on": "2026-12-14"
+  },
+  {
+    "source_id": "S172",
+    "title": "西雅图艺术博物馆 · Buddha Shakyamuni，74.70（四幅馆藏图、展览及书目）",
+    "url": "https://art.seattleartmuseum.org/objects/6233/buddha-shakyamuni",
+    "claims": "题名、年代、地区、材料、手印、高度、购藏基金、展览及图录。",
+    "work_ids": [
+      "w1637"
+    ],
+    "kind": "museum_record",
+    "checked_on": "2026-12-22",
+    "primary": true
+  },
+  {
+    "source_id": "S173",
+    "title": "Geneva Griswold、Elizabeth Brown，The Case of the Weeping Buddha，西雅图艺术博物馆，2020 年 4 月 9 日（附背面与修复照片）",
+    "url": "https://samblog.seattleartmuseum.org/2020/04/the-case-of-the-weeping-buddha/",
+    "claims": "本件的金相检测、腐蚀机理与低湿展柜。",
+    "work_ids": [
+      "w1637"
+    ],
+    "kind": "research",
+    "checked_on": "2026-12-22",
+    "primary": true
+  },
+  {
+    "source_id": "S174",
+    "title": "Elizabeth Brown、Geneva Griswold，A Case of the Weeping Buddha，Tru Vue（附处理前后对照及展柜结构）",
+    "url": "https://tru-vue.com/knowledge-hub/articles/a-case-of-the-weeping-buddha/",
+    "claims": "两位馆方修复师发表的技术个案。",
+    "work_ids": [
+      "w1637"
+    ],
+    "kind": "research",
+    "checked_on": "2026-12-22",
+    "primary": true
+  },
+  {
+    "source_id": "S175",
+    "title": "克利夫兰美术馆 · 1989.367 的收藏史与展览记录，附 1990 年图录编号",
+    "url": "https://www.clevelandart.org/print/art/1989.367",
+    "claims": "B. R. Sharma、Millikin 夫妇、遗赠及展览编号。",
+    "work_ids": [
+      "w1540"
+    ],
+    "kind": "museum_record",
+    "checked_on": "2026-12-22",
+    "primary": true
+  },
+  {
+    "source_id": "S176",
+    "title": "Rebecca L. Twist，Images of the Crowned Buddha along the Silk Road，Humanities 7（4），2018，文章 92（披肩与宝冠的含义）",
+    "url": "https://www.mdpi.com/2076-0787/7/4/92",
+    "claims": "宝冠佛披肩的形制、图像学争议。用于形制说明。",
+    "work_ids": [
+      "w1540"
+    ],
+    "kind": "research",
+    "checked_on": "2026-12-22",
+    "primary": true
+  },
+  {
+    "source_id": "S177",
+    "title": "约翰·盖伊（John Guy），Enthroned Buddha，大都会艺术博物馆馆刊 2012 年秋季号，2011.19（PDF）",
+    "url": "https://resources.metmuseum.org/resources/metpublications/pdf/Recent_Acquisitions_A_Selection_2010_2012_The_Metropolitan_Museum_of_Art_Bulletin_v_70_no_2_Fall_2012.pdf#page=16",
+    "claims": "所载伦敦旧藏、纽约经手商、形制与断代意义。",
+    "work_ids": [
+      "w1520"
+    ],
+    "kind": "research",
+    "checked_on": "2026-12-22",
+    "primary": true
+  },
+  {
+    "source_id": "S178",
+    "title": "John Guy，Parading the Buddha in the Post-Gupta Age，《Orientations》47 卷 2 期，2016 年 3 月，第 107 至 108 页，图 9（作者公开稿）",
+    "url": "https://www.researchgate.net/publication/352996866_Post_Gupta_Buddha_Orientations_March_2016",
+    "claims": "图 9 即本像。题记位置与作坊先留空再刻名的推测。",
+    "work_ids": [
+      "w1520"
+    ],
+    "kind": "research",
+    "checked_on": "2026-12-22",
+    "primary": true
+  },
+  {
+    "source_id": "S179",
+    "title": "克利夫兰美术馆 · 1965.557 的收藏史、展览与出版记录",
+    "url": "https://www.clevelandart.org/print/art/1965.557",
+    "claims": "Wolff 经手、Thayer 捐赠、1966 年展览、历年图录与页码。",
+    "work_ids": [
+      "w1538"
+    ],
+    "kind": "museum_record",
+    "checked_on": "2026-12-22",
+    "primary": true
+  },
+  {
+    "source_id": "S180",
+    "title": "李雪曼（Sherman E. Lee），Clothed in the Sun，克利夫兰美术馆馆刊 54 卷 2 期，1967 年，第 48 页图 5、6（JSTOR）",
+    "url": "https://www.jstor.org/stable/25152142",
+    "claims": "本像图版号据馆方书目。",
+    "work_ids": [
+      "w1538"
+    ],
+    "kind": "research",
+    "checked_on": "2026-12-22",
+    "primary": true
+  },
+  {
+    "source_id": "S181",
+    "title": "Patricia Jean Prokesh Sauthoff，Protective Rites in the Netra Tantra，伦敦大学亚非学院博士论文，2019 年，第 123 至 124 页，注 391（PDF）",
+    "url": "https://eprints.soas.ac.uk/32803/1/4735_Sauthoff.pdf#page=123",
+    "claims": "本件的手持莲花、面部、服饰与观想文本的区别。",
+    "work_ids": [
+      "w1538"
+    ],
+    "kind": "research",
+    "checked_on": "2026-12-22",
+    "primary": true
+  },
+  {
+    "source_id": "S182",
+    "title": "封兴伯（Oskar von Hinüber），Four Donations Made by Maṅgalahaṃsikā, Queen of Palola (Gilgit)，创价大学国际佛教学高等研究所年报 14，2011 年，第 3 至 6 页。本像铭文见第 6 页（PDF）",
+    "url": "https://iriab.soka.ac.jp/content/pdf/aririab/Vol.%20XIV%20(2011).pdf#page=8",
+    "claims": "本像三行铭文、王后名号、写本题记和断代。",
+    "work_ids": [
+      "w1520"
+    ],
+    "kind": "research",
+    "checked_on": "2026-12-22",
+    "primary": true
+  },
+  {
+    "source_id": "S183",
+    "title": "故宫博物院 · 施愿印（又称与愿印）",
+    "url": "https://www.dpm.org.cn/lemmas/243339.html",
+    "claims": "手印名称与含义。",
+    "work_ids": [
+      "w1520"
+    ],
+    "kind": "research",
+    "checked_on": "2026-12-22",
+    "primary": true
   }
 ]

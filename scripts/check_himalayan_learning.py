@@ -83,9 +83,17 @@ with sync_playwright() as p:
         page.locator('#revisit-prompt').scroll_into_view_if_needed()
         overflow();page.screenshot(path=f'/tmp/ha-learning-revisit-{width}.png')
         # Work -> background -> work: canonical object identifiers in both directions.
-        page.goto(url+'w1520/');page.locator('.ha-learning-backlinks a[href="../regions/#gilgit"]').click()
+        page.goto(url+'w1526/');page.locator('.ha-learning-backlinks a[href="../regions/#gilgit"]').click()
         expect(page.locator('#gilgit')).to_have_attribute('open','')
         page.locator('#gilgit .ha-mini[href="../w1520/"]').click();assert page.url.endswith('/w1520/')
+        for wid,work in works.items():
+            if not work.get('standalone_note'):continue
+            page.goto(url+wid+'/');overflow()
+            expect(page.locator('#object-note h2')).to_have_count(len(work['catalogue_sections']))
+            assert not page.locator('main .ha-history-return,main a[href^="../u"]').count()
+            keys={key for section in work['catalogue_sections'] for para in section['paragraphs'] for key in para.get('source_ids',[])}
+            for key in keys.union(work['source_ids']):
+                expect(page.locator('#source-'+key+' a')).to_have_count(1)
         # Guide -> map retains the already deployed query semantics.
         page.goto(url+'regions/#swat');page.locator('#swat a[href="../?region=swat#places"]').click()
         page.wait_for_selector('.ha-filters:not([hidden])');expect(page.locator('#ha-place')).to_have_value('swat');overflow()

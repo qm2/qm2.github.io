@@ -591,7 +591,7 @@
     {
       "shelf": "northwest",
       "work_id": "w1520",
-      "title_zh": "王后供养的施愿佛",
+      "title_zh": "勃律王后供养的佛坐像",
       "title_en": "Enthroned Buddha Granting Boons",
       "date_start": 575,
       "date_end": 625,
@@ -615,12 +615,10 @@
         "c1"
       ],
       "collection": "纽约大都会艺术博物馆",
-      "search": "王后供养的施愿佛 Enthroned Buddha Granting Boons 2011.19 鎏金黄铜嵌银与铜 纽约大都会艺术博物馆 纽约大都会艺术博物馆  吉尔吉特",
+      "search": "勃律王后供养的佛坐像 Enthroned Buddha Granting Boons 2011.19 黄铜鎏金，眼嵌银，唇嵌铜 纽约大都会艺术博物馆 纽约大都会艺术博物馆 吉尔吉特（今巴基斯坦北部），勃律王朝（Patola Shahi） 吉尔吉特 王后供养的施愿佛 与愿印 施愿印 Maṅgalahaṃsikā Mangalahamsika",
       "material": "金属",
       "theme": "佛",
-      "reading_unit_ids": [
-        "u01"
-      ]
+      "reading_unit_ids": []
     },
     {
       "shelf": "northwest",
@@ -859,7 +857,7 @@
         "c1"
       ],
       "collection": "克利夫兰美术馆",
-      "search": "太阳神苏利耶 Surya, the Sun God 1965.557 黄铜，眼嵌银、唇嵌铜 克利夫兰美术馆 克利夫兰美术馆  克什米尔",
+      "search": "太阳神苏利耶 Surya, the Sun God 1965.557 黄铜，眼嵌银、唇嵌铜 克利夫兰美术馆 克利夫兰美术馆 克什米尔，印度教太阳神（Sūrya） 克什米尔",
       "material": "金属",
       "theme": "印度教诸神",
       "reading_unit_ids": []
@@ -894,9 +892,7 @@
       "search": "狮座宝冠佛 Crowned Buddha Seated on a Lion Throne 1989.367 黄铜 克利夫兰美术馆 克利夫兰美术馆  克什米尔",
       "material": "金属",
       "theme": "佛",
-      "reading_unit_ids": [
-        "u02"
-      ]
+      "reading_unit_ids": []
     },
     {
       "shelf": "west",
@@ -2417,8 +2413,8 @@
     {
       "shelf": "northwest",
       "work_id": "w1637",
-      "title_zh": "说法印佛坐像",
-      "title_en": "Buddha Shakyamuni in Dharmachakra Mudra",
+      "title_zh": "转法轮印释迦牟尼坐像",
+      "title_en": "Buddha Shakyamuni",
       "date_start": 775,
       "date_end": 825,
       "date_label": "8世纪末—9世纪初",
@@ -2440,10 +2436,10 @@
       "chapter_ids": [
         "c1"
       ],
-      "collection": "西雅图亚洲艺术博物馆／SAM",
-      "search": "说法印佛坐像 Buddha Shakyamuni in Dharmachakra Mudra 74.70 铜合金嵌银与铜 西雅图亚洲艺术博物馆／SAM 西雅图亚洲艺术博物馆／SAM  克什米尔",
+      "collection": "西雅图艺术博物馆藏，西雅图亚洲艺术博物馆展出",
+      "search": "转法轮印释迦牟尼坐像 Buddha Shakyamuni 74.70 高锌黄铜，饰银与铜 西雅图艺术博物馆藏，西雅图亚洲艺术博物馆展出 西雅图亚洲艺术博物馆／SAM  克什米尔 说法印佛坐像 Dharmachakra Mudra",
       "material": "金属",
-      "theme": "佛",
+      "theme": "其他尊神与人物",
       "reading_unit_ids": []
     },
     {
@@ -4968,7 +4964,6 @@
       "id": "u01",
       "title": "一位王后留下的名字",
       "works": [
-        "w1520",
         "w1506",
         "w1715"
       ]
@@ -4978,7 +4973,6 @@
       "title": "克什米尔的身体，与藏文的痕迹",
       "works": [
         "w1546",
-        "w1540",
         "w1526"
       ]
     },

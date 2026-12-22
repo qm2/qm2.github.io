@@ -125,6 +125,32 @@ def build(base=BASE, integrate=True):
         return out+'</div>'
     def research_sections(sections,ids):
         return ''.join('<section><h2>'+e(s['title'])+'</h2>'+paragraphs(s['paragraphs'],ids)+cropped_details(s.get('crop_ids',[]))+'</section>' for s in sections)
+    def object_note(w):
+        # All text, notes and detail views stay on the object's permanent page.
+        out='<article class="ha-prose" id="object-note">'
+        seen=[]
+        for section in w['catalogue_sections']:
+            out+='<section><h2>'+e(section['title'])+'</h2>'
+            if 'detail_box' in section:
+                # Display a detail of the existing full photograph, without a new asset.
+                m=manifest[w['primary_photo']]
+                x,y,width,height=section['detail_box']
+                assert 0<=x<x+width<=m['width'] and 0<=y<y+height<=m['height']
+                cap=e(section['detail_caption'])
+                src=asset_url('../',m['variants'][-1]['path'])
+                out+=f'<figure class="ha-crop" style="--native:{width}px"><div style="aspect-ratio:{width}/{height};overflow:hidden;position:relative"><img src="{src}" alt="{cap}" style="position:absolute;max-width:none;width:{100*m["width"]/width:.5f}%;left:{-100*x/width:.5f}%;top:{-100*y/height:.5f}%" loading="lazy" decoding="async"></div><figcaption>{cap} · 原片局部 · Merton摄</figcaption></figure>'
+            for para in section['paragraphs']:
+                assert set(para.get('source_ids',[]))<=sources.keys()
+            out+=paragraphs(section['paragraphs'],seen)
+            if section.get('photos'):
+                out+='<div class="ha-plates">'
+                for n in section['photos']:
+                    assert n in w['detail_photos']
+                    out+=fig(n,caps[n],'../')
+                out+='</div>'
+            out+='</section>'
+        assert [n for section in w['catalogue_sections'] for n in section.get('photos',[])]==w['detail_photos']
+        return out+'</article>',list(dict.fromkeys(w['source_ids']+seen))
     def history_links(wid):
         nodes=[n for n in history_nodes if any(r['work_id']==wid for r in n['related'])]
         related=learning_backlinks(learning,wid)
@@ -157,14 +183,18 @@ def build(base=BASE, integrate=True):
             body=body.replace('<a href="../">喜马拉雅艺术</a><span>/</span><a href="../#catalogue">亲见目录</a>',f'<a href="../../pala-stone/">帕拉造像</a><span>/</span><a href="../../pala-stone/#{wid}">亲见图录</a>')
         body+=gallery(w) if wid=='w1692' else fig(photo,caption(w),'../',True)
         us=[ub[u] for u in w['reading_unit_ids'] if u in ub]
-        if us:
+        standalone=w.get('standalone_note',False)
+        if standalone:
+            article,object_sources=object_note(w)
+            body+=article
+        elif us:
             body+='<div class="ha-prose"><p>'+e(w.get('catalogue_intro') or '；'.join(us[0]['look_for'][:2])+'。')+'</p><p>'+' · '.join(f'<a href="../{u["unit_id"]}/">细读：{e(u["title_zh"])} →</a>' for u in us)+'</p></div>'
         maplink=f'<p><a href="../?work={wid}#places">在地图中看相关地区 →</a></p>' if w.get('himalayan_default_inclusion',True) and wid not in pala else ''
-        if w.get('catalogue_paragraphs'):body+='<div class="ha-prose">'+''.join('<p>'+e(t)+'</p>' for t in w['catalogue_paragraphs'])+research_sections(w.get('catalogue_sections',[]),w['source_ids'])+'</div>'
-        body+=notes(w)+(gallery(w) if wid!='w1692' else '')+f'<section class="ha-section ha-prose"><h2>作品资料</h2>{facts(w)}{links(w)}{maplink}</section>'
+        if not standalone and w.get('catalogue_paragraphs'):body+='<div class="ha-prose">'+''.join('<p>'+e(t)+'</p>' for t in w['catalogue_paragraphs'])+research_sections(w.get('catalogue_sections',[]),w['source_ids'])+'</div>'
+        body+=notes(w)+(gallery(w) if wid!='w1692' and not standalone else '')+f'<section class="ha-section ha-prose"><h2>作品资料</h2>{facts(w)}{links(w)}{maplink}</section>'
         # Independent labels are explicitly private in the supplied photo manifest.
         if w.get('public_label_photos'):body+='<details class="ha-prose" id="labels"><summary>现场展签</summary>'+''.join(fig(n,caps[n],'../') for n in w['public_label_photos'])+'</details>'
-        elif w['label_photos']:body+='<details class="ha-prose"><summary>现场资料</summary><p>基本资料依据现场展签整理。'+e(w['title_en'])+(('；馆藏号 '+w['accession']) if w.get('accession') else '')+'。</p>'+notes(w)+'</details>'
+        elif w['label_photos'] and not standalone:body+='<details class="ha-prose"><summary>现场资料</summary><p>基本资料依据现场展签整理。'+e(w['title_en'])+(('；馆藏号 '+w['accession']) if w.get('accession') else '')+'。</p>'+notes(w)+'</details>'
         others=[n for n in w['art_photos'] if n!=photo and n not in w['detail_photos']]
         if others:body+='<details class="ha-alternates"><summary>其他现场视角</summary><div class="ha-plates">'+''.join(fig(n,caps.get(n,w['title_zh']+' · 另一张现场照片'),'../') for n in others)+'</div></details>'
         observations=[v for v in visits if v['work_id']==wid and v.get('public',False) and has_visit_note(v)]
@@ -185,7 +215,8 @@ def build(base=BASE, integrate=True):
         if wid in pala and wid not in pala_ids:body+=f'<p class="ha-prose"><a href="../../pala-stone/#{wid}">回到帕拉造像 →</a></p>'
         if 'shelf' in w and wid in selections[category(w)]:
             body+=f'<p class="ha-prose ha-note"><a href="../#pick-{category(w)}">回到本类精选 →</a></p>'
-        body+=history_links(wid)+refs(w['source_ids']);write(wid,w['title_zh'],body,photo)
+        if not standalone:body+=history_links(wid)
+        body+=refs(object_sources if standalone else w['source_ids']);write(wid,w['title_zh'],body,photo)
     # Stable aliases retain old URLs without creating another work or photo record.
     for old,target in aliases.items():
         dest=base/old;dest.mkdir(exist_ok=True)
@@ -269,11 +300,13 @@ def build(base=BASE, integrate=True):
     client=[]
     for w in works:
         mat,tag=filter_tags(w)
-        client.append({'shelf':w['shelf'],**{k:w.get(k) for k in ['work_id','title_zh','title_en','date_start','date_end','date_label','region_ids','display_museum_id','collection_museum_id','map_enabled','map_associations','primary_photo','thumbnail_path','chapter_ids']},'collection':collection(w),'search':' '.join(str(w.get(k) or '') for k in ['title_zh','title_en','accession','materials_display','collection_label','museum_label','region_display'])+' '+' '.join(pb[k]['label_zh'] for k in w['region_ids']),'material':mat,'theme':tag,'reading_unit_ids':[u['unit_id'] for u in units if w['work_id'] in u['work_ids']]})
+        client.append({'shelf':w['shelf'],**{k:w.get(k) for k in ['work_id','title_zh','title_en','date_start','date_end','date_label','region_ids','display_museum_id','collection_museum_id','map_enabled','map_associations','primary_photo','thumbnail_path','chapter_ids']},'collection':collection(w),'search':' '.join(str(w.get(k) or '') for k in ['title_zh','title_en','accession','materials_display','collection_label','museum_label','region_display'])+' '+' '.join(pb[k]['label_zh'] for k in w['region_ids']),'material':mat,'theme':tag,'reading_unit_ids':[] if w.get('standalone_note') else [u['unit_id'] for u in units if w['work_id'] in u['work_ids']]})
+        if w.get('search_aliases'):
+            client[-1]['search']+=' '+' '.join(w['search_aliases'])
     external={w['work_id']:'../yongle-xuande/#'+w['work_id'] for w in records if not w.get('himalayan_default_inclusion',True)}
     external.update({k:'../pala-stone/#'+k for k in pala})
     external.update({old:external[target] for old,target in aliases.items() if target in external})
-    dump('navigation',{'works':client,'external_works':external,'units':[{'id':u['unit_id'],'title':u['title_zh'],'works':u['work_ids']} for u in units],'groups':groups,'places':places,'museums':museums})
+    dump('navigation',{'works':client,'external_works':external,'units':[{'id':u['unit_id'],'title':u['title_zh'],'works':[k for k in u['work_ids'] if not by[k].get('standalone_note')]} for u in units],'groups':groups,'places':places,'museums':museums})
     # Natural Earth paths are embedded: the map stays usable without network tiles.
     land=json.loads((ROOT/'museum-notes/homer/data/ne_110m_land.geojson').read_text())
     def map_svg(mode,bounds):
