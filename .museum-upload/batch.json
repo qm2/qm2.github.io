@@ -1,26 +1,26 @@
 {
   "mode": "publish",
-  "batch_id": "846a121250fb4bde87bd9e79cb33e554",
+  "batch_id": "be44ba12f2db429c9b37127369e06bd7",
   "images": [
     {
-      "key": "museum-notes/ancient-egypt/images/hmns/h5657-corrected-400.webp",
-      "size": 47654,
-      "sha256": "b00e61dd4c6501011466d6295e5c3a0f03fe3d8ab908eb41ef50b4650e00da8e",
+      "key": "museum-notes/ancient-egypt/images/hmns/h5671-ba.webp",
+      "size": 223070,
+      "sha256": "1cb61e86da49e65e098b63407f91fc4afebadcd9f07808d93538c262641419df",
       "content_type": "image/webp"
     },
     {
-      "key": "museum-notes/ancient-egypt/images/hmns/h5657-corrected-1280.webp",
-      "size": 1409566,
-      "sha256": "a2b7259c97605e797825ad4affa96c7b6a60a588ac191de0266881e8c09c2c36",
+      "key": "museum-notes/ancient-egypt/images/hmns/h5675-wings.webp",
+      "size": 136478,
+      "sha256": "d06b5ffee6a5783c615cc7d01e4a8eadb67d97601f1b82a812adc7efcd884672",
       "content_type": "image/webp"
     }
   ],
   "format": "packed-v1",
   "packs": [
     {
-      "size": 1457220,
-      "sha256": "05e2b4848329dcdb350cff3f39ad688a86240ca2e98c1e644110b9292850d855",
-      "blob": "8e05744a9adeba408d12bcb8c04e980c81695c6c"
+      "size": 359548,
+      "sha256": "44991d001f186480992d7776becda0be58c44eccb0ca3baacadfaccd45868b31",
+      "blob": "47f7635d3aaf3a9bcef4f1a430fc424a2202ebab"
     }
   ]
 }
