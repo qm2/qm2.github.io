@@ -30,19 +30,22 @@ SITES = [
  ('fayyum','法尤姆',30.85,29.30,'L',266,
   '尼罗河谷西面的盆地。拉洪的公主腰带和哈瓦拉的少女肖像，出自同一地区，相隔约两千年。',
   [('拉洪（Lahun）· 公主墓','A16'),('哈瓦拉（Hawara）','E22'),('据传来自法尤姆','P09')]),
+ ('abusir-el-melek','北方的阿拜多斯',31.09,29.25,'R',231,
+  'Abusir el-Melek 在法尤姆入口附近。古人也在这里祭祀奥西里斯（Osiris），称这处墓地为“北方的阿拜多斯”。南方的阿拜多斯（Abydos）则是拉美西斯一世祭堂所在地。',
+  [('可能的墓地 · 尚未确认','E21')]),
  ('herakleopolis','赫拉克利奥波利斯',30.93,29.09,'L',318,
-  '这座古城在法尤姆盆地以南。这里发现的花岗岩卧狮，前爪并排伸出，头却高高昂起。',
-  [('石雕','D04')]),
- ('antinoopolis','安提诺波利斯',30.87,27.81,'R',237,
+  '这座古城在法尤姆盆地以南。这里发现的花岗岩卧狮，前爪并排伸出，头却高高昂起。当地的主神是公羊神 Herishef。Meret-it-es 父亲的祭司头衔与这座城有关，女儿的墓地则可能在东北方的 Abusir el-Melek。',
+  [('古城出土','D04'),('家族关联 · 父亲在当地任祭司','E21')]),
+ ('antinoopolis','安提诺波利斯',30.87,27.81,'R',279,
   '尼罗河东岸的罗马时期城市。这里的两幅肖像，一幅画在裹尸布上，一幅画在木板上。',
   [('葬礼肖像','E05 E19')]),
  ('hermopolis','赫尔莫波利斯',30.80,27.78,'L',372,
-  '尼罗河西岸的古城。棺上铭文为判断这套葬具的来源提供了线索，具体墓址仍不清楚。',
-  [('据铭文推测','E21')]),
- ('bersha','代尔拜尔沙',30.90,27.75,'R',294,
+  '托特神（Thoth）的崇拜中心。内棺上托特的称号提到这里的墓地，纳尔逊美术馆据此推测葬具来自本地。2022年的研究根据外棺两处地名，提出更北面的 Abusir el-Melek。',
+  [('馆方旧说 · 出土地未定','E21')]),
+ ('bersha','代尔拜尔沙',30.90,27.75,'R',327,
   '与赫尔莫波利斯隔河相望的东岸墓地。Satmeket的棺板上还保留着彩绘和铭文。',
   [('Djehutynakht 墓','E43')]),
- ('amarna','阿玛尔纳',30.90,27.65,'R',351,
+ ('amarna','阿玛尔纳',30.90,27.65,'R',375,
   '阿肯那顿（Akhenaten）在东岸建立新都。这里既有王室肖像，也有描绘饲养牲畜的浮雕。',
   [('浮雕','R02'),('可能来自阿玛尔纳','P02')]),
  ('meir','梅厄',30.72,27.41,'L',430,
@@ -51,10 +54,10 @@ SITES = [
  ('asyut','艾斯尤特',31.18,27.18,'L',488,
   '在尼罗河西岸。这里的箱形木棺和捧神龛的跪像，分别属于中王国（Middle Kingdom）和新王国（New Kingdom）。',
   [('艾斯尤特','E06 P15'),('可能来自这一带','E48')]),
- ('akhmim','艾赫米姆',31.75,26.56,'R',408,
+ ('akhmim','艾赫米姆',31.75,26.56,'R',423,
   '上埃及东岸的古城。并看木棺和石棺盖，留意工匠如何用不同材料表现假发和面容。',
   [('艾赫米姆','E41 E46'),('可能来自这里','E03 A11')]),
- ('naga','Naga ed-Deir',31.90,26.38,'R',465,
+ ('naga','Naga ed-Deir',31.90,26.38,'R',471,
   '阿拜多斯下游的东岸墓地。石碑上留下了国王的在位年，连士兵夫妇生活的年代也有了依据。',
   [('纪年碑','S09')]),
  ('abydos','阿拜多斯',31.91,26.18,'L',546,
@@ -125,12 +128,16 @@ def site_map(works, periods, ref):
     assert len({s[0] for s in SITES}) == len(SITES)
     for key,zh,lon,lat,side,baseline,note,groups in SITES:
         en = TERMS[zh][0] if zh in TERMS else ''
+        if key=='abusir-el-melek':
+            en='Abusir el-Melek'
+            note+=' 外棺两次写到这处墓地，尚无发掘记录能确认墓址。'+ref(['e21-research','e21-full'])
         caption = zh + ('（卢克索）' if key=='thebes' else '')
         english = en + (' (Luxor)' if key=='thebes' else '')
         title = caption + (' · '+english if english else '')
         x,y=xy(lon,lat)
         left=side=='L'
         tx,tip,anchor,hit=(176,185,'end',1) if left else (370,361,'start',365)
+        if key=='abusir-el-melek': tx,tip,hit=356,347,350
         if key=='mendes': tx,tip,hit=237,246,169
         if key=='heliopolis': x+=3; y-=3
         if key=='herakleopolis': tx,tip=188,195
@@ -166,7 +173,7 @@ def site_map(works, periods, ref):
     <svg viewBox="0 0 520 714" aria-label="尼罗河流域，选择地名查看相关藏品" role="group">
      <g class="river-water">{paths('water')}</g><g class="river-course">{paths('rivers')}</g>
      <g class="river-label"><text x="253" y="35">地中海</text><text x="487" y="378">红海</text>
-     <text x="278" y="260">尼罗河</text><text x="56" y="463">上埃及</text>
+     <text x="274" y="261">尼罗河</text><text x="56" y="463">上埃及</text>
      <text x="45" y="189">下埃及</text><text x="489" y="36">北 ↑</text></g>
      <g class="river-cities">{"".join(cities)}</g>
      <g class="river-points">{"".join(markers)}</g>

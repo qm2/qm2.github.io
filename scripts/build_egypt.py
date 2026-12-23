@@ -32,14 +32,15 @@ def build():
  gallery=ed['gallery']
  knowledge=load('knowledge')
  titles={x['id']:x['title'] for x in knowledge['types']+knowledge['sites']}
- def study(w):
+ def study(w,root):
+  route="" if root else "/museum-notes/ancient-egypt/"
   if not w.get('study'):return ''
   html='<div class="eg-study-text">'
   for part in w['study']:
    fig=part.get('figure')
    pid=part.get('photo')
    if pid:
-    assert pid in w['extras']+w['labels']
+    assert pid in [w['main']]+w['extras']+w['labels'] and pid!=gallery['covers'].get(w['id'],w['main'])
     html+='<section class="eg-study-pair">'+photo(pid,part.get('caption'))+'<div>'
    elif fig:
     source=ed['sources'][fig['ref']]
@@ -57,10 +58,10 @@ def build():
    html+=ref(part['refs'])
    if part.get('work_link'):
     target,label=part['work_link']
-    html+=f'<a class="eg-place-link" href="#{e(target)}">{e(label)} →</a>'
+    html+=f'<a class="eg-place-link" href="{route}#{e(target)}">{e(label)} →</a>'
    if part.get('map_link'):
     site,label=part['map_link']
-    html+=f'<a class="eg-place-link" href="#site-{e(site)}">地图 · {e(label)} →</a>'
+    html+=f'<a class="eg-place-link" href="{route}#site-{e(site)}">地图 · {e(label)} →</a>'
    if fig or pid:html+='</div>'
    html+='</section>'
   html+='</div>'
@@ -70,7 +71,7 @@ def build():
     html+='<li>'+ref(item['refs'])+'<p>'+e(item['text'])+'</p></li>'
    html+='</ul></section>'
   return html
- def object_card(w,home=False,hero=False,related=()):
+ def object_card(w,home=False,hero=False,related=(),root=False):
   wid=w['id'];m=M[w['museum_id']]
   cover=gallery['covers'].get(wid,w['main'])
   pictures=list(dict.fromkeys([cover,w['main']]+w['extras']))
@@ -106,7 +107,7 @@ def build():
   html+=''.join('<p>'+e(para)+'</p>' for para in w.get('paragraphs',[]))
   html+=ref([wid]+w.get('refs',[])+(['nesykhonsu'] if wid=='E23' else []))
   if not w['source']:html+='<p class="eg-small">资料据现场展签。</p>'
-  html+='</div></div>'+study(w)
+  html+='</div></div>'+study(w,root)
   inline={part['photo'] for part in w.get('study',[]) if 'photo' in part}
   more=[pid for pid in pictures[1:] if pid not in inline]
   if more:
@@ -129,6 +130,8 @@ def build():
   meta='从古王国的书吏与墓室浮雕，到新王国的王像、彩绘棺椁与罗马时期的神庙。' if root else '通过亲见的古埃及葬具，理解身体、名字与通往来世的图像。'
   assets='<link rel="stylesheet" href="collection.css?v=abydos1"><script defer src="collection.js?v=temples1"></script>' if root else ''
   links='<a href="#highlights">精选</a><a href="#timeline">时间线</a><a href="#map">地图</a><a href="#names">名称对照</a><a href="#all">总图录</a><a href="coffins/">棺椁专题</a>' if root else f'<a href="/museum-notes/ancient-egypt/">古埃及艺术</a><a href="/museum-notes/ancient-egypt/#names">名称对照</a><a href="{URL}">棺椁精选</a><a href="{URL}atlas/">完整图录</a><a href="{URL}#chapters">专题细读</a>'
+  if not root and 'class="eg-study-text"' in body:
+   assets='<link rel="stylesheet" href="/museum-notes/ancient-egypt/collection.css?v=abydos1">'
   return f'''<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>{e(title)} · 博物馆札记 | Merton</title><meta name="description" content="{meta}"><link rel="canonical" href="https://qm2.github.io{canonical}"><meta property="og:title" content="{e(title)}"><meta property="og:image" content="{photos[og]['variants'][-1]['url']}"><link rel="stylesheet" href="/museum-notes/museum.css"><link rel="stylesheet" href="/museum-notes/caravaggio/caravaggio.css"><link rel="stylesheet" href="{URL}egypt.css"><script src="/museum-notes/caravaggio/caravaggio.js" defer></script><script src="{URL}egypt.js" defer></script>{assets}</head><body class="eg-page" id="top"><a class="skip-link" href="#main">跳至正文</a><header class="site-header"><a class="signature" href="/museum-notes/">Merton</a><nav aria-label="古埃及艺术导览">{links}</nav></header><main class="wrap" id="main">{learning}{body}</main><footer class="site-footer wrap"><a href="/museum-notes/">← 博物馆札记</a><span>现场摄影与札记 / Merton</span><a href="#top">回到顶部 ↑</a></footer>{LIGHTBOX}</body></html>'''
  def write(route,title,body,og='3880'):
   path=BASE/route;path.mkdir(parents=True,exist_ok=True);(path/'index.html').write_text(page(title,body,'/museum-notes/ancient-egypt/'+(route+'/' if route else ''),og))
@@ -150,7 +153,7 @@ def build():
   return '<details class="eg-note" id="sources"><summary>资料与照片</summary><p>Merton 摄于各馆。年代参照展签与馆藏档案，分歧见各件说明。</p><p>历史背景主要参考大都会《古埃及艺术》教育读本相关段落、中王国专题与UCL年代框架；分期边界随研究体系略有差异，作品自身年代仍依逐件记录。</p>'+ref(['belief','middle','chronology'])+'<p>Meret-it-es 保护研究：Garland、Bernstein与Rogers，2015，102—113页。</p></details>'
  all_works=works+load('collection')
  prepare(all_works,ed,knowledge)
- parent=collection(all_works,gallery['picks'],all_museums,object_card,ref)
+ parent=collection(all_works,gallery['picks'],all_museums,lambda *a,**kw:object_card(*a,**kw,root=True),ref)
  write('','古埃及艺术',parent,'n5795')
  # The same records power both the selection and the complete catalogue.
  body=heading('永恒的居所',e(gallery['intro']),'古埃及棺椁艺术 &nbsp; / &nbsp; HOUSES OF ETERNITY')

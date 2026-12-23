@@ -69,8 +69,10 @@ for pid,p in photos.items():
  for v in p['variants']:
   assert v['width']<=p['width']
   assert v['url'].endswith(f"-{v['width']}.webp") or re.search(r"/images/slam-2026/[0-9]+-[0-9a-f]{12}\.webp$",v["url"])
-  assert v['url'].startswith(tuple('https://images.mertonmuseum.com/museum-notes/ancient-egypt/'+prefix for prefix in ('coffins/', 'images/mfah/', 'images/hmns/', 'images/visits/', 'images/slam-2026/')))
- assert p['original_url'].endswith('.jpg') or p['original_url']==p['variants'][-1]['url']
+  assert v['url'].startswith(tuple('https://images.mertonmuseum.com/museum-notes/ancient-egypt/'+prefix for prefix in ('coffins/', 'images/mfah/', 'images/hmns/', 'images/visits/', 'images/meret/', 'images/slam-2026/')))
+ assert p['original_url'].endswith('.jpg') or p['original_url']==p['variants'][-1]['url'] or (
+  (pid=='3880' or p.get('source_photo')=='3880') and
+  p['original_url']=='https://images.mertonmuseum.com/museum-notes/ancient-egypt/images/meret/3880-clean-full.webp')
  if p['kind']=='detail':assert p['source_photo'] in used
 gallery=editorial['gallery']
 assert sorted(wid for g in gallery['groups'] for wid in g['works'])==sorted(ids)

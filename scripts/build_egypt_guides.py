@@ -72,7 +72,7 @@ def build_guides(top, url, works, ed, k, photo, card, cards, ref, write, heading
  xy=lambda lon,lat:(70+(lon-29.5)*100,40+(31.7-lat)*87)
  paths=[]
  for line in lines:paths.append('<path d="'+' '.join(('M' if n==0 else 'L')+f'{xy(lon,lat)[0]:.1f},{xy(lon,lat)[1]:.1f}' for n,(lon,lat,*_) in enumerate(line))+'"/>')
- groups=[(['giza','memphis','saqqara'],'吉萨／孟菲斯／萨卡拉',31.19,29.91,(-20,-15)),(['hawara'],'法尤姆／哈瓦拉',30.90,29.27,(-12,22)),(['bersha','antinoopolis'],'代尔拜尔沙／安提诺波利斯',30.88,27.78,(20,-14)),(['meir','asyut'],'梅厄／艾斯尤特',30.95,27.30,(-20,28)),(['akhmim'],'艾赫米姆',31.74,26.57,(18,-5)),(['abydos'],'阿拜多斯',31.92,26.18,(-20,20)),(['thebes','karnak','deir-bahri','kings-valley'],'底比斯及两岸圣地',32.62,25.72,(-18,28)),(['tanis'],'塔尼斯',31.88,30.98,(18,-6))]
+ groups=[(['giza','memphis','saqqara'],'吉萨／孟菲斯／萨卡拉',31.19,29.91,(-20,-15)),(['hawara'],'法尤姆／哈瓦拉',30.90,29.27,(-12,22)),(['abusir-el-melek'],'Abusir el-Melek（推测）',31.09,29.25,(22,9)),(['bersha','antinoopolis'],'代尔拜尔沙／安提诺波利斯',30.88,27.78,(20,-14)),(['meir','asyut'],'梅厄／艾斯尤特',30.95,27.30,(-20,28)),(['akhmim'],'艾赫米姆',31.74,26.57,(18,-5)),(['abydos'],'阿拜多斯',31.92,26.18,(-20,20)),(['thebes','karnak','deir-bahri','kings-valley'],'底比斯及两岸圣地',32.62,25.72,(-18,28)),(['tanis'],'塔尼斯',31.88,30.98,(18,-6))]
  marks=''
  for ids,label,lon,lat,(dx,dy) in groups:
   observed=any(next(t for t in k['sites'] if t['id']==i)['works'] for i in ids)
@@ -95,5 +95,5 @@ def build_guides(top, url, works, ed, k, photo, card, cards, ref, write, heading
  body+='<section class="eg-section"><h2>两个具体的观看方向</h2>'+p('圣路易斯艺术博物馆的 Kay-neferwy 面具属第19王朝（Dynasty 19）。金贝尔“法老珍宝”展目前公布为2027年3月14日至9月19日；这是未来展览线索，尚未计为观看记录。')+ref(['slam','kimbell-future'])+'<p class="eg-small">展览日期核对：2026年12月8日。出发前仍宜查看馆方安排。</p></section>'
  body+='<section class="eg-section" id="people"><h2>在作品里遇见这些人</h2><div class="eg-person-index">'+''.join(f'<a href="{url}atlas/#{w["id"]}"><strong>{e(w["person"]["name"])}</strong><span>{e(bilingual(w["person"]["identity"] or "身份见作品资料"))}</span></a>' for w in works if w.get('person',{}).get('name'))+'</div></section>'
  body+='<section class="eg-section eg-prose"><h2>留给下一次自己的两行札记</h2><p><strong>这次确认了什么：</strong>记下终于看清的部位、展签变化或新找到的馆藏编号。</p><p><strong>还有什么没看清：</strong>写下需要重拍的角度、尚不明白的神祇与待查的文献。</p><p>一次重访，也许只是终于看清了棺盖背面的一位神祇。记下这个小小的发现，便能让前一次的观看继续下去。</p></section>'
- body+='<details class="eg-note"><summary>仍在追踪的具体问题</summary><p>Taymen的现场照片与展签继续保存在私人研究档案，当前尚未获得足以对应公开条目的馆藏编号；不以相近题名替代确认。另两条待核记录也未加入公开计数。</p><p>Meret-it-es的2015年保护论文保留完整书目信息，技术结论暂限公开馆录。Harkhebit比较中，莱顿有雅赫摩斯二世（Amasis II）王名的那一件仍待核定编号。</p>'+ref(['conservation','E17'])+'</details>'
+ body+='<details class="eg-note"><summary>仍在追踪的具体问题</summary><p>Taymen的现场照片与展签继续保存在私人研究档案，当前尚未获得足以对应公开条目的馆藏编号；不以相近题名替代确认。另两条待核记录也未加入公开计数。</p><p>Meret-it-es 的墓地仍待确认。外棺的供奉铭文指向 Abusir el-Melek，原墓位置和发掘经过尚不清楚。Harkhebit比较中，莱顿有雅赫摩斯二世（Amasis II）王名的那一件仍待核定编号。</p>'+ref(['e21-research','e21-tech','E17'])+'</details>'
  write('coffins/research','下次带着问题看｜永恒的居所',body)
