@@ -1972,6 +1972,66 @@
     "nes-label": {
       "label": "休斯顿 · 棺内王像展签",
       "url": "https://images.mertonmuseum.com/museum-notes/ancient-egypt/images/hmns/h5668-1702.webp"
+    },
+    "nes-era": {
+      "label": "大都会 · 第三中间期",
+      "url": "https://www.metmuseum.org/essays/egypt-in-the-third-intermediate-period-1070-712-b-c"
+    },
+    "nes-ritner": {
+      "label": "Robert K. Ritner · 2014 年美国埃及研究中心年会摘要，第 71–72 页",
+      "url": "https://arce.org/wp-content/uploads/files-imported/documents/2014.pdf#page=71"
+    },
+    "nes-wood": {
+      "label": "Kathlyn M. Cooney · 2018 年木棺再利用研究，第 72 页注 224–225",
+      "url": "https://www.sidestone.com/openaccess/9789088904929.pdf#page=74"
+    },
+    "nes-yellow": {
+      "label": "都灵埃及博物馆 · 黄棺的制作与改用",
+      "url": "https://facesrevealed.museoegizio.it/section/The-Project/The-Yellow-Coffins/"
+    },
+    "nes-book": {
+      "label": "Kara Cooney · Recycling for Death",
+      "url": "https://aucpress.com/9781649031280/"
+    },
+    "nes-price": {
+      "label": "佳士得 · 2006 年 12 月 7 日成交记录，第 26 号",
+      "url": "https://www.christies.com/presscenter/pdf/12072006/18119.pdf"
+    },
+    "nes-scan": {
+      "label": "David Eagleman · 扫描过程与三维影像",
+      "url": "https://eagleman.com/latest/scanning-a-3000-year-old-mummy/"
+    },
+    "nes-amulets": {
+      "label": "四枚护符的三维重建与视频",
+      "url": "https://eagleman.com/latest/discovering-amulets-inside-the-mummy/"
+    },
+    "nes-mummy": {
+      "label": "休斯顿 · 木乃伊与护符展签",
+      "url": "https://images.mertonmuseum.com/museum-notes/ancient-egypt/images/hmns/h5680-1702.webp"
+    },
+    "nes-mcclung": {
+      "label": "Katie Stringer Clary · 在诺克斯维尔看见 Neskhons",
+      "url": "https://www.mummystories.com/single-post/katiestringerclary"
+    },
+    "nes-stola": {
+      "label": "大都会 · 无名男子的彩绘木棺",
+      "url": "https://www.metmuseum.org/art/collection/search/552622"
+    },
+    "nes-braces": {
+      "label": "大都会 · 交叉皮带实物",
+      "url": "https://www.metmuseum.org/art/collection/search/553619"
+    },
+    "nes-king": {
+      "label": "大都会 · 棺底的阿蒙霍特普一世",
+      "url": "https://www.metmuseum.org/art/collection/search/552634"
+    },
+    "nes-stele": {
+      "label": "大都会 · Qenamun 祭拜两位国王的石碑",
+      "url": "https://www.metmuseum.org/art/collection/search/554668"
+    },
+    "nes-heart": {
+      "label": "大都会 · Gautsoshen 的心脏圣甲虫",
+      "url": "https://www.metmuseum.org/art/collection/search/548252"
     }
   },
   "gallery": {

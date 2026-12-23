@@ -37,6 +37,10 @@ def build():
   if not w.get('study'):return ''
   html='<div class="eg-study-text">'
   for part in w['study']:
+   if part.get('guide_before'):
+    assert w['id']=='E12'
+    html+='</div>'+neskhons_guide()+'<div class="eg-study-text">'
+   anchor=' id="'+e(part['anchor'])+'"' if part.get('anchor') else ''
    fig=part.get('figure')
    pid=part.get('photo')
    if pid:
@@ -51,7 +55,7 @@ def build():
      </figure><div>'''
    else:
     html+='<section>'
-   html+='<h3>'+e(part['title'])+'</h3>'
+   html+='<h3'+anchor+'>'+e(part['title'])+'</h3>'
    html+=''.join('<p>'+e(p)+'</p>' for p in part['paragraphs'])
    if part.get('steps'):
     html+='<ol>'+''.join('<li>'+e(p)+'</li>' for p in part['steps'])+'</ol>'
@@ -103,7 +107,7 @@ def build():
   primary=photo(cover)
   html+='<div class="eg-object-body">'
   if wid=='E12':
-   html+='<a class="ng-jump" href="#E12-guide">神祇与铭文 · 看十幅图解 ↓</a>'
+   html+='<nav class="ng-sections" aria-label="Neskhons 木棺导读"><a href="#E12-history">时代与棺主</a><a href="#E12-provenance">发现与收藏</a><a class="ng-jump" href="#E12-guide">十幅图解 ↓</a></nav>'
   html+=f'<div class="eg-overview">{primary}<div><p>{e(w["text"])}</p><dl>'
   owner=w['owner']
   if owner in institutions:owner+=f'（{institutions[owner]}）'
@@ -117,7 +121,6 @@ def build():
   html+=ref([wid]+w.get('refs',[])+(['nesykhonsu'] if wid=='E23' else []))
   if not w['source']:html+='<p class="eg-small">资料据现场展签。</p>'
   html+='</div></div>'
-  if wid=='E12':html+=neskhons_guide()
   html+=study(w,root)
   inline={part['photo'] for part in w.get('study',[]) if 'photo' in part}
   more=[pid for pid in pictures[1:] if pid not in inline]
@@ -144,7 +147,7 @@ def build():
   if not root and 'class="eg-study-text"' in body:
    assets='<link rel="stylesheet" href="/museum-notes/ancient-egypt/collection.css?v=abydos1">'
   if 'id="E12-guide"' in body:
-   assets+=f'<link rel="stylesheet" href="{URL}neskhons.css"><script defer src="{URL}neskhons.js"></script>'
+   assets+=f'<link rel="stylesheet" href="{URL}neskhons.css?v=history1"><script defer src="{URL}neskhons.js"></script>'
   return f'''<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>{e(title)} · 博物馆札记 | Merton</title><meta name="description" content="{meta}"><link rel="canonical" href="https://qm2.github.io{canonical}"><meta property="og:title" content="{e(title)}"><meta property="og:image" content="{photos[og]['variants'][-1]['url']}"><link rel="stylesheet" href="/museum-notes/museum.css"><link rel="stylesheet" href="/museum-notes/caravaggio/caravaggio.css"><link rel="stylesheet" href="{URL}egypt.css"><script src="/museum-notes/caravaggio/caravaggio.js" defer></script><script src="{URL}egypt.js" defer></script>{assets}</head><body class="eg-page" id="top"><a class="skip-link" href="#main">跳至正文</a><header class="site-header"><a class="signature" href="/museum-notes/">Merton</a><nav aria-label="古埃及艺术导览">{links}</nav></header><main class="wrap" id="main">{learning}{body}</main><footer class="site-footer wrap"><a href="/museum-notes/">← 博物馆札记</a><span>现场摄影与札记 / Merton</span><a href="#top">回到顶部 ↑</a></footer>{LIGHTBOX}</body></html>'''
  def write(route,title,body,og='3880'):
   path=BASE/route;path.mkdir(parents=True,exist_ok=True);(path/'index.html').write_text(page(title,body,'/museum-notes/ancient-egypt/'+(route+'/' if route else ''),og))

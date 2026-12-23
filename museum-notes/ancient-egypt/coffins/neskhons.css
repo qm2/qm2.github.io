@@ -1,4 +1,6 @@
-.ng-jump{display:inline-block;color:var(--accent);margin:0 0 18px;font-size:16px}
+.ng-sections{display:flex;align-items:center;flex-wrap:wrap;gap:8px 22px;margin:0 0 20px;padding:12px 0;border-block:1px solid var(--line);color:var(--accent);font-size:16px}
+.ng-sections a{color:inherit;white-space:nowrap}
+@media(max-width:420px){.ng-sections{font-size:14px;gap:5px 12px}}
 #E12-guide{margin:28px 0 10px;border-block:1px solid var(--line);min-width:0}
 #E12-guide>summary{color:var(--accent);font-size:clamp(16px,2vw,21px);cursor:pointer}
 .ng-reader,.ng-left{min-width:0}
