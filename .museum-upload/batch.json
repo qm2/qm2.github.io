@@ -1,593 +1,1359 @@
 {
   "mode": "publish",
-  "batch_id": "b8bd7c32115845dd8d6efaf836e37834",
+  "batch_id": "128e658d0dbe48f3b452f1e8810c6067",
   "images": [
     {
-      "key": "museum-notes/jain-art/images/work-c43edecf7374dd.webp",
-      "size": 450910,
-      "sha256": "c43edecf7374dd46e54d650fb353d5bcf85e05bc0b0ffe864b77881de0adb76f",
+      "key": "museum-notes/ancient-egypt/images/hmns/h5586-1280.webp",
+      "size": 337238,
+      "sha256": "1c1a52ef1a46119ad0391e637c456f9bfbb1db6d5b303e1bc7f0076f56925ea8",
       "content_type": "image/webp"
     },
     {
-      "key": "museum-notes/jain-art/images/label-24a8883e73aa8f.webp",
-      "size": 101880,
-      "sha256": "24a8883e73aa8f3d0251f6010aa7ca296453bfe394afe739173bf48d07cb6a6a",
+      "key": "museum-notes/ancient-egypt/images/hmns/h5588-1702.webp",
+      "size": 557514,
+      "sha256": "6b4a347b055f40c996c2e723a389b7789a0464db96b45bbbc56efd4e8492533b",
       "content_type": "image/webp"
     },
     {
-      "key": "museum-notes/jain-art/images/work-2bd30fb1a1cebe.webp",
-      "size": 356166,
-      "sha256": "2bd30fb1a1cebe4915bbdf48507e711e91e381ce4e48a1a5af605c99f8321748",
+      "key": "museum-notes/ancient-egypt/images/hmns/h5590-1702.webp",
+      "size": 610064,
+      "sha256": "74e0018b0a26585004db1d58af25627a9b99323e86b97bb80c52a5ee84e84b4b",
       "content_type": "image/webp"
     },
     {
-      "key": "museum-notes/jain-art/images/label-7b17157e9b3771.webp",
-      "size": 276632,
-      "sha256": "7b17157e9b3771d8beb7ea3219b6fc572a0fca33d08d52f8abdb63c463ca7954",
+      "key": "museum-notes/ancient-egypt/images/hmns/h5592-1280.webp",
+      "size": 236612,
+      "sha256": "25f911feb12a0fdc3c72ffb32d59883662174e14316f4d62bf4546960e56fdca",
       "content_type": "image/webp"
     },
     {
-      "key": "museum-notes/jain-art/images/work-e8b9e29a47eaae.webp",
-      "size": 406108,
-      "sha256": "e8b9e29a47eaaec2937ccae35feacf22001ef740931259bbe875b02a3938e520",
+      "key": "museum-notes/ancient-egypt/images/hmns/h5594-1280.webp",
+      "size": 442932,
+      "sha256": "a685102615e56583bfe721f02258ab91b9f9410b89d4b3e4acb5628dd5b4f9ac",
       "content_type": "image/webp"
     },
     {
-      "key": "museum-notes/jain-art/images/label-d87d2d13d1a5ff.webp",
-      "size": 230182,
-      "sha256": "d87d2d13d1a5ff0cd88f3ec259eba5de62661c112576b23da9f6883ac928a4a4",
+      "key": "museum-notes/ancient-egypt/images/hmns/h5596-1280.webp",
+      "size": 520872,
+      "sha256": "89beb9767b89d7b07003210879ee4f89f76318b73cf47a47357dcb143c841bc3",
       "content_type": "image/webp"
     },
     {
-      "key": "museum-notes/jain-art/images/work-b850db07f33b00.webp",
-      "size": 74748,
-      "sha256": "b850db07f33b007942174d23e95d2b444be212e4c16235efc4398f7225db1a83",
+      "key": "museum-notes/ancient-egypt/images/hmns/h5598-1280.webp",
+      "size": 490476,
+      "sha256": "1a57b5616089e99a8c396393e2b5ae6aba84f26b072b78720ba72a25b111429c",
       "content_type": "image/webp"
     },
     {
-      "key": "museum-notes/jain-art/images/label-14d240a16946b1.webp",
-      "size": 211538,
-      "sha256": "14d240a16946b13a9525744ec273558dc40cddc457d40ed858dbe6717a914808",
+      "key": "museum-notes/ancient-egypt/images/hmns/h5601-1707.webp",
+      "size": 435260,
+      "sha256": "e0b9ecf229440d17b433c5c661664139d3b90925d0a8460a7345448d12b6310f",
       "content_type": "image/webp"
     },
     {
-      "key": "museum-notes/jain-art/images/work-a1b08f26683529.webp",
-      "size": 197048,
-      "sha256": "a1b08f26683529bcc4653203fa04c81904207ae6b4929e178a1cf3dd407b1dfa",
+      "key": "museum-notes/ancient-egypt/images/hmns/h5603-1280.webp",
+      "size": 653634,
+      "sha256": "6f753e92aa484a4508dfca98dd7d00f5bd5cc8631367adfa6654039b07db84d3",
       "content_type": "image/webp"
     },
     {
-      "key": "museum-notes/jain-art/images/label-4273dfcf0b173c.webp",
-      "size": 175702,
-      "sha256": "4273dfcf0b173cf805a2ca5143ce9d6538cffb9e472efbab4620ae36d24edbf8",
+      "key": "museum-notes/ancient-egypt/images/hmns/h5605-1702.webp",
+      "size": 657702,
+      "sha256": "aa92f391cde9fc127ac9f0d28c04fd8a004987565ce8ef20980e3ca285776b61",
       "content_type": "image/webp"
     },
     {
-      "key": "museum-notes/jain-art/images/work-b63ccb8bc8927f.webp",
-      "size": 133264,
-      "sha256": "b63ccb8bc8927f1a595a180a62afbc6879da95b1a1828787dc0d14e6b499f365",
+      "key": "museum-notes/ancient-egypt/images/hmns/h5607-1707.webp",
+      "size": 565946,
+      "sha256": "e68639c106e6f545067a2898f7c41bc06b21cd3d00447c30e7a7b441a2642439",
       "content_type": "image/webp"
     },
     {
-      "key": "museum-notes/jain-art/images/label-0a1d788eafcae8.webp",
-      "size": 209172,
-      "sha256": "0a1d788eafcae81ffe2c55f42596d45e4d7b99efe3878e8fb08404e4a9426407",
+      "key": "museum-notes/ancient-egypt/images/hmns/h5609-1280.webp",
+      "size": 458028,
+      "sha256": "e7605b9c7de0a64c241127b18c5d5d45c99903a8c847474dccece5bd3b0a2034",
       "content_type": "image/webp"
     },
     {
-      "key": "museum-notes/jain-art/images/work-a57e33d6689300.webp",
-      "size": 180392,
-      "sha256": "a57e33d6689300672739856dbbcf1258cc0f3072b279a305fbc67755a27f922e",
+      "key": "museum-notes/ancient-egypt/images/hmns/h5615-1280.webp",
+      "size": 304498,
+      "sha256": "e2cd071a69275e5c084f41a43534e1aa748af24c7361522e90cdcd73b377fa8c",
       "content_type": "image/webp"
     },
     {
-      "key": "museum-notes/jain-art/images/label-1f88514614c7c2.webp",
-      "size": 252536,
-      "sha256": "1f88514614c7c2f5290abdb5db42baecbb5edb4f1ab6cc1e6ab1e8810455d1ea",
+      "key": "museum-notes/ancient-egypt/images/hmns/h5617-1280.webp",
+      "size": 394970,
+      "sha256": "93d965cfa2d49b6cd5c0363c03fcfb8a59d0bc3134ad2368caee3443bb37c2e3",
       "content_type": "image/webp"
     },
     {
-      "key": "museum-notes/jain-art/images/work-000a68b014c2a0.webp",
-      "size": 163674,
-      "sha256": "000a68b014c2a0010de2b79107885d52bfcc9464d4605635cfec92464524c8dc",
+      "key": "museum-notes/ancient-egypt/images/hmns/h5619-1280.webp",
+      "size": 247972,
+      "sha256": "e03f720c5cba9671d0215352671891db51bda90d15fa7958b255f267fac5b6c4",
       "content_type": "image/webp"
     },
     {
-      "key": "museum-notes/jain-art/images/label-e043d2bbc592e7.webp",
-      "size": 237470,
-      "sha256": "e043d2bbc592e760421e1a387457194fc8637e4001d2af175d74ca3d16ab819e",
+      "key": "museum-notes/ancient-egypt/images/hmns/h5621-1707.webp",
+      "size": 414086,
+      "sha256": "b99420005253978282d4f4af1059c0e018029a7533eb2b4070e882f407ed4660",
       "content_type": "image/webp"
     },
     {
-      "key": "museum-notes/jain-art/images/work-6d8dfe08f3eb67.webp",
-      "size": 272310,
-      "sha256": "6d8dfe08f3eb679e24decc4cb3ef0f3e353784fd17542485a09ecc7f01255c79",
+      "key": "museum-notes/ancient-egypt/images/hmns/h5623-1707.webp",
+      "size": 415320,
+      "sha256": "11008df794dbb7b388380895b792809148fe822ea406843445fe15741795272e",
       "content_type": "image/webp"
     },
     {
-      "key": "museum-notes/jain-art/images/label-45fe1d0e199370.webp",
-      "size": 155894,
-      "sha256": "45fe1d0e199370ed7ad3b7d76e5e7f95a81152a3b3f6dcadc4679ae63c98b7c6",
+      "key": "museum-notes/ancient-egypt/images/hmns/h5625-1280.webp",
+      "size": 378122,
+      "sha256": "70e7b5dc11d60d88e645afa5e64d40569dc50f6bc75d32336e42456967141749",
       "content_type": "image/webp"
     },
     {
-      "key": "museum-notes/jain-art/images/work-ab08ddb2cddbe2.webp",
-      "size": 201186,
-      "sha256": "ab08ddb2cddbe255a1f6b79f08c2853088f0b8437b7eadcc98e66ac76908db29",
+      "key": "museum-notes/ancient-egypt/images/hmns/h5627-1280.webp",
+      "size": 513680,
+      "sha256": "2dd9cd0f155f23e47684afb27bc378f1a4284597e234750e3fda987baac2a5d7",
       "content_type": "image/webp"
     },
     {
-      "key": "museum-notes/jain-art/images/label-5ecbaa337d4709.webp",
-      "size": 188902,
-      "sha256": "5ecbaa337d4709142826fc3cd5d10e697c714a42837fad4540ad683781e3ceac",
+      "key": "museum-notes/ancient-egypt/images/hmns/h5631-1280.webp",
+      "size": 163316,
+      "sha256": "18403d7b01b386789848dd1d8a45d7229cdfd9275623b8dcb66857464878973d",
       "content_type": "image/webp"
     },
     {
-      "key": "museum-notes/jain-art/images/work-734a11168de026.webp",
-      "size": 219106,
-      "sha256": "734a11168de026b84224fdd9fa1f29a6033b4cd601ec263265665c747a90f7b9",
+      "key": "museum-notes/ancient-egypt/images/hmns/h5633-1280.webp",
+      "size": 556982,
+      "sha256": "1d11b3230dfd052937d2defbc657459a02b9cd5b59b9fbd173c399272fb4db8e",
       "content_type": "image/webp"
     },
     {
-      "key": "museum-notes/jain-art/images/label-1da5fa6b35b00b.webp",
-      "size": 280912,
-      "sha256": "1da5fa6b35b00ba5a09685ce1446a280059c101e366db9af9de6e49af100ffab",
+      "key": "museum-notes/ancient-egypt/images/hmns/h5635-1280.webp",
+      "size": 433888,
+      "sha256": "43b6ff466c90ee01b3fcf1006414bfc62526eeed039c610d3ce4fa45b1555104",
       "content_type": "image/webp"
     },
     {
-      "key": "museum-notes/jain-art/images/work-f776e991d78660.webp",
-      "size": 145836,
-      "sha256": "f776e991d78660bcb15cd5bddb855844acd15b92e822f1b9d3dea22df79667d0",
+      "key": "museum-notes/ancient-egypt/images/hmns/h5637-1702.webp",
+      "size": 564084,
+      "sha256": "24f1c1e178c3da18bcd711ec7e1a0d2c368bd47e500f6ac2aa6142455cf40ab6",
       "content_type": "image/webp"
     },
     {
-      "key": "museum-notes/jain-art/images/label-c6dcf0cc9f7681.webp",
-      "size": 127344,
-      "sha256": "c6dcf0cc9f7681205ee8779c400a808fbfe2520aed71abfa32e13e500605077a",
+      "key": "museum-notes/ancient-egypt/images/hmns/h5639-1707.webp",
+      "size": 606538,
+      "sha256": "71ef16535b09a10e6e5128ceb117186a0476e49cc2dc7b5ef4c616514a21b2ef",
       "content_type": "image/webp"
     },
     {
-      "key": "museum-notes/jain-art/images/work-95e8fb5b595464.webp",
-      "size": 215768,
-      "sha256": "95e8fb5b595464ba58fab22c5ab8f284ea7e299d141b65d7e2e496e5314027e1",
+      "key": "museum-notes/ancient-egypt/images/hmns/h5641-1280.webp",
+      "size": 268912,
+      "sha256": "ad50274fb447c59db3800be424c8e218838b7dd229d77f56ce3fba64139c99f8",
       "content_type": "image/webp"
     },
     {
-      "key": "museum-notes/jain-art/images/label-72f115fe23e4ed.webp",
-      "size": 300244,
-      "sha256": "72f115fe23e4ed4cb62437491553652d88e4979588a404537af72f2626c3bcc3",
+      "key": "museum-notes/ancient-egypt/images/hmns/h5643-1280.webp",
+      "size": 143778,
+      "sha256": "4b159b4e6f892f8dbb6f861e6c139b634ec05eb0adbdb16f803a553cd24fe3dd",
       "content_type": "image/webp"
     },
     {
-      "key": "museum-notes/jain-art/images/work-e01456e8dc4592.webp",
-      "size": 171850,
-      "sha256": "e01456e8dc45924d557a20e9cab8e39c4de3d10e51c47dcf829ec86e8e35c727",
+      "key": "museum-notes/ancient-egypt/images/hmns/h5647-1702.webp",
+      "size": 239590,
+      "sha256": "340c7630b9daf267ecd4e53d354e25b379fb7d981e03fdc781ee7d773fb467d6",
       "content_type": "image/webp"
     },
     {
-      "key": "museum-notes/jain-art/images/label-f2af527de9350c.webp",
-      "size": 241176,
-      "sha256": "f2af527de9350c6220f7a5a9e78c719248ac27ca46b45d86379513dd492be577",
+      "key": "museum-notes/ancient-egypt/images/hmns/h5648-1280.webp",
+      "size": 388088,
+      "sha256": "a6a8ab456c7e0a8385902b4008ccb1c220b35614747f5251a1ad812d4d6dff75",
       "content_type": "image/webp"
     },
     {
-      "key": "museum-notes/jain-art/images/work-66962eb611babb.webp",
-      "size": 249498,
-      "sha256": "66962eb611babbaa1ce8cacd8ef4d1474aeb30b93574d9e710bcdf3b4efab739",
+      "key": "museum-notes/ancient-egypt/images/hmns/h5652-1280.webp",
+      "size": 318206,
+      "sha256": "040757c4a1c5481ff9019bcb34e94a895dd3f26ea29abfa6df013cccf2a2d9ad",
       "content_type": "image/webp"
     },
     {
-      "key": "museum-notes/jain-art/images/label-ff16d73be60554.webp",
-      "size": 336180,
-      "sha256": "ff16d73be60554430526b23ef7e91d5454887a9f92ab9fe5b57a7ec42311d398",
+      "key": "museum-notes/ancient-egypt/images/hmns/h5654-1280.webp",
+      "size": 188096,
+      "sha256": "d8a4a3b5789d9a76bd91cb0586ea8b26a8e283533b16c65ddd48437c4109e0d2",
       "content_type": "image/webp"
     },
     {
-      "key": "museum-notes/jain-art/images/work-b43258c9b66792.webp",
-      "size": 115898,
-      "sha256": "b43258c9b6679296cdd0760674d26911db357f62d19a1d146d482fc61d9bb94a",
+      "key": "museum-notes/ancient-egypt/images/hmns/h5657-1280.webp",
+      "size": 330046,
+      "sha256": "29a1f8bb4aa361adb3fa7cbc17ebbbc9da87626f8bba608ea3a6267b82cec8c3",
       "content_type": "image/webp"
     },
     {
-      "key": "museum-notes/jain-art/images/label-b0f26a314e29c3.webp",
-      "size": 240440,
-      "sha256": "b0f26a314e29c30592b308ebbbbb702f77eda74e4f963d6fa334c1a79b8b7ee0",
+      "key": "museum-notes/ancient-egypt/images/hmns/h5681-1702.webp",
+      "size": 511688,
+      "sha256": "4e9c004015cb6c8beaa5c1611cdb90a5f3ad674333feabb0de813b7e2917faae",
       "content_type": "image/webp"
     },
     {
-      "key": "museum-notes/jain-art/images/work-79e353a1ee9284.webp",
-      "size": 444982,
-      "sha256": "79e353a1ee92844430add5157ed277836fa1c5c8011d0ab32ebc84655fcfd3cb",
+      "key": "museum-notes/ancient-egypt/images/hmns/h5683-1707.webp",
+      "size": 337562,
+      "sha256": "ebb5faceb5e13e264cd4a1abafb49f3a9031ae1d479fdfbf22235c54168052a4",
       "content_type": "image/webp"
     },
     {
-      "key": "museum-notes/jain-art/images/label-25f3cad53544c3.webp",
-      "size": 321376,
-      "sha256": "25f3cad53544c33cece90bc6411b2fd9360a462bbd0539a322c91d7be68d527e",
+      "key": "museum-notes/ancient-egypt/images/hmns/h5685-1707.webp",
+      "size": 275404,
+      "sha256": "d0e8541d921b98f870d0870799cdc29852e74b308e36fdb26f273337b105c168",
       "content_type": "image/webp"
     },
     {
-      "key": "museum-notes/jain-art/images/work-d284b024de939b.webp",
-      "size": 233332,
-      "sha256": "d284b024de939b581addd9877c777e016167bd6977c6adad2237e216822eeae8",
+      "key": "museum-notes/ancient-egypt/images/hmns/h5692-1707.webp",
+      "size": 212828,
+      "sha256": "fb528db6e9a2c53463f61172cf7601640263ad1a3736dd1ff5fe7fb59bb4c284",
       "content_type": "image/webp"
     },
     {
-      "key": "museum-notes/jain-art/images/label-7a0a82a8a4baf8.webp",
-      "size": 317952,
-      "sha256": "7a0a82a8a4baf87266ff443c11d8e8fe5c3055a23b487db49800d5a5d88d0bd0",
+      "key": "museum-notes/ancient-egypt/images/hmns/h5694-1280.webp",
+      "size": 498600,
+      "sha256": "a2a74697ac134539db39dddf441bf4bc3b5f9f2219539bc74bc2be32fc2d521e",
       "content_type": "image/webp"
     },
     {
-      "key": "museum-notes/jain-art/images/work-7c4eee1a0ae862.webp",
-      "size": 92570,
-      "sha256": "7c4eee1a0ae86270c2231e51d77223b3e47ea7d406e1f184babb48de80383719",
+      "key": "museum-notes/ancient-egypt/images/hmns/h5696-1280.webp",
+      "size": 374332,
+      "sha256": "6bca290d023792990f82fecb1cb8dee21ff730dc158a24e06d49dfa062676280",
       "content_type": "image/webp"
     },
     {
-      "key": "museum-notes/jain-art/images/label-ef769d748d0cc4.webp",
-      "size": 173190,
-      "sha256": "ef769d748d0cc444820175994450d4a17e8e6a3212d177c6166d5a2343f7c217",
+      "key": "museum-notes/ancient-egypt/images/hmns/h5698-1280.webp",
+      "size": 281408,
+      "sha256": "70503f7f013adf428467587c419c7529e0993b5702aba2e8c750e7d2c8cb3bd7",
       "content_type": "image/webp"
     },
     {
-      "key": "museum-notes/jain-art/images/work-d8466a41e7d40b.webp",
-      "size": 239054,
-      "sha256": "d8466a41e7d40b891fade65a1063497617826f8baa04f8bd9a49f807ef153c1d",
+      "key": "museum-notes/ancient-egypt/images/hmns/h5700-1702.webp",
+      "size": 682372,
+      "sha256": "7d651e34780f97ebfef3cc60b276c533b6a3e36dfda14e3a48956e9477f0ccdd",
       "content_type": "image/webp"
     },
     {
-      "key": "museum-notes/jain-art/images/label-2d8a3afaf91b80.webp",
-      "size": 176098,
-      "sha256": "2d8a3afaf91b80e1ba62abe6d9a24683af31e6deb09cadf2bb3d416656070c03",
+      "key": "museum-notes/ancient-egypt/images/hmns/h5702-1280.webp",
+      "size": 531766,
+      "sha256": "4ccd0c45158a362852f419771c3d836ee579ab7dcdca0d9af82995c18cbc9a6c",
       "content_type": "image/webp"
     },
     {
-      "key": "museum-notes/jain-art/images/work-eccf2b4950bcd0.webp",
-      "size": 132562,
-      "sha256": "eccf2b4950bcd05a07a6fbac872cd117c09360d7c0329554727e331368efdf7a",
+      "key": "museum-notes/ancient-egypt/images/hmns/h5704-1702.webp",
+      "size": 462148,
+      "sha256": "e72ce836f2725fadb5683f55f2a860849bd34ebc5ef5652c65914e25106e1b6f",
       "content_type": "image/webp"
     },
     {
-      "key": "museum-notes/jain-art/images/label-12f507638b4439.webp",
-      "size": 117366,
-      "sha256": "12f507638b44397073cbd029e1d23c5fc5759fbc07f70511040e0974c1c3e34c",
+      "key": "museum-notes/ancient-egypt/images/hmns/h5706-1280.webp",
+      "size": 252696,
+      "sha256": "b1abbccf9ce5d2212a5ef0333d051b46500da54b99a01526b14a131bbe081c4e",
       "content_type": "image/webp"
     },
     {
-      "key": "museum-notes/jain-art/images/work-11923ffb13e6df.webp",
-      "size": 112218,
-      "sha256": "11923ffb13e6dfb1b96aa825693a9104878c470b452a1155aae71a4eea7964bc",
+      "key": "museum-notes/ancient-egypt/images/hmns/h5708-1280.webp",
+      "size": 356762,
+      "sha256": "13a90c50af20feef9410636ae2078007f2ab7bd118bed8b526b2d8caadf653d9",
       "content_type": "image/webp"
     },
     {
-      "key": "museum-notes/jain-art/images/label-c7f21420698287.webp",
-      "size": 86786,
-      "sha256": "c7f21420698287ee99e3db1d7dd17b9d245cabd24e65ce9156fe1bdd567adda0",
+      "key": "museum-notes/ancient-egypt/images/hmns/h5710-1280.webp",
+      "size": 458108,
+      "sha256": "a8029cfa744c5e9c89486d46404d4a6ef0e5757d6ae963253d27c4dd86da84ef",
       "content_type": "image/webp"
     },
     {
-      "key": "museum-notes/jain-art/images/work-aefa68c87ed226.webp",
-      "size": 188822,
-      "sha256": "aefa68c87ed2263514fdc03f5c756e5eecc184d823f430b395a86f6491d15826",
+      "key": "museum-notes/ancient-egypt/images/hmns/h5712-1280.webp",
+      "size": 231598,
+      "sha256": "11e1b516fe712ec430ab5e911ac69a588eb93686a31347c642eeba3fc5cfb0bc",
       "content_type": "image/webp"
     },
     {
-      "key": "museum-notes/jain-art/images/label-96a7b75f5091d2.webp",
-      "size": 106858,
-      "sha256": "96a7b75f5091d228ad77bc0f04d3f0bef4018d6c13c200af702fb860ae86a415",
+      "key": "museum-notes/ancient-egypt/images/hmns/h5714-1280.webp",
+      "size": 216328,
+      "sha256": "bcf7efa39cfb27b02f545fa9b44df3acf17933db0adac868144fc1267384456b",
       "content_type": "image/webp"
     },
     {
-      "key": "museum-notes/jain-art/images/work-1d4d984f471211.webp",
-      "size": 190516,
-      "sha256": "1d4d984f47121159c3fe67026ba68371f8b333ac4adb07adc546c46d46ccb434",
+      "key": "museum-notes/ancient-egypt/images/hmns/h5716-1280.webp",
+      "size": 367590,
+      "sha256": "179ca0e43da692c39a20b683b409b171e9e0532040eca7c2b3501dee6dba655b",
       "content_type": "image/webp"
     },
     {
-      "key": "museum-notes/jain-art/images/label-fe02911c37414f.webp",
-      "size": 185428,
-      "sha256": "fe02911c37414f614c576ed78c1ddb11b4b1c5e325040ac05fd432bd232523cb",
+      "key": "museum-notes/ancient-egypt/images/hmns/h5718-1707.webp",
+      "size": 245616,
+      "sha256": "b039424bf6a3712b57e8dbb7f22af2d7f2205b0f1d91f6d6dcab42d36776ef69",
       "content_type": "image/webp"
     },
     {
-      "key": "museum-notes/jain-art/images/view-fa3ded7eac667c.webp",
-      "size": 151738,
-      "sha256": "fa3ded7eac667cdd840c66eaf2b9dcd4079f07c62d38e320ae9ae49e54cc6c1c",
+      "key": "museum-notes/ancient-egypt/images/hmns/h5729-1707.webp",
+      "size": 313368,
+      "sha256": "b3914f55b69eee3c36e6b7b5f82d556235f001b49ca51ea58993d1213ece30c9",
       "content_type": "image/webp"
     },
     {
-      "key": "museum-notes/jain-art/images/work-868b9ce4d34e10.webp",
-      "size": 278802,
-      "sha256": "868b9ce4d34e102811d5aed82e0bb752c74c1b5a24e2dc627ed6fb96f62c492a",
+      "key": "museum-notes/ancient-egypt/images/hmns/h5734-1280.webp",
+      "size": 307582,
+      "sha256": "94a264d0bf4edfe5ba2b42675b86081958fc41dda37e107744fc68c6e3dc0e72",
       "content_type": "image/webp"
     },
     {
-      "key": "museum-notes/jain-art/images/work-d5951d8d681b62.webp",
-      "size": 222450,
-      "sha256": "d5951d8d681b620783231be952c20ad8c58780ef8cca9abae7e47f5c2030cf35",
+      "key": "museum-notes/ancient-egypt/images/hmns/h5742-1280.webp",
+      "size": 294836,
+      "sha256": "0d393aeff6f057b2152dfe0634bbb50fff7180b6d84dc380a71ce46c5d3d8e06",
       "content_type": "image/webp"
     },
     {
-      "key": "museum-notes/jain-art/images/label-51161ad67b6d82.webp",
-      "size": 80804,
-      "sha256": "51161ad67b6d8285972008139ef21eba681f231a7a0e96e1c46b0d7ac6969247",
+      "key": "museum-notes/ancient-egypt/images/hmns/h5744-1280.webp",
+      "size": 420186,
+      "sha256": "9a08b8c65576f1eee3330cd4a2f91405cc76c690862d972b27b34e9572bed381",
       "content_type": "image/webp"
     },
     {
-      "key": "museum-notes/jain-art/images/label-b8f8779b67e724.webp",
-      "size": 95696,
-      "sha256": "b8f8779b67e724ce3c46325ff42da93622b5c42a8ade465238cf1d04e654cddd",
+      "key": "museum-notes/ancient-egypt/images/hmns/h5749-1707.webp",
+      "size": 217426,
+      "sha256": "066a36365f2e8bd66fa4f0203accf8e7408cc7e58603c987aba0c3cf562eafb4",
       "content_type": "image/webp"
     },
     {
-      "key": "museum-notes/jain-art/images/work-e27842258a863d.webp",
-      "size": 367862,
-      "sha256": "e27842258a863db19c710c1ff380e37e98545b260e0aa9264a4ba2d0e8397913",
+      "key": "museum-notes/ancient-egypt/images/hmns/h5757-1707.webp",
+      "size": 353150,
+      "sha256": "74b3d60997d2842193947e34f530085c26774e97d2bf14149ad0805f50664282",
       "content_type": "image/webp"
     },
     {
-      "key": "museum-notes/jain-art/images/label-7aac3754478bcb.webp",
-      "size": 112856,
-      "sha256": "7aac3754478bcb9103b6c27d6321b50831121a338b8e453e86907100c2e14223",
+      "key": "museum-notes/ancient-egypt/images/hmns/h5765-1702.webp",
+      "size": 357662,
+      "sha256": "421abb22d33ea00c6061c317dc1f8d25e0bf274cd1ba076e017e59e62284452e",
       "content_type": "image/webp"
     },
     {
-      "key": "museum-notes/jain-art/images/work-b29ea5d0473c5b.webp",
-      "size": 82096,
-      "sha256": "b29ea5d0473c5b08647d8b65713c7195f15292fe5e0fb09eafc25dd9defd58e8",
+      "key": "museum-notes/ancient-egypt/images/hmns/h5772-1707.webp",
+      "size": 252914,
+      "sha256": "b00bbe446353a7dbd25e7d91fba39f06ad098b9410b5a39b8c3f17e535d9c90c",
       "content_type": "image/webp"
     },
     {
-      "key": "museum-notes/jain-art/images/label-5beee189e5f190.webp",
-      "size": 150368,
-      "sha256": "5beee189e5f190845be82e89b5d3586a3d5d28184f97bac445c7e4a123c2da24",
+      "key": "museum-notes/ancient-egypt/images/hmns/h5774-1702.webp",
+      "size": 369970,
+      "sha256": "ce01d3d6eb5635f4c019dd1c1a96df614e19d208a0af9cc8880dbf146c54f7a4",
       "content_type": "image/webp"
     },
     {
-      "key": "museum-notes/jain-art/images/work-6662fbed070fec.webp",
-      "size": 181406,
-      "sha256": "6662fbed070feccb1e49b4e182669775c1a06eeb455069367b1b82e7575f70cd",
+      "key": "museum-notes/ancient-egypt/images/hmns/h5776-1280.webp",
+      "size": 255208,
+      "sha256": "81f430be73c2c31d6b30ef644408f59d3a23137c61037a994af46cc823adbe54",
       "content_type": "image/webp"
     },
     {
-      "key": "museum-notes/jain-art/images/label-cf4b8f1cc1ec5b.webp",
-      "size": 132778,
-      "sha256": "cf4b8f1cc1ec5b974f7ad1e385c7e05cd63949490fe07a6a91ec8b9592d72526",
+      "key": "museum-notes/ancient-egypt/images/hmns/h5770-1707.webp",
+      "size": 366832,
+      "sha256": "eb6251c5c12d393001e0a278cb2a6e859790f32a72f2f019f3d2b507cc6eff38",
       "content_type": "image/webp"
     },
     {
-      "key": "museum-notes/jain-art/images/work-95276be6a004fc.webp",
-      "size": 283846,
-      "sha256": "95276be6a004fced7e1f8757c7a7b1397d7d84c145e2beabf7cab92db18114ff",
+      "key": "museum-notes/ancient-egypt/images/hmns/h5587-1280.webp",
+      "size": 175532,
+      "sha256": "288cd427383afaab6acdaa98fc8dfc4a76ce5f8afae8d8a34ac6574e58da23de",
       "content_type": "image/webp"
     },
     {
-      "key": "museum-notes/jain-art/images/label-0708a5b936f509.webp",
-      "size": 142386,
-      "sha256": "0708a5b936f509c495296229d6a26f01d95c727c29d1880ad07a07c83494e043",
+      "key": "museum-notes/ancient-egypt/images/hmns/h5589-1280.webp",
+      "size": 357736,
+      "sha256": "c1371f20eb88352471ce158b9defc8e050a8c552bedf0ce3f9b169a9d2ac3549",
       "content_type": "image/webp"
     },
     {
-      "key": "museum-notes/jain-art/images/work-d77bcf909d80c5.webp",
-      "size": 318504,
-      "sha256": "d77bcf909d80c5df2f597aa6ef76becc183606759245881aef4dadb92cef402c",
+      "key": "museum-notes/ancient-egypt/images/hmns/h5591-1280.webp",
+      "size": 386944,
+      "sha256": "3c9d8e374cd49afb0cb28efdadc8514c1ebbe3c7a52a4bb111306604f39ac61e",
       "content_type": "image/webp"
     },
     {
-      "key": "museum-notes/jain-art/images/label-d406c1e1e94989.webp",
-      "size": 215564,
-      "sha256": "d406c1e1e94989159fed1d15f9d2fa4f70ee6f1121669e464fb0e77a4ffe1b75",
+      "key": "museum-notes/ancient-egypt/images/hmns/h5593-1276.webp",
+      "size": 159758,
+      "sha256": "7b12fac4c4d85be563f29422191fcd0f70ff323a33ab36f1156e56dc2caf809d",
       "content_type": "image/webp"
     },
     {
-      "key": "museum-notes/jain-art/images/work-e79f0ddcf0f5b8.webp",
-      "size": 566520,
-      "sha256": "e79f0ddcf0f5b84c8b0796d844d9202b43bee49a3c6fb6a048fd7307d4eb2462",
+      "key": "museum-notes/ancient-egypt/images/hmns/h5595-1280.webp",
+      "size": 105414,
+      "sha256": "62aa94e84584b49e0fd6942132bedcce6dccdf6e38cf9d25071171839d3ecb1d",
       "content_type": "image/webp"
     },
     {
-      "key": "museum-notes/jain-art/images/label-179ed40db0330c.webp",
-      "size": 26638,
-      "sha256": "179ed40db0330cd7b69c31168f0f4690673bef33621306f706b34cf5fbcec0e5",
+      "key": "museum-notes/ancient-egypt/images/hmns/h5597-1280.webp",
+      "size": 230498,
+      "sha256": "5a2b51d3d7a109c12175381ff3fd8c1e3ce5b8419e3f1804e748217fa20832d9",
       "content_type": "image/webp"
     },
     {
-      "key": "museum-notes/jain-art/images/work-1b03b1cc810586.webp",
-      "size": 154822,
-      "sha256": "1b03b1cc810586905de9e7f2ccf6cba7dd2e0da7788ffebd6f6112a2eccc649d",
+      "key": "museum-notes/ancient-egypt/images/hmns/h5600-1366.webp",
+      "size": 126794,
+      "sha256": "502d51e61ea3d80276d98654a651932a261531468f5227d34212b10be2bca334",
       "content_type": "image/webp"
     },
     {
-      "key": "museum-notes/jain-art/images/label-ce969f1eea94ef.webp",
-      "size": 142358,
-      "sha256": "ce969f1eea94ef9f928e3b7a4b5edaa9514ac5bb5f9e2d2ed102a8c58e11781f",
+      "key": "museum-notes/ancient-egypt/images/hmns/h5602-1280.webp",
+      "size": 178046,
+      "sha256": "25145d750f2e0d070da3eaa951a6c9420fa4876dcf74ed17766861b170a56fce",
       "content_type": "image/webp"
     },
     {
-      "key": "museum-notes/jain-art/images/work-4cbb4375ce34b2.webp",
-      "size": 254212,
-      "sha256": "4cbb4375ce34b22caabf33060bffff4a3650400b98ea842e8f13c998650fa2c0",
+      "key": "museum-notes/ancient-egypt/images/hmns/h5604-1280.webp",
+      "size": 165470,
+      "sha256": "c70d28b599d6e29a362f12c2fbba189d71d36ee2556e472b980bdbf4c8a5198a",
       "content_type": "image/webp"
     },
     {
-      "key": "museum-notes/jain-art/images/label-a01d680d55a650.webp",
-      "size": 157766,
-      "sha256": "a01d680d55a65071dfab0a40af4d3a8005bf121bec395476693d39d1028558fc",
+      "key": "museum-notes/ancient-egypt/images/hmns/h5606-1702.webp",
+      "size": 481152,
+      "sha256": "10ce84e348a63209b033183c35e199c76f9f447bb054fceca07de145adab4f9e",
       "content_type": "image/webp"
     },
     {
-      "key": "museum-notes/jain-art/images/work-3b4dfafc047c7e.webp",
-      "size": 286720,
-      "sha256": "3b4dfafc047c7e59e9c6b440428072ac7848c01367989cb1dc217c86cce5d557",
+      "key": "museum-notes/ancient-egypt/images/hmns/h5608-1702.webp",
+      "size": 119300,
+      "sha256": "ae2f02e4e56deb7b0a6dc806fc373c1b2b4c1d6a5eb4398a8be7e97c5a08ca18",
       "content_type": "image/webp"
     },
     {
-      "key": "museum-notes/jain-art/images/label-d7234e5980b4c9.webp",
-      "size": 262546,
-      "sha256": "d7234e5980b4c947cd14e698a988b283ee2f53dcc4caf6c892393d5101dd332f",
+      "key": "museum-notes/ancient-egypt/images/hmns/h5612-1280.webp",
+      "size": 211110,
+      "sha256": "120198291a735b35a68915b238c61ae387b2eb09d23b6a546482507ef00b5a38",
       "content_type": "image/webp"
     },
     {
-      "key": "museum-notes/jain-art/images/work-472ee472aa147e.webp",
-      "size": 245428,
-      "sha256": "472ee472aa147edcd3b07ce720cd4c913f81361b1cf04633a0d3da69154d7cd7",
+      "key": "museum-notes/ancient-egypt/images/hmns/h5616-1280.webp",
+      "size": 268690,
+      "sha256": "217fef4ce485b13238f936d14e93fc6a28a66db4bef29510026298d159a87242",
       "content_type": "image/webp"
     },
     {
-      "key": "museum-notes/jain-art/images/label-3bd4b642f2f3c3.webp",
-      "size": 195540,
-      "sha256": "3bd4b642f2f3c3c97f4a07b259394bf9db4a634b5aebe2cb1056b6fcde7f1716",
+      "key": "museum-notes/ancient-egypt/images/hmns/h5618-960.webp",
+      "size": 104072,
+      "sha256": "2f1c219ce40e9a0933dda8f9e35c4e6323f8702fdd9b617018581263e1219e68",
       "content_type": "image/webp"
     },
     {
-      "key": "museum-notes/jain-art/images/work-64014a47c9e5ba.webp",
-      "size": 138082,
-      "sha256": "64014a47c9e5ba4c4dd57bd38c08ee76eeaf3c2f227159d16a739105079dfb27",
+      "key": "museum-notes/ancient-egypt/images/hmns/h5620-1362.webp",
+      "size": 154846,
+      "sha256": "513a7b5a090530366dd32f75a24348b98f8e48c22d8b409e820997d33e83a329",
       "content_type": "image/webp"
     },
     {
-      "key": "museum-notes/jain-art/images/label-c9374c17aa6b82.webp",
-      "size": 158786,
-      "sha256": "c9374c17aa6b82079e803bd93ca69ae97d02dde6386015089a0ef97532c5d56b",
+      "key": "museum-notes/ancient-egypt/images/hmns/h5622-1702.webp",
+      "size": 382232,
+      "sha256": "b33bbedc99e89f6b09fdf4901783a3c9f53723fbc1d527fa117fe3113892b4f5",
       "content_type": "image/webp"
     },
     {
-      "key": "museum-notes/jain-art/images/work-3b57441312e0de.webp",
-      "size": 484074,
-      "sha256": "3b57441312e0de8bd1fffbacd693c094dbe170f15d64038008e802a7cb06fa75",
+      "key": "museum-notes/ancient-egypt/images/hmns/h5624-1707.webp",
+      "size": 144324,
+      "sha256": "51eca1a615f50bebf659b0039417a5e6c157b15df278ca17c4a18912b2c058cc",
       "content_type": "image/webp"
     },
     {
-      "key": "museum-notes/jain-art/images/label-5f1e58bb0baa88.webp",
-      "size": 161478,
-      "sha256": "5f1e58bb0baa88b435905eddf7d5f2e766733af86ee5ff1546b288be94f4a375",
+      "key": "museum-notes/ancient-egypt/images/hmns/h5626-1702.webp",
+      "size": 157452,
+      "sha256": "acb062269c0c6a3540ecd89cce870633512c84967c43785bef5b4c7e241e9297",
       "content_type": "image/webp"
     },
     {
-      "key": "museum-notes/jain-art/images/work-2c25d348a464a0.webp",
-      "size": 384578,
-      "sha256": "2c25d348a464a00ff7f0d4f0eb3870caf967b3e1e073c51cd3f6b01561ca77ca",
+      "key": "museum-notes/ancient-egypt/images/hmns/h5630-1707.webp",
+      "size": 148546,
+      "sha256": "fb3e71cd372b856e5c881ec6cdba8cd8ab5567bfa479a089695d7bc4355e039d",
       "content_type": "image/webp"
     },
     {
-      "key": "museum-notes/jain-art/images/label-4be5fc5a7ae3d1.webp",
-      "size": 272630,
-      "sha256": "4be5fc5a7ae3d1dafd809adb76e8cc2e5b524132e2e57c4e1f07ad00bb6d594d",
+      "key": "museum-notes/ancient-egypt/images/hmns/h5632-1280.webp",
+      "size": 182668,
+      "sha256": "dd80cdcd5a328030cc342c017d9706a8fd53857315e8e3d5a41684b76afd4529",
       "content_type": "image/webp"
     },
     {
-      "key": "museum-notes/jain-art/images/work-360c4735b023c6.webp",
-      "size": 232394,
-      "sha256": "360c4735b023c6960d37a90993f75a2f3948a7db0d49fc5120628e44590c2c55",
+      "key": "museum-notes/ancient-egypt/images/hmns/h5634-1280.webp",
+      "size": 133164,
+      "sha256": "f8e8fbc5fcdf1ba302bd4850b0ff2906c2a4af7f9e81b9ec77f87ffa48ca817e",
       "content_type": "image/webp"
     },
     {
-      "key": "museum-notes/jain-art/images/label-d6efec8912d1b6.webp",
-      "size": 81318,
-      "sha256": "d6efec8912d1b69fb4c50d92750819e9132266f3e601c6ed42d1ae3de2b1bc60",
+      "key": "museum-notes/ancient-egypt/images/hmns/h5636-1702.webp",
+      "size": 165846,
+      "sha256": "a8b53a4e38c8984a2b3e10be382c92a30a2f42ffbe5ccba9e9df40a0b9522d32",
       "content_type": "image/webp"
     },
     {
-      "key": "museum-notes/jain-art/images/work-220a08f8cd57f7.webp",
-      "size": 266480,
-      "sha256": "220a08f8cd57f7292fd2ffc0a6ba5d5b8046566de94501d6d072e6f2e1065dc4",
+      "key": "museum-notes/ancient-egypt/images/hmns/h5638-1702.webp",
+      "size": 502466,
+      "sha256": "2fb339c9aa3d76217b7edab392fe53d060df432b215b877ab610a068069efcd1",
       "content_type": "image/webp"
     },
     {
-      "key": "museum-notes/jain-art/images/label-ad24cf1b745432.webp",
-      "size": 71316,
-      "sha256": "ad24cf1b745432c791d8053448de00f8839e4ab2fd3d5a998637cf86cb842b30",
+      "key": "museum-notes/ancient-egypt/images/hmns/h5640-1702.webp",
+      "size": 333192,
+      "sha256": "e63b177d55a83072bf711803099bf2d74bc6309f487cf77daa4793d4ca55ee90",
       "content_type": "image/webp"
     },
     {
-      "key": "museum-notes/jain-art/images/work-c489703961f3ea.webp",
-      "size": 265550,
-      "sha256": "c489703961f3ea954273c0a5ba88692de75e8c9d3f36f82a86804e80357717c6",
+      "key": "museum-notes/ancient-egypt/images/hmns/h5642-1707.webp",
+      "size": 340496,
+      "sha256": "8845387a164a2c7424f38993efd25a5d684ac356f42cb972ed3bee8232528fc4",
       "content_type": "image/webp"
     },
     {
-      "key": "museum-notes/jain-art/images/label-3411e6712dcdd5.webp",
-      "size": 148200,
-      "sha256": "3411e6712dcdd56bdd933173df357b8ac8ffc6e94c696102023b05d2fb8dccaa",
+      "key": "museum-notes/ancient-egypt/images/hmns/h5644-1702.webp",
+      "size": 228316,
+      "sha256": "1b6a69d4ef92475414ca712a38b11ae000c8f22eeb720ebf968ff5e7d2152e52",
       "content_type": "image/webp"
     },
     {
-      "key": "museum-notes/jain-art/images/work-8b2dccd7f6bdcb.webp",
-      "size": 424698,
-      "sha256": "8b2dccd7f6bdcbd1b8cfb784c1a81eed3f90a3e00978d3c321ebd54a9385ad92",
+      "key": "museum-notes/ancient-egypt/images/hmns/h5651-1280.webp",
+      "size": 160052,
+      "sha256": "1d902fc99e679c899c03c99f3a1d70671d7480f560f83b2dfe705eff4709a406",
       "content_type": "image/webp"
     },
     {
-      "key": "museum-notes/jain-art/images/label-0f7690039ec4d1.webp",
-      "size": 208150,
-      "sha256": "0f7690039ec4d17614ed358090251119e73614ee494aa9b2e6a88e8f57936c9c",
+      "key": "museum-notes/ancient-egypt/images/hmns/h5653-960.webp",
+      "size": 157496,
+      "sha256": "263a0f3db72b6bc9cdbf42f2e0324a56a513b9667ccbde9624b2ddc242a2dfcd",
       "content_type": "image/webp"
     },
     {
-      "key": "museum-notes/jain-art/images/work-75ceee19a0d4b2.webp",
-      "size": 272328,
-      "sha256": "75ceee19a0d4b2d67be860228b79b4b75877b86937e934de1196ada70a18334b",
+      "key": "museum-notes/ancient-egypt/images/hmns/h5656-1280.webp",
+      "size": 88562,
+      "sha256": "d6eb9a5000a215e843d7871d630bd19aab290ecadeb107cc4de59acdc0ba36c0",
       "content_type": "image/webp"
     },
     {
-      "key": "museum-notes/jain-art/images/label-623342adc5003e.webp",
-      "size": 205692,
-      "sha256": "623342adc5003eeda43f520e2640665c0d8c2b79741e82fb313773bf100d8a6d",
+      "key": "museum-notes/ancient-egypt/images/hmns/h5668-1702.webp",
+      "size": 181576,
+      "sha256": "2b6e2ea19689f2e88c815a32f2986ea13d01b9d6f6333d4f9eb93a6382d944e7",
+      "content_type": "image/webp"
+    },
+    {
+      "key": "museum-notes/ancient-egypt/images/hmns/h5680-1702.webp",
+      "size": 215580,
+      "sha256": "11898872f737ad9d4e307025609d8037c78fef7525ea0e1b1b0dd9ceb58a871c",
+      "content_type": "image/webp"
+    },
+    {
+      "key": "museum-notes/ancient-egypt/images/hmns/h5682-1280.webp",
+      "size": 214002,
+      "sha256": "c394665315ada153968693471436f788fe8adcc30fe16f439fbae2bb034d219f",
+      "content_type": "image/webp"
+    },
+    {
+      "key": "museum-notes/ancient-egypt/images/hmns/h5684-1280.webp",
+      "size": 122084,
+      "sha256": "f4b6306fe815616213f4fa447acc9e352f0c402aeba1fff6bc752951f408b153",
+      "content_type": "image/webp"
+    },
+    {
+      "key": "museum-notes/ancient-egypt/images/hmns/h5691-1707.webp",
+      "size": 246076,
+      "sha256": "c4516f6271bb039fc62e9cdba36557a7b0564963d47570496897600e271f254f",
+      "content_type": "image/webp"
+    },
+    {
+      "key": "museum-notes/ancient-egypt/images/hmns/h5693-1280.webp",
+      "size": 55770,
+      "sha256": "0e3dbe3e5d5ab1d7af1d6158841d47a1878207e12cf10c9ebb54a5536fa8c188",
+      "content_type": "image/webp"
+    },
+    {
+      "key": "museum-notes/ancient-egypt/images/hmns/h5695-960.webp",
+      "size": 103106,
+      "sha256": "08314a11b2d34bd66478376b17845f91956846cdbac6e5968143e662b8346035",
+      "content_type": "image/webp"
+    },
+    {
+      "key": "museum-notes/ancient-egypt/images/hmns/h5697-960.webp",
+      "size": 79126,
+      "sha256": "8ca60023ce48c931d69fc0929ec6b6b2cec998a7d49f5a1db5fd3c096cbf6cb1",
+      "content_type": "image/webp"
+    },
+    {
+      "key": "museum-notes/ancient-egypt/images/hmns/h5699-1280.webp",
+      "size": 361538,
+      "sha256": "994a2bea264aeda9ae28247b1d8009edab133854b24c19792adce248c8557425",
+      "content_type": "image/webp"
+    },
+    {
+      "key": "museum-notes/ancient-egypt/images/hmns/h5701-1702.webp",
+      "size": 162906,
+      "sha256": "5abf5b7223dfad87fb57a39dcd10e6a848599b85e1e66e9a8f566a227fd7cede",
+      "content_type": "image/webp"
+    },
+    {
+      "key": "museum-notes/ancient-egypt/images/hmns/h5703-1276.webp",
+      "size": 41344,
+      "sha256": "2eec0b2820aab7ac1c6489f4887949322bf0e779d40031ddfb6add5ecc03023b",
+      "content_type": "image/webp"
+    },
+    {
+      "key": "museum-notes/ancient-egypt/images/hmns/h5705-1280.webp",
+      "size": 166210,
+      "sha256": "23bb95ff45b4de5e727a625d644cdfd593f1d5842cd70044aa1568f91149d507",
+      "content_type": "image/webp"
+    },
+    {
+      "key": "museum-notes/ancient-egypt/images/hmns/h5707-960.webp",
+      "size": 59584,
+      "sha256": "8341d42c7f911586ae080735b460f6a8d059bbb22212798dcdf2a9b4bda57781",
+      "content_type": "image/webp"
+    },
+    {
+      "key": "museum-notes/ancient-egypt/images/hmns/h5709-1280.webp",
+      "size": 112712,
+      "sha256": "984c9c23538d33fe2b6c999f72696b3465c9771859025948415cb553179fbca7",
+      "content_type": "image/webp"
+    },
+    {
+      "key": "museum-notes/ancient-egypt/images/hmns/h5711-960.webp",
+      "size": 102910,
+      "sha256": "8e88370d8ec25a6dce0c9e56a434cfe6df2477a86781b378b7e6e846ee76569c",
+      "content_type": "image/webp"
+    },
+    {
+      "key": "museum-notes/ancient-egypt/images/hmns/h5713-1702.webp",
+      "size": 231682,
+      "sha256": "237a4bc67829582bf8a6e2012fd6836dc4da49a3ef5916b957614c10481fc7c1",
+      "content_type": "image/webp"
+    },
+    {
+      "key": "museum-notes/ancient-egypt/images/hmns/h5715-960.webp",
+      "size": 85330,
+      "sha256": "2a39fbe658e2e1d9ed1a4e62f6d541d6ccfc2d16b58ba4a6f159f5c757f4c16c",
+      "content_type": "image/webp"
+    },
+    {
+      "key": "museum-notes/ancient-egypt/images/hmns/h5717-1702.webp",
+      "size": 318254,
+      "sha256": "4eb01b2d128b404c4c2d2a2d736483ad207d277eebd31b5ac0f9805eadce4771",
+      "content_type": "image/webp"
+    },
+    {
+      "key": "museum-notes/ancient-egypt/images/hmns/h5727-1702.webp",
+      "size": 287590,
+      "sha256": "4773e465fabccef08f5fdabc2bfe19e831d715f0758825b984435f16b6c4ca1b",
+      "content_type": "image/webp"
+    },
+    {
+      "key": "museum-notes/ancient-egypt/images/hmns/h5740-1702.webp",
+      "size": 169096,
+      "sha256": "bc6850f5706707f62ede962349cdf15bb6811ce95b1be641247197971a98162c",
+      "content_type": "image/webp"
+    },
+    {
+      "key": "museum-notes/ancient-egypt/images/hmns/h5741-1702.webp",
+      "size": 215856,
+      "sha256": "e8a73e8dadc193847b139f2375f88b29d0a91d110e0d10a8917aa1af21de4b93",
+      "content_type": "image/webp"
+    },
+    {
+      "key": "museum-notes/ancient-egypt/images/hmns/h5743-1702.webp",
+      "size": 261912,
+      "sha256": "81719b8a530b9197a44a2da5d40b5b95c38f1005643dc850227233ff5f9ade82",
+      "content_type": "image/webp"
+    },
+    {
+      "key": "museum-notes/ancient-egypt/images/hmns/h5746-1702.webp",
+      "size": 189944,
+      "sha256": "17ac321efc5f927f56b753a4c5fac7ba3643075f356784d7084be2dec3e494c4",
+      "content_type": "image/webp"
+    },
+    {
+      "key": "museum-notes/ancient-egypt/images/hmns/h5747-1276.webp",
+      "size": 79182,
+      "sha256": "e8999069f76c99569f915846c31096663daf24b596d0669d2b2f54a3ede51e79",
+      "content_type": "image/webp"
+    },
+    {
+      "key": "museum-notes/ancient-egypt/images/hmns/h5755-1702.webp",
+      "size": 259696,
+      "sha256": "689c326e6368b40cd8fa97e9db4d599dbc01bcd8580409c1dde300f689f17ae0",
+      "content_type": "image/webp"
+    },
+    {
+      "key": "museum-notes/ancient-egypt/images/hmns/h5763-1702.webp",
+      "size": 335130,
+      "sha256": "c7d9c331d9cf6523e9a28cdd15949e40b13eeb44633bff5935510be8106008ad",
+      "content_type": "image/webp"
+    },
+    {
+      "key": "museum-notes/ancient-egypt/images/hmns/h5767-1707.webp",
+      "size": 105456,
+      "sha256": "c12f14e0de8b5a16e2ed05d920d65fd2c4eac35abdfc1410577f07c461f1966d",
+      "content_type": "image/webp"
+    },
+    {
+      "key": "museum-notes/ancient-egypt/images/hmns/h5773-1702.webp",
+      "size": 169036,
+      "sha256": "4124f0909ddc4ccf63211923862d168c26a8364950c614abff945aeb3805f3eb",
+      "content_type": "image/webp"
+    },
+    {
+      "key": "museum-notes/ancient-egypt/images/hmns/h5775-1276.webp",
+      "size": 26786,
+      "sha256": "c932e4c2a6511bd937e0c877bfe611ad2eb980d0257643bcb3e1bdde84cef485",
+      "content_type": "image/webp"
+    },
+    {
+      "key": "museum-notes/ancient-egypt/images/hmns/h5777-1276.webp",
+      "size": 55478,
+      "sha256": "6827507523fae9a6507e6a39bd00c159aa16e6d03f93987a1537738f1df0c33c",
+      "content_type": "image/webp"
+    },
+    {
+      "key": "museum-notes/ancient-egypt/images/hmns/h5778-1280.webp",
+      "size": 148538,
+      "sha256": "a03a99a0f522b175dced89298f3a7ec8d6c97579eed05159023f5bf2d88f3ded",
+      "content_type": "image/webp"
+    },
+    {
+      "key": "museum-notes/ancient-egypt/images/hmns/h5790-1280.webp",
+      "size": 139386,
+      "sha256": "52f60e755cbe5d4209ea748b2b4f2a1fd077f2fd29869a0689106e358bd3c6a1",
+      "content_type": "image/webp"
+    },
+    {
+      "key": "museum-notes/ancient-egypt/images/hmns/h5599-1280.webp",
+      "size": 346950,
+      "sha256": "a911affb4c043ea88901db56eee619f6da9602d7bc5831be818ac1bbd9d321be",
+      "content_type": "image/webp"
+    },
+    {
+      "key": "museum-notes/ancient-egypt/images/hmns/h5610-1707.webp",
+      "size": 508634,
+      "sha256": "c8ac40fa89cc0d19955f860f2a1beacedec9a9e8015262b9f35b2b41a8297e6e",
+      "content_type": "image/webp"
+    },
+    {
+      "key": "museum-notes/ancient-egypt/images/hmns/h5611-1707.webp",
+      "size": 503566,
+      "sha256": "bdac8150affdf0fdfde4271f12ffd3b17ba472d86aaa3396874154400529fe6c",
+      "content_type": "image/webp"
+    },
+    {
+      "key": "museum-notes/ancient-egypt/images/hmns/h5613-1280.webp",
+      "size": 278530,
+      "sha256": "a711bbc47791068e57cb2b7142e575c2aea5c8bcd1d667dc5954cc5f53ba5c9b",
+      "content_type": "image/webp"
+    },
+    {
+      "key": "museum-notes/ancient-egypt/images/hmns/h5645-960.webp",
+      "size": 45080,
+      "sha256": "f08072ce6eddb55047092fbcecb1c3c50a65c4efa6891b10bdb364b83a24c612",
+      "content_type": "image/webp"
+    },
+    {
+      "key": "museum-notes/ancient-egypt/images/hmns/h5649-1280.webp",
+      "size": 495880,
+      "sha256": "e8d9b6fbd89cc729b0f4f33baa8d476561f62bac93c307ec4ac382703a8d61f9",
+      "content_type": "image/webp"
+    },
+    {
+      "key": "museum-notes/ancient-egypt/images/hmns/h5650-1280.webp",
+      "size": 474200,
+      "sha256": "de56aa87496fd736932538e09b34b9e6c428e29213afc68fbc320f312ab6f35c",
+      "content_type": "image/webp"
+    },
+    {
+      "key": "museum-notes/ancient-egypt/images/hmns/h5628-1280.webp",
+      "size": 758436,
+      "sha256": "817f94f44d49286021114ccc743173065572bce2f6ede4fcbda09de234b76d0c",
+      "content_type": "image/webp"
+    },
+    {
+      "key": "museum-notes/ancient-egypt/images/hmns/h5629-1280.webp",
+      "size": 688310,
+      "sha256": "c16440d2220accba82dcddc6b27f79833f1a712b8d4fe72307019bca0eee311e",
+      "content_type": "image/webp"
+    },
+    {
+      "key": "museum-notes/ancient-egypt/images/hmns/h5661-1280.webp",
+      "size": 597720,
+      "sha256": "1a808544eafe0e1e08d7d8b7abe09c544ed708c23ac43b910cc842a870c37499",
+      "content_type": "image/webp"
+    },
+    {
+      "key": "museum-notes/ancient-egypt/images/hmns/h5662-1280.webp",
+      "size": 654824,
+      "sha256": "4fcbcfd76ee647db2fcf9b571fac2bac0eaca5a203861f851d4c8514f8a4040d",
+      "content_type": "image/webp"
+    },
+    {
+      "key": "museum-notes/ancient-egypt/images/hmns/h5663-1280.webp",
+      "size": 542428,
+      "sha256": "0791689bee5793fd28b095bf6f66c1b361316e7610e6f34e53cde695e8b49771",
+      "content_type": "image/webp"
+    },
+    {
+      "key": "museum-notes/ancient-egypt/images/hmns/h5664-1280.webp",
+      "size": 646800,
+      "sha256": "2ab7f830697a7f8aef4f2bf894d34f8a8276ec51d925c0dd80c3df8b9b65f257",
+      "content_type": "image/webp"
+    },
+    {
+      "key": "museum-notes/ancient-egypt/images/hmns/h5665-1280.webp",
+      "size": 541526,
+      "sha256": "64e85ab6d2eb891a454d10048f07d8eb75c20310482365cf733d36fb5d6f0c0e",
+      "content_type": "image/webp"
+    },
+    {
+      "key": "museum-notes/ancient-egypt/images/hmns/h5666-1280.webp",
+      "size": 558556,
+      "sha256": "0f2aa593bdcf7bfac975a33392054f6ffc55d99c7b811a919ab25af785c2298f",
+      "content_type": "image/webp"
+    },
+    {
+      "key": "museum-notes/ancient-egypt/images/hmns/h5667-1280.webp",
+      "size": 480526,
+      "sha256": "8bd4a0df85cc2fc0fd93f22788f337a7097707ef8e54b0036fd0d8a0b8130870",
+      "content_type": "image/webp"
+    },
+    {
+      "key": "museum-notes/ancient-egypt/images/hmns/h5670-1280.webp",
+      "size": 577816,
+      "sha256": "2d63cc7c8fb18458ea5870299ab4f4693e0cf3bdc7730dd13f9af8f985b71311",
+      "content_type": "image/webp"
+    },
+    {
+      "key": "museum-notes/ancient-egypt/images/hmns/h5672-1280.webp",
+      "size": 701980,
+      "sha256": "009ef848422a3c0a8773250a11267d478cacd50f5af716597d9072d75dd9f534",
+      "content_type": "image/webp"
+    },
+    {
+      "key": "museum-notes/ancient-egypt/images/hmns/h5674-1280.webp",
+      "size": 681954,
+      "sha256": "a6a7e84ca694a0be08f167387fb3b8cdc3209be9f9862cf5c06ebf9be01c4141",
+      "content_type": "image/webp"
+    },
+    {
+      "key": "museum-notes/ancient-egypt/images/hmns/h5676-1707.webp",
+      "size": 169884,
+      "sha256": "c4cd2a0cb53acdf2e57074bf4438a37f6d4845dfe6a905480fa045149508f895",
+      "content_type": "image/webp"
+    },
+    {
+      "key": "museum-notes/ancient-egypt/images/hmns/h5678-1707.webp",
+      "size": 327086,
+      "sha256": "c8582efa5a0ac87de38648d249bf3d00f0ac676ee3b5d01a049b1bade8da61ef",
+      "content_type": "image/webp"
+    },
+    {
+      "key": "museum-notes/ancient-egypt/images/hmns/h5686-1702.webp",
+      "size": 571848,
+      "sha256": "ff87cb4d99500d04bbf1acf51b2f630e2e5abd0f77893da7d8124729e7d26f0a",
+      "content_type": "image/webp"
+    },
+    {
+      "key": "museum-notes/ancient-egypt/images/hmns/h5687-1280.webp",
+      "size": 425602,
+      "sha256": "06bfeb07204b7e9932e8f85836cfaa7a8461e2da90d9adebc089fae91accb6ff",
+      "content_type": "image/webp"
+    },
+    {
+      "key": "museum-notes/ancient-egypt/images/hmns/h5689-1707.webp",
+      "size": 312974,
+      "sha256": "09626c1f6a01e0b0557f58e185a092199b2caf104bb595069079f3aeba07cea7",
+      "content_type": "image/webp"
+    },
+    {
+      "key": "museum-notes/ancient-egypt/images/hmns/h5719-1707.webp",
+      "size": 341326,
+      "sha256": "82ae03aa27a4ebde62b18680b44ae3afcaa3c66c417a3c5c9a7e739c929b17ec",
+      "content_type": "image/webp"
+    },
+    {
+      "key": "museum-notes/ancient-egypt/images/hmns/h5720-1707.webp",
+      "size": 359432,
+      "sha256": "33c99d2e43b567f7b0c8aab393414db282da4975aa51dbcec01680819c41acfa",
+      "content_type": "image/webp"
+    },
+    {
+      "key": "museum-notes/ancient-egypt/images/hmns/h5721-1702.webp",
+      "size": 398564,
+      "sha256": "e0536abc60903be17344a8d26a9bcd40791a444a5c782ee90c75f4dbed3e3917",
+      "content_type": "image/webp"
+    },
+    {
+      "key": "museum-notes/ancient-egypt/images/hmns/h5723-1280.webp",
+      "size": 329400,
+      "sha256": "8965f6d6611b4fc19ed266d8be956bb4c8994bed863ea2813ff9e87e15f0f66f",
+      "content_type": "image/webp"
+    },
+    {
+      "key": "museum-notes/ancient-egypt/images/hmns/h5735-1707.webp",
+      "size": 357116,
+      "sha256": "97caf4dd27c335000112666426ef52574297fc14fc715d8b6253b1a5d5160e02",
+      "content_type": "image/webp"
+    },
+    {
+      "key": "museum-notes/ancient-egypt/images/hmns/h5736-1707.webp",
+      "size": 384388,
+      "sha256": "f1f6b44fbea8e3d3eb984e23414ed6331691783853fe687c68c2fa091d986a14",
+      "content_type": "image/webp"
+    },
+    {
+      "key": "museum-notes/ancient-egypt/images/hmns/h5738-1707.webp",
+      "size": 308232,
+      "sha256": "5edd7d0492deb6309e0911a9bf6eb8e267d1f7835f9a10fa464d27a45fb38b35",
+      "content_type": "image/webp"
+    },
+    {
+      "key": "museum-notes/ancient-egypt/images/hmns/h5745-1280.webp",
+      "size": 399332,
+      "sha256": "8c40b23c661faf253176e510cc0a293f2313aa13a213fc98e44e99ea197ae1b8",
+      "content_type": "image/webp"
+    },
+    {
+      "key": "museum-notes/ancient-egypt/images/hmns/h5748-1280.webp",
+      "size": 698328,
+      "sha256": "d2ea3ac9dc3b0ee8b0f294172ed5120b4f9eaa9eaea5838e8acf9f29a27e514a",
+      "content_type": "image/webp"
+    },
+    {
+      "key": "museum-notes/ancient-egypt/images/hmns/h5750-1702.webp",
+      "size": 573976,
+      "sha256": "7e4cc6748d7b1511861083306d41435628a65e71b8c8c5810ed0edf8a455460a",
+      "content_type": "image/webp"
+    },
+    {
+      "key": "museum-notes/ancient-egypt/images/hmns/h5754-1280.webp",
+      "size": 261268,
+      "sha256": "31cea075394c2f42a07bbb06e04872b13beb1f0633a81181f6b261bdb479a4e2",
+      "content_type": "image/webp"
+    },
+    {
+      "key": "museum-notes/ancient-egypt/images/hmns/h5758-1707.webp",
+      "size": 431416,
+      "sha256": "0ac3dc737904b1ce335e6dba86f8ee1bd312c7cf3dad73c8265281cf1f1188a7",
+      "content_type": "image/webp"
+    },
+    {
+      "key": "museum-notes/ancient-egypt/images/hmns/h5760-1707.webp",
+      "size": 433188,
+      "sha256": "daaa1a1a8353de84aac58236e2cda0522d243ed7d796b3e5288fa5b4bcd19805",
+      "content_type": "image/webp"
+    },
+    {
+      "key": "museum-notes/ancient-egypt/images/hmns/h5768-1280.webp",
+      "size": 229352,
+      "sha256": "d082d69a1e94aab954fb0ac0b168737e052b7e197c6cb134300f731d78a5b24a",
+      "content_type": "image/webp"
+    },
+    {
+      "key": "museum-notes/ancient-egypt/images/hmns/h5764-1707.webp",
+      "size": 284148,
+      "sha256": "034f4453609ae654881399fcfe0a8caa84b7180f90c466ffe105c78d8be1de5f",
+      "content_type": "image/webp"
+    },
+    {
+      "key": "museum-notes/ancient-egypt/images/hmns/h5766-1280.webp",
+      "size": 326652,
+      "sha256": "bc67dd64e1e619479e08aa11f528285eb6b433436ba7da63e741809e7527c0db",
+      "content_type": "image/webp"
+    },
+    {
+      "key": "museum-notes/ancient-egypt/images/hmns/h5783-1707.webp",
+      "size": 410472,
+      "sha256": "54f6f70aba6435340088d10941e546c532db8f559af8ba06b90e16a07714bacd",
+      "content_type": "image/webp"
+    },
+    {
+      "key": "museum-notes/ancient-egypt/images/hmns/h5784-1707.webp",
+      "size": 545868,
+      "sha256": "e3f34961a8ac8820b9827bc8026a144270c80fc00e6844e8e320c88be318c4af",
+      "content_type": "image/webp"
+    },
+    {
+      "key": "museum-notes/ancient-egypt/images/hmns/h5786-1707.webp",
+      "size": 477040,
+      "sha256": "ffe94c8d1eb34fbc9c078266ed40c957a8b2c19f645e8fd1b6559639dd80b66a",
+      "content_type": "image/webp"
+    },
+    {
+      "key": "museum-notes/ancient-egypt/images/hmns/h5788-1280.webp",
+      "size": 322942,
+      "sha256": "78a416ad913b53353be4bb00a5fd09254a593b0d8e59bc65a31a42ac7b3a4dd9",
+      "content_type": "image/webp"
+    },
+    {
+      "key": "museum-notes/ancient-egypt/images/hmns/h5700-420.webp",
+      "size": 40076,
+      "sha256": "5bf2097d2e32eaf4250d20bb2864b38ee292c661a55843b095980e16aa05935d",
+      "content_type": "image/webp"
+    },
+    {
+      "key": "museum-notes/ancient-egypt/images/hmns/h5605-420.webp",
+      "size": 28294,
+      "sha256": "3874a57238ff52ab6edbbc69c05d957ec1e6c9260a3df3a8332d1b8f6db52290",
+      "content_type": "image/webp"
+    },
+    {
+      "key": "museum-notes/ancient-egypt/images/hmns/h5603-420.webp",
+      "size": 59366,
+      "sha256": "1e93a9c3f0211df75ea250d33507f2ff0fdce0c058c6fda83908d49d2f77a03f",
+      "content_type": "image/webp"
+    },
+    {
+      "key": "museum-notes/ancient-egypt/images/hmns/h5590-420.webp",
+      "size": 34900,
+      "sha256": "af7716b9672b821229901b5a4063ece583fd3da2e31721f18373627cc8d7107d",
+      "content_type": "image/webp"
+    },
+    {
+      "key": "museum-notes/ancient-egypt/images/hmns/h5639-420.webp",
+      "size": 36446,
+      "sha256": "c338573bddd2ff94f199cdb6ca65062d3290be6bbf58ea9991c7ea86e5e19c70",
+      "content_type": "image/webp"
+    },
+    {
+      "key": "museum-notes/ancient-egypt/images/hmns/h5607-420.webp",
+      "size": 28880,
+      "sha256": "376ac3ade645d80a23ac48a91f012b0656d5e1e3165642134f5a58f2e3702a98",
+      "content_type": "image/webp"
+    },
+    {
+      "key": "museum-notes/ancient-egypt/images/hmns/h5637-420.webp",
+      "size": 28954,
+      "sha256": "8c5c53a1b9a923d8c1fe17906efd9b88809ae789cfd64b19569c7148c14da2c7",
+      "content_type": "image/webp"
+    },
+    {
+      "key": "museum-notes/ancient-egypt/images/hmns/h5588-420.webp",
+      "size": 22586,
+      "sha256": "d31685dc81c6acb3c5711626fa915048fab526a92c0a4574ff79036eda42a258",
+      "content_type": "image/webp"
+    },
+    {
+      "key": "museum-notes/ancient-egypt/images/hmns/h5633-420.webp",
+      "size": 57614,
+      "sha256": "b79e0b55eff9995f67a63544b2c7308cee7ecac8f44a43772176b8f7fc0f6352",
+      "content_type": "image/webp"
+    },
+    {
+      "key": "museum-notes/ancient-egypt/images/hmns/h5702-420.webp",
+      "size": 44488,
+      "sha256": "56ecdbdcca21f900a9bb92bc661cdd1aa905c443480725708a7400e98d48f91c",
+      "content_type": "image/webp"
+    },
+    {
+      "key": "museum-notes/ancient-egypt/images/hmns/h5596-420.webp",
+      "size": 51828,
+      "sha256": "bfa1c8122643edc06359ca6fce5e35925b7a6af640ad09e9e69792e2989e2e63",
+      "content_type": "image/webp"
+    },
+    {
+      "key": "museum-notes/ancient-egypt/images/hmns/h5627-420.webp",
+      "size": 56990,
+      "sha256": "df2b7c69b61b3bfb8a1aac827661cf9d67233ad38f3893b8005cf90eef06b39f",
+      "content_type": "image/webp"
+    },
+    {
+      "key": "museum-notes/ancient-egypt/images/hmns/h5681-420.webp",
+      "size": 26648,
+      "sha256": "1c50cd98cb05e8cf838ddef841109b44f1d54395a2edfa18720156e2cc01918e",
+      "content_type": "image/webp"
+    },
+    {
+      "key": "museum-notes/ancient-egypt/images/hmns/h5694-420.webp",
+      "size": 47258,
+      "sha256": "1a5ff8d396f5d1cc2c6a95f973c7739e2d6cd3e132f8d5406bfbf258b534c01a",
+      "content_type": "image/webp"
+    },
+    {
+      "key": "museum-notes/ancient-egypt/images/hmns/h5598-420.webp",
+      "size": 51184,
+      "sha256": "cc96eda8d8bc1ba0d6cc12ac60dfe74e2d6bf86254a1605b1f18230d286e43d6",
+      "content_type": "image/webp"
+    },
+    {
+      "key": "museum-notes/ancient-egypt/images/hmns/h5704-420.webp",
+      "size": 26978,
+      "sha256": "488e58e085d9de091eb1866ab00b8836e5e751905102676c257e210373363287",
+      "content_type": "image/webp"
+    },
+    {
+      "key": "museum-notes/ancient-egypt/images/hmns/h5710-420.webp",
+      "size": 49028,
+      "sha256": "ffc06fd81041cb236cfb8507dc60b61e0e18c374364fe3ede1284d4dd99769c1",
+      "content_type": "image/webp"
+    },
+    {
+      "key": "museum-notes/ancient-egypt/images/hmns/h5609-420.webp",
+      "size": 46130,
+      "sha256": "dc42978b4a3e58cb1f709463db90cae1272dcaaf8387a107964559c6622bd36e",
+      "content_type": "image/webp"
+    },
+    {
+      "key": "museum-notes/ancient-egypt/images/hmns/h5594-420.webp",
+      "size": 45562,
+      "sha256": "1ee84e578ce26e98401f6ec13b2cfc8776b112cbbd2ddf492e503e94ce416b60",
+      "content_type": "image/webp"
+    },
+    {
+      "key": "museum-notes/ancient-egypt/images/hmns/h5601-420.webp",
+      "size": 23192,
+      "sha256": "06120de42f7d1ec7200b313447f058d1ce6a235ca253276446c5d070058236e2",
+      "content_type": "image/webp"
+    },
+    {
+      "key": "museum-notes/ancient-egypt/images/hmns/h5635-420.webp",
+      "size": 33398,
+      "sha256": "66b93fca60f75d0852397b4254eaa46c2bf6be16ee975d5611d09df8c9c7d7c8",
+      "content_type": "image/webp"
+    },
+    {
+      "key": "museum-notes/ancient-egypt/images/hmns/h5744-420.webp",
+      "size": 55914,
+      "sha256": "93c92c7033caf78e62405636d00e3dccd352fb9ddacd95eb5a59b42bc5669872",
+      "content_type": "image/webp"
+    },
+    {
+      "key": "museum-notes/ancient-egypt/images/hmns/h5623-420.webp",
+      "size": 23924,
+      "sha256": "9414b6da9d58714fb58519be667d5d12dc764289afce9f430e1509d799206eda",
+      "content_type": "image/webp"
+    },
+    {
+      "key": "museum-notes/ancient-egypt/images/hmns/h5621-420.webp",
+      "size": 26026,
+      "sha256": "e0b687c258546edc5c1f5d8aef3017e18c4a211b676ba100b93ec314c0cc636f",
+      "content_type": "image/webp"
+    },
+    {
+      "key": "museum-notes/ancient-egypt/images/hmns/h5617-420.webp",
+      "size": 37448,
+      "sha256": "3611cc0ba34a1d7a067a73de31595198a253499f18049c3ecd2046d95cc6b6bc",
+      "content_type": "image/webp"
+    },
+    {
+      "key": "museum-notes/ancient-egypt/images/hmns/h5648-420.webp",
+      "size": 43736,
+      "sha256": "849a94e0c5c25fbb220c00516628220fa83ece1b830d29cb323563efadd0c829",
+      "content_type": "image/webp"
+    },
+    {
+      "key": "museum-notes/ancient-egypt/images/hmns/h5625-420.webp",
+      "size": 67276,
+      "sha256": "32c3bcb25f42999bdf151744ef34b4f7a8b52ff0c51a48dc1a0038888fac492e",
+      "content_type": "image/webp"
+    },
+    {
+      "key": "museum-notes/ancient-egypt/images/hmns/h5696-420.webp",
+      "size": 39930,
+      "sha256": "ccb86d258508f7ded0a71542fff4a5b35764bb558f9dc1e55ae597d15e89feb9",
+      "content_type": "image/webp"
+    },
+    {
+      "key": "museum-notes/ancient-egypt/images/hmns/h5774-420.webp",
+      "size": 20666,
+      "sha256": "42ceb07a68c4a080c39a311b18402684c734ef491d77a90a95245b603c8f0e49",
+      "content_type": "image/webp"
+    },
+    {
+      "key": "museum-notes/ancient-egypt/images/hmns/h5716-420.webp",
+      "size": 29394,
+      "sha256": "e241a762078a3b82dffae7d34ab78867279108c6aaf9425accb5b3febadacc6d",
+      "content_type": "image/webp"
+    },
+    {
+      "key": "museum-notes/ancient-egypt/images/hmns/h5770-420.webp",
+      "size": 29908,
+      "sha256": "3f317bbc96434c168e3c9eee623f48b24c0c5f9475cb896dea2d02cef3c444d9",
+      "content_type": "image/webp"
+    },
+    {
+      "key": "museum-notes/ancient-egypt/images/hmns/h5765-420.webp",
+      "size": 19416,
+      "sha256": "5d5f5f09f38133bab65082d22a2b8e455290cb9158d971b488bb809b781a4026",
+      "content_type": "image/webp"
+    },
+    {
+      "key": "museum-notes/ancient-egypt/images/hmns/h5708-420.webp",
+      "size": 41524,
+      "sha256": "9560691b44ac6e3c068ba656e18e0f52f1fc3a2d5fb5aee30420eaae687c594e",
+      "content_type": "image/webp"
+    },
+    {
+      "key": "museum-notes/ancient-egypt/images/hmns/h5757-420.webp",
+      "size": 30674,
+      "sha256": "fc5dcddce27b4c6ae4ffa279994dae2e1f7727b8ae5a940b6ba58fceec529d0e",
+      "content_type": "image/webp"
+    },
+    {
+      "key": "museum-notes/ancient-egypt/images/hmns/h5683-420.webp",
+      "size": 17250,
+      "sha256": "b3e0ed1acd50de6d5abb1d8ac6aeffbdd20903e7dc9cdcff4fa72f343396160b",
+      "content_type": "image/webp"
+    },
+    {
+      "key": "museum-notes/ancient-egypt/images/hmns/h5586-420.webp",
+      "size": 36224,
+      "sha256": "adc8b7cc5b80a0217fe856a3e3fdfb45b1b63fd5e9f4758e164b3eac4522203a",
       "content_type": "image/webp"
     }
   ],
   "format": "packed-v1",
   "packs": [
     {
-      "size": 1896626,
-      "sha256": "6c94a1ea47595cb50a080e3dd1407366a92378ab636a37ea3411af0a67e916b4",
-      "blob": "72e3dba3402ea0b2b69ce3513e54653f21dad158"
+      "size": 1741428,
+      "sha256": "004d9e1719b838c4e8d967fe1cf8adb520889916116e9d6be2716c94db677376",
+      "blob": "e26f4bf887fa9e3a0e2fdbc34a665a5e4085e9a4"
     },
     {
-      "size": 2033106,
-      "sha256": "730f44ead35b696a7eb4e7d9726afe1ae39ed3c43bcf4cfb38719e4588a619a4",
-      "blob": "7cded416f078ef13349044e0c2ed0fc1cb7e08d1"
+      "size": 1889540,
+      "sha256": "55f9a61844c642982ac54f51c0d958fa96af254e4f962bb7bc5b42c19a830bdb",
+      "blob": "4b9d7d6770696f3f91a6ac1b75200c5b690cbe52"
     },
     {
-      "size": 2007042,
-      "sha256": "3e9abfa153fdb4ab3f3115faa2bc310773bb67c35f38118081416ac405537afd",
-      "blob": "098f9d8e9c09c7cf2b2e9baed5d1109d807546c0"
+      "size": 1877282,
+      "sha256": "09ae64ed6fb3272e5cac83b91495c4b504871f1d38df371079619181ffd75a6f",
+      "blob": "a6e236d4a4f3d5c60d16c7c5ed486b75333ac28d"
     },
     {
-      "size": 1949550,
-      "sha256": "9c771bde72b57bda58e5916d2ab9c227c4aa6cbdc7b264f7d6dd4138e21b1370",
-      "blob": "0e9ef5dd0f42be878e982a776e37dc28dcb3867b"
+      "size": 1819554,
+      "sha256": "c3be9ec24e6007cfcabb956adb18f585727b6cab3d3eb7291365d6f24033ed71",
+      "blob": "96db1df6311fe74c47d63e0d90e6f114a7fa7bb3"
     },
     {
-      "size": 1976808,
-      "sha256": "09a95727d8639634ede47631c8b24d779aaee32458edc2c14b7301ffdecd4bab",
-      "blob": "e938389ec18507d2880c26c1313f696ee6127e22"
+      "size": 2027420,
+      "sha256": "69ee25e4a5717e5a4526cbf78308dd30a45931c9e024db66239217c6627046e1",
+      "blob": "1fec68462598ee4225bf772c0fa574edaebedea5"
     },
     {
-      "size": 1918616,
-      "sha256": "896eb13423d6adc316bff702b32ec6613fe15365356c271615d9df947bae1dd5",
-      "blob": "82f08c13693b6ee888fe260d2cf19134d2b8968c"
+      "size": 2017200,
+      "sha256": "db9ceafb82dc0e336dbf77a86bd684030784ec3bfce397e1a7a5999777c3654f",
+      "blob": "ef84866cc63b25ff73e7fbc6cacf443364779871"
     },
     {
-      "size": 2022464,
-      "sha256": "fa16136165f3f899be7f3799580cb8cfb708667a8704255e49010e5bd028bee6",
-      "blob": "d14aac08b0cbe9a40e5cdf3f13f4f1f356e2248c"
+      "size": 1975714,
+      "sha256": "062ccaef98d683be2751e72ea367a477e98f4bebc668e06e5bbf239c16efa6c8",
+      "blob": "cfe11723961de02f4dc16e0ff0c075b9d1f4bf61"
     },
     {
-      "size": 1841438,
-      "sha256": "c570b926a28bbeaf62f15438371fd3f74be9408a6b7aeab3b95efbf3f53ef7c4",
-      "blob": "a4bed1b8992560c2fa9dc0f7fe473f29355e17fd"
+      "size": 1980134,
+      "sha256": "46fa717aad125c9dc3de32d794d80f19776fe821bafa28295850b7da43cd4845",
+      "blob": "ca5a75586c33bef9f12a1d670af3d78c64a1b41c"
     },
     {
-      "size": 1954268,
-      "sha256": "1d9df3a5fc33fc3a763cc6f0c46d5f0be744e009dac21d1257dc07c02c55d4bc",
-      "blob": "8bd5f977e1b8c2aa3d89e1685886af66a6390363"
+      "size": 1928982,
+      "sha256": "9342928164adb61e0e5da62626aa6a216c46b3752031cc556d352c3186c7cec6",
+      "blob": "b889c3cda1c39fc9c5e96f7e83134479f9647f01"
     },
     {
-      "size": 1524618,
-      "sha256": "63719ffe7dd3829387e3c785d018e8bdf20361cbadc23835088ea0eafe590256",
-      "blob": "c4d858d69fdcbb017a108b09c80372487394bbab"
+      "size": 1876002,
+      "sha256": "7c5c7a0edbf912ff10540111a3ccac25b6d135cba0d97512fa584f980233f175",
+      "blob": "d91747a9d2b8e51dc80b1a8638200a0783658a56"
+    },
+    {
+      "size": 1906548,
+      "sha256": "44fc8f3cc8dd0c7640498bffd9cb1232b3e841a29614be82b70bda667d683fec",
+      "blob": "b86d7de16f71f40369aaa7e72488719ec14df698"
+    },
+    {
+      "size": 1778118,
+      "sha256": "9e98fd7e393a5cefa03c4e02475d4f012acd93c4cda8d374725fc59c4a2b2fd9",
+      "blob": "11e483ed0ae968b6e2ea3c7e10cfe816f2b02f14"
+    },
+    {
+      "size": 1710660,
+      "sha256": "08e84b5decb4d1c95816c09c749ff26001c5dacf3acd9782b1fb83c72c09490a",
+      "blob": "52aa643da355b75d364423f8e9a74bb42c9e511d"
+    },
+    {
+      "size": 2023178,
+      "sha256": "0e567215cd631dfcdff8bd7e54638756711301fd3a965512d9d95365097f3ad7",
+      "blob": "25a0f847fe271889c0ba22cba327a630da3afe5f"
+    },
+    {
+      "size": 2034694,
+      "sha256": "2008de89e7bd52c90eb110ba980555bc84b57b48eb80b070adc102091cd1ca43",
+      "blob": "0c48a56858fbeda60f20c131d12634cb2a24aca4"
+    },
+    {
+      "size": 1984968,
+      "sha256": "efbe942140f80292f499a527f296ba55061dc02770cfe92af5ead88c25017328",
+      "blob": "d7c49225630226342e9d87cac9c5c5762a00bd7c"
+    },
+    {
+      "size": 1953474,
+      "sha256": "7c56371a55c098dec7ee5c0e66f87f52dbafb28135561fea4241a3c51fe1c33e",
+      "blob": "da571b31986b92ab0a8e8a384e9114764c216042"
+    },
+    {
+      "size": 1770544,
+      "sha256": "2de5f0401df429010ca536268f3624313c085f79ed214a63f56f6a773bdd4e58",
+      "blob": "247d04756eedf76fa7524bdbeac0102b23c103bd"
+    },
+    {
+      "size": 1682760,
+      "sha256": "974e5f816ebdf67cff5e224b508e6d5a43c5cd148b0428e6ff824e7f46cff0f0",
+      "blob": "bc933388fda1cba8cdf627b2cd408ce76b5b9176"
+    },
+    {
+      "size": 1728516,
+      "sha256": "3d10ce298f4e590e4b61d606d7fc25f5cfa734a6e49ec8d8afcedd0d584d9600",
+      "blob": "9b76bf8bcc61fa3e266207657a4c2a348cc7e500"
+    },
+    {
+      "size": 1940854,
+      "sha256": "9032c485cd4c92e93e63c5e9d6177c35b4fe5f30d40c28e68687964fb39c026d",
+      "blob": "4db282a3db1da9fc0bf3bb1c480e9d38a20ca316"
+    },
+    {
+      "size": 1730754,
+      "sha256": "09bd519a7036c2ffca13afeca6f59ca5ec2872f2ad915ce899e26c7ec1666315",
+      "blob": "bb069206cfc7dd63c6b2302e8a470fd230d8170e"
+    },
+    {
+      "size": 1616898,
+      "sha256": "722a7f9f54db954f78ab0c0b9f02b5c54cbe7b186b051e7409f72c23eda6ebf6",
+      "blob": "343ded7ce1679ae24bb1f027d589e0dcfce27b33"
+    },
+    {
+      "size": 1880904,
+      "sha256": "cad1ad62caaffbb12a59b29810fffd759f1dece630a45d4fa98f58b7c48938d8",
+      "blob": "d62996eae6d4ceb0f8d673432ea30914b24bf962"
+    },
+    {
+      "size": 2011182,
+      "sha256": "29675e68a74216ddd35a5e309ae6182f6a32294aba7e4b5482f7201ac1d3befa",
+      "blob": "4c1cbe4eb0b818109b340318b560d2ca602526e8"
+    },
+    {
+      "size": 1777700,
+      "sha256": "d53dccb88dcf2ee8af7f9fde5067d8917f56c4b1d0352a55a535f84ac07c6c97",
+      "blob": "36b72c76e7477f0dd6b7f086787cc418b9c12cb5"
+    },
+    {
+      "size": 1932904,
+      "sha256": "0db864f3f2cfdf7ba7319f16153c74a7855245faab0c15aeba120a4c5a1892d6",
+      "blob": "c327b40b9748b0600c4f41939dd83d7c9a202889"
+    },
+    {
+      "size": 1704756,
+      "sha256": "21286ee875173061237b6b3ece280c929c50b578d40f9d4e5bd93c6833b5577e",
+      "blob": "7f9eee6217b0b231d1ceabe69c3010114c55c15d"
+    },
+    {
+      "size": 2093438,
+      "sha256": "3bdba9ff75a680a2eb3fdc2dcf30b5932fa874820115cbb88a592e92a926ea73",
+      "blob": "b3d253f674819b5c53d2334109041e9b88ca88d7"
+    },
+    {
+      "size": 1021994,
+      "sha256": "c2e83f80e3ac7145d9ce0bd84a728f4fbc72f28b04b7af9924a37fbb2f021a6c",
+      "blob": "a5cdd48540d6fcc87568e2d85656de1a748c08ef"
     }
   ]
 }
