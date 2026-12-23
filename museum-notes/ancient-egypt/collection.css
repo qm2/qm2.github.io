@@ -52,8 +52,23 @@
 .eg-study-compare p{font-size:15px}
 @media(max-width:850px){.eg-study-text,.eg-study-compare ul{grid-template-columns:minmax(0,1fr)}}
 
-.river-layout{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,5vw,72px);padding:15px 0 30px}
-.river-layout figure{width:100%;max-width:520px;margin:0 auto;align-self:start}
+.river-layout{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:clamp(24px,3vw,44px);padding:15px 0 30px}
+.river-layout figure{width:100%;max-width:640px;margin:0 auto;align-self:start}
+#browse[hidden]~* .eg-place-link{display:none}
+.eg-place-link{display:block;width:fit-content;color:var(--accent);margin:8px 0;font-size:15px}
+.river-key{display:flex;align-items:center;justify-content:space-between;font-size:14px;color:#674e34;gap:6px}
+.river-key b{font-weight:400;color:#226568}
+#browse #river-zoom{color:var(--accent);font-size:14px;white-space:nowrap;box-shadow:none}
+#river-view{aspect-ratio:520 / 714;overflow:auto;scrollbar-width:thin}
+#river-view.zoomed svg{width:max(150%,560px)}
+.river-cities{fill:#185d60;font-size:19px;font-weight:500}
+.river-cities path{fill:none;stroke:#226568;stroke-width:1.4;stroke-dasharray:4 2}
+.river-cities rect{stroke:#f0ebdf;stroke-width:1}
+.river-cities tspan{font-size:16px;font-weight:400}
+.river-temple h4{font:22px/1.5 var(--serif);margin:0;color:var(--accent)}
+.river-temple .eg-refs{display:block;color:var(--accent);font-size:14px;line-height:1.9}
+.river-temple .eg-refs a{display:inline-block}
+.river-reading .river-temple p{margin:6px 0 10px;line-height:1.75}
 .river-layout svg{display:block;width:100%;background:#f0ebdf}
 .river-layout figcaption{font-size:13px;line-height:1.65;color:var(--muted);margin-top:9px}
 .river-water{fill:#d0e1e2}
@@ -69,11 +84,11 @@
 .river-info{min-width:0}
 .river-info label{display:flex;gap:16px;align-items:baseline;color:var(--muted);font-size:14px}
 #browse #river-select{max-width:none;flex:1;font-size:16px;color:var(--ink);padding-top:0}
-.river-reading{overflow-y:auto;max-height:min(66vh,644px);padding-right:12px;margin-top:14px}
+.river-reading{overflow-y:auto;max-height:min(79vh,820px);padding-right:12px;margin-top:14px}
 .river-reading section{scroll-margin-top:95px;overflow-wrap:anywhere}
 .river-reading h3{font-size:26px;line-height:1.5;margin:0;color:var(--accent)}
 #map .river-reading h3 small{display:inline-block;font:13px var(--sans);margin-left:6px}
-.river-reading h3 span{font:17px var(--sans);color:var(--eg-blue)}
+.river-reading h3 span,.river-temple h4 span{font:17px var(--sans);color:var(--eg-blue)}
 .river-reading p{margin:8px 0 18px;font-size:16px;line-height:1.8}
 .river-links h4{font-size:15px;color:var(--accent);font-weight:500;margin:20px 0 6px}
 .river-links a{display:grid;grid-template-columns:56px minmax(0,1fr) auto;align-items:center;gap:14px;border-top:1px solid var(--line);text-decoration:none;line-height:1.5;padding:8px 0;font-size:16px}

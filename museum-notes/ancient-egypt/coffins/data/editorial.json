@@ -1608,6 +1608,58 @@
     "he-t": {
       "label": "都灵埃及博物馆 · 国王与王后双人坐像 Cat. 1379",
       "url": "https://collezioni.museoegizio.it/en-GB/material/Cat_1379"
+    },
+    "ptah-ears": {
+      "label": "伦敦大学学院 · 耳朵石碑图集",
+      "url": "https://www.ucl.ac.uk/museums-static/digitalegypt/memphis/westhallfinds.html"
+    },
+    "ptah-hearing": {
+      "label": "献给普塔的石碑 · 1908:518",
+      "url": "https://www.globalegyptianmuseum.org/record.aspx?id=2371&lan=E"
+    },
+    "ptah-stone": {
+      "label": "大英博物馆 · 放大看《沙巴卡石碑》",
+      "url": "https://artsandculture.google.com/asset/the-shabako-stone/_QGccGHkd8pyng?hl=en"
+    },
+    "ptah-text": {
+      "label": "大英博物馆 · 创世段落英译",
+      "url": "https://www.britishmuseum.org/sites/default/files/2022-11/Shabaka_Stone_transcript_Hieroglyphs_unlocking_ancient_Egypt_The_British_Musuem.pdf"
+    },
+    "ptah-cult": {
+      "label": "大都会 · 普塔神铜像",
+      "url": "https://www.metmuseum.org/art/collection/search/552069"
+    },
+    "ptah-unesco": {
+      "label": "联合国教科文组织 · 孟菲斯",
+      "url": "https://whc.unesco.org/en/list/086/"
+    },
+    "ptah-penn": {
+      "label": "宾大 · 狮身人面像",
+      "url": "https://collections.penn.museum/collections/object/118724"
+    },
+    "kar-ninth": {
+      "label": "第九塔门复原图",
+      "url": "https://digitalkarnak.ucsc.edu/9th-pylon/"
+    },
+    "kar-columns": {
+      "label": "大柱厅实景",
+      "url": "https://www.memphis.edu/hypostyle/tour_hall/great_columns.php"
+    },
+    "kar-opet": {
+      "label": "奥佩特节巡游复原",
+      "url": "https://digitalkarnak.ucsc.edu/processional-routes-and-festivals/"
+    },
+    "kar-hall": {
+      "label": "大柱厅浮雕",
+      "url": "https://digitalkarnak.ucsc.edu/hypostyle-hall/"
+    },
+    "kar-arce": {
+      "label": "阿顿神庙的彩绘石块",
+      "url": "https://arce.org/project/talatat-project/"
+    },
+    "kar-sekhmet": {
+      "label": "梵蒂冈博物馆 · 塞赫迈特",
+      "url": "https://www.museivaticani.va/content/museivaticani/en/collezioni/musei/museo-gregoriano-egizio/terrazza-del-nicchione/statue-della-dea-leonessa-sekhmet.html"
     }
   },
   "gallery": {

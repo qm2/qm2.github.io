@@ -52,6 +52,24 @@
     save();
   }
   const atlas=get('map'), sites=get('river-select');
+  const view=get('river-view'), zoom=get('river-zoom');
+  function centerSite() {
+    if (!view.classList.contains('zoomed') || !atlas.open) return;
+    const label=atlas.querySelector('[aria-current="location"] text');
+    if (!label) return;
+    const frame=view.getBoundingClientRect(), box=label.getBoundingClientRect();
+    // Keep the name and the river in view when the current site changes.
+    const left=label.getAttribute('text-anchor')==='end';
+    view.scrollLeft+=left ? box.left-frame.left-16 : box.right-frame.right+16;
+    view.scrollTop+=box.top-frame.top+(box.height-view.clientHeight)/2;
+  }
+  zoom.onclick=()=>{
+    const enlarged=view.classList.toggle('zoomed');
+    zoom.setAttribute('aria-pressed',String(enlarged));
+    zoom.textContent=enlarged ? '还原地图 −' : '放大地图 ＋';
+    if (enlarged) centerSite();
+    else view.scrollTo(0,0);
+  };
   const sitePanels=[...atlas.querySelectorAll('.river-reading section')];
   const pins=[...atlas.querySelectorAll('.river-points a')];
   function showSite(key) {
@@ -62,6 +80,7 @@
       else pin.removeAttribute('aria-current');
     }
     sites.value=key;
+    centerSite();
     atlas.querySelector('.river-reading').scrollTop=0;
     for (const link of selected.querySelectorAll('.river-links a')) {
       if (link.querySelector('img')) continue;

@@ -95,7 +95,7 @@ def collection(records, coffin_picks, museums, object_card, ref):
 <div class="nile-years">{dates}</div>
 <p class="nile-history" aria-live="polite">选择一个时期，沿着年代看作品。</p>
 <p class="eg-small">年代为约数。跨期作品会在相关时期重复出现。{ref(['chronology'])}</p></details>
-{site_map(works, period_names)}
+{site_map(works, period_names, ref)}
 {glossary(ref)}
 <div class="nile-tools">
 <div class="nile-modes"><button id="chosen" type="button">精选</button><button id="entire" type="button">全部</button><span id="tally" aria-live="polite"></span></div>
