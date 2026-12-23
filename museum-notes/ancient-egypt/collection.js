@@ -106,8 +106,10 @@
     }
     if ((id==='browse'||id==='top') && active) return;
     active = tabs.find(b=>b.id===id) || get('highlights');
-    if (cards.some(c=>c.id===id)) {
-      if (!active.dataset.picks.split(' ').includes(id)) active=get('all');
+    // A link to a reading or diagram must also reveal its catalogue entry.
+    const card=get(id)?.closest('.eg-object');
+    if (card) {
+      if (!active.dataset.picks.split(' ').includes(card.id)) active=get('all');
       museum.value=search.value='';
     } else {
       museum.value=p.get('museum')||'';

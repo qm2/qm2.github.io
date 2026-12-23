@@ -38,8 +38,8 @@ def build():
   html='<div class="eg-study-text">'
   for part in w['study']:
    if part.get('guide_before'):
-    assert w['id']=='E12'
-    html+='</div>'+neskhons_guide()+'<div class="eg-study-text">'
+    reader={'E12':neskhons_guide, 'E29':pedi_guide}[w['id']]
+    html+='</div>'+reader()+'<div class="eg-study-text">'
    anchor=' id="'+e(part['anchor'])+'"' if part.get('anchor') else ''
    fig=part.get('figure')
    pid=part.get('photo')
@@ -81,6 +81,13 @@ def build():
 <div class="ng-reader"><p class="eg-small">图 1–3 看棺盖，图 4–5 看外壁，图 6 看腿部铭文，图 7–10 从棺内头端读到足端。可对照下方照片与释文。</p></div>
 <div class="ng-sources">{ref(['holden','nes-side','nes-lid'])}</div>
 </details>'''
+ def pedi_guide():
+  ids=['46'+str(n) for n in range(65,76)]+['n5990','n5991','n5992']
+  images=e(json.dumps({p:photos[p]['original_url'] for p in ids}))
+  return f'''<details id="E29-guide" class="eg-fold">
+<summary>木棺正背与两尊木像 · 六幅图解<span class="eg-toggle" aria-hidden="true">＋</span></summary>
+<div class="ng-reader" data-images="{images}"><p>正面沿两双翅膀找荷鲁斯四子，背面看狮形床下四只罐子的头形。下方有照片、展签和解说。</p></div>
+</details>'''
  def object_card(w,home=False,hero=False,related=(),root=False):
   wid=w['id'];m=M[w['museum_id']]
   cover=gallery['covers'].get(wid,w['main'])
@@ -106,6 +113,8 @@ def build():
   # When open, put the cover in the viewer group with the other views.
   primary=photo(cover)
   html+='<div class="eg-object-body">'
+  if wid=='E29':
+   html+='<nav class="ng-sections" aria-label="Pedi-Osiris 木棺导读"><a href="#E29-guide">六幅图解 ↓</a><a href="#E29-history">时代与工艺</a><a href="#E29-provenance">收藏史</a><a href="#E29-family">父子与木像</a></nav>'
   if wid=='E12':
    html+='<nav class="ng-sections" aria-label="Neskhons 木棺导读"><a href="#E12-history">时代与棺主</a><a href="#E12-provenance">发现与收藏</a><a class="ng-jump" href="#E12-guide">十幅图解 ↓</a></nav>'
   html+=f'<div class="eg-overview">{primary}<div><p>{e(w["text"])}</p><dl>'
@@ -142,12 +151,14 @@ def build():
 
   root=canonical=='/museum-notes/ancient-egypt/'
   meta='从古王国的书吏与墓室浮雕，到新王国的王像、彩绘棺椁与罗马时期的神庙。' if root else '通过亲见的古埃及葬具，理解身体、名字与通往来世的图像。'
-  assets='<link rel="stylesheet" href="collection.css?v=abydos1"><script defer src="collection.js?v=temples1"></script>' if root else ''
+  assets='<link rel="stylesheet" href="collection.css?v=abydos1"><script defer src="collection.js?v=pedi1"></script>' if root else ''
   links='<a href="#highlights">精选</a><a href="#timeline">时间线</a><a href="#map">地图</a><a href="#names">名称对照</a><a href="#all">总图录</a><a href="coffins/">棺椁专题</a>' if root else f'<a href="/museum-notes/ancient-egypt/">古埃及艺术</a><a href="/museum-notes/ancient-egypt/#names">名称对照</a><a href="{URL}">棺椁精选</a><a href="{URL}atlas/">完整图录</a><a href="{URL}#chapters">专题细读</a>'
   if not root and 'class="eg-study-text"' in body:
    assets='<link rel="stylesheet" href="/museum-notes/ancient-egypt/collection.css?v=abydos1">'
   if 'id="E12-guide"' in body:
    assets+=f'<link rel="stylesheet" href="{URL}neskhons.css?v=history1"><script defer src="{URL}neskhons.js"></script>'
+  if 'id="E29-guide"' in body:
+   assets+=f'<link rel="stylesheet" href="{URL}pedi-osiris.css"><script defer src="{URL}pedi-osiris.js"></script>'
   return f'''<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>{e(title)} · 博物馆札记 | Merton</title><meta name="description" content="{meta}"><link rel="canonical" href="https://qm2.github.io{canonical}"><meta property="og:title" content="{e(title)}"><meta property="og:image" content="{photos[og]['variants'][-1]['url']}"><link rel="stylesheet" href="/museum-notes/museum.css"><link rel="stylesheet" href="/museum-notes/caravaggio/caravaggio.css"><link rel="stylesheet" href="{URL}egypt.css"><script src="/museum-notes/caravaggio/caravaggio.js" defer></script><script src="{URL}egypt.js" defer></script>{assets}</head><body class="eg-page" id="top"><a class="skip-link" href="#main">跳至正文</a><header class="site-header"><a class="signature" href="/museum-notes/">Merton</a><nav aria-label="古埃及艺术导览">{links}</nav></header><main class="wrap" id="main">{learning}{body}</main><footer class="site-footer wrap"><a href="/museum-notes/">← 博物馆札记</a><span>现场摄影与札记 / Merton</span><a href="#top">回到顶部 ↑</a></footer>{LIGHTBOX}</body></html>'''
  def write(route,title,body,og='3880'):
   path=BASE/route;path.mkdir(parents=True,exist_ok=True);(path/'index.html').write_text(page(title,body,'/museum-notes/ancient-egypt/'+(route+'/' if route else ''),og))

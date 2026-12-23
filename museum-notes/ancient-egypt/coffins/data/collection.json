@@ -4530,16 +4530,16 @@
     "tomb": null,
     "id": "A19",
     "title": "Pedi-Osiris 棺旁的两尊木像",
-    "english": "Two Companion Statues of Pedi-Osiris",
+    "english": "Two Companion Statues · Figures of Ankh-Hapi",
     "type": "随葬品与器物",
     "material": "彩绘贴金木",
     "museum_id": "mfah",
     "owner": "休斯顿美术馆",
     "accession": "2000.563.A–C、2000.564.A–C",
     "origin": "埃及",
-    "date": "托勒密时期，约公元前300—30年",
+    "date": "公元前332—30年",
     "period": "ptolemaic",
-    "start": -300,
+    "start": -332,
     "end": -30,
     "main": "n5990",
     "extras": [
@@ -4548,14 +4548,45 @@
     "labels": [
       "n5992"
     ],
-    "text": "两尊像的底座和头冠并不一样。较大一尊写着“Pedi-Osiris 之子 Ankh-Hapi”，父子二人可能后来合葬。此类木像或底座常有暗格，用来藏纸草卷。",
-    "note": "其中的 Ankh-Hapi 像曾在墨西哥城的特莱维萨文化基金会和日本私人收藏中，2000年随这组葬具进入休斯顿美术馆。",
+    "text": "两尊木像都戴着高羽冠，双脚并拢站在长方形底座上。一座前端画着方格，另一座的台面素净。展签说，较大的一尊刻着“Pedi-Osiris 之子 Ankh-Hapi”。",
+    "note": "两份馆藏档案均列有别名 Figure of Ankh-Hapi。年代依馆藏页，现场展签作公元前 300—30 年。",
     "refs": [
-      "visit-pi"
+      "visit-pi",
+      "pedi-564"
     ],
     "source": "https://emuseum.mfah.org/objects/49937/companion-statue",
     "publication_mode": "label_supported",
-    "source_basis": "现场展签与馆藏档案"
+    "source_basis": "现场展签与馆藏档案",
+    "dimensions": "2000.563 高 80.6 厘米，2000.564 高 76.2 厘米",
+    "study": [
+      {
+        "title": "哪一尊写着儿子的名字？",
+        "paragraphs": [
+          "按馆方尺寸，2000.563 高 80.6 厘米，是两像中较高的一尊。另一尊 2000.564 略矮，底座却更宽、更深。铭文点出了父子关系。父亲是奥西里斯的祭司，儿子是否与他葬在一起，还没有发掘记录可以证实。",
+          "两份馆藏档案都从 20 世纪 70 年代纽约的 Edward H. Merrin Gallery 写起。两像和木棺一起进入墨西哥城的 Fundación Cultural Televisa（1978—1991），随后归日本私人收藏（1991—2000）。2000 年经纽约 Merrin Gallery，由休斯顿美术馆购入。"
+        ],
+        "refs": [
+          "visit-pi",
+          "pedi-564"
+        ],
+        "work_link": [
+          "E29",
+          "看父亲的木棺与六幅图解"
+        ]
+      },
+      {
+        "title": "底座里有没有纸草卷？",
+        "paragraphs": [
+          "这类随葬像有时会在像身或底座里留出空腔，存放写有《亡灵书》咒文的纸草卷。2000 年 12 月的入藏报道特意说明，这一组木像的底座是实心的。",
+          "与木棺一起入藏的木像共有四尊。另两尊是普塔－索卡尔－奥西里斯神像，馆藏号紧接在木棺之后。可在馆方照片里比较它们的冠饰和台座。"
+        ],
+        "refs": [
+          "pedi-acq",
+          "pedi-561",
+          "pedi-562"
+        ]
+      }
+    ]
   },
   {
     "visit_date": null,

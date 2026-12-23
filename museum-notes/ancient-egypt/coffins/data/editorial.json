@@ -1482,8 +1482,8 @@
       "label": "墓址与浮雕流散"
     },
     "visit-pi": {
-      "url": "https://emuseum.mfah.org/objects/49937/companion-statue",
-      "label": "Ankh-Hapy 像"
+      "label": "休斯顿美术馆 · 2000.563",
+      "url": "https://emuseum.mfah.org/objects/49937/companion-statue"
     },
     "visit-am": {
       "url": "https://emuseum.mfah.org/objects/90009/ibis",
@@ -2032,6 +2032,46 @@
     "nes-heart": {
       "label": "大都会 · Gautsoshen 的心脏圣甲虫",
       "url": "https://www.metmuseum.org/art/collection/search/548252"
+    },
+    "pedi-564": {
+      "label": "休斯顿美术馆 · 2000.564",
+      "url": "https://emuseum.mfah.org/objects/49938/companion-statue"
+    },
+    "pedi-561": {
+      "label": "另两尊神像 · 2000.561",
+      "url": "https://emuseum.mfah.org/objects/49935/figure-of-ptahsokarosiris"
+    },
+    "pedi-562": {
+      "label": "另两尊神像 · 2000.562",
+      "url": "https://emuseum.mfah.org/objects/49936/figure-of-ptahsokarosiris"
+    },
+    "pedi-card": {
+      "label": "休斯顿美术馆 · 木棺图解与构造（PDF）",
+      "url": "https://static.mfah.com/documents/kinder-art-cards-pedi-osiris.14653316914008744913.pdf"
+    },
+    "pedi-books": {
+      "label": "赫希图书馆 · 木棺研究书目（PDF）",
+      "url": "https://static.mfah.com/documents/library-research-guidecoffin-of-pedi-osiris.16741212494692936357.pdf"
+    },
+    "pedi-acq": {
+      "label": "《Antiques and The Arts Weekly》· 2000 年入藏报道",
+      "url": "https://antiquesandthearts.com/museum-of-fine-arts-houston-acquires-rare-egyptian-artifacts/"
+    },
+    "pedi-era": {
+      "label": "大都会 · 托勒密时期的埃及",
+      "url": "https://www.metmuseum.org/essays/egypt-in-the-ptolemaic-period"
+    },
+    "pedi-nut": {
+      "label": "大都会 · 努特与太阳的再生",
+      "url": "https://www.metmuseum.org/art/collection/search/550801"
+    },
+    "pedi-jars": {
+      "label": "埃及文物部门 · 内脏罐",
+      "url": "https://egymonuments.gov.eg/collections/canopic-jars-8/"
+    },
+    "pedi-feet": {
+      "label": "大都会 · 凉鞋下的蝎子",
+      "url": "https://www.metmuseum.org/art/collection/search/548560"
     }
   },
   "gallery": {
