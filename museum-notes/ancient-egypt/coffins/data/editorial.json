@@ -1270,7 +1270,7 @@
       "url": "https://www.metmuseum.org/art/collection/search/558386"
     },
     "holden": {
-      "label": "佳士得 · 棺铭、心脏圣甲虫与递藏",
+      "label": "佳士得 2006 年图录 · 棺铭与递藏",
       "url": "https://www.christies.com/en/lot/lot-4821484"
     },
     "hork": {
@@ -1960,6 +1960,18 @@
     "e21-map": {
       "label": "地图 · 推测墓地",
       "url": "https://qm2.github.io/museum-notes/ancient-egypt/#site-abusir-el-melek"
+    },
+    "nes-side": {
+      "label": "Merrin Gallery · 合棺侧面旧照",
+      "url": "https://www.flickr.com/photos/samuel-merrin/5931281211/"
+    },
+    "nes-lid": {
+      "label": "Merrin Gallery · 棺盖正面旧照",
+      "url": "https://www.flickr.com/photos/samuel-merrin/5931264843/"
+    },
+    "nes-label": {
+      "label": "休斯顿 · 棺内王像展签",
+      "url": "https://images.mertonmuseum.com/museum-notes/ancient-egypt/images/hmns/h5668-1702.webp"
     }
   },
   "gallery": {

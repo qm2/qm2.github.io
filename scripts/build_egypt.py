@@ -71,6 +71,12 @@ def build():
     html+='<li>'+ref(item['refs'])+'<p>'+e(item['text'])+'</p></li>'
    html+='</ul></section>'
   return html
+ def neskhons_guide():
+  return f'''<details id="E12-guide" class="eg-fold">
+<summary>逐层辨认神祇与铭文 · 十幅图解<span class="eg-toggle" aria-hidden="true">＋</span></summary>
+<div class="ng-reader"><p class="eg-small">图 1–3 看棺盖，图 4–5 看外壁，图 6 看腿部铭文，图 7–10 从棺内头端读到足端。可对照下方照片与释文。</p></div>
+<div class="ng-sources">{ref(['holden','nes-side','nes-lid'])}</div>
+</details>'''
  def object_card(w,home=False,hero=False,related=(),root=False):
   wid=w['id'];m=M[w['museum_id']]
   cover=gallery['covers'].get(wid,w['main'])
@@ -95,7 +101,10 @@ def build():
 <span class="eg-expand"><span class="eg-closed">作品资料{'与展签' if w['labels'] else ''}{views} ＋</span><span class="eg-open">收起资料 −</span></span></span></summary>'''
   # When open, put the cover in the viewer group with the other views.
   primary=photo(cover)
-  html+=f'<div class="eg-object-body"><div class="eg-overview">{primary}<div><p>{e(w["text"])}</p><dl>'
+  html+='<div class="eg-object-body">'
+  if wid=='E12':
+   html+='<a class="ng-jump" href="#E12-guide">神祇与铭文 · 看十幅图解 ↓</a>'
+  html+=f'<div class="eg-overview">{primary}<div><p>{e(w["text"])}</p><dl>'
   owner=w['owner']
   if owner in institutions:owner+=f'（{institutions[owner]}）'
   fields=[('形制',kind),('材料',w['material']),('尺寸',w.get('dimensions')),('收藏或出借',owner)]
@@ -107,7 +116,9 @@ def build():
   html+=''.join('<p>'+e(para)+'</p>' for para in w.get('paragraphs',[]))
   html+=ref([wid]+w.get('refs',[])+(['nesykhonsu'] if wid=='E23' else []))
   if not w['source']:html+='<p class="eg-small">资料据现场展签。</p>'
-  html+='</div></div>'+study(w,root)
+  html+='</div></div>'
+  if wid=='E12':html+=neskhons_guide()
+  html+=study(w,root)
   inline={part['photo'] for part in w.get('study',[]) if 'photo' in part}
   more=[pid for pid in pictures[1:] if pid not in inline]
   if more:
@@ -132,6 +143,8 @@ def build():
   links='<a href="#highlights">精选</a><a href="#timeline">时间线</a><a href="#map">地图</a><a href="#names">名称对照</a><a href="#all">总图录</a><a href="coffins/">棺椁专题</a>' if root else f'<a href="/museum-notes/ancient-egypt/">古埃及艺术</a><a href="/museum-notes/ancient-egypt/#names">名称对照</a><a href="{URL}">棺椁精选</a><a href="{URL}atlas/">完整图录</a><a href="{URL}#chapters">专题细读</a>'
   if not root and 'class="eg-study-text"' in body:
    assets='<link rel="stylesheet" href="/museum-notes/ancient-egypt/collection.css?v=abydos1">'
+  if 'id="E12-guide"' in body:
+   assets+=f'<link rel="stylesheet" href="{URL}neskhons.css"><script defer src="{URL}neskhons.js"></script>'
   return f'''<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>{e(title)} · 博物馆札记 | Merton</title><meta name="description" content="{meta}"><link rel="canonical" href="https://qm2.github.io{canonical}"><meta property="og:title" content="{e(title)}"><meta property="og:image" content="{photos[og]['variants'][-1]['url']}"><link rel="stylesheet" href="/museum-notes/museum.css"><link rel="stylesheet" href="/museum-notes/caravaggio/caravaggio.css"><link rel="stylesheet" href="{URL}egypt.css"><script src="/museum-notes/caravaggio/caravaggio.js" defer></script><script src="{URL}egypt.js" defer></script>{assets}</head><body class="eg-page" id="top"><a class="skip-link" href="#main">跳至正文</a><header class="site-header"><a class="signature" href="/museum-notes/">Merton</a><nav aria-label="古埃及艺术导览">{links}</nav></header><main class="wrap" id="main">{learning}{body}</main><footer class="site-footer wrap"><a href="/museum-notes/">← 博物馆札记</a><span>现场摄影与札记 / Merton</span><a href="#top">回到顶部 ↑</a></footer>{LIGHTBOX}</body></html>'''
  def write(route,title,body,og='3880'):
   path=BASE/route;path.mkdir(parents=True,exist_ok=True);(path/'index.html').write_text(page(title,body,'/museum-notes/ancient-egypt/'+(route+'/' if route else ''),og))
