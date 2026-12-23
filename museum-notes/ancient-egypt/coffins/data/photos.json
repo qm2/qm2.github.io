@@ -3249,11 +3249,15 @@
     "credit": "Merton现场摄影",
     "variants": [
       {
-        "url": "https://images.mertonmuseum.com/museum-notes/ancient-egypt/images/hmns/h5657-1280.webp",
+        "url": "https://images.mertonmuseum.com/museum-notes/ancient-egypt/images/hmns/h5657-corrected-400.webp",
+        "width": 400
+      },
+      {
+        "url": "https://images.mertonmuseum.com/museum-notes/ancient-egypt/images/hmns/h5657-corrected-1280.webp",
         "width": 1280
       }
     ],
-    "original_url": "https://images.mertonmuseum.com/museum-notes/ancient-egypt/images/hmns/h5657-1280.webp"
+    "original_url": "https://images.mertonmuseum.com/museum-notes/ancient-egypt/images/hmns/h5657-corrected-1280.webp"
   },
   "h5681": {
     "width": 1702,
