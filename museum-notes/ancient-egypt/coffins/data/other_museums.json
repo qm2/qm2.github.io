@@ -1,0 +1,32 @@
+[
+  {
+    "id": "honolulu",
+    "name": "檀香山艺术博物馆",
+    "english": "Honolulu Museum of Art",
+    "city": "檀香山"
+  },
+  {
+    "id": "penn",
+    "name": "宾夕法尼亚大学博物馆",
+    "english": "Penn Museum",
+    "city": "费城"
+  },
+  {
+    "id": "seattle",
+    "name": "西雅图艺术博物馆",
+    "english": "Seattle Art Museum",
+    "city": "西雅图"
+  },
+  {
+    "id": "kimbell",
+    "name": "金贝尔美术馆",
+    "english": "Kimbell Art Museum",
+    "city": "沃思堡"
+  },
+  {
+    "id": "oberlin",
+    "name": "艾伦纪念美术馆",
+    "english": "Allen Memorial Art Museum, Oberlin College",
+    "city": "奥伯林"
+  }
+]

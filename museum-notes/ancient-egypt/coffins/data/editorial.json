@@ -1188,31 +1188,245 @@
     "sat_panel": {
       "label": "休斯顿自然科学博物馆 · 棺板",
       "url": "https://artsandculture.google.com/asset/coffin-panel-of-satmeket/iAH0Rq7iCDY2Zg"
+    },
+    "visit-5801": {
+      "url": "https://collections.louvre.fr/ark%3A/53355/cl010009693",
+      "label": "馆藏档案"
+    },
+    "visit-5958": {
+      "url": "https://honolulumuseum.org/male-tomb-figure-bf7d",
+      "label": "馆藏档案"
+    },
+    "visit-5986": {
+      "url": "https://allenartcollection.oberlin.edu/objects/1796/relief-from-the-tomb-of-nyankhnesut",
+      "label": "馆藏档案"
+    },
+    "visit-5989": {
+      "url": "https://emuseum.mfah.org/objects/133391/pair-of-reliefs-depicting-ankhnebef",
+      "label": "馆藏档案"
+    },
+    "visit-s": {
+      "url": "https://collections.louvre.fr/en/ark%3A/53355/cl010006582",
+      "label": "馆藏档案"
+    },
+    "visit-la": {
+      "url": "https://collections.louvre.fr/en/ark%3A/53355/cl010006986",
+      "label": "馆藏档案"
+    },
+    "visit-lt": {
+      "url": "https://collections.louvre.fr/ark%3A/53355/cl010010062",
+      "label": "馆藏档案"
+    },
+    "visit-vc": {
+      "url": "https://www.museivaticani.va/content/museivaticani/en/collezioni/musei/museo-gregoriano-egizio/sala-iii--ricostruzione-del-serapeo-del-canopo-di-villa-adriana/statua-di-osiri-antinoo.html",
+      "label": "馆藏档案"
+    },
+    "visit-vd": {
+      "url": "https://www.museivaticani.va/content/museivaticani/en/collezioni/musei/museo-gregoriano-egizio/sala-v--statuario/statua-della-regina-tuia.html",
+      "label": "馆藏档案"
+    },
+    "visit-ve": {
+      "url": "https://www.museivaticani.va/content/museivaticani/en/collezioni/musei/museo-gregoriano-egizio/sala-v--statuario/testa-del-faraone-mentuhotep-ii.html",
+      "label": "馆藏档案"
+    },
+    "visit-pt": {
+      "url": "https://www.museivaticani.va/content/museivaticani/fr/collezioni/musei/museo-gregoriano-egizio/sala-v--statuario/gruppo-con-tolomeo-ii.html",
+      "label": "梵蒂冈组像档案"
+    },
+    "visit-ah": {
+      "url": "https://www.museivaticani.va/content/museivaticani/en/collezioni/musei/museo-gregoriano-egizio/terrazza-del-nicchione/leoni-di-nectanebo.html",
+      "label": "馆藏档案"
+    },
+    "visit-ai": {
+      "url": "https://www.museivaticani.va/content/museivaticani/en/collezioni/musei/museo-gregoriano-egizio/sala-iv--l_egitto-e-roma/statua-del-dio-anubi.html",
+      "label": "馆藏档案"
+    },
+    "visit-aj": {
+      "url": "https://www.museivaticani.va/content/museivaticani/en/collezioni/musei/museo-gregoriano-egizio/sala-iv--l_egitto-e-roma/il--cacco-.html",
+      "label": "馆藏档案"
+    },
+    "visit-hm": {
+      "url": "https://www.metmuseum.org/art/collection/search/544486",
+      "label": "单像 15.8.4"
+    },
+    "visit-roy": {
+      "url": "https://www.metmuseum.org/art/collection/search/549382",
+      "label": "单像 12.181.198"
+    },
+    "visit-ac": {
+      "url": "https://www.metmuseum.org/art/collection/search/549541",
+      "label": "馆藏档案"
+    },
+    "visit-e": {
+      "url": "https://www.metmuseum.org/art/collection/search/543937",
+      "label": "馆藏档案"
+    },
+    "visit-aa": {
+      "url": "https://www.metmuseum.org/art/collection/search/544211",
+      "label": "馆藏档案"
+    },
+    "visit-c": {
+      "url": "https://www.metmuseum.org/art/collection/search/544210",
+      "label": "馆藏档案"
+    },
+    "visit-n": {
+      "url": "https://www.metmuseum.org/art/collection/search/545111",
+      "label": "馆藏档案"
+    },
+    "visit-y": {
+      "url": "https://www.metmuseum.org/art/collection/search/544005",
+      "label": "馆藏档案"
+    },
+    "visit-ab": {
+      "url": "https://www.metmuseum.org/art/collection/search/544185",
+      "label": "馆藏档案"
+    },
+    "visit-l": {
+      "url": "https://www.metmuseum.org/art/collection/search/544446",
+      "label": "馆藏档案"
+    },
+    "visit-a": {
+      "url": "https://www.metmuseum.org/art/collection/search/544450",
+      "label": "馆藏档案"
+    },
+    "visit-ea": {
+      "url": "https://www.metmuseum.org/art/collection/search/544449",
+      "label": "大都会藏 29.3.1"
+    },
+    "visit-f": {
+      "url": "https://www.metmuseum.org/art/collection/search/544690",
+      "label": "馆藏档案"
+    },
+    "visit-g": {
+      "url": "https://www.metmuseum.org/art/collection/search/544692",
+      "label": "馆藏档案"
+    },
+    "visit-h": {
+      "url": "https://www.metmuseum.org/art/collection/search/548344",
+      "label": "《亡灵书》"
+    },
+    "visit-mp": {
+      "url": "https://www.metmuseum.org/art/collection/search/545191",
+      "label": "《冥界书》"
+    },
+    "visit-i": {
+      "url": "https://www.metmuseum.org/art/collection/search/571655",
+      "label": "北壁残块"
+    },
+    "visit-z": {
+      "url": "https://www.metmuseum.org/art/collection/search/544741",
+      "label": "馆藏档案"
+    },
+    "visit-ad": {
+      "url": "https://www.metmuseum.org/art/collection/search/544479",
+      "label": "卢克索坐像"
+    },
+    "visit-j": {
+      "url": "https://www.metmuseum.org/art/collection/search/547802",
+      "label": "馆藏档案"
+    },
+    "visit-af": {
+      "url": "https://www.metmuseum.org/perspectives/color-the-temple",
+      "label": "大都会复色研究"
+    },
+    "visit-b": {
+      "url": "https://www.metmuseum.org/art/collection/search/544514",
+      "label": "馆藏档案"
+    },
+    "visit-k": {
+      "url": "https://www.metmuseum.org/art/collection/search/544227",
+      "label": "馆藏档案"
+    },
+    "visit-m": {
+      "url": "https://www.metmuseum.org/art/collection/search/590699",
+      "label": "馆藏档案"
+    },
+    "visit-q": {
+      "url": "https://collections.penn.museum/collections/object/118724",
+      "label": "馆藏档案"
+    },
+    "visit-s1": {
+      "url": "https://art.seattleartmuseum.org/objects/16355/funerary-stele-of-the-housemistress-udjarenes",
+      "label": "馆藏档案"
+    },
+    "visit-s2": {
+      "url": "https://art.seattleartmuseum.org/es/objects/24535/stele-of-chaywet",
+      "label": "馆藏档案"
+    },
+    "visit-p": {
+      "url": "https://kimbellart.org/collection/ap-198204",
+      "label": "馆藏档案"
+    },
+    "visit-o": {
+      "url": "https://kimbellart.org/collection/ap-200503",
+      "label": "馆藏档案"
+    },
+    "visit-s3": {
+      "url": "https://giza.fas.harvard.edu/objects/24228/full/",
+      "label": "哈佛吉萨档案 · 同墓井"
+    },
+    "visit-sq": {
+      "url": "https://www.clevelandart.org/art/1930.735",
+      "label": "墓址与浮雕流散"
+    },
+    "visit-pi": {
+      "url": "https://emuseum.mfah.org/objects/49937/companion-statue",
+      "label": "安赫哈皮像"
+    },
+    "visit-am": {
+      "url": "https://emuseum.mfah.org/objects/90009/ibis",
+      "label": "馆藏档案"
+    },
+    "visit-s5": {
+      "url": "https://emuseum.mfah.org/objects/51813/visit",
+      "label": "馆藏档案"
+    },
+    "visit-s4": {
+      "url": "https://emuseum.mfah.org/objects/80896/falconform-coffin-with-grain-mummy",
+      "label": "馆藏档案"
+    },
+    "visit-r": {
+      "url": "https://www.slam.org/collection/objects/3004/",
+      "label": "馆藏档案"
+    },
+    "visit-t": {
+      "url": "https://www.slam.org/collection/objects/48420/",
+      "label": "馆藏档案"
+    },
+    "visit-ka": {
+      "url": "https://www.christies.com/presscenter/pdf/12122005/12122005b.pdf",
+      "label": "佳士得成交记录"
+    },
+    "visit-ob": {
+      "url": "https://www.metmuseum.org/art/collection/search/544080",
+      "label": "馆藏档案"
     }
   },
   "gallery": {
     "intro": "从木棺一侧画着的双眼，到薄木板上女孩的目光，相隔近两千年。",
     "picks": [
-      "E12",
       "E21",
-      "E07",
-      "E16",
-      "E48",
-      "E43",
-      "E36",
-      "E37",
-      "E09",
-      "E23",
-      "E54",
       "E18",
+      "E12",
+      "E16",
+      "E07",
+      "E37",
+      "E36",
+      "E23",
       "E17",
-      "E46",
-      "E30",
-      "E13",
-      "E24",
       "E05",
+      "E43",
+      "E09",
       "E22",
-      "E19"
+      "E29",
+      "E30",
+      "E25",
+      "E54",
+      "E13",
+      "E46",
+      "E19",
+      "E48",
+      "E24"
     ],
     "short_titles": {
       "E23": "彩绘棺盖与棺底"

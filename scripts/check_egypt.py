@@ -52,6 +52,9 @@ for w in works:
   assert pid in photos,(w['id'],pid)
   used.add(pid)
 additional=load('collection')
+all_mid=mid | {m['id'] for m in load('other_museums')}
+assert all_mid=={w['museum_id'] for w in works+additional}
+assert all(w['start']<=w['end'] for w in additional)
 all_works=works+additional
 assert len(all_works)==len({w['id'] for w in all_works})
 for w in all_works:
@@ -59,14 +62,14 @@ for w in all_works:
   assert pid in photos
   used.add(pid)
  for key in w.get('refs',[]):assert key in editorial['sources']
-assert all(p in used for p in photos if p.startswith('h'))
+assert all(p in used for p in photos if p.startswith(('h','n')))
 for pid,p in photos.items():
  assert p['width']>0 and p['height']>0
  assert p['variants'] and len({x['width'] for x in p['variants']})==len(p['variants'])
  for v in p['variants']:
   assert v['width']<=p['width']
   assert v['url'].endswith(f"-{v['width']}.webp") or re.search(r"/images/slam-2026/[0-9]+-[0-9a-f]{12}\.webp$",v["url"])
-  assert v['url'].startswith(tuple('https://images.mertonmuseum.com/museum-notes/ancient-egypt/'+prefix for prefix in ('coffins/', 'images/mfah/', 'images/hmns/', 'images/slam-2026/')))
+  assert v['url'].startswith(tuple('https://images.mertonmuseum.com/museum-notes/ancient-egypt/'+prefix for prefix in ('coffins/', 'images/mfah/', 'images/hmns/', 'images/visits/', 'images/slam-2026/')))
  assert p['original_url'].endswith('.jpg') or p['original_url']==p['variants'][-1]['url']
  if p['kind']=='detail':assert p['source_photo'] in used
 gallery=editorial['gallery']
@@ -105,6 +108,17 @@ def soup(path):
  return cache[path]
 parent=soup(TOPIC.parent/'index.html')
 assert {x['id'] for x in parent.select('details[data-search]')}=={w['id'] for w in all_works if w['period']!='comparison'}
+catalogue={w['id'] for w in all_works if w['period']!='comparison'}
+assert set(parent.find('all')['data-full'].split())==catalogue
+groups=Counter()
+for tab in parent.select('button[data-picks]'):
+ chosen=tab['data-picks'].split()
+ full=tab['data-full'].split()
+ assert set(chosen)<=set(full)<=catalogue
+ assert len(chosen)==len(set(chosen))
+ if tab['id']!='highlights':groups.update(full)
+assert groups==Counter(catalogue)
+assert {i for tab in parent.select('button[data-about]') for i in tab.get('data-full','').split()}==catalogue
 links=0
 for path in pages:
  s=soup(path)
@@ -138,4 +152,4 @@ for path in [TOPIC/'index.html',TOPIC/'atlas/index.html']:
   assert any(a.find_parent('summary') is not None and a['data-photo']==cover for a in pictures),wid
   for pid in [w['main']]+w['extras']:
    assert any(a['data-photo']==pid and a.find_parent('summary') is None and a.find_parent('details') is doc.find(wid) for a in pictures),(wid,pid)
-print(f'PASS: {len(works)} records, {len(used)} source photos, {len(museums)} museums, {len(pages)} pages, {links} local links; source/photo ownership and inline photography.')
+print(f'PASS: {len(all_works)} records including comparisons, {len(used)} source photos, {len(all_mid)} museums, {len(pages)} pages, {links} local links; source/photo ownership and inline photography.')

@@ -9,7 +9,7 @@ from build_egypt_guides import build_guides, guide_nav
 ROOT=Path(__file__).resolve().parents[1];BASE=ROOT/'museum-notes/ancient-egypt';TOPIC=BASE/'coffins';URL='/museum-notes/ancient-egypt/coffins/'
 def build():
  load=lambda n:json.loads((TOPIC/'data'/f'{n}.json').read_text())
- works=load('works');W={w['id']:w for w in works};photos=load('photos');ed=load('editorial');museums=load('museums');M={m['id']:m for m in museums};counts=Counter(w['museum_id'] for w in works)
+ works=load('works');W={w['id']:w for w in works};photos=load('photos');ed=load('editorial');museums=load('museums');all_museums=museums+load('other_museums');M={m['id']:m for m in all_museums};counts=Counter(w['museum_id'] for w in works)
  def ref(keys):
   return '<span class="eg-refs">'+ ' · '.join(f'<a href="{e(ed["sources"][k]["url"])}" target="_blank" rel="noopener">{e(ed["sources"][k]["label"])} ↗</a>' for k in keys if k in ed['sources'])+'</span>' if keys else ''
  def image(pid,hero=False,small=False):
@@ -25,11 +25,12 @@ def build():
  gallery=ed['gallery']
  knowledge=load('knowledge')
  titles={x['id']:x['title'] for x in knowledge['types']+knowledge['sites']}
- def object_card(w,home=False,hero=False):
+ def object_card(w,home=False,hero=False,related=()):
   wid=w['id'];m=M[w['museum_id']]
   cover=gallery['covers'].get(wid,w['main'])
   pictures=list(dict.fromkeys([cover,w['main']]+w['extras']))
   search=' '.join([wid,w['title'],w['english'],w['date'],w['origin'],w['accession'],w['material'],w['owner'],m['name'],m['english'],m['city'],w['text'],w['type'],'MFAH' if m['id']=='mfah' else m['id']])
+  if related:search+=' '+w['note']
   kind='地中海对照 · 西顿' if wid=='E02' else w['type']
   # A photograph opens the viewer. The rest of the summary opens the record.
   thumb=f'<a href="{photos[cover]["original_url"]}" data-photo="{cover}" data-caption="{e(photos[cover]["caption"])} · Merton现场摄影" aria-label="放大{e(w["title"])}">{image(cover,hero,small=True)}</a>'
@@ -64,12 +65,14 @@ def build():
   links.extend(('sites/#'+x['id'],titles[x['id']]) for x in w['site_links'])
   if home:links.append(('atlas/#'+wid,'在棺椁图录中看'))
   html+='<nav class="eg-related" aria-label="相关条目">'+''.join(f'<a href="{URL}{path}">{e(title)} ↗</a>' for path,title in links)+'</nav>'
+  if related:
+   html+='<nav class="eg-related" aria-label="对照欣赏">对照看　'+' · '.join(f'<a href="#{key}">{e(text)}</a>' for key,text in related)+'</nav>'
   return html+'</div></details>'
  def page(title,body,canonical,og='3880'):
   learning=guide_nav(URL) if canonical.split('/')[-2] in {'types','guide','sites','beliefs','research'} else ''
 
   root=canonical=='/museum-notes/ancient-egypt/'
-  meta='从古王国的墓室浮雕、祭司木碑与彩绘棺椁，到罗马时期的葬礼肖像。' if root else '通过亲见的古埃及葬具，理解身体、名字与通往来世的图像。'
+  meta='从古王国的书吏与墓室浮雕，到新王国的王像、彩绘棺椁与罗马时期的神庙。' if root else '通过亲见的古埃及葬具，理解身体、名字与通往来世的图像。'
   assets='<link rel="stylesheet" href="collection.css"><script defer src="collection.js"></script>' if root else ''
   links='<a href="#highlights">精选</a><a href="#timeline">时间线</a><a href="#all">总图录</a><a href="coffins/">棺椁专题</a>' if root else f'<a href="/museum-notes/ancient-egypt/">古埃及艺术</a><a href="{URL}">棺椁精选</a><a href="{URL}atlas/">完整图录</a><a href="{URL}#chapters">专题细读</a>'
   return f'''<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>{e(title)} · 博物馆札记 | Merton</title><meta name="description" content="{meta}"><link rel="canonical" href="https://qm2.github.io{canonical}"><meta property="og:title" content="{e(title)}"><meta property="og:image" content="{photos[og]['variants'][-1]['url']}"><link rel="stylesheet" href="/museum-notes/museum.css"><link rel="stylesheet" href="/museum-notes/caravaggio/caravaggio.css"><link rel="stylesheet" href="{URL}egypt.css"><script src="/museum-notes/caravaggio/caravaggio.js" defer></script><script src="{URL}egypt.js" defer></script>{assets}</head><body class="eg-page" id="top"><a class="skip-link" href="#main">跳至正文</a><header class="site-header"><a class="signature" href="/museum-notes/">Merton</a><nav aria-label="古埃及艺术导览">{links}</nav></header><main class="wrap" id="main">{learning}{body}</main><footer class="site-footer wrap"><a href="/museum-notes/">← 博物馆札记</a><span>现场摄影与札记 / Merton</span><a href="#top">回到顶部 ↑</a></footer>{LIGHTBOX}</body></html>'''
@@ -92,8 +95,8 @@ def build():
  def source_notes():
   return '<details class="eg-note" id="sources"><summary>资料与照片</summary><p>Merton 摄于各馆。年代参照展签与馆藏档案，分歧见各件说明。</p><p>历史背景主要参考大都会《古埃及艺术》教育读本相关段落、中王国专题与UCL年代框架；分期边界随研究体系略有差异，作品自身年代仍依逐件记录。</p>'+ref(['belief','middle','chronology'])+'<p>Meret-it-es保护研究：Garland、Bernstein与Rogers，2015，102—113页。</p></details>'
  all_works=works+load('collection')
- parent=collection(all_works,gallery['picks'],museums,object_card,ref)
- write('','古埃及艺术',parent,'h5657')
+ parent=collection(all_works,gallery['picks'],all_museums,object_card,ref)
+ write('','古埃及艺术',parent,'n5795')
  # The same records power both the selection and the complete catalogue.
  body=heading('永恒的居所',e(gallery['intro']),'古埃及棺椁艺术 &nbsp; / &nbsp; HOUSES OF ETERNITY')
  picks=gallery['picks']
@@ -160,12 +163,12 @@ def build():
  body+=''.join(object_card(w) for w in sorted(works,key=lambda w:(w['period']=='comparison',w['start'])))
  body+='</div></section>'+source_notes();write('coffins/atlas','所见图录与地图｜永恒的居所',body)
  home=ROOT/'museum-notes/index.html';s=home.read_text();pattern=r'<!-- ancient-egypt-entry -->.*?<!-- /ancient-egypt-entry -->'
- entry=f'''<!-- ancient-egypt-entry --><a class="issue-link" href="ancient-egypt/"><img src="{photos['3880']['variants'][0]['url']}" width="{photos['3880']['width']}" height="{photos['3880']['height']}" loading="lazy" style="object-fit:contain" alt="Meret-it-es金色面容的内棺，纳尔逊美术馆，Merton摄"><div><p class="eyebrow">ANCIENT EGYPTIAN ART</p><h2>古埃及艺术</h2><p>从墓室墙上的一场狩猎，到彩绘木棺里的一轮朝阳。</p><p class="issue-meta">{sum(w["period"]!="comparison" for w in all_works)} 件（组） · {len(museums)} 家博物馆<br>精选 / 门类 / 历史时间线</p><span class="text-link">进入古埃及艺术 →</span></div></a><!-- /ancient-egypt-entry -->'''
+ entry=f'''<!-- ancient-egypt-entry --><a class="issue-link" href="ancient-egypt/"><img src="{photos['3880']['variants'][0]['url']}" width="{photos['3880']['width']}" height="{photos['3880']['height']}" loading="lazy" style="object-fit:contain" alt="Meret-it-es金色面容的内棺，纳尔逊美术馆，Merton摄"><div><p class="eyebrow">ANCIENT EGYPTIAN ART</p><h2>古埃及艺术</h2><p>从墓室墙上的一场狩猎，到彩绘木棺里的一轮朝阳。</p><p class="issue-meta">{sum(w["period"]!="comparison" for w in all_works)} 件（组） · {len(all_museums)} 家博物馆<br>精选 / 门类 / 历史时间线</p><span class="text-link">进入古埃及艺术 →</span></div></a><!-- /ancient-egypt-entry -->'''
  anchor='</section>\n<section class="future-collections"'
  if re.search(pattern,s,re.S):s=re.sub(pattern,lambda _:entry,s,count=1,flags=re.S)
  else:
   assert anchor in s
   s=s.replace(anchor,entry+anchor,1)
  home.write_text(s)
- print(f'Egypt: {len(all_works)} records, {len(museums)} museums, 7 readings; 15 pages and homepage entry built.')
+ print(f'Egypt: {len(all_works)} records including comparisons, {len(all_museums)} museums, 7 readings; 15 pages and homepage entry built.')
 if __name__=='__main__':build()
