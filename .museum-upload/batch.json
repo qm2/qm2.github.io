@@ -1,37 +1,26 @@
 {
   "mode": "publish",
-  "batch_id": "f726df96847f4f17a3d045a96b094663",
+  "batch_id": "846a121250fb4bde87bd9e79cb33e554",
   "images": [
     {
-      "key": "museum-notes/ancient-egypt/images/meret/3880-clean-400.webp",
-      "size": 63726,
-      "sha256": "c51f32d0992e73ab04baa1c5ee7b688729aeab7deade47a5221df6917c3bf219",
+      "key": "museum-notes/ancient-egypt/images/hmns/h5657-corrected-400.webp",
+      "size": 47654,
+      "sha256": "b00e61dd4c6501011466d6295e5c3a0f03fe3d8ab908eb41ef50b4650e00da8e",
       "content_type": "image/webp"
     },
     {
-      "key": "museum-notes/ancient-egypt/images/meret/3880-clean-896.webp",
-      "size": 1157300,
-      "sha256": "ae6362838a4fd1873a19a9c58716fc3c5767f3d8c3dacbbe300ba1c3b7164a8e",
-      "content_type": "image/webp"
-    },
-    {
-      "key": "museum-notes/ancient-egypt/images/meret/3880-clean-full.webp",
-      "size": 1229032,
-      "sha256": "9a9b609729d2839acc4dc2cb1b8af900986a2a9798c4f9f79aeb3d9c98703da4",
+      "key": "museum-notes/ancient-egypt/images/hmns/h5657-corrected-1280.webp",
+      "size": 1409566,
+      "sha256": "a2b7259c97605e797825ad4affa96c7b6a60a588ac191de0266881e8c09c2c36",
       "content_type": "image/webp"
     }
   ],
   "format": "packed-v1",
   "packs": [
     {
-      "size": 1221026,
-      "sha256": "0ba9c85b750faed2d0f710aa237aa14d48308548504d71be2e5bb92d281766ed",
-      "blob": "50e19d9943727b19e247e0f133f4187700c6e2dd"
-    },
-    {
-      "size": 1229032,
-      "sha256": "9a9b609729d2839acc4dc2cb1b8af900986a2a9798c4f9f79aeb3d9c98703da4",
-      "blob": "d76a3a0fb7a6d463d102dd1e17b60adeeef6dd17"
+      "size": 1457220,
+      "sha256": "05e2b4848329dcdb350cff3f39ad688a86240ca2e98c1e644110b9292850d855",
+      "blob": "8e05744a9adeba408d12bcb8c04e980c81695c6c"
     }
   ]
 }
