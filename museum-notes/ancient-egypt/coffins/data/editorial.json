@@ -1660,6 +1660,70 @@
     "kar-sekhmet": {
       "label": "梵蒂冈博物馆 · 塞赫迈特",
       "url": "https://www.museivaticani.va/content/museivaticani/en/collezioni/musei/museo-gregoriano-egizio/terrazza-del-nicchione/statue-della-dea-leonessa-sekhmet.html"
+    },
+    "r19-louvre": {
+      "label": "卢浮宫 · 裙上祝词与手势（第15—17页）",
+      "url": "https://api-www.louvre.fr/sites/default/files/2025-11/Dossier_pedagogique_Louvre%20en%20classe.pdf#page=15"
+    },
+    "r19-beads": {
+      "label": "大都会 · 祭仪项链实物",
+      "url": "https://www.metmuseum.org/art/collection/search/544509"
+    },
+    "r19-names": {
+      "label": "Peter J. Brand · 王名的写法（第31页，PDF 244 MB）",
+      "url": "https://mc.dlib.nyu.edu/files/books/brill_awdl000053/brill_awdl000053_hi.pdf#page=77"
+    },
+    "r19-vr": {
+      "label": "三维参观塞提一世墓",
+      "url": "https://www.highres.factum-arte.org/SETI_VR/index.html"
+    },
+    "r19-kv": {
+      "label": "埃及文物部 · KV17",
+      "url": "https://egymonuments.gov.eg/en/monuments/tomb-of-sety-i-kv17/"
+    },
+    "r19-pair": {
+      "label": "巴黎与佛罗伦萨门壁对照图",
+      "url": "https://www.factum-arte.com/resources/images/slider/slider_1819_22738_d.jpg"
+    },
+    "r19-factum": {
+      "label": "Factum Foundation · 王墓记录与保护",
+      "url": "https://factumfoundation.org/our-projects/digitisation/the-theban-necropolis-preservation-initiative/the-tomb-of-seti-i/"
+    },
+    "r19-paper": {
+      "label": "Coppola 等 · 2017年论文（图3、4）",
+      "url": "https://isprs-archives.copernicus.org/articles/XLII-5-W1/127/2017/isprs-archives-XLII-5-W1-127-2017.pdf#page=3"
+    },
+    "r19-soane": {
+      "label": "约翰·索恩爵士博物馆 · 石棺",
+      "url": "https://www.soane.org/sarcophagus-seti-i"
+    },
+    "r19-party": {
+      "label": "1825年的三场夜宴",
+      "url": "https://www.soane.org/features/discovering-setis-sarcophagus-200-years"
+    },
+    "r19-mummy": {
+      "label": "埃及国家文明博物馆 · 塞提一世木乃伊",
+      "url": "https://nmec.gov.eg/mummies-hall/seti-i/"
+    },
+    "r19-cache": {
+      "label": "埃及文物部 · 王室木乃伊藏穴",
+      "url": "https://egymonuments.gov.eg/en/events/the-117-anniversary-of-the-opening-of-the-egyptian-museum"
+    },
+    "r19-art": {
+      "label": "孟菲斯大学 · 塞提一世的浮雕",
+      "url": "https://www.memphis.edu/hypostyle/tour_hall/interior_scenes.php"
+    },
+    "r19-expo": {
+      "label": "卢浮宫 · 2027年展览预告",
+      "url": "https://presse.louvre.fr/expositions-temporaires-2027/?lang=fr#:~:text=REVOIR%20SETHI"
+    },
+    "r19-blue": {
+      "label": "图10 · 腰带上消失的蓝色花纹",
+      "url": "https://isprs-archives.copernicus.org/articles/XLII-5-W1/127/2017/isprs-archives-XLII-5-W1-127-2017.pdf#page=7"
+    },
+    "r19-record": {
+      "label": "卢浮宫 · 高清图与入藏记录",
+      "url": "https://collections.louvre.fr/ark:/53355/cl010009693"
     }
   },
   "gallery": {
