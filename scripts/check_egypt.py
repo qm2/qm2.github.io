@@ -1,3 +1,4 @@
+import re
 """Validate generated Egyptian pages, public records and local navigation."""
 from pathlib import Path
 from urllib.parse import urlsplit, unquote
@@ -44,17 +45,28 @@ mid={m['id'] for m in museums};used=set()
 for w in works:
  assert w['museum_id'] in mid
  assert w['start']<=w['end']
- assert w['visit_date'] is None
+ if w["visit_date"] is not None:
+  from datetime import date
+  date.fromisoformat(w["visit_date"])
  for pid in [w['main']]+w['labels']+w['extras']:
   assert pid in photos,(w['id'],pid)
   used.add(pid)
+additional=load('collection')
+all_works=works+additional
+assert len(all_works)==len({w['id'] for w in all_works})
+for w in all_works:
+ for pid in [w['main']]+w['labels']+w['extras']:
+  assert pid in photos
+  used.add(pid)
+ for key in w.get('refs',[]):assert key in editorial['sources']
+assert all(p in used for p in photos if p.startswith('h'))
 for pid,p in photos.items():
  assert p['width']>0 and p['height']>0
  assert p['variants'] and len({x['width'] for x in p['variants']})==len(p['variants'])
  for v in p['variants']:
   assert v['width']<=p['width']
-  assert v['url'].endswith(f"-{v['width']}.webp")
-  assert v['url'].startswith(tuple('https://images.mertonmuseum.com/museum-notes/ancient-egypt/'+prefix for prefix in ('coffins/', 'images/mfah/')))
+  assert v['url'].endswith(f"-{v['width']}.webp") or re.search(r"/images/slam-2026/[0-9]+-[0-9a-f]{12}\.webp$",v["url"])
+  assert v['url'].startswith(tuple('https://images.mertonmuseum.com/museum-notes/ancient-egypt/'+prefix for prefix in ('coffins/', 'images/mfah/', 'images/hmns/', 'images/slam-2026/')))
  assert p['original_url'].endswith('.jpg') or p['original_url']==p['variants'][-1]['url']
  if p['kind']=='detail':assert p['source_photo'] in used
 gallery=editorial['gallery']
@@ -91,6 +103,8 @@ cache={}
 def soup(path):
  if path not in cache:cache[path]=Document(path.read_text())
  return cache[path]
+parent=soup(TOPIC.parent/'index.html')
+assert {x['id'] for x in parent.select('details[data-search]')}=={w['id'] for w in all_works if w['period']!='comparison'}
 links=0
 for path in pages:
  s=soup(path)

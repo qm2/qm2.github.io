@@ -882,9 +882,10 @@
         },
         {
           "kind": "p",
-          "text": "休斯顿Neskhons的展示又提供另一种提醒：身体、外壳和棺不一定原来相配。先看各层怎样相接，再读展签说明，能把今天的博物馆组合与古代葬礼关系分别理解。",
+          "text": "Neskhons 的棺上写着一位男性祭司的名字，胸前心脏圣甲虫上却刻着女歌者 Akhbitet 的名字。两人的关系至今不明。",
           "refs": [
-            "E12"
+            "E12",
+            "holden"
           ]
         },
         {
@@ -929,7 +930,7 @@
       "url": "https://collections.carlos.emory.edu/objects/2379/mummy-with-cartonnage-trappings"
     },
     "E12": {
-      "label": "Neskhons 相关葬具与木乃伊陈列｜馆方档案",
+      "label": "休斯顿自然科学博物馆 · 生与死",
       "url": "https://artsandculture.google.com/story/life-and-death-in-ancient-egypt-houston-museum-of-natural-science/6QXhVfJczIRILg?hl=en"
     },
     "E15": {
@@ -1131,22 +1132,86 @@
     "E34": {
       "label": "休斯顿美术馆馆藏记录",
       "url": "https://emuseum.mfah.org/objects/96958/mummy-mask-of-a-young-woman"
+    },
+    "dress": {
+      "label": "Spizzichino · 古埃及珠网研究，图 5",
+      "url": "https://more.bham.ac.uk/birminghamegyptology/wp-content/uploads/sites/54/2022/09/Spizzichino-Debora-Biography-in-Ancient-Egypt-Bead-Nets-Revised.-Final-version.pdf#page=11"
+    },
+    "water": {
+      "label": "大都会 · 同类驱邪碑",
+      "url": "https://www.metmuseum.org/art/collection/search/545766"
+    },
+    "qar": {
+      "label": "波士顿美术馆 ·《金字塔时代的埃及》图录 46",
+      "url": "https://gizamedia.rc.fas.harvard.edu/images/MFA-images/Giza/GizaImage/full/library/egypt_age_of_pyramids.pdf#page=113"
+    },
+    "sat": {
+      "label": "莱比锡科学院 · Satmeket 内棺铭文",
+      "url": "https://sae.saw-leipzig.de/en/documents/inner-coffin-of-satmeket-b7bo"
+    },
+    "lion": {
+      "label": "大都会 · 同类猎狮圣甲虫",
+      "url": "https://www.metmuseum.org/art/collection/search/547781"
+    },
+    "decree": {
+      "label": "波士顿美术馆 · 敕令释文与发掘文献",
+      "url": "https://gizamedia.rc.fas.harvard.edu/images/MFA-images/Giza/GizaImage/full/library/egypt_age_of_pyramids.pdf#page=77"
+    },
+    "takh": {
+      "label": "大都会艺术博物馆 · 86.1.43",
+      "url": "https://www.metmuseum.org/art/collection/search/558386"
+    },
+    "holden": {
+      "label": "佳士得 · 棺铭、心脏圣甲虫与递藏",
+      "url": "https://www.christies.com/en/lot/lot-4821484"
+    },
+    "hork": {
+      "label": "佳士得 · 双面碑与沃居埃家族旧藏",
+      "url": "https://www.christies.com/en/lot/lot-5609492"
+    },
+    "ankh": {
+      "label": "霍尔特 · 木乃伊体内的木支架",
+      "url": "https://blog.oup.com/2024/07/diary-of-a-dead-man/"
+    },
+    "book": {
+      "label": "牛津大学出版社 · A Mystery from the Mummy-Pits",
+      "url": "https://academic.oup.com/book/55236"
+    },
+    "E36": {
+      "label": "肯珀美术馆 · WU 2292",
+      "url": "https://www.kemperartmuseum.wustl.edu/collection/search-results/wu-2292-unknown-egyptian-coffin-and-mummy-of-henut-wedjebu-13911350-bc"
+    },
+    "E37": {
+      "label": "圣路易斯美术馆 · 面具与递藏记录",
+      "url": "https://www.slam.org/collection/objects/29655/"
+    },
+    "sat_panel": {
+      "label": "休斯顿自然科学博物馆 · 棺板",
+      "url": "https://artsandculture.google.com/asset/coffin-panel-of-satmeket/iAH0Rq7iCDY2Zg"
     }
   },
   "gallery": {
     "intro": "从木棺一侧画着的双眼，到薄木板上女孩的目光，相隔近两千年。",
     "picks": [
+      "E12",
       "E21",
-      "E23",
+      "E07",
+      "E16",
+      "E48",
+      "E43",
+      "E36",
       "E37",
-      "E29",
-      "E06",
-      "E30",
+      "E09",
+      "E23",
+      "E54",
+      "E18",
       "E17",
-      "E31",
-      "E34",
+      "E46",
+      "E30",
+      "E13",
+      "E24",
+      "E05",
       "E22",
-      "E33",
       "E19"
     ],
     "short_titles": {
@@ -1177,7 +1242,15 @@
           "E13",
           "E36",
           "E38",
-          "E41"
+          "E41",
+          "E42",
+          "E43",
+          "E44",
+          "E48",
+          "E49",
+          "E52",
+          "E55",
+          "E56"
         ]
       },
       {
@@ -1186,7 +1259,11 @@
         "works": [
           "E17",
           "E11",
-          "E02"
+          "E02",
+          "E45",
+          "E46",
+          "E47",
+          "E50"
         ]
       },
       {
@@ -1202,7 +1279,10 @@
           "E34",
           "E10",
           "E37",
-          "E40"
+          "E40",
+          "E51",
+          "E53",
+          "E54"
         ]
       },
       {
