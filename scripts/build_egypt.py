@@ -32,12 +32,28 @@ def build():
  gallery=ed['gallery']
  knowledge=load('knowledge')
  titles={x['id']:x['title'] for x in knowledge['types']+knowledge['sites']}
+ def study(w):
+  if not w.get('study'):return ''
+  html='<div class="eg-study-text">'
+  for part in w['study']:
+   html+='<section><h3>'+e(part['title'])+'</h3>'
+   html+=''.join('<p>'+e(p)+'</p>' for p in part['paragraphs'])
+   html+=ref(part['refs'])+'</section>'
+  html+='</div>'
+  if w.get('comparisons'):
+   html+='<section class="eg-study-compare"><h3>对照欣赏</h3><ul>'
+   for item in w['comparisons']:
+    html+='<li>'+ref(item['refs'])+'<p>'+e(item['text'])+'</p></li>'
+   html+='</ul></section>'
+  return html
  def object_card(w,home=False,hero=False,related=()):
   wid=w['id'];m=M[w['museum_id']]
   cover=gallery['covers'].get(wid,w['main'])
   pictures=list(dict.fromkeys([cover,w['main']]+w['extras']))
   search=' '.join([wid,w['title'],w['english'],w['date'],w['origin'],w['accession'],w['material'],w['owner'],m['name'],m['english'],m['city'],w['text'],w['type'],'MFAH' if m['id']=='mfah' else m['id']])
   search+=' '+' '.join([w['note'],*w.get('paragraphs',[])])
+  for part in w.get('study',[]):
+   search+=' '+' '.join([part['title'],*part['paragraphs']])
   search+=' '+aliases(search)+' '+institutions.get(w['owner'],'')+' '+institutions[m['name']]
   kind='地中海对照 · 西顿' if wid=='E02' else w['type']
   # A photograph opens the viewer. The rest of the summary opens the record.
@@ -57,7 +73,7 @@ def build():
   html+=f'<div class="eg-object-body"><div class="eg-overview">{primary}<div><p>{e(w["text"])}</p><dl>'
   owner=w['owner']
   if owner in institutions:owner+=f'（{institutions[owner]}）'
-  fields=[('形制',kind),('材料',w['material']),('收藏或出借',owner)]
+  fields=[('形制',kind),('材料',w['material']),('尺寸',w.get('dimensions')),('收藏或出借',owner)]
   if w['owner']!=m['name'] and institutions.get(w['owner'])!=institutions[m['name']]:
    fields.append(('观看地点',m['name']+'（'+institutions[m['name']]+'），'+m['city']))
   fields.extend([('编号',w['accession']),('地点',w['origin'])])
@@ -66,7 +82,7 @@ def build():
   html+=''.join('<p>'+e(para)+'</p>' for para in w.get('paragraphs',[]))
   html+=ref([wid]+w.get('refs',[])+(['nesykhonsu'] if wid=='E23' else []))
   if not w['source']:html+='<p class="eg-small">资料据现场展签。</p>'
-  html+='</div></div>'
+  html+='</div></div>'+study(w)
   more=pictures[1:]
   if more:
    html+='<div class="eg-object-photos">'+''.join(photo(pid) for pid in more)+'</div>'

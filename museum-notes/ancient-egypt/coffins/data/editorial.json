@@ -1496,6 +1496,58 @@
     "zh-symbols": {
       "label": "世界历史百科全书 · 古埃及象征符号",
       "url": "https://www.worldhistory.org/trans/zh/2-10r11/"
+    },
+    "scribe-eyes": {
+      "label": "法国博物馆研究与修复中心 · 眼部检测报告与现场照（PDF）",
+      "url": "https://c2rmf.fr/sites/c2rmf/files/documents/001_146_JOURNEE%20DES%2020%20ANS%20OK%206juill22%20flipbook.pdf#page=35"
+    },
+    "scribe-detail": {
+      "label": "卢浮宫 · 镶眼工艺与身份研究",
+      "url": "https://mini-site.louvre.fr/trimestriel/2021/Dossier_images_Louvre/19/"
+    },
+    "scribe-rank": {
+      "label": "卢浮宫 · 书吏与王室",
+      "url": "https://mini-site.louvre.fr/trimestriel/2021/Dossier_images_Louvre/20/"
+    },
+    "scribe-history": {
+      "label": "卢浮宫 · 2022 年借展说明",
+      "url": "https://presse.louvre.fr/pret-exceptionnel-du-scribe-accroupi-chef-doeuvre-iconique-du-musee-du-louvre-au-musee-du-louvre-lens-2/?lang=fr"
+    },
+    "scribe-image": {
+      "label": "1854 年老照片 · Théodule Devéria",
+      "url": "https://collections.louvre.fr/ark:/53355/cl010450082"
+    },
+    "scribe-paper": {
+      "label": "Jean Capart · The Name of the Scribe of the Louvre（1921 年论文全文，PDF）",
+      "url": "https://tpsalomonreinach.mom.fr/files/original/90a747f7a9e51677a97e383d96b01d61993d6605.pdf"
+    },
+    "scribe-kai": {
+      "label": "Kai 坐像 · A 106",
+      "url": "https://collections.louvre.fr/en/ark:/53355/cl010010057"
+    },
+    "scribe-pehernefer": {
+      "label": "Pehernefer 坐像 · A 107",
+      "url": "https://collections.louvre.fr/en/ark:/53355/cl010010060"
+    },
+    "scribe-setka": {
+      "label": "卢浮宫 · 王子 Setka 书吏像",
+      "url": "https://collections.louvre.fr/en/ark:/53355/cl010009686"
+    },
+    "scribe-cairo": {
+      "label": "开罗埃及博物馆 · 无名书吏像 CG 36",
+      "url": "https://egyptianmuseumcairo.eg/artefacts/scribe-statue-cg-36/"
+    },
+    "scribe-nikare": {
+      "label": "大都会 · Nikare 书吏像",
+      "url": "https://www.metmuseum.org/art/collection/search/543900"
+    },
+    "scribe-family": {
+      "label": "Nikare 与妻女合像",
+      "url": "https://www.metmuseum.org/art/collection/search/543901"
+    },
+    "scribe-horemheb": {
+      "label": "大都会 · 哈伦海布书吏像",
+      "url": "https://www.metmuseum.org/art/collection/search/544692"
     }
   },
   "gallery": {

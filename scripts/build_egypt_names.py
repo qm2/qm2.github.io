@@ -59,6 +59,10 @@ def prepare(works,ed,knowledge):
         w['date']=dated(w['date'])
         if 'paragraphs' in w:
             w['paragraphs']=[bilingual(p,seen) for p in w['paragraphs']]
+        for part in w.get('study',[]):
+            part['paragraphs']=[bilingual(p,seen) for p in part['paragraphs']]
+        for item in w.get('comparisons',[]):
+            item['text']=bilingual(item['text'],seen)
     for chapter in ed['chapters']:
         annotate_fields(chapter,('intro','after'),set())
     for story in ed['readings']:
