@@ -51,8 +51,40 @@
     display();
     save();
   }
+  const atlas=get('map'), sites=get('river-select');
+  const sitePanels=[...atlas.querySelectorAll('.river-reading section')];
+  const pins=[...atlas.querySelectorAll('.river-points a')];
+  function showSite(key) {
+    const selected=get(key);
+    for (const pane of sitePanels) pane.hidden=pane!==selected;
+    for (const pin of pins) {
+      if (pin.getAttribute('href')==='#'+key) pin.setAttribute('aria-current','location');
+      else pin.removeAttribute('aria-current');
+    }
+    sites.value=key;
+    atlas.querySelector('.river-reading').scrollTop=0;
+    for (const link of selected.querySelectorAll('.river-links a')) {
+      if (link.querySelector('img')) continue;
+      const cover=get(link.hash.slice(1)).querySelector('.eg-cover img').cloneNode();
+      cover.alt='';
+      cover.onerror=()=>{ cover.style.visibility='hidden'; };
+      cover.sizes='56px';
+      cover.loading='lazy';
+      link.prepend(cover);
+    }
+  }
+  sites.onchange=()=>{ location.hash=sites.value; };
+  showSite('site-saqqara');
   function restore() {
     const id=location.hash.slice(1), p=new URLSearchParams(location.search);
+    if (id==='map' || sitePanels.some(s=>s.id===id)) {
+      if (id!=='map') showSite(id);
+      atlas.open=true;
+      if (id!=='map' && window.matchMedia('(min-width:851px)').matches) {
+        requestAnimationFrame(()=>atlas.scrollIntoView({block:'start',behavior:'instant'}));
+      }
+      if (active) return;
+    }
     if ((id==='browse'||id==='top') && active) return;
     active = tabs.find(b=>b.id===id) || get('highlights');
     if (cards.some(c=>c.id===id)) {

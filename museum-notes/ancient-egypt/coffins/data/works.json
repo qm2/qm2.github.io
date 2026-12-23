@@ -1638,7 +1638,7 @@
     "type": "木棺",
     "accession": "WU 2292",
     "material": "木材、沥青、金",
-    "origin": "底比斯帝王谷 Hatiay 墓",
+    "origin": "底比斯西岸，Hatiay 墓",
     "main": "4788",
     "labels": [
       "4794"
@@ -1649,7 +1649,8 @@
       "4793"
     ],
     "text": "黑色棺身与金色条带形成鲜明对比，铭文记录墓主人为阿蒙神歌者。",
-    "note": "Charles Parsons 于 1896 年捐赠。肯珀美术馆的图录定为约公元前1391至前1350年。",
+    "refs": ["hatiay-site"],
+    "note": "圣路易斯的展签把墓址写作帝王谷。底比斯私人墓葬研究记载，1896 年发掘的这座墓在 Sheikh Abd el-Qurna 山脚。Charles Parsons 于同年捐赠。肯珀美术馆的图录定为约公元前1391至前1350年。",
     "source": "https://www.kemperartmuseum.wustl.edu/collection/search-results/wu-2292-unknown-egyptian-coffin-and-mummy-of-henut-wedjebu-13911350-bc",
     "sensitive": true,
     "publication_mode": "main_or_supplement",

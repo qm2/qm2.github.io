@@ -1,5 +1,6 @@
 """The chronological index and selections share the coffin catalogue records."""
 from html import escape
+from build_egypt_map import site_map
 from build_egypt_names import bilingual, ERAS, glossary
 from collections import OrderedDict
 
@@ -73,6 +74,8 @@ def collection(records, coffin_picks, museums, object_card, ref):
             dates+=f'<button type="button" id="{key}" data-full="{" ".join(eras[key])}" data-about="{escape(bilingual(description))}">{date}</button>'
         else:
             dates+=f'<button type="button" id="{key}" data-about="{escape(bilingual(description))}">{date}</button>'
+    period_names = {k: name for k,name,*_ in PERIODS}
+    period_names.update({'transition':'托勒密至罗马时期','late-ptolemaic':'晚期至托勒密时期'})
     mus=''.join(f'<option value="{m["id"]}">{m["name"]}</option>' for m in museums if any(w["museum_id"]==m["id"] for w in records))
     order=HIGHLIGHTS+[i for i in ids if i not in HIGHLIGHTS]
     related = {i:[] for i in ids}
@@ -86,12 +89,13 @@ def collection(records, coffin_picks, museums, object_card, ref):
 <div><p>每当我被眼前的烦恼困住，就喜欢到埃及展厅走走。把时间拉长到五千年，今天觉得过不去的事，忽然就小了许多。</p>
 <p>最让我折服的，还是古埃及人怎样想象死亡。他们相信人死后还会醒来，于是把棺椁做得这样美，连合上棺盖后再也看不见的地方，也画得一丝不苟。</p></div>
 </header>
-<section id="browse" aria-label="按门类与年代浏览" hidden>
+<section id="browse" aria-label="按门类、年代与地点浏览" hidden>
 <nav class="nile-tabs" aria-label="门类">{sections}<button type="button" id="all" data-full="{' '.join(ids)}">总图录 · {len(ids)}</button></nav>
 <details id="timeline"><summary>古埃及历史时间线 <small>前王朝至罗马时期</small></summary>
 <div class="nile-years">{dates}</div>
 <p class="nile-history" aria-live="polite">选择一个时期，沿着年代看作品。</p>
 <p class="eg-small">年代为约数。跨期作品会在相关时期重复出现。{ref(['chronology'])}</p></details>
+{site_map(works, period_names)}
 {glossary(ref)}
 <div class="nile-tools">
 <div class="nile-modes"><button id="chosen" type="button">精选</button><button id="entire" type="button">全部</button><span id="tally" aria-live="polite"></span></div>
