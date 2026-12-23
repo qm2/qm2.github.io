@@ -1552,6 +1552,62 @@
     "scribe-horemheb": {
       "label": "大都会 · 哈伦海布书吏像",
       "url": "https://www.metmuseum.org/art/collection/search/544692"
+    },
+    "he-met": {
+      "label": "大都会专题展 · 成为国王的将军",
+      "url": "https://www.metmuseum.org/exhibitions/listings/2010/haremhab"
+    },
+    "he-guide": {
+      "label": "大都会 · 图坦卡蒙的时代",
+      "url": "https://www.metmuseum.org/perspectives/tutankhamuns-world"
+    },
+    "he-lit": {
+      "label": "M. Lichtheim · Ancient Egyptian Literature II，页 100 起",
+      "url": "https://books.google.com/books?id=JUNXAAAAMAAJ&pg=PA100"
+    },
+    "he-win": {
+      "label": "H. E. Winlock · A Statue of Horemhab before his Accession（1924）",
+      "url": "https://doi.org/10.1177/030751332401000101"
+    },
+    "he-legrain": {
+      "label": "Georges Legrain · 开罗博物馆图录，1906 年，第 81–83 页",
+      "url": "https://archive.org/download/StatuesEtStatuettesDeRoisEtDeParticuliers.v.30/Statues%20et%20statuettes%20de%20rois%20et%20de%20particuliers.v.30.pdf#page=96"
+    },
+    "he-tomb": {
+      "label": "埃及旅游与文物部 · 萨卡拉将军墓",
+      "url": "https://egymonuments.gov.eg/en/monuments/tomb-of-horemheb"
+    },
+    "he-rmo": {
+      "label": "莱顿 · 萨卡拉发掘报告（2011）",
+      "url": "https://www.rmo.nl/onderzoek/publicaties/2011-palma-06-the-memphite-tomb-of-horemheb/"
+    },
+    "he-crown": {
+      "label": "Alan Gardiner · The Coronation of King Ḥaremḥab（1953）",
+      "url": "https://www.jstor.org/stable/3855308"
+    },
+    "he-law": {
+      "label": "《卡纳克敕令》研究",
+      "url": "https://www.cambridge.org/core/journals/international-review-of-social-history/article/regulating-labour-through-foreign-punishment-codification-and-sanction-at-work-in-new-kingdom-egypt/93E089E930549FFCA9BB00B1AACD1E9A"
+    },
+    "he-r": {
+      "label": "大都会 · 拉美西斯一世的继位",
+      "url": "https://www.metmuseum.org/art/collection/search/571655"
+    },
+    "he-kv-paper": {
+      "label": "王墓壁画研究 · The Advent of the Book of Gates",
+      "url": "https://static1.squarespace.com/static/5d3e4d8dc794f00001fd7577/t/5e4da927b36eba3a4e99763c/1582147881672/Geoga%2BSAK%2B47.pdf#page=7"
+    },
+    "he-l": {
+      "label": "莱顿国立古物博物馆 · 受赏图 H.III.PPPP",
+      "url": "https://www.rmo.nl/en/collection/highlights-collection/horemheb/"
+    },
+    "he-lzoom": {
+      "label": "放大看额前的眼镜蛇",
+      "url": "https://artsandculture.google.com/asset/relief-from-the-tomb-of-horemheb-unknown/dQHQPH7yokv12g?hl=en"
+    },
+    "he-t": {
+      "label": "都灵埃及博物馆 · 国王与王后双人坐像 Cat. 1379",
+      "url": "https://collezioni.museoegizio.it/en-GB/material/Cat_1379"
     }
   },
   "gallery": {

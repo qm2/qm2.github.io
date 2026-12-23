@@ -79,12 +79,17 @@
 .river-links a{display:grid;grid-template-columns:56px minmax(0,1fr) auto;align-items:center;gap:14px;border-top:1px solid var(--line);text-decoration:none;line-height:1.5;padding:8px 0;font-size:16px}
 .river-links a:hover span{text-decoration:underline;text-underline-offset:4px}
 .river-links img{width:56px;height:60px;object-fit:contain;background:var(--eg-wash)}
-#map .river-links small{max-width:8em;font-size:13px;text-align:right}
+#map .river-links small{white-space:nowrap;font-size:13px;text-align:right}
 .river-return{display:none}
 @media(max-width:850px){
  .river-layout{grid-template-columns:minmax(0,1fr);gap:24px}
  .river-reading{max-height:none;overflow:visible;padding:0}
  .river-return{display:inline-block;margin-top:18px;color:var(--accent)}
  .river-links a{gap:10px;font-size:15px}
- #map .river-links small{max-width:5em}
+}
+@media(max-width:375px){
+ .river-links a{grid-template-columns:56px minmax(0,1fr);row-gap:2px}
+ .river-links img{grid-row:1/3}
+ .river-links span{align-self:end}
+ #map .river-links small{text-align:left;align-self:start}
 }
