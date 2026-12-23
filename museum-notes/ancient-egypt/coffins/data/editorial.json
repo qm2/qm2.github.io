@@ -1724,6 +1724,94 @@
     "r19-record": {
       "label": "卢浮宫 · 高清图与入藏记录",
       "url": "https://collections.louvre.fr/ark:/53355/cl010009693"
+    },
+    "r22-north": {
+      "label": "北壁左部 · 大都会高清图",
+      "url": "https://www.metmuseum.org/art/collection/search/564890"
+    },
+    "r22-south": {
+      "label": "南壁高清图",
+      "url": "https://www.metmuseum.org/art/collection/search/551896"
+    },
+    "r22-west": {
+      "label": "西壁高清图",
+      "url": "https://www.metmuseum.org/art/collection/search/551895"
+    },
+    "r22-all": {
+      "label": "大都会 · 三面墙",
+      "url": "https://www.metmuseum.org/art/collection/search/712213"
+    },
+    "r22-line": {
+      "label": "1921年 · 北壁线描（图版 IX）",
+      "url": "https://oi-idb-static.uchicago.edu/multimedia/1200/winlock_temple_rameses_i_1932.pdf#page=38"
+    },
+    "r22-old": {
+      "label": "北壁老照片（图版 X）",
+      "url": "https://oi-idb-static.uchicago.edu/multimedia/1200/winlock_temple_rameses_i_1932.pdf#page=39"
+    },
+    "r22-king": {
+      "label": "1921年 · 北壁复原示意（图8）",
+      "url": "https://oi-idb-static.uchicago.edu/multimedia/1200/winlock_temple_rameses_i_1932.pdf#page=18"
+    },
+    "r22-southphoto": {
+      "label": "南壁行列老照片（图版 VIII）",
+      "url": "https://oi-idb-static.uchicago.edu/multimedia/1200/winlock_temple_rameses_i_1932.pdf#page=37"
+    },
+    "r22-ritual": {
+      "label": "祭祀过程",
+      "url": "https://oi-idb-static.uchicago.edu/multimedia/1200/winlock_temple_rameses_i_1932.pdf#page=21"
+    },
+    "r22-perneb": {
+      "label": "大都会 · 朋内布墓",
+      "url": "https://www.metmuseum.org/art/collection/search/543937"
+    },
+    "r22-read": {
+      "label": "Winlock · 供品与构图",
+      "url": "https://oi-idb-static.uchicago.edu/multimedia/1200/winlock_temple_rameses_i_1932.pdf#page=19"
+    },
+    "r22-found": {
+      "label": "Winlock · 发现与交易经过",
+      "url": "https://oi-idb-static.uchicago.edu/multimedia/1200/winlock_temple_rameses_i_1932.pdf#page=3"
+    },
+    "r22-care": {
+      "label": "大都会 · 西壁细节与修复",
+      "url": "https://resources.metmuseum.org/resources/metpublications/pdf/The_Art_of_Ancient_Egypt_A_Resource_for_Educators.pdf#page=106"
+    },
+    "r22-unite": {
+      "label": "大都会 · 两地统一纹样",
+      "url": "https://www.metmuseum.org/art/collection/search/545227"
+    },
+    "r22-aby": {
+      "label": "阿拜多斯 · 奥西里斯节庆",
+      "url": "https://abydos.org/osiris"
+    },
+    "r22-ka": {
+      "label": "大都会 · 祭堂铭文",
+      "url": "https://resources.metmuseum.org/resources/metpublications/pdf/The_Art_of_Ancient_Egypt_A_Resource_for_Educators.pdf#page=104"
+    },
+    "r22-brand": {
+      "label": "Peter J. Brand · 2000年研究，第178—183页（PDF 244 MB）",
+      "url": "https://mc.dlib.nyu.edu/files/books/brill_awdl000053/brill_awdl000053_hi.pdf#page=224"
+    },
+    "r22-table": {
+      "label": "1992年发现的供桌 · 第181页",
+      "url": "https://mc.dlib.nyu.edu/files/books/brill_awdl000053/brill_awdl000053_hi.pdf#page=227"
+    },
+    "r22-stele": {
+      "label": "奉献碑与建造年代 · 第182—183页",
+      "url": "https://mc.dlib.nyu.edu/files/books/brill_awdl000053/brill_awdl000053_hi.pdf#page=228"
+    },
+    "r22-start": {
+      "label": "2000年研究 · 北壁与古王国，第180页",
+      "url": "https://mc.dlib.nyu.edu/files/books/brill_awdl000053/brill_awdl000053_hi.pdf#page=226"
+    },
+    "r22-wax": {
+      "label": "1912年捐赠与早期保护",
+      "url": "https://oi-idb-static.uchicago.edu/multimedia/1200/winlock_temple_rameses_i_1932.pdf#page=4"
+    },
+    "r22-plan": {
+      "label": "1927年发掘与祭堂平面图（图6.4）",
+      "url": "https://www.academia.edu/9302956/In_the_Shadow_of_Osiris_Non_Royal_Mortuary_Landscapes_at_South_Abydos_during_the_Late_Middle_and_New_Kingdoms"
     }
   },
   "gallery": {

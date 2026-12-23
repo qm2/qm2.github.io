@@ -47,6 +47,9 @@
 .eg-study-text section,.eg-study-compare{border-top:1px solid var(--line);padding:21px 0 5px;margin-top:18px;overflow-wrap:anywhere}
 .eg-study-text h3,.eg-study-compare h3{font-size:21px;font-weight:500;margin:0 0 12px}
 .eg-study-text p,.eg-study-compare p{line-height:1.85;margin:0 0 12px;font-size:16px}
+.eg-study-text ol{padding-inline-start:1.6em;margin:0 0 14px;line-height:1.75;font-size:16px}
+.eg-study-text li+li{margin-top:4px}
+.eg-study-text li::marker{color:var(--accent)}
 .eg-study-compare ul{list-style:none;margin:0;padding:0;row-gap:6px}
 .eg-study-text .eg-refs,.eg-study-compare .eg-refs{font-size:14px;color:var(--accent);margin:0 0 6px}
 .eg-study-compare p{font-size:15px}

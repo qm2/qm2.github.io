@@ -37,7 +37,11 @@ def build():
   html='<div class="eg-study-text">'
   for part in w['study']:
    fig=part.get('figure')
-   if fig:
+   pid=part.get('photo')
+   if pid:
+    assert pid in w['extras']+w['labels']
+    html+='<section class="eg-study-pair">'+photo(pid,part.get('caption'))+'<div>'
+   elif fig:
     source=ed['sources'][fig['ref']]
     url=e(source['url'])
     html+=f'''<section class="eg-study-pair"><figure>
@@ -48,11 +52,16 @@ def build():
     html+='<section>'
    html+='<h3>'+e(part['title'])+'</h3>'
    html+=''.join('<p>'+e(p)+'</p>' for p in part['paragraphs'])
+   if part.get('steps'):
+    html+='<ol>'+''.join('<li>'+e(p)+'</li>' for p in part['steps'])+'</ol>'
    html+=ref(part['refs'])
+   if part.get('work_link'):
+    target,label=part['work_link']
+    html+=f'<a class="eg-place-link" href="#{e(target)}">{e(label)} →</a>'
    if part.get('map_link'):
     site,label=part['map_link']
     html+=f'<a class="eg-place-link" href="#site-{e(site)}">地图 · {e(label)} →</a>'
-   if fig:html+='</div>'
+   if fig or pid:html+='</div>'
    html+='</section>'
   html+='</div>'
   if w.get('comparisons'):
@@ -68,7 +77,7 @@ def build():
   search=' '.join([wid,w['title'],w['english'],w['date'],w['origin'],w['accession'],w['material'],w['owner'],m['name'],m['english'],m['city'],w['text'],w['type'],'MFAH' if m['id']=='mfah' else m['id']])
   search+=' '+' '.join([w['note'],*w.get('paragraphs',[])])
   for part in w.get('study',[]):
-   search+=' '+' '.join([part['title'],*part['paragraphs']])
+   search+=' '+' '.join([part['title'],*part['paragraphs'],*part.get('steps',[])])
   search+=' '+aliases(search)+' '+institutions.get(w['owner'],'')+' '+institutions[m['name']]
   kind='地中海对照 · 西顿' if wid=='E02' else w['type']
   # A photograph opens the viewer. The rest of the summary opens the record.
@@ -98,11 +107,13 @@ def build():
   html+=ref([wid]+w.get('refs',[])+(['nesykhonsu'] if wid=='E23' else []))
   if not w['source']:html+='<p class="eg-small">资料据现场展签。</p>'
   html+='</div></div>'+study(w)
-  more=pictures[1:]
+  inline={part['photo'] for part in w.get('study',[]) if 'photo' in part}
+  more=[pid for pid in pictures[1:] if pid not in inline]
   if more:
    html+='<div class="eg-object-photos">'+''.join(photo(pid) for pid in more)+'</div>'
-  if w['labels']:
-   html+='<details class="eg-note"><summary>现场展签 · '+str(len(w['labels']))+' 张</summary><div class="eg-labels compare-group">'+''.join(photo(pid) for pid in w['labels'])+'</div></details>'
+  labels=[pid for pid in w['labels'] if pid not in inline]
+  if labels:
+   html+='<details class="eg-note"><summary>现场展签 · '+str(len(labels))+' 张</summary><div class="eg-labels compare-group">'+''.join(photo(pid) for pid in labels)+'</div></details>'
   links=[(r['slug']+'/',r['title']) for r in ed['readings'] if wid in r['works']]
   links.extend(('types/#'+i,titles[i]) for i in w['type_ids'])
   links.extend(('sites/#'+x['id'],titles[x['id']]) for x in w['site_links'])
@@ -116,7 +127,7 @@ def build():
 
   root=canonical=='/museum-notes/ancient-egypt/'
   meta='从古王国的书吏与墓室浮雕，到新王国的王像、彩绘棺椁与罗马时期的神庙。' if root else '通过亲见的古埃及葬具，理解身体、名字与通往来世的图像。'
-  assets='<link rel="stylesheet" href="collection.css?v=seti1"><script defer src="collection.js?v=temples1"></script>' if root else ''
+  assets='<link rel="stylesheet" href="collection.css?v=abydos1"><script defer src="collection.js?v=temples1"></script>' if root else ''
   links='<a href="#highlights">精选</a><a href="#timeline">时间线</a><a href="#map">地图</a><a href="#names">名称对照</a><a href="#all">总图录</a><a href="coffins/">棺椁专题</a>' if root else f'<a href="/museum-notes/ancient-egypt/">古埃及艺术</a><a href="/museum-notes/ancient-egypt/#names">名称对照</a><a href="{URL}">棺椁精选</a><a href="{URL}atlas/">完整图录</a><a href="{URL}#chapters">专题细读</a>'
   return f'''<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>{e(title)} · 博物馆札记 | Merton</title><meta name="description" content="{meta}"><link rel="canonical" href="https://qm2.github.io{canonical}"><meta property="og:title" content="{e(title)}"><meta property="og:image" content="{photos[og]['variants'][-1]['url']}"><link rel="stylesheet" href="/museum-notes/museum.css"><link rel="stylesheet" href="/museum-notes/caravaggio/caravaggio.css"><link rel="stylesheet" href="{URL}egypt.css"><script src="/museum-notes/caravaggio/caravaggio.js" defer></script><script src="{URL}egypt.js" defer></script>{assets}</head><body class="eg-page" id="top"><a class="skip-link" href="#main">跳至正文</a><header class="site-header"><a class="signature" href="/museum-notes/">Merton</a><nav aria-label="古埃及艺术导览">{links}</nav></header><main class="wrap" id="main">{learning}{body}</main><footer class="site-footer wrap"><a href="/museum-notes/">← 博物馆札记</a><span>现场摄影与札记 / Merton</span><a href="#top">回到顶部 ↑</a></footer>{LIGHTBOX}</body></html>'''
  def write(route,title,body,og='3880'):
