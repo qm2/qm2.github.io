@@ -1,0 +1,717 @@
+{
+  "历史时期": [
+    [
+      "前王朝",
+      "Predynastic Period"
+    ],
+    [
+      "早王朝",
+      "Early Dynastic Period"
+    ],
+    [
+      "古王国",
+      "Old Kingdom"
+    ],
+    [
+      "第一中间期",
+      "First Intermediate Period"
+    ],
+    [
+      "中王国",
+      "Middle Kingdom"
+    ],
+    [
+      "第二中间期",
+      "Second Intermediate Period"
+    ],
+    [
+      "新王国",
+      "New Kingdom"
+    ],
+    [
+      "第三中间期",
+      "Third Intermediate Period"
+    ],
+    [
+      "晚期",
+      "Late Period"
+    ],
+    [
+      "马其顿与托勒密时期",
+      "Macedonian and Ptolemaic Periods"
+    ],
+    [
+      "罗马时期",
+      "Roman Period"
+    ],
+    [
+      "托勒密时期",
+      "Ptolemaic Period"
+    ]
+  ],
+  "法老与王室": [
+    [
+      "喜克索斯人",
+      "Hyksos"
+    ],
+    [
+      "乔赛尔",
+      "Djoser",
+      "左塞尔"
+    ],
+    [
+      "胡夫",
+      "Khufu",
+      "Cheops"
+    ],
+    [
+      "内弗尔卡拉",
+      "Neferirkare Kakai",
+      "Neferirkare"
+    ],
+    [
+      "佩皮一世",
+      "Pepi I"
+    ],
+    [
+      "佩皮二世",
+      "Pepi II"
+    ],
+    [
+      "孟图霍特普二世",
+      "Mentuhotep II",
+      "门图霍特普二世",
+      "曼图霍特普二世"
+    ],
+    [
+      "阿蒙涅姆赫特一世",
+      "Amenemhat I",
+      "Amenemhet I"
+    ],
+    [
+      "辛努塞尔特一世",
+      "Senwosret I",
+      "Senusret I",
+      "Sesostris I",
+      "塞索斯特利斯一世"
+    ],
+    [
+      "阿蒙涅姆赫特二世",
+      "Amenemhat II",
+      "Amenemhet II"
+    ],
+    [
+      "辛努塞尔特二世",
+      "Senwosret II",
+      "Senusret II",
+      "Sesostris II"
+    ],
+    [
+      "西特哈索尔羽内特",
+      "Sithathoryunet",
+      "Sithathoriunet"
+    ],
+    [
+      "阿蒙霍特普一世",
+      "Amenhotep I",
+      "Amenophis I"
+    ],
+    [
+      "哈特谢普苏特",
+      "Hatshepsut"
+    ],
+    [
+      "图特摩斯三世",
+      "Thutmose III",
+      "Thutmosis III",
+      "Tuthmosis III"
+    ],
+    [
+      "阿蒙霍特普二世",
+      "Amenhotep II",
+      "Amenophis II"
+    ],
+    [
+      "阿蒙霍特普三世",
+      "Amenhotep III",
+      "阿蒙荷太普三世",
+      "Amenophis III"
+    ],
+    [
+      "泰伊",
+      "Tiye",
+      "Tiy"
+    ],
+    [
+      "阿肯那顿",
+      "Akhenaten",
+      "埃赫纳吞",
+      "埃赫那吞",
+      "阿蒙霍特普四世",
+      "Amenhotep IV",
+      "Akhenaton"
+    ],
+    [
+      "纳芙蒂蒂",
+      "Nefertiti",
+      "娜芙蒂蒂"
+    ],
+    [
+      "基亚",
+      "Kiya"
+    ],
+    [
+      "图坦卡蒙",
+      "Tutankhamun",
+      "图坦哈蒙",
+      "Tutankhamen"
+    ],
+    [
+      "哈伦海布",
+      "Horemheb",
+      "Haremhab",
+      "霍朗赫布",
+      "赫伦赫布"
+    ],
+    [
+      "拉美西斯一世",
+      "Ramesses I",
+      "Ramses I",
+      "Rameses I"
+    ],
+    [
+      "塞提一世",
+      "Seti I",
+      "Sethos I"
+    ],
+    [
+      "图雅",
+      "Tuya",
+      "Mut-Tuya"
+    ],
+    [
+      "拉美西斯二世",
+      "Ramesses II",
+      "Ramses II",
+      "Rameses II"
+    ],
+    [
+      "美内普塔",
+      "Merneptah",
+      "麦伦普塔",
+      "Merenptah"
+    ],
+    [
+      "雅赫摩斯二世",
+      "Amasis II",
+      "Ahmose II",
+      "阿摩西斯二世"
+    ],
+    [
+      "内克塔内布二世",
+      "Nectanebo II"
+    ],
+    [
+      "亚历山大大帝",
+      "Alexander the Great",
+      "Alexander III"
+    ],
+    [
+      "托勒密二世",
+      "Ptolemy II",
+      "Ptolemy II Philadelphus"
+    ],
+    [
+      "阿尔西诺伊二世",
+      "Arsinoe II",
+      "Arsinoë II"
+    ],
+    [
+      "奥古斯都",
+      "Augustus"
+    ],
+    [
+      "哈德良",
+      "Hadrian"
+    ]
+  ],
+  "墓主与其他人物": [
+    [
+      "盘腿而坐的书吏",
+      "The Seated Scribe",
+      "Le Scribe accroupi"
+    ],
+    [
+      "朋内布",
+      "Perneb"
+    ],
+    [
+      "梅克特",
+      "Meketre"
+    ],
+    [
+      "瓦赫",
+      "Wah"
+    ],
+    [
+      "辛比",
+      "Senbi"
+    ],
+    [
+      "尤亚",
+      "Yuya"
+    ],
+    [
+      "图玉",
+      "Thuya",
+      "Tjuyu"
+    ],
+    [
+      "乌塞尔哈特",
+      "Userhat"
+    ],
+    [
+      "图特摩斯",
+      "Thutmose"
+    ],
+    [
+      "阿蒙霍特普",
+      "Amenhotep"
+    ],
+    [
+      "娜妮",
+      "Nauny",
+      "Nany"
+    ],
+    [
+      "安提诺乌斯",
+      "Antinous",
+      "Antinoüs"
+    ]
+  ],
+  "神祇": [
+    [
+      "拉",
+      "Ra",
+      "Re"
+    ],
+    [
+      "凯普里",
+      "Khepri"
+    ],
+    [
+      "拉-哈拉赫提",
+      "Ra-Horakhty",
+      "Re-Horakhty"
+    ],
+    [
+      "阿图姆",
+      "Atum"
+    ],
+    [
+      "阿蒙",
+      "Amun",
+      "Amon"
+    ],
+    [
+      "穆特",
+      "Mut"
+    ],
+    [
+      "奥西里斯",
+      "Osiris"
+    ],
+    [
+      "伊西斯",
+      "Isis",
+      "伊希斯"
+    ],
+    [
+      "奈芙蒂斯",
+      "Nephthys"
+    ],
+    [
+      "荷鲁斯",
+      "Horus"
+    ],
+    [
+      "塞特",
+      "Seth",
+      "Set"
+    ],
+    [
+      "阿努比斯",
+      "Anubis"
+    ],
+    [
+      "托特",
+      "Thoth"
+    ],
+    [
+      "努特",
+      "Nut"
+    ],
+    [
+      "哈托尔",
+      "Hathor",
+      "哈索尔"
+    ],
+    [
+      "玛阿特",
+      "Maat",
+      "Ma'at",
+      "玛特"
+    ],
+    [
+      "塞赫迈特",
+      "Sekhmet",
+      "塞赫麦特",
+      "塞赫美特",
+      "Sakhmet"
+    ],
+    [
+      "巴斯泰特",
+      "Bastet",
+      "巴斯特",
+      "Bast"
+    ],
+    [
+      "普塔",
+      "Ptah"
+    ],
+    [
+      "索卡尔",
+      "Sokar",
+      "Seker"
+    ],
+    [
+      "普塔－索卡尔－奥西里斯",
+      "Ptah-Sokar-Osiris"
+    ],
+    [
+      "奈费尔图姆",
+      "Nefertem"
+    ],
+    [
+      "阿匹斯",
+      "Apis",
+      "阿庇斯"
+    ],
+    [
+      "瓦吉特",
+      "Wadjet"
+    ],
+    [
+      "奈赫贝特",
+      "Nekhbet"
+    ],
+    [
+      "哈尔波克拉特斯",
+      "Harpocrates"
+    ],
+    [
+      "哈皮",
+      "Hapy",
+      "Hapi"
+    ],
+    [
+      "蒙图",
+      "Montu",
+      "Montju"
+    ],
+    [
+      "乌普奥特",
+      "Wepwawet"
+    ],
+    [
+      "塞拉皮斯",
+      "Serapis"
+    ],
+    [
+      "敏神",
+      "Min"
+    ]
+  ],
+  "地点与建筑": [
+    [
+      "下努比亚",
+      "Lower Nubia"
+    ],
+    [
+      "尼罗河",
+      "Nile",
+      "Nile River"
+    ],
+    [
+      "尼罗河三角洲",
+      "Nile Delta"
+    ],
+    [
+      "吉萨",
+      "Giza",
+      "Gizeh"
+    ],
+    [
+      "孟菲斯",
+      "Memphis",
+      "孟斐斯"
+    ],
+    [
+      "萨卡拉",
+      "Saqqara",
+      "Sakkara"
+    ],
+    [
+      "赫利奥波利斯",
+      "Heliopolis"
+    ],
+    [
+      "塔尼斯",
+      "Tanis"
+    ],
+    [
+      "门德斯",
+      "Mendes"
+    ],
+    [
+      "法尤姆",
+      "Fayyum",
+      "Fayum",
+      "Faiyum"
+    ],
+    [
+      "哈瓦拉",
+      "Hawara"
+    ],
+    [
+      "拉洪",
+      "Lahun",
+      "el-Lahun"
+    ],
+    [
+      "赫拉克利奥波利斯",
+      "Herakleopolis",
+      "Heracleopolis"
+    ],
+    [
+      "代尔拜尔沙",
+      "Deir el-Bersha",
+      "Deir el-Bersheh"
+    ],
+    [
+      "赫尔莫波利斯",
+      "Hermopolis"
+    ],
+    [
+      "安提诺波利斯",
+      "Antinoopolis",
+      "Antinoë"
+    ],
+    [
+      "阿玛尔纳",
+      "Amarna",
+      "Tell el-Amarna"
+    ],
+    [
+      "梅厄",
+      "Meir",
+      "梅尔"
+    ],
+    [
+      "艾斯尤特",
+      "Asyut",
+      "Assiut"
+    ],
+    [
+      "艾赫米姆",
+      "Akhmim"
+    ],
+    [
+      "阿拜多斯",
+      "Abydos"
+    ],
+    [
+      "丹德拉",
+      "Dendera",
+      "Denderah"
+    ],
+    [
+      "底比斯",
+      "Thebes"
+    ],
+    [
+      "卢克索",
+      "Luxor"
+    ],
+    [
+      "卡纳克",
+      "Karnak"
+    ],
+    [
+      "卡纳克神庙",
+      "Karnak Temple"
+    ],
+    [
+      "卢克索神庙",
+      "Luxor Temple"
+    ],
+    [
+      "代尔巴哈里",
+      "Deir el-Bahri",
+      "Deir el-Bahari"
+    ],
+    [
+      "帝王谷",
+      "Valley of the Kings"
+    ],
+    [
+      "阿斯旺",
+      "Aswan"
+    ],
+    [
+      "阿斯旺高坝",
+      "Aswan High Dam"
+    ],
+    [
+      "努比亚",
+      "Nubia"
+    ],
+    [
+      "丹铎",
+      "Dendur",
+      "Dendour"
+    ],
+    [
+      "丹铎神庙",
+      "Temple of Dendur"
+    ]
+  ],
+  "葬礼文献与图像": [
+    [
+      "人首鸟",
+      "Ba bird"
+    ],
+    [
+      "荷鲁斯四子",
+      "Four Sons of Horus"
+    ],
+    [
+      "《金字塔铭文》",
+      "Pyramid Texts",
+      "《金字塔文》"
+    ],
+    [
+      "《棺文》",
+      "Coffin Texts",
+      "《棺木铭文》"
+    ],
+    [
+      "《两路之书》",
+      "Book of Two Ways",
+      "《两路书》"
+    ],
+    [
+      "《亡灵书》",
+      "Book of the Dead",
+      "《死者之书》"
+    ],
+    [
+      "《冥界书》",
+      "Amduat",
+      "Book of the Hidden Chamber"
+    ],
+    [
+      "荷鲁斯之眼",
+      "Eye of Horus",
+      "Wedjat",
+      "Udjat"
+    ],
+    [
+      "圣甲虫",
+      "Scarab"
+    ],
+    [
+      "杰德柱",
+      "Djed pillar"
+    ],
+    [
+      "生命符号",
+      "Ankh"
+    ],
+    [
+      "王名圈",
+      "Cartouche"
+    ],
+    [
+      "假门",
+      "False door"
+    ],
+    [
+      "供桌",
+      "Offering table"
+    ],
+    [
+      "内脏罐",
+      "Canopic jar"
+    ],
+    [
+      "复合材料外壳",
+      "Cartonnage"
+    ],
+    [
+      "羽毛式棺",
+      "Rishi coffin"
+    ],
+    [
+      "木板葬礼肖像",
+      "Mummy portrait"
+    ],
+    [
+      "彩绘裹尸布",
+      "Painted shroud"
+    ]
+  ],
+  "考古与收藏": [
+    [
+      "商博良",
+      "Jean-François Champollion"
+    ],
+    [
+      "马里埃特",
+      "Auguste Mariette"
+    ],
+    [
+      "皮特里",
+      "Flinders Petrie"
+    ],
+    [
+      "马斯佩罗",
+      "Gaston Maspero"
+    ],
+    [
+      "利奥十三世",
+      "Leo XIII"
+    ],
+    [
+      "亨利·沃尔特斯",
+      "Henry Walters"
+    ],
+    [
+      "佳士得",
+      "Christie's"
+    ],
+    [
+      "苏富比",
+      "Sotheby's"
+    ],
+    [
+      "埃及勘探基金会",
+      "Egypt Exploration Fund",
+      "EEF"
+    ],
+    [
+      "埃及古物局",
+      "Egyptian Antiquities Service"
+    ]
+  ]
+}

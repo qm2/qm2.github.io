@@ -12,7 +12,7 @@
       "title": "一双眼睛，朝向东方",
       "subtitle": "中王国 · 三具箱形棺",
       "photo": "3849",
-      "intro": "木箱并不一定没有脸。Nebetit、Wah与Senbi的棺，把眼睛画在头部所在的一侧，让封闭的居所仍能迎向日出。文字则为来世安排食物与保护。",
+      "intro": "木箱并不一定没有脸。Nebetit、瓦赫与辛比的棺，把眼睛画在头部所在的一侧，让封闭的居所仍能迎向日出。文字则为来世安排食物与保护。",
       "works": [
         "E06",
         "E16",
@@ -35,7 +35,7 @@
         "E29"
       ],
       "reading": "yellow-coffins",
-      "after": "有些棺还经历了再次使用。Tanakhtnettahat的棺底留下擦除与改写姓名的证据，而今天被称为Mery的女性，名字来自现代展示，并非新发现的古代题记。棺上的身份与身体的身份，需要分别倾听。"
+      "after": "有些棺还经历了再次使用。Tanakhtnettahat 的棺底留下擦除与改写姓名的证据，而今天被称为 Mery 的女性，名字来自现代展示，并非新发现的古代题记。棺上的身份与身体的身份，需要分别倾听。"
     },
     {
       "id": "layers",
@@ -43,7 +43,7 @@
       "title": "重重保护",
       "subtitle": "第25王朝 · 建筑与身体",
       "photo": "3872",
-      "intro": "外面是四角立柱的箱子，里面是两具人形棺。Tabakenkhonsu三重棺让我们看到：不同形制可以同时存在，像房屋、身体和文字织成的屏障，一层层包围死者。",
+      "intro": "外面是四角立柱的箱子，里面是两具人形棺。Tabakenkhonsu 三重棺让我们看到：不同形制可以同时存在，像房屋、身体和文字织成的屏障，一层层包围死者。",
       "works": [
         "E18",
         "E15"
@@ -57,13 +57,13 @@
       "title": "黑石的永恒",
       "subtitle": "埃及晚期 · 身体与经文",
       "photo": "3871",
-      "intro": "光滑脸庞之下，是一行行刻入硬石的文字。Harkhebit石棺高逾两米半，将理想化的身体和《亡灵书》的保护放进同一种持久的材料。",
+      "intro": "光滑脸庞之下，是一行行刻入硬石的文字。Harkhebit 石棺高逾两米半，将理想化的身体和《亡灵书》的保护放进同一种持久的材料。",
       "works": [
         "E17",
         "E02"
       ],
       "reading": "black-stone",
-      "after": "跨海来到西顿，埃及式身体又被另一位国王采用。卢浮宫Eshmunazar II石棺的腓尼基文，使相近外形说出了不同身份。"
+      "after": "跨海来到西顿，埃及式身体又被另一位国王采用。卢浮宫 Eshmunazar II 石棺的腓尼基文，使相近外形说出了不同身份。"
     },
     {
       "id": "meret",
@@ -99,7 +99,7 @@
         "E31"
       ],
       "reading": null,
-      "after": "圣安东尼奥同柜的几组饰片很可能属于不同木乃伊；不能按今日的排列把它们看作原套。与此同时，Asetirdis仍选择了石棺。新材料的使用，并非旧传统的整齐退场。"
+      "after": "圣安东尼奥同柜的几组饰片很可能属于不同木乃伊；不能按今日的排列把它们看作原套。与此同时，Asetirdis 仍选择了石棺。新材料的使用，并非旧传统的整齐退场。"
     },
     {
       "id": "faces",
@@ -190,7 +190,7 @@
         },
         {
           "kind": "p",
-          "text": "1920年，埃默里教授William A. Shelton随考察队赴埃及与中东，在John A. Manget资助下为大学购集文物。这具木乃伊随藏品运往亚特兰大，登记号1921.001至今保留着这段早期收藏史。馆方后来回顾这次购藏时，也讨论了一个世纪以来收藏制度与照护观念的变化。",
+          "text": "1920年，埃默里教授 William A. Shelton 随考察队赴埃及与中东，在 John A. Manget 资助下为大学购集文物。这具木乃伊随藏品运往亚特兰大，登记号1921.001至今保留着这段早期收藏史。馆方后来回顾这次购藏时，也讨论了一个世纪以来收藏制度与照护观念的变化。",
           "refs": [
             "old-ethics"
           ]
@@ -239,17 +239,17 @@
     {
       "slug": "middle-kingdom",
       "title": "木箱上的一双眼睛",
-      "subtitle": "三具中王国箱形棺：Nebetit、Wah与Senbi",
+      "subtitle": "三具中王国箱形棺：Nebetit、瓦赫与辛比",
       "photo": "3849",
       "blocks": [
         {
           "kind": "p",
-          "text": "面对一具箱形棺，先找眼睛。Nebetit的棺没有人的头和肩，侧面却画着一双醒目的眼睛。它们像是为封闭的空间留出的开口：死者被安放在里面，仍然需要与外面的世界建立联系。",
+          "text": "面对一具箱形棺，先找眼睛。Nebetit 的棺没有人的头和肩，侧面却画着一双醒目的眼睛。它们像是为封闭的空间留出的开口：死者被安放在里面，仍然需要与外面的世界建立联系。",
           "refs": []
         },
         {
           "kind": "p",
-          "text": "中王国是埃及在分裂之后重新统一的时代。王室与地方精英的墓葬持续发展，棺上的供养祷文、神祇保护与身体的朝向，共同组织着死后的生活。这三具棺大体属于公元前20至19世纪，分别来自阿斯尤特、底比斯与梅尔；把它们并看，能发现共同的葬礼语言，也能看到不同的表面处理。",
+          "text": "中王国是埃及在分裂之后重新统一的时代。王室与地方精英的墓葬持续发展，棺上的供养祷文、神祇保护与身体的朝向，共同组织着死后的生活。这三具棺大体属于公元前20至19世纪，分别来自艾斯尤特、底比斯与梅厄；把它们并看，能发现共同的葬礼语言，也能看到不同的表面处理。",
           "refs": [
             "middle"
           ]
@@ -263,8 +263,8 @@
           ],
           "captions": [
             "Nebetit · 卡洛斯博物馆",
-            "Wah · 大都会艺术博物馆",
-            "Senbi · 克利夫兰美术馆"
+            "瓦赫 · 大都会艺术博物馆",
+            "辛比 · 克利夫兰美术馆"
           ]
         },
         {
@@ -283,7 +283,7 @@
         },
         {
           "kind": "h",
-          "text": "Wah：一位庄园管事的身后居所"
+          "text": "瓦赫：一位庄园管事的身后居所"
         },
         {
           "kind": "photo",
@@ -292,7 +292,7 @@
         },
         {
           "kind": "p",
-          "text": "Wah曾为底比斯高官Meketre的庄园工作，后来管理库房。大都会1920年发掘了他的墓。今天把棺、织物和随葬用品放在同一个展柜里，能看到生活中的供给怎样延续到死亡之后；但Meketre墓中的模型是雇主的随葬品，并不都是Wah自己的物品。",
+          "text": "瓦赫曾为底比斯高官梅克特的庄园工作，后来管理库房。大都会1920年发掘了他的墓。今天把棺、织物和随葬用品放在同一个展柜里，能看到生活中的供给怎样延续到死亡之后；但梅克特墓中的模型是雇主的随葬品，并不都是瓦赫自己的物品。",
           "refs": [
             "wah",
             "E16"
@@ -307,7 +307,7 @@
         },
         {
           "kind": "h",
-          "text": "Senbi：让视线迎向日出"
+          "text": "辛比：让视线迎向日出"
         },
         {
           "kind": "photo",
@@ -316,7 +316,7 @@
         },
         {
           "kind": "p",
-          "text": "Senbi棺的横带与竖带更鲜明：两只眼睛在一端，文字带分隔出几块宽阔的木面。克利夫兰的解说将其与侧卧、向东方观看联系起来。太阳每日重生，眼睛便成为死者参与这一循环的方式。",
+          "text": "辛比棺的横带与竖带更鲜明：两只眼睛在一端，文字带分隔出几块宽阔的木面。克利夫兰的解说将其与侧卧、向东方观看联系起来。太阳每日重生，眼睛便成为死者参与这一循环的方式。",
           "refs": [
             "E25"
           ]
@@ -331,7 +331,7 @@
         {
           "kind": "note",
           "title": "年代与阅读提示",
-          "text": "三件作品按各自比例展示，未作等比例尺寸换算。Nebetit整理资料所引馆录年代为约前1958—1940年，旧签为约前1984—1959年；其余两件沿用现行馆录。",
+          "text": "三件作品按各自比例展示，未作等比例尺寸换算。Nebetit 整理资料所引馆录年代为约前1958—1940年，旧签为约前1984—1959年；其余两件沿用现行馆录。",
           "refs": []
         }
       ],
@@ -354,7 +354,7 @@
         },
         {
           "kind": "p",
-          "text": "Tabakenkhonsu属于底比斯祭司家族。她的墓在哈特谢普苏特祭庙内，建庙约八百年之后，人们仍在这里礼拜，也在地下安葬亲人。1894—1895年发掘时，一些葬礼花环还干枯地留在棺上。",
+          "text": "Tabakenkhonsu 属于底比斯祭司家族。她的墓在哈特谢普苏特祭庙内，建庙约八百年之后，人们仍在这里礼拜，也在地下安葬亲人。1894—1895年发掘时，一些葬礼花环还干枯地留在棺上。",
           "refs": [
             "E18"
           ]
@@ -408,7 +408,7 @@
         },
         {
           "kind": "p",
-          "text": "同属第25王朝的Horankh棺，却把大部分衣身留成浅色。绿色面容、黑曜石与方解石构成的眼睛、上翘的假须，比繁复花纹更突出。绿色联系再生与奥西里斯，理想化的脸使死者进入神的形象。两件作品共同提醒我们：相近年代不只有一种棺的样子。",
+          "text": "同属第25王朝的 Horankh 棺，却把大部分衣身留成浅色。绿色面容、黑曜石与方解石构成的眼睛、上翘的假须，比繁复花纹更突出。绿色联系再生与奥西里斯，理想化的脸使死者进入神的形象。两件作品共同提醒我们：相近年代不只有一种棺的样子。",
           "refs": [
             "E15"
           ]
@@ -416,7 +416,7 @@
         {
           "kind": "note",
           "title": "展陈与记录",
-          "text": "三重棺总编号96.4.1—3；外棺馆录96.4.1a,b，约前721—664年。旧展签列约前690—656年。Horankh的木料结构在不同说明中有差异，本文不据照片判断其拼接方式。",
+          "text": "三重棺总编号96.4.1—3；外棺馆录96.4.1a,b，约前721—664年。旧展签列约前690—656年。Horankh 的木料结构在不同说明中有差异，本文不据照片判断其拼接方式。",
           "refs": []
         }
       ],
@@ -438,7 +438,7 @@
         },
         {
           "kind": "p",
-          "text": "Harkhebit石棺高256.5厘米，属于第26王朝。材料是杂砂岩，英文馆录写greywacke。今日单独陈列的黑石外壳，曾包围着镀金木棺、面具与护身符。",
+          "text": "Harkhebit 石棺高256.5厘米，属于第26王朝。材料是杂砂岩，英文馆录写 greywacke。今日单独陈列的黑石外壳，曾包围着镀金木棺、面具与护身符。",
           "refs": [
             "E17"
           ]
@@ -484,7 +484,7 @@
         },
         {
           "kind": "p",
-          "text": "卢浮宫的Eshmunazar II石棺，也有宽阔头巾和假须。可它属于西顿国王，1855年发现于今日黎巴嫩，胸前是腓尼基文。埃及式棺的身体能够被地中海另一端的王权采用，材料与外形的相似，并不会抹去语言和身份的区别。",
+          "text": "卢浮宫的 Eshmunazar II 石棺，也有宽阔头巾和假须。可它属于西顿国王，1855年发现于今日黎巴嫩，胸前是腓尼基文。埃及式棺的身体能够被地中海另一端的王权采用，材料与外形的相似，并不会抹去语言和身份的区别。",
           "refs": [
             "E02"
           ]
@@ -492,7 +492,7 @@
         {
           "kind": "note",
           "title": "与莱顿石棺比较",
-          "text": "莱顿Wahibreëmachet石棺（AM 4-a，约前600年）也以宽脸、假须与硬石身体构成稳定形象。它是另一件可核对的比较作品；大都会文字提到的、以阿玛西斯王名断年的莱顿实例，尚未核定其编号。",
+          "text": "莱顿 Wahibreëmachet 石棺（AM 4-a，约前600年）也以宽脸、假须与硬石身体构成稳定形象。它是另一件可核对的比较作品；大都会文字提到的、以雅赫摩斯二世王名断年的莱顿实例，尚未核定其编号。",
           "refs": [
             "leiden",
             "E17"
@@ -501,7 +501,7 @@
         {
           "kind": "note",
           "title": "收藏与出土",
-          "text": "Harkhebit石棺1907年进入大都会，来自1902年萨卡拉发掘；墓内其他发现归开罗埃及博物馆。Eshmunazar II作为跨文化比较列入图录，未计入埃及王朝作品轨道。",
+          "text": "Harkhebit 石棺1907年进入大都会，来自1902年萨卡拉发掘；墓内其他发现归开罗埃及博物馆。Eshmunazar II 作为跨文化比较列入图录，未计入埃及王朝作品轨道。",
           "refs": [
             "E17",
             "E02"
@@ -545,7 +545,7 @@
         },
         {
           "kind": "p",
-          "text": "走到端面，圆形太阳被放在醒目的中央。Meret-it-es面对它祈愿，希望自己的生命也能像太阳一样，在经历黑夜后再次出现。这里的“永恒”，因此不只是停止变化，更是一次次重新开始。",
+          "text": "走到端面，圆形太阳被放在醒目的中央。Meret-it-es 面对它祈愿，希望自己的生命也能像太阳一样，在经历黑夜后再次出现。这里的“永恒”，因此不只是停止变化，更是一次次重新开始。",
           "refs": [
             "E21"
           ]
@@ -619,7 +619,7 @@
         {
           "kind": "photo",
           "photo": "3880-thoth",
-          "caption": "原片局部：Meret-it-es在托特面前；细部保留原片清晰度。"
+          "caption": "原片局部：Meret-it-es 在托特面前；细部保留原片清晰度。"
         },
         {
           "kind": "p",
@@ -642,7 +642,7 @@
         },
         {
           "kind": "p",
-          "text": "背面头部有圣牛Ihet，馆方将它联系到拉的母亲与保护头部的作用；下方狒狒迎接日出。更低处的杰德柱像一根有手臂的脊柱，把稳定与奥西里斯的身体联系起来。绕到背面并非只看制作痕迹，也是继续读这套完整的重生图像。",
+          "text": "背面头部有圣牛 Ihet，馆方将它联系到拉的母亲与保护头部的作用；下方狒狒迎接日出。更低处的杰德柱像一根有手臂的脊柱，把稳定与奥西里斯的身体联系起来。绕到背面并非只看制作痕迹，也是继续读这套完整的重生图像。",
           "refs": [
             "inner"
           ]
@@ -670,7 +670,7 @@
         },
         {
           "kind": "p",
-          "text": "人首鸟ba返回遗体的图像，在外棺顶部的解说中尤其重要：能行动、能往返的存在，仍需要回到保存下来的身体。木棺、外壳与面具不是同一件物品的重复，而是在不同距离上保护同一个人。",
+          "text": "人首鸟形的巴（ba）返回遗体的图像，在外棺顶部的解说中尤其重要：能行动、能往返的存在，仍需要回到保存下来的身体。木棺、外壳与面具不是同一件物品的重复，而是在不同距离上保护同一个人。",
           "refs": [
             "E21"
           ]
@@ -681,7 +681,7 @@
         },
         {
           "kind": "p",
-          "text": "馆方记录把葬具的现代历史连到埃及Khashaba家族，1972年经中间人售予巴塞尔Münzen und Medaillen，随后进入数处私人收藏与经营机构，2007年由纳尔逊美术馆购入。今天的成组陈列，让分层的葬礼艺术重新有了可以共同观看的关系。",
+          "text": "馆方记录把葬具的现代历史连到埃及 Khashaba 家族，1972年经中间人售予巴塞尔 Münzen und Medaillen，随后进入数处私人收藏与经营机构，2007年由纳尔逊美术馆购入。今天的成组陈列，让分层的葬礼艺术重新有了可以共同观看的关系。",
           "refs": [
             "inner"
           ]
@@ -689,7 +689,7 @@
         {
           "kind": "note",
           "title": "资料与继续阅读",
-          "text": "馆方据内棺铭文推测来源为赫尔摩波利斯；原始发掘背景仍不完整。Kathleen Garland、Johanna Bernstein、Joe Rogers：Raising Meret-it-es，Journal of the American Institute for Conservation 54（2015），102—113页，为专门修复研究；本页仅采用馆方可见书目及对象说明，未据未读全文增加技术判断。",
+          "text": "馆方据内棺铭文推测来源为赫尔莫波利斯；原始发掘背景仍不完整。Kathleen Garland、Johanna Bernstein、Joe Rogers：Raising Meret-it-es，Journal of the American Institute for Conservation 54（2015），102—113页，为专门修复研究；本页仅采用馆方可见书目及对象说明，未据未读全文增加技术判断。",
           "refs": [
             "inner",
             "conservation"
@@ -713,7 +713,7 @@
         },
         {
           "kind": "p",
-          "text": "馆方将作品断在公元3世纪，记录它1900年由Albert Gayet在安提诺波利斯发现。首饰以灰泥塑出起伏再贴金；衣着、首饰和受塞维鲁王朝女性时尚影响的发式，属于当时的罗马文化语境。",
+          "text": "馆方将作品断在公元3世纪，记录它1900年由 Albert Gayet 在安提诺波利斯发现。首饰以灰泥塑出起伏再贴金；衣着、首饰和受塞维鲁王朝女性时尚影响的发式，属于当时的罗马文化语境。",
           "refs": [
             "E05"
           ]
@@ -769,7 +769,7 @@
         {
           "kind": "note",
           "title": "发现与入藏",
-          "text": "梵蒂冈官网记1902年由Émile Guimet赠给教皇利奥十三世，现场说明另见1903年。现有原片适合观察整幅与展陈，无法支撑高倍率的服饰和下缘小画格分析。完整展签保留于作品资料中。",
+          "text": "梵蒂冈官网记1902年由 Émile Guimet 赠给教皇利奥十三世，现场说明另见1903年。现有原片适合观察整幅与展陈，无法支撑高倍率的服饰和下缘小画格分析。完整展签保留于作品资料中。",
           "refs": [
             "E05"
           ]
@@ -824,7 +824,7 @@
         },
         {
           "kind": "p",
-          "text": "Bakenmut的棺内出现图特摩斯三世和被尊为墓地守护者的阿蒙霍特普一世：更早的国王在数百年后仍参与保护。Nesykhonsu则有“家之女主人”及穆特女神歌者的称号；她的棺内，两只相对的胡狼明确指向阿努比斯。相近的黄色底子，并没有抹去每位使用者的身份。",
+          "text": "Bakenmut 的棺内出现图特摩斯三世和被尊为墓地守护者的阿蒙霍特普一世：更早的国王在数百年后仍参与保护。Nesykhonsu 则有“家之女主人”及穆特女神歌者的称号；她的棺内，两只相对的胡狼明确指向阿努比斯。相近的黄色底子，并没有抹去每位使用者的身份。",
           "refs": [
             "E23",
             "nesykhonsu"
@@ -842,11 +842,11 @@
         {
           "kind": "photo",
           "photo": "3855",
-          "caption": "Tanakhtnettahat的棺盖 · 埃默里大学卡洛斯博物馆"
+          "caption": "Tanakhtnettahat 的棺盖 · 埃默里大学卡洛斯博物馆"
         },
         {
           "kind": "p",
-          "text": "Tanakhtnettahat曾在卡纳克阿蒙神庙歌唱。配套棺底后来改写为Ta-Aset，旧图像和新的姓名共同留下两次使用的痕迹。姓名并非外加标签：它使祷文知道要保护谁。",
+          "text": "Tanakhtnettahat 曾在卡纳克阿蒙神庙歌唱。配套棺底后来改写为 Ta-Aset，旧图像和新的姓名共同留下两次使用的痕迹。姓名并非外加标签：它使祷文知道要保护谁。",
           "refs": [
             "reuse"
           ]
@@ -866,11 +866,11 @@
         {
           "kind": "photo",
           "photo": "3906",
-          "caption": "Mery的复合材料外壳 · 沃尔特斯艺术博物馆"
+          "caption": "Mery 的复合材料外壳 · 沃尔特斯艺术博物馆"
         },
         {
           "kind": "p",
-          "text": "沃尔特斯这件属于第22—23王朝，材料是亚麻布与灰泥形成的外壳。它延续密集画带，却贴得更近：宽领下面的圣甲虫、四位守护者、索卡尔神船与葬床，一段段顺着身体展开。Mery是现代所取的名字，不能据此复原古代题名。",
+          "text": "沃尔特斯这件属于第22—23王朝，材料是亚麻布与灰泥形成的外壳。它延续密集画带，却贴得更近：宽领下面的圣甲虫、四位守护者、索卡尔神船与葬床，一段段顺着身体展开。Mery 是现代所取的名字，不能据此复原古代题名。",
           "refs": [
             "E26"
           ]
@@ -891,7 +891,7 @@
         {
           "kind": "note",
           "title": "继续阅读：黄色棺与工坊研究",
-          "text": "Faces Revealed以黄色棺的年代、制作与再利用为主题；Vatican Coffin Project聚焦第三中间期彩绘葬具的材料、工坊和收藏。这里依据项目公开说明与馆藏记录，不将同类比较写成已确认的同一工坊。",
+          "text": "Faces Revealed 以黄色棺的年代、制作与再利用为主题；Vatican Coffin Project 聚焦第三中间期彩绘葬具的材料、工坊和收藏。这里依据项目公开说明与馆藏记录，不将同类比较写成已确认的同一工坊。",
           "refs": [
             "yellow",
             "vatican-project"
@@ -938,7 +938,7 @@
       "url": "https://dma.org/art/collection/object/3304922"
     },
     "E16": {
-      "label": "Wah 箱形木棺与葬具陈列｜馆方档案",
+      "label": "瓦赫的箱形木棺与葬具陈列｜馆方档案",
       "url": "https://www.metmuseum.org/art/collection/search/545123"
     },
     "E17": {
@@ -970,7 +970,7 @@
       "url": "https://www.clevelandart.org/art/1914.715"
     },
     "E25": {
-      "label": "Senbi 箱形木棺｜馆方档案",
+      "label": "辛比的箱形木棺｜馆方档案",
       "url": "https://www.clevelandart.org/art/1914.716"
     },
     "E26": {
@@ -978,15 +978,15 @@
       "url": "https://art.thewalters.org/object/79.1/"
     },
     "inner": {
-      "label": "Meret-it-es内棺｜纳尔逊馆录",
+      "label": "Meret-it-es 内棺｜纳尔逊馆录",
       "url": "https://art.nelson-atkins.org/objects/53672/inner-coffin-of-meretites"
     },
     "mask": {
-      "label": "Meret-it-es面具｜纳尔逊馆录",
+      "label": "Meret-it-es 面具｜纳尔逊馆录",
       "url": "https://art.nelson-atkins.org/objects/53673/mummy-mask-of-meretites"
     },
     "wah": {
-      "label": "Catharine H. Roehrig：Wah的墓葬",
+      "label": "Catharine H. Roehrig：瓦赫的墓葬",
       "url": "https://www.metmuseum.org/essays/the-tomb-of-wah"
     },
     "middle": {
@@ -1002,11 +1002,11 @@
       "url": "https://resources.metmuseum.org/resources/metpublications/pdf/The_Art_of_Ancient_Egypt_A_Resource_for_Educators.pdf"
     },
     "reuse": {
-      "label": "Tanakhtnettahat／Ta-Aset棺底｜卡洛斯馆录",
+      "label": "Tanakhtnettahat／Ta-Aset 棺底｜卡洛斯馆录",
       "url": "https://collections.carlos.emory.edu/objects/16592/coffin-base-of-tanakhtnettahattaaset"
     },
     "nesykhonsu": {
-      "label": "Nesykhonsu棺｜克利夫兰馆录",
+      "label": "Nesykhonsu 棺｜克利夫兰馆录",
       "url": "https://www.clevelandart.org/art/1914.714"
     },
     "old": {
@@ -1014,7 +1014,7 @@
       "url": "https://collections.carlos.emory.edu/objects/2384/mummy-and-coffin-base"
     },
     "old-paper": {
-      "label": "Lacovara等，2015｜研究与修复，65—74页",
+      "label": "Lacovara 等，2015｜研究与修复，65—74页",
       "url": "https://carlos.emory.edu/sites/default/files/2022-02/OK%20Mummy%20JARCE%20article.pdf"
     },
     "old-news": {
@@ -1054,15 +1054,15 @@
       "url": "https://australian.museum/learn/cultures/international-collection/ancient-egyptian/funerary-texts-in-ancient-egypt/"
     },
     "two-ways": {
-      "label": "Global Egyptian Museum｜棺文与《两路书》",
+      "label": "Global Egyptian Museum｜棺文与《两路之书》",
       "url": "https://www.globalegyptianmuseum.org/glossary.aspx?id=115"
     },
     "tomb10a": {
-      "label": "波士顿美术馆｜10A墓的发现",
+      "label": "波士顿美术馆｜10A 墓的发现",
       "url": "https://www.mfa.org/exhibitions/secrets-tomb-10a"
     },
     "kv46": {
-      "label": "埃及文物部门｜Yuya与Thuya墓",
+      "label": "埃及文物部门｜尤亚与图玉墓",
       "url": "https://egymonuments.gov.eg/en/subportals-group/the-egyptian-museum/the-egyptian-museum-our-story/tomb-of-yuya-and-thuya/"
     },
     "caches": {
@@ -1078,15 +1078,15 @@
       "url": "https://www.ucl.ac.uk/museums-static/digitalegypt/sitemap.html"
     },
     "leiden": {
-      "label": "莱顿国家古物博物馆｜Wahibreëmachet石棺",
+      "label": "莱顿国家古物博物馆｜Wahibreëmachet 石棺",
       "url": "https://www.rmo.nl/collectie/topstukken/mummievormige-sarcofaag-van-wahibreemachet/"
     },
     "conservation": {
-      "label": "Garland等，2015｜Meret-it-es保护研究",
+      "label": "Garland 等，2015｜Meret-it-es 保护研究",
       "url": "https://doi.org/10.1179/1945233015Y.0000000003"
     },
     "slam": {
-      "label": "圣路易斯｜Kay-neferwy面具",
+      "label": "圣路易斯｜Kay-neferwy 面具",
       "url": "https://www.slam.org/collection/objects/29655/"
     },
     "kimbell-future": {
@@ -1371,7 +1371,7 @@
     },
     "visit-pi": {
       "url": "https://emuseum.mfah.org/objects/49937/companion-statue",
-      "label": "安赫哈皮像"
+      "label": "Ankh-Hapy 像"
     },
     "visit-am": {
       "url": "https://emuseum.mfah.org/objects/90009/ibis",
@@ -1400,6 +1400,102 @@
     "visit-ob": {
       "url": "https://www.metmuseum.org/art/collection/search/544080",
       "label": "馆藏档案"
+    },
+    "zh-sh": {
+      "label": "上海博物馆 · 金字塔之巅",
+      "url": "https://www.shanghaimuseum.net/mu/upload/202407/7c7ddab5-677e-4e75-8e0a-2f1302c9e895.pdf#page=1"
+    },
+    "zh-king": {
+      "label": "中文维基百科 · 埃及法老列表",
+      "url": "https://zh.wikipedia.org/wiki/%E5%9F%83%E5%8F%8A%E6%B3%95%E8%80%81%E5%88%97%E8%A1%A8"
+    },
+    "zh-god": {
+      "label": "中文维基百科 · 埃及神祇列表",
+      "url": "https://zh.wikipedia.org/wiki/%E5%9F%83%E5%8F%8A%E7%A5%9E%E7%A5%87%E5%88%97%E8%A1%A8"
+    },
+    "zh-thebes": {
+      "label": "人民网 · 孟图霍特普二世",
+      "url": "https://yn.people.com.cn/n2/2020/0824/c372458-34246869.html"
+    },
+    "zh-seti": {
+      "label": "薛江、颜海英 · 我绘我墓",
+      "url": "https://infadm.shisu.edu.cn/_s169/09/0c/c11990a198924/page2.psp"
+    },
+    "zh-hapy": {
+      "label": "中国社会科学网 · 哈皮",
+      "url": "https://www.cssn.cn/skgz/bwyc/202609/t20260916_6067454.shtml"
+    },
+    "zh-wah": {
+      "label": "古埃及的饮食与瓦赫墓",
+      "url": "https://m.dushu.com/news/23116/"
+    },
+    "zh-shroud": {
+      "label": "颜海英 · 《亡灵书》与古埃及人的来世观念",
+      "url": "https://news.hust.edu.cn/info/1008/1601.htm"
+    },
+    "zh-jewels": {
+      "label": "大都会 · 西特哈索尔羽内特公主的胸饰",
+      "url": "https://www.metmuseum.org/zh/audio-guide/1123"
+    },
+    "zh-scribe": {
+      "label": "卢浮宫 · 盘腿而坐的书吏",
+      "url": "https://musee.louvre.fr/zh-hans/tansuofaxian/lufugongjianzhuqun/aijiyishushouweizhe"
+    },
+    "zh-tomb": {
+      "label": "卢浮宫 · 塞提一世与哈索尔",
+      "url": "https://musee.louvre.fr/zh-hans/tansuofaxian/lufugongjianzhuqun/shencangzaihaohuafaguowanggongzhongdeguaijiwenwu"
+    },
+    "zh-pers": {
+      "label": "中文维基百科 · 阿肯那顿",
+      "url": "https://zh.wikipedia.org/wiki/%E9%98%BF%E8%82%AF%E9%82%A3%E9%A1%BF"
+    },
+    "zh-hor": {
+      "label": "中文维基百科 · 霍朗赫布",
+      "url": "https://zh.wikipedia.org/wiki/%E9%9C%8D%E6%9C%97%E8%B5%AB%E5%B8%83"
+    },
+    "zh-mete": {
+      "label": "大都会 · 朋内布墓",
+      "url": "https://www.metmuseum.org/zh/art/collection/search/543937"
+    },
+    "zh-metc": {
+      "label": "大都会 · 梅克特墓",
+      "url": "https://www.metmuseum.org/zh/art/collection/search/544210"
+    },
+    "zh-metg": {
+      "label": "大都会 · 哈伦海布",
+      "url": "https://www.metmuseum.org/zh/art/collection/search/544692"
+    },
+    "zh-metb": {
+      "label": "大都会 · 王后面部残片",
+      "url": "https://www.metmuseum.org/zh/art/collection/search/544514"
+    },
+    "zh-metf": {
+      "label": "大都会 · 图坦卡蒙",
+      "url": "https://www.metmuseum.org/zh/art/collection/search/544690"
+    },
+    "zh-meth": {
+      "label": "大都会 · 娜妮",
+      "url": "https://www.metmuseum.org/zh/art/collection/search/548344"
+    },
+    "zh-metj": {
+      "label": "大都会 · 丹铎神庙",
+      "url": "https://www.metmuseum.org/zh/art/collection/search/547802"
+    },
+    "zh-metk": {
+      "label": "大都会 · 河马威廉",
+      "url": "https://www.metmuseum.org/zh/art/collection/search/544227"
+    },
+    "zh-queen": {
+      "label": "中文维基百科 · 泰伊王后",
+      "url": "https://zh.wikipedia.org/wiki/%E6%B3%B0%E4%BC%8A%E7%8E%8B%E5%90%8E"
+    },
+    "zh-nile": {
+      "label": "中国社会科学网 · 玛阿特",
+      "url": "https://www.cssn.cn/skgz/bwyc/202512/t20251212_5955231.shtml"
+    },
+    "zh-symbols": {
+      "label": "世界历史百科全书 · 古埃及象征符号",
+      "url": "https://www.worldhistory.org/trans/zh/2-10r11/"
     }
   },
   "gallery": {
@@ -1429,7 +1525,7 @@
       "E24"
     ],
     "short_titles": {
-      "E23": "彩绘棺盖与棺底"
+      "E23": "Bakenmut 与 Nesykhonsu 的彩绘棺"
     },
     "covers": {
       "E21": "3880"

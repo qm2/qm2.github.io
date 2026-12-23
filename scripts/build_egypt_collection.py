@@ -1,5 +1,6 @@
 """The chronological index and selections share the coffin catalogue records."""
 from html import escape
+from build_egypt_names import bilingual, ERAS, glossary
 from collections import OrderedDict
 
 PERIODS = [
@@ -7,12 +8,12 @@ PERIODS = [
     ('early','早王朝','前3100—2686','第1至2王朝。上下埃及逐步统一。早期国王的名字常写在形似宫殿正面的方框里，上方立着一只鹰。'),
     ('old','古王国','前2686—2181','第3至6王朝。金字塔周围排列着官员的墓。假门前摆着供桌，墙上刻着备餐和狩猎，墓主从此有了取之不尽的食物。'),
     ('first','第一中间期','前2181—2025','中央王权衰落，各地形成自己的画法。地方家族立起小小的彩绘石碑，让人记住一家的名字和样貌。'),
-    ('middle','中王国','前2025—1700','第11王朝后期，底比斯的门图霍特普二世重新统一埃及。箱形棺上画着一双向外看的眼睛，内侧则写下通往来世的咒语。'),
-    ('second','第二中间期','前1700—1550','北方的喜克索斯君主与南方的底比斯政权并存。这一时期与中王国晚期的艺术风格有不少相近之处。'),
+    ('middle','中王国','前2025—1700','第11王朝后期，底比斯的孟图霍特普二世重新统一埃及。箱形棺上画着一双向外看的眼睛，内侧则写下通往来世的咒语。'),
+    ('second','第二中间期','前1700—1550','北方的喜克索斯人的君主与南方的底比斯政权并存。这一时期与中王国晚期的艺术风格有不少相近之处。'),
     ('new','新王国','前1550—1069','第18至20王朝。从阿蒙霍特普三世的宫廷到阿肯那顿营建的阿玛尔纳，再到拉美西斯诸王的时代，脸、衣褶和肢体的刻法都在变。'),
     ('intermediate','第三中间期','前1069—664','第21至25王朝。底比斯祭司的彩绘棺内外铺满神话，后来贴合身体的亚麻灰泥外壳上也画出太阳的再生。'),
     ('late','晚期','前664—332','第26至31王朝，经历赛斯王朝与波斯统治。工匠重新研究早期的石雕传统，祭司的木碑则将一昼夜的日行画在方寸之间。'),
-    ('ptolemaic','马其顿与托勒密时期','前332—30','亚历山大进入埃及，随后托勒密王朝统治近三百年。神庙继续供奉当地神祇，古老的祷文也仍然写在棺上。'),
+    ('ptolemaic','马其顿与托勒密时期','前332—30','亚历山大大帝进入埃及，随后托勒密王朝统治近三百年。神庙继续供奉当地神祇，古老的祷文也仍然写在棺上。'),
     ('roman','罗马时期','前30—公元395','埃及成为罗马行省。有人把木板肖像缚在木乃伊的面部，也有人沿用贴金面具。卷发与长假发甚至出现在同一张脸上。')
 ]
 # Adjacent selections are intended to be read together in the two-column gallery.
@@ -67,11 +68,11 @@ def collection(records, coffin_picks, museums, object_card, ref):
             eras[key].append(i)
     dates=''
     for key,name,span,description in PERIODS:
-        date=f'<small>{span}</small><strong>{name}</strong>'
+        date=f'<small>{span}</small><strong>{name}</strong><small lang="en">{ERAS[name]}</small>'
         if eras[key]:
-            dates+=f'<button type="button" id="{key}" data-full="{" ".join(eras[key])}" data-about="{escape(description)}">{date}</button>'
+            dates+=f'<button type="button" id="{key}" data-full="{" ".join(eras[key])}" data-about="{escape(bilingual(description))}">{date}</button>'
         else:
-            dates+=f'<button type="button" id="{key}" data-about="{escape(description)}">{date}</button>'
+            dates+=f'<button type="button" id="{key}" data-about="{escape(bilingual(description))}">{date}</button>'
     mus=''.join(f'<option value="{m["id"]}">{m["name"]}</option>' for m in museums if any(w["museum_id"]==m["id"] for w in records))
     order=HIGHLIGHTS+[i for i in ids if i not in HIGHLIGHTS]
     related = {i:[] for i in ids}
@@ -91,13 +92,14 @@ def collection(records, coffin_picks, museums, object_card, ref):
 <div class="nile-years">{dates}</div>
 <p class="nile-history" aria-live="polite">选择一个时期，沿着年代看作品。</p>
 <p class="eg-small">年代为约数。跨期作品会在相关时期重复出现。{ref(['chronology'])}</p></details>
+{glossary(ref)}
 <div class="nile-tools">
 <div class="nile-modes"><button id="chosen" type="button">精选</button><button id="entire" type="button">全部</button><span id="tally" aria-live="polite"></span></div>
 <div><select aria-label="参观博物馆" id="place"><option value="">全部博物馆</option>{mus}</select><input id="find" type="search" aria-label="搜索全部作品" placeholder="搜作品、名字或编号"></div>
 </div>
 <p id="no-work" hidden>没有匹配的作品。<button type="button" id="reset-search">清除筛选</button></p>
 </section>
-<noscript><h2>古埃及历史时间线</h2>{''.join(f'<p><b>{name} · {span}</b>　{description}</p>' for _,name,span,description in PERIODS)}<h2>作品图录</h2></noscript>
+<noscript><h2>古埃及历史时间线</h2>{''.join(f'<p><b>{name}（{ERAS[name]}） · {span}</b>　{bilingual(description)}</p>' for _,name,span,description in PERIODS)}<h2>作品图录</h2></noscript>
 <div class="eg-catalogue nile-works">{cards}</div>
 <div class="eg-after"><a href="#browse">回到分类 ↑</a><a href="coffins/">棺椁专题 · 永恒的居所 →</a><a href="coffins/atlas/#map">棺椁地图 →</a></div>
 <p class="eg-small">现场摄影与札记 · Merton　纪年与名称参照展签及馆藏档案。博物馆按参观地点排列，借展作品另注出借方。</p>

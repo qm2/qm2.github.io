@@ -63,6 +63,7 @@
       search.value=p.get('q')||'';
     }
     full=!active.dataset.picks || p.get('view')==='all';
+    if(id==='names') get('names').open=true;
     if(active.dataset.about || id==='timeline') get('timeline').open=true;
     display();
   }
@@ -77,6 +78,21 @@
     save(true);
   }
   search.oninput=museum.onchange=filter;
+  const term=get('term');
+  term.oninput=()=>{
+    const query=term.value.trim().toLowerCase();
+    let total=0;
+    for (const section of get('names').querySelectorAll('section')) {
+      let matches=0;
+      for (const item of section.querySelectorAll('dl > div')) {
+        item.hidden=!item.textContent.toLowerCase().includes(query);
+        if (!item.hidden) matches++;
+      }
+      section.hidden=!matches;
+      total+=matches;
+    }
+    get('term-result').textContent=query ? (total ? total+' 条' : '没有找到。可在下方搜索作品。') : '';
+  };
   controls.hidden=false;
   restore();
   window.addEventListener('popstate',restore);

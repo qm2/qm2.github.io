@@ -100,7 +100,7 @@
     "type": "复合材料",
     "accession": "E 10479",
     "material": "亚麻布、灰泥、彩绘、贴金",
-    "origin": "可能来自阿赫米姆（Akhmim）",
+    "origin": "可能来自艾赫米姆",
     "main": "3841",
     "labels": [
       "3842"
@@ -150,7 +150,7 @@
     "type": "绘画",
     "accession": "17953（展牌）",
     "material": "亚麻布、彩绘、灰泥贴金",
-    "origin": "1900年发现于安提诺波利斯（Antinoopolis）",
+    "origin": "1900年发现于安提诺波利斯",
     "main": "3846",
     "labels": [
       "3847",
@@ -203,7 +203,7 @@
     "type": "木棺",
     "accession": "1921.002 A",
     "material": "木、灰泥、彩绘",
-    "origin": "阿斯尤特（Asyut）",
+    "origin": "艾斯尤特",
     "main": "3849",
     "labels": [
       "3850"
@@ -253,14 +253,14 @@
     "type": "遗体与葬具",
     "accession": "1921.001（现场展签：1921.1）",
     "material": "人类遗存、亚麻布、木质棺底；现代复原头枕",
-    "origin": "阿拜多斯（Abydos）。具体墓葬尚未确定",
+    "origin": "阿拜多斯。具体墓葬尚未确定",
     "main": "3851",
     "labels": [
       "3852"
     ],
     "extras": [],
     "text": "身体向右侧卧，双膝微屈，头枕托住颈部。残存的木棺底与层叠织物，把我们带回古王国保存身体的探索。今天的形貌也包含现代保护修复。",
-    "note": "采用馆方2023年文章的年代。现场旧签为约前2345—2181年。William A. Shelton于1920年购得，John A. Manget资助，1921年登记入藏。",
+    "note": "采用馆方2023年文章的年代。现场旧签为约前2345—2181年。William A. Shelton 于1920年购得，John A. Manget 资助，1921年登记入藏。",
     "source": "https://carlos.emory.edu/changing-ethics",
     "source_basis": "馆方2023年文章、2015年技术论文与现场展签",
     "sensitive": true,
@@ -401,7 +401,7 @@
     "type": "石棺",
     "accession": "L1990.1（借展编号）",
     "material": "石灰岩",
-    "origin": "萨卡拉（Saqqara）",
+    "origin": "萨卡拉",
     "main": "3859",
     "labels": [
       "3860"
@@ -500,7 +500,7 @@
       "geography": "以逐件来源说明为准；关联地点不等于制作地"
     },
     "paragraphs": [
-      "1900 年，克利夫兰报人利伯蒂·霍尔登在卢克索购得木棺和木乃伊。次年捐给西储历史学会，木乃伊在克利夫兰被部分解开。1991 至 2006 年间曾在田纳西大学麦克朗博物馆展出，2006 年见于佳士得拍卖图录。确切墓址不详。",
+      "1900 年，克利夫兰报人 Liberty Holden 在卢克索购得木棺和木乃伊。次年捐给西储历史学会，木乃伊在克利夫兰被部分解开。1991 至 2006 年间曾在田纳西大学麦克朗博物馆展出，2006 年见于佳士得拍卖图录。确切墓址不详。",
       "据馆方的 CT 检查，死者是约 18 岁的男性。胸前与两枚蜡隼一同发现的心脏圣甲虫，底面却刻着另一位女性的名字 Akhbitet。她是阿蒙神的女歌者。她与死者有何关系，护符又为何在这里，至今没有定论。"
     ],
     "refs": [
@@ -534,7 +534,7 @@
       "3863"
     ],
     "text": "宽领下是展翼的女神，足端画着两只胡狼。转到脚底，还能看见一个首尾相连的绳圈，象征永恒。",
-    "note": "历史学家弗兰克·霍尔特记述，体内木支架经碳十四测年证实为近代材料。它们记录了木乃伊在近代遭到的破坏和修补。",
+    "note": "历史学家 Frank Holt 记述，体内木支架经碳十四测年证实为近代材料。它们记录了木乃伊在近代遭到的破坏和修补。",
     "source": "https://blog.oup.com/2024/07/diary-of-a-dead-man/",
     "source_basis": "现场展签",
     "sensitive": true,
@@ -662,8 +662,8 @@
     "id": "E16",
     "museum_id": "met",
     "owner": "大都会艺术博物馆",
-    "title": "Wah 箱形木棺与葬具陈列",
-    "english": "Coffin of Wah",
+    "title": "瓦赫的箱形木棺与葬具陈列",
+    "english": "Box Coffin and Burial Display of Wah",
     "date": "约公元前1981—1975年",
     "start": -1981,
     "end": -1975,
@@ -671,22 +671,22 @@
     "type": "木棺",
     "accession": "20.3.202a,b",
     "material": "针叶木（云杉或雪松）、彩绘",
-    "origin": "底比斯南阿萨西夫，Wah墓。1920年大都会发掘",
+    "origin": "底比斯 South Asasif，瓦赫墓。1920年大都会发掘",
     "main": "3869",
     "labels": [
       "3870"
     ],
     "extras": [],
     "text": "黄色棺身的长边写着供养祷文，头部一侧画出双眼。展柜上方展开的织物，让人想到包裹、安置与开启这具棺的不同过程。",
-    "note": "棺旁陈列的包裹模型并非原木乃伊。原遗体已于1939年解裹。馆录墓号MMA 1102，现场旧签为MMA 1107。",
+    "note": "棺旁陈列的包裹模型并非原木乃伊。原遗体已于1939年解裹。馆录墓号 MMA 1102，现场旧签为 MMA 1107。",
     "source": "https://www.metmuseum.org/art/collection/search/545123",
     "source_basis": "馆方档案与现场照片",
     "sensitive": false,
     "publication_mode": "main_or_supplement",
     "visit_date": null,
     "person": {
-      "name": "Wah",
-      "identity": "Meketre庄园管事"
+      "name": "瓦赫（Wah）",
+      "identity": "梅克特庄园管事"
     },
     "period_ids": [
       "middle"
@@ -702,11 +702,14 @@
     ],
     "icon_ids": [],
     "discovery_ids": [],
-    "tomb": "MMA 1102，Meketre墓旁",
+    "tomb": "MMA 1102，梅克特墓旁",
     "verification": {
       "identity": "馆方档案与现场照片",
       "geography": "以逐件来源说明为准；关联地点不等于制作地"
-    }
+    },
+    "refs": [
+      "zh-wah"
+    ]
   },
   {
     "id": "E17",
@@ -769,7 +772,7 @@
     "type": "木棺",
     "accession": "96.4.1–3",
     "material": "木、灰泥、彩绘",
-    "origin": "代尔巴哈里哈特谢普苏特祭庙。1894—1895年EEF发掘",
+    "origin": "代尔巴哈里哈特谢普苏特祭庙。1894—1895年 EEF 发掘",
     "main": "3872",
     "labels": [
       "3873"
@@ -828,7 +831,7 @@
     ],
     "extras": [],
     "text": "目光、卷发和颈间的金饰让人先想到一个人的容貌。它原本附在木乃伊的头部位置，肖像的相似感与葬仪中的转化并不矛盾。",
-    "note": "1937年经Spink与Brummer进入纳尔逊收藏。",
+    "note": "1937年经 Spink 与 Brummer 进入纳尔逊收藏。",
     "source": "https://art.nelson-atkins.org/objects/3941/portrait-of-a-woman",
     "source_basis": "馆方档案与现场照片",
     "sensitive": false,
@@ -871,7 +874,7 @@
     "type": "成套葬具",
     "accession": "2007.12.1.A-C；2007.12.2.A,B；2007.12.3；2007.12.4.A/B；2007.12.5/6",
     "material": "木、灰泥、彩绘、复合材料及金箔",
-    "origin": "馆方依据铭文推测来自赫尔摩波利斯",
+    "origin": "馆方依据铭文推测来自赫尔莫波利斯",
     "main": "3886",
     "labels": [
       "3879",
@@ -893,7 +896,7 @@
       "3894"
     ],
     "text": "先看外棺上方举手的神祇，再看下方执刀的审判者。内棺把她塑成金色面容，贴身的面具与胸饰又增添一层保护。这组葬具让来世成为可以一层层走近的空间。",
-    "note": "原木乃伊未随葬具保存于馆中。赫尔摩波利斯是铭文推测，不是已确证的发掘地点。",
+    "note": "原木乃伊未随葬具保存于馆中。赫尔莫波利斯是铭文推测，不是已确证的发掘地点。",
     "source": "https://art.nelson-atkins.org/objects/53671/outer-coffin-of-meretites",
     "source_basis": "馆方档案与现场照片",
     "sensitive": false,
@@ -949,14 +952,14 @@
     "type": "绘画",
     "accession": "1971.137",
     "material": "木板蜡画、金箔",
-    "origin": "哈瓦拉（Hawara）",
+    "origin": "哈瓦拉",
     "main": "3896",
     "labels": [
       "3897"
     ],
     "extras": [],
     "text": "短卷发上覆着一圈金叶，眼睛直视前方。嘴唇也带着金色。颜料塑造活人的面容，金箔则把她与来世的光明联系起来。",
-    "note": "金唇与akh的联系为馆方解释，见馆方图录。",
+    "note": "金唇与阿赫（akh）的联系为馆方解释，见馆方图录。",
     "source": "https://www.clevelandart.org/art/1971.137",
     "source_basis": "馆方档案与现场照片",
     "sensitive": false,
@@ -1007,7 +1010,7 @@
     ],
     "extras": [],
     "text": "棺盖与敞开的棺底并列，正好能比较外表与内部同样密集的图像。神祇、文字和反复出现的颜色，使棺本身成为包围身体的一座宇宙。",
-    "note": "Bakenmut约前1000—900年，1914.561。Nesykhonsu约前976—889年，1914.714。同柜展出的棺盖与棺底未必原本成套。",
+    "note": "Bakenmut 约前1000—900年，1914.561。Nesykhonsu 约前976—889年，1914.714。同柜展出的棺盖与棺底未必原本成套。",
     "source": "https://www.clevelandart.org/art/1914.561",
     "source_basis": "馆方档案与现场照片",
     "sensitive": false,
@@ -1088,7 +1091,7 @@
     "id": "E25",
     "museum_id": "cleveland",
     "owner": "克利夫兰美术馆",
-    "title": "Senbi 箱形木棺",
+    "title": "辛比的箱形木棺",
     "english": "Coffin of Senbi",
     "date": "约公元前1918—1859年，第12王朝",
     "start": -1918,
@@ -1097,7 +1100,7 @@
     "type": "木棺",
     "accession": "1914.716",
     "material": "雪松木、灰泥、彩绘",
-    "origin": "梅尔（Meir）",
+    "origin": "梅厄",
     "main": "3904",
     "labels": [
       "3905"
@@ -1111,7 +1114,7 @@
     "publication_mode": "main_or_supplement",
     "visit_date": null,
     "person": {
-      "name": "Senbi",
+      "name": "辛比（Senbi）",
       "identity": null
     },
     "period_ids": [
@@ -1156,7 +1159,7 @@
       "3908"
     ],
     "extras": [],
-    "text": "从宽领、展翼甲虫看到神船与葬床，图像依身体纵向逐层展开。外壳中的女性，在现代研究与展示中被称作Mery。这并非从古代铭文发现的本名。",
+    "text": "从宽领、展翼甲虫看到神船与葬床，图像依身体纵向逐层展开。外壳中的女性，在现代研究与展示中被称作 Mery。这并非从古代铭文发现的本名。",
     "note": "1941年与大都会交换入藏。现场旧签列前945—712年，现行馆录缩小到前9世纪后半至前8世纪前半。",
     "source": "https://art.thewalters.org/object/79.1/",
     "source_basis": "馆方档案与现场照片",
@@ -1421,7 +1424,7 @@
     ],
     "extras": [],
     "text": "一双黑眼睛嵌在金色的脸上。假发两边垂到胸前，末端画着小小的神龛。工匠把亚麻布逐层粘合，覆上灰泥，塑出一张理想化的面容。",
-    "note": "安妮特·芬尼根于1931年捐赠。馆方图录题为 Mummy Mask，年代从图录。现场展签标作约公元前305年至公元100年。",
+    "note": "Annette Finnigan 于1931年捐赠。馆方图录题为 Mummy Mask，年代从图录。现场展签标作约公元前305年至公元100年。",
     "source": "https://emuseum.mfah.org/objects/44427/mummy-mask",
     "sensitive": false,
     "publication_mode": "main_or_supplement",
@@ -1510,7 +1513,7 @@
     ],
     "extras": [],
     "text": "紫衣两肩各有一道深色镶边，项链的两根系带垂在颈侧。凑近看，嘴唇下方几笔短促的暗色就托出了下巴的弧度。",
-    "note": "伊莎贝尔·威尔逊遗赠。2013年旧藏展图版可对照辨认，题名和年代依本次现场展签第二项。",
+    "note": "Isabel Brown Wilson 遗赠。2013年旧藏展图版可对照辨认，题名和年代依本次现场展签第二项。",
     "source": "https://static1.squarespace.com/static/542599bfe4b0e138199410f5/t/543d70a8e4b0c0d37f4fceb0/1413312680176/MFAH_Gifts%2Bfrom%2Bthe%2BPast_Isabel%2BBrown%2BWilson_Exhibition%2BNotice.pdf",
     "sensitive": false,
     "publication_mode": "main_or_supplement",
@@ -1626,7 +1629,7 @@
     "id": "E36",
     "museum_id": "slam",
     "owner": "圣路易斯华盛顿大学米尔德里德·莱恩·肯珀美术馆",
-    "title": "赫努特韦杰布木棺及木乃伊",
+    "title": "Henut-wedjebu 木棺及木乃伊",
     "english": "Mummy and Coffin of Henut-wedjebu",
     "date": "公元前1390—1352年",
     "start": -1390,
@@ -1635,7 +1638,7 @@
     "type": "木棺",
     "accession": "WU 2292",
     "material": "木材、沥青、金",
-    "origin": "底比斯帝王谷 Hatiay墓",
+    "origin": "底比斯帝王谷 Hatiay 墓",
     "main": "4788",
     "labels": [
       "4794"
@@ -1646,7 +1649,7 @@
       "4793"
     ],
     "text": "黑色棺身与金色条带形成鲜明对比，铭文记录墓主人为阿蒙神歌者。",
-    "note": "查尔斯·帕森斯于 1896 年捐赠。肯珀美术馆的图录定为约公元前1391至前1350年。",
+    "note": "Charles Parsons 于 1896 年捐赠。肯珀美术馆的图录定为约公元前1391至前1350年。",
     "source": "https://www.kemperartmuseum.wustl.edu/collection/search-results/wu-2292-unknown-egyptian-coffin-and-mummy-of-henut-wedjebu-13911350-bc",
     "sensitive": true,
     "publication_mode": "main_or_supplement",
@@ -1674,7 +1677,7 @@
     "id": "E37",
     "museum_id": "slam",
     "owner": "圣路易斯美术馆",
-    "title": "凯奈弗尔内费尔木乃伊面具",
+    "title": "Kay-neferwy 木乃伊面具",
     "english": "Mummy Mask of Kay-neferwy (Ka-Nefer-Nefer)",
     "date": "第19王朝，公元前1295—1186年",
     "start": -1295,
@@ -1690,7 +1693,7 @@
     ],
     "extras": [],
     "text": "面具下端，双腕交叠处藏着一幅小小的祭祀图。墓主跪在船中，面向奥西里斯。这件面具离开埃及的经过曾引起争议。",
-    "note": "据馆方记录，扎卡里亚·戈内姆于 1951 或 1952 年在萨卡拉发掘这件面具。圣路易斯美术馆于 1998 年购藏。馆方现将墓主名字转写为 Kay-neferwy。",
+    "note": "据馆方记录，Mohammed Zakaria Goneim 于 1951 或 1952 年在萨卡拉发掘这件面具。圣路易斯美术馆于 1998 年购藏。旧文献中也可见 Ka-Nefer-Nefer 这一拼法。",
     "source": "https://www.slam.org/collection/objects/29655/",
     "sensitive": false,
     "publication_mode": "main_or_supplement",
@@ -1806,7 +1809,7 @@
     "id": "E40",
     "museum_id": "slam",
     "owner": "圣路易斯美术馆",
-    "title": "阿蒙奈斯塔维纳赫特木乃伊与彩绘外壳",
+    "title": "Amen-nestawy-nakht 木乃伊与彩绘外壳",
     "english": "Mummy and Cartonnage of Amen-nestawy-nakht",
     "date": "第22王朝，公元前945—715年",
     "start": -945,
@@ -1851,8 +1854,8 @@
   {
     "id": "E41",
     "museum_id": "slam",
-    "owner": "华盛顿大学米尔德里德·莱恩·肯珀艺术博物馆",
-    "title": "帕迪梅内赫木棺与木乃伊",
+    "owner": "圣路易斯华盛顿大学米尔德里德·莱恩·肯珀美术馆",
+    "title": "Padi-menekh 木棺与木乃伊",
     "english": "Mummy and Coffin of Padi-menekh",
     "date": "托勒密时期，公元前332—30年",
     "start": -332,
@@ -1861,7 +1864,7 @@
     "type": "木棺与木乃伊",
     "accession": "2001.87a-d",
     "material": "木、颜料、金、彩绘外壳与亚麻",
-    "origin": "阿赫米姆",
+    "origin": "艾赫米姆",
     "main": "4805",
     "labels": [
       "4809"
@@ -1967,7 +1970,7 @@
     "museum_id": "hmns",
     "owner": "波士顿美术馆",
     "accession": "06.2013.095",
-    "origin": "代尔拜尔沙，杰胡提纳赫特墓",
+    "origin": "代尔拜尔沙，Djehutynakht 墓",
     "date": "第12王朝，约公元前1991—1782年",
     "period": "middle",
     "start": -1991,
@@ -2097,7 +2100,7 @@
     "museum_id": "hmns",
     "owner": "大都会艺术博物馆",
     "accession": "86.1.43（大都会）",
-    "origin": "阿赫米姆",
+    "origin": "艾赫米姆",
     "date": "托勒密时期，约公元前332—30年",
     "period": "ptolemaic",
     "start": -332,
@@ -2199,7 +2202,7 @@
     "labels": [
       "h5691"
     ],
-    "text": "整口棺上只画了一双眼睛。把它与棺的短边对照，就会发现双眼偏在一头，正是死者侧卧时面部所在的地方。棺主与引导亡者的「开路者」神同名。",
+    "text": "整口棺上只画了一双眼睛。把它与棺的短边对照，就会发现双眼偏在一头，正是死者侧卧时面部所在的地方。棺主与引导亡者的「开路者」乌普奥特同名。",
     "note": "",
     "refs": [],
     "source_basis": "现场展签"
@@ -2444,7 +2447,7 @@
     "type": "复合材料外壳",
     "material": "亚麻、灰泥、彩绘",
     "museum_id": "hmns",
-    "owner": "伊冯娜·沃森博士与安东尼·沃森旧藏",
+    "owner": "Dr. Yvonne and Anthony Watson 旧藏",
     "accession": "2015.2140",
     "origin": "",
     "date": "第25王朝，约公元前747—664年",

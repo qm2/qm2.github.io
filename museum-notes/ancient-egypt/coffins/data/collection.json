@@ -291,14 +291,14 @@
     },
     "tomb": null,
     "id": "R04",
-    "title": "卡尔与伊杜猎禽图",
+    "title": "Qar 与 Idu 猎禽图",
     "english": "Hunting Relief of Qar and Idu",
     "type": "墓室与神庙浮雕",
     "material": "彩绘石灰岩",
     "museum_id": "hmns",
     "owner": "波士顿美术馆",
     "accession": "27.1130（波士顿）",
-    "origin": "吉萨卡尔墓 G 7101",
+    "origin": "吉萨 Qar 墓 G 7101",
     "date": "第6王朝，佩皮一世时或稍后",
     "period": "old",
     "start": -2332,
@@ -308,8 +308,8 @@
     "labels": [
       "h5602"
     ],
-    "text": "卡尔扬臂举起弯曲的投棒，身后的伊杜已经提着三只鸭子。两人之间只隔一道直线，雕法却变了。卡尔的身体有细微的起伏，伊杜小得多，也刻得更平。",
-    "note": "伊杜的墓 G 7102 就在隔壁。展签推测他是卡尔的儿子，两座墓里的家族称谓却使长幼关系难以断定。哈佛大学与波士顿美术馆联合发掘。",
+    "text": "Qar 扬臂举起弯曲的投棒，身后的 Idu 已经提着三只鸭子。两人之间只隔一道直线，雕法却变了。Qar 的身体有细微的起伏，Idu 小得多，也刻得更平。",
+    "note": "Idu 的墓 G 7102 就在隔壁。展签推测他是 Qar 的儿子，两座墓里的家族称谓却使长幼关系难以断定。哈佛大学与波士顿美术馆联合发掘。",
     "refs": [
       "qar"
     ],
@@ -338,7 +338,7 @@
     "museum_id": "hmns",
     "owner": "波士顿美术馆",
     "accession": "06.2013.127",
-    "origin": "可能出自孟斐斯",
+    "origin": "可能出自孟菲斯",
     "date": "第19王朝，约公元前1293—1185年",
     "period": "new",
     "start": -1293,
@@ -427,7 +427,7 @@
       "h5616"
     ],
     "text": "圣甲虫平底刻着国王和王后的尊号，接着记下国王在即位头十年亲手射杀了 102 头狮子。这是王室成批制作、用来传扬功业的纪念物。",
-    "note": "查尔斯·赖茨曼赠予莱斯大学。",
+    "note": "Charles Wrightsman 赠予莱斯大学。",
     "refs": [
       "lion"
     ],
@@ -532,7 +532,7 @@
     "museum_id": "hmns",
     "owner": "波士顿美术馆",
     "accession": "06.2013.064",
-    "origin": "底比斯西岸，代尔巴哈里，门图霍特普二世祭庙",
+    "origin": "底比斯西岸，代尔巴哈里，孟图霍特普二世祭庙",
     "date": "第11王朝，约公元前2010—1998年",
     "period": "middle",
     "start": -2010,
@@ -699,7 +699,7 @@
     "labels": [
       "h5634"
     ],
-    "text": "哈托尔的女歌者摇动叉铃，向鹰首的拉·荷拉赫提致敬。场景两旁各有一根标杆，左为东，右为西，太阳一天的路程就落在这两点之间。",
+    "text": "哈托尔的女歌者摇动叉铃，向鹰首的拉-哈拉赫提致敬。场景两旁各有一根标杆，左为东，右为西，太阳一天的路程就落在这两点之间。",
     "note": "",
     "refs": [],
     "source_basis": "现场展签"
@@ -801,7 +801,7 @@
     "type": "碑刻",
     "material": "石灰岩",
     "museum_id": "hmns",
-    "owner": "埃默里大学迈克尔·卡洛斯博物馆",
+    "owner": "埃默里大学迈克尔·C.卡洛斯博物馆",
     "accession": "18.2014.24",
     "origin": "",
     "date": "托勒密时期，约公元前332—30年",
@@ -813,7 +813,7 @@
     "labels": [
       "h5640"
     ],
-    "text": "母神哈特梅希特头顶一条鱼。与她同在的公羊首神巴奈布杰德和幼神哈波克拉底，组成尼罗河三角洲门德斯城供奉的一家三神。",
+    "text": "母神 Hatmehit 头顶一条鱼。与她同在的公羊首神 Banebdjedet 和幼神哈尔波克拉特斯，组成尼罗河三角洲门德斯城供奉的一家三神。",
     "note": "",
     "refs": [],
     "source_basis": "现场展签"
@@ -834,7 +834,7 @@
     },
     "tomb": null,
     "id": "R10",
-    "title": "奈弗尔墓门楣",
+    "title": "Nefer 墓门楣",
     "english": "Lintel from the Tomb of Nefer",
     "type": "墓室与神庙浮雕",
     "material": "石灰岩",
@@ -851,7 +851,7 @@
     "labels": [
       "h5651"
     ],
-    "text": "圆柱形的石门楣模仿房屋的原木横梁。铭文列出奈弗尔的头衔，包括书吏总管、胡夫金字塔的守密人和国库总管。",
+    "text": "圆柱形的石门楣模仿房屋的原木横梁。铭文列出 Nefer 的头衔，包括书吏总管、胡夫金字塔的守密人和国库总管。",
     "note": "",
     "refs": [],
     "source_basis": "现场展签"
@@ -872,7 +872,7 @@
     },
     "tomb": null,
     "id": "R11",
-    "title": "女祭司因提的假门",
+    "title": "女祭司 Inti 的假门",
     "english": "False Door of Inti",
     "type": "墓室与神庙浮雕",
     "material": "石灰岩",
@@ -892,8 +892,8 @@
     "labels": [
       "h5651"
     ],
-    "text": "门上方的小方格里，哈托尔女祭司因提坐在自己的名字对面。两边门框上的文字像镜像一样相对。外框向阿努比斯祈求安葬，内框向奥西里斯祈求节日里有人为她献上面包和啤酒。",
-    "note": "哈佛大学与波士顿美术馆联合发掘。同柜上方的圆柱门楣属于奈弗尔。",
+    "text": "门上方的小方格里，哈托尔女祭司 Inti 坐在自己的名字对面。两边门框上的文字像镜像一样相对。外框向阿努比斯祈求安葬，内框向奥西里斯祈求节日里有人为她献上面包和啤酒。",
+    "note": "哈佛大学与波士顿美术馆联合发掘。同柜上方的圆柱门楣属于 Nefer。",
     "refs": [],
     "source_basis": "现场展签"
   },
@@ -1114,7 +1114,7 @@
     "museum_id": "hmns",
     "owner": "波士顿美术馆",
     "accession": "06.2013.091",
-    "origin": "纳迦代尔",
+    "origin": "Naga ed-Deir",
     "date": "第12王朝，阿蒙涅姆赫特一世在位第30年",
     "period": "middle",
     "start": -1991,
@@ -1390,7 +1390,7 @@
     "labels": [
       "h5743"
     ],
-    "text": "白底上几道红线勾出薄衣的褶子。女歌者举起双手，面对太阳神拉·荷拉赫提。神头顶那轮朱红的太阳，几乎占满了碑顶左半边。",
+    "text": "白底上几道红线勾出薄衣的褶子。女歌者举起双手，面对太阳神拉-哈拉赫提。神头顶那轮朱红的太阳，几乎占满了碑顶左半边。",
     "note": "",
     "refs": [],
     "source_basis": "现场展签"
@@ -1432,8 +1432,8 @@
       "h5746",
       "h5747"
     ],
-    "text": "正面画了两次 Horkheb。左边，他向初升的太阳神拉·荷拉赫提祈祷，文字从右往左读。右边，他向落日之神阿图姆祈祷，文字也调转方向。翻到背面，伊西斯和奈芙蒂斯守着一根戴冠的杰德柱，象征奥西里斯的脊柱。",
-    "note": "法国沃居埃侯爵在 1910 年以前取得此碑，后由家族递藏。佳士得图录指出，穆恩罗 1973 年专著所列的相近木碑中，只有另一件也画了两面。这个数字只限于书中那组作品。",
+    "text": "正面画了两次 Horkheb。左边，他向初升的太阳神拉-哈拉赫提祈祷，文字从右往左读。右边，他向落日之神阿图姆祈祷，文字也调转方向。翻到背面，伊西斯和奈芙蒂斯守着一根戴冠的杰德柱，象征奥西里斯的脊柱。",
+    "note": "法国的 Marquis de Vogüé 在 1910 年以前取得此碑，后由家族递藏。佳士得图录指出，Peter Munro 1973 年专著所列的相近木碑中，只有另一件也画了两面。这个数字只限于书中那组作品。",
     "refs": [
       "hork"
     ],
@@ -1579,7 +1579,7 @@
     "museum_id": "hmns",
     "owner": "承诺捐赠，现为借展",
     "accession": "25.2025.01",
-    "origin": "可能来自阿赫米姆",
+    "origin": "可能来自艾赫米姆",
     "date": "托勒密时期，约公元前332—30年",
     "period": "ptolemaic",
     "start": -332,
@@ -1590,7 +1590,7 @@
       "h5777",
       "h5778"
     ],
-    "text": "像主 Naymenu 为敏神摇奏叉铃。木像把孟斐斯的普塔和索卡尔与阿拜多斯的奥西里斯合为一神，造物与死后重生也就联系在一起。",
+    "text": "像主 Naymenu 为敏神摇奏叉铃。木像把孟菲斯的普塔和索卡尔与阿拜多斯的奥西里斯合为一神，造物与死后重生也就联系在一起。",
     "note": "Susanne 与 William E. Pritchard III 借展并承诺捐赠。",
     "refs": [],
     "source_basis": "现场展签"
@@ -1649,8 +1649,8 @@
     },
     "tomb": null,
     "id": "P01",
-    "title": "盘腿坐着的书吏",
-    "english": "Le scribe accroupi · The Seated Scribe",
+    "title": "盘腿而坐的书吏",
+    "english": "The Seated Scribe",
     "type": "人物雕像",
     "material": "彩绘石灰岩、雪花石膏、水晶与铜",
     "museum_id": "louvre",
@@ -1669,7 +1669,8 @@
     "text": "左手还捏着展开的纸草，右手拇指和食指间空出一条笔缝。他抬头望向面前的人，像是在等下一句话。虹膜用水晶嵌成，铜边勾出眼眶，光落进去，目光便有了神采。",
     "note": "马里埃特于1850年发现这尊像。书吏姓名不详。展签定在第4或第5王朝，卢浮宫现有档案倾向第4王朝。",
     "refs": [
-      "visit-s"
+      "visit-s",
+      "zh-scribe"
     ],
     "source": "https://collections.louvre.fr/en/ark%3A/53355/cl010006582",
     "publication_mode": "label_supported",
@@ -1690,7 +1691,7 @@
     "tomb": null,
     "id": "P02",
     "title": "阿肯那顿胸像",
-    "english": "Akhenaten · Akhénaton",
+    "english": "Bust of Akhenaten",
     "type": "人物雕像",
     "material": "石灰岩，残存彩绘",
     "museum_id": "louvre",
@@ -1706,10 +1707,11 @@
     "labels": [
       "n5798"
     ],
-    "text": "王冠很宽，往下收成瘦长的脸。眼睑向外斜挑，嘴唇却沉沉地垂下。和图坦卡蒙头像并看，两张脸上的曲线既相似又有区别。",
+    "text": "阿肯那顿原名阿蒙霍特普四世（Amenhotep IV）。王冠很宽，往下收成瘦长的脸。眼睑向外斜挑，嘴唇却沉沉地垂下。和图坦卡蒙头像并看，两张脸上的曲线既相似又有区别。",
     "note": "1905年购藏。卢浮宫根据风格推测出土地，确切地点不详。",
     "refs": [
-      "visit-la"
+      "visit-la",
+      "zh-pers"
     ],
     "source": "https://collections.louvre.fr/en/ark%3A/53355/cl010006986",
     "publication_mode": "label_supported",
@@ -1730,7 +1732,7 @@
     "tomb": null,
     "id": "P03",
     "title": "塔尼斯大狮身人面像",
-    "english": "Grand sphinx de Tanis",
+    "english": "Great Sphinx of Tanis",
     "type": "狮身人面像",
     "material": "粉红花岗岩",
     "museum_id": "louvre",
@@ -1746,8 +1748,8 @@
     "labels": [
       "n5800"
     ],
-    "text": "胸前和底座有拉美西斯二世的名字，右肩又刻着他儿子麦伦普塔的名字。最初主人的名字已经被抹掉。古像换了主人，有时只需改掉几行字。",
-    "note": "现场展签定在第13王朝，约公元前1750年。卢浮宫线上记录还列有更早的断代，初刻年代有争议。1826年随亨利·索尔特收藏入馆。",
+    "text": "胸前和底座有拉美西斯二世的名字，右肩又刻着他儿子美内普塔的名字。最初主人的名字已经被抹掉。古像换了主人，有时只需改掉几行字。",
+    "note": "现场展签定在第13王朝，约公元前1750年。卢浮宫线上记录还列有更早的断代，初刻年代有争议。1826年随 Henry Salt 收藏入馆。",
     "refs": [
       "visit-lt"
     ],
@@ -1774,7 +1776,7 @@
     "tomb": null,
     "id": "R19",
     "title": "塞提一世与哈托尔",
-    "english": "Relief de Séthi Ier et Hathor",
+    "english": "Seti I and Hathor",
     "type": "建筑与浮雕",
     "material": "彩绘石灰岩",
     "museum_id": "louvre",
@@ -1791,7 +1793,8 @@
     "text": "两人在腰间牵着手。哈托尔用另一只手把珠串递到国王面前。再看两人肩头，薄衣下透出肌肤的红褐色，细密的褶线一直延伸到袖口。",
     "note": "这块高约2.27米的墙面来自塞提一世墓。商博良参加的法国与托斯卡纳联合考察队将它带走，1830年运抵卢浮宫。",
     "refs": [
-      "visit-5801"
+      "visit-5801",
+      "zh-tomb"
     ],
     "source": "https://collections.louvre.fr/ark%3A/53355/cl010009693",
     "publication_mode": "catalogue_supported",
@@ -1851,8 +1854,8 @@
     },
     "tomb": null,
     "id": "D02",
-    "title": "塞赫麦特女神坐像",
-    "english": "Sekhmet",
+    "title": "塞赫迈特女神坐像",
+    "english": "Seated Statue of Sekhmet",
     "type": "神祇与动物",
     "material": "花岗闪长岩",
     "museum_id": "vatican",
@@ -1870,7 +1873,9 @@
     ],
     "text": "狮耳藏在日轮下，鬃毛落到胸前。对照纽约的几尊，能看出工匠怎样在相同的姿势里调整脸宽、眼形和鬃毛的刻法。",
     "note": "",
-    "refs": [],
+    "refs": [
+      "zh-sh"
+    ],
     "source": "",
     "publication_mode": "label_supported",
     "source_basis": "现场展签"
@@ -1889,7 +1894,7 @@
     },
     "tomb": null,
     "id": "S13",
-    "title": "安赫哈皮墓碑与阿拉米文铭刻",
+    "title": "Ankh-Hapy 墓碑与阿拉米文铭刻",
     "english": "Funerary Stela of Ankh-Hapy with an Aramaic Inscription",
     "type": "纪念碑",
     "material": "石灰岩",
@@ -2005,7 +2010,7 @@
     },
     "tomb": null,
     "id": "R20",
-    "title": "伊里的假门",
+    "title": "Iry 的假门",
     "english": "False Door of Iryenakhty, Called Iry",
     "type": "建筑与浮雕",
     "material": "石灰岩",
@@ -2022,7 +2027,7 @@
     "labels": [
       "n5815"
     ],
-    "text": "每一层门框都朝里收，直到正中只余一条狭缝。祭品摆在门前，墓主的名字则沿着门框反复出现。把它放回佩尔内布墓祭室那样的空间里，就能明白人们从哪一侧接近死者。",
+    "text": "每一层门框都朝里收，直到正中只余一条狭缝。祭品摆在门前，墓主的名字则沿着门框反复出现。把它放回朋内布墓祭室那样的空间里，就能明白人们从哪一侧接近死者。",
     "note": "",
     "refs": [],
     "source": "",
@@ -2102,7 +2107,7 @@
     "labels": [
       "n5819"
     ],
-    "text": "船身两头翘起，几名船员在狭窄的甲板上分列。和麦克特拉墓的大船相比，这条小船用很少的几个人，就交代了行船时各自的位置。",
+    "text": "船身两头翘起，几名船员在狭窄的甲板上分列。和梅克特墓的大船相比，这条小船用很少的几个人，就交代了行船时各自的位置。",
     "note": "",
     "refs": [],
     "source": "",
@@ -2187,7 +2192,9 @@
     ],
     "text": "哈皮双手托着一块宽大的供桌。顺着两臂往下看，供桌斜伸到观看者面前，河水带来的丰饶在这里有了分量。1811至1813年间出土。",
     "note": "",
-    "refs": [],
+    "refs": [
+      "zh-hapy"
+    ],
     "source": "",
     "publication_mode": "label_supported",
     "source_basis": "现场展签"
@@ -2225,7 +2232,9 @@
     ],
     "text": "与维伊的哈皮像相比，这尊神像的身体更修长。它曾是花园中的喷泉，埃及人祈盼的尼罗河泛滥，在罗马庭园里成了流动的水景。",
     "note": "",
-    "refs": [],
+    "refs": [
+      "zh-hapy"
+    ],
     "source": "",
     "publication_mode": "label_supported",
     "source_basis": "现场展签"
@@ -2362,7 +2371,7 @@
     },
     "tomb": null,
     "id": "P04",
-    "title": "门图霍特普二世头像",
+    "title": "孟图霍特普二世头像",
     "english": "Head of Mentuhotep II",
     "type": "人物雕像",
     "material": "砂岩",
@@ -2382,7 +2391,8 @@
     "text": "高耸的白冠把脸衬得很短，眼睛却横向拉得很长。背柱上保留了王名。这位从底比斯出发重新统一埃及的国王，正处在第一中间期与中王国之交。",
     "note": "",
     "refs": [
-      "visit-ve"
+      "visit-ve",
+      "zh-thebes"
     ],
     "source": "https://www.museivaticani.va/content/museivaticani/en/collezioni/musei/museo-gregoriano-egizio/sala-v--statuario/testa-del-faraone-mentuhotep-ii.html",
     "publication_mode": "label_supported",
@@ -2419,10 +2429,11 @@
     "labels": [
       "n5838"
     ],
-    "text": "这尊像最初刻的是阿蒙霍特普三世的妻子泰伊。到了第19王朝，拉美西斯二世把它改作母亲图雅的像。面容和铭文因此属于两代王室。",
+    "text": "这尊像最初刻的是阿蒙霍特普三世的妻子泰伊。到了第19王朝，拉美西斯二世把它改作自己的母亲图雅的像。面容和铭文因此属于两代王室。",
     "note": "它后来又被运到罗马，与托勒密王室的雕像同在萨卢斯特花园一带出土。",
     "refs": [
-      "visit-vd"
+      "visit-vd",
+      "zh-queen"
     ],
     "source": "https://www.museivaticani.va/content/museivaticani/en/collezioni/musei/museo-gregoriano-egizio/sala-v--statuario/statua-della-regina-tuia.html",
     "publication_mode": "label_supported",
@@ -2486,7 +2497,7 @@
     },
     "tomb": null,
     "id": "D03",
-    "title": "阿庇斯神牛首人身像",
+    "title": "阿匹斯神牛首人身像",
     "english": "Torso of Apis",
     "type": "神祇与动物",
     "material": "花岗岩",
@@ -2564,14 +2575,14 @@
     },
     "tomb": null,
     "id": "R21",
-    "title": "佩尔内布墓祭室",
+    "title": "朋内布墓祭室",
     "english": "Mastaba Tomb of Perneb",
     "type": "建筑与浮雕",
     "material": "彩绘石灰岩",
     "museum_id": "met",
     "owner": "大都会艺术博物馆",
     "accession": "13.183.3",
-    "origin": "萨卡拉，左塞尔阶梯金字塔以北",
+    "origin": "萨卡拉，乔赛尔阶梯金字塔以北",
     "date": "古王国，约公元前2381—2323年",
     "period": "old",
     "start": -2381,
@@ -2582,9 +2593,10 @@
       "n5846"
     ],
     "text": "站在祭室入口，左右两壁的送供人把目光引向正中的假门。平常在展柜里看到的门框、供桌和浮雕，在这里都回到了彼此对应的位置。",
-    "note": "佩尔内布是负责国王更衣、加冠的宫廷官员。墓的地上建筑于1913年入藏大都会，馆内重新搭建时也使用了补配石材。",
+    "note": "朋内布是负责国王更衣、加冠的宫廷官员。墓的地上建筑于1913年入藏大都会，馆内重新搭建时也使用了补配石材。",
     "refs": [
-      "visit-e"
+      "visit-e",
+      "zh-mete"
     ],
     "source": "https://www.metmuseum.org/art/collection/search/543937",
     "publication_mode": "label_supported",
@@ -2604,14 +2616,14 @@
     },
     "tomb": null,
     "id": "A15",
-    "title": "麦克特拉墓的划桨葬船",
-    "english": "Model Paddling Boat",
+    "title": "梅克特墓的划桨葬船",
+    "english": "Model Paddling Boat from the Tomb of Meketre",
     "type": "船模",
     "material": "彩绘木",
     "museum_id": "met",
     "owner": "大都会艺术博物馆",
     "accession": "20.3.5",
-    "origin": "底比斯西岸，麦克特拉墓模型室",
+    "origin": "底比斯西岸，梅克特墓模型室",
     "date": "中王国，约公元前1981—1975年",
     "period": "middle",
     "start": -1981,
@@ -2624,7 +2636,8 @@
     "text": "十六人划桨，手臂高低稍有错落，船就像动了起来。船尾有两支舵，固定在顶端雕成鹰头的立柱上。舱篷下坐着墓主，身前的大奠酒壶点明这趟船的用途。",
     "note": "1920年，大都会考古队在墓道旁发现一间未受扰动的小室，船、作坊和送供女子一起保存在里面。",
     "refs": [
-      "visit-aa"
+      "visit-aa",
+      "zh-metc"
     ],
     "source": "https://www.metmuseum.org/art/collection/search/544211",
     "publication_mode": "label_supported",
@@ -2644,14 +2657,14 @@
     },
     "tomb": null,
     "id": "P07",
-    "title": "麦克特拉墓的献供女子",
-    "english": "Estate Figure · Offering Bearer",
+    "title": "梅克特墓的献供女子",
+    "english": "Offering Bearer from the Tomb of Meketre",
     "type": "人物雕像",
     "material": "彩绘木",
     "museum_id": "met",
     "owner": "大都会艺术博物馆",
     "accession": "20.3.7",
-    "origin": "底比斯西岸，麦克特拉墓模型室",
+    "origin": "底比斯西岸，梅克特墓模型室",
     "date": "中王国，约公元前1981—1975年",
     "period": "middle",
     "start": -1981,
@@ -2664,7 +2677,8 @@
     "text": "一只手稳住头顶的篮子，另一只手倒提一只鸭。女子正迈步向前，裙上细密的彩纹却一层层排得很稳。她把整座庄园能供给墓主的食物带来了。",
     "note": "出土时，两尊高大的女子像分立在22组模型两边。另一尊现藏开罗埃及博物馆。",
     "refs": [
-      "visit-c"
+      "visit-c",
+      "zh-metc"
     ],
     "source": "https://www.metmuseum.org/art/collection/search/544210",
     "publication_mode": "label_supported",
@@ -2704,7 +2718,8 @@
     "text": "长裙是真正的亚麻布，下面还画着白色短裙。1920年出土时，小像就在瓦赫的棺内，靠近木乃伊脚边。和他那具箱形木棺一起看，就知道它原本藏在哪里。",
     "note": "",
     "refs": [
-      "visit-n"
+      "visit-n",
+      "zh-wah"
     ],
     "source": "https://www.metmuseum.org/art/collection/search/545111",
     "publication_mode": "label_supported",
@@ -2724,14 +2739,14 @@
     },
     "tomb": null,
     "id": "S16",
-    "title": "守门人马阿提墓碑",
-    "english": "Stela of the Gatekeeper Maati · Maaty",
+    "title": "守门人 Maati 墓碑",
+    "english": "Stela of the Gatekeeper Maati (Maaty)",
     "type": "纪念碑",
     "material": "石灰岩",
     "museum_id": "met",
     "owner": "大都会艺术博物馆",
     "accession": "14.2.7",
-    "origin": "可能出自底比斯西岸塔里夫",
+    "origin": "可能出自底比斯西岸 el-Tarif",
     "date": "第一中间期至中王国，约公元前2051—2030年",
     "period": "first",
     "start": -2051,
@@ -2741,7 +2756,7 @@
     "labels": [
       "n5854"
     ],
-    "text": "右半边密密写满了字。铭文里还有马阿提的上司、后来升为宰相的贝比，以及统治家族的先祖因泰夫。一位守门人的墓碑，留下了好几代人的关系。",
+    "text": "右半边密密写满了字。铭文里还有 Maati 的上司、后来升为宰相的 Bebi，以及统治家族的先祖 Intef。一位守门人的墓碑，留下了好几代人的关系。",
     "note": "",
     "refs": [
       "visit-y"
@@ -2768,7 +2783,7 @@
     },
     "tomb": null,
     "id": "P09",
-    "title": "塞索斯特里斯一世坐像",
+    "title": "辛努塞尔特一世坐像",
     "english": "Seated Statue of Senwosret I",
     "type": "人物雕像",
     "material": "杂砂岩",
@@ -2786,9 +2801,10 @@
       "n5856"
     ],
     "text": "看颈部，断面被刻平，中间还钻了孔，古人曾准备另接一颗头像。是修补受损的王像，还是想把国王换成另一个人，已经很难分辨。",
-    "note": "朱尔斯·巴奇旧藏，1925年捐赠。",
+    "note": "Jules S. Bache 旧藏，1925年捐赠。",
     "refs": [
-      "visit-ab"
+      "visit-ab",
+      "zh-sh"
     ],
     "source": "https://www.metmuseum.org/art/collection/search/544185",
     "publication_mode": "label_supported",
@@ -2808,7 +2824,7 @@
     },
     "tomb": null,
     "id": "A16",
-    "title": "西塔托里乌内特公主的豹首腰带",
+    "title": "西特哈索尔羽内特公主的豹首腰带",
     "english": "Leopard-Head Girdle of Sithathoryunet",
     "type": "首饰",
     "material": "金、紫水晶、闪长岩小珠",
@@ -2828,7 +2844,8 @@
     "text": "两股紫水晶串珠之间，一个个金豹头相对排列。放大看，能辨出耳朵、眼睛和鼻梁。最有意思的细节藏在金饰里面，工匠还放进了小小的闪长岩珠，走动时可能会发出声响。",
     "note": "展柜中还有同墓出土的狮形手镯和爪形脚镯。",
     "refs": [
-      "visit-ob"
+      "visit-ob",
+      "zh-jewels"
     ],
     "source": "https://www.metmuseum.org/art/collection/search/544080",
     "publication_mode": "label_supported",
@@ -2908,7 +2925,8 @@
     "text": "从正面看，细长的小腿与厚重的王座连在一起。上身穿戴的是国王的头巾和短裙，腰腹与胸部的起伏却很柔和。",
     "note": "王座和下半身在19世纪就去了柏林。大都会考古队后来从采石场和附近的岩墓间找回头部与上身碎块，用一尊小跪像换回下半身，才把她重新拼在一起。",
     "refs": [
-      "visit-a"
+      "visit-a",
+      "zh-sh"
     ],
     "source": "https://www.metmuseum.org/art/collection/search/544450",
     "publication_mode": "label_supported",
@@ -2946,7 +2964,8 @@
     "text": "膝盖落地，双手各捧一只圆罐。这样的大像原来成排立在祭庙仪仗通道两旁，国王以献供者的身份迎接神明。",
     "note": "同组还有一尊戴相同头巾的跪像。认这一尊，可以看左肩下方的三角形缺口和横过腹部的接缝。",
     "refs": [
-      "visit-ea"
+      "visit-ea",
+      "zh-sh"
     ],
     "source": "https://www.metmuseum.org/art/collection/search/544449",
     "publication_mode": "catalogue_supported",
@@ -2984,9 +3003,10 @@
       "n5865"
     ],
     "text": "头冠表面刻满小圆纹，额前竖起眼镜蛇。两颊饱满，唇角收紧，眼睛却仍保留阿玛尔纳时期那种向两边拉长的线条。",
-    "note": "王冠一侧还有一只大手，属于原来站在他身边的阿蒙神。神伸手触碰王冠，承认这位年轻国王的统治。查尔斯·凯莱基安旧藏，1950年由罗杰斯基金购入。",
+    "note": "王冠一侧还有一只大手，属于原来站在他身边的阿蒙神。神伸手触碰王冠，承认这位年轻国王的统治。Charles D. Kelekian 旧藏，1950年由罗杰斯基金购入。",
     "refs": [
-      "visit-f"
+      "visit-f",
+      "zh-metf"
     ],
     "source": "https://www.metmuseum.org/art/collection/search/544690",
     "publication_mode": "label_supported",
@@ -3006,8 +3026,8 @@
     },
     "tomb": null,
     "id": "P14",
-    "title": "霍伦海布书吏像",
-    "english": "Haremhab as a Scribe of the King",
+    "title": "哈伦海布书吏像",
+    "english": "Haremhab (Horemheb) as a Scribe of the King",
     "type": "人物雕像",
     "material": "花岗闪长岩",
     "museum_id": "met",
@@ -3023,10 +3043,11 @@
     "labels": [
       "n5867"
     ],
-    "text": "膝上展开的卷子刻着献给托特神的赞歌。霍伦海布当时已是将军，后来还当上了法老。他选择让人记住自己读写的样子。",
-    "note": "从卢浮宫的盘腿书吏到这尊像，隔了一千多年。前者抬头停笔，后者让纸草上的文字也成了肖像的一部分。",
+    "text": "膝上展开的卷子刻着献给托特神的赞歌。哈伦海布当时已是将军，后来还当上了法老。他选择让人记住自己读写的样子。",
+    "note": "从卢浮宫的《盘腿而坐的书吏》到这尊像，隔了一千多年。前者抬头停笔，后者让纸草上的文字也成了肖像的一部分。大都会英文馆藏页将他的名字拼作 Haremhab。",
     "refs": [
-      "visit-g"
+      "visit-g",
+      "zh-metg"
     ],
     "source": "https://www.metmuseum.org/art/collection/search/544692",
     "publication_mode": "label_supported",
@@ -3047,7 +3068,7 @@
     "tomb": null,
     "id": "A17",
     "title": "阿蒙神歌者娜妮的两卷纸草",
-    "english": "Nauny · Nany, Book of the Dead and Amduat",
+    "english": "Book of the Dead and Amduat of Nauny (Nany)",
     "type": "葬祭纸草",
     "material": "纸草、墨与颜料",
     "museum_id": "met",
@@ -3067,7 +3088,8 @@
     "note": "第二卷虽然题为《冥界书》，画面与常见版本差别很大。许多兽首人身的形象旁写的竟是娜妮自己的名字。",
     "refs": [
       "visit-h",
-      "visit-mp"
+      "visit-mp",
+      "zh-meth"
     ],
     "source": "https://www.metmuseum.org/art/collection/search/548344",
     "publication_mode": "label_supported",
@@ -3107,7 +3129,7 @@
       "n5872"
     ],
     "text": "祭堂对面，国王向奥西里斯礼拜。到了北壁，去世的国王自己就成了奥西里斯，坐在成堆的祭品前。下方两位尼罗河神带来清水。",
-    "note": "塞提一世为父亲完成祭堂。墙上的部分咒语沿用古王国的《金字塔文》，祈愿死者从此免于饥渴。",
+    "note": "塞提一世为父亲完成祭堂。墙上的部分咒语沿用古王国的《金字塔铭文》，祈愿死者从此免于饥渴。",
     "refs": [
       "visit-i"
     ],
@@ -3129,7 +3151,7 @@
     },
     "tomb": null,
     "id": "P15",
-    "title": "尤尼捧神龛跪像",
+    "title": "Yuny 捧神龛跪像",
     "english": "Kneeling Statue of Yuny",
     "type": "人物雕像",
     "material": "石灰岩",
@@ -3146,7 +3168,7 @@
     "labels": [
       "n5874"
     ],
-    "text": "尤尼双手护着奥西里斯的小神龛，百褶衣袖从肩头垂落。龛内还留着颜色，眼睛和眉毛原来的镶嵌却已经失去。",
+    "text": "Yuny 双手护着奥西里斯的小神龛，百褶衣袖从肩头垂落。龛内还留着颜色，眼睛和眉毛原来的镶嵌却已经失去。",
     "note": "雕像发现于他父亲、首席医师阿蒙霍特普的墓祭室一带。墙上的访客题记说明，后来仍有人专程到这里来。",
     "refs": [
       "visit-z"
@@ -3169,8 +3191,8 @@
     },
     "tomb": null,
     "id": "D05",
-    "title": "四尊塞赫麦特女神像",
-    "english": "Four Statues of Sakhmet · Sekhmet",
+    "title": "四尊塞赫迈特女神像",
+    "english": "Four Statues of Sekhmet (Sakhmet)",
     "type": "神祇与动物",
     "material": "花岗闪长岩",
     "museum_id": "met",
@@ -3193,7 +3215,8 @@
     "note": "其中三尊19世纪初运往英国，1833年曾陈列在伦敦滑铁卢桥的壁龛，后来又摆上阿默斯特勋爵的乡间宅邸露台。亨利·沃尔特斯于1915年将它们赠给大都会。",
     "refs": [
       "visit-hm",
-      "visit-roy"
+      "visit-roy",
+      "zh-sh"
     ],
     "source": "https://www.metmuseum.org/art/collection/search/544486",
     "publication_mode": "label_supported",
@@ -3230,7 +3253,7 @@
     "labels": [
       "n5878"
     ],
-    "text": "圆脸、高颧骨、上扬的唇角还保留着阿蒙霍特普三世的样貌。麦伦普塔后来把两尊像移到神庙东门两侧，刻上自己的名号。",
+    "text": "圆脸、高颧骨、上扬的唇角还保留着阿蒙霍特普三世的样貌。美内普塔后来把两尊像移到神庙东门两侧，刻上自己的名号。",
     "note": "照片为其中一尊。1922年，埃及政府以这组像交换大都会考古队的发掘所得。",
     "refs": [
       "visit-ad"
@@ -3276,7 +3299,8 @@
     "note": "修建阿斯旺高坝时，神庙被拆解迁出。埃及于1965年将它赠予美国，纪念美国参与抢救努比亚古迹。",
     "refs": [
       "visit-j",
-      "visit-af"
+      "visit-af",
+      "zh-metj"
     ],
     "source": "https://www.metmuseum.org/art/collection/search/547802",
     "publication_mode": "label_supported",
@@ -3314,9 +3338,10 @@
       "n5884"
     ],
     "text": "只剩鼻尖以下的一小片，嘴角与下巴之间的起伏仍然分明。背后留有榫眼，面孔原本嵌在另一种材料做成的身体上。",
-    "note": "展签定在阿肯那顿在位第6至8年，馆方现用年代较宽。纳芙蒂蒂和基娅都有可能，欠缺能确定姓名的铭文。",
+    "note": "展签定在阿肯那顿在位第6至8年，馆方现用年代较宽。纳芙蒂蒂和基亚都有可能，欠缺能确定姓名的铭文。",
     "refs": [
-      "visit-b"
+      "visit-b",
+      "zh-metb"
     ],
     "source": "https://www.metmuseum.org/art/collection/search/544514",
     "publication_mode": "label_supported",
@@ -3343,7 +3368,7 @@
     "museum_id": "met",
     "owner": "大都会艺术博物馆",
     "accession": "17.9.1",
-    "origin": "梅尔，B3 墓 A 井",
+    "origin": "梅厄，辛比墓，B3 墓 A 井",
     "date": "中王国，约公元前1981—1885年",
     "period": "middle",
     "start": -1981,
@@ -3356,7 +3381,8 @@
     "text": "皮肤上画着水草和莲花，河马的身体也成了它栖息的沼泽。看它四条粗短的腿，其中三条是现代补配的，吻部也经过修复。",
     "note": "这件河马在墓中可能有双重含义。水生植物让人想到生命复苏，而能撞翻船只的河马也足以威胁死者。",
     "refs": [
-      "visit-k"
+      "visit-k",
+      "zh-metk"
     ],
     "source": "https://www.metmuseum.org/art/collection/search/544227",
     "publication_mode": "label_supported",
@@ -3393,8 +3419,8 @@
     "labels": [
       "n5888"
     ],
-    "text": "这尊重近九吨的坐像曾被改刻，拉美西斯二世和麦伦普塔都留下过名字。王座侧面还能看见旧时修补的痕迹。",
-    "note": "柏林博物馆1837年入藏。展签按风格归给阿蒙涅姆赫特二世，大都会档案也保留了塞索斯特里斯二世的可能。",
+    "text": "这尊重近九吨的坐像曾被改刻，拉美西斯二世和美内普塔都留下过名字。王座侧面还能看见旧时修补的痕迹。",
+    "note": "柏林博物馆1837年入藏。展签按风格归给阿蒙涅姆赫特二世，大都会档案也保留了辛努塞尔特二世的可能。",
     "refs": [
       "visit-m"
     ],
@@ -3423,7 +3449,7 @@
     "museum_id": "honolulu",
     "owner": "檀香山艺术博物馆",
     "accession": "2896",
-    "origin": "可能出自萨卡拉，尼安赫奈苏特墓",
+    "origin": "可能出自萨卡拉，Ni’ankhnesut 墓",
     "date": "古王国，约公元前2350—2170年",
     "period": "old",
     "start": -2350,
@@ -3475,7 +3501,7 @@
       "n5960"
     ],
     "text": "脸几乎磨平，前爪和底座上的字却仍然清楚。狮身一度埋到肩头，只有头部露在地面上迎着风沙。",
-    "note": "1912年，麦凯和皮特里在孟菲斯发掘出这尊巨像。次年运抵费城，2019年又移至今天的展厅。",
+    "note": "1912年，E. J. H. Mackay 和皮特里在孟菲斯发掘出这尊巨像。次年运抵费城，2019年又移至今天的展厅。",
     "refs": [
       "visit-q"
     ],
@@ -3497,7 +3523,7 @@
     },
     "tomb": null,
     "id": "S17",
-    "title": "女主人乌贾雷内斯彩绘木碑",
+    "title": "女主人 Udjarenes 彩绘木碑",
     "english": "Funerary Stele of Udjarenes",
     "type": "纪念碑",
     "material": "木、灰泥与颜料",
@@ -3515,7 +3541,7 @@
       "n5962"
     ],
     "text": "沿着中线把画面分开看。女主人从左右两侧各出现一次，面向两位不同的神。深蓝的底色把几个人物从成排的彩色花纹中托出来。",
-    "note": "西雅图艺术博物馆推测它可能出自1857至1858年发掘的蒙图祭司墓群。后来经纽约古董商哈戈普·凯沃尔基安之手入藏。",
+    "note": "西雅图艺术博物馆推测它可能出自1857至1858年发掘的蒙图祭司墓群。后来经纽约古董商 Hagop Kevorkian 之手入藏。",
     "refs": [
       "visit-s1"
     ],
@@ -3537,7 +3563,7 @@
     },
     "tomb": null,
     "id": "S18",
-    "title": "查伊韦特的供品碑",
+    "title": "Chaywet 的供品碑",
     "english": "Stele of Chaywet",
     "type": "纪念碑",
     "material": "彩绘石灰岩",
@@ -3555,7 +3581,7 @@
       "n5964"
     ],
     "text": "左边的男子把手伸向供桌，右边一层层排满食物。画家嫌一桌还不够，沿碑边的祈愿文又替他求来面包和啤酒。",
-    "note": "1947年入藏，哈戈普·凯沃尔基安部分捐赠。",
+    "note": "1947年入藏，Hagop Kevorkian 部分捐赠。",
     "refs": [
       "visit-s2"
     ],
@@ -3622,7 +3648,7 @@
     },
     "tomb": null,
     "id": "P21",
-    "title": "卡奈弗尔一家",
+    "title": "Ka-nefer 一家",
     "english": "Group Statue of Ka-nefer and His Family",
     "type": "人物雕像",
     "material": "石灰岩，残存彩绘",
@@ -3639,8 +3665,8 @@
     "labels": [
       "n5968"
     ],
-    "text": "妻子跪在卡奈弗尔左腿旁，儿子靠着右腿。两个人都小得像孩子，可铭文说儿子和父亲一样，已是工匠总管。雕刻家用身量交代了这家人谁最重要。",
-    "note": "法国将军路易·安德烈旧藏。1989年见于伦敦苏富比，随后进入美国私人收藏。2005年12月9日由金贝尔艺术基金会在纽约佳士得购得，拍品第48号，成交价281.6万美元，当时创下埃及文物拍卖纪录。",
+    "text": "妻子跪在 Ka-nefer 左腿旁，儿子靠着右腿。两个人都小得像孩子，可铭文说儿子和父亲一样，已是工匠总管。雕刻家用身量交代了这家人谁最重要。",
+    "note": "法国将军 Louis André 旧藏。1989年见于伦敦苏富比，随后进入美国私人收藏。2005年12月9日由金贝尔艺术基金会在纽约佳士得购得，拍品第48号，成交价281.6万美元，当时创下埃及文物拍卖纪录。",
     "refs": [
       "visit-o",
       "visit-ka"
@@ -3680,7 +3706,7 @@
     "labels": [
       "n5970"
     ],
-    "text": "狮首女神也可能是下埃及的守护神瓦杰特。展签特别指出王座内部是空的，同类像里曾发现獴的遗骸。这一尊原来装了什么还不知道。",
+    "text": "狮首女神也可能是下埃及的守护神瓦吉特。展签特别指出王座内部是空的，同类像里曾发现獴的遗骸。这一尊原来装了什么还不知道。",
     "note": "",
     "refs": [],
     "source": "",
@@ -3719,7 +3745,7 @@
       "n5972"
     ],
     "text": "巨大的牛头朝前伸出，人的身影藏在它下面。工匠把女神和信徒的大小拉开，母牛保护幼崽的姿势便有了宗教意味。",
-    "note": "吉尔伯特·登曼二世捐赠。",
+    "note": "Gilbert Denman Jr.捐赠。",
     "refs": [],
     "source": "",
     "publication_mode": "label_supported",
@@ -3739,8 +3765,8 @@
     },
     "tomb": null,
     "id": "D09",
-    "title": "狮首女神塞赫麦特",
-    "english": "Sekhmet",
+    "title": "狮首女神塞赫迈特",
+    "english": "The Lioness-Headed Goddess Sekhmet",
     "type": "神祇与动物",
     "material": "花岗闪长岩",
     "museum_id": "sama",
@@ -3757,8 +3783,10 @@
       "n5974"
     ],
     "text": "两只手落在膝上，狮鬃沿脸颊垂下。没有完整的日轮，更容易看清狮吻和人的肩颈是怎样连在一起的。",
-    "note": "吉尔伯特·登曼二世遗赠。",
-    "refs": [],
+    "note": "Gilbert Denman Jr.遗赠。",
+    "refs": [
+      "zh-sh"
+    ],
     "source": "",
     "publication_mode": "label_supported",
     "source_basis": "现场展签"
@@ -3823,7 +3851,7 @@
     "owner": "波士顿美术馆",
     "accession": "借展号 L.99.15.69",
     "origin": "吉萨东墓地，G 7560 B 墓井",
-    "date": "古王国，第4王朝（展签）",
+    "date": "据展签，古王国第4王朝",
     "period": "old",
     "start": -2589,
     "end": -2494,
@@ -3935,7 +3963,7 @@
     },
     "tomb": null,
     "id": "R27",
-    "title": "尼安赫奈苏特墓的献供行列",
+    "title": "Ny-ankh-Nesut 墓的献供行列",
     "english": "Relief from the Tomb of Ny-ankh-Nesut",
     "type": "建筑与浮雕",
     "material": "石灰岩上彩绘",
@@ -3953,7 +3981,7 @@
       "n5986"
     ],
     "text": "六人向右行进，最前面是祭司。每个人头上原来都有一栏文字。看他们的手和肩膀，提的东西不同，原本整齐的步子也有了变化。",
-    "note": "1943年从瑞士卢塞恩的雅各布·赫希购入。克利夫兰美术馆记载，这座墓的浮雕在20世纪初进入市场，分散到15家博物馆和若干私人收藏中，墓址直到2000年才确认。",
+    "note": "1943年从瑞士卢塞恩的 Jacob Hirsch 购入。克利夫兰美术馆记载，这座墓的浮雕在20世纪初进入市场，分散到15家博物馆和若干私人收藏中，墓址直到2000年才确认。",
     "refs": [
       "visit-5986",
       "visit-sq"
@@ -3976,7 +4004,7 @@
     },
     "tomb": null,
     "id": "R28",
-    "title": "安赫内贝夫的两幅肖像",
+    "title": "Ankh-neb-ef 的两幅肖像",
     "english": "Pair of Reliefs Depicting Ankh-neb-ef",
     "type": "建筑与浮雕",
     "material": "彩绘石灰岩",
@@ -4018,7 +4046,7 @@
     },
     "tomb": null,
     "id": "A19",
-    "title": "佩迪奥西里斯棺旁的两尊木像",
+    "title": "Pedi-Osiris 棺旁的两尊木像",
     "english": "Two Companion Statues of Pedi-Osiris",
     "type": "随葬品与器物",
     "material": "彩绘贴金木",
@@ -4037,8 +4065,8 @@
     "labels": [
       "n5992"
     ],
-    "text": "两尊像的底座和头冠并不一样。较大一尊写着“佩迪奥西里斯之子安赫哈皮”，父子二人可能后来合葬。此类木像或底座常有暗格，用来藏纸草卷。",
-    "note": "其中的安赫哈皮像曾在墨西哥城的特莱维萨文化基金会和日本私人收藏中，2000年随这组葬具进入休斯顿美术馆。",
+    "text": "两尊像的底座和头冠并不一样。较大一尊写着“Pedi-Osiris 之子 Ankh-Hapi”，父子二人可能后来合葬。此类木像或底座常有暗格，用来藏纸草卷。",
+    "note": "其中的 Ankh-Hapi 像曾在墨西哥城的特莱维萨文化基金会和日本私人收藏中，2000年随这组葬具进入休斯顿美术馆。",
     "refs": [
       "visit-pi"
     ],
@@ -4122,7 +4150,7 @@
       "n5999"
     ],
     "text": "头部已经失去，王座却值得绕着看一圈。两侧各有一组王名圈，背柱上又刻满竖行铭文。正面放在膝头的双手显得格外安静。",
-    "note": "据馆方记录，20世纪70年代曾属纽约私人收藏。2004年由卡罗琳·威斯·劳基金会资助购藏。",
+    "note": "据馆方记录，20世纪70年代曾属纽约私人收藏。2004年由 Caroline Wiess Law Foundation 资助购藏。",
     "refs": [
       "visit-s5"
     ],
@@ -4264,7 +4292,7 @@
     },
     "tomb": null,
     "id": "P24",
-    "title": "祭司安赫帕赫雷德与奥西里斯",
+    "title": "祭司 Ankh-pa-khered 与奥西里斯",
     "english": "Ankh-pa-khered with Osiris",
     "type": "人物雕像",
     "material": "杂砂岩",
@@ -4340,7 +4368,7 @@
     },
     "tomb": null,
     "id": "R29",
-    "title": "蒙图埃姆哈特墓的宰牛图",
+    "title": "Mentuemhat 墓的宰牛图",
     "english": "Butchering Scenes from the Tomb of Mentuemhat",
     "type": "建筑与浮雕",
     "material": "石灰岩",

@@ -108,3 +108,7 @@
 @media(max-width:365px){
  .eg-switch{grid-template-columns:repeat(2,auto);justify-content:start;gap:0 22px}
 }
+
+.eg-page .eg-card-copy>.eg-english,.eg-page .eg-mini small[lang=en]{display:block;color:var(--eg-blue);line-height:1.45;overflow-wrap:anywhere;font-size:15px;margin:2px 0 5px}
+.eg-page .eg-mini small[lang=en]{font-size:13px}
+.eg-page .eg-knowledge summary strong,.eg-page .eg-card-copy,.eg-page .eg-mini,.eg-page .eg-overview td{overflow-wrap:anywhere}

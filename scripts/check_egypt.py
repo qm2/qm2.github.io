@@ -119,6 +119,20 @@ for tab in parent.select('button[data-picks]'):
  if tab['id']!='highlights':groups.update(full)
 assert groups==Counter(catalogue)
 assert {i for tab in parent.select('button[data-about]') for i in tab.get('data-full','').split()}==catalogue
+from build_egypt_names import TERMS, CATALOGUE_NAMES
+assert set(CATALOGUE_NAMES)<=catalogue
+assert parent.find('names') and parent.find('term')
+assert len(parent.select('span[class="eg-english"]'))==len(catalogue)
+for w in all_works:
+ assert w['english'].strip() and w['title'].strip()
+for key,variants in {'P14':['哈伦海布','Horemheb','Haremhab','霍朗赫布'],
+                     'P02':['阿肯那顿','埃赫纳吞','Akhenaten'],
+                     'P09':['辛努塞尔特一世','Senusret I','Senwosret I'],
+                     'D05':['塞赫迈特','塞赫麦特','Sekhmet','Sakhmet'],
+                     'E16':['Wah','瓦赫'],'P08':['Wah','瓦赫']}.items():
+ for name in variants:assert name in parent.find(key)['data-search'],(key,name)
+assert 'Ankh-Hapy' not in parent.find('A19')['data-search']
+assert 'Neskhons' not in parent.find('E23')['data-search']
 links=0
 for path in pages:
  s=soup(path)
