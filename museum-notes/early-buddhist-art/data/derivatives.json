@@ -3704,6 +3704,34 @@
     "original": "https://images.mertonmuseum.com/museum-notes/early-buddhist-art/images/dec26/eb-maitreya-sign-09acc11bad13.webp",
     "sha256": "09acc11bad130d20e05d5d601258c327badd7125ae30a3d8a1631539fea09938"
   },
+  "eb-met-38965": {
+    "width": 1200,
+    "height": 1600,
+    "variants": [
+      {
+        "path": "https://images.mertonmuseum.com/museum-notes/early-buddhist-art/images/met/met-38965-buddha-82eda6bacc4d.webp",
+        "width": 1200,
+        "height": 1600
+      }
+    ],
+    "full": "https://images.mertonmuseum.com/museum-notes/early-buddhist-art/images/met/met-38965-buddha-82eda6bacc4d.webp",
+    "original": "https://images.mertonmuseum.com/museum-notes/early-buddhist-art/images/met/met-38965-buddha-82eda6bacc4d.webp",
+    "sha256": "82eda6bacc4dbfe4c4981d44aa9d9ff2e36e6c2715ed256eb0a80ca2e91bbd90"
+  },
+  "eb-met-38965-label": {
+    "width": 1600,
+    "height": 1200,
+    "variants": [
+      {
+        "path": "https://images.mertonmuseum.com/museum-notes/early-buddhist-art/images/met/met-38965-label-84fa23037cc3.webp",
+        "width": 1600,
+        "height": 1200
+      }
+    ],
+    "full": "https://images.mertonmuseum.com/museum-notes/early-buddhist-art/images/met/met-38965-label-84fa23037cc3.webp",
+    "original": "https://images.mertonmuseum.com/museum-notes/early-buddhist-art/images/met/met-38965-label-84fa23037cc3.webp",
+    "sha256": "84fa23037cc36b8d1a83f10ea773b7dcc5974b0d60b11b9c5902058b6f1da110"
+  },
   "eb-oberlin-head": {
     "width": 960,
     "height": 1280,

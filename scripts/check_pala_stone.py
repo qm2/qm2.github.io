@@ -66,6 +66,9 @@ def main():
   assert urls[k]=='/museum-notes/pala-stone/#'+k
   assert not re.search(r'href="[^"]*/himalayan-art/(?:u|w)\d+/',block)
   assert block.count('data-photo ')==1+len(info['photos'])+int('label' in info)
+ comparison=home.split('<aside id="before-pala"',1)[1].split('</aside>',1)[0]
+ assert '前史对照' in comparison and '69.222' in comparison
+ assert '../early-buddhist-art/#w-met-38965' in comparison and 'w-met-38965' not in urls
  assert '读这组作品的札记' not in home
  assert home.count('class="ps-work"')==30 and home.count('class="ps-work-details"')==30
  assert all(item['url'] in home and item['url'] in (BASE/'p3308/index.html').read_text() for item in load('revisit').values())

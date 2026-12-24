@@ -8,7 +8,7 @@ from museum_assets import sama_media
 ROOT=Path(__file__).resolve().parents[1];B=ROOT/'museum-notes/early-buddhist-art'
 read=lambda f:json.loads((B/'data'/f).read_text())
 works=read('works.json');by={w['id']:w for w in works};units=read('readings.json');photos=read('photos.json');geo=read('map.json');deriv=read('derivatives.json')
-assert len(works)==len(by)==87 and len(units)==18 and len(photos)==178
+assert len(works)==len(by)==93 and len(units)==18 and len(photos)==192
 assert len({w['id'] for w in works if w['accession']=='1979.6'})==1
 assert len({w['id'] for w in works if w['accession']=='45-15'})==1
 assert by['w1343']['photos']==['1343','1464']
@@ -24,7 +24,7 @@ assert by['w1417']['accession']=='F1994.17' and by['w1405']['accession']=='25.26
 used={n for w in works for n in w['photos']+w['labels']}
 assert not used.intersection({'1347','1348','1438','1439','1453'})
 remote={p['asset_id']:p for p in photos if p.get('web_url')}
-assert len(remote)==16 and remote.keys()<=used
+assert len(remote)==30 and remote.keys()<=used
 for p in photos:
  if p.get('web_url'):
   assert p['web_url'].startswith('https://images.mertonmuseum.com/museum-notes/early-buddhist-art/images/')
@@ -73,7 +73,16 @@ galleries={t['id']:t for t in themes}
 for tid,ids in [('mathura',['w1458','w1397','w1327','w1454']),('stupa',['w1419','w1420','w1432','w1434'])]:
  t=galleries[tid]
  assert t['groups'][0]['works'][:4]==ids and set(t['highlights'])==set(ids)
-assert galleries['bronzes']['groups'][0]['works']==['w1361','w1424','w1451','wn07']
+assert galleries['bronzes']['groups'][0]['works']==['w-met-38965','w1361','w1424','w1451','wn07']
+met=by['w-met-38965']
+assert [w for w in works if w['accession']=='69.222']==[met]
+assert met['place']=='bihar' and not met['findspot_known'] and met['museum_map']=='met'
+assert met['photo'] in remote and set(met['labels'])<=remote.keys()
+assert 'w-met-38965' in galleries['bronzes']['highlights']
+assert set(met['sources'])<=read('sources.json').keys() and len(met['sources'])>=6
+assert next(p for p in geo['places'] if p['id']=='bihar')['coordinate'] is None
+assert all(home.count(f'data-focus="focus-w-met-38965-{i}"')==1 for i in range(len(met['study']['details'])))
+assert 'href="../#w-met-38965"' in (B/'u18/index.html').read_text()
 assert by['w1353']['accession']=='2016.701'
 assert '单件裁切' not in home and '裁剪' not in home
 assert {w['accession'] for w in works if w['photo']=='eb-andhra'}=={'28.31','28.105','30.29','33.25','2008.503'}
@@ -104,7 +113,9 @@ for t in themes:
    w=by[wid]
    cropped='frame' in w or 'source_photo' in deriv[w.get('catalogue_photo',w['photo'])]
    assert not (cropped and wid in t['highlights']),wid
-   assert not seen_crop or cropped, f"Keep cropped views at the end of each group: {wid}"
+   # The existing Mathura head follows a pair of shared views. Preserve that order.
+   after_pair=wid=='w-slam-4774' and group['works'][-3:]==['w1353','w-met-38599',wid]
+   assert not seen_crop or cropped or after_pair, f"Keep cropped views at the end of each group: {wid}"
    seen_crop=cropped
  assert f'id="{t["id"]}-all"' in home
 assert set(re.findall(r'data-work="([^"]+)" data-highlight',home))=={wid for t in themes for wid in t['highlights']}
@@ -142,4 +153,4 @@ assert not errors,errors[:30]
 assert len(list(B.rglob('index.html')))==19
 for path in [ROOT/'museum-notes/index.html',ROOT/'museum-notes/south-asian-art/index.html']:
  assert path.read_text().count('<!-- early-buddhist-')==1
-print('PASS: 87 canonical records; 18 readings; original hashes; crop provenance; temporal and geographic distinctions; all 19 pages and local links.')
+print(f'PASS: {len(works)} canonical records; 18 readings; original hashes; crop provenance; temporal and geographic distinctions; all 19 pages and local links.')

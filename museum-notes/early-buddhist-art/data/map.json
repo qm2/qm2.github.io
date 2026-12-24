@@ -220,6 +220,24 @@
       "parent": null,
       "kind": "historical_region",
       "description": "沿克里希纳河看阿马拉瓦蒂、龙树山、Gummadidurru 与戈利（Goli）的石灰岩雕刻。"
+    },
+    {
+      "id": "bihar",
+      "name_zh": "比哈尔",
+      "name_en": "Bihar",
+      "kind": "broad_region",
+      "display_geometry": "soft_region_label",
+      "coordinate": null,
+      "coordinate_status": "broad_region_no_exact_pin",
+      "source_ids": [
+        "met-38965"
+      ],
+      "description": "恒河中游的比哈尔地区。大都会将这里列为立佛可能的制作地，出土地仍不详。",
+      "parent": null,
+      "label_position": [
+        86.9,
+        24.1
+      ]
     }
   ],
   "museums": [
@@ -438,10 +456,10 @@
     },
     {
       "id": "late",
-      "label": "4—6世纪",
+      "label": "4世纪至7世纪初",
       "range": [
         300,
-        599
+        625
       ]
     }
   ]

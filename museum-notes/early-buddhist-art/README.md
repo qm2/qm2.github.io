@@ -1,6 +1,6 @@
 # 早期佛教艺术
 
-A photograph-led South Asian Buddhist art notebook at `/museum-notes/early-buddhist-art/`, built from the user's v2 handoff. Four galleries and 18 reading pages cover roughly the second century BCE to the late sixth century CE, including late Gandharan clay/stucco and Gupta-period sculpture. The final dated object is CMA1968.40 (591). No Pala/late Himalayan objects are added.
+A photograph-led South Asian Buddhist art notebook at `/museum-notes/early-buddhist-art/`, built from the user's v2 handoff. Five galleries and 18 reading pages cover roughly the second century BCE to the early seventh century CE. The Met standing Buddha (69.222) has an inline study in the bronzes gallery. The Pala bronze section links to it for comparison and excludes it from its counts.
 
 ## Build and data
 
@@ -11,12 +11,12 @@ python3 scripts/check_early_buddhist.py
 python3 scripts/build_museum.py
 ```
 
-- `data/display.json`: gallery order and short looking notes. Assign every work ID once. The keys in `highlights` select the opening pairs in gallery order. Additions without a highlight stay accessible in the full gallery, search and map. No photographs or accession data are duplicated.
-- The four galleries present Gandhara (including Hadda), early Mathura, Sarnath and Gupta sculpture with later comparisons, and early stupa art. The last group includes symbolic and human representations. For the Mathura works across both periods, use `#place-mathura`. Gallery counts are independent of the map, which lists Hadda separately.
-- The full directory (`#catalogue`) and the four galleries use the same HTML cards. Without JavaScript all records are visible. The original five chapter anchors and 18 reading anchors are preserved in the compact essay index (`#readings`).
-- `data/works.json`:76 canonical object records, independent of photo counts. Canonical facts feed the catalogue, map and readings. Date ranges are filter envelopes, not newly asserted exact dates. Unknown dimensions/collection fields remain null.
+- `data/display.json`: gallery order and short looking notes. Assign every work ID once. The keys in `highlights` select the featured works in gallery order. Additions without a highlight stay accessible in the full gallery, search and map. No photographs or accession data are duplicated.
+- The five galleries present Gandhara (including Hadda), early Mathura, Sarnath and Gupta sculpture with later comparisons, early stupa art, and bronzes. For the Mathura works across both periods, use `#place-mathura`. Gallery counts are independent of the map, which lists Hadda separately.
+- The full directory (`#catalogue`) and the five galleries use the same HTML cards. Without JavaScript all records are visible. The original five chapter anchors and 18 reading anchors are preserved in the compact essay index (`#readings`).
+- `data/works.json`: 93 canonical object records, independent of photo counts. Canonical facts feed the catalogue, map and readings. Date ranges are filter envelopes, not newly asserted exact dates. Unknown dimensions/collection fields remain null.
 - `data/readings.json`:18 original Chinese readings (roughly320–420 characters each), specific comparisons, source identifiers and selected photographs. Chapters are editorial reading groups, not an assertion that styles replaced each other in that sequence.
-- `data/photos.json`:162 supplied original filenames, asset IDs and SHA-256 values. The complete immutable input remains at `/home/qingxi/museum/early-buddhist-handoff/early_buddhist_art/`; the original ZIP also remains. 137 local photographs are in `images/originals/`. Another 11 photographs use the shared SAMA media manifest. Excluded photographs and contact sheets are not published.
+- `data/photos.json`: 192 records with local or remote image metadata. The Met photographs use the same two derivative URLs across both sections. The complete immutable input remains at `/home/qingxi/museum/early-buddhist-handoff/early_buddhist_art/`; the original ZIP also remains. 137 local photographs are in `images/originals/`. Another 11 photographs use the shared SAMA media manifest. Excluded photographs and contact sheets are not published.
 - `data/crops.json`:six explicitly identified single-object crops from two shared photographs, plus two detail crops of the Gummadidurru slab, two of the Year 5 triad, and six paired collar/abdomen/robe-edge details of the Nelson Mathura and Sarnath torsos. No colours, reflections or missing parts are altered. The complete photographs remain available. Source boxes and pixel sizes are retained in `derivatives.json`.
 - `images/`:400/900/1600-width responsive WebP files capped at native width; a native-resolution WebP viewer image; unchanged source JPEGs for rebuilds. Label1418's display is rotated90°; its original is unchanged.
 - `data/introduction.json`: the user’s personal preface (with paragraph breaks), a separate short scope statement, and the shared cover photo/caption/alt-text configuration.

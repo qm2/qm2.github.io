@@ -77,7 +77,10 @@ def build():
   return out+'</section>'
  def facts(w,pre='',link=True):
   fields=[('原题名',w['title_original']),('年代',w['date']),('材料',w['material']),('尺寸',w['dimensions']),('编号',w['accession']),('收藏／展出',collection(w)),('地域关系',w['place_relation'])]
+  if w.get('study'):
+   fields[0:1]=[('展签题名',w['title_original']),('馆藏题名',w['official_title'])]
   html='<dl class="eb-facts">'+''.join('<dt>'+k+'</dt><dd>'+e(v)+'</dd>' for k,v in fields if v)+'</dl>'
+  if w.get('study'):return html
   if w['sources']:html+='<p class="eb-note">'+ ' · '.join(f'<a href="{e(sources[k]["url"])}">馆藏／研究 [{i+1}] ↗</a>' for i,k in enumerate(w['sources']))+'</p>'
   if w['notes']:html+='<div class="eb-note">'+''.join('<p>'+e(n)+'</p>' for n in w['notes'])+'</div>'
   html+=''.join('<p class="eb-note"><a href="'+e(a['href'])+'">'+e(a['label'])+' →</a></p>' for a in w.get('site_links',[]))
@@ -153,12 +156,37 @@ def build():
  body='<nav class="breadcrumbs" aria-label="当前位置"><a href="../">博物馆札记</a><span>/</span><a href="../south-asian-art/">南亚艺术</a></nav>'
  body+=f'''<div class="eb-hero">
  <div><header><p class="eyebrow">EARLY BUDDHIST ART</p><h1>早期佛教艺术</h1>
- <p class="eb-range">公元前 2 世纪至公元 6 世纪 · {len(works)} 件亲见作品</p></header>
+ <p class="eb-range">公元前 2 世纪至公元 7 世纪初 · {len(works)} 件亲见作品</p></header>
  <div class="eb-preface"><p class="eb-personal-preface">{e(preface[0])}</p>
  <details><summary>读完小序</summary>{''.join('<p class="eb-personal-preface">'+e(p)+'</p>' for p in preface[1:])}</details></div>
  <nav class="eb-themes" aria-label="五个专题">{theme_links()}</nav>
  <nav class="eb-tools" aria-label="查阅"><a href="#catalogue">亲见总目录</a><a href="#readings">{len(units)} 篇细读</a><a href="#places">地域与馆藏地图</a></nav></div>
  {figure(cover['photo'],cover['caption'],high=True,cls='eb-cover',alt=cover['alt'])}</div>'''
+ def study_views(w):
+  m=manifest[w['photo']]
+  out='<div class="eb-study-views compare-group" role="group" aria-label="现场照片局部">'
+  for i,(title,x,y,width,height) in enumerate(w['study']['details']):
+   assert 0<=x<x+width<=m['width'] and 0<=y<y+height<=m['height']
+   key=f'focus-{w["id"]}-{i}'
+   label=e(w['title']+' · '+title+'（现场照片局部）')
+   out+=f'<a data-photo href="{m["full"]}#{key}" data-caption="{label}" data-original="{m["full"]}">'
+   out+=f'<svg class="eb-frame" data-focus="{key}" style="--zoom-width:{width*2}px" role="img" aria-label="{label}" width="{width}" height="{height}" viewBox="{x} {y} {width} {height}" overflow="hidden"><image href="{m["full"]}" width="{m["width"]}" height="{m["height"]}"/></svg>{e(title)}</a>'
+  return out+'</div>'
+ def study_text(w):
+  study=w['study']
+  out='<div class="eb-study-text">'
+  for i,(title,*paragraphs) in enumerate(study['sections']):
+   out+='<h4>'+e(title)+'</h4>'+''.join('<p>'+e(p)+'</p>' for p in paragraphs)
+   if i==0:
+    out+='<p class="eb-study-links">大都会高清图（公共领域）<br>'+ ' · '.join(f'<a href="https://collectionapi.metmuseum.org/api/collection/v1/iiif/{study["met_id"]}/{n}/main-image">{e(name)} ↗</a>' for name,n in study['views'])+'</p>'
+   if i==1:
+    out+=f'<p class="eb-study-links"><a href="{e(sources[study["radiography"]]["url"])}">分层影像与解说 ↗</a>　<a href="{e(study["xray_pdf"])}">X 光片与修补位置（图15a）↗</a></p>'
+  out+='<nav class="eb-study-links" aria-label="并看作品">'+''.join(f'<a href="{e(a["href"])}">{e(a["label"])} →</a>' for a in w.get('site_links',[]))+'</nav>'
+  out+='<h4>馆藏记录与研究</h4><ol class="eb-study-links">'
+  for k in w['sources']:
+   source=sources[k]
+   out+=f'<li><a href="{e(source["url"])}">{e(source["title"])} ↗</a></li>'
+  return out+'</ol></div>'
  def work_card(w,look):
   wid=w['id']
   n=w.get('catalogue_photo',w['photo'])
@@ -168,6 +196,7 @@ def build():
   place=places[w['place']]['name_zh']
   if w['place']=='hadda' and '可能' in w['place_relation']:place='可能与哈达有关'
   if w['place']=='takht-i-bahi':place='犍陀罗'
+  place=w.get('place_label',place)
   date=w.get('date_short',w['date'])
   if wid=='wn07':date+='（笈多以后）'
   line=' · '.join(x for x in [place if place not in title else '',date,w['material']] if x)
@@ -179,7 +208,10 @@ def build():
    other=by[w['companion']]
    item+=f'<a class="eb-essay" href="#{other["id"]}">同框 · {e(other["title"])} →</a>'
   heading='作品资料与展签' if w['labels'] or 'label_frame' in w else '作品资料与来源'
-  item+=f'<details><summary>{heading}</summary>'+facts(w)
+  if w.get('study'):
+   item+=study_views(w)
+   heading=w['study']['summary']
+  item+=f'<details><summary>{e(heading)}</summary>'+facts(w)
   links=[]
   def view_link(photo,label):
    return f'<a data-photo href="{manifest[photo]["full"]}" data-original="{manifest[photo]["original"]}" data-caption="{e(title)} · {label}">{label} ↗</a>'
@@ -191,6 +223,7 @@ def build():
    for i,a in enumerate(images,1):links.append(view_link(a,label+(str(i) if len(images)>1 else '')))
   links.append(f'<a href="#place-{w["place"]}">地域地图</a>')
   item+='<p class="eb-evidence compare-group">'+''.join(links)+'</p>'
+  if w.get('study'):item+=study_text(w)
   for uid in w['units']:item+=f'<a class="eb-essay" href="{uid}/">细读《{e(readings[uid]["title"])}》 →</a>'
   return item+'</details></div></article>'
  body+='<div id="collection"><section id="catalogue"><header id="eb-catalogue"><div><p class="eyebrow">CATALOGUE</p><h2>亲见总目录</h2></div><a class="eb-interactive" href="#collection">返回精选 ↑</a></header>'
@@ -235,6 +268,7 @@ def build():
  end=body.rfind('</section>');body=body[:end]+naming+body[end:]
  # Keep the serialised UI payload free from image bytes and editorial intake flags.
  payload={'works':[dict({k:w[k] for k in ('id','place','date','date_range','material','title','title_original','accession','place_relation','museum_map','units')},
+                         **({'official_title':w['official_title'],'study':True} if w.get('study') else {}),
                          collection_display=collection(w),thumbnail=manifest[w.get('catalogue_photo',w['photo'])]['variants'][0]['path']) for w in map(by.get,order)],'map':geo}
  body+='<script type="application/json" id="eb-data">'+json.dumps(payload,ensure_ascii=False).replace('<','\\u003c')+'</script>'
  (B/'index.html').write_text(shell('早期佛教艺术',body))
@@ -290,7 +324,16 @@ def build():
   dest=B/r['id'];dest.mkdir(exist_ok=True);(dest/'index.html').write_text(shell(r['title'],article,1))
  # Marker-controlled entrances survive full builds and repeated focused builds.
  entry='<a class="issue-link" href="../early-buddhist-art/"><img src="../early-buddhist-art/images/'+cover['photo']+'-900.webp" width="'+str(manifest[cover['photo']]['width'])+'" height="'+str(manifest[cover['photo']]['height'])+'" alt="'+e(cover['alt'])+'" loading="lazy" style="object-fit:contain"><div><p class="eyebrow">EARLY BUDDHIST ART</p><h2>早期佛教艺术</h2><p>犍陀罗、马图拉、鹿野苑与笈多造像、早期佛塔与礼拜、早期金铜佛。</p><p class="issue-meta">'+str(len(works))+' 件作品 · '+str(len(units))+' 篇细读 · 地域与馆藏地图</p><span class="text-link">走进这一辑 →</span></div></a>'
- parent=ROOT/'museum-notes/south-asian-art/index.html';s=re.sub(r'<!-- early-buddhist-entry -->.*?<!-- /early-buddhist-entry -->','',parent.read_text(),flags=re.S);anchor='<a class="issue-link" href="../khajuraho/">';assert anchor in s;s=s.replace(anchor,'<!-- early-buddhist-entry -->'+entry+'<!-- /early-buddhist-entry -->'+anchor,1);s=s.replace('从一片神庙，走近不同的形象与信仰。','从佛塔到神庙，走近不同的形象与信仰。');parent.write_text(s)
+ parent=ROOT/'museum-notes/south-asian-art/index.html'
+ s=parent.read_text()
+ marker='<!-- early-buddhist-entry -->'+entry+'<!-- /early-buddhist-entry -->'
+ if '<!-- early-buddhist-entry -->' in s:
+  s=re.sub(r'<!-- early-buddhist-entry -->.*?<!-- /early-buddhist-entry -->',lambda _:marker,s,count=1,flags=re.S)
+ else:
+  anchor='<a class="issue-link" href="../khajuraho/">'
+  assert anchor in s
+  s=s.replace(anchor,marker+anchor,1)
+ s=s.replace('从一片神庙，走近不同的形象与信仰。','从佛塔到神庙，走近不同的形象与信仰。');parent.write_text(s)
  home=ROOT/'museum-notes/index.html';s=re.sub(r'<!-- early-buddhist-home -->.*?<!-- /early-buddhist-home -->','',home.read_text(),flags=re.S);anchor='<!-- khajuraho-home -->';assert anchor in s;home.write_text(s.replace(anchor,'<!-- early-buddhist-home -->'+entry.replace('href="../early-buddhist-art/"','href="early-buddhist-art/"').replace('src="../early-buddhist-art/','src="early-buddhist-art/')+'<!-- /early-buddhist-home -->'+anchor,1))
  print(f'Built early Buddhist art: {len(works)} object records, {len(units)} reading pages, {len(used)} used photographs; original archive remains separate.')
 if __name__=='__main__':build()

@@ -366,5 +366,61 @@
     "url": "https://www.metmuseum.org/art/collection/search/38241",
     "kind": "official_object",
     "reviewed": "2026-12-14"
+  },
+  "met-38965": {
+    "id": "met-38965",
+    "title": "大都会艺术博物馆 · Buddha Offering Protection，69.222（藏品、来源、展览与书目）",
+    "url": "https://www.metmuseum.org/art/collection/search/38965",
+    "kind": "official_object",
+    "reviewed": "2026-12-23"
+  },
+  "met-38965-xray": {
+    "id": "met-38965-xray",
+    "title": "大都会修复与科学研究团队 · 二维射线片与三维分层影像，2019",
+    "url": "https://www.metmuseum.org/essays/3d-xray-bronze-buddha",
+    "kind": "conservation",
+    "reviewed": "2026-12-23"
+  },
+  "schorsch-2019": {
+    "id": "schorsch-2019",
+    "title": "Deborah Schorsch、Lawrence Becker、Federico Carò，《Enlightened Technology: Casting Divinity in the Gupta Age》，Arts of Asia 49.2（2019），页131–143，尤见图2–4、15、16、19、21–23（作者公开版）",
+    "url": "https://www.researchgate.net/publication/331573831_Enlightened_Technology_Casting_Divinity_in_the_Gupta_Age",
+    "kind": "article",
+    "reviewed": "2026-12-23"
+  },
+  "met-acq-1975": {
+    "id": "met-acq-1975",
+    "title": "大都会《重要入藏作品，1965–1975》，页105，附早期照片（PDF）",
+    "url": "https://cdn.sanity.io/files/cctd4ker/production/4be364e1cb2127ab7d956df76e254f461db052ca.pdf#page=106",
+    "kind": "catalogue",
+    "reviewed": "2026-12-23"
+  },
+  "kossak-1994": {
+    "id": "kossak-1994",
+    "title": "Steven M. Kossak，《南亚与东南亚艺术》，大都会馆刊 51.4（1994），页29，图18（PDF）",
+    "url": "https://cdn.sanity.io/files/cctd4ker/production/a3b27d04af8e638e81e5fa9934a09753503717df.pdf#page=31",
+    "kind": "article",
+    "reviewed": "2026-12-23"
+  },
+  "behrendt-2007": {
+    "id": "behrendt-2007",
+    "title": "Kurt Behrendt，《大都会艺术博物馆的犍陀罗艺术》（2007），页77，图31（馆方书介）",
+    "url": "https://www.metmuseum.org/met-publications/the-art-of-gandhara-in-the-metropolitan-museum-of-art",
+    "kind": "catalogue",
+    "reviewed": "2026-12-23"
+  },
+  "guy-2015": {
+    "id": "guy-2015",
+    "title": "John Guy，《The Essential Form》，Orientations 46.2（2015），页136–147，图6。大都会南亚与东南亚雕塑收藏史（期刊目录）",
+    "url": "https://www.orientations.com.hk/past-issues/p/mar-2015",
+    "kind": "issue_contents",
+    "reviewed": "2026-12-23"
+  },
+  "guy-2016": {
+    "id": "guy-2016",
+    "title": "John Guy，《Parading Buddha in the Post-Gupta Age》，Orientations 47.2（2016），页102–112。大都会这尊高47厘米的立佛见图12，文中主角另为一尊高86.3厘米的借展像。",
+    "url": "https://www.researchgate.net/publication/342247599_%27Parading_Buddha_in_the_Post-Gupta_Age_A_Newly_Discovered_Masterpiece_of_Indian_Bronze_Sculpture%27_Orientations_vol_47_no_2_March_2016_102-12",
+    "kind": "article",
+    "reviewed": "2026-12-23"
   }
 }

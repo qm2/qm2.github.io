@@ -2948,5 +2948,19 @@
     "source_batch": "slam-2026-12-15",
     "source_filename": "Image_20261215204441_4781_19.jpg",
     "source_sha256": "9dbd78e25ddd9cb8a8b497987a08336ee5225c922d5834aeb77f13c665b20a96"
+  },
+  {
+    "asset_id": "eb-met-38965",
+    "web_url": "https://images.mertonmuseum.com/museum-notes/early-buddhist-art/images/met/met-38965-buddha-82eda6bacc4d.webp",
+    "sha256": "82eda6bacc4dbfe4c4981d44aa9d9ff2e36e6c2715ed256eb0a80ca2e91bbd90",
+    "width": 1200,
+    "height": 1600
+  },
+  {
+    "asset_id": "eb-met-38965-label",
+    "web_url": "https://images.mertonmuseum.com/museum-notes/early-buddhist-art/images/met/met-38965-label-84fa23037cc3.webp",
+    "sha256": "84fa23037cc36b8d1a83f10ea773b7dcc5974b0d60b11b9c5902058b6f1da110",
+    "width": 1600,
+    "height": 1200
   }
 ]

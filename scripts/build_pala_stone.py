@@ -101,6 +101,21 @@ def build():
     def fig(w,n=None,cap=None,eager=False):
         n=n or w['photo'];cap=cap or w['title']+' · '+w['date'];txt=cap+'｜Merton摄于'+mb[w['viewing_museum_id']]['label_zh']
         return f'<figure class="ps-figure"><a data-photo href="{media[str(n)]["original_url"]}" data-caption="{e(txt)}">{image(n,txt,eager)}</a><figcaption>{e(txt)}</figcaption></figure>'
+    def earlier_bronze():
+        # This object stays in the early Buddhist catalogue and outside the Pala counts.
+        early=BASE.parent/'early-buddhist-art/data'
+        w=next(w for w in json.loads((early/'works.json').read_text()) if w['id']=='w-met-38965')
+        photo=next(p for p in json.loads((early/'photos.json').read_text()) if p['asset_id']==w['photo'])
+        url=e(photo['web_url'])
+        title=e(w['title'])
+        museum=e(mb[w['viewing_museum']]['label_zh'])
+        cap=e(w['title']+' · '+w['date']+'｜Merton摄于'+museum)
+        return f'''<aside id="before-pala" aria-labelledby="before-pala-title">
+        <a class="ps-work-photo" data-photo href="{url}" data-caption="{cap}"><img src="{url}" width="{photo['width']}" height="{photo['height']}" alt="{cap}" loading="lazy" decoding="async"></a>
+        <div class="ps-work-body"><p class="ps-work-topline">前史对照 · {museum} · {e(w['accession'])}</p>
+        <h2 id="before-pala-title">{title}</h2><p class="ps-work-date">{e(w['date'])} · {e(w['place_label'])}</p>
+        <p class="ps-work-hint">这尊立佛沿袭笈多造像传统，年代早于帕拉王朝。它举起右手，掌心向外，施无畏印。再看<a href="#w1581">库基哈尔的不动佛</a>，右手越过膝头，指尖向下触地。2007年，大都会也把这尊立佛选入《帕拉与塞纳时期》一展。</p>
+        <a class="ps-work-date" href="../early-buddhist-art/#{w['id']}">看现场展签、铸造研究与收藏史 →</a></div></aside>'''
     def bronze_reading(w):
         k=w['id']
         note=bronzes[k]
@@ -236,7 +251,8 @@ def build():
         b+='</div></section>'
     for anchor,title,en,bronze in [('bronzes','青铜造像','BRONZES',True),('other-materials','门框与象牙供养构件','FRAGMENTS',False)]:
         subset=[w for w in additions if (w['section']=='bronzes')==bronze]
-        b+=f'<section class="ps-faith" id="{anchor}"><div class="ps-faith-title"><div><p class="eyebrow">{en}</p><h2>{title}<small>{len(subset)} 件</small></h2></div><a href="#collection">回到图录 ↑</a></div><div class="ps-work-grid">'
+        comparison=' · <a href="#before-pala">前史对照 1 件 ↓</a>' if bronze else ''
+        b+=f'<section class="ps-faith" id="{anchor}"><div class="ps-faith-title"><div><p class="eyebrow">{en}</p><h2>{title}<small>{len(subset)} 件{comparison}</small></h2></div><a href="#collection">回到图录 ↑</a></div><div class="ps-work-grid">'
         for w in subset:
             number+=1
             k=w['id']
@@ -253,6 +269,7 @@ def build():
                 if w['intro']:b+=f'<p>{e(w["intro"])}</p>'
                 b+=f'<p><a href="{href(w)}">单件照片与资料 →</a></p></div>'
             b+='<button class="ps-close-reading" type="button" hidden>收起详细资料 ↑</button></div></details></div></article>'
+        if bronze:b+=earlier_bronze()
         b+='</div></section>'
     b+='</section>'
     b+=f'<section class="ps-section" id="map"><div class="ps-section-heading"><div><p class="eyebrow">WHERE I SAW THEM</p><h2>在{len(museums)}家博物馆相遇</h2></div><a href="atlas/">地图与筛选 →</a></div>'+mapbox(True)+museum_buttons+'</section>'

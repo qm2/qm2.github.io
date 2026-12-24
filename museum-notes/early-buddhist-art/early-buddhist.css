@@ -143,3 +143,22 @@
 #collection:not(.is-catalogue) :is(#w-met-38240,#w-met-38599,#w1353,#w1399){grid-column:1/-1}
 #collection:not(.is-catalogue) :is(#w-met-38240,#w-met-38599) .eb-caption{width:min(100%,680px)}
 @media(max-width:960px){.eb-mini .eb-frame{width:75px;height:90px}}
+
+/* Keep the full photograph in sight alongside the in-page study. */
+.eb-study-views.compare-group{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;border:0;padding:0;margin:22px 0}
+.eb-study-views a{font:12px/1.6 var(--sans);color:var(--muted);text-align:center;cursor:zoom-in}
+.eb-study-views .eb-frame{width:100%;height:auto;margin:0 auto 6px}
+.eb-study-text{font:16px/1.93 var(--serif)}
+.eb-study-text h4{font:500 20px/1.6 var(--serif);margin:28px 0 10px}
+.eb-study-text p{margin:0 0 14px}
+.eb-study-text .eb-study-links{font:13px/1.85 var(--sans);color:var(--muted)}
+nav.eb-study-links{display:grid;gap:8px}
+ol.eb-study-links{padding-left:1.5em}
+.eb-study-links li+li{margin-top:10px}
+.is-catalogue .eb-study-views{display:none}
+@media(min-width:681px){
+ #collection:not(.is-catalogue) .eb-work:has(.eb-study-views){display:grid;grid-column:1/-1;grid-row:auto;grid-template: auto / repeat(2,minmax(0,1fr));column-gap:inherit;align-items:start;padding-bottom:44px}
+ #collection:not(.is-catalogue) .eb-work:has(.eb-study-views) .eb-plate{--max-height:min(75vh,680px);position:sticky;top:30px;align-self:start}
+ #collection:not(.is-catalogue) .eb-work:has(.eb-study-views) .eb-caption{margin:clamp(0px,3vw,45px) auto 0}
+}
+@media(max-width:680px){.eb-study-views.compare-group{gap:8px}.eb-study-text{font-size:15px}}
