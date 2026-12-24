@@ -421,9 +421,9 @@
     "work_ids": [
       "w1700"
     ],
-    "claims": "AP 1979.01；7世纪尼泊尔李查维；鎏金铜；与笈多样式相关。",
+    "claims": "7世纪尼泊尔李查维王朝，鎏金铜。造型与笈多传统、铭文字体、纽约 Ben Heller, Inc. 及1979年购藏。",
     "kind": "museum_record",
-    "checked_on": "2026-11-03",
+    "checked_on": "2026-12-23",
     "retrieval_ref": "turn48search0",
     "primary": true
   },
@@ -1997,6 +1997,78 @@
     ],
     "kind": "research",
     "checked_on": "2026-12-22",
+    "primary": true
+  },
+  {
+    "source_id": "S197",
+    "title": "Asianart.com · 铭文附录，图 2/15，底座三面高清照片、梵文转写与两种译文",
+    "url": "https://www.asianart.com/articles/guita/part1/app6.html",
+    "claims": "三面次序、供养人姓名异读及1975年、1981年和2016年各版出处。",
+    "work_ids": [
+      "w1700"
+    ],
+    "kind": "research",
+    "checked_on": "2026-12-23",
+    "primary": true
+  },
+  {
+    "source_id": "S198",
+    "title": "Mary Shepherd Slusser · On the Antiquity of Nepalese Metalcraft，Archives of Asian Art 第29卷（1975–1976），图1–4，铭文见第93页（JSTOR）",
+    "url": "https://www.jstor.org/stable/20062580",
+    "claims": "早期研究。图号及释文据 Ian Alsop 图2著录及铭文附录。",
+    "work_ids": [
+      "w1700"
+    ],
+    "kind": "research",
+    "checked_on": "2026-12-23",
+    "primary": true
+  },
+  {
+    "source_id": "S199",
+    "title": "Ian Alsop · On the Antiquity of Nepalese Metalcraft: The Buddha of Guita Bahi（2020），第一部分，图2、15",
+    "url": "https://www.asianart.com/articles/guita/part1/index.html",
+    "claims": "1975年展览、立佛比较研究及古文字与语言断代。",
+    "work_ids": [
+      "w1700"
+    ],
+    "kind": "research",
+    "checked_on": "2026-12-23",
+    "primary": true
+  },
+  {
+    "source_id": "S200",
+    "title": "Ian Alsop · 图2，金贝尔立佛历次著录，含1975年展览图录及2016年 Nepalese Seasons: Rain and Ritual 第52号",
+    "url": "https://www.asianart.com/articles/guita/part1/2.html",
+    "claims": "金贝尔立佛图版、书目及2016年图录第162–164页。",
+    "work_ids": [
+      "w1700"
+    ],
+    "kind": "research",
+    "checked_on": "2026-12-23",
+    "primary": true
+  },
+  {
+    "source_id": "S201",
+    "title": "Pratapaditya Pal · Prolegomena to the Study of an Early Wood Bodhisatva from the Himalayas，第五节图16，天降与 gaṇḍabimba",
+    "url": "https://www.asianart.com/articles/prolegomena/index.html",
+    "claims": "纽瓦尔佛教传统、Vajracharya 的天降解释和 Pal 的词义推测。",
+    "work_ids": [
+      "w1700"
+    ],
+    "kind": "research",
+    "checked_on": "2026-12-23",
+    "primary": true
+  },
+  {
+    "source_id": "S202",
+    "title": "Gautama V. Vajracharya · Nepalese Seasons: Rain and Ritual（2016），第52号，第162–164页及第194页，鲁宾博物馆书目",
+    "url": "https://rubinmuseum.org/publications/nepalese-seasons-rain-and-ritual/",
+    "claims": "作者、书名及出版信息。题名、页码和释文另见图2与铭文附录。",
+    "work_ids": [
+      "w1700"
+    ],
+    "kind": "research",
+    "checked_on": "2026-12-23",
     "primary": true
   }
 ]

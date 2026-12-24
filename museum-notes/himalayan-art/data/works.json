@@ -9046,7 +9046,202 @@
     "shelf": "nepal",
     "pick_region": "尼泊尔 · 李查维时期",
     "pick_note": "放大手部近照，可以看见掌心的轮相。",
-    "catalogue_intro": "这尊立佛作于尼泊尔李查维时期。右手垂下，左手举到肩头。把正面和背面的照片放在一起看，能沿着薄薄的衣褶，追到袈裟绕过肩背的地方。"
+    "catalogue_intro": "这尊立佛作于尼泊尔李查维时期。右手垂下，左手举到肩头。把正面和背面的照片放在一起看，能沿着薄薄的衣褶，追到袈裟绕过肩背的地方。",
+    "standalone_note": true,
+    "dimensions_display": "高 50.2 厘米，宽 20.3 厘米，厚 8.6 厘米",
+    "region_display": "尼泊尔，加德满都谷地 · 李查维王朝",
+    "search_aliases": [
+      "里查维",
+      "Licchavi",
+      "Dhyānadeva",
+      "Jñānadeva",
+      "Dhyanadeva",
+      "Jnanadeva",
+      "忉利天",
+      "天降",
+      "Devāvatāra",
+      "梵文铭文"
+    ],
+    "catalogue_sections": [
+      {
+        "title": "方座上的一行小字",
+        "paragraphs": [
+          {
+            "text": "这尊7世纪的尼泊尔立佛站在一座朴素的方台上。沿着台面下方的一行梵文，从左侧读到正面，再转到右侧，才读得完这位僧人的心愿。铭文开头就提到父母，僧人自己的名字到正面后半段才出现。",
+            "source_ids": [
+              "S197"
+            ]
+          },
+          {
+            "text": "按 Gautama V. Vajracharya 的释读，整句可以译为“虔诚的僧人 Dhyānadeva 为使父母和一切众生远离苦难，敬造了这尊佛像。”",
+            "source_ids": [
+              "S197"
+            ]
+          }
+        ],
+        "photos": [
+          "h1701"
+        ]
+      },
+      {
+        "title": "从左侧读到右侧",
+        "paragraphs": [
+          {
+            "text": "梵文转写和三张高清照片均引自 Ian Alsop 论文的铭文附录。",
+            "source_ids": [
+              "S197"
+            ]
+          }
+        ],
+        "anchor": "inscription",
+        "inscription_lines": [
+          {
+            "side": "左侧",
+            "romanization": "mātāpitṛpurogāṇām",
+            "gloss": "“以父母为首的……”接正面的“众生”。",
+            "image": "https://www.asianart.com/articles/guita/part1/xlarge/inscription02-15_det1.jpg"
+          },
+          {
+            "side": "正面",
+            "romanization": "satvānāṃ duhkhaśāntaye dhyānadevo yatirbhaktyā",
+            "gloss": "“为使众生离苦，虔诚的僧人 Dhyānadeva……”",
+            "image": "https://www.asianart.com/articles/guita/part1/xlarge/inscription02-15_det2.jpg"
+          },
+          {
+            "side": "右侧",
+            "romanization": "gāṇḍabimbamacīkarat",
+            "gloss": "“……请人造了这尊像。”",
+            "image": "https://www.asianart.com/articles/guita/part1/xlarge/inscription02-15_det3.jpg"
+          }
+        ]
+      },
+      {
+        "title": "供养人的名字有两种读法",
+        "paragraphs": [
+          {
+            "text": "1975年，Pratapaditya Pal 在纽约展览图录中把僧名读作 Jñānadeva。1981年，Ulrich von Schroeder 的《Indo-Tibetan Bronzes》图版75F沿用了这一译文。",
+            "source_ids": [
+              "S197"
+            ]
+          },
+          {
+            "text": "同一时期，Vajracharya 在 Mary Shepherd Slusser 的论文中给出了另一种读法，将正面这几个字转写为 dhyānadevo，僧名读作 Dhyānadeva。2016年，他在《Nepalese Seasons: Rain and Ritual》第194页仍采用这一读法。",
+            "source_ids": [
+              "S197",
+              "S198",
+              "S202"
+            ]
+          },
+          {
+            "text": "两种读法指同一位供养人。名字的前半部分，jñāna 意为“智慧”，dhyāna 意为“禅定”。这里的译文采用附有完整梵文转写的后一种读法。",
+            "source_ids": [
+              "S197"
+            ]
+          }
+        ]
+      },
+      {
+        "title": "佛从忉利天降下",
+        "paragraphs": [
+          {
+            "text": "佛传中，释迦牟尼升到忉利天，为已故的母亲摩耶夫人说法。返回人间时，他从三道宝阶的中央走下，帝释天和梵天分列两旁。",
+            "source_ids": [
+              "S201"
+            ]
+          },
+          {
+            "text": "加德满都谷地的纽瓦尔佛教徒有把立佛看作佛陀从天界归来的传统。Vajracharya 在2016年的图录中将这尊像题为 Devāvatāra Buddha，即“佛从忉利天降下”。",
+            "source_ids": [
+              "S202",
+              "S200",
+              "S201"
+            ]
+          },
+          {
+            "text": "佛陀为母说法，僧人为父母祈愿，两者恰好呼应。不过，这尊立佛没有表现宝阶和两旁的天神，铭文也没有提到天降。僧人是否特意为此选择立佛，仍无从确定。",
+            "source_ids": [
+              "S197",
+              "S201"
+            ]
+          },
+          {
+            "text": "Pal 把右侧铭文中指称这尊像的词写作 gaṇḍabimba，推测可以理解为“庄严宏伟的像”。据他所见，用这个词称呼立佛的铭文仅此一例。",
+            "source_ids": [
+              "S201"
+            ]
+          }
+        ]
+      },
+      {
+        "title": "提起袈裟的左手",
+        "paragraphs": [
+          {
+            "text": "佛的左手举到肩头，指间拢着袈裟的一角。右手垂下，掌心朝外，结与愿印，掌心还能看见轮相。身体的重量落在右腿上，右胯微微向外，左膝放松。",
+            "source_ids": [
+              "S33"
+            ]
+          },
+          {
+            "text": "从正面看，衣褶像一根根细线，顺着胸腹一层层垂下。转到背面，衣纹少了，肩背到腰间的起伏反而更清楚。",
+            "source_ids": []
+          },
+          {
+            "text": "细看额头上方，螺发一颗颗盘成蜗牛壳的形状。双眼半闭，眉间未见白毫。金贝尔将这些细节和薄衣贴体的处理，追溯到印度笈多王朝的造像传统。",
+            "source_ids": [
+              "S33"
+            ]
+          }
+        ],
+        "photos": [
+          "h1702",
+          "h1703"
+        ]
+      },
+      {
+        "title": "为什么定在7世纪",
+        "paragraphs": [
+          {
+            "text": "底座和佛像连成一体。铭文没有刻年份，却保留了李查维王朝时期尼泊尔使用的字形，这种文字源自印度笈多文字。字形和梵文的用语，都支持将这尊立佛定在7世纪。",
+            "source_ids": [
+              "S33",
+              "S199"
+            ]
+          },
+          {
+            "text": "Ian Alsop 在2020年的研究中比较了21尊立佛，其中只有一尊刻有纪年，另有两尊带铭文而无纪年，金贝尔这尊就是其中之一。尼泊尔工匠常沿用早期样式，铭文为风格判断提供了难得的旁证。",
+            "source_ids": [
+              "S199"
+            ]
+          }
+        ]
+      },
+      {
+        "title": "收藏与展览",
+        "paragraphs": [
+          {
+            "text": "至迟在1967年，这尊立佛已在纽约的 Ben Heller, Inc. 手中。馆方公布的收藏史从这里开始。它原来供奉在哪座寺院，何时、经何途径离开尼泊尔，目前都不清楚。",
+            "source_ids": [
+              "S33"
+            ]
+          },
+          {
+            "text": "1975年，纽约亚洲协会在 Asia House Gallery 举办 Pratapaditya Pal 策划的展览《Nepal: Where the Gods Are Young》。这尊立佛列为图录第1号。同一时期，Slusser 在《亚洲艺术档案》发表论文，开篇图1至图4都刊载了这尊佛像。",
+            "source_ids": [
+              "S199",
+              "S200",
+              "S198"
+            ]
+          },
+          {
+            "text": "1979年，沃思堡的金贝尔艺术基金会购入这尊立佛，馆藏号为 AP 1979.01。",
+            "source_ids": [
+              "S33"
+            ]
+          }
+        ],
+        "anchor": "provenance"
+      }
+    ]
   },
   {
     "work_id": "w1705",

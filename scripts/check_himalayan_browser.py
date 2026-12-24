@@ -123,8 +123,11 @@ with sync_playwright() as p:
         page.locator('[data-plate="0"]').click();page.locator('.ha-detail-view').scroll_into_view_if_needed();screenshot(f'mobile-{width}-mandala')
         page.locator('.ha-comparison summary').click();expect(page.locator('.ha-comparison-grid')).to_be_visible();overflow()
         page.goto(url+'w1700/');decoded('main>figure img');overflow()
-        assert page.locator('.ha-details figure').count()==3
-        for figure in page.locator('.ha-details figure').all():
+        assert page.locator('#object-note figure').count()==3
+        assert page.locator('#inscription dt a').count()==3
+        assert page.locator('#inscription [lang="sa-Latn"]').count()==3
+        assert not page.locator('main a[href^="../u"]').count()
+        for figure in page.locator('#object-note figure').all():
             lightbox(figure.locator('[data-photo]'))
     for width in [1440,390]:
         page.set_viewport_size({'width':width,'height':950 if width==1440 else 844})

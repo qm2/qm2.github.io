@@ -130,7 +130,8 @@ def build(base=BASE, integrate=True):
         out='<article class="ha-prose" id="object-note">'
         seen=[]
         for section in w['catalogue_sections']:
-            out+='<section><h2>'+e(section['title'])+'</h2>'
+            anchor=f' id="{e(section["anchor"])}"' if section.get('anchor') else ''
+            out+=f'<section{anchor}><h2>'+e(section['title'])+'</h2>'
             if 'detail_box' in section:
                 # Display a detail of the existing full photograph, without a new asset.
                 photo=section.get('detail_photo',w['primary_photo'])
@@ -144,6 +145,13 @@ def build(base=BASE, integrate=True):
             for para in section['paragraphs']:
                 assert set(para.get('source_ids',[]))<=sources.keys()
             out+=paragraphs(section['paragraphs'],seen)
+            if section.get('inscription_lines'):
+                out+='<dl class="ha-facts">'
+                for line in section['inscription_lines']:
+                    side=e(line['side'])
+                    out+=f'<dt><a href="{e(line["image"])}" aria-label="{side}铭文高清照片">{side}高清图</a></dt>'
+                    out+=f'<dd><span lang="sa-Latn">{e(line["romanization"])}</span><br>{e(line["gloss"])}</dd>'
+                out+='</dl>'
             if section.get('photos'):
                 paired=len(section['photos'])>1
                 if paired:out+='<div class="ha-plates">'

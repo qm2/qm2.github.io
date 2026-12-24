@@ -3043,12 +3043,10 @@
         "c3"
       ],
       "collection": "金贝尔艺术博物馆",
-      "search": "尼泊尔释迦牟尼立像 Standing Buddha Shakyamuni AP 1979.01 鎏金铜 金贝尔艺术博物馆 金贝尔艺术博物馆  尼泊尔／加德满都山谷传统",
+      "search": "尼泊尔释迦牟尼立像 Standing Buddha Shakyamuni AP 1979.01 鎏金铜 金贝尔艺术博物馆 金贝尔艺术博物馆 尼泊尔，加德满都谷地 · 李查维王朝 尼泊尔／加德满都山谷传统 里查维 Licchavi Dhyānadeva Jñānadeva Dhyanadeva Jnanadeva 忉利天 天降 Devāvatāra 梵文铭文",
       "material": "金属",
       "theme": "佛",
-      "reading_unit_ids": [
-        "u09"
-      ]
+      "reading_unit_ids": []
     },
     {
       "shelf": "tibet",
@@ -5011,9 +5009,7 @@
     {
       "id": "u09",
       "title": "笈多之后，山谷中的佛",
-      "works": [
-        "w1700"
-      ]
+      "works": []
     },
     {
       "id": "u10",
