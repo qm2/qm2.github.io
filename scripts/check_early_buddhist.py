@@ -79,6 +79,9 @@ assert [w for w in works if w['accession']=='69.222']==[met]
 assert met['place']=='bihar' and not met['findspot_known'] and met['museum_map']=='met'
 assert met['photo'] in remote and set(met['labels'])<=remote.keys()
 assert 'w-met-38965' in galleries['bronzes']['highlights']
+met_card=home.split('<article id="w-met-38965"',1)[1].split('</article>',1)[0]
+assert met_card.count('<details><summary>作品资料与展签</summary>')==1
+assert met_card.index('<details>')<met_card.index('eb-study-views')<met_card.index('eb-study-text')<met_card.index('</details>')
 assert set(met['sources'])<=read('sources.json').keys() and len(met['sources'])>=6
 assert next(p for p in geo['places'] if p['id']=='bihar')['coordinate'] is None
 assert all(home.count(f'data-focus="focus-w-met-38965-{i}"')==1 for i in range(len(met['study']['details'])))

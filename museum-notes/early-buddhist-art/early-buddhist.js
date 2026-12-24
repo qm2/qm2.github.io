@@ -12,17 +12,17 @@
     window.addEventListener('hashchange', openHash);
     return;
   }
-  // Reuse the very same viewport for a card, the map and the shared photo viewer.
+  // Reuse the very same viewport for a card and the map.
   const frames = new Map($$('.eb-frame').map(el => [el.dataset.focus, el]));
-  const large = $('#large-photo');
-  if (large && frames.size) {
-    new MutationObserver(() => {
-      const frame = frames.get(new URL(large.src).hash.slice(1));
-      $('#photo-stage .eb-frame')?.remove();
-      large.hidden = !!frame;
-      if (frame) large.after(frame.cloneNode(true));
-    }).observe(large, {attributes:true, attributeFilter:['src']});
-  }
+  $$('.eb-close-study').forEach(button => {
+    button.hidden = false;
+    button.addEventListener('click', () => {
+      const details = button.closest('details');
+      details.open = false;
+      details.querySelector('summary').focus({preventScroll:true});
+      details.closest('.eb-work').scrollIntoView({block:'start'});
+    });
+  });
   const {works, map} = JSON.parse(data.textContent), by = Object.fromEntries(works.map(w => [w.id, w]));
   const places = Object.fromEntries(map.places.map(p => [p.id, p]));
   const museums = Object.fromEntries(map.museums.map(m => [m.id, m]));

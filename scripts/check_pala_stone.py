@@ -70,7 +70,13 @@ def main():
  assert '前史对照' in comparison and '69.222' in comparison
  assert '../early-buddhist-art/#w-met-38965' in comparison and 'w-met-38965' not in urls
  assert '读这组作品的札记' not in home
- assert home.count('class="ps-work"')==30 and home.count('class="ps-work-details"')==30
+ assert home.count('<article class="ps-work"')==30 and home.count('class="ps-work-details"')==31
+ assert comparison.count('class="ps-work-details"')==1 and 'id="before-pala-record"' in comparison
+ assert comparison.count('data-photo ')==5 and '查看现场展签' in comparison and 'ps-close-reading' in comparison
+ assert 'id="before-pala"' not in (BASE/'atlas/index.html').read_text()
+ met=next(w for w in json.loads((BASE.parent/'early-buddhist-art/data/works.json').read_text()) if w['id']=='w-met-38965')
+ assert all('<h3>'+part[0]+'</h3>' in comparison for part in met['study']['sections'])
+ assert comparison.count('<li>')==len(met['sources'])
  assert all(item['url'] in home and item['url'] in (BASE/'p3308/index.html').read_text() for item in load('revisit').values())
  assert load('display')['comparison_only']==['p3288']
  assert 'id="p3288"' not in home and 'id="p3288"' not in (BASE/'atlas/index.html').read_text()

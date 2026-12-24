@@ -4,6 +4,7 @@ from html import escape as e
 import hashlib,json,re
 from PIL import Image,ImageOps
 from build_homer import LIGHTBOX
+from bronze_study import study_assets, study_views, study_text
 from museum_assets import asset_url, sama_media
 ROOT=Path(__file__).resolve().parents[1];B=ROOT/'museum-notes/early-buddhist-art'
 def build():
@@ -68,7 +69,7 @@ def build():
   pre='../'*depth;note='../'*(depth+1)
   version='' if depth else '?v='+hashlib.sha256((B/'early-buddhist.css').read_bytes()+(B/'early-buddhist.js').read_bytes()).hexdigest()[:10]
   nav=('<a href="../">早期佛教艺术</a><a href="../#places">地域导览</a><a href="../#catalogue">亲见目录</a>' if depth else '<a href="#collection">作品精选</a><a href="#catalogue">总目录</a><a href="#readings">细读</a><a href="#places">地图</a>')
-  return f'''<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>{e(title)} | Merton</title><meta name="description" content="从佛塔栏楯到笈多造像，沿着亲见照片比较身体、衣纹、礼拜与佛传故事。"><link rel="stylesheet" href="{note}museum.css"><link rel="stylesheet" href="{note}caravaggio/caravaggio.css"><link rel="stylesheet" href="{pre}early-buddhist.css{version}"><script src="{note}caravaggio/caravaggio.js" defer></script><script src="{pre}early-buddhist.js{version}" defer></script></head><body class="eb-page" id="top"><a class="skip-link" href="#main">跳至正文</a><header class="site-header"><a class="signature" href="{note}">Merton</a><nav aria-label="主导航">{nav}</nav></header><main id="main" class="wrap">{body}</main><footer class="site-footer wrap"><a href="{note}south-asian-art/">← 南亚艺术</a><span>现场摄影与札记 / Merton</span><a href="#top">回到顶部 ↑</a></footer>{LIGHTBOX}</body></html>'''
+  return f'''<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>{e(title)} | Merton</title><meta name="description" content="从佛塔栏楯到笈多造像，沿着亲见照片比较身体、衣纹、礼拜与佛传故事。"><link rel="stylesheet" href="{note}museum.css"><link rel="stylesheet" href="{note}caravaggio/caravaggio.css"><link rel="stylesheet" href="{pre}early-buddhist.css{version}">{study_assets() if not depth else ""}<script src="{note}caravaggio/caravaggio.js" defer></script><script src="{pre}early-buddhist.js{version}" defer></script></head><body class="eb-page" id="top"><a class="skip-link" href="#main">跳至正文</a><header class="site-header"><a class="signature" href="{note}">Merton</a><nav aria-label="主导航">{nav}</nav></header><main id="main" class="wrap">{body}</main><footer class="site-footer wrap"><a href="{note}south-asian-art/">← 南亚艺术</a><span>现场摄影与札记 / Merton</span><a href="#top">回到顶部 ↑</a></footer>{LIGHTBOX}</body></html>'''
  def refs(keys,pre='',labels=None):
   out='<section class="eb-sources"><h2>资料与来源</h2><ol>'
   for i,k in enumerate(keys):s=sources[k];out+=f'<li id="source-{k}"><a href="{e(s["url"])}">{e(s["title"])} ↗</a></li>'
@@ -162,31 +163,6 @@ def build():
  <nav class="eb-themes" aria-label="五个专题">{theme_links()}</nav>
  <nav class="eb-tools" aria-label="查阅"><a href="#catalogue">亲见总目录</a><a href="#readings">{len(units)} 篇细读</a><a href="#places">地域与馆藏地图</a></nav></div>
  {figure(cover['photo'],cover['caption'],high=True,cls='eb-cover',alt=cover['alt'])}</div>'''
- def study_views(w):
-  m=manifest[w['photo']]
-  out='<div class="eb-study-views compare-group" role="group" aria-label="现场照片局部">'
-  for i,(title,x,y,width,height) in enumerate(w['study']['details']):
-   assert 0<=x<x+width<=m['width'] and 0<=y<y+height<=m['height']
-   key=f'focus-{w["id"]}-{i}'
-   label=e(w['title']+' · '+title+'（现场照片局部）')
-   out+=f'<a data-photo href="{m["full"]}#{key}" data-caption="{label}" data-original="{m["full"]}">'
-   out+=f'<svg class="eb-frame" data-focus="{key}" style="--zoom-width:{width*2}px" role="img" aria-label="{label}" width="{width}" height="{height}" viewBox="{x} {y} {width} {height}" overflow="hidden"><image href="{m["full"]}" width="{m["width"]}" height="{m["height"]}"/></svg>{e(title)}</a>'
-  return out+'</div>'
- def study_text(w):
-  study=w['study']
-  out='<div class="eb-study-text">'
-  for i,(title,*paragraphs) in enumerate(study['sections']):
-   out+='<h4>'+e(title)+'</h4>'+''.join('<p>'+e(p)+'</p>' for p in paragraphs)
-   if i==0:
-    out+='<p class="eb-study-links">大都会高清图（公共领域）<br>'+ ' · '.join(f'<a href="https://collectionapi.metmuseum.org/api/collection/v1/iiif/{study["met_id"]}/{n}/main-image">{e(name)} ↗</a>' for name,n in study['views'])+'</p>'
-   if i==1:
-    out+=f'<p class="eb-study-links"><a href="{e(sources[study["radiography"]]["url"])}">分层影像与解说 ↗</a>　<a href="{e(study["xray_pdf"])}">X 光片与修补位置（图15a）↗</a></p>'
-  out+='<nav class="eb-study-links" aria-label="并看作品">'+''.join(f'<a href="{e(a["href"])}">{e(a["label"])} →</a>' for a in w.get('site_links',[]))+'</nav>'
-  out+='<h4>馆藏记录与研究</h4><ol class="eb-study-links">'
-  for k in w['sources']:
-   source=sources[k]
-   out+=f'<li><a href="{e(source["url"])}">{e(source["title"])} ↗</a></li>'
-  return out+'</ol></div>'
  def work_card(w,look):
   wid=w['id']
   n=w.get('catalogue_photo',w['photo'])
@@ -208,9 +184,6 @@ def build():
    other=by[w['companion']]
    item+=f'<a class="eb-essay" href="#{other["id"]}">同框 · {e(other["title"])} →</a>'
   heading='作品资料与展签' if w['labels'] or 'label_frame' in w else '作品资料与来源'
-  if w.get('study'):
-   item+=study_views(w)
-   heading=w['study']['summary']
   item+=f'<details><summary>{e(heading)}</summary>'+facts(w)
   links=[]
   def view_link(photo,label):
@@ -223,7 +196,9 @@ def build():
    for i,a in enumerate(images,1):links.append(view_link(a,label+(str(i) if len(images)>1 else '')))
   links.append(f'<a href="#place-{w["place"]}">地域地图</a>')
   item+='<p class="eb-evidence compare-group">'+''.join(links)+'</p>'
-  if w.get('study'):item+=study_text(w)
+  if w.get('study'):
+   item+=study_views(w,manifest[w['photo']])+study_text(w,sources)
+   item+='<button type="button" class="eb-close-study" hidden>收起作品资料 ↑</button>'
   for uid in w['units']:item+=f'<a class="eb-essay" href="{uid}/">细读《{e(readings[uid]["title"])}》 →</a>'
   return item+'</details></div></article>'
  body+='<div id="collection"><section id="catalogue"><header id="eb-catalogue"><div><p class="eyebrow">CATALOGUE</p><h2>亲见总目录</h2></div><a class="eb-interactive" href="#collection">返回精选 ↑</a></header>'

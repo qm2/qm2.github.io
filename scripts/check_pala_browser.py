@@ -12,7 +12,8 @@ with sync_playwright() as p:
   # The photo-led homepage keeps the complete research in native, independent disclosures.
   page.goto(BASE)
   assert page.locator('.ps-work').evaluate_all('(els)=>els.slice(0,6).map(e=>e.id)')==['w1510','w1698','w1579','w1649','w1488','w1662']
-  assert page.locator('.ps-work-details').count()==30 and page.locator('.ps-work-details[open]').count()==0
+  assert page.locator('article.ps-work .ps-work-details').count()==30 and page.locator('.ps-work-details[open]').count()==0
+  assert page.locator('#bronzes article.ps-work').count()==5 and page.locator('#before-pala .ps-work-details').count()==1
   assert page.locator('#buddhist .ps-work').count()==15 and page.locator('#hindu .ps-work').count()==8
   page.locator('.ps-index a[href="#hindu"]').click()
   assert page.url==BASE+'#hindu'
@@ -72,7 +73,7 @@ with sync_playwright() as p:
   assert 'h4593' in page.locator('#large-photo').get_attribute('src')
   page.keyboard.press('Escape')
   page.locator('#w4591 .ps-close-reading').click()
-  for wid in ['w1522','w1524','w1581','w1709','w4591']:
+  for wid in ['w1522','w1524','w1581','w1709','w4591','before-pala']:
    article=page.locator('#'+wid)
    article.locator('.ps-work-details>summary').click()
    assert article.locator('.ps-facts').is_visible() and page.url==BASE+'#w4591'
@@ -140,6 +141,6 @@ with sync_playwright() as p:
   page.goto(BASE+'compare/#lokanatha');assert page.locator('#lokanatha .ps-figure').count()==2
   page.goto(BASE+'atlas/');page.locator('#ps-search').fill('22.381');page.wait_for_function("document.querySelector('#ps-result-count').textContent.startsWith('当前1件')");assert page.locator('[data-record-id]:visible').get_attribute('data-record-id')=='w1510'
   print('PASS',width,'layouts, map/cluster, filter/back/reload, sort, original/label lightbox, captions and sources',flush=True);page.close()
- ctx=browser.new_context(java_script_enabled=False,viewport={'width':390,'height':844});page=ctx.new_page();page.goto(BASE);assert page.locator('.ps-work').count()==30;page.locator('#w1510-details>summary').click();assert page.locator('#w1510-details').evaluate('(el)=>el.open');assert page.locator('#w1510 .ps-prose').first.is_visible();page.goto(BASE+'atlas/');assert page.locator('[data-record-id]').count()==30;assert page.locator('.ps-museum-buttons a').count()==12;ctx.close()
+ ctx=browser.new_context(java_script_enabled=False,viewport={'width':390,'height':844});page=ctx.new_page();page.goto(BASE);assert page.locator('article.ps-work').count()==30;page.locator('#w1510-details>summary').click();assert page.locator('#w1510-details').evaluate('(el)=>el.open');assert page.locator('#w1510 .ps-prose').first.is_visible();page.goto(BASE+'atlas/');assert page.locator('[data-record-id]').count()==30;assert page.locator('.ps-museum-buttons a').count()==12;ctx.close()
  page=browser.new_page();page.route('**/ne_110m_land.geojson',lambda route:route.abort());page.goto(BASE+'atlas/');page.wait_for_selector('#ps-filters:not([hidden])');assert page.locator('[data-record-id]').count()==30;assert page.locator('.ps-museum-buttons a').count()==12;page.close()
  assert not errors,errors;browser.close();print('PASS fallback without JS/basemap; no browser exceptions.')

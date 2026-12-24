@@ -1,0 +1,12 @@
+/* Detail views and references in the two bronze galleries. */
+.eb-frame{display:block;max-width:100%;max-height:100%;flex:none}
+#photo-stage.is-zoomed .eb-frame{margin:auto;max-width:none;max-height:none;width:var(--zoom-width);height:auto}
+#photo-stage #large-photo[hidden]{display:none}
+.eb-study-views.compare-group{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;border:0;padding:0;margin:22px 0}
+.eb-study-views a{font:12px/1.6 var(--sans);color:var(--muted);text-align:center;cursor:zoom-in}
+.eb-study-views .eb-frame{width:100%;height:auto;margin:0 auto 6px}
+.eb-study-text .eb-study-links{font:13px/1.85 var(--sans);color:var(--muted)}
+nav.eb-study-links{display:grid;gap:8px}
+ol.eb-study-links{padding-left:1.5em}
+.eb-study-links li+li{margin-top:10px}
+@media(max-width:680px){.eb-study-views.compare-group{gap:8px}}

@@ -4,6 +4,7 @@ from html import escape as e
 from urllib.parse import urljoin
 import json,re,hashlib
 from build_homer import LIGHTBOX
+from bronze_study import study_assets, study_views, study_text
 from pala_context import context
 ROOT=Path(__file__).resolve().parents[1]
 BASE=ROOT/'museum-notes/pala-stone'
@@ -102,20 +103,33 @@ def build():
         n=n or w['photo'];cap=cap or w['title']+' · '+w['date'];txt=cap+'｜Merton摄于'+mb[w['viewing_museum_id']]['label_zh']
         return f'<figure class="ps-figure"><a data-photo href="{media[str(n)]["original_url"]}" data-caption="{e(txt)}">{image(n,txt,eager)}</a><figcaption>{e(txt)}</figcaption></figure>'
     def earlier_bronze():
-        # This object stays in the early Buddhist catalogue and outside the Pala counts.
+        # One shared study. The comparison stays outside the numbered Pala catalogue.
         early=BASE.parent/'early-buddhist-art/data'
         w=next(w for w in json.loads((early/'works.json').read_text()) if w['id']=='w-met-38965')
-        photo=next(p for p in json.loads((early/'photos.json').read_text()) if p['asset_id']==w['photo'])
+        pictures={p['asset_id']:p for p in json.loads((early/'photos.json').read_text())}
+        photo=pictures[w['photo']]
         url=e(photo['web_url'])
+        label=e(pictures[w['labels'][0]]['web_url'])
         title=e(w['title'])
         museum=e(mb[w['viewing_museum']]['label_zh'])
-        cap=e(w['title']+' · '+w['date']+'｜Merton摄于'+museum)
-        return f'''<aside id="before-pala" aria-labelledby="before-pala-title">
+        cap=e(w['title']+' · '+w['date']+'｜Merton摄于')+museum
+        fields=[('英文题名',w['official_title']),('展签题名',w['title_original']),('年代',w['date']),
+                ('地域',w['place_relation']),('材料',w['material']),('尺寸',w['dimensions']),
+                ('收藏',mb[w['collection_museum']]['label_zh']),('馆藏号',w['accession'])]
+        b=f'''<aside id="before-pala" class="ps-work" aria-labelledby="before-pala-title">
         <a class="ps-work-photo" data-photo href="{url}" data-caption="{cap}"><img src="{url}" width="{photo['width']}" height="{photo['height']}" alt="{cap}" loading="lazy" decoding="async"></a>
-        <div class="ps-work-body"><p class="ps-work-topline">前史对照 · {museum} · {e(w['accession'])}</p>
+        <div class="ps-work-body"><p class="ps-work-topline"><span>前史对照 · {museum}</span><a href="#before-pala" aria-label="{title}的固定链接">{e(w['accession'])}</a></p>
         <h2 id="before-pala-title">{title}</h2><p class="ps-work-date">{e(w['date'])} · {e(w['place_label'])}</p>
-        <p class="ps-work-hint">这尊立佛沿袭笈多造像传统，年代早于帕拉王朝。它举起右手，掌心向外，施无畏印。再看<a href="#w1581">库基哈尔的不动佛</a>，右手越过膝头，指尖向下触地。2007年，大都会也把这尊立佛选入《帕拉与塞纳时期》一展。</p>
-        <a class="ps-work-date" href="../early-buddhist-art/#{w['id']}">看现场展签、铸造研究与收藏史 →</a></div></aside>'''
+        <p class="ps-work-hint">左手拈起衣角，几层布边在指间散开。</p>
+        <details class="ps-work-details" id="before-pala-details"><summary>详细资料<span class="ps-disclosure" aria-hidden="true"></span></summary><div class="ps-work-research">
+        <div class="ps-prose"><p class="ps-lead">这尊立佛沿袭笈多造像传统，年代早于帕拉王朝。它举右手施无畏印。再看<a href="#w1581">库基哈尔的不动佛</a>，右手越过膝头，指尖向下触地。</p>
+        <p class="ps-caption"><a data-photo href="{label}" data-caption="{title} · {museum}现场展签 · Merton摄">查看现场展签</a></p>'''
+        b+=study_views(w,dict(photo,full=url))
+        b+=study_text(w,json.loads((early/'sources.json').read_text()),pala=True)
+        b+='<h3 id="before-pala-record">作品资料</h3><dl class="ps-facts">'+''.join(
+            f'<div><dt>{e(key)}</dt><dd>{e(value)}</dd></div>' for key,value in fields if value)+'</dl>'
+        b+=f'<p class="ps-caption"><a href="../early-buddhist-art/#{w["id"]}">早期金铜佛图录 →</a></p></div>'
+        return b+'<button class="ps-close-reading" type="button" hidden>收起详细资料 ↑</button></div></details></div></aside>'
     def bronze_reading(w):
         k=w['id']
         note=bronzes[k]
@@ -177,7 +191,7 @@ def build():
     def shell(t,b,slug='',cover=3300):
         nav=[('',TITLE),('#collection','所见造像'),('#map','博物馆地图'),('#reading','延伸阅读')] if not slug else [('',TITLE),('#collection','所见造像'),('atlas/','博物馆地图'),('guide/','历史与观看')]
         canonical='https://qm2.github.io'+URL+(slug+'/' if slug else '')
-        return f'''<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>{e(t)} | 博物馆札记 · Merton</title><meta name="description" content="从观音、触地印佛到毗湿奴与迦楼罗，按佛教和印度教浏览{len(works)}件亲见造像。"><link rel="canonical" href="{canonical}"><meta property="og:title" content="{e(t)}"><meta property="og:url" content="{canonical}"><meta property="og:image" content="{media[str(cover)]['variants'][-1]['url']}"><link rel="stylesheet" href="/museum-notes/museum.css"><link rel="stylesheet" href="/museum-notes/caravaggio/caravaggio.css"><link rel="stylesheet" href="{URL}pala.css?v={revision}"><script src="/museum-notes/caravaggio/caravaggio.js" defer></script><script src="{URL}pala.js?v={revision}" defer></script></head><body class="ps-page{" ps-gallery-page" if not slug else ""}" id="top"><a class="skip-link" href="#main">跳至正文</a><header class="site-header"><a class="signature" href="/museum-notes/">Merton</a><nav aria-label="专题导航">'''+''.join(f'<a href="{URL}{u}"'+(' aria-current="page"' if u.rstrip('/')==slug else '')+f'>{n}</a>' for u,n in nav)+f'''</nav></header><main class="wrap" id="main"><nav class="breadcrumbs"><a href="/museum-notes/">博物馆札记</a><span>/</span><a href="/museum-notes/south-asian-art/">南亚艺术</a><span>/</span><a href="{URL}">{TITLE}</a></nav>{b}</main><footer class="site-footer wrap"><a href="{URL}">返回专题</a><a href="{URL}sources/">资料与来源</a><a href="/museum-notes/himalayan-art/">喜马拉雅艺术</a><a href="#top">回到顶部</a></footer>{LIGHTBOX}</body></html>'''
+        return f'''<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>{e(t)} | 博物馆札记 · Merton</title><meta name="description" content="从观音、触地印佛到毗湿奴与迦楼罗，按佛教和印度教浏览{len(works)}件亲见造像。"><link rel="canonical" href="{canonical}"><meta property="og:title" content="{e(t)}"><meta property="og:url" content="{canonical}"><meta property="og:image" content="{media[str(cover)]['variants'][-1]['url']}"><link rel="stylesheet" href="/museum-notes/museum.css"><link rel="stylesheet" href="/museum-notes/caravaggio/caravaggio.css"><link rel="stylesheet" href="{URL}pala.css?v={revision}">{study_assets() if not slug else ""}<script src="/museum-notes/caravaggio/caravaggio.js" defer></script><script src="{URL}pala.js?v={revision}" defer></script></head><body class="ps-page{" ps-gallery-page" if not slug else ""}" id="top"><a class="skip-link" href="#main">跳至正文</a><header class="site-header"><a class="signature" href="/museum-notes/">Merton</a><nav aria-label="专题导航">'''+''.join(f'<a href="{URL}{u}"'+(' aria-current="page"' if u.rstrip('/')==slug else '')+f'>{n}</a>' for u,n in nav)+f'''</nav></header><main class="wrap" id="main"><nav class="breadcrumbs"><a href="/museum-notes/">博物馆札记</a><span>/</span><a href="/museum-notes/south-asian-art/">南亚艺术</a><span>/</span><a href="{URL}">{TITLE}</a></nav>{b}</main><footer class="site-footer wrap"><a href="{URL}">返回专题</a><a href="{URL}sources/">资料与来源</a><a href="/museum-notes/himalayan-art/">喜马拉雅艺术</a><a href="#top">回到顶部</a></footer>{LIGHTBOX}</body></html>'''
     def write(slug,t,b,cover=3300):
         p=BASE/slug;p.mkdir(exist_ok=True,parents=True);(p/'index.html').write_text(shell(t,b,slug,cover))
     def mapbox(compact=False):
