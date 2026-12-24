@@ -1,26 +1,26 @@
 {
   "mode": "publish",
-  "batch_id": "be44ba12f2db429c9b37127369e06bd7",
+  "batch_id": "ca55328aa80043df97d474ffec1a3ff6",
   "images": [
     {
-      "key": "museum-notes/ancient-egypt/images/hmns/h5671-ba.webp",
-      "size": 223070,
-      "sha256": "1cb61e86da49e65e098b63407f91fc4afebadcd9f07808d93538c262641419df",
+      "key": "museum-notes/early-buddhist-art/images/met/met-38965-buddha-82eda6bacc4d.webp",
+      "size": 368382,
+      "sha256": "82eda6bacc4dbfe4c4981d44aa9d9ff2e36e6c2715ed256eb0a80ca2e91bbd90",
       "content_type": "image/webp"
     },
     {
-      "key": "museum-notes/ancient-egypt/images/hmns/h5675-wings.webp",
-      "size": 136478,
-      "sha256": "d06b5ffee6a5783c615cc7d01e4a8eadb67d97601f1b82a812adc7efcd884672",
+      "key": "museum-notes/early-buddhist-art/images/met/met-38965-label-84fa23037cc3.webp",
+      "size": 419574,
+      "sha256": "84fa23037cc36b8d1a83f10ea773b7dcc5974b0d60b11b9c5902058b6f1da110",
       "content_type": "image/webp"
     }
   ],
   "format": "packed-v1",
   "packs": [
     {
-      "size": 359548,
-      "sha256": "44991d001f186480992d7776becda0be58c44eccb0ca3baacadfaccd45868b31",
-      "blob": "47f7635d3aaf3a9bcef4f1a430fc424a2202ebab"
+      "size": 787956,
+      "sha256": "d85fa100019c44b80fbf46af4433fbdcdb28c2c2d24a67eeef35cd47bbfa7ae6",
+      "blob": "f740e2cbab2c840c8c3867a1ca4ae909bd3701b6"
     }
   ]
 }
