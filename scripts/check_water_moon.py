@@ -146,3 +146,13 @@ assert all(p['height']>p['width'] and any(a['src']==p['photo'] for a in ext.imag
 assert any(p['kind']=='label' for p in ming['related_photos'])
 assert '自在坐和游戏坐有区别吗' not in section and 'Bing Huang' not in section
 print('PASS: Ming Guanyin in the extension and pendant-leg group, with the photograph and label.')
+
+norton=by_id['object-norton-2002-180']
+assert norton['museum']=='norton' and norton['accession']=='2002.180'
+assert norton['material_group']=='ceramic' and norton['original_title']=='Seated Bodhisattva Guanyin'
+assert norton['id'] in ext.works and norton['id'] not in main.works
+assert 'norton-2002-180' in next(p['works'] for p in groups if p['id']=='folded')
+assert any(p['kind']=='label' for p in norton['related_photos'])
+assert all(p['height']>p['width'] and any(a['src']==p['photo'] for a in ext.images)
+           for p in [norton]+norton['related_photos'])
+print('PASS: Norton Dehua porcelain, on-site label and folded-leg comparison.')

@@ -19,6 +19,7 @@
         255,
         243,
         "nelson-35-5",
+        "norton-2002-180",
         241,
         194480,
         "sdma-1957-459",
@@ -39,6 +40,7 @@
       ],
       "extended_ids": [
         "nelson-35-5",
+        "norton-2002-180",
         241,
         194480,
         "sdma-1957-459",
@@ -46,7 +48,7 @@
       ],
       "extended_url": "extended/",
       "hero": 215,
-      "note": "主线11尊木雕，以宋辽金为重心。另有5件不同材料的作品收在延展看。"
+      "note": "主线11尊木雕，以宋辽金为重心。另有6件不同材料的作品收在延展看。"
     },
     {
       "id": "song-liao-jin-wood",
@@ -184,6 +186,6 @@
       ]
     }
   ],
-  "selected_count": 64,
+  "selected_count": 65,
   "related_count": 1
 }

@@ -45,7 +45,17 @@
 .wm-extension-header{padding-block:55px 48px;max-width:960px}
 .wm-extension-header h1{font-size:clamp(40px,6vw,64px)}
 .wm-extension-header>p:not(.eyebrow):not(.subtitle){max-width:720px;color:var(--muted)}
-.wm-extension-works{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:35px;align-items:start}
+.wm-extension-header + .collection{max-width:1152px}
+.wm-extension-works{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:40px 30px;align-items:start}
+.wm-extension-work{min-width:0}
+@media(max-width:1050px){
+ .wm-extension-header + .collection{max-width:780px}
+ .wm-extension-works{grid-template-columns:repeat(2,minmax(0,1fr))}
+}
+@media(max-width:650px){
+ .wm-extension-header + .collection{max-width:420px}
+ .wm-extension-work .photo-link{width:min(85%,300px);margin-inline:auto}
+}
 .wm-extension-work>.wm-lead{min-height:5.6em;font-size:14px;margin-bottom:20px}
 @media(max-width:950px){.wm-maps{grid-template-columns:1fr 1fr}.wm-north-america{grid-column:1/-1;grid-row:auto}.wm-map-panel:not(.wm-north-america) svg{max-height:200px}.wm-records{grid-template-columns:1fr}.wm-north-america svg{min-width:640px}}
 @media(max-width:650px){.wm-page .site-header{gap:12px}.wm-page .site-header nav{gap:14px;font-size:12px}.wm-section{padding-block:35px}.wm-museum-nav{grid-template-columns:repeat(2,1fr);gap:3px 18px}.wm-extension-grid,.wm-extension-works{grid-template-columns:1fr}.wm-mini{grid-template-columns:90px minmax(0,1fr);gap:15px}.wm-extension-work>.wm-lead{min-height:0}.wm-maps{gap:10px}.wm-map-panel figcaption{padding:7px 10px}.wm-markers text{font-size:18px}.wm-nav{gap:5px 18px}.wm-dealer>summary{font-size:22px}.wm-extension-header{padding-top:35px}}

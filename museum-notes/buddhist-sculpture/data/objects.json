@@ -90,6 +90,11 @@
       "圣地亚哥美术馆",
       "圣地亚哥",
       "The San Diego Museum of Art"
+    ],
+    "norton": [
+      "诺顿美术馆",
+      "西棕榈滩",
+      "Norton Museum of Art"
     ]
   },
   "objects": [
@@ -2281,6 +2286,79 @@
         }
       ],
       "photo_credit": "题名、年代与材质据现场展签。摄影 © Merton。"
+    },
+    {
+      "photo": "https://images.mertonmuseum.com/museum-notes/buddhist-sculpture/images/norton-2026/2002-180-front-60e4694be187.webp",
+      "original_url": "https://images.mertonmuseum.com/museum-notes/buddhist-sculpture/images/norton-2026/2002-180-front-60e4694be187.webp",
+      "width": 945,
+      "height": 1260,
+      "rotation": 0,
+      "caption": "德化窑白瓷观音菩萨坐像全貌",
+      "kind": "photo",
+      "source_filename": "9cec6dd921ce71210c9041bceee471cf.webp",
+      "source_sha256": "c962ddb0084ba93c9d81460fcccbaf2b9bab86ee1777d81e46fe62eb4d67602e",
+      "sha256": "60e4694be18786a5f6cf048430a4c8c1db2393a6628e7fd9593e53a2d1feab0c",
+      "variants": [
+        {
+          "path": "https://images.mertonmuseum.com/museum-notes/buddhist-sculpture/images/norton-2026/2002-180-front-60e4694be187.webp",
+          "width": 945,
+          "height": 1260
+        }
+      ],
+      "id": "object-norton-2002-180",
+      "museum": "norton",
+      "title": "德化窑白瓷观音菩萨坐像",
+      "original_title": "Seated Bodhisattva Guanyin",
+      "date": "清，可能为19世纪",
+      "material": "福建德化窑，白瓷，象牙色透明釉",
+      "material_group": "ceramic",
+      "group": "seated",
+      "accession": "2002.180",
+      "source_photo": "9cec6dd921ce71210c9041bceee471cf.webp",
+      "label_photos": [
+        "e49931cd440a249c86a605f2e59396a1.webp"
+      ],
+      "observation": "高髻前饰如意，胸前垂着一串莲花项链。右膝支起，左腿横收，裙边只露出一只赤足。",
+      "story": "展签提到，福建德化一带尤其崇奉观音。早在16世纪末，当地窑场就已大量烧造观音像。",
+      "note_sections": [
+        {
+          "title": "袖中的双手",
+          "text": "诺顿美术馆的展签称她作自在坐。美国国家美术馆的图录也用这个词描述一尊18世纪晚期的德化观音。两尊都支起一膝，双手藏在袖内。",
+          "url": "https://www.nga.gov/sites/default/files/migrate_images/content/dam/ngaweb/research/publications/pdfs/decorative-arts-part-ii.pdf#page=167",
+          "source_title": "美国国家美术馆藏瓷器图录 · 1972.43.26"
+        },
+        {
+          "title": "与水月观音并看",
+          "text": "敦煌莫高窟第237窟有一身双手抱膝的水月观音，另一条腿垂在岩座前。眼前这尊的双臂也收在膝前，另一条腿却盘在身下。仅凭坐姿难以确定题材，仍用展签上的“观音菩萨坐像”。",
+          "url": "https://img.dpm.org.cn/Uploads/File/2020/02/18/u5e4bac3786bd4.pdf#page=30",
+          "source_title": "齐庆媛《金代与西夏菩萨像造型分析》· 图21-12、21-13及第151页"
+        }
+      ],
+      "caveat": "来自伦纳德与索菲·戴维斯夫妇的遗产（Estate of Leonard and Sophie Davis）。",
+      "url": "",
+      "related_photos": [
+        {
+          "photo": "https://images.mertonmuseum.com/museum-notes/buddhist-sculpture/images/norton-2026/2002-180-label-9c9b05ff5afa.webp",
+          "original_url": "https://images.mertonmuseum.com/museum-notes/buddhist-sculpture/images/norton-2026/2002-180-label-9c9b05ff5afa.webp",
+          "width": 1200,
+          "height": 1600,
+          "rotation": 0,
+          "caption": "诺顿美术馆现场展签 · 2002.180",
+          "kind": "label",
+          "source_filename": "e49931cd440a249c86a605f2e59396a1.webp",
+          "source_sha256": "e378e3bbe9b57416bb3de9d7dc850e8862ed6ed148443b00780529688a8a587e",
+          "sha256": "9c9b05ff5afa4b558cc3c2ad11c1706674c2e7d3e101362bb1603a73b53e7ba5",
+          "variants": [
+            {
+              "path": "https://images.mertonmuseum.com/museum-notes/buddhist-sculpture/images/norton-2026/2002-180-label-9c9b05ff5afa.webp",
+              "width": 1200,
+              "height": 1600
+            }
+          ],
+          "source_photo": "e49931cd440a249c86a605f2e59396a1.webp"
+        }
+      ],
+      "photo_credit": "题名、年代、窑口与来源据诺顿美术馆现场展签。摄影 © Merton。"
     }
   ]
 }
