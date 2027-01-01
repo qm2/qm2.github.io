@@ -75,30 +75,20 @@
 #object-sdma-1957-440 .notes > .source{margin-top:0}
 #object-sdma-1957-440 .wm-research-note .source a{display:inline-block;padding:3px 0;line-height:1.8;text-wrap:pretty}
 
-/* Paired full figures, with separate links to wood and other media. */
-.wm-poses,.wm-pose{display:grid;gap:clamp(20px,3vw,44px);grid-template-columns:repeat(2,minmax(0,1fr))}
-.wm-poses{margin-bottom:30px}
-.wm-pose{grid-template-columns:minmax(0,2fr) minmax(0,3fr);gap:22px;align-items:start}
-.wm-pose .photo-link img{height:auto;width:100%;max-height:none;display:block}
-.wm-pose .photo-hint{position:static;display:block;text-align:center;padding:3px 0;opacity:1;background:var(--paper);font-size:11px;color:var(--accent)}
-.wm-pose h3{font-size:22px}
-.wm-pose p{font-size:14px;color:var(--muted);margin:8px 0 16px}
-.wm-pose-links{border-top:1px solid var(--line);padding:10px 0 8px}
-.wm-pose-links span{font-size:12px;color:var(--muted)}
-.wm-pose-links div{display:flex;flex-wrap:wrap;gap:0 14px}
-.wm-pose-links a{font-size:14px;color:var(--accent);padding:4px 0;text-decoration-thickness:1px;text-decoration-color:var(--line)}
-.wm-pose-links a:hover{text-decoration-color:currentColor}
-#postures .source a{display:block;width:fit-content;font-size:12px;padding:3px 0}
-@media(max-width:1000px){
- .wm-pose{grid-template-columns:1fr;align-content:start;gap:14px}
- .wm-pose .photo-link{max-width:280px}
-}
+/* Show the entire seat and feet, including in horizontal photographs. */
+.wm-pose .wm-records{margin-top:6px;gap:26px 40px}
+.wm-page .wm-pose .wm-mini img{padding:0;aspect-ratio:auto;height:auto;object-fit:contain}
+.wm-pose .wm-mini h3{font-size:19px}
+#posture-dunhuang{border-top:0}
+#posture-dunhuang summary{justify-content:flex-start;align-items:center;gap:10px;padding-top:18px}
+#posture-dunhuang summary span{font-size:17px}
+#posture-dunhuang section{max-width:48em;margin-block:22px 32px}
+#posture-dunhuang h3{font-size:20px}
+#posture-dunhuang p{color:var(--muted);margin:10px 0;font-size:14px;line-height:1.95}
+#posture-dunhuang .source{display:flex;flex-wrap:wrap;gap:3px 20px}
+#posture-dunhuang .source a{display:inline-block;font-size:12px;padding:4px 0}
 @media(max-width:650px){
- .wm-poses{gap:16px}
- .wm-pose h3{font-size:clamp(17px,4.8vw,21px)}
- .wm-pose p,.wm-pose-links a{font-size:13px}
- .wm-pose-links div{column-gap:10px}
- .wm-pose-links a{padding:6px 0}
  .wm-page .hero-copy .wm-nav{gap:4px clamp(8px,3vw,16px);font-size:13px}
- #postures .wm-lead{margin:12px 0 18px}
+ .wm-pose .wm-records{row-gap:22px}
+ #posture-dunhuang summary{font-size:13px}
 }

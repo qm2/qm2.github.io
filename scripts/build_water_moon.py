@@ -151,36 +151,31 @@ def build(root=ROOT, objects=None, museums=None, render=None, viewer=lightbox, s
     poses=guide['postures']
     grouped=[n for group in poses['groups'] for n in group['works']]
     assert len(grouped)==len(set(grouped)) and set(grouped)==set(core+extra)
-    def posture_links(works,catalogue,label):
-        ids=[n for n in works if n in catalogue]
-        if not ids:
-            return ''
-        anchors=[]
-        for n in ids:
-            obj=by_id[n]
-            name,city,_=museums[obj['museum']]
-            text=poses['labels'].get(str(n),city)
-            anchors.append(f'<a href="{work_url(n)}" title="{e(name)} · {e(obj["accession"])}">{e(text)}</a>')
-        return f'<div class="wm-pose-links"><span>{label} · {len(ids)}</span><div>{"".join(anchors)}</div></div>'
-    panels=[]
+    def group_gallery(key,title,subtitle,body,extra_class=''):
+        return f'''<details class="wm-dealer{extra_class}" id="{e(key)}"><summary><span class="wm-dealer-label">{e(title)}<small>{e(subtitle)}</small></span><span class="wm-disclosure" aria-hidden="true">＋</span></summary><div class="wm-dealer-body">{body}</div></details>'''
+
+    galleries=[]
     for group in poses['groups']:
-        n=group['example']
-        assert n in group['works'] and n in core
-        o=by_id[n]
-        caption=f'{o["title"]} · {museums[o["museum"]][0]} · {o["accession"]}'
-        panels.append(f'''<section id="posture-{e(group['id'])}" class="wm-pose">
-          <a class="photo-link" href="{photo(n)}" data-caption="{e(caption)}"><img src="{photo(n)}" {responsive_attributes(o)} alt="{e(caption)}，{e(group['title'])}" width="{o['width']}" height="{o['height']}" loading="lazy"><span class="photo-hint">查看大图 ↗</span></a>
-          <div><h3>{e(group['title'])}</h3><p>{e(group['caption'])}</p>
-          {posture_links(group['works'],core,'木雕')}{posture_links(group['works'],extra,'延展')}</div></section>''')
+        works=group['works']
+        counts=f'{sum(n in core for n in works)} 尊木雕 · {sum(n in extra for n in works)} 件延展'
+        records=''.join(mini(n) for n in works)
+        galleries.append(group_gallery('posture-'+group['id'],group['title'],counts,
+                                       f'<div class="wm-records">{records}</div>',' wm-pose'))
+
     note=poses['research']
-    paragraphs=''.join(f'<p>{e(p)}</p>' for p in note['paragraphs'])
-    references=''.join(f'<a href="{e(s["url"])}" target="_blank" rel="noopener noreferrer">{e(s["title"])} ↗</a>' for s in note['sources'])
+    studies=[]
+    for section in note['sections']:
+        paragraphs=''.join(f'<p>{e(p)}</p>' for p in section['paragraphs'])
+        references=''.join(
+            f'<a href="{e(s["url"])}">{e(s["title"])} →</a>' if s['url'].startswith('#')
+            else f'<a href="{e(s["url"])}" target="_blank" rel="noopener noreferrer">{e(s["title"])} ↗</a>'
+            for s in section['sources'])
+        studies.append(f'<section><h3>{e(section["title"])}</h3>{paragraphs}<p class="source">{references}</p></section>')
     posture_section=f'''<section class="wrap wm-section" id="postures">
       <p class="eyebrow">ROYAL EASE</p><h2>从坐姿重看水月观音</h2>
-      <p class="wm-lead">{wood_count}尊木雕都支起一膝，区别在另一条腿。</p>
-      <div class="wm-poses">{''.join(panels)}</div>
-      <details class="wm-dealer" id="posture-dunhuang"><summary><span class="wm-dealer-label">{e(note['title'])}</span><span class="wm-disclosure" aria-hidden="true">＋</span></summary>
-      <div class="wm-dealer-body">{paragraphs}<p class="source">{references}</p></div></details></section>'''
+      {''.join(galleries)}
+      <details class="wm-research-note" id="posture-dunhuang"><summary>{e(note['title'])}<span aria-hidden="true">＋</span></summary>
+      {''.join(studies)}</details></section>'''
     dealers=[]
     for dealer in guide['dealers']:
         records=[]
@@ -189,7 +184,9 @@ def build(root=ROOT, objects=None, museums=None, render=None, viewer=lightbox, s
             if rec.get('data_source'):content+=f' · <a href="{e(rec["data_source"])}">馆方开放数据</a>'
             content+='</p>'
             records.append(mini(rec['work'],content))
-        dealers.append(f'''<details class="wm-dealer" id="dealer-{dealer['id']}"><summary><span class="wm-dealer-label">{e(dealer['name'])}<small>{e(dealer['english'])} · {len(dealer['records'])} 件相关作品</small></span><span class="wm-disclosure" aria-hidden="true">＋</span></summary><div class="wm-dealer-body"><p>{e(dealer['intro'])}</p><div class="wm-records">{''.join(records)}</div></div></details>''')
+        subtitle=f'{dealer["english"]} · {len(dealer["records"])} 件相关作品'
+        body=f'<p>{e(dealer["intro"])}</p><div class="wm-records">{"".join(records)}</div>'
+        dealers.append(group_gallery('dealer-'+dealer['id'],dealer['name'],subtitle,body))
     dealer_section=f'''<section class="wrap wm-section" id="dealers"><p class="eyebrow">ANOTHER WAY TO CONNECT</p><h2>沿着古董商的名字重看</h2>{''.join(dealers)}</section>'''
     extensions=f'''<section class="wrap wm-section" id="extensions"><p class="eyebrow">FURTHER LOOKING</p><h2><a href="extended/">延展看：水月图像的不同材料 →</a></h2><div class="wm-extension-grid">{''.join(mini(n,legacy=True) for n in extra)}</div></section>'''
     def relocated(extended=False):

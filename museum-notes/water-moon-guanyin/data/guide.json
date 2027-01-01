@@ -413,8 +413,6 @@
       {
         "id": "folded",
         "title": "一腿横盘在座上",
-        "example": 213,
-        "caption": "大都会这尊支起右膝，左小腿横在身前。",
         "works": [
           213,
           "slam-110-1947",
@@ -427,8 +425,6 @@
       {
         "id": "pendent",
         "title": "一腿垂在座前",
-        "example": 215,
-        "caption": "纳尔逊这尊也支起右膝，左脚垂下，踏在莲花上。",
         "works": [
           215,
           226,
@@ -442,38 +438,96 @@
         ]
       }
     ],
-    "labels": {
-      "213": "纽约大都会",
-      "215": "纳尔逊",
-      "243": "宾大",
-      "nelson-35-5": "纳尔逊青白瓷",
-      "224": "纳尔逊漆塑",
-      "241": "沃尔特斯干漆",
-      "194480": "巴尔的摩美术馆金属像"
-    },
     "research": {
-      "title": "从敦煌壁画看自在坐",
-      "paragraphs": [
-        "Petra Rösch 在研究中国北方木雕时，比较了敦煌莫高窟第431窟相对两壁上的观音。一壁的观音一腿下垂，另一腿屈放在座上。对面那尊却把脚掌踏在座上，膝头随之抬高，手臂正好搭在上面。",
-        "Rösch 把后一种坐姿称为自在坐（Royal Ease）。支起一膝，另一条腿既可以横盘，也可以下垂。再看宾大那尊，连左右也换了过来，支起的是左膝，垂下的是右腿。",
-        "双腿都盘起来的水月观音也有。弗利尔美术馆藏的一幅敦煌绢画作于北宋乾德六年（968），画中观音结跏趺坐在莲台上。若没有华盖右侧那行榜题“南无大悲救苦水月观音菩萨”，我大概认不出这也是水月观音。"
-      ],
-      "sources": [
+      "title": "研究札记 · 自在坐、游戏坐与断代",
+      "sections": [
         {
-          "title": "Rösch《11至13世纪的中国木雕》（2007），第1.1.3节及注42 · 书目与目录",
-          "url": "https://www.ibidem.eu/out/media/vlb_9783838256627_2.pdf"
+          "title": "自在坐和游戏坐有区别吗？",
+          "paragraphs": [
+            "说到水月观音，这两个名字常常指同一种坐姿。何莹写安岳毗卢洞的紫竹观音时，两种叫法都用。齐庆媛研究金代造像，则把一膝支起、另一腿平放或下垂的两种姿态都归在“游戏坐”下。",
+            "读英文展签还会遇到另一层差别。Bing Huang 用 lalitāsana 指一腿横屈、一腿下垂的坐姿，另列膝头支起的 rājalīlāsana（Royal Ease）。西雅图美术馆却把一膝支起、一腿下垂的这尊写作 lalitasana (royal ease)。我把照片分成两组，看的都是支起一膝后，另一条腿放在哪里。"
+          ],
+          "sources": [
+            {
+              "title": "何莹《诗思禅心共竹闲》· 安岳紫竹观音",
+              "url": "https://www.dpm.org.cn/Uploads/File/2023/07/19/u64b75dee6126c.pdf#page=10"
+            },
+            {
+              "title": "Bing Huang，2022 · 图 1 与图 14",
+              "url": "https://www.mdpi.com/2077-1444/13/8/740"
+            },
+            {
+              "title": "西雅图美术馆 · 35.17",
+              "url": "https://art.seattleartmuseum.org/objects/11035/watermoon-guanyin"
+            }
+          ]
         },
         {
-          "title": "弗利尔美术馆 · 敦煌《水月观音》F1930.36",
-          "url": "https://www.si.edu/object/guanyin-water-moon-shui-yue-guan-yin-pu-sa-xiang:fsg_F1930.36"
+          "title": "同一根石柱上，两种坐姿都有",
+          "paragraphs": [
+            "把《故宫学刊》相邻两页的图 13-2 和图 13-10 放在一起看，才发现两尊观音都刻在陕西富县石泓寺第 2 窟佛坛右后柱的正面。柱子中部那尊一腿下垂，上方那尊却把腿横放在座上。李静杰将这座窟的营造年代定在金代皇统元年至贞元二年（1141—1154）。",
+            "在齐庆媛考察的水月观音中，金代以垂腿式最常见，西夏则以平放式为主，两地都能见到另一种。两式在北宋已有先例。要判断一尊木雕的年代，还得合看宝冠、衣褶、身材比例和上身倾斜的幅度。",
+            "图 13-7 正是我在克利夫兰看到的那尊。再看大都会和纳尔逊的两尊，前者的小腿横在身前，两足都收在座面上。后者的裙褶沿着左腿一直垂到岩座下，脚底还托着一朵莲花。两种安排让人看到的岩座和衣纹很不一样。至于当年工匠为什么选其中一种，还没有找到定论。"
+          ],
+          "sources": [
+            {
+              "title": "齐庆媛《金代与西夏菩萨像造型分析》· 第 138 页",
+              "url": "https://www.dpm.org.cn/Uploads/File/2020/02/18/u5e4bac3786bd4.pdf#page=18"
+            },
+            {
+              "title": "图表 13 · 垂下式，图 13-2、13-7",
+              "url": "https://www.dpm.org.cn/Uploads/File/2020/02/18/u5e4bac3786bd4.pdf#page=19"
+            },
+            {
+              "title": "图表 13 · 平放式，图 13-10",
+              "url": "https://www.dpm.org.cn/Uploads/File/2020/02/18/u5e4bac3786bd4.pdf#page=20"
+            },
+            {
+              "title": "西夏造像 · 第 147 页起，图表 21",
+              "url": "https://www.dpm.org.cn/Uploads/File/2020/02/18/u5e4bac3786bd4.pdf#page=27"
+            },
+            {
+              "title": "李静杰《陕北宋金石窟佛教图像的类型与组合分析》· 第 115 页，图四一",
+              "url": "https://www.dpm.org.cn/Uploads/File/2020/02/18/u5e4babdfc29ae.pdf#page=24"
+            },
+            {
+              "title": "克利夫兰 · 1984.70",
+              "url": "#object-226"
+            },
+            {
+              "title": "大都会 · 28.56",
+              "url": "#object-213"
+            },
+            {
+              "title": "纳尔逊 · 34-10",
+              "url": "#object-215"
+            }
+          ]
         },
         {
-          "title": "中国敦煌石窟保护研究基金会 · 图 11 与榜题释文",
-          "url": "https://www.dhafund.cn/cms/whhy/349.html"
-        },
-        {
-          "title": "芝加哥艺术博物馆 · 自在坐与观音定名，注 2",
-          "url": "https://www.artic.edu/pdf/static/download-collection.publications.digital-publications-articles.show-20.pdf#page=31"
+          "title": "再看敦煌的水月观音",
+          "paragraphs": [
+            "Petra Rösch 对比了莫高窟第 431 窟相对两壁的观音。一壁的观音一腿下垂，另一腿屈放在座上。对面那尊把脚掌踏上座面，膝头随之抬高，手臂便有了依托。她还提到，支起一膝后，另一腿可以横放，也可以下垂。",
+            "双腿都盘起来的水月观音也有。弗利尔美术馆藏的一幅敦煌绢画作于北宋乾德六年（968），画中观音结跏趺坐在莲台上。若没有华盖右侧那行榜题“南无大悲救苦水月观音菩萨”，我大概认不出这也是水月观音。"
+          ],
+          "sources": [
+            {
+              "title": "Rösch《11至13世纪的中国木雕》（2007），第1.1.3节及注42 · 书目与目录",
+              "url": "https://www.ibidem.eu/out/media/vlb_9783838256627_2.pdf"
+            },
+            {
+              "title": "弗利尔美术馆 · 敦煌《水月观音》F1930.36",
+              "url": "https://www.si.edu/object/guanyin-water-moon-shui-yue-guan-yin-pu-sa-xiang:fsg_F1930.36"
+            },
+            {
+              "title": "中国敦煌石窟保护研究基金会 · 图 11 与榜题释文",
+              "url": "https://www.dhafund.cn/cms/whhy/349.html"
+            },
+            {
+              "title": "芝加哥艺术博物馆 · 自在坐与观音定名，注 2",
+              "url": "https://www.artic.edu/pdf/static/download-collection.publications.digital-publications-articles.show-20.pdf#page=31"
+            }
+          ]
         }
       ]
     }

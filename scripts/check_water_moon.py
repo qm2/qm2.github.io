@@ -100,7 +100,7 @@ assert all(p in src for p in g['preface']) and not any(x in src for x in ['各�
 photos=[sdma]+sdma['related_photos']
 assert len({p['photo'] for p in photos})==6
 assert [p['view'] for p in photos[1:3]]==['right','left']
-assert all(sum(img['src']==p['photo'] for img in main.images)==1 for p in photos)
+assert all(sum(img['src']==p['photo'] for img in main.images)==(2 if p is sdma else 1) for p in photos)
 for section in g['work_notes']['sdma-1957-440']:
     assert section['title'] in src
     if section.get('after_photo'):
@@ -119,12 +119,20 @@ assert 'postures' in main.ids and '#postures' in main.links
 assert '#object-sdma-1957-440' in main.links
 assert not any(term in ''.join(g['preface']) for term in ('虚舟','圣地亚哥','加州'))
 assert all(term not in src for term in ('从右侧拍','Daderot','水月观音也有盘腿坐的吗','暗暗使力'))
-assert g['postures']['research']['title'] in src.split('id="postures"')[1].split('id="dealers"')[0]
+section=src.split('id="postures"')[1].split('id="dealers"')[0]
+assert len(groups)==section.count('class="wm-dealer wm-pose"')==2
+assert ' open' not in section and 'id="posture-dunhuang"' in section
+assert g['postures']['research']['title'] in section
+for note in g['postures']['research']['sections']:
+    assert note['title'] in section and all(s['url'] in section for s in note['sources'])
 for group in groups:
     key='posture-'+group['id']
     assert key in main.ids
-    block=src.split('id="'+key+'"',1)[1].split('</section>',1)[0]
-    links=re.findall(r'href="([^"]*#object-[^"]+)"',block)
-    assert links==[('' if n in g['core_ids'] else 'extended/')+f'#object-{n}' for n in group['works']]
-    assert by_id['object-'+str(group['example'])]['photo'] in block
-print('PASS: paired posture examples, complete catalogue groups, links and shared study.')
+    block=section.split('id="'+key+'"',1)[1].split('</details>',1)[0]
+    assert group['title'] in block and block.count('class="wm-mini"')==len(group['works'])
+    expected=[('' if n in g['core_ids'] else 'extended/')+f'#object-{n}' for n in group['works']]
+    assert re.findall(r'<a href="([^"]+)"><img ',block)==expected
+    assert re.findall(r'<h3><a href="([^"]+)">',block)==expected
+    assert re.findall(r'data-work="([^"]+)"',block)==list(map(str,group['works']))
+    assert all(by_id[f'object-{n}']['photo'] in img for n,img in zip(group['works'],re.findall(r'<img [^>]*>',block)))
+print('PASS: two folded galleries, canonical thumbnails, work links, counts and research notes.')

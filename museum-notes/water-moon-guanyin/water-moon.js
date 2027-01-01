@@ -8,7 +8,7 @@
     } else if (target.matches('a[data-museum-link]')) {
       // Old city bookmarks now lead to the catalogue entry itself.
       location.replace(target.hash);
-    } else if (target.matches('details.wm-dealer')) {
+    } else if (target.matches('details.wm-dealer, #posture-dunhuang')) {
       target.open = true;
       requestAnimationFrame(() => target.scrollIntoView({block: 'start'}));
     }
