@@ -62,7 +62,7 @@ assert sum(p['role']=='main' for p in photos)==1
 assert sum(p['role']=='archived_alternate' for p in photos)==1
 print('PASS: BMA / Walters distinct, six photos accounted for, Guimet old anchors preserved.')
 
-assert len(main.works) == len(g['core_ids']) and len(ext.works)==4
+assert len(main.works) == len(g['core_ids']) and len(ext.works)==len(g['extended_ids'])
 assert 'object-slam-110-1947' in main.works
 for key, href in zip(main.map_links, main.map_targets):
     assert href.startswith('#object-') and href[1:] in main.works
@@ -136,3 +136,13 @@ for group in groups:
     assert re.findall(r'data-work="([^"]+)"',block)==list(map(str,group['works']))
     assert all(by_id[f'object-{n}']['photo'] in img for n,img in zip(group['works'],re.findall(r'<img [^>]*>',block)))
 print('PASS: two folded galleries, canonical thumbnails, work links, counts and research notes.')
+
+ming=by_id['object-sdma-1957-459']
+assert ming['museum']=='sdma' and ming['accession']=='1957.459' and ming['material']=='铁、铜'
+assert ming['id'] in ext.works and ming['id'] not in main.works
+assert 'sdma-1957-459' in next(p['works'] for p in groups if p['id']=='pendent')
+assert all(p['height']>p['width'] and any(a['src']==p['photo'] for a in ext.images)
+           for p in [ming]+ming['related_photos'])
+assert any(p['kind']=='label' for p in ming['related_photos'])
+assert '自在坐和游戏坐有区别吗' not in section and 'Bing Huang' not in section
+print('PASS: Ming Guanyin in the extension and pendant-leg group, with the photograph and label.')

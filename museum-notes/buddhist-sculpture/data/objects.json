@@ -2209,6 +2209,78 @@
         }
       ],
       "photo_credit": "题名、年代、材质与入藏信息据馆方电子展签。现场摄影 © Merton。"
+    },
+    {
+      "photo": "https://images.mertonmuseum.com/museum-notes/buddhist-sculpture/images/sdma-2026/1957-459-front-5fe177ee1061.webp",
+      "original_url": "https://images.mertonmuseum.com/museum-notes/buddhist-sculpture/images/sdma-2026/1957-459-front-5fe177ee1061.webp",
+      "width": 1200,
+      "height": 1600,
+      "rotation": 0,
+      "caption": "明代铁、铜观音菩萨坐像全貌",
+      "kind": "photo",
+      "source_filename": "b08acfff99824e84488f8cf3a34c677e.webp",
+      "source_sha256": "2a93b3b03f2217e7cb819af69361ead88a004ec72a58b844cf60ab2ad05302c2",
+      "sha256": "5fe177ee1061d389f8fe699720394901b6daf605ae9ef1ac4c5c32a3a7bcb2bd",
+      "variants": [
+        {
+          "path": "https://images.mertonmuseum.com/museum-notes/buddhist-sculpture/images/sdma-2026/1957-459-front-5fe177ee1061.webp",
+          "width": 1200,
+          "height": 1600
+        }
+      ],
+      "id": "object-sdma-1957-459",
+      "museum": "sdma",
+      "title": "观音菩萨坐像",
+      "original_title": "Bodhisattva Guanyin",
+      "date": "明，1368—1644年",
+      "material": "铁、铜",
+      "material_group": "bronze",
+      "group": "seated",
+      "accession": "1957.459",
+      "source_photo": "b08acfff99824e84488f8cf3a34c677e.webp",
+      "label_photos": [
+        "0f29399aba55c98afc9a178deb8f4ff6.webp"
+      ],
+      "observation": "披帛斜过胸前，两臂外侧的飘带凌空翻卷。左脚从裙下露出来，踝上还戴着脚钏。",
+      "story": "同在圣地亚哥看到的那尊木雕，右臂伸得很远。这尊的右肘收在腰旁，手腕刚好搭在膝头。",
+      "note_sections": [
+        {
+          "title": "冠中的化佛",
+          "text": "镂空宝冠正中坐着一尊小佛。展签据此辨认出观音，并提到这类造像常供在佛寺的偏殿。"
+        },
+        {
+          "title": "伯内特夫人的遗赠",
+          "text": "这尊明代观音和同馆的木雕观音（1957.440），都来自科拉·蒂姆肯·伯内特夫人（Cora Timken Burnett）的遗赠。",
+          "url": "https://qm2.github.io/museum-notes/water-moon-guanyin/#object-sdma-1957-440",
+          "source_title": "同馆木雕观音 · 1957.440"
+        }
+      ],
+      "caveat": "",
+      "url": "https://www.sdmart.org/wp-content/uploads/2021/09/RotundaLower-DigitalLabels083121.pdf#page=4",
+      "source_title": "圣地亚哥美术馆电子展签，第4页",
+      "related_photos": [
+        {
+          "photo": "https://images.mertonmuseum.com/museum-notes/buddhist-sculpture/images/sdma-2026/1957-459-label-6014f1bdfac2.webp",
+          "original_url": "https://images.mertonmuseum.com/museum-notes/buddhist-sculpture/images/sdma-2026/1957-459-label-6014f1bdfac2.webp",
+          "width": 1200,
+          "height": 1600,
+          "rotation": 0,
+          "caption": "圣地亚哥美术馆现场展签 · 1957.459",
+          "kind": "label",
+          "source_filename": "0f29399aba55c98afc9a178deb8f4ff6.webp",
+          "source_sha256": "b6df8ac4d67530fc56cd3b92033131d8b8eaea0bcc76fb0213fa96f217250eb3",
+          "sha256": "6014f1bdfac233b24d9aabe4eb7e781c2d58b57c3202732f3a7334258681b231",
+          "variants": [
+            {
+              "path": "https://images.mertonmuseum.com/museum-notes/buddhist-sculpture/images/sdma-2026/1957-459-label-6014f1bdfac2.webp",
+              "width": 1200,
+              "height": 1600
+            }
+          ],
+          "source_photo": "0f29399aba55c98afc9a178deb8f4ff6.webp"
+        }
+      ],
+      "photo_credit": "题名、年代与材质据现场展签。摄影 © Merton。"
     }
   ]
 }

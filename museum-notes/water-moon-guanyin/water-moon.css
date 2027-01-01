@@ -75,9 +75,8 @@
 #object-sdma-1957-440 .notes > .source{margin-top:0}
 #object-sdma-1957-440 .wm-research-note .source a{display:inline-block;padding:3px 0;line-height:1.8;text-wrap:pretty}
 
-/* Show the entire seat and feet, including in horizontal photographs. */
+/* Posture, dealer and extension galleries share the same 3:4 covers and focal points. */
 .wm-pose .wm-records{margin-top:6px;gap:26px 40px}
-.wm-page .wm-pose .wm-mini img{padding:0;aspect-ratio:auto;height:auto;object-fit:contain}
 .wm-pose .wm-mini h3{font-size:19px}
 #posture-dunhuang{border-top:0}
 #posture-dunhuang summary{justify-content:flex-start;align-items:center;gap:10px;padding-top:18px}
