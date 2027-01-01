@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-15",
+  "updated": "2026-12-31",
   "museums": {
     "rijks": [
       "荷兰国立博物馆",
@@ -85,6 +85,11 @@
       "圣路易斯美术馆",
       "圣路易斯",
       "Saint Louis Art Museum"
+    ],
+    "sdma": [
+      "圣地亚哥美术馆",
+      "圣地亚哥",
+      "The San Diego Museum of Art"
     ]
   },
   "objects": [
@@ -2066,6 +2071,144 @@
           "text": "圣路易斯美术馆于1947年从卢芹斋（C. T. Loo）购入这尊观音。馆方列出两份档案，一份是6月4日的馆务会议记录，另一份是6月6日卢芹斋公司开具的发票。"
         }
       ]
+    },
+    {
+      "photo": "https://images.mertonmuseum.com/museum-notes/buddhist-sculpture/images/sdma-2026/1957-440-front-b2cdc9676137.webp",
+      "original_url": "https://images.mertonmuseum.com/museum-notes/buddhist-sculpture/images/sdma-2026/1957-440-front-b2cdc9676137.webp",
+      "width": 1200,
+      "height": 1600,
+      "rotation": 0,
+      "caption": "观音坐像正面全貌",
+      "kind": "photo",
+      "source_filename": "41e1db122f95d09bb408535e04f96248.webp",
+      "source_sha256": "9bd9f3a7da05b1952539d2829e08b11ae41c1e2105381ab22a655148557e5d54",
+      "sha256": "b2cdc9676137d8d94cf94fd357fe0129db7116ad677d6cec7e08d2cb7d95ee0d",
+      "variants": [
+        {
+          "path": "https://images.mertonmuseum.com/museum-notes/buddhist-sculpture/images/sdma-2026/1957-440-front-b2cdc9676137.webp",
+          "width": 1200,
+          "height": 1600
+        }
+      ],
+      "id": "object-sdma-1957-440",
+      "museum": "sdma",
+      "title": "观音坐像",
+      "original_title": "Guanyin",
+      "date": "约12世纪上半叶，中国北方",
+      "material": "木雕彩绘",
+      "material_group": "wood",
+      "group": "seated",
+      "accession": "1957.440",
+      "source_photo": "41e1db122f95d09bb408535e04f96248.webp",
+      "label_photos": [],
+      "observation": "右臂伸过膝头，手指悬在半空。另一只手藏在身后，撑住了微微后倾的身体。",
+      "story": "从右侧拍，离镜头最近的是垂下来的指尖。绕到另一边，正好看见左手的掌根抵在座上，五指分开。把这两张侧影放在一起，我才留意到，这么自在的一个坐姿，也有一只手在暗暗使力。",
+      "url": "https://www.sdmart.org/wp-content/uploads/2022/02/ArtofEastAsia-DigitalLabels010722.pdf#page=61",
+      "source_title": "圣地亚哥美术馆《东亚艺术》电子展签，第61页",
+      "caveat": "馆方题作《观音》（Guanyin），以岩座点出观音的住处补怛洛迦山。科拉·蒂姆肯·伯内特夫人遗赠，1957年入藏。",
+      "related_photos": [
+        {
+          "photo": "https://images.mertonmuseum.com/museum-notes/buddhist-sculpture/images/sdma-2026/1957-440-right-6cd4b02111e2.webp",
+          "original_url": "https://images.mertonmuseum.com/museum-notes/buddhist-sculpture/images/sdma-2026/1957-440-right-6cd4b02111e2.webp",
+          "width": 1087,
+          "height": 1450,
+          "rotation": 0,
+          "caption": "右手垂在膝外，几根手指一前一后，指尖悬空。",
+          "kind": "photo",
+          "source_filename": "46954575a0e86b209b110352446a1695.webp",
+          "source_sha256": "85383245fa46759482366cc7eed2d9b0157d9f44af18475884cad71c8d225286",
+          "sha256": "6cd4b02111e2a532faeaf2a4762da158c0e2be77f6bffe6186073294d36d7284",
+          "variants": [
+            {
+              "path": "https://images.mertonmuseum.com/museum-notes/buddhist-sculpture/images/sdma-2026/1957-440-right-6cd4b02111e2.webp",
+              "width": 1087,
+              "height": 1450
+            }
+          ],
+          "view": "right"
+        },
+        {
+          "photo": "https://images.mertonmuseum.com/museum-notes/buddhist-sculpture/images/sdma-2026/1957-440-left-4ad43b7a9365.webp",
+          "original_url": "https://images.mertonmuseum.com/museum-notes/buddhist-sculpture/images/sdma-2026/1957-440-left-4ad43b7a9365.webp",
+          "width": 1087,
+          "height": 1450,
+          "rotation": 0,
+          "caption": "左臂近乎竖直，掌根压在座上，手指向外分开。",
+          "kind": "photo",
+          "source_filename": "f8a8b6a6c90418f7d8f49788fcac143c.webp",
+          "source_sha256": "3c4fdc7ba9078712366e8d7076f8d1ad74d12034e5d3dfc42317dca8a858c851",
+          "sha256": "4ad43b7a9365c9c3ff21621ebf4d6345ff34fda83cb2a9ccdaa647e5788b1e32",
+          "variants": [
+            {
+              "path": "https://images.mertonmuseum.com/museum-notes/buddhist-sculpture/images/sdma-2026/1957-440-left-4ad43b7a9365.webp",
+              "width": 1087,
+              "height": 1450
+            }
+          ],
+          "view": "left"
+        },
+        {
+          "photo": "https://images.mertonmuseum.com/museum-notes/buddhist-sculpture/images/sdma-2026/1957-440-scarf-57f67a19daa6.webp",
+          "original_url": "https://images.mertonmuseum.com/museum-notes/buddhist-sculpture/images/sdma-2026/1957-440-scarf-57f67a19daa6.webp",
+          "width": 1087,
+          "height": 1450,
+          "rotation": 0,
+          "caption": "披帛搭过右臂，沿着膝头垂下来。边缘还留着一线绿色。",
+          "kind": "photo",
+          "source_filename": "0354eb0892ea4b3f1779584e20260ea2.webp",
+          "source_sha256": "39db22beef7d720194549cdbe564cba5373043cbf763609b795fdf731db2a60c",
+          "sha256": "57f67a19daa607ac04fdc0d503b0c104ac8784fbbcb17f94ffb692ff50733091",
+          "variants": [
+            {
+              "path": "https://images.mertonmuseum.com/museum-notes/buddhist-sculpture/images/sdma-2026/1957-440-scarf-57f67a19daa6.webp",
+              "width": 1087,
+              "height": 1450
+            }
+          ],
+          "view": "scarf"
+        },
+        {
+          "photo": "https://images.mertonmuseum.com/museum-notes/buddhist-sculpture/images/sdma-2026/1957-440-crown-afdef1328d1b.webp",
+          "original_url": "https://images.mertonmuseum.com/museum-notes/buddhist-sculpture/images/sdma-2026/1957-440-crown-afdef1328d1b.webp",
+          "width": 1087,
+          "height": 1450,
+          "rotation": 0,
+          "caption": "冠顶正中有一尊小坐佛。两鬓的发丝一绺绺绕向耳后，面颊还带着淡淡的红。",
+          "kind": "photo",
+          "source_filename": "7eb3f9c5ec2fb6d872199f839a472b38.webp",
+          "source_sha256": "30aa3ea0ad039e1521d8e19466f8c769be2b074d6d35cb200e0b3f519138f2ae",
+          "sha256": "afdef1328d1bc83eead5931bb87b1ec8e0c836fe5194e7f0d26002c90ff5a15a",
+          "variants": [
+            {
+              "path": "https://images.mertonmuseum.com/museum-notes/buddhist-sculpture/images/sdma-2026/1957-440-crown-afdef1328d1b.webp",
+              "width": 1087,
+              "height": 1450
+            }
+          ],
+          "view": "crown"
+        },
+        {
+          "photo": "https://images.mertonmuseum.com/museum-notes/buddhist-sculpture/images/sdma-2026/1957-440-seat-1ae0ca2e4e66.webp",
+          "original_url": "https://images.mertonmuseum.com/museum-notes/buddhist-sculpture/images/sdma-2026/1957-440-seat-1ae0ca2e4e66.webp",
+          "width": 1450,
+          "height": 1087,
+          "rotation": 0,
+          "caption": "裙摆下露出一段平直的木面，留有两处方孔。再往下，木头被雕成了有孔有隙的山岩。",
+          "kind": "photo",
+          "source_filename": "ff2cd721398b97bcf9a2fabfa2fbc9a7.webp",
+          "source_sha256": "eee739de4bc0a784814b0b3e2a7a4173ca7f38900fff9dda1f61d488e6c5fbbf",
+          "sha256": "1ae0ca2e4e6649215db0d56e968d6e1482da0e76f00cd343af7892e64d6a424d",
+          "variants": [
+            {
+              "path": "https://images.mertonmuseum.com/museum-notes/buddhist-sculpture/images/sdma-2026/1957-440-seat-1ae0ca2e4e66.webp",
+              "width": 1450,
+              "height": 1087
+            }
+          ],
+          "view": "seat"
+        }
+      ],
+      "photo_credit": "题名、年代、材质与入藏信息据馆方电子展签。现场摄影 © Merton。"
     }
   ]
 }

@@ -1,5 +1,10 @@
 {
-  "updated": "2026-12-15",
+  "updated": "2026-12-31",
+  "preface": [
+    "来美国读书这些年，我看得最多的，大概是休斯顿美术馆虚舟收藏里的佛像。想念它们了，挑个下午去看看就是了。可是在旅途中遇见一尊木雕水月观音，临走前总想再回头看一眼。这一别，也不知哪年哪月才能再见。",
+    "说来也奇怪，往往是头一回到一座城市，走进一间陌生的展厅，远远望见一只手从膝头松松地垂下来，心里竟有几分见到故人的欢喜。这些年在异乡漂泊，能在相隔那么远的地方，一次次遇见这样熟悉的身影，我很珍惜。",
+    "这次从加州回来，翻看在圣地亚哥拍的照片，发现单是那只手，我就换了好几个角度，拍了又拍。起初整理这些照片，只是想把散在各处的观音放在一起，细看她们的眉眼和衣纹。如今才发觉，有些城市，我竟是凭着一尊观音的模样记住的。"
+  ],
   "core_ids": [
     215,
     "slam-110-1947",
@@ -9,6 +14,7 @@
     235,
     247,
     251,
+    "sdma-1957-440",
     255,
     243
   ],
@@ -93,6 +99,14 @@
         "region": "north-america",
         "label_dx": 9,
         "label_dy": -23
+      },
+      {
+        "museum_id": "sdma",
+        "longitude": -117.16,
+        "latitude": 32.72,
+        "region": "north-america",
+        "label_dx": 16,
+        "label_dy": 32
       },
       {
         "museum_id": "portland",
@@ -342,6 +356,96 @@
             "title": "克利夫兰美术馆 · Provenance"
           }
         ]
+      }
+    ],
+    "sdma-1957-440": [
+      {
+        "title": "水月观音也有盘腿坐的吗？",
+        "paragraphs": [
+          "《华严经》里，善财童子到补怛洛迦山寻访观自在菩萨，在山的西面找到一处岩谷，林木蓊郁，泉水萦回。读到这里，很容易想起这尊观音身下的山岩。再往下读，八十卷本《华严经》卷六十八写的却是“于金刚宝石上结跏趺坐”。",
+          "华盛顿弗利尔美术馆藏有一幅作于968年的敦煌绢画。要是只看坐姿，大概很难把它与眼前的木雕联系起来。画中菩萨双腿交盘，端坐莲台，榜题上却明明写着“水月观音”。",
+          "Petra Rösch 在研究中国北方木雕的专著里（第26–27页，注42），特意提到这幅画。她还比较了敦煌壁画中两种不同的坐姿。一种把腿横放在座上，另一种将脚掌踏在座上，膝头便高高支起，手臂也就有了依托。",
+          "再看圣地亚哥这尊，宝冠正中的小坐佛是辨认观音的线索。若要在这一辑里找一尊与它相像的，我会选西雅图的《水月观音》。两尊都有一条腿垂在嶙峋的岩座前，一只手搭在屈起的膝上。"
+        ],
+        "folded": true,
+        "sources": [
+          {
+            "title": "《华严经》卷六十八 · 入法界品",
+            "url": "https://zh.wikisource.org/zh/大方廣佛華嚴經八十卷/68"
+          },
+          {
+            "title": "弗利尔藏敦煌绢画 F1930.36",
+            "url": "https://www.si.edu/object/guanyin-water-moon-shui-yue-guan-yin-pu-sa-xiang:fsg_F1930.36"
+          },
+          {
+            "title": "Rösch《11至13世纪的中国木雕》书目与目录",
+            "url": "https://www.ibidem.eu/out/media/vlb_9783838256627_2.pdf"
+          },
+          {
+            "title": "坐姿与定名的讨论，注2",
+            "url": "https://www.artic.edu/pdf/static/download-collection.publications.digital-publications-articles.show-20.pdf#page=31"
+          },
+          {
+            "title": "本辑 · 西雅图 35.17",
+            "url": "#object-251"
+          }
+        ],
+        "after_photo": "crown",
+        "line_links": true
+      },
+      {
+        "title": "从座前的两个方孔看木雕的做法",
+        "paragraphs": [
+          "裙褶在座前忽然截断，露出一片平直的木面。左边的孔深而暗，右边的孔里还看得见木质。对照 Daderot 在2013年2月拍的正面照，两处方孔和木面下沿参差的缺口，当时已经清晰可见。",
+          "这里原来接着什么？芝加哥艺术博物馆有一项可以参考的研究。修复团队给另一尊彩绘木雕观音（1923.921）拍了X光片。把片子拼起来，才看出头、躯干和左臂同出一块木料，垂下的左腿另用一块，屈起的右腿竟和右上臂同属第三块。论文图9用虚线标出接缝，红线标出榫卯。",
+          "有了这张图，再看圣地亚哥像，便知道可以沿着木纹去找接缝。至于方孔原来接合的构件、木料的块数和后来的补配，单凭外观还不能确定。"
+        ],
+        "folded": true,
+        "sources": [
+          {
+            "title": "Daderot 摄于2013年 · 正面全像",
+            "url": "https://commons.wikimedia.org/wiki/File:Guanyin,_view_1,_northern_China,_c._1100-1150_AD,_wood_with_pigment_-_San_Diego_Museum_of_Art_-_DSC06545.JPG"
+          },
+          {
+            "title": "芝加哥艺术博物馆 · X光拼图与榫卯（图9）",
+            "url": "https://www.artic.edu/pdf/static/download-collection.publications.digital-publications-articles.show-20.pdf#page=10"
+          },
+          {
+            "title": "Tom、Granzotto、Sutherland，2022年论文",
+            "url": "https://doi.org/10.53269/26939851/01/08"
+          }
+        ],
+        "after_photo": "seat",
+        "line_links": true
+      },
+      {
+        "title": "1957年，伯内特夫人的遗赠",
+        "paragraphs": [
+          "翻到圣地亚哥美术馆电子图录的第61页，页脚写着科拉·蒂姆肯·伯内特夫人（Cora Timken Burnett）遗赠。再往后翻两页，一尊约565年的石雕菩萨立像（1957.435）和一颗南响堂山的大势至菩萨头像（1957.434），页脚也是她的名字。相隔数百年的三尊造像，曾同属一位收藏家。",
+          "伯内特夫人自己也画画、做雕塑。她在新泽西州阿尔派恩的哈得孙河畔设计了一座宅院，住宅围着两棵活树建起，林间还有她的两间工作室。她和丈夫旅行时收藏亚洲艺术，甚至从印度运回了一整座神庙里的陈设。",
+          "她于1956年去世。波斯细密画和部分印度雕塑遗赠给了纽约大都会艺术博物馆。这尊木雕观音则在次年入藏圣地亚哥。顺着两馆的记录，能看到一个人的收藏怎样分散到了美国东西两岸。",
+          "大都会的展览资料还提到，她常向好友、古董商哈戈普·凯沃尔基安（Hagop Kevorkian）购藏艺术品。至今未见能把他与这尊观音直接联系起来的交易记录。木雕原来供奉在哪座寺院，何时离开中国，又经谁之手到了伯内特夫人家中，仍无确证。"
+        ],
+        "folded": true,
+        "sources": [
+          {
+            "title": "圣地亚哥馆方展签 · 同批遗赠的两件石雕",
+            "url": "https://www.sdmart.org/wp-content/uploads/2022/02/ArtofEastAsia-DigitalLabels010722.pdf#page=62"
+          },
+          {
+            "title": "大都会 · 伯内特夫妇合影及小传",
+            "url": "https://libmma.contentdm.oclc.org/digital/api/collection/p16028coll12/id/18414/download#page=10"
+          },
+          {
+            "title": "大都会 · 捐赠人与古董商",
+            "url": "https://www.metmuseum.org/exhibitions/listings/2011/islamic-art"
+          },
+          {
+            "title": "帕利塞兹州际公园 · 宅院旧影与沿革",
+            "url": "https://njpalisades.org/strangerweird/"
+          }
+        ],
+        "line_links": true
       }
     ]
   }

@@ -32,7 +32,7 @@ def topic_info(root=ROOT):
                 intro='以宋辽金前后的观音木雕为主线，从观看地图与近代收藏记录回到每尊像；另设延展小辑，比较不同姿态与材料。',
                 ids=guide['core_ids']+guide['extended_ids'],core_ids=guide['core_ids'],
                 extended_ids=guide['extended_ids'],extended_url='extended/',hero=215,
-                note=f'主线{len(guide["core_ids"])}尊木雕，以宋辽金为重心，兼看波特兰13—14世纪像与宾大金或元像。另有{len(guide["extended_ids"])}件不同材料的作品收在延展看。')
+                note=f'主线{len(guide["core_ids"])}尊木雕，以宋辽金为重心。另有{len(guide["extended_ids"])}件不同材料的作品收在延展看。')
 
 
 def land_paths(geo, bounds, width, height):
@@ -79,15 +79,28 @@ def build(root=ROOT, objects=None, museums=None, render=None, viewer=lightbox, s
         return f'''<article class="wm-mini" data-work="{n}"{identity}><a href="{work_url(n,extended)}"><img src="{photo(n,'../../' if extended else '../')}" {responsive_attributes(o)} alt="{e(o['title'])}，{e(m[0])}" width="{o['width']}" height="{o['height']}" loading="lazy"></a><div><p class="wm-kicker">{e(m[1])} · {'延展看' if n in extra else '木雕主线'}</p><h3><a href="{work_url(n,extended)}">{e(o['title'])}</a></h3><p class="source">{e(o['date'])} · {e(o['accession'])}<br>{e(m[0])}</p>{text}</div></article>'''
     def card(n,index,extended=False):
         markup=render(by_id[n],index,'../../buddhist-sculpture/images/' if extended else '../buddhist-sculpture/images/')
+        # Place a technical note beside the matching photograph when requested.
+        photos={p['view']: p for p in by_id[n].get('related_photos',[]) if 'view' in p}
         research=[]
         for section in guide.get('work_notes',{}).get(str(n),[]):
             body=''.join(f'<p>{e(p)}</p>' for p in section['paragraphs'])
             if section.get('sources'):
-                body+='<p class="source">'+' · '.join(f'<a href="{e(s["url"])}" target="_blank" rel="noopener noreferrer">{e(s["title"])} ↗</a>' for s in section['sources'])+'</p>'
+                separator='<br>' if section.get('line_links') else ' · '
+                body+='<p class="source">'+separator.join(
+                    f'<a href="{e(s["url"])}">{e(s["title"])} →</a>' if s['url'].startswith('#')
+                    else f'<a href="{e(s["url"])}" target="_blank" rel="noopener noreferrer">{e(s["title"])} ↗</a>'
+                    for s in section['sources'])+'</p>'
             if section.get('folded'):
-                research.append(f'<details class="wm-research-note"><summary>{e(section["title"])} <span aria-hidden="true">＋</span></summary>{body}</details>')
+                note=f'<details class="wm-research-note"><summary>{e(section["title"])} <span aria-hidden="true">＋</span></summary>{body}</details>'
             else:
-                research.append(f'<section class="note-section"><h4>{e(section["title"])}</h4>{body}</section>')
+                note=f'<section class="note-section"><h4>{e(section["title"])}</h4>{body}</section>'
+            if 'after_photo' in section:
+                caption=e(photos[section['after_photo']]['caption'])
+                anchor=f'<figcaption>{caption}</figcaption></figure>'
+                assert markup.count(anchor)==1, (n, section['after_photo'])
+                markup=markup.replace(anchor,anchor+note,1)
+            else:
+                research.append(note)
         if research:
             # Keep the canonical viewing note, photos and viewer; append topic-specific research.
             original=f'<p>{e(by_id[n]["story"])}</p>'
@@ -106,7 +119,8 @@ def build(root=ROOT, objects=None, museums=None, render=None, viewer=lightbox, s
         return f'''<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>{title} · 博物馆札记 | Merton</title><meta name="description" content="以宋辽金木雕为主，重看亲见的水月、南海与自在坐观音；从博物馆地图与近代收藏记录，回到每一尊像。"><link rel="stylesheet" href="{p}museum.css"><link rel="stylesheet" href="{p}sculpture-topics.css"><link rel="stylesheet" href="{local}water-moon.css"><script src="{p}museum.js" defer></script><script src="{local}water-moon.js" defer></script></head><body id="top" class="wm-page"><a class="skip-link" href="#main">跳至正文</a><header class="site-header"><a class="signature" href="{p}">Merton</a><nav aria-label="主导航"><a href="{p}chinese-buddhist-art/">中国佛教艺术</a><a href="{local or './'}">水月观音</a><a href="{local}extended/">延展看</a></nav></header><main id="main">{body}</main><footer class="site-footer wrap"><a href="{p}chinese-buddhist-art/">← 中国佛教艺术</a><span>{"现场摄影 / Merton；文献图见图注" if "文献图来源另见图注" in body else "摄影 / Merton"}</span><a href="#top">回到顶部 ↑</a></footer>{viewer}</body></html>'''
     hero=by_id[core[0]]
     poem='''<section class="topic-poem wrap" aria-labelledby="poem-title"><p class="eyebrow">宋代 · 释心月</p><h2 id="poem-title">水月观音赞</h2><blockquote>觉天无云，性海无风。<br>玉轮蘸影，金浪翻空。<br>非惟观世音，我亦游其中。</blockquote><p class="source"><a href="https://www.sou-yun.cn/Query.aspx?id=227226&amp;type=poem" target="_blank" rel="noopener noreferrer">原文核对：搜韵 ↗</a></p></section>'''
-    intro=f'''<nav class="breadcrumbs wrap" aria-label="当前位置"><a href="../">博物馆札记</a><span>/</span><a href="../chinese-buddhist-art/">中国佛教艺术</a><span>/</span><span>水月观音</span></nav><section class="hero wrap"><div class="hero-copy"><p class="eyebrow">WOOD · SONG / LIAO / JIN</p><h1>水月观音</h1><p class="subtitle">一膝支起，一臂舒展。</p><p class="intro">在异乡的展厅里，我一次次遇见水月观音。</p><p class="intro">隔着万里山河、近千年的光阴，望着那只从膝头松松垂下的手，我也有了片刻的宁静与自在。</p><nav class="wm-nav" aria-label="本辑导览"><a href="#collection">{wood_count}尊木雕</a><a href="#museum-map">观看地图</a><a href="#dealers">古董商线索</a><a href="extended/">延展看 →</a></nav></div><figure class="hero-image"><a class="photo-link" href="{photo(core[0])}" data-caption="{e(hero['title'])} · {e(museums[hero['museum']][0])}"><img src="{photo(core[0])}" alt="南海观音，右臂舒展，搭在抬起的膝上，坐于岩座。" width="{hero['width']}" height="{hero['height']}" fetchpriority="high"></a><figcaption>{e(hero['title'])} · {e(hero['date'])}<br><span>{e(museums[hero['museum']][0])} · {e(hero['accession'])}</span></figcaption></figure></section>'''
+    preface=''.join(f'<p class="intro">{e(p)}</p>' for p in guide['preface'])
+    intro=f'''<nav class="breadcrumbs wrap" aria-label="当前位置"><a href="../">博物馆札记</a><span>/</span><a href="../chinese-buddhist-art/">中国佛教艺术</a><span>/</span><span>水月观音</span></nav><section class="hero wrap"><div class="hero-copy"><p class="eyebrow">WOOD · SONG / LIAO / JIN</p><h1>水月观音</h1><p class="subtitle">一膝支起，一臂舒展。</p>{preface}<nav class="wm-nav" aria-label="本辑导览"><a href="#collection">{wood_count}尊木雕</a><a href="#museum-map">观看地图</a><a href="#dealers">古董商线索</a><a href="extended/">延展看 →</a></nav></div><figure class="hero-image"><a class="photo-link" href="{photo(core[0])}" data-caption="{e(hero['title'])} · {e(museums[hero['museum']][0])}"><img src="{photo(core[0])}" alt="南海观音，右臂舒展，搭在抬起的膝上，坐于岩座。" width="{hero['width']}" height="{hero['height']}" fetchpriority="high"></a><figcaption>{e(hero['title'])} · {e(hero['date'])}<br><span>{e(museums[hero['museum']][0])} · {e(hero['accession'])}</span></figcaption></figure></section>'''
     # Natural Earth land outlines are reused, clipped, and projected at build time.
     geo=json.loads((root/'museum-notes/homer/data/ne_110m_land.geojson').read_text())
     regions=[('north-america','北美大陆',(-130,25,-65,56),780,420),('hawaii','夏威夷',(-161,18,-154,24),300,230),('europe','欧洲',(-7,46,18,59),300,230)]
@@ -131,7 +145,7 @@ def build(root=ROOT, objects=None, museums=None, render=None, viewer=lightbox, s
             label=city if len(works)==1 else f'{city} · {by_id[n]["accession"]}'
             museum_nav.append(f'<a{alias} href="{work_url(n)}" data-museum-link="{key}" title="{e(name)}">{e(label)}</a>')
     map_section=f'''<section class="wrap wm-section" id="museum-map"><p class="eyebrow">MUSEUMS I VISITED</p><h2>{wood_count}尊木雕，{museum_count}家博物馆</h2><div class="wm-maps">{''.join(panels)}</div><nav class="wm-museum-nav" aria-label="按观看城市查看作品">{''.join(museum_nav)}</nav><p class="source"><a href="{guide['map']['basemap_source']}">Natural Earth</a></p></section>'''
-    collection=f'''<section class="collection wrap" id="collection"><div class="collection-heading"><div><p class="eyebrow">WOOD SCULPTURES</p><h2>一件一件看</h2></div><p>{len(core)} 件主线作品</p></div><p class="wm-lead">各馆题名有“水月”“南海”与“自在坐”之别。波特兰像的展签定为13—14世纪，宾大像定为金或元。</p><div class="object-grid">{''.join(card(n,i) for i,n in enumerate(core))}</div></section>'''
+    collection=f'''<section class="collection wrap" id="collection"><div class="collection-heading"><div><p class="eyebrow">WOOD SCULPTURES</p><h2>一件一件看</h2></div><p>{len(core)} 件主线作品</p></div><div class="object-grid">{''.join(card(n,i) for i,n in enumerate(core))}</div></section>'''
     dealers=[]
     for dealer in guide['dealers']:
         records=[]
@@ -173,6 +187,9 @@ def build(root=ROOT, objects=None, museums=None, render=None, viewer=lightbox, s
     metadata=root/'museum-notes/buddhist-sculpture/data/topics.json'
     md=json.loads(metadata.read_text())
     md['topics']=[info if t['id']=='water-moon-guanyin' else t for t in md['topics']]
+    if 'selected_count' in md:
+        shared_ids={n for topic in md['topics'] for n in topic['ids']}
+        md['selected_count']=len(shared_ids)+sum(t['core_count'] for t in md.get('external_topics',[]))
     metadata.write_text(json.dumps(md,ensure_ascii=False,indent=2)+'\n')
     print(f'Water moon: {len(core)} main works, {len(extra)} extended, {len(guide["map"]["museums"])} museums, {sum(len(d["records"]) for d in guide["dealers"])} provenance links.')
 

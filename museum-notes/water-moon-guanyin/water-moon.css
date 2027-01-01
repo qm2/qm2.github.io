@@ -60,3 +60,17 @@
 /* Keep the full span of the Nelson lacquer's hand and foot. */
 .wm-page #object-224 > .photo-link img,.wm-mini[data-work="224"] img{padding-block:8.33%;object-position:45% center}
 @media(prefers-reduced-motion:reduce){html:has(.wm-page){scroll-behavior:auto}}
+
+.wm-page .hero-copy .intro{font-size:15px;max-width:32em;line-height:1.95;text-wrap:pretty}
+.wm-page .collection-heading + .object-grid{margin-top:28px}
+.wm-page .wm-research-note p + p{margin-top:12px}
+.wm-page .wm-research-note > summary{font-size:13px}
+.wm-page .wm-research-note:not([open]) > summary span{transform:none}
+.wm-page .wm-research-note[open] > summary span{transform:rotate(45deg)}
+/* Compare the outstretched and supporting hands in the two side views. */
+#object-sdma-1957-440 .notes{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));column-gap:12px;align-items:start}
+#object-sdma-1957-440 .notes > *{grid-column:1/-1;min-width:0}
+#object-sdma-1957-440 .notes > figure:nth-of-type(-n+2){grid-column:auto;margin-bottom:0}
+#object-sdma-1957-440 .notes > p{margin:10px 0}
+#object-sdma-1957-440 .notes > .source{margin-top:0}
+#object-sdma-1957-440 .wm-research-note .source a{display:inline-block;padding:3px 0;line-height:1.8;text-wrap:pretty}

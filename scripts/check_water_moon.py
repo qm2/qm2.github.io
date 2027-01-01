@@ -91,3 +91,21 @@ assert all(len(dealer_works[d['id']]) == len(d['records']) for d in g['dealers']
 assert any(r['work']=='slam-110-1947' and r['source']==slam['url'] for d in g['dealers'] if d['id']=='loo' for r in d['records'])
 assert not any('www.penn.museum/collections/object/179391' in href for page in parsed.values() for href in page.links)
 print('PASS: Penn main/legacy route, canonical URL, uncertain date and provenance groups. Saint Louis cover, acquisition and map links verified.')
+
+sdma=by_id['object-sdma-1957-440']
+assert sdma['accession']=='1957.440' and sdma['museum']=='sdma'
+assert sdma['url'].endswith('#page=61') and not sdma['label_photos']
+assert sdma['id'] in main.works and 'museum-sdma' in main.ids
+assert all(p in src for p in g['preface']) and not any(x in src for x in ['各馆题名有','波特兰像的展签定为'])
+photos=[sdma]+sdma['related_photos']
+assert len({p['photo'] for p in photos})==6
+assert [p['view'] for p in photos[1:3]]==['right','left']
+assert all(sum(img['src']==p['photo'] for img in main.images)==1 for p in photos)
+for section in g['work_notes']['sdma-1957-440']:
+    assert section['title'] in src
+    if section.get('after_photo'):
+        pic=next(p for p in photos if p.get('view')==section['after_photo'])
+        assert src.index(pic['photo']) < src.index(section['title'])
+if 'selected_count' in metadata:
+    assert metadata['selected_count']==len({n for t in metadata['topics'] for n in t['ids']})+sum(t['core_count'] for t in metadata['external_topics'])
+print('PASS: San Diego photos, museum, digital label, study links and preface.')
