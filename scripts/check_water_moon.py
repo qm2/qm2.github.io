@@ -73,7 +73,8 @@ assert set(main.map_targets) == {'#'+w for w in main.works}
 assert all(main.map_links.count(m['museum_id']) >= 2 for m in g['map']['museums'])
 src=(BASE/'index.html').read_text()
 assert {'215','slam-110-1947'} <= g['viewing_notes'].keys()
-for key,paragraphs in g['viewing_notes'].items():
+for key,account in g['viewing_notes'].items():
+    paragraphs=account['paragraphs']
     work='object-'+key
     assert work in main.works+ext.works and paragraphs
     page=src if work in main.works else (BASE/'extended/index.html').read_text()
@@ -81,7 +82,11 @@ for key,paragraphs in g['viewing_notes'].items():
     notes=card.split('</summary><div class="notes">',1)[1]
     body=''.join(f'<p>{escape(p)}</p>' for p in paragraphs)
     assert notes.startswith(f'<section class="personal-note"><h4>我的观看</h4>{body}</section>'),work
-    assert page.count(body)==1 and escape(by_id[work]['story']) in notes.split('</section>',1)[1],work
+    assert page.count(body)==1,work
+    assert (escape(by_id[work]['story']) in notes) != bool(account.get('incorporates_story')),work
+slam_notes=src.split('id="object-slam-110-1947"',1)[1].split('</article>',1)[0]
+assert '2026年年底' in slam_notes and '12月15日' not in slam_notes
+assert '</section><section class="note-section"><h4>1947年入藏圣路易斯</h4>' in slam_notes
 print('PASS: personal viewing notes lead the expanded entries, before the shared records.')
 assert 'wm-museum-result' not in src and 'data-museum-panel' not in src
 assert '九尊' not in src and 'NINE WOOD' not in src and '九尊' not in (BASE/'extended/index.html').read_text()

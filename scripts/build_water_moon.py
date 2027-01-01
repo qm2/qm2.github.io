@@ -80,13 +80,8 @@ def build(root=ROOT, objects=None, museums=None, render=None, viewer=lightbox, s
     def card(n,index,extended=False):
         markup=render(by_id[n],index,'../../buddhist-sculpture/images/' if extended else '../buddhist-sculpture/images/')
         # Keep the visitor's account inside the disclosure, ahead of the shared record.
-        paragraphs=guide.get('viewing_notes',{}).get(str(n))
-        if paragraphs:
-            anchor='<div class="notes">'
-            assert markup.count(anchor)==1, n
-            body=''.join(f'<p>{e(p)}</p>' for p in paragraphs)
-            viewing=f'<section class="personal-note"><h4>我的观看</h4>{body}</section>'
-            markup=markup.replace(anchor,anchor+viewing,1)
+        account=guide.get('viewing_notes',{}).get(str(n))
+        original=f'<p>{e(by_id[n]["story"])}</p>'
         # Place a technical note beside the matching photograph when requested.
         photos={p['view']: p for p in by_id[n].get('related_photos',[]) if 'view' in p}
         research=[]
@@ -109,10 +104,16 @@ def build(root=ROOT, objects=None, museums=None, render=None, viewer=lightbox, s
                 markup=markup.replace(anchor,anchor+note,1)
             else:
                 research.append(note)
-        if research:
-            # Keep the canonical viewing note, photos and viewer; append topic-specific research.
-            original=f'<p>{e(by_id[n]["story"])}</p>'
-            markup=markup.replace(original,original+''.join(research),1)
+        if account or research:
+            opening='<div class="notes">'
+            assert markup.count(opening+original)==1, n
+            first=''
+            if account:
+                body=''.join(f'<p>{e(p)}</p>' for p in account['paragraphs'])
+                first=f'<section class="personal-note"><h4>我的观看</h4>{body}</section>'
+            if not (account and account.get('incorporates_story')):
+                first+=original
+            markup=markup.replace(opening+original,opening+first+''.join(research),1)
         links=[]
         for dealer in guide['dealers']:
             if any(rec['work']==n for rec in dealer['records']):
