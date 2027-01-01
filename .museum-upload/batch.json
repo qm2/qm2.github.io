@@ -1,50 +1,26 @@
 {
   "mode": "publish",
-  "batch_id": "ddad44058fdb434593193c7bc0789e9b",
+  "batch_id": "3347f8e64491471fb44a5c69cb0c4c14",
   "images": [
     {
-      "key": "museum-notes/buddhist-sculpture/images/sdma-2026/1957-440-front-b2cdc9676137.webp",
-      "size": 286312,
-      "sha256": "b2cdc9676137d8d94cf94fd357fe0129db7116ad677d6cec7e08d2cb7d95ee0d",
+      "key": "museum-notes/buddhist-sculpture/images/sdma-2026/1957-459-front-5fe177ee1061.webp",
+      "size": 233592,
+      "sha256": "5fe177ee1061d389f8fe699720394901b6daf605ae9ef1ac4c5c32a3a7bcb2bd",
       "content_type": "image/webp"
     },
     {
-      "key": "museum-notes/buddhist-sculpture/images/sdma-2026/1957-440-scarf-57f67a19daa6.webp",
-      "size": 320864,
-      "sha256": "57f67a19daa607ac04fdc0d503b0c104ac8784fbbcb17f94ffb692ff50733091",
-      "content_type": "image/webp"
-    },
-    {
-      "key": "museum-notes/buddhist-sculpture/images/sdma-2026/1957-440-right-6cd4b02111e2.webp",
-      "size": 180112,
-      "sha256": "6cd4b02111e2a532faeaf2a4762da158c0e2be77f6bffe6186073294d36d7284",
-      "content_type": "image/webp"
-    },
-    {
-      "key": "museum-notes/buddhist-sculpture/images/sdma-2026/1957-440-left-4ad43b7a9365.webp",
-      "size": 264508,
-      "sha256": "4ad43b7a9365c9c3ff21621ebf4d6345ff34fda83cb2a9ccdaa647e5788b1e32",
-      "content_type": "image/webp"
-    },
-    {
-      "key": "museum-notes/buddhist-sculpture/images/sdma-2026/1957-440-crown-afdef1328d1b.webp",
-      "size": 296576,
-      "sha256": "afdef1328d1bc83eead5931bb87b1ec8e0c836fe5194e7f0d26002c90ff5a15a",
-      "content_type": "image/webp"
-    },
-    {
-      "key": "museum-notes/buddhist-sculpture/images/sdma-2026/1957-440-seat-1ae0ca2e4e66.webp",
-      "size": 323464,
-      "sha256": "1ae0ca2e4e6649215db0d56e968d6e1482da0e76f00cd343af7892e64d6a424d",
+      "key": "museum-notes/buddhist-sculpture/images/sdma-2026/1957-459-label-6014f1bdfac2.webp",
+      "size": 198316,
+      "sha256": "6014f1bdfac233b24d9aabe4eb7e781c2d58b57c3202732f3a7334258681b231",
       "content_type": "image/webp"
     }
   ],
   "format": "packed-v1",
   "packs": [
     {
-      "size": 1671836,
-      "sha256": "17750b971b4ed43d562340c161f3de51c0232df98d2a45e95159595526af6ae1",
-      "blob": "33bfab8f1fad54d2777bd28f0a2a55f848f97c08"
+      "size": 431908,
+      "sha256": "b21685beb07434342db3aa7765f823ea8346983b2aff0503bfb3b7939cc35ef8",
+      "blob": "f090ced4d989e23db9bab5dd423cdb34d2bd9651"
     }
   ]
 }
