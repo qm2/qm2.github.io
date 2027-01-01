@@ -1,26 +1,26 @@
 {
   "mode": "publish",
-  "batch_id": "3347f8e64491471fb44a5c69cb0c4c14",
+  "batch_id": "3cbdd6b172fa434abae90bc5b89c5612",
   "images": [
     {
-      "key": "museum-notes/buddhist-sculpture/images/sdma-2026/1957-459-front-5fe177ee1061.webp",
-      "size": 233592,
-      "sha256": "5fe177ee1061d389f8fe699720394901b6daf605ae9ef1ac4c5c32a3a7bcb2bd",
+      "key": "museum-notes/buddhist-sculpture/images/norton-2026/2002-180-front-60e4694be187.webp",
+      "size": 98408,
+      "sha256": "60e4694be18786a5f6cf048430a4c8c1db2393a6628e7fd9593e53a2d1feab0c",
       "content_type": "image/webp"
     },
     {
-      "key": "museum-notes/buddhist-sculpture/images/sdma-2026/1957-459-label-6014f1bdfac2.webp",
-      "size": 198316,
-      "sha256": "6014f1bdfac233b24d9aabe4eb7e781c2d58b57c3202732f3a7334258681b231",
+      "key": "museum-notes/buddhist-sculpture/images/norton-2026/2002-180-label-9c9b05ff5afa.webp",
+      "size": 142530,
+      "sha256": "9c9b05ff5afa4b558cc3c2ad11c1706674c2e7d3e101362bb1603a73b53e7ba5",
       "content_type": "image/webp"
     }
   ],
   "format": "packed-v1",
   "packs": [
     {
-      "size": 431908,
-      "sha256": "b21685beb07434342db3aa7765f823ea8346983b2aff0503bfb3b7939cc35ef8",
-      "blob": "f090ced4d989e23db9bab5dd423cdb34d2bd9651"
+      "size": 240938,
+      "sha256": "fa63561ce44cd8213c2b4bd74512f4d02500abf22aa1098ac8db9167ea749e4b",
+      "blob": "33474cc5c08654bb3301300363298adeeb272a41"
     }
   ]
 }
