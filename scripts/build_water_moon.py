@@ -79,6 +79,14 @@ def build(root=ROOT, objects=None, museums=None, render=None, viewer=lightbox, s
         return f'''<article class="wm-mini" data-work="{n}"{identity}><a href="{work_url(n,extended)}"><img src="{photo(n,'../../' if extended else '../')}" {responsive_attributes(o)} alt="{e(o['title'])}，{e(m[0])}" width="{o['width']}" height="{o['height']}" loading="lazy"></a><div><p class="wm-kicker">{e(m[1])} · {'延展看' if n in extra else '木雕主线'}</p><h3><a href="{work_url(n,extended)}">{e(o['title'])}</a></h3><p class="source">{e(o['date'])} · {e(o['accession'])}<br>{e(m[0])}</p>{text}</div></article>'''
     def card(n,index,extended=False):
         markup=render(by_id[n],index,'../../buddhist-sculpture/images/' if extended else '../buddhist-sculpture/images/')
+        # Keep the visitor's account inside the disclosure, ahead of the shared record.
+        paragraphs=guide.get('viewing_notes',{}).get(str(n))
+        if paragraphs:
+            anchor='<div class="notes">'
+            assert markup.count(anchor)==1, n
+            body=''.join(f'<p>{e(p)}</p>' for p in paragraphs)
+            viewing=f'<section class="personal-note"><h4>我的观看</h4>{body}</section>'
+            markup=markup.replace(anchor,anchor+viewing,1)
         # Place a technical note beside the matching photograph when requested.
         photos={p['view']: p for p in by_id[n].get('related_photos',[]) if 'view' in p}
         research=[]

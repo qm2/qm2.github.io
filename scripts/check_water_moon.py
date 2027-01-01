@@ -1,5 +1,6 @@
 """Structural/data regression checks for the water-moon split and shared cards."""
 from pathlib import Path
+from html import escape
 from html.parser import HTMLParser
 from urllib.parse import urlsplit, unquote
 import json
@@ -71,6 +72,17 @@ for key, href in zip(main.map_links, main.map_targets):
 assert set(main.map_targets) == {'#'+w for w in main.works}
 assert all(main.map_links.count(m['museum_id']) >= 2 for m in g['map']['museums'])
 src=(BASE/'index.html').read_text()
+assert {'215','slam-110-1947'} <= g['viewing_notes'].keys()
+for key,paragraphs in g['viewing_notes'].items():
+    work='object-'+key
+    assert work in main.works+ext.works and paragraphs
+    page=src if work in main.works else (BASE/'extended/index.html').read_text()
+    card=page.split(f'id="{work}"',1)[1].split('</article>',1)[0]
+    notes=card.split('</summary><div class="notes">',1)[1]
+    body=''.join(f'<p>{escape(p)}</p>' for p in paragraphs)
+    assert notes.startswith(f'<section class="personal-note"><h4>我的观看</h4>{body}</section>'),work
+    assert page.count(body)==1 and escape(by_id[work]['story']) in notes.split('</section>',1)[1],work
+print('PASS: personal viewing notes lead the expanded entries, before the shared records.')
 assert 'wm-museum-result' not in src and 'data-museum-panel' not in src
 assert '九尊' not in src and 'NINE WOOD' not in src and '九尊' not in (BASE/'extended/index.html').read_text()
 slam=by_id['object-slam-110-1947']
