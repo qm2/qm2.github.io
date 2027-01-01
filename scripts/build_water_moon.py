@@ -120,7 +120,7 @@ def build(root=ROOT, objects=None, museums=None, render=None, viewer=lightbox, s
     hero=by_id[core[0]]
     poem='''<section class="topic-poem wrap" aria-labelledby="poem-title"><p class="eyebrow">宋代 · 释心月</p><h2 id="poem-title">水月观音赞</h2><blockquote>觉天无云，性海无风。<br>玉轮蘸影，金浪翻空。<br>非惟观世音，我亦游其中。</blockquote><p class="source"><a href="https://www.sou-yun.cn/Query.aspx?id=227226&amp;type=poem" target="_blank" rel="noopener noreferrer">原文核对：搜韵 ↗</a></p></section>'''
     preface=''.join(f'<p class="intro">{e(p)}</p>' for p in guide['preface'])
-    intro=f'''<nav class="breadcrumbs wrap" aria-label="当前位置"><a href="../">博物馆札记</a><span>/</span><a href="../chinese-buddhist-art/">中国佛教艺术</a><span>/</span><span>水月观音</span></nav><section class="hero wrap"><div class="hero-copy"><p class="eyebrow">WOOD · SONG / LIAO / JIN</p><h1>水月观音</h1><p class="subtitle">一膝支起，一臂舒展。</p>{preface}<nav class="wm-nav" aria-label="本辑导览"><a href="#collection">{wood_count}尊木雕</a><a href="#museum-map">观看地图</a><a href="#dealers">古董商线索</a><a href="extended/">延展看 →</a></nav></div><figure class="hero-image"><a class="photo-link" href="{photo(core[0])}" data-caption="{e(hero['title'])} · {e(museums[hero['museum']][0])}"><img src="{photo(core[0])}" alt="南海观音，右臂舒展，搭在抬起的膝上，坐于岩座。" width="{hero['width']}" height="{hero['height']}" fetchpriority="high"></a><figcaption>{e(hero['title'])} · {e(hero['date'])}<br><span>{e(museums[hero['museum']][0])} · {e(hero['accession'])}</span></figcaption></figure></section>'''
+    intro=f'''<nav class="breadcrumbs wrap" aria-label="当前位置"><a href="../">博物馆札记</a><span>/</span><a href="../chinese-buddhist-art/">中国佛教艺术</a><span>/</span><span>水月观音</span></nav><section class="hero wrap"><div class="hero-copy"><p class="eyebrow">WOOD · SONG / LIAO / JIN</p><h1>水月观音</h1><p class="subtitle">一膝支起，一臂舒展。</p>{preface}<nav class="wm-nav" aria-label="本辑导览"><a href="#collection">{wood_count}尊木雕</a><a href="#museum-map">观看地图</a><a href="#postures">两种自在坐</a><a href="#dealers">古董商线索</a><a href="extended/">延展看 →</a></nav></div><figure class="hero-image"><a class="photo-link" href="{photo(core[0])}" data-caption="{e(hero['title'])} · {e(museums[hero['museum']][0])}"><img src="{photo(core[0])}" alt="南海观音，右臂舒展，搭在抬起的膝上，坐于岩座。" width="{hero['width']}" height="{hero['height']}" fetchpriority="high"></a><figcaption>{e(hero['title'])} · {e(hero['date'])}<br><span>{e(museums[hero['museum']][0])} · {e(hero['accession'])}</span></figcaption></figure></section>'''
     # Natural Earth land outlines are reused, clipped, and projected at build time.
     geo=json.loads((root/'museum-notes/homer/data/ne_110m_land.geojson').read_text())
     regions=[('north-america','北美大陆',(-130,25,-65,56),780,420),('hawaii','夏威夷',(-161,18,-154,24),300,230),('europe','欧洲',(-7,46,18,59),300,230)]
@@ -146,6 +146,41 @@ def build(root=ROOT, objects=None, museums=None, render=None, viewer=lightbox, s
             museum_nav.append(f'<a{alias} href="{work_url(n)}" data-museum-link="{key}" title="{e(name)}">{e(label)}</a>')
     map_section=f'''<section class="wrap wm-section" id="museum-map"><p class="eyebrow">MUSEUMS I VISITED</p><h2>{wood_count}尊木雕，{museum_count}家博物馆</h2><div class="wm-maps">{''.join(panels)}</div><nav class="wm-museum-nav" aria-label="按观看城市查看作品">{''.join(museum_nav)}</nav><p class="source"><a href="{guide['map']['basemap_source']}">Natural Earth</a></p></section>'''
     collection=f'''<section class="collection wrap" id="collection"><div class="collection-heading"><div><p class="eyebrow">WOOD SCULPTURES</p><h2>一件一件看</h2></div><p>{len(core)} 件主线作品</p></div><div class="object-grid">{''.join(card(n,i) for i,n in enumerate(core))}</div></section>'''
+
+    # Compare the same works by leg position, keeping the two catalogues distinct.
+    poses=guide['postures']
+    grouped=[n for group in poses['groups'] for n in group['works']]
+    assert len(grouped)==len(set(grouped)) and set(grouped)==set(core+extra)
+    def posture_links(works,catalogue,label):
+        ids=[n for n in works if n in catalogue]
+        if not ids:
+            return ''
+        anchors=[]
+        for n in ids:
+            obj=by_id[n]
+            name,city,_=museums[obj['museum']]
+            text=poses['labels'].get(str(n),city)
+            anchors.append(f'<a href="{work_url(n)}" title="{e(name)} · {e(obj["accession"])}">{e(text)}</a>')
+        return f'<div class="wm-pose-links"><span>{label} · {len(ids)}</span><div>{"".join(anchors)}</div></div>'
+    panels=[]
+    for group in poses['groups']:
+        n=group['example']
+        assert n in group['works'] and n in core
+        o=by_id[n]
+        caption=f'{o["title"]} · {museums[o["museum"]][0]} · {o["accession"]}'
+        panels.append(f'''<section id="posture-{e(group['id'])}" class="wm-pose">
+          <a class="photo-link" href="{photo(n)}" data-caption="{e(caption)}"><img src="{photo(n)}" {responsive_attributes(o)} alt="{e(caption)}，{e(group['title'])}" width="{o['width']}" height="{o['height']}" loading="lazy"><span class="photo-hint">查看大图 ↗</span></a>
+          <div><h3>{e(group['title'])}</h3><p>{e(group['caption'])}</p>
+          {posture_links(group['works'],core,'木雕')}{posture_links(group['works'],extra,'延展')}</div></section>''')
+    note=poses['research']
+    paragraphs=''.join(f'<p>{e(p)}</p>' for p in note['paragraphs'])
+    references=''.join(f'<a href="{e(s["url"])}" target="_blank" rel="noopener noreferrer">{e(s["title"])} ↗</a>' for s in note['sources'])
+    posture_section=f'''<section class="wrap wm-section" id="postures">
+      <p class="eyebrow">ROYAL EASE</p><h2>从坐姿重看水月观音</h2>
+      <p class="wm-lead">{wood_count}尊木雕都支起一膝，区别在另一条腿。</p>
+      <div class="wm-poses">{''.join(panels)}</div>
+      <details class="wm-dealer" id="posture-dunhuang"><summary><span class="wm-dealer-label">{e(note['title'])}</span><span class="wm-disclosure" aria-hidden="true">＋</span></summary>
+      <div class="wm-dealer-body">{paragraphs}<p class="source">{references}</p></div></details></section>'''
     dealers=[]
     for dealer in guide['dealers']:
         records=[]
@@ -166,7 +201,7 @@ def build(root=ROOT, objects=None, museums=None, render=None, viewer=lightbox, s
         return ('<aside class="wrap editorial-note">'+main_aliases+'</aside>' if main_aliases else '')+aliases
     ending='''<section class="wrap topic-next"><h2>接着看</h2><a href="../song-liao-jin-wood/">五代至元木雕 →</a><a href="../dry-lacquer/">干漆与漆塑 →</a><a href="../yixian-luohan/">易县三彩罗汉 →</a></section>'''
     path=root/'museum-notes/water-moon-guanyin';(path/'extended').mkdir(parents=True,exist_ok=True)
-    (path/'index.html').write_text(shell('水月观音',intro+poem+map_section+collection+dealer_section+extensions+relocated()+ending))
+    (path/'index.html').write_text(shell('水月观音',intro+poem+map_section+collection+posture_section+dealer_section+extensions+relocated()+ending))
     ext_intro=f'''<nav class="breadcrumbs wrap" aria-label="当前位置"><a href="../">水月观音</a><span>/</span><span>延展看</span></nav><header class="wrap wm-extension-header"><p class="eyebrow">FURTHER LOOKING</p><h1>延展看</h1><p class="subtitle">水月图像的延展</p><p>一膝抬起的姿态，在不同的材料与年代里，形成了不同的体量与衣纹。这里并看青白瓷、干漆、金属与漆塑；各件年代仍沿用馆方记录，材料与样式并不排成单一的演变顺序。</p><nav class="wm-nav" aria-label="延展导览"><a href="../#collection">← {wood_count}尊木雕主线</a><a href="../#museum-map">观看地图</a><a href="../#dealers">古董商线索</a><a href="#collection">细看{len(extra)}件作品 ↓</a></nav></header>'''
     ext_cards=''.join('<section class="wm-extension-work"><p class="wm-lead">'+e(guide['extension_notes'][str(n)])+'</p>'+card(n,i,True)+'</section>' for i,n in enumerate(extra))
     ext_body=ext_intro+f'<section class="wrap collection" id="collection"><div class="collection-heading"><h2>姿态之外，再看材料</h2><p>{len(extra)} 件作品</p></div><div class="wm-extension-works">{ext_cards}</div></section><section class="wrap topic-next"><a href="../">← 回到水月观音主辑</a><a href="../../dry-lacquer/">干漆与漆塑造像 →</a></section>'

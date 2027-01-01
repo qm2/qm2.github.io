@@ -109,3 +109,22 @@ for section in g['work_notes']['sdma-1957-440']:
 if 'selected_count' in metadata:
     assert metadata['selected_count']==len({n for t in metadata['topics'] for n in t['ids']})+sum(t['core_count'] for t in metadata['external_topics'])
 print('PASS: San Diego photos, museum, digital label, study links and preface.')
+
+# The two postures classify the existing works without adding catalogue IDs.
+import re
+groups=g['postures']['groups']
+works=[n for group in groups for n in group['works']]
+assert len(set(works))==len(works) and set(works)==set(g['core_ids']+g['extended_ids'])
+assert 'postures' in main.ids and '#postures' in main.links
+assert '#object-sdma-1957-440' in main.links
+assert not any(term in ''.join(g['preface']) for term in ('虚舟','圣地亚哥','加州'))
+assert all(term not in src for term in ('从右侧拍','Daderot','水月观音也有盘腿坐的吗','暗暗使力'))
+assert g['postures']['research']['title'] in src.split('id="postures"')[1].split('id="dealers"')[0]
+for group in groups:
+    key='posture-'+group['id']
+    assert key in main.ids
+    block=src.split('id="'+key+'"',1)[1].split('</section>',1)[0]
+    links=re.findall(r'href="([^"]*#object-[^"]+)"',block)
+    assert links==[('' if n in g['core_ids'] else 'extended/')+f'#object-{n}' for n in group['works']]
+    assert by_id['object-'+str(group['example'])]['photo'] in block
+print('PASS: paired posture examples, complete catalogue groups, links and shared study.')
